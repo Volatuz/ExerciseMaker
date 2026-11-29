@@ -1,0 +1,911 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "algebra.linear-equations/L0/golden/1",
+    "generator": "algebra.linear-equations",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "algebra.linear-equations",
+    "tags": [
+      "equations",
+      "linear",
+      "one-variable"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-REI.B.3",
+      "US.CCSS.8.EE.C.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.6",
+      "params": {
+        "v": "n"
+      }
+    },
+    "math": "\\frac{n}{4}+21=22",
+    "params": {
+      "variable": "n",
+      "left": "(n)/(4)+21",
+      "right": "22"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4,
+        "den": 1
+      },
+      "display": "n = 4",
+      "math": "n=4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "n = 1",
+        "math": "n=1",
+        "errorType": "forgot-to-multiply"
+      },
+      {
+        "display": "n = 172",
+        "math": "n=172",
+        "errorType": "wrong-inverse-operation"
+      },
+      {
+        "display": "n = 5",
+        "math": "n=5",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "forgot-to-multiply": {
+        "key": "hint.forgot-to-multiply"
+      },
+      "wrong-inverse-operation": {
+        "key": "hint.wrong-inverse-operation"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "linear.step.simplify",
+          "params": {
+            "v": "n"
+          }
+        },
+        "math": "\\frac{n}{4}=1"
+      },
+      {
+        "message": {
+          "key": "linear.step.solve",
+          "params": {
+            "v": "n"
+          }
+        },
+        "math": "n=4"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "n",
+            "value": 4
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "algebra.linear-equations/L0/golden/2",
+    "generator": "algebra.linear-equations",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "algebra.linear-equations",
+    "tags": [
+      "equations",
+      "linear",
+      "one-variable"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-REI.B.3",
+      "US.CCSS.8.EE.C.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.1",
+      "params": {
+        "v": "x"
+      }
+    },
+    "math": "35=\\frac{x}{2}+24",
+    "params": {
+      "variable": "x",
+      "left": "35",
+      "right": "(x)/(2)+24"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 22,
+        "den": 1
+      },
+      "display": "x = 22",
+      "math": "x=22",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "x = 11",
+        "math": "x=11",
+        "errorType": "forgot-to-multiply"
+      },
+      {
+        "display": "x = 118",
+        "math": "x=118",
+        "errorType": "wrong-inverse-operation"
+      },
+      {
+        "display": "x = 21",
+        "math": "x=21",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "forgot-to-multiply": {
+        "key": "hint.forgot-to-multiply"
+      },
+      "wrong-inverse-operation": {
+        "key": "hint.wrong-inverse-operation"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "linear.step.simplify",
+          "params": {
+            "v": "x"
+          }
+        },
+        "math": "\\frac{x}{2}=11"
+      },
+      {
+        "message": {
+          "key": "linear.step.solve",
+          "params": {
+            "v": "x"
+          }
+        },
+        "math": "x=22"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "x",
+            "value": 22
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "algebra.linear-equations/L0/golden/3",
+    "generator": "algebra.linear-equations",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "algebra.linear-equations",
+    "tags": [
+      "equations",
+      "linear",
+      "one-variable"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-REI.B.3",
+      "US.CCSS.8.EE.C.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.3",
+      "params": {
+        "v": "z"
+      }
+    },
+    "math": "\\frac{z}{2}+17=23",
+    "params": {
+      "variable": "z",
+      "left": "(z)/(2)+17",
+      "right": "23"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 12,
+        "den": 1
+      },
+      "display": "z = 12",
+      "math": "z=12",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "z = 80",
+        "math": "z=80",
+        "errorType": "wrong-inverse-operation"
+      },
+      {
+        "display": "z = 6",
+        "math": "z=6",
+        "errorType": "forgot-to-multiply"
+      },
+      {
+        "display": "z = −12",
+        "math": "z=-12",
+        "errorType": "sign-error"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "wrong-inverse-operation": {
+        "key": "hint.wrong-inverse-operation"
+      },
+      "forgot-to-multiply": {
+        "key": "hint.forgot-to-multiply"
+      },
+      "sign-error": {
+        "key": "hint.sign-error"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "linear.step.simplify",
+          "params": {
+            "v": "z"
+          }
+        },
+        "math": "\\frac{z}{2}=6"
+      },
+      {
+        "message": {
+          "key": "linear.step.solve",
+          "params": {
+            "v": "z"
+          }
+        },
+        "math": "z=12"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "z",
+            "value": 12
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "algebra.linear-equations/L1/golden/1",
+    "generator": "algebra.linear-equations",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "algebra.linear-equations",
+    "tags": [
+      "equations",
+      "linear",
+      "one-variable"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-REI.B.3",
+      "US.CCSS.8.EE.C.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.1",
+      "params": {
+        "v": "y"
+      }
+    },
+    "math": "-6y+5=-7",
+    "params": {
+      "variable": "y",
+      "left": "-6*y+5",
+      "right": "-7"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2,
+        "den": 1
+      },
+      "display": "y = 2",
+      "math": "y=2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "y = 1/3",
+        "math": "y=\\frac{1}{3}",
+        "errorType": "wrong-inverse-operation"
+      },
+      {
+        "display": "y = −2",
+        "math": "y=-2",
+        "errorType": "sign-error"
+      },
+      {
+        "display": "y = −12",
+        "math": "y=-12",
+        "errorType": "forgot-to-divide"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "wrong-inverse-operation": {
+        "key": "hint.wrong-inverse-operation"
+      },
+      "sign-error": {
+        "key": "hint.sign-error"
+      },
+      "forgot-to-divide": {
+        "key": "hint.forgot-to-divide"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "linear.step.simplify",
+          "params": {
+            "v": "y"
+          }
+        },
+        "math": "-6y=-12"
+      },
+      {
+        "message": {
+          "key": "linear.step.solve",
+          "params": {
+            "v": "y"
+          }
+        },
+        "math": "y=2"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "y",
+            "value": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "algebra.linear-equations/L1/golden/2",
+    "generator": "algebra.linear-equations",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "algebra.linear-equations",
+    "tags": [
+      "equations",
+      "linear",
+      "one-variable"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-REI.B.3",
+      "US.CCSS.8.EE.C.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.5",
+      "params": {
+        "v": "m"
+      }
+    },
+    "math": "59=-8m+3",
+    "params": {
+      "variable": "m",
+      "left": "59",
+      "right": "-8*m+3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -7,
+        "den": 1
+      },
+      "display": "m = −7",
+      "math": "m=-7",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "m = −31/4",
+        "math": "m=-\\frac{31}{4}",
+        "errorType": "wrong-inverse-operation"
+      },
+      {
+        "display": "m = 56",
+        "math": "m=56",
+        "errorType": "forgot-to-divide"
+      },
+      {
+        "display": "m = 7",
+        "math": "m=7",
+        "errorType": "sign-error"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "wrong-inverse-operation": {
+        "key": "hint.wrong-inverse-operation"
+      },
+      "forgot-to-divide": {
+        "key": "hint.forgot-to-divide"
+      },
+      "sign-error": {
+        "key": "hint.sign-error"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "linear.step.simplify",
+          "params": {
+            "v": "m"
+          }
+        },
+        "math": "-8m=56"
+      },
+      {
+        "message": {
+          "key": "linear.step.solve",
+          "params": {
+            "v": "m"
+          }
+        },
+        "math": "m=-7"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "m",
+            "value": -7
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "algebra.linear-equations/L1/golden/3",
+    "generator": "algebra.linear-equations",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "algebra.linear-equations",
+    "tags": [
+      "equations",
+      "linear",
+      "one-variable"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-REI.B.3",
+      "US.CCSS.8.EE.C.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.1",
+      "params": {
+        "v": "z"
+      }
+    },
+    "math": "5(z-2)=15",
+    "params": {
+      "variable": "z",
+      "left": "5*(z-2)",
+      "right": "15"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 1
+      },
+      "display": "z = 5",
+      "math": "z=5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "z = 1",
+        "math": "z=1",
+        "errorType": "wrong-inverse-operation"
+      },
+      {
+        "display": "z = 25",
+        "math": "z=25",
+        "errorType": "forgot-to-divide"
+      },
+      {
+        "display": "z = 17/5",
+        "math": "z=\\frac{17}{5}",
+        "errorType": "forgot-to-distribute"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "wrong-inverse-operation": {
+        "key": "hint.wrong-inverse-operation"
+      },
+      "forgot-to-divide": {
+        "key": "hint.forgot-to-divide"
+      },
+      "forgot-to-distribute": {
+        "key": "hint.forgot-to-distribute"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "linear.step.simplify",
+          "params": {
+            "v": "z"
+          }
+        },
+        "math": "z-2=3"
+      },
+      {
+        "message": {
+          "key": "linear.step.solve",
+          "params": {
+            "v": "z"
+          }
+        },
+        "math": "z=5"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "z",
+            "value": 5
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "algebra.linear-equations/L2/golden/1",
+    "generator": "algebra.linear-equations",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "algebra.linear-equations",
+    "tags": [
+      "equations",
+      "linear",
+      "one-variable"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-REI.B.3",
+      "US.CCSS.8.EE.C.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.1",
+      "params": {
+        "v": "m"
+      }
+    },
+    "math": "-6=\\frac{4m+12}{2}",
+    "params": {
+      "variable": "m",
+      "left": "-6",
+      "right": "(4*m+12)/(2)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -6,
+        "den": 1
+      },
+      "display": "m = −6",
+      "math": "m=-6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "m = −9/2",
+        "math": "m=-\\frac{9}{2}",
+        "errorType": "forgot-to-multiply"
+      },
+      {
+        "display": "m = −24",
+        "math": "m=-24",
+        "errorType": "forgot-to-divide"
+      },
+      {
+        "display": "m = 0",
+        "math": "m=0",
+        "errorType": "sign-error-on-term"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "forgot-to-multiply": {
+        "key": "hint.forgot-to-multiply"
+      },
+      "forgot-to-divide": {
+        "key": "hint.forgot-to-divide"
+      },
+      "sign-error-on-term": {
+        "key": "hint.sign-error-on-term"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "linear.step.simplify",
+          "params": {
+            "v": "m"
+          }
+        },
+        "math": "4m+12=-12"
+      },
+      {
+        "message": {
+          "key": "linear.step.solve",
+          "params": {
+            "v": "m"
+          }
+        },
+        "math": "m=-6"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "m",
+            "value": -6
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "algebra.linear-equations/L2/golden/2",
+    "generator": "algebra.linear-equations",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "algebra.linear-equations",
+    "tags": [
+      "equations",
+      "linear",
+      "one-variable"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-REI.B.3",
+      "US.CCSS.8.EE.C.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.4",
+      "params": {
+        "v": "m"
+      }
+    },
+    "math": "\\frac{4m+8}{2}=-4",
+    "params": {
+      "variable": "m",
+      "left": "(4*m+8)/(2)",
+      "right": "-4"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -4,
+        "den": 1
+      },
+      "display": "m = −4",
+      "math": "m=-4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "m = 0",
+        "math": "m=0",
+        "errorType": "sign-error-on-term"
+      },
+      {
+        "display": "m = −16",
+        "math": "m=-16",
+        "errorType": "forgot-to-divide"
+      },
+      {
+        "display": "m = −3",
+        "math": "m=-3",
+        "errorType": "forgot-to-multiply"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "sign-error-on-term": {
+        "key": "hint.sign-error-on-term"
+      },
+      "forgot-to-divide": {
+        "key": "hint.forgot-to-divide"
+      },
+      "forgot-to-multiply": {
+        "key": "hint.forgot-to-multiply"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "linear.step.simplify",
+          "params": {
+            "v": "m"
+          }
+        },
+        "math": "4m+8=-8"
+      },
+      {
+        "message": {
+          "key": "linear.step.solve",
+          "params": {
+            "v": "m"
+          }
+        },
+        "math": "m=-4"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "m",
+            "value": -4
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "algebra.linear-equations/L2/golden/3",
+    "generator": "algebra.linear-equations",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "algebra.linear-equations",
+    "tags": [
+      "equations",
+      "linear",
+      "one-variable"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-REI.B.3",
+      "US.CCSS.8.EE.C.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.2",
+      "params": {
+        "v": "y"
+      }
+    },
+    "math": "\\frac{y-2}{3}+2=4",
+    "params": {
+      "variable": "y",
+      "left": "(y-2)/(3)+2",
+      "right": "4"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 1
+      },
+      "display": "y = 8",
+      "math": "y=8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "y = 4",
+        "math": "y=4",
+        "errorType": "sign-error-on-term"
+      },
+      {
+        "display": "y = 20",
+        "math": "y=20",
+        "errorType": "wrong-inverse-operation"
+      },
+      {
+        "display": "y = 7",
+        "math": "y=7",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "sign-error-on-term": {
+        "key": "hint.sign-error-on-term"
+      },
+      "wrong-inverse-operation": {
+        "key": "hint.wrong-inverse-operation"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "linear.step.simplify",
+          "params": {
+            "v": "y"
+          }
+        },
+        "math": "y-2=6"
+      },
+      {
+        "message": {
+          "key": "linear.step.solve",
+          "params": {
+            "v": "y"
+          }
+        },
+        "math": "y=8"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "y",
+            "value": 8
+          }
+        }
+      }
+    ]
+  }
+]

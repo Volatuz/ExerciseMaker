@@ -1,0 +1,712 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "combinatorics.combinations/L0/golden/1",
+    "generator": "combinatorics.combinations",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "statistics.combinatorics",
+    "tags": [
+      "combinations",
+      "counting",
+      "binomial-coefficient"
+    ],
+    "curriculum": [
+      "US.CCSS.HSS-CP.B.9"
+    ],
+    "prompt": {
+      "key": "combinations.prompt.context.1",
+      "params": {
+        "n": 6,
+        "r": 2
+      }
+    },
+    "params": {
+      "kind": "context",
+      "n": 6,
+      "r": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 15,
+        "den": 1
+      },
+      "display": "15",
+      "math": "15",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "multiplied-instead"
+      },
+      {
+        "display": "30",
+        "math": "30",
+        "errorType": "order-matters"
+      },
+      {
+        "display": "21",
+        "math": "21",
+        "errorType": "off-by-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.combinations.context"
+      },
+      "multiplied-instead": {
+        "key": "hint.multiplied-instead"
+      },
+      "order-matters": {
+        "key": "hint.order-matters"
+      },
+      "off-by-one": {
+        "key": "hint.off-by-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "combinations.step.formula"
+        },
+        "math": "\\binom{6}{2}=\\frac{6!}{2!\\,4!}=15"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "combinatorics.combinations/L0/golden/2",
+    "generator": "combinatorics.combinations",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "statistics.combinatorics",
+    "tags": [
+      "combinations",
+      "counting",
+      "binomial-coefficient"
+    ],
+    "curriculum": [
+      "US.CCSS.HSS-CP.B.9"
+    ],
+    "prompt": {
+      "key": "combinations.prompt.notation.1",
+      "params": {
+        "n": 8,
+        "r": 2
+      }
+    },
+    "params": {
+      "kind": "notation",
+      "n": 8,
+      "r": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 28,
+        "den": 1
+      },
+      "display": "28",
+      "math": "28",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "36",
+        "math": "36",
+        "errorType": "off-by-one"
+      },
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "multiplied-instead"
+      },
+      {
+        "display": "56",
+        "math": "56",
+        "errorType": "order-matters"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.combinations.notation"
+      },
+      "off-by-one": {
+        "key": "hint.off-by-one"
+      },
+      "multiplied-instead": {
+        "key": "hint.multiplied-instead"
+      },
+      "order-matters": {
+        "key": "hint.order-matters"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "combinations.step.formula"
+        },
+        "math": "\\binom{8}{2}=\\frac{8!}{2!\\,6!}=28"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "combinatorics.combinations/L0/golden/3",
+    "generator": "combinatorics.combinations",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "statistics.combinatorics",
+    "tags": [
+      "combinations",
+      "counting",
+      "binomial-coefficient"
+    ],
+    "curriculum": [
+      "US.CCSS.HSS-CP.B.9"
+    ],
+    "prompt": {
+      "key": "combinations.prompt.notation.3",
+      "params": {
+        "n": 7,
+        "r": 3
+      }
+    },
+    "math": "\\binom{7}{3}",
+    "params": {
+      "kind": "notation",
+      "n": 7,
+      "r": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 35,
+        "den": 1
+      },
+      "display": "35",
+      "math": "35",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "56",
+        "math": "56",
+        "errorType": "off-by-one"
+      },
+      {
+        "display": "21",
+        "math": "21",
+        "errorType": "multiplied-instead"
+      },
+      {
+        "display": "210",
+        "math": "210",
+        "errorType": "order-matters"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.combinations.notation"
+      },
+      "off-by-one": {
+        "key": "hint.off-by-one"
+      },
+      "multiplied-instead": {
+        "key": "hint.multiplied-instead"
+      },
+      "order-matters": {
+        "key": "hint.order-matters"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "combinations.step.formula"
+        },
+        "math": "\\binom{7}{3}=\\frac{7!}{3!\\,4!}=35"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "combinatorics.combinations/L1/golden/1",
+    "generator": "combinatorics.combinations",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "statistics.combinatorics",
+    "tags": [
+      "combinations",
+      "counting",
+      "binomial-coefficient"
+    ],
+    "curriculum": [
+      "US.CCSS.HSS-CP.B.9"
+    ],
+    "prompt": {
+      "key": "combinations.prompt.pairs.4",
+      "params": {
+        "n": 12
+      }
+    },
+    "params": {
+      "kind": "pairs",
+      "n": 12
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 66,
+        "den": 1
+      },
+      "display": "66",
+      "math": "66",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "24",
+        "math": "24",
+        "errorType": "multiplied-instead"
+      },
+      {
+        "display": "132",
+        "math": "132",
+        "errorType": "order-matters"
+      },
+      {
+        "display": "144",
+        "math": "144",
+        "errorType": "multiplied-instead"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.combinations.pairs"
+      },
+      "multiplied-instead": {
+        "key": "hint.multiplied-instead"
+      },
+      "order-matters": {
+        "key": "hint.order-matters"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "combinations.step.pairs"
+        }
+      },
+      {
+        "message": {
+          "key": "combinations.step.formula"
+        },
+        "math": "\\binom{12}{2}=\\frac{12!}{2!\\,10!}=66"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "combinatorics.combinations/L1/golden/2",
+    "generator": "combinatorics.combinations",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "statistics.combinatorics",
+    "tags": [
+      "combinations",
+      "counting",
+      "binomial-coefficient"
+    ],
+    "curriculum": [
+      "US.CCSS.HSS-CP.B.9"
+    ],
+    "prompt": {
+      "key": "combinations.prompt.context.1",
+      "params": {
+        "n": 4,
+        "r": 2
+      }
+    },
+    "params": {
+      "kind": "context",
+      "n": 4,
+      "r": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 1
+      },
+      "display": "6",
+      "math": "6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "off-by-one"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "off-by-one"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "multiplied-instead"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.combinations.context"
+      },
+      "off-by-one": {
+        "key": "hint.off-by-one"
+      },
+      "multiplied-instead": {
+        "key": "hint.multiplied-instead"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "combinations.step.formula"
+        },
+        "math": "\\binom{4}{2}=\\frac{4!}{2!\\,2!}=6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "combinatorics.combinations/L1/golden/3",
+    "generator": "combinatorics.combinations",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "statistics.combinatorics",
+    "tags": [
+      "combinations",
+      "counting",
+      "binomial-coefficient"
+    ],
+    "curriculum": [
+      "US.CCSS.HSS-CP.B.9"
+    ],
+    "prompt": {
+      "key": "combinations.prompt.pairs.3",
+      "params": {
+        "n": 11
+      }
+    },
+    "params": {
+      "kind": "pairs",
+      "n": 11
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 55,
+        "den": 1
+      },
+      "display": "55",
+      "math": "55",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "121",
+        "math": "121",
+        "errorType": "multiplied-instead"
+      },
+      {
+        "display": "66",
+        "math": "66",
+        "errorType": "off-by-one"
+      },
+      {
+        "display": "110",
+        "math": "110",
+        "errorType": "order-matters"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.combinations.pairs"
+      },
+      "multiplied-instead": {
+        "key": "hint.multiplied-instead"
+      },
+      "off-by-one": {
+        "key": "hint.off-by-one"
+      },
+      "order-matters": {
+        "key": "hint.order-matters"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "combinations.step.pairs"
+        }
+      },
+      {
+        "message": {
+          "key": "combinations.step.formula"
+        },
+        "math": "\\binom{11}{2}=\\frac{11!}{2!\\,9!}=55"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "combinatorics.combinations/L2/golden/1",
+    "generator": "combinatorics.combinations",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "statistics.combinatorics",
+    "tags": [
+      "combinations",
+      "counting",
+      "binomial-coefficient"
+    ],
+    "curriculum": [
+      "US.CCSS.HSS-CP.B.9"
+    ],
+    "prompt": {
+      "key": "combinations.prompt.unknown.3",
+      "params": {
+        "v": 28
+      }
+    },
+    "params": {
+      "kind": "unknown",
+      "v": 28
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 1
+      },
+      "display": "8",
+      "math": "8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "56",
+        "math": "56",
+        "errorType": "forgot-to-solve"
+      },
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "halved-instead"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "off-by-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.combinations.unknown"
+      },
+      "forgot-to-solve": {
+        "key": "hint.forgot-to-solve"
+      },
+      "halved-instead": {
+        "key": "hint.halved-instead"
+      },
+      "off-by-one": {
+        "key": "hint.off-by-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "combinations.step.unknown"
+        },
+        "math": "\\frac{n(n-1)}{2}=28\\Rightarrow n(n-1)=56\\Rightarrow n=8"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "combinatorics.combinations/L2/golden/2",
+    "generator": "combinatorics.combinations",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "statistics.combinatorics",
+    "tags": [
+      "combinations",
+      "counting",
+      "binomial-coefficient"
+    ],
+    "curriculum": [
+      "US.CCSS.HSS-CP.B.9"
+    ],
+    "prompt": {
+      "key": "combinations.prompt.unknown.1",
+      "params": {
+        "v": 91
+      }
+    },
+    "params": {
+      "kind": "unknown",
+      "v": 91
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 14,
+        "den": 1
+      },
+      "display": "14",
+      "math": "14",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "91",
+        "math": "91",
+        "errorType": "halved-instead"
+      },
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "off-by-one"
+      },
+      {
+        "display": "182",
+        "math": "182",
+        "errorType": "forgot-to-solve"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.combinations.unknown"
+      },
+      "halved-instead": {
+        "key": "hint.halved-instead"
+      },
+      "off-by-one": {
+        "key": "hint.off-by-one"
+      },
+      "forgot-to-solve": {
+        "key": "hint.forgot-to-solve"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "combinations.step.unknown"
+        },
+        "math": "\\frac{n(n-1)}{2}=91\\Rightarrow n(n-1)=182\\Rightarrow n=14"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "combinatorics.combinations/L2/golden/3",
+    "generator": "combinatorics.combinations",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "statistics.combinatorics",
+    "tags": [
+      "combinations",
+      "counting",
+      "binomial-coefficient"
+    ],
+    "curriculum": [
+      "US.CCSS.HSS-CP.B.9"
+    ],
+    "prompt": {
+      "key": "combinations.prompt.atleast.2",
+      "params": {
+        "a": 7,
+        "b": 3,
+        "r": 4
+      }
+    },
+    "params": {
+      "kind": "atleast",
+      "a": 7,
+      "b": 3,
+      "r": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 175,
+        "den": 1
+      },
+      "display": "175",
+      "math": "175",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "252",
+        "math": "252",
+        "errorType": "double-counted"
+      },
+      {
+        "display": "210",
+        "math": "210",
+        "errorType": "forgot-to-subtract"
+      },
+      {
+        "display": "245",
+        "math": "245",
+        "errorType": "added-instead-of-subtracted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.combinations.atleast"
+      },
+      "double-counted": {
+        "key": "hint.double-counted"
+      },
+      "forgot-to-subtract": {
+        "key": "hint.forgot-to-subtract"
+      },
+      "added-instead-of-subtracted": {
+        "key": "hint.added-instead-of-subtracted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "combinations.step.atleast"
+        },
+        "math": "\\binom{10}{4}-\\binom{7}{4}=210-35=175"
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "name": "@exammaker/i18n",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "dependencies": {"intl-messageformat":"^10.7.0","@exammaker/core":"workspace:*"}
+}

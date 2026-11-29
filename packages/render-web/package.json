@@ -1,0 +1,10 @@
+{
+  "name": "@exammaker/render-web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "dependencies": {"@exammaker/core":"workspace:*","@exammaker/figures":"workspace:*","@exammaker/i18n":"workspace:*"}
+}

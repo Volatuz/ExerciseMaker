@@ -1,0 +1,86 @@
+import { describe, expect, it } from "vitest";
+import { Catalog, placeholders } from "@exammaker/i18n";
+import { checkDeterminism, fuzz, variety } from "@exammaker/verify";
+import { generate, LEVELS } from "@exammaker/core";
+import type { ExerciseDefinition } from "@exammaker/core";
+import { pack } from "../src/index.js";
+import { combinations, linearEquations, slopeTwoPoints } from "../src/index.js";
+import { combinationsOracle, linearOracle, slopeOracle } from "./oracles.js";
+
+const catalog = new Catalog("en");
+for (const [loc, msgs] of Object.entries(pack.locales)) catalog.register(loc, msgs);
+
+const SEEDS = 2000; // per level
+
+const cases = [
+  { def: combinations, oracle: combinationsOracle, minDistinct: [12, 30, 150] },
+  { def: linearEquations, oracle: linearOracle, minDistinct: [300, 800, 800] },
+  { def: slopeTwoPoints, oracle: slopeOracle, minDistinct: [150, 400, 600] },
+] satisfies { def: ExerciseDefinition; oracle: typeof combinationsOracle; minDistinct: number[] }[];
+
+describe.each(cases)("$def.id", ({ def, oracle, minDistinct }) => {
+  const report = fuzz(def, { seeds: SEEDS, oracle, catalog });
+
+  it(`passes invariants and the independent oracle on ${SEEDS * 3} seeds`, () => {
+    expect(report.failures.slice(0, 5)).toEqual([]);
+  });
+
+  it("is deterministic per seed and never touches Math.random", () => {
+    for (const level of LEVELS) expect(checkDeterminism(def, level, ["a", "b", "42", "seed with spaces"])).toEqual([]);
+  });
+
+  it("differs across seeds", () => {
+    for (const level of LEVELS) {
+      const a = JSON.stringify(generate(def, { seed: "one", level }));
+      const b = JSON.stringify(generate(def, { seed: "two", level }));
+      expect(a).not.toBe(b);
+    }
+  });
+
+  it("has enough variety per level", () => {
+    for (const level of LEVELS) {
+      const v = variety(report.byLevel[level]!);
+      expect(v.distinctInstances, `L${level}: ${JSON.stringify(v)}`).toBeGreaterThanOrEqual(minDistinct[level]!);
+      expect(v.distinctPromptKeys).toBeGreaterThanOrEqual(3);
+      expect(v.distinctAnswers).toBeGreaterThanOrEqual(5);
+    }
+  });
+
+  it("matches golden output for fixed seeds", async () => {
+    const golden = LEVELS.flatMap((level) => [1, 2, 3].map((i) => generate(def, { seed: "golden", level, index: i })));
+    await expect(JSON.stringify(golden, null, 2) + "\n").toMatchFileSnapshot(`./golden/${def.id}.json`);
+  });
+});
+
+describe("message catalogs", () => {
+  it("every locale has exactly the English keys and the same placeholders", () => {
+    const en = pack.locales.en!;
+    for (const [loc, msgs] of Object.entries(pack.locales)) {
+      if (loc === "en") continue;
+      expect(Object.keys(msgs).sort(), loc).toEqual(Object.keys(en).sort());
+      for (const k of Object.keys(en)) expect(placeholders(msgs[k]!), `${loc}:${k}`).toEqual(placeholders(en[k]!));
+    }
+  });
+
+  it("renders in English and Spanish", () => {
+    const inst = generate(combinations, { seed: "i18n", level: 2 });
+    const en = catalog.t(inst.prompt, "en"), es = catalog.t(inst.prompt, "es");
+    expect(en).not.toBe(es);
+    expect(en).not.toMatch(/[{}]/);
+    expect(es).not.toMatch(/[{}]/);
+  });
+});
+
+describe("generator coverage", () => {
+  it("combinations reaches every problem kind", () => {
+    const kinds = new Set<string>();
+    for (const level of LEVELS) for (let i = 0; i < 300; i++) kinds.add(String(generate(combinations, { seed: i, level }).params.kind));
+    expect([...kinds].sort()).toEqual(["atleast", "context", "diagonals", "groups", "notation", "pairs", "unknown"]);
+  });
+  it("slope reaches horizontal and vertical lines at level 2 only", () => {
+    const cases = (level: 0 | 1 | 2) => new Set(Array.from({ length: 400 }, (_, i) => String(generate(slopeTwoPoints, { seed: i, level }).params.case)));
+    expect([...cases(2)].sort()).toEqual(["general", "horizontal", "vertical"]);
+    expect([...cases(0)]).toEqual(["general"]);
+    expect([...cases(1)]).toEqual(["general"]);
+  });
+});

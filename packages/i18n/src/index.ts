@@ -1,0 +1,65 @@
+import { IntlMessageFormat } from "intl-messageformat";
+import type { MessageRef } from "@exammaker/core";
+
+export type Messages = Record<string, string>;
+
+/**
+ * Message catalog using ICU MessageFormat strings (via intl-messageformat).
+ * Packs ship one JSON file per locale and register them here; English is the fallback.
+ */
+export class Catalog {
+  private readonly locales = new Map<string, Messages>();
+  private readonly cache = new Map<string, IntlMessageFormat>();
+
+  constructor(readonly fallback = "en") {}
+
+  register(locale: string, messages: Messages): this {
+    this.locales.set(locale, { ...(this.locales.get(locale) ?? {}), ...messages });
+    for (const k of [...this.cache.keys()]) if (k.startsWith(`${locale}\u0000`)) this.cache.delete(k);
+    return this;
+  }
+
+  has(key: string, locale = this.fallback): boolean {
+    return this.locales.get(locale)?.[key] !== undefined;
+  }
+
+  keys(locale = this.fallback): string[] {
+    return Object.keys(this.locales.get(locale) ?? {});
+  }
+
+  localesAvailable(): string[] {
+    return [...this.locales.keys()];
+  }
+
+  raw(key: string, locale: string): string | undefined {
+    return this.locales.get(locale)?.[key] ?? this.locales.get(this.fallback)?.[key];
+  }
+
+  /** Render a message reference. Throws on a missing key: untranslated prompts must never ship silently. */
+  t(ref: MessageRef, locale = this.fallback): string {
+    const template = this.raw(ref.key, locale);
+    if (template === undefined) throw new Error(`Missing message "${ref.key}" (locale ${locale})`);
+    const lang = this.locales.get(locale)?.[ref.key] !== undefined ? locale : this.fallback;
+    const cacheKey = `${lang}\u0000${ref.key}`;
+    let fmt = this.cache.get(cacheKey);
+    if (!fmt) {
+      fmt = new IntlMessageFormat(template, lang);
+      this.cache.set(cacheKey, fmt);
+    }
+    return String(fmt.format(ref.params ?? {}));
+  }
+}
+
+/** Placeholder names used in an ICU string, e.g. "{n} of {r}" -> ["n","r"]. Used by catalog consistency tests. */
+export function placeholders(template: string): string[] {
+  const ast = new IntlMessageFormat(template, "en").getAst();
+  const names = new Set<string>();
+  const walk = (nodes: any[]) => {
+    for (const n of nodes) {
+      if (n.type === 1 || n.type === 2 || n.type === 3 || n.type === 4 || n.type === 5 || n.type === 6) names.add(n.value);
+      if (n.options) for (const o of Object.values<any>(n.options)) walk(o.value);
+    }
+  };
+  walk(ast);
+  return [...names].sort();
+}

@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      # CI mode: missing or changed golden files fail instead of being rewritten.
+      - run: pnpm test
+      - name: Smoke-test the CLI
+        run: |
+          pnpm exammaker list
+          pnpm exammaker generate --topic all --n 2 --seed 1 --level 2 > /dev/null
+          pnpm sample
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sample-exam
+          path: samples/
