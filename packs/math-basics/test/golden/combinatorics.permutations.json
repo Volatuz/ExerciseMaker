@@ -1,0 +1,749 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "combinatorics.permutations/L0/golden/1",
+    "generator": "combinatorics.permutations",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "statistics.combinatorics",
+    "tags": [
+      "permutations",
+      "variations",
+      "counting",
+      "factorial"
+    ],
+    "curriculum": [
+      "US.CCSS.HSS-CP.B.9"
+    ],
+    "prompt": {
+      "key": "perm.prompt.podium.2",
+      "params": {
+        "n": 6,
+        "r": 2
+      }
+    },
+    "params": {
+      "kind": "podium",
+      "n": 6,
+      "r": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 30,
+        "den": 1
+      },
+      "display": "30",
+      "math": "30",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "off-by-one"
+      },
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "order-ignored"
+      },
+      {
+        "display": "36",
+        "math": "36",
+        "errorType": "repetition-allowed"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perm.podium"
+      },
+      "off-by-one": {
+        "key": "hint.off-by-one"
+      },
+      "order-ignored": {
+        "key": "hint.order-ignored"
+      },
+      "repetition-allowed": {
+        "key": "hint.repetition-allowed"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perm.step.podium",
+          "params": {
+            "n": 6,
+            "r": 2
+          }
+        },
+        "math": "6\\cdot 5=30"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "combinatorics.permutations/L0/golden/2",
+    "generator": "combinatorics.permutations",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "statistics.combinatorics",
+    "tags": [
+      "permutations",
+      "variations",
+      "counting",
+      "factorial"
+    ],
+    "curriculum": [
+      "US.CCSS.HSS-CP.B.9"
+    ],
+    "prompt": {
+      "key": "perm.prompt.podium.1",
+      "params": {
+        "n": 6,
+        "r": 2
+      }
+    },
+    "params": {
+      "kind": "podium",
+      "n": 6,
+      "r": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 30,
+        "den": 1
+      },
+      "display": "30",
+      "math": "30",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "off-by-one"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "n-times-r"
+      },
+      {
+        "display": "36",
+        "math": "36",
+        "errorType": "repetition-allowed"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perm.podium"
+      },
+      "off-by-one": {
+        "key": "hint.off-by-one"
+      },
+      "n-times-r": {
+        "key": "hint.n-times-r"
+      },
+      "repetition-allowed": {
+        "key": "hint.repetition-allowed"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perm.step.podium",
+          "params": {
+            "n": 6,
+            "r": 2
+          }
+        },
+        "math": "6\\cdot 5=30"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "combinatorics.permutations/L0/golden/3",
+    "generator": "combinatorics.permutations",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "statistics.combinatorics",
+    "tags": [
+      "permutations",
+      "variations",
+      "counting",
+      "factorial"
+    ],
+    "curriculum": [
+      "US.CCSS.HSS-CP.B.9"
+    ],
+    "prompt": {
+      "key": "perm.prompt.podium.2",
+      "params": {
+        "n": 4,
+        "r": 2
+      }
+    },
+    "params": {
+      "kind": "podium",
+      "n": 4,
+      "r": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 12,
+        "den": 1
+      },
+      "display": "12",
+      "math": "12",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "off-by-one"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "order-ignored"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "n-times-r"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perm.podium"
+      },
+      "off-by-one": {
+        "key": "hint.off-by-one"
+      },
+      "order-ignored": {
+        "key": "hint.order-ignored"
+      },
+      "n-times-r": {
+        "key": "hint.n-times-r"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perm.step.podium",
+          "params": {
+            "n": 4,
+            "r": 2
+          }
+        },
+        "math": "4\\cdot 3=12"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "combinatorics.permutations/L1/golden/1",
+    "generator": "combinatorics.permutations",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "statistics.combinatorics",
+    "tags": [
+      "permutations",
+      "variations",
+      "counting",
+      "factorial"
+    ],
+    "curriculum": [
+      "US.CCSS.HSS-CP.B.9"
+    ],
+    "prompt": {
+      "key": "perm.prompt.arrange.3",
+      "params": {
+        "n": 5
+      }
+    },
+    "params": {
+      "kind": "arrange",
+      "n": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 120,
+        "den": 1
+      },
+      "display": "120",
+      "math": "120",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "added-instead-of-multiplied"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "stopped-early"
+      },
+      {
+        "display": "24",
+        "math": "24",
+        "errorType": "off-by-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perm.arrange"
+      },
+      "added-instead-of-multiplied": {
+        "key": "hint.added-instead-of-multiplied"
+      },
+      "stopped-early": {
+        "key": "hint.stopped-early"
+      },
+      "off-by-one": {
+        "key": "hint.off-by-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perm.step.arrange",
+          "params": {
+            "n": 5
+          }
+        },
+        "math": "5!=5\\cdot 4\\cdot 3\\cdot 2\\cdot 1=120"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "combinatorics.permutations/L1/golden/2",
+    "generator": "combinatorics.permutations",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "statistics.combinatorics",
+    "tags": [
+      "permutations",
+      "variations",
+      "counting",
+      "factorial"
+    ],
+    "curriculum": [
+      "US.CCSS.HSS-CP.B.9"
+    ],
+    "prompt": {
+      "key": "perm.prompt.arrange.2",
+      "params": {
+        "n": 7
+      }
+    },
+    "params": {
+      "kind": "arrange",
+      "n": 7
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5040,
+        "den": 1
+      },
+      "display": "5040",
+      "math": "5040",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "823543",
+        "math": "823543",
+        "errorType": "repetition-allowed"
+      },
+      {
+        "display": "720",
+        "math": "720",
+        "errorType": "off-by-one"
+      },
+      {
+        "display": "42",
+        "math": "42",
+        "errorType": "stopped-early"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perm.arrange"
+      },
+      "repetition-allowed": {
+        "key": "hint.repetition-allowed"
+      },
+      "off-by-one": {
+        "key": "hint.off-by-one"
+      },
+      "stopped-early": {
+        "key": "hint.stopped-early"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perm.step.arrange",
+          "params": {
+            "n": 7
+          }
+        },
+        "math": "7!=7\\cdot 6\\cdot 5\\cdot 4\\cdot 3\\cdot 2\\cdot 1=5040"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "combinatorics.permutations/L1/golden/3",
+    "generator": "combinatorics.permutations",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "statistics.combinatorics",
+    "tags": [
+      "permutations",
+      "variations",
+      "counting",
+      "factorial"
+    ],
+    "curriculum": [
+      "US.CCSS.HSS-CP.B.9"
+    ],
+    "prompt": {
+      "key": "perm.prompt.podium.3",
+      "params": {
+        "n": 13,
+        "r": 3
+      }
+    },
+    "params": {
+      "kind": "podium",
+      "n": 13,
+      "r": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1716,
+        "den": 1
+      },
+      "display": "1716",
+      "math": "1716",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "39",
+        "math": "39",
+        "errorType": "n-times-r"
+      },
+      {
+        "display": "156",
+        "math": "156",
+        "errorType": "off-by-one"
+      },
+      {
+        "display": "2197",
+        "math": "2197",
+        "errorType": "repetition-allowed"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perm.podium"
+      },
+      "n-times-r": {
+        "key": "hint.n-times-r"
+      },
+      "off-by-one": {
+        "key": "hint.off-by-one"
+      },
+      "repetition-allowed": {
+        "key": "hint.repetition-allowed"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perm.step.podium",
+          "params": {
+            "n": 13,
+            "r": 3
+          }
+        },
+        "math": "13\\cdot 12\\cdot 11=1716"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "combinatorics.permutations/L2/golden/1",
+    "generator": "combinatorics.permutations",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "statistics.combinatorics",
+    "tags": [
+      "permutations",
+      "variations",
+      "counting",
+      "factorial"
+    ],
+    "curriculum": [
+      "US.CCSS.HSS-CP.B.9"
+    ],
+    "prompt": {
+      "key": "perm.prompt.unknown.1",
+      "params": {
+        "v": 20
+      }
+    },
+    "params": {
+      "kind": "unknown",
+      "v": 20
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 1
+      },
+      "display": "5",
+      "math": "5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "off-by-one"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "off-by-one"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "perm-halved"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perm.unknown"
+      },
+      "off-by-one": {
+        "key": "hint.off-by-one"
+      },
+      "perm-halved": {
+        "key": "hint.perm-halved"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perm.step.unknown"
+        },
+        "math": "n(n-1)=20\\Rightarrow 5\\cdot 4=20\\Rightarrow n=5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "combinatorics.permutations/L2/golden/2",
+    "generator": "combinatorics.permutations",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "statistics.combinatorics",
+    "tags": [
+      "permutations",
+      "variations",
+      "counting",
+      "factorial"
+    ],
+    "curriculum": [
+      "US.CCSS.HSS-CP.B.9"
+    ],
+    "prompt": {
+      "key": "perm.prompt.together.1",
+      "params": {
+        "n": 4
+      }
+    },
+    "params": {
+      "kind": "together",
+      "n": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 12,
+        "den": 1
+      },
+      "display": "12",
+      "math": "12",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "24",
+        "math": "24",
+        "errorType": "ignored-constraint"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "forgot-block-order"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "off-by-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perm.together"
+      },
+      "ignored-constraint": {
+        "key": "hint.ignored-constraint"
+      },
+      "forgot-block-order": {
+        "key": "hint.forgot-block-order"
+      },
+      "off-by-one": {
+        "key": "hint.off-by-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perm.step.together.block",
+          "params": {
+            "blocks": 3
+          }
+        },
+        "math": "3!=6"
+      },
+      {
+        "message": {
+          "key": "perm.step.together.inside"
+        },
+        "math": "2\\cdot 6=12"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "combinatorics.permutations/L2/golden/3",
+    "generator": "combinatorics.permutations",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "statistics.combinatorics",
+    "tags": [
+      "permutations",
+      "variations",
+      "counting",
+      "factorial"
+    ],
+    "curriculum": [
+      "US.CCSS.HSS-CP.B.9"
+    ],
+    "prompt": {
+      "key": "perm.prompt.together.1",
+      "params": {
+        "n": 6
+      }
+    },
+    "params": {
+      "kind": "together",
+      "n": 6
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 240,
+        "den": 1
+      },
+      "display": "240",
+      "math": "240",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "48",
+        "math": "48",
+        "errorType": "off-by-one"
+      },
+      {
+        "display": "720",
+        "math": "720",
+        "errorType": "ignored-constraint"
+      },
+      {
+        "display": "120",
+        "math": "120",
+        "errorType": "forgot-block-order"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perm.together"
+      },
+      "off-by-one": {
+        "key": "hint.off-by-one"
+      },
+      "ignored-constraint": {
+        "key": "hint.ignored-constraint"
+      },
+      "forgot-block-order": {
+        "key": "hint.forgot-block-order"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perm.step.together.block",
+          "params": {
+            "blocks": 5
+          }
+        },
+        "math": "5!=120"
+      },
+      {
+        "message": {
+          "key": "perm.step.together.inside"
+        },
+        "math": "2\\cdot 120=240"
+      }
+    ]
+  }
+]

@@ -32,7 +32,6 @@ export const permutations = defineExercise({
     let wrong: RationalCandidate[];
     let steps: SolutionStep[];
     let params: Record<string, number | string>;
-    let math: string | undefined;
 
     switch (kind) {
       case "arrange": {
@@ -97,7 +96,6 @@ export const permutations = defineExercise({
         const n = rng.int(5, 15);
         const v = P(n, 2);
         result = n;
-        math = `P(n,2)=${v}`;
         wrong = [cand(n + 1, "off-by-one"), cand(n - 1, "off-by-one"), cand(v / 2, "perm-halved"), cand(Math.round(Math.sqrt(2 * v)), "used-combinations")];
         steps = [{ message: { key: "perm.step.unknown" }, math: `n(n-1)=${v}\\Rightarrow ${n}\\cdot ${n - 1}=${v}\\Rightarrow n=${n}` }];
         params = { v };
@@ -114,7 +112,6 @@ export const permutations = defineExercise({
 
     return {
       prompt: { key: `perm.prompt.${kind}.${rng.int(1, VARIANTS[kind])}`, params },
-      math,
       params: { kind, ...params },
       answer: { kind: "rational", value: rat(result), display: String(result), math: String(result), equivalence: "value" },
       distractors,
