@@ -59,11 +59,16 @@ export const slopeTwoPoints = defineExercise({
 
     let answer: InstanceBody["answer"];
     const wrong: RationalCandidate[] = [];
-    const extraText: { display: string; errorType: string }[] = [];
+    const extraText: Distractor[] = [];
     let solution: InstanceBody["solution"];
 
     if (kind === "vertical") {
-      answer = { kind: "keyword", accepted: ["undefined", "no slope", "does not exist", "infinite"], display: "undefined" };
+      answer = {
+        kind: "keyword",
+        accepted: ["undefined", "no slope", "does not exist", "infinite", "indefinida", "no existe", "no tiene pendiente", "infinita"],
+        display: "undefined",
+        displayMessage: UNDEFINED,
+      };
       wrong.push({ value: R(0), errorType: "confused-horizontal" }, { value: dy, errorType: "forgot-run" }, { value: neg(dy), errorType: "forgot-run" }, { value: R(1), errorType: "arithmetic" });
       solution = [
         { message: { key: "slope.step.formula" }, math: `m=\\frac{y_2-y_1}{x_2-x_1}=\\frac{${ratLatex(dy)}}{0}` },
@@ -73,7 +78,7 @@ export const slopeTwoPoints = defineExercise({
       const m = div(dy, dx);
       answer = { kind: "rational", value: m, display: ratText(m), math: ratLatex(m), equivalence: "value" };
       if (kind === "horizontal") {
-        extraText.push({ display: "undefined", errorType: "confused-vertical" });
+        extraText.push({ display: "undefined", displayMessage: UNDEFINED, errorType: "confused-vertical" });
         wrong.push({ value: dx, errorType: "forgot-rise" }, { value: neg(dx), errorType: "forgot-rise" }, { value: R(1), errorType: "arithmetic" });
       } else {
         wrong.push(
@@ -130,5 +135,8 @@ export const slopeTwoPoints = defineExercise({
     };
   },
 });
+
+/** "undefined" as a slope value; `display` keeps the English word as a stable fallback. */
+const UNDEFINED = { key: "slope.value.undefined" } as const;
 
 const paren = (r: Rational) => (r.num < 0 ? `(${ratLatex(r)})` : ratLatex(r));
