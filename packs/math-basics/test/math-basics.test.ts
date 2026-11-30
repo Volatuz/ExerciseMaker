@@ -4,8 +4,8 @@ import { checkDeterminism, fuzz, variety } from "@exammaker/verify";
 import { generate, LEVELS } from "@exammaker/core";
 import type { ExerciseDefinition } from "@exammaker/core";
 import { pack } from "../src/index.js";
-import { centralTendency, combinations, linearEquations, range, slopeTwoPoints } from "../src/index.js";
-import { centralOracle, combinationsOracle, linearOracle, rangeOracle, slopeOracle } from "./oracles.js";
+import { centralTendency, combinations, linearEquations, probability, range, slopeTwoPoints } from "../src/index.js";
+import { centralOracle, combinationsOracle, linearOracle, probabilityOracle, rangeOracle, slopeOracle } from "./oracles.js";
 
 const catalog = new Catalog("en");
 for (const [loc, msgs] of Object.entries(pack.locales)) catalog.register(loc, msgs);
@@ -18,6 +18,7 @@ const cases = [
   { def: slopeTwoPoints, oracle: slopeOracle, minDistinct: [150, 400, 600] },
   { def: centralTendency, oracle: centralOracle, minDistinct: [1500, 1500, 1500] },
   { def: range, oracle: rangeOracle, minDistinct: [1500, 1500, 1500] },
+  { def: probability, oracle: probabilityOracle, minDistinct: [800, 1000, 1100] },
 ] satisfies { def: ExerciseDefinition; oracle: typeof combinationsOracle; minDistinct: number[] }[];
 
 describe.each(cases)("$def.id", ({ def, oracle, minDistinct }) => {
@@ -90,6 +91,11 @@ describe("generator coverage", () => {
     expect(kinds(0)).toEqual(["basic"]);
     expect(kinds(1)).toEqual(["temps"]);
     expect(kinds(2)).toEqual(["greater", "smaller", "temps"]);
+  });
+  it("probability reaches every kind and every die and two-dice event", () => {
+    const seen = new Set<string>();
+    for (const level of LEVELS) for (let i = 0; i < 400; i++) { const p = generate(probability, { seed: i, level }).params; seen.add(`${p.kind}:${p.event ?? p.color ?? ""}`); }
+    for (const k of ["die:even", "die:odd", "die:gt", "die:atmost", "die:mult3", "die:prime", "cards:mult", "cards:gt", "two-dice:eq", "two-dice:gt", "bag:red", "bag-not:green"]) expect(seen, k).toContain(k);
   });
   it("slope reaches horizontal and vertical lines at level 2 only", () => {
     const cases = (level: 0 | 1 | 2) => new Set(Array.from({ length: 400 }, (_, i) => String(generate(slopeTwoPoints, { seed: i, level }).params.case)));

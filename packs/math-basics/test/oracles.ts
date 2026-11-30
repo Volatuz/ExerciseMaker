@@ -274,4 +274,54 @@ export const rangeOracle: Oracle = (inst) => {
   return null;
 };
 
+// ---- probability ----
+/** Enumerate the sample space explicitly and count, independent of the generator's arithmetic. */
+export const probabilityOracle: Oracle = (inst) => {
+  const p = inst.params as Record<string, any>;
+  let space: unknown[];
+  let hit: (o: any) => boolean;
+  switch (p.kind) {
+    case "bag":
+    case "bag-not": {
+      space = [];
+      for (const color of ["red", "blue", "green"]) for (let i = 0; i < p.counts[color]; i++) space.push(color);
+      hit = p.kind === "bag" ? (o) => o === p.color : (o) => o !== p.color;
+      break;
+    }
+    case "die": {
+      space = [1, 2, 3, 4, 5, 6];
+      const primes = new Set([2, 3, 5]);
+      const tests: Record<string, (x: number) => boolean> = {
+        even: (x) => x % 2 === 0, odd: (x) => x % 2 !== 0, gt: (x) => x > p.k, atmost: (x) => x <= p.k, mult3: (x) => x % 3 === 0, prime: (x) => primes.has(x),
+      };
+      if (!tests[p.event]) return `unknown die event ${p.event}`;
+      hit = tests[p.event]!;
+      break;
+    }
+    case "cards": {
+      space = Array.from({ length: p.n }, (_, i) => i + 1);
+      hit = p.event === "mult" ? (x) => x % p.m === 0 : (x) => x > p.k;
+      break;
+    }
+    case "two-dice": {
+      space = [];
+      for (const a of [1, 2, 3, 4, 5, 6]) for (const b of [1, 2, 3, 4, 5, 6]) space.push(a + b);
+      hit = p.event === "eq" ? (x) => x === p.s : (x) => x > p.s;
+      break;
+    }
+    default:
+      return `unknown kind ${p.kind}`;
+  }
+  const fav = space.filter(hit).length;
+  if (fav === 0 || fav === space.length) return "event is impossible or certain";
+  const expected = q(fav, space.length);
+  if (inst.answer.kind !== "rational" || !qeq([inst.answer.value.num, inst.answer.value.den], expected)) return `answer != recomputed ${expected.join("/")}`;
+  for (const d of inst.distractors) {
+    const v = parseQ(d.display);
+    if (qeq(v, expected)) return `distractor ${d.display} equals the answer`;
+    if (v[0] <= 0 || v[0] >= v[1]) return `distractor ${d.display} is not a probability strictly between 0 and 1`;
+  }
+  return null;
+};
+
 export type { ExerciseInstance };
