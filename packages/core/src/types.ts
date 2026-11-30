@@ -106,6 +106,16 @@ export interface ExerciseInstance {
   solution: SolutionStep[];
 }
 
+/**
+ * Browsing hierarchy for a pack: Area > Subtopic > generator ids, in display order.
+ * Labels are catalog keys `taxonomy.area.<area>` and `taxonomy.subtopic.<area>.<subtopic>`.
+ * Kept separate from `ExerciseDefinition.topic`, which is part of every published instance.
+ */
+export interface TaxonomyArea {
+  id: string;
+  subtopics: { id: string; generators: string[] }[];
+}
+
 /** What a generator returns; the framework fills in identity and classification fields. */
 export type InstanceBody = Pick<
   ExerciseInstance,

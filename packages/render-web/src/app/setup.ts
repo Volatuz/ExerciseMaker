@@ -8,6 +8,8 @@ export const uiLocales = webLocales;
 
 export const generators: readonly ExerciseDefinition[] = pack.generators;
 
+export const taxonomy = pack.taxonomy;
+
 /** Locales offered in the language picker: those that both the pack and the UI translate. */
 export const locales: readonly string[] = Object.keys(uiLocales).filter((l) => l in pack.locales);
 

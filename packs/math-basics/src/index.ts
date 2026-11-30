@@ -11,11 +11,13 @@ import { range } from "./range.js";
 import { linearEquations } from "./linear-equations.js";
 import { quadraticMean } from "./quadratic-mean.js";
 import { slopeTwoPoints } from "./slope.js";
+import { taxonomy } from "./taxonomy.js";
 
 export const pack = {
   id: "math-basics",
   generators: [combinations, linearEquations, slopeTwoPoints, geometricMean, harmonicMean, quadraticMean, centralTendency, range, probability, permutations] as ExerciseDefinition[],
   locales: { en, es } as Record<string, Record<string, string>>,
+  taxonomy,
 };
 
 export { centralTendency, combinations, geometricMean, harmonicMean, linearEquations, permutations, probability, quadraticMean, range, slopeTwoPoints };

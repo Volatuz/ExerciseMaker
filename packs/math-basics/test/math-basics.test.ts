@@ -59,6 +59,32 @@ describe.each(cases)("$def.id", ({ def, oracle, minDistinct }) => {
   });
 });
 
+describe("taxonomy", () => {
+  const listed = pack.taxonomy.flatMap((a) => a.subtopics.flatMap((s) => s.generators));
+
+  it("places every generator exactly once and lists no unknown ids", () => {
+    expect([...listed].sort()).toEqual(pack.generators.map((g) => g.id).sort());
+    expect(new Set(listed).size).toBe(listed.length);
+  });
+
+  it("has no empty area or subtopic and unique ids", () => {
+    expect(new Set(pack.taxonomy.map((a) => a.id)).size).toBe(pack.taxonomy.length);
+    for (const a of pack.taxonomy) {
+      expect(a.subtopics.length, a.id).toBeGreaterThan(0);
+      expect(new Set(a.subtopics.map((s) => s.id)).size, a.id).toBe(a.subtopics.length);
+      for (const s of a.subtopics) expect(s.generators.length, `${a.id}.${s.id}`).toBeGreaterThan(0);
+    }
+  });
+
+  it("has every area and subtopic label in every locale", () => {
+    for (const [loc, msgs] of Object.entries(pack.locales))
+      for (const a of pack.taxonomy) {
+        expect(msgs[`taxonomy.area.${a.id}`], `${loc} area ${a.id}`).toBeTruthy();
+        for (const s of a.subtopics) expect(msgs[`taxonomy.subtopic.${a.id}.${s.id}`], `${loc} ${a.id}.${s.id}`).toBeTruthy();
+      }
+  });
+});
+
 describe("message catalogs", () => {
   it("every locale has exactly the English keys and the same placeholders", () => {
     const en = pack.locales.en!;

@@ -1,12 +1,15 @@
 import { generate, LEVELS, localizeLatexDecimals } from "@exammaker/core";
-import type { ExerciseDefinition, ExerciseInstance, MessageRef } from "@exammaker/core";
+import type { ExerciseDefinition, ExerciseInstance, MessageRef, TaxonomyArea } from "@exammaker/core";
 import { renderSvg } from "@exammaker/figures";
 import type { Catalog } from "@exammaker/i18n";
 import { answerText, choicesFor, choiceText, type Choice } from "../choices.js";
 import { feedbackFor, MAX_SEED_LENGTH, nextSeed, normalizeSeed, type PracticeState } from "../practice.js";
+import { areaLabelKey, browseTree, firstGenerator, locate, subtopicLabelKey } from "../taxonomy.js";
 
 export interface AppDeps {
   generators: readonly ExerciseDefinition[];
+  /** Area > Subtopic grouping for the picker; generators it does not list appear under "Other". */
+  taxonomy?: readonly TaxonomyArea[];
   /** Catalog holding both the pack messages and the UI messages (ui.*). */
   catalog: Catalog;
   locales: readonly string[];
@@ -43,6 +46,8 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState):
     const key = `ui.generatorName.${def.id}`;
     return catalog.has(key, state.locale) || catalog.has(key) ? t(key) : def.description;
   };
+  const tree = browseTree(deps.taxonomy ?? [], deps.generators.map((g) => g.id));
+  const label = (key: string, fallback: string) => (catalog.has(key, state.locale) || catalog.has(key) ? t(key) : fallback);
   const mathOrText = (text: string, latex?: string): Node => {
     if (latex === undefined) return document.createTextNode(text);
     const span = el("span", { class: "math" });
@@ -53,8 +58,21 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState):
   function setState(next: PracticeState) {
     state = { ...next };
     deps.onStateChange?.(state);
+    // Re-rendering replaces every control; give focus back to the one the user was on (keyboard users).
+    const focused = document.activeElement instanceof HTMLElement && root.contains(document.activeElement) ? focusKey(document.activeElement) : null;
     render();
+    if (focused) root.querySelector<HTMLElement>(focused)?.focus();
   }
+
+  /** A selector that finds "the same" control after a re-render. */
+  function focusKey(e: HTMLElement): string | null {
+    if (e.id) return `#${e.id}`;
+    const locale = e.getAttribute("data-locale");
+    return locale ? `.lang-switch button[data-locale="${locale}"]` : null;
+  }
+
+  /** The seed typed in the form if it is valid, else the current one, so other controls do not drop it. */
+  const typedSeed = () => normalizeSeed(root.querySelector<HTMLInputElement>("#seed")?.value ?? "") ?? state.seed;
 
   function render() {
     document.documentElement.lang = state.locale;
@@ -62,16 +80,35 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState):
   }
 
   function header(): HTMLElement {
-    return el("header", {}, el("h1", {}, t("ui.title")), el("p", { class: "tagline" }, t("ui.tagline")));
+    // Website-style language switcher, top right: short codes, full names for assistive tech.
+    const langs = el(
+      "nav",
+      { class: "lang-switch", "aria-label": t("ui.language") },
+      ...deps.locales.map((l) => {
+        const b = el("button", { type: "button", lang: l, "data-locale": l, "aria-label": t(`ui.locale.${l}`), "aria-pressed": String(l === state.locale) }, l.toUpperCase());
+        b.addEventListener("click", () => {
+          if (l !== state.locale) setState({ ...state, seed: typedSeed(), locale: l });
+        });
+        return b;
+      }),
+    );
+    return el("header", { class: "top" }, el("div", { class: "brand" }, el("h1", {}, t("ui.title")), el("p", { class: "tagline" }, t("ui.tagline"))), langs);
   }
 
   function controls(): HTMLElement {
-    const genSel = el("select", { id: "gen", name: "generator" }, ...deps.generators.map((g) => el("option", { value: g.id }, generatorName(g))));
+    // Cascading pickers derived from the current generator: Area > Subtopic > Exercise.
+    const here = locate(tree, state.generator) ?? { area: tree[0]?.id ?? "", subtopic: tree[0]?.subtopics[0]?.id ?? "" };
+    const area = tree.find((a) => a.id === here.area);
+    const sub = area?.subtopics.find((s) => s.id === here.subtopic);
+    const areaSel = el("select", { id: "area", name: "area" }, ...tree.map((a) => el("option", { value: a.id }, label(areaLabelKey(a.id), a.id))));
+    areaSel.value = here.area;
+    const subSel = el("select", { id: "subtopic", name: "subtopic" }, ...(area?.subtopics ?? []).map((s) => el("option", { value: s.id }, label(subtopicLabelKey(here.area, s.id), s.id))));
+    subSel.value = here.subtopic;
+    const byId = new Map(deps.generators.map((g) => [g.id, g]));
+    const genSel = el("select", { id: "gen", name: "generator" }, ...(sub?.generators ?? []).map((id) => el("option", { value: id }, byId.has(id) ? generatorName(byId.get(id)!) : id)));
     genSel.value = state.generator;
     const levelSel = el("select", { id: "level", name: "level" }, ...LEVELS.map((l) => el("option", { value: String(l) }, t(`ui.level.${l}`))));
     levelSel.value = String(state.level);
-    const langSel = el("select", { id: "lang", name: "locale" }, ...deps.locales.map((l) => el("option", { value: l, lang: l }, t(`ui.locale.${l}`))));
-    langSel.value = state.locale;
     const seedIn = el("input", { id: "seed", name: "seed", type: "text", inputmode: "text", autocomplete: "off", spellcheck: "false", maxlength: String(MAX_SEED_LENGTH), "aria-describedby": "seed-error" });
     seedIn.value = state.seed;
     const seedErr = el("p", { id: "seed-error", class: "field-error", role: "alert" });
@@ -80,10 +117,15 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState):
     const form = el(
       "form",
       { class: "controls", "aria-label": t("ui.settings") },
-      el("div", { class: "field field-wide" }, el("label", { for: "gen" }, t("ui.generator")), genSel),
+      el(
+        "div",
+        { class: "picker" },
+        el("div", { class: "field" }, el("label", { for: "area" }, t("ui.area")), areaSel),
+        el("div", { class: "field" }, el("label", { for: "subtopic" }, t("ui.subtopic")), subSel),
+        el("div", { class: "field" }, el("label", { for: "gen" }, t("ui.generator")), genSel),
+      ),
       el("div", { class: "field" }, el("label", { for: "level" }, t("ui.level")), levelSel),
       el("div", { class: "field" }, el("label", { for: "seed" }, t("ui.seed")), seedIn),
-      el("div", { class: "field" }, el("label", { for: "lang" }, t("ui.language")), langSel),
       seedErr,
       el("div", { class: "actions" }, el("button", { type: "submit", class: "primary" }, t("ui.show")), el("button", { type: "button", class: "next" }, t("ui.next"))),
     );
@@ -97,7 +139,7 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState):
         seedIn.focus();
         return null;
       }
-      return { generator: genSel.value, level: Number(levelSel.value) as PracticeState["level"], seed, locale: langSel.value };
+      return { generator: genSel.value, level: Number(levelSel.value) as PracticeState["level"], seed, locale: state.locale };
     };
     form.addEventListener("submit", (e) => {
       e.preventDefault();
@@ -105,7 +147,14 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState):
       if (s) setState(s);
     });
     // Changing a select applies at once; the seed applies on submit so typing does not regenerate per keystroke.
-    for (const sel of [genSel, levelSel, langSel]) sel.addEventListener("change", () => form.requestSubmit());
+    for (const sel of [genSel, levelSel]) sel.addEventListener("change", () => form.requestSubmit());
+    // A new area or subtopic jumps to its first exercise. It applies even if the seed field is invalid (keeping
+    // the current seed), so the three pickers never disagree with what is shown.
+    const jump = (id: string | null) => {
+      if (id !== null) setState({ ...state, generator: id, level: Number(levelSel.value) as PracticeState["level"], seed: typedSeed() });
+    };
+    areaSel.addEventListener("change", () => jump(firstGenerator(tree, areaSel.value)));
+    subSel.addEventListener("change", () => jump(firstGenerator(tree, areaSel.value, subSel.value)));
     form.querySelector("button.next")!.addEventListener("click", () => {
       const s = read();
       if (!s) return;

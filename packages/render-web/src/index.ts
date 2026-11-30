@@ -65,3 +65,4 @@ ${key}
 }
 
 export * from "./practice.js";
+export * from "./taxonomy.js";
