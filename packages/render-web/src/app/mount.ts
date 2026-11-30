@@ -2,7 +2,7 @@ import { generate, LEVELS } from "@exammaker/core";
 import type { ExerciseDefinition, ExerciseInstance, MessageRef } from "@exammaker/core";
 import { renderSvg } from "@exammaker/figures";
 import type { Catalog } from "@exammaker/i18n";
-import { choicesFor, type Choice } from "../choices.js";
+import { answerText, choicesFor, choiceText, type Choice } from "../choices.js";
 import { feedbackFor, MAX_SEED_LENGTH, nextSeed, normalizeSeed, type PracticeState } from "../practice.js";
 
 export interface AppDeps {
@@ -147,7 +147,7 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState):
     const list = el("div", { class: "choices", role: "group", "aria-label": t("ui.choices") });
     const choices = choicesFor(it);
     const buttons = choices.map((c, k) => {
-      const b = el("button", { type: "button", class: "choice", "data-index": String(k), "aria-pressed": "false" }, el("span", { class: "letter", "aria-hidden": "true" }, `${String.fromCharCode(97 + k)})`), el("span", { class: "text" }, mathOrText(c.text, c.math)));
+      const b = el("button", { type: "button", class: "choice", "data-index": String(k), "aria-pressed": "false" }, el("span", { class: "letter", "aria-hidden": "true" }, `${String.fromCharCode(97 + k)})`), el("span", { class: "text" }, mathOrText(choiceText(c, catalog, state.locale), c.math)));
       b.addEventListener("click", () => choose(c, b));
       return b;
     });
@@ -173,11 +173,11 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState):
     function revealSolution() {
       showSolution.hidden = true;
       if (!solution.hidden) return;
-      const answerText = it.answer.kind === "multi" ? it.answer.parts.map((p) => `${p.label}: ${p.answer.kind === "multi" ? "" : p.answer.display}`).join("; ") : it.answer.display;
+      const shown = answerText(it.answer, catalog, state.locale);
       solution.replaceChildren(
         el("h2", {}, t("ui.solution")),
         el("ol", {}, ...it.solution.map((s) => el("li", {}, catalog.t(s.message, state.locale), ...(s.math !== undefined ? [" ", mathOrText(s.math, s.math)] : [])))),
-        el("p", { class: "answer" }, t("ui.answer", { answer: answerText })),
+        el("p", { class: "answer" }, t("ui.answer", { answer: shown })),
       );
       solution.hidden = false;
     }

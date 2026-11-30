@@ -129,3 +129,18 @@ describe("practice app", () => {
     expect($(".error").textContent).toContain("nope.nope");
   });
 });
+
+describe("localised option text", () => {
+  it("shows the vertical-line answer in Spanish", () => {
+    const def = generators.find((g) => g.id === "geometry.slope-two-points")!;
+    let seed = "";
+    for (let i = 0; i < 500 && !seed; i++) if (generate(def, { seed: `v${i}`, level: 2 }).answer.kind === "keyword") seed = `v${i}`;
+    expect(seed).not.toBe("");
+    setup({ generator: def.id, level: 2, seed, locale: "es" });
+    const texts = choiceButtons().map((b) => b.textContent);
+    expect(texts.some((t) => t!.includes("indefinida"))).toBe(true);
+    expect(texts.some((t) => t!.includes("undefined"))).toBe(false);
+    choiceButtons()[correctIndex()]!.click();
+    expect($(".answer").textContent).toBe("Respuesta: indefinida");
+  });
+});

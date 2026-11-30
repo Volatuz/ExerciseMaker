@@ -1,9 +1,10 @@
 import type { ExerciseInstance } from "@exammaker/core";
 import { renderSvg } from "@exammaker/figures";
 import type { Catalog } from "@exammaker/i18n";
-import { choicesFor } from "./choices.js";
+import { answerText, choicesFor, choiceText } from "./choices.js";
 
-export { choicesFor, type Choice } from "./choices.js";
+export { answerText, choicesFor, choiceText, type Choice } from "./choices.js";
+export { webLocales } from "./locales.js";
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
@@ -13,7 +14,6 @@ export interface ExamOptions {
   catalog: Catalog;
   /** Show the answer key and worked solutions after the questions. */
   answerKey?: boolean;
-  /** Label strings are kept minimal in M0; they move into the catalog in M1. */
 }
 
 function math(latex: string): string {
@@ -27,18 +27,18 @@ export function renderExamHtml(items: ExerciseInstance[], o: ExamOptions): strin
     .map((it, i) => {
       const fig = it.figure ? `<div class="figure">${renderSvg(it.figure, { title: o.catalog.t(it.figure.alt, o.locale) })}</div>` : "";
       const choices = choicesFor(it)
-        .map((c, k) => `<li>${esc(c.text)}</li>`.replace("<li>", `<li data-letter="${String.fromCharCode(97 + k)}">`))
+        .map((c, k) => `<li>${esc(choiceText(c, o.catalog, o.locale))}</li>`.replace("<li>", `<li data-letter="${String.fromCharCode(97 + k)}">`))
         .join("");
       return `<section class="q"><h2>${i + 1}.</h2><p>${t(it.prompt)}</p>${it.math ? `<p class="eq">${math(it.math)}</p>` : ""}${fig}<ol class="choices" type="a">${choices}</ol></section>`;
     })
     .join("\n");
 
   const key = o.answerKey
-    ? `<section class="key"><h1>Answer key</h1>${items
+    ? `<section class="key"><h1>${t({ key: "exam.answerKey" })}</h1>${items
         .map((it, i) => {
           const letter = String.fromCharCode(97 + choicesFor(it).findIndex((c) => c.correct));
           const steps = it.solution.map((s) => `<li>${t(s.message)}${s.math ? ` ${math(s.math)}` : ""}</li>`).join("");
-          return `<div class="k"><b>${i + 1}. ${letter}) ${esc(it.answer.kind === "multi" ? "" : it.answer.display)}</b><ul>${steps}</ul></div>`;
+          return `<div class="k"><b>${i + 1}. ${letter}) ${esc(answerText(it.answer, o.catalog, o.locale))}</b><ul>${steps}</ul></div>`;
         })
         .join("")}</section>`
     : "";
