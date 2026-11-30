@@ -238,4 +238,40 @@ export const centralOracle: Oracle = (inst) => {
   return null;
 };
 
+// ---- range ----
+export const rangeOracle: Oracle = (inst) => {
+  const p = inst.params as { kind: string; data: number[]; range?: number };
+  const xs = p.data;
+  // one pass, no Math.max/min: track extremes by comparison
+  let hi = -Infinity, lo = Infinity;
+  for (const x of xs) {
+    if (x > hi) hi = x;
+    if (x < lo) lo = x;
+  }
+  let expected: number;
+  if (p.kind === "basic" || p.kind === "temps") {
+    expected = hi - lo;
+    if (p.kind === "temps" && lo >= 0) return "temperature data must include a negative value";
+    if (p.kind === "basic" && lo <= 0) return "basic data must be positive";
+  } else {
+    // brute force the extra value over a wide window and require exactly one fit that is a strict extreme
+    const fits: number[] = [];
+    for (let v = -500; v <= 500; v++) {
+      const all = [...xs, v];
+      let h = -Infinity, l = Infinity;
+      for (const x of all) {
+        if (x > h) h = x;
+        if (x < l) l = x;
+      }
+      const strict = p.kind === "greater" ? v > hi : v < lo;
+      if (strict && h - l === p.range) fits.push(v);
+    }
+    if (fits.length !== 1) return `expected one fitting value, found ${fits.length}`;
+    expected = fits[0]!;
+  }
+  if (inst.answer.kind !== "rational" || !qeq([inst.answer.value.num, inst.answer.value.den], q(expected))) return `answer != recomputed ${expected}`;
+  for (const d of inst.distractors) if (qeq(parseQ(d.display), q(expected))) return `distractor ${d.display} equals the answer`;
+  return null;
+};
+
 export type { ExerciseInstance };

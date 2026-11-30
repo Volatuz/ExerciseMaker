@@ -1,0 +1,821 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "statistics.range/L0/golden/1",
+    "generator": "statistics.range",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "statistics.descriptive",
+    "tags": [
+      "range",
+      "spread",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "range.prompt.basic.3",
+      "params": {
+        "data": "26, 15, 8, 5, 12"
+      }
+    },
+    "params": {
+      "kind": "basic",
+      "data": [
+        26,
+        15,
+        8,
+        5,
+        12
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 21,
+        "den": 1
+      },
+      "display": "21",
+      "math": "21",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "unsorted-range"
+      },
+      {
+        "display": "31",
+        "math": "31",
+        "errorType": "range-sign-error"
+      },
+      {
+        "display": "26",
+        "math": "26",
+        "errorType": "only-max"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.range.basic"
+      },
+      "unsorted-range": {
+        "key": "hint.unsorted-range"
+      },
+      "range-sign-error": {
+        "key": "hint.range-sign-error"
+      },
+      "only-max": {
+        "key": "hint.only-max"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "range.step.extremes",
+          "params": {
+            "max": "26",
+            "min": "5"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "range.step.subtract"
+        },
+        "math": "26-5=21"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.range/L0/golden/2",
+    "generator": "statistics.range",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "statistics.descriptive",
+    "tags": [
+      "range",
+      "spread",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "range.prompt.basic.2",
+      "params": {
+        "data": "29, 17, 9, 21, 24, 22"
+      }
+    },
+    "params": {
+      "kind": "basic",
+      "data": [
+        29,
+        17,
+        9,
+        21,
+        24,
+        22
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 20,
+        "den": 1
+      },
+      "display": "20",
+      "math": "20",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "unsorted-range"
+      },
+      {
+        "display": "38",
+        "math": "38",
+        "errorType": "range-sign-error"
+      },
+      {
+        "display": "29",
+        "math": "29",
+        "errorType": "only-max"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.range.basic"
+      },
+      "unsorted-range": {
+        "key": "hint.unsorted-range"
+      },
+      "range-sign-error": {
+        "key": "hint.range-sign-error"
+      },
+      "only-max": {
+        "key": "hint.only-max"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "range.step.extremes",
+          "params": {
+            "max": "29",
+            "min": "9"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "range.step.subtract"
+        },
+        "math": "29-9=20"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.range/L0/golden/3",
+    "generator": "statistics.range",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "statistics.descriptive",
+    "tags": [
+      "range",
+      "spread",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "range.prompt.basic.1",
+      "params": {
+        "data": "10, 12, 2, 24, 26"
+      }
+    },
+    "params": {
+      "kind": "basic",
+      "data": [
+        10,
+        12,
+        2,
+        24,
+        26
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 24,
+        "den": 1
+      },
+      "display": "24",
+      "math": "24",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "unsorted-range"
+      },
+      {
+        "display": "28",
+        "math": "28",
+        "errorType": "range-sign-error"
+      },
+      {
+        "display": "26",
+        "math": "26",
+        "errorType": "only-max"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.range.basic"
+      },
+      "unsorted-range": {
+        "key": "hint.unsorted-range"
+      },
+      "range-sign-error": {
+        "key": "hint.range-sign-error"
+      },
+      "only-max": {
+        "key": "hint.only-max"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "range.step.extremes",
+          "params": {
+            "max": "26",
+            "min": "2"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "range.step.subtract"
+        },
+        "math": "26-2=24"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.range/L1/golden/1",
+    "generator": "statistics.range",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "statistics.descriptive",
+    "tags": [
+      "range",
+      "spread",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "range.prompt.temps.3",
+      "params": {
+        "data": "16, 4, −12, 18, −8, −8, 8"
+      }
+    },
+    "params": {
+      "kind": "temps",
+      "data": [
+        16,
+        4,
+        -12,
+        18,
+        -8,
+        -8,
+        8
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 30,
+        "den": 1
+      },
+      "display": "30",
+      "math": "30",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "only-max"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "unsorted-range"
+      },
+      {
+        "display": "−8",
+        "math": "-8",
+        "errorType": "unsorted-range"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.range.basic"
+      },
+      "only-max": {
+        "key": "hint.only-max"
+      },
+      "unsorted-range": {
+        "key": "hint.unsorted-range"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "range.step.extremes",
+          "params": {
+            "max": "18",
+            "min": "−12"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "range.step.subtract"
+        },
+        "math": "18-(-12)=30"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.range/L1/golden/2",
+    "generator": "statistics.range",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "statistics.descriptive",
+    "tags": [
+      "range",
+      "spread",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "range.prompt.temps.2",
+      "params": {
+        "data": "8, 16, 1, −9, 4, −3, 18"
+      }
+    },
+    "params": {
+      "kind": "temps",
+      "data": [
+        8,
+        16,
+        1,
+        -9,
+        4,
+        -3,
+        18
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 27,
+        "den": 1
+      },
+      "display": "27",
+      "math": "27",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−10",
+        "math": "-10",
+        "errorType": "unsorted-range"
+      },
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "only-max"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "unsorted-range"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.range.basic"
+      },
+      "unsorted-range": {
+        "key": "hint.unsorted-range"
+      },
+      "only-max": {
+        "key": "hint.only-max"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "range.step.extremes",
+          "params": {
+            "max": "18",
+            "min": "−9"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "range.step.subtract"
+        },
+        "math": "18-(-9)=27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.range/L1/golden/3",
+    "generator": "statistics.range",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "statistics.descriptive",
+    "tags": [
+      "range",
+      "spread",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "range.prompt.temps.1",
+      "params": {
+        "data": "9, −8, 4, −12, −4, −3"
+      }
+    },
+    "params": {
+      "kind": "temps",
+      "data": [
+        9,
+        -8,
+        4,
+        -12,
+        -4,
+        -3
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 21,
+        "den": 1
+      },
+      "display": "21",
+      "math": "21",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "unsorted-range"
+      },
+      {
+        "display": "−12",
+        "math": "-12",
+        "errorType": "unsorted-range"
+      },
+      {
+        "display": "−3",
+        "math": "-3",
+        "errorType": "range-sign-error"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.range.basic"
+      },
+      "unsorted-range": {
+        "key": "hint.unsorted-range"
+      },
+      "range-sign-error": {
+        "key": "hint.range-sign-error"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "range.step.extremes",
+          "params": {
+            "max": "9",
+            "min": "−12"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "range.step.subtract"
+        },
+        "math": "9-(-12)=21"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.range/L2/golden/1",
+    "generator": "statistics.range",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "statistics.descriptive",
+    "tags": [
+      "range",
+      "spread",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "range.prompt.temps.3",
+      "params": {
+        "data": "7, 30, −19, −19, 7, 32"
+      }
+    },
+    "params": {
+      "kind": "temps",
+      "data": [
+        7,
+        30,
+        -19,
+        -19,
+        7,
+        32
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 51,
+        "den": 1
+      },
+      "display": "51",
+      "math": "51",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "range-sign-error"
+      },
+      {
+        "display": "−25",
+        "math": "-25",
+        "errorType": "unsorted-range"
+      },
+      {
+        "display": "25",
+        "math": "25",
+        "errorType": "unsorted-range"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.range.basic"
+      },
+      "range-sign-error": {
+        "key": "hint.range-sign-error"
+      },
+      "unsorted-range": {
+        "key": "hint.unsorted-range"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "range.step.extremes",
+          "params": {
+            "max": "32",
+            "min": "−19"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "range.step.subtract"
+        },
+        "math": "32-(-19)=51"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.range/L2/golden/2",
+    "generator": "statistics.range",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "statistics.descriptive",
+    "tags": [
+      "range",
+      "spread",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "range.prompt.greater.2",
+      "params": {
+        "data": "42, 23, 71, 16, 9, 32, 9",
+        "r": 84
+      }
+    },
+    "params": {
+      "kind": "greater",
+      "data": [
+        42,
+        23,
+        71,
+        16,
+        9,
+        32,
+        9
+      ],
+      "range": 84
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 93,
+        "den": 1
+      },
+      "display": "93",
+      "math": "93",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "84",
+        "math": "84",
+        "errorType": "used-range"
+      },
+      {
+        "display": "155",
+        "math": "155",
+        "errorType": "wrong-end"
+      },
+      {
+        "display": "75",
+        "math": "75",
+        "errorType": "range-sign-error"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.range.greater"
+      },
+      "used-range": {
+        "key": "hint.used-range"
+      },
+      "wrong-end": {
+        "key": "hint.wrong-end"
+      },
+      "range-sign-error": {
+        "key": "hint.range-sign-error"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "range.step.greater",
+          "params": {
+            "min": 9
+          }
+        },
+        "math": "x-9=84\\Rightarrow x=9+84=93"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.range/L2/golden/3",
+    "generator": "statistics.range",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "statistics.descriptive",
+    "tags": [
+      "range",
+      "spread",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "range.prompt.greater.2",
+      "params": {
+        "data": "5, 61, 28, 18, 5, 80, 20",
+        "r": 86
+      }
+    },
+    "params": {
+      "kind": "greater",
+      "data": [
+        5,
+        61,
+        28,
+        18,
+        5,
+        80,
+        20
+      ],
+      "range": 86
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 91,
+        "den": 1
+      },
+      "display": "91",
+      "math": "91",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "166",
+        "math": "166",
+        "errorType": "wrong-end"
+      },
+      {
+        "display": "86",
+        "math": "86",
+        "errorType": "used-range"
+      },
+      {
+        "display": "81",
+        "math": "81",
+        "errorType": "range-sign-error"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.range.greater"
+      },
+      "wrong-end": {
+        "key": "hint.wrong-end"
+      },
+      "used-range": {
+        "key": "hint.used-range"
+      },
+      "range-sign-error": {
+        "key": "hint.range-sign-error"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "range.step.greater",
+          "params": {
+            "min": 5
+          }
+        },
+        "math": "x-5=86\\Rightarrow x=5+86=91"
+      }
+    ]
+  }
+]
