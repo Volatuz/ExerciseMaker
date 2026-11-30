@@ -32,8 +32,8 @@ export function fmt(x: number, decimals: boolean): string {
   return x.toFixed(2);
 }
 
-/** Data values as LaTeX and as plain text. Plain text uses "; " so it never clashes with a decimal comma. */
-export const dataLatex = (values: number[]) => values.map(String).join(",\\ ");
+/** Data values as LaTeX and as plain text. Both use ";" so neither clashes with a decimal comma (3{,}5 in es). */
+export const dataLatex = (values: number[]) => values.map(String).join(";\\ ");
 export const dataText = (values: number[]) => values.map(String).join("; ");
 
 /**

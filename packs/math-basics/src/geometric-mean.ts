@@ -1,6 +1,6 @@
 import { defineExercise } from "@exammaker/core";
 import type { Level, Rng } from "@exammaker/core";
-import { allEqual, arithmeticMean, dataLatex, drawValues, meanBody } from "./means-common.js";
+import { allEqual, arithmeticMean, drawValues, meanBody } from "./means-common.js";
 import type { MeanCandidate } from "./means-common.js";
 
 const PROMPT_VARIANTS = 4;
@@ -55,7 +55,7 @@ function generate({ rng, level }: { rng: Rng; level: Level }) {
     rng, level, name: "geometric", promptVariants: PROMPT_VARIANTS, values, exact, exactInteger, mistakes,
     steps: [
       { message: { key: "means.geometric.step.formula" }, math: `G=\\sqrt[n]{x_1\\cdot x_2\\cdots x_n}` },
-      { message: { key: "means.step.substitute", params: { count: n } }, math: `G=\\sqrt[${n}]{${dataLatex(values).replace(/,\\ /g, "\\cdot ")}}=\\sqrt[${n}]{${+product.toPrecision(12)}}` },
+      { message: { key: "means.step.substitute", params: { count: n } }, math: `G=\\sqrt[${n}]{${values.map(String).join("\\cdot ")}}=\\sqrt[${n}]{${+product.toPrecision(12)}}` },
     ],
   });
 }
