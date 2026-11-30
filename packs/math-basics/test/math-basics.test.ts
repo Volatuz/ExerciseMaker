@@ -4,8 +4,8 @@ import { checkDeterminism, fuzz, variety } from "@exammaker/verify";
 import { generate, LEVELS } from "@exammaker/core";
 import type { ExerciseDefinition } from "@exammaker/core";
 import { pack } from "../src/index.js";
-import { combinations, linearEquations, slopeTwoPoints } from "../src/index.js";
-import { combinationsOracle, linearOracle, slopeOracle } from "./oracles.js";
+import { combinations, geometricMean, harmonicMean, linearEquations, quadraticMean, slopeTwoPoints } from "../src/index.js";
+import { combinationsOracle, geometricMeanOracle, harmonicMeanOracle, linearOracle, quadraticMeanOracle, slopeOracle } from "./oracles.js";
 
 const catalog = new Catalog("en");
 for (const [loc, msgs] of Object.entries(pack.locales)) catalog.register(loc, msgs);
@@ -16,6 +16,9 @@ const cases = [
   { def: combinations, oracle: combinationsOracle, minDistinct: [12, 30, 150] },
   { def: linearEquations, oracle: linearOracle, minDistinct: [300, 800, 800] },
   { def: slopeTwoPoints, oracle: slopeOracle, minDistinct: [150, 400, 600] },
+  { def: geometricMean, oracle: geometricMeanOracle, minDistinct: [500, 1500, 1500] },
+  { def: harmonicMean, oracle: harmonicMeanOracle, minDistinct: [500, 1500, 1500] },
+  { def: quadraticMean, oracle: quadraticMeanOracle, minDistinct: [300, 1500, 1500] },
 ] satisfies { def: ExerciseDefinition; oracle: typeof combinationsOracle; minDistinct: number[] }[];
 
 describe.each(cases)("$def.id", ({ def, oracle, minDistinct }) => {
