@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it } from "vitest";
 import { defineExercise, generate } from "@exammaker/core";
 import { choicesFor, type PracticeState } from "../src/index.js";
 import { mount, type AppHandle } from "../src/app/mount.js";
-import { buildCatalog, generators, locales } from "../src/app/setup.js";
+import { buildCatalog, generators, locales, taxonomy } from "../src/app/setup.js";
 
 const catalog = buildCatalog();
 const start: PracticeState = { generator: "geometry.slope-two-points", level: 1, seed: "7", locale: "en" };
@@ -17,7 +17,7 @@ function setup(initial = start, random = () => 0.42) {
   root = document.createElement("main");
   document.body.append(root);
   changes = [];
-  app = mount(root, { generators, catalog, locales, renderMath: (l) => `<code class="tex">${l.replace(/</g, "&lt;")}</code>`, onStateChange: (s) => changes.push(s), random }, initial);
+  app = mount(root, { generators, taxonomy, catalog, locales, renderMath: (l) => `<code class="tex">${l.replace(/</g, "&lt;")}</code>`, onStateChange: (s) => changes.push(s), random }, initial);
 }
 
 const $ = <T extends Element = HTMLElement>(sel: string) => root.querySelector<T>(sel)!;
@@ -72,10 +72,15 @@ describe("practice app", () => {
     expect($("button.show-solution").hidden).toBe(true);
   });
 
-  it("switches everything to Spanish from the language picker", () => {
-    const lang = $<HTMLSelectElement>("#lang");
-    lang.value = "es";
-    lang.dispatchEvent(new Event("change"));
+  it("switches everything to Spanish from the header language switcher", () => {
+    expect(root.querySelector("form #lang, form select[name=locale]")).toBeNull();
+    const en = $<HTMLButtonElement>("header .lang-switch button[data-locale=en]");
+    expect(en.getAttribute("aria-pressed")).toBe("true");
+    expect(en.textContent).toBe("EN");
+    expect(en.getAttribute("aria-label")).toBe("English");
+    $<HTMLButtonElement>("header .lang-switch button[data-locale=es]").click();
+    expect($("header .lang-switch button[data-locale=es]").getAttribute("aria-pressed")).toBe("true");
+    expect($("header .lang-switch button[data-locale=en]").getAttribute("aria-pressed")).toBe("false");
     expect(app.getState().locale).toBe("es");
     expect(changes.at(-1)).toEqual({ ...start, locale: "es" });
     expect($("h1").textContent).toBe("Práctica ExamMaker");
@@ -86,10 +91,10 @@ describe("practice app", () => {
     expect($(".hint").textContent!.startsWith("Pista: ")).toBe(true);
   });
 
-  it("applies generator and level changes and renders the matching exercise", () => {
-    const gen = $<HTMLSelectElement>("#gen");
-    gen.value = "algebra.linear-equations";
-    gen.dispatchEvent(new Event("change"));
+  it("applies area and level changes and renders the matching exercise", () => {
+    const area = $<HTMLSelectElement>("#area");
+    area.value = "algebra";
+    area.dispatchEvent(new Event("change"));
     const level = $<HTMLSelectElement>("#level");
     level.value = "2";
     level.dispatchEvent(new Event("change"));
@@ -183,5 +188,52 @@ describe("decimal comma", () => {
       correct.click();
       expect(host.querySelector(".answer")!.textContent).toContain(`3${sep}5`);
     }
+  });
+});
+
+describe("Area > Topic > Exercise picker", () => {
+  const sel = (id: string) => root.querySelector<HTMLSelectElement>(`#${id}`)!;
+  const options = (id: string) => [...sel(id).options].map((o) => o.value);
+  const change = (id: string, value: string) => {
+    sel(id).value = value;
+    sel(id).dispatchEvent(new Event("change"));
+  };
+
+  it("preselects the area and topic of the generator in the state (the URL hash)", () => {
+    setup({ ...start, generator: "statistics.harmonic-mean" });
+    expect(sel("area").value).toBe("statistics");
+    expect(sel("subtopic").value).toBe("central-tendency");
+    expect(sel("gen").value).toBe("statistics.harmonic-mean");
+    expect(options("subtopic")).toEqual(["central-tendency", "dispersion"]);
+    expect(options("gen")).toEqual(["statistics.central-tendency", "statistics.geometric-mean", "statistics.harmonic-mean", "statistics.quadratic-mean"]);
+    expect(options("area")).toEqual(taxonomy.map((a) => a.id));
+  });
+
+  it("labels areas, topics and exercises in the current language", () => {
+    setup({ ...start, generator: "statistics.harmonic-mean", locale: "es" });
+    const text = (id: string) => sel(id).selectedOptions[0]!.textContent;
+    expect(text("area")).toBe("Estadística");
+    expect(text("subtopic")).toBe("Medidas de tendencia central");
+    expect(text("gen")).toBe("Media armónica");
+  });
+
+  it("a new area or topic jumps to its first exercise", () => {
+    change("area", "statistics");
+    expect(app.getState().generator).toBe("statistics.central-tendency");
+    change("subtopic", "dispersion");
+    expect(app.getState().generator).toBe("statistics.range");
+    expect(sel("subtopic").value).toBe("dispersion");
+    change("area", "combinatorics");
+    change("subtopic", "permutations");
+    expect(app.getState().generator).toBe("combinatorics.permutations");
+    expect(app.current()!.generator).toBe("combinatorics.permutations");
+  });
+
+  it("picking an exercise within a topic keeps the area and topic", () => {
+    setup({ ...start, generator: "statistics.central-tendency" });
+    change("gen", "statistics.quadratic-mean");
+    expect(app.getState().generator).toBe("statistics.quadratic-mean");
+    expect(sel("area").value).toBe("statistics");
+    expect(sel("subtopic").value).toBe("central-tendency");
   });
 });

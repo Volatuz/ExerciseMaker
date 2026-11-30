@@ -4,7 +4,7 @@ import "katex/dist/katex.min.css";
 import "./styles.css";
 import { parseState, serializeState } from "../practice.js";
 import { mount } from "./mount.js";
-import { buildCatalog, defaultState, generators, locales } from "./setup.js";
+import { buildCatalog, defaultState, generators, locales, taxonomy } from "./setup.js";
 
 const root = document.getElementById("app");
 if (!root) throw new Error("#app missing from index.html");
@@ -17,6 +17,7 @@ const app = mount(
   root,
   {
     generators,
+    taxonomy,
     catalog: buildCatalog(),
     locales,
     renderMath: (latex) => katex.renderToString(latex, { throwOnError: false, output: "htmlAndMathml" }),

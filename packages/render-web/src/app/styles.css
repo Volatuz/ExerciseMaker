@@ -64,6 +64,45 @@ h2 {
   font-size: 0.9rem;
 }
 
+/* Title on the left, language switcher pinned top right at every width. */
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.brand {
+  min-width: 0;
+}
+.lang-switch {
+  display: flex;
+  flex-shrink: 0;
+  margin-top: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--surface);
+}
+.lang-switch button {
+  min-height: 36px;
+  min-width: 44px;
+  padding: 0.25rem 0.7rem;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+.lang-switch button + button {
+  border-left: 1px solid var(--border);
+}
+.lang-switch button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
 /* Settings: one column on phones, a 3-column grid from 34rem up. */
 .controls {
   display: grid;
@@ -81,6 +120,7 @@ h2 {
   min-width: 0;
 }
 .field-wide,
+.picker,
 .actions,
 .field-error {
   grid-column: 1 / -1;
@@ -89,6 +129,14 @@ h2 {
   .controls {
     grid-template-columns: repeat(3, 1fr);
   }
+  .picker {
+    grid-template-columns: 1fr 1.4fr 1.4fr;
+  }
+}
+/* Area > Topic > Exercise: stacked on phones, one row with room for long names on wider screens. */
+.picker {
+  display: grid;
+  gap: 0.75rem;
 }
 label {
   font-size: 0.85rem;
