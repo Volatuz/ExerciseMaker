@@ -42,6 +42,17 @@ describe("verify harness", () => {
     const def = defineExercise({ ...base({}), generate: (c) => ({ ...base({}).generate(c)!, params: { v: Number.NaN } }) });
     expect(fuzz(def, { seeds: 3, oracle: () => null, levels: [0] }).failures.length).toBe(3);
   });
+  it("flags word-valued display text that has no displayMessage, and accepts it with one", () => {
+    const words = (withMessage: boolean) => (c: Parameters<ReturnType<typeof base>["generate"]>[0]) => {
+      const b = base({}).generate(c)!;
+      const msg = withMessage ? { displayMessage: { key: "none" } } : {};
+      return { ...b, distractors: [{ display: "none", errorType: "arithmetic", ...msg }, ...b.distractors.slice(1)] };
+    };
+    const bad = defineExercise({ ...base({}), generate: words(false) });
+    expect(fuzz(bad, { seeds: 3, oracle, levels: [0] }).failures[0]?.problems.join()).toContain("cannot be translated");
+    const good = defineExercise({ ...base({}), generate: words(true) });
+    expect(fuzz(good, { seeds: 3, oracle, levels: [0] }).failures).toEqual([]);
+  });
   it("flags Math.random use", () => {
     const def = defineExercise({ ...base({}), generate: (c) => { Math.random(); return base({}).generate(c); } });
     expect(checkDeterminism(def, 0, ["a"]).join()).toContain("Math.random");

@@ -22,7 +22,27 @@ function hasBadValue(v: unknown): boolean {
 const stripVar = (s: string) => s.replace(/^\s*[A-Za-z]\s*=\s*/, "");
 
 export function messageRefs(inst: ExerciseInstance): MessageRef[] {
-  return [inst.prompt, ...Object.values(inst.hints), ...inst.solution.map((s) => s.message), ...(inst.figure ? [inst.figure.alt] : [])];
+  const shown = [...(inst.answer.kind === "keyword" ? [inst.answer] : []), ...inst.distractors];
+  return [
+    inst.prompt,
+    ...Object.values(inst.hints),
+    ...inst.solution.map((s) => s.message),
+    ...(inst.figure ? [inst.figure.alt] : []),
+    ...shown.flatMap((x) => (x.displayMessage ? [x.displayMessage] : [])),
+  ];
+}
+
+/**
+ * A display string that contains a word (3+ letters in a row) is prose, so it must come with a `displayMessage`.
+ * Single-letter variables ("x = 3") and numbers are language-neutral.
+ */
+export function untranslatedDisplays(inst: ExerciseInstance): string[] {
+  const isWordy = (s: string) => /\p{L}{3,}/u.test(s);
+  const items: { display: string; displayMessage?: MessageRef }[] = [
+    ...(inst.answer.kind === "multi" ? [] : [inst.answer]),
+    ...inst.distractors,
+  ];
+  return items.filter((x) => !("displayMessage" in x && x.displayMessage) && isWordy(x.display)).map((x) => x.display);
 }
 
 function answerDisplays(a: Answer): string[] {
@@ -59,6 +79,7 @@ export function checkInvariants(inst: ExerciseInstance, catalog?: Catalog): stri
   if (inst.answer.kind !== "multi" && !checkAnswer(inst.answer, stripVar(inst.answer.display)).correct) bad("answer matcher rejects its own displayed answer");
 
   if (inst.solution.length === 0) bad("no worked solution");
+  for (const d of untranslatedDisplays(inst)) bad(`display text "${d}" is a word but has no displayMessage, so it cannot be translated`);
   if (catalog) {
     for (const ref of messageRefs(inst)) if (!catalog.has(ref.key)) bad(`message key "${ref.key}" missing from catalog`);
   }
