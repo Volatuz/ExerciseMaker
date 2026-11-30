@@ -40,11 +40,19 @@ export function ratLatex(a: Rational): string {
   return `${a.num < 0 ? "-" : ""}\\frac{${Math.abs(a.num)}}{${a.den}}`;
 }
 
+/**
+ * Which decimal separators student input may use:
+ *  - "either": "0.5" and "0,5" (the default, and what comma-decimal locales such as es get)
+ *  - ".":      only "0.5"; a comma makes the input unparseable (en, where "3,500" means three thousand five hundred)
+ */
+export type DecimalInput = "either" | ".";
+
 /** Parse student input: "3", "-2/4", "−0,5", "1 1/2", "\frac{-1}{2}". Returns null if not a number. */
-export function parseRational(input: string): Rational | null {
+export function parseRational(input: string, decimal: DecimalInput = "either"): Rational | null {
   let s = input.trim().replace(/[−–—]/g, "-").replace(/\s+/g, " ");
   const frac = /^(-?)\\frac\{(-?\d+)\}\{(\d+)\}$/.exec(s);
   if (frac) return safe(() => rat((frac[1] ? -1 : 1) * Number(frac[2]), Number(frac[3])));
+  if (decimal === "." && s.includes(",")) return null;
   s = s.replace(/\s*\/\s*/g, "/").replace(",", ".");
   let m: RegExpExecArray | null;
   if ((m = /^(-?)(\d+) (\d+)\/(\d+)$/.exec(s))) {

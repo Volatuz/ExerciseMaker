@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { Rng, checkAnswer, parseRational, rat } from "../src/index.js";
+import { Rng, checkAnswer, decimalSeparator, localizeDecimals, localizeLatexDecimals, parseRational, rat } from "../src/index.js";
 import type { Answer } from "../src/index.js";
 
 describe("Rng", () => {
@@ -61,5 +61,36 @@ describe("checkAnswer", () => {
     const m: Answer = { kind: "multi", parts: [{ label: "x", answer: half }, { label: "y", answer: k }] };
     expect(checkAnswer(m, "2/4; undefined").correct).toBe(true);
     expect(checkAnswer(m, "2/4").correct).toBe(false);
+  });
+});
+
+describe("locale-aware decimals", () => {
+  it("knows each locale's decimal separator", () => {
+    expect(decimalSeparator("en")).toBe(".");
+    expect(decimalSeparator("es")).toBe(",");
+    expect(decimalSeparator("not a locale!")).toBe(".");
+  });
+
+  it("localises decimals between digits only", () => {
+    expect(localizeDecimals("3.5", "es")).toBe("3,5");
+    expect(localizeDecimals("x = −12.25", "es")).toBe("x = −12,25");
+    expect(localizeDecimals("3.5", "en")).toBe("3.5");
+    expect(localizeDecimals("1/2", "es")).toBe("1/2");
+    expect(localizeDecimals("Mr. Smith", "es")).toBe("Mr. Smith");
+    expect(localizeLatexDecimals("\bar{x}=3.5", "es")).toBe("\bar{x}=3{,}5");
+    expect(localizeLatexDecimals("\bar{x}=3.5", "en")).toBe("\bar{x}=3.5");
+  });
+
+  it("accepts 3,5 and 3.5 in es, only 3.5 in en, and both without a locale", () => {
+    const a = { kind: "rational", value: rat(7, 2), display: "3.5", equivalence: "decimal", tolerance: 0.001 } as const;
+    for (const r of ["3,5", "3.5", " 3,50 "]) expect(checkAnswer(a, r, { locale: "es" }).correct, r).toBe(true);
+    expect(checkAnswer(a, "3.5", { locale: "en" }).correct).toBe(true);
+    expect(checkAnswer(a, "3,5", { locale: "en" })).toEqual({ correct: false, note: "unparseable" });
+    for (const r of ["3,5", "3.5"]) expect(checkAnswer(a, r).correct, r).toBe(true);
+    expect(checkAnswer(a, "3,6", { locale: "es" }).correct).toBe(false);
+    const v = { kind: "rational", value: rat(1, 2), display: "1/2", equivalence: "value" } as const;
+    expect(checkAnswer(v, "0,5", { locale: "es" }).correct).toBe(true);
+    expect(checkAnswer({ kind: "multi", parts: [{ label: "a", answer: a }, { label: "b", answer: v }] }, "3,5; 0,5", { locale: "es" }).correct).toBe(true);
+    expect(parseRational("2,5", ".")).toBeNull();
   });
 });
