@@ -324,4 +324,64 @@ export const probabilityOracle: Oracle = (inst) => {
   return null;
 };
 
+// ---- permutations ----
+/** Count arrangements by explicit enumeration (small n) so no factorial formula is shared with the generator. */
+function countSequences(pool: string[], len: number, reuse: boolean, accept: (seq: string[]) => boolean = () => true): number {
+  let total = 0;
+  const seen = new Set<string>();
+  const walk = (seq: string[], left: string[]) => {
+    if (seq.length === len) {
+      const key = seq.join(" ");
+      if (!seen.has(key) && accept(seq)) total++;
+      seen.add(key);
+      return;
+    }
+    left.forEach((x, i) => walk([...seq, x], reuse ? left : [...left.slice(0, i), ...left.slice(i + 1)]));
+  };
+  walk([], pool);
+  return total;
+}
+
+export const permutationsOracle: Oracle = (inst) => {
+  const p = inst.params as Record<string, any>;
+  const items = (n: number) => Array.from({ length: n }, (_, i) => `i${i}`);
+  let expected: number;
+  switch (p.kind) {
+    case "arrange":
+      expected = countSequences(items(p.n), p.n, false);
+      break;
+    case "podium":
+      // product of choices, cross-checked by enumeration when small enough
+      expected = 1;
+      for (let i = 0; i < p.r; i++) expected *= p.n - i;
+      if (p.n <= 9 && countSequences(items(p.n), p.r, false) !== expected) return "podium: enumeration disagrees";
+      break;
+    case "codes":
+      expected = countSequences(items(p.k), p.r, true);
+      break;
+    case "repeated": {
+      const letters = String(p.letters).split(", ");
+      if (letters.length !== p.n) return "repeated: letter count mismatch";
+      if (new Set(letters).size === letters.length) return "repeated: no letter repeats";
+      expected = countSequences(letters, letters.length, false);
+      break;
+    }
+    case "together":
+      expected = countSequences(items(p.n), p.n, false, (s) => Math.abs(s.indexOf("i0") - s.indexOf("i1")) === 1);
+      break;
+    case "unknown": {
+      const fits: number[] = [];
+      for (let n = 2; n <= 200; n++) if (n * (n - 1) === p.v) fits.push(n);
+      if (fits.length !== 1) return `unknown: ${fits.length} solutions`;
+      expected = fits[0]!;
+      break;
+    }
+    default:
+      return `unknown kind ${p.kind}`;
+  }
+  if (inst.answer.kind !== "rational" || !qeq([inst.answer.value.num, inst.answer.value.den], q(expected))) return `answer != recomputed ${expected}`;
+  for (const d of inst.distractors) if (qeq(parseQ(d.display), q(expected))) return `distractor ${d.display} equals the answer`;
+  return null;
+};
+
 export type { ExerciseInstance };
