@@ -1,4 +1,5 @@
 import { IntlMessageFormat } from "intl-messageformat";
+import { localizeDecimals } from "@exammaker/core";
 import type { MessageRef } from "@exammaker/core";
 
 export type Messages = Record<string, string>;
@@ -35,6 +36,14 @@ export class Catalog {
     return this.locales.get(locale)?.[key] ?? this.locales.get(this.fallback)?.[key];
   }
 
+  /**
+   * Text to show for an answer or option: its `displayMessage` in this locale if it has one, else its `display`
+   * with decimals in the locale's form ("3.5" becomes "3,5" in es).
+   */
+  display(item: { display: string; displayMessage?: MessageRef }, locale = this.fallback): string {
+    return item.displayMessage ? this.t(item.displayMessage, locale) : localizeDecimals(item.display, locale);
+  }
+
   /** Render a message reference. Throws on a missing key: untranslated prompts must never ship silently. */
   t(ref: MessageRef, locale = this.fallback): string {
     const template = this.raw(ref.key, locale);
@@ -46,7 +55,11 @@ export class Catalog {
       fmt = new IntlMessageFormat(template, lang);
       this.cache.set(cacheKey, fmt);
     }
-    return String(fmt.format(ref.params ?? {}));
+    // Decimals in params follow the locale: "41.4; 45.8" reads "41,4; 45,8" in es. Integers stay numbers so
+    // plural/select keep working. Generators that list decimals must separate them with "; ", not ", ".
+    const local = (v: string | number) => (typeof v === "string" ? localizeDecimals(v, lang) : Number.isInteger(v) ? v : localizeDecimals(String(v), lang));
+    const params = Object.fromEntries(Object.entries(ref.params ?? {}).map(([k, v]) => [k, local(v)]));
+    return String(fmt.format(params));
   }
 }
 

@@ -29,7 +29,14 @@ export type Equivalence = "value" | "reduced" | "decimal";
 
 export type Answer =
   | { kind: "rational"; value: Rational; display: string; math?: string; equivalence: Equivalence; tolerance?: number }
-  | { kind: "keyword"; accepted: string[]; display: string }
+  | {
+      kind: "keyword";
+      /** Accepted typed responses, in any supported language. */
+      accepted: string[];
+      /** Stable, language-neutral fallback text (English). Renderers show `displayMessage` when present. */
+      display: string;
+      displayMessage?: MessageRef;
+    }
   | { kind: "expression"; canonical: string; display: string; math?: string; equivalence: "normalized-string" | "symbolic" }
   | { kind: "multi"; parts: { label: string; answer: Answer }[] };
 
@@ -37,6 +44,11 @@ export type Answer =
 export interface Distractor {
   display: string;
   math?: string;
+  /**
+   * Localisable form of a word-valued option (e.g. "undefined"). When present, renderers show this message and
+   * `display` is only the stable English fallback used for comparison and tests.
+   */
+  displayMessage?: MessageRef;
   errorType: string;
 }
 

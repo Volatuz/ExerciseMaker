@@ -38,6 +38,10 @@ importers:
       '@exammaker/render-web':
         specifier: workspace:*
         version: link:../render-web
+    devDependencies:
+      '@exammaker/verify':
+        specifier: workspace:*
+        version: link:../verify
 
   packages/core: {}
 
@@ -68,7 +72,7 @@ importers:
         specifier: workspace:*
         version: link:../i18n
       '@exammaker/pack-math-basics':
-        specifier: workspace:^
+        specifier: workspace:*
         version: link:../../packs/math-basics
       katex:
         specifier: 0.16.11

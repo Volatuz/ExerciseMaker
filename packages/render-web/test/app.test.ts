@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
 import { beforeEach, describe, expect, it } from "vitest";
-import { generate } from "@exammaker/core";
+import { defineExercise, generate } from "@exammaker/core";
 import { choicesFor, type PracticeState } from "../src/index.js";
 import { mount, type AppHandle } from "../src/app/mount.js";
 import { buildCatalog, generators, locales } from "../src/app/setup.js";
@@ -127,5 +127,58 @@ describe("practice app", () => {
     setup({ ...start, generator: "nope.nope" });
     expect(app.current()).toBeNull();
     expect($(".error").textContent).toContain("nope.nope");
+  });
+});
+
+describe("localised option text", () => {
+  it("shows the vertical-line answer in Spanish", () => {
+    const def = generators.find((g) => g.id === "geometry.slope-two-points")!;
+    let seed = "";
+    for (let i = 0; i < 500 && !seed; i++) if (generate(def, { seed: `v${i}`, level: 2 }).answer.kind === "keyword") seed = `v${i}`;
+    expect(seed).not.toBe("");
+    setup({ generator: def.id, level: 2, seed, locale: "es" });
+    const texts = choiceButtons().map((b) => b.textContent);
+    expect(texts.some((t) => t!.includes("indefinida"))).toBe(true);
+    expect(texts.some((t) => t!.includes("undefined"))).toBe(false);
+    choiceButtons()[correctIndex()]!.click();
+    expect($(".answer").textContent).toBe("Respuesta: indefinida");
+  });
+});
+
+describe("decimal comma", () => {
+  // A stand-in generator with decimal answers (none of the M0 generators produce decimals).
+  const decimals = defineExercise({
+    id: "test.decimals",
+    topic: "test",
+    tags: [],
+    curriculum: [],
+    description: "decimal stand-in",
+    generate: () => ({
+      prompt: { key: "ui.title" },
+      math: "\bar{x}=3.5",
+      params: {},
+      answer: { kind: "rational", value: { num: 7, den: 2 }, display: "3.5", equivalence: "decimal", tolerance: 0.001 },
+      distractors: [{ display: "2.25", errorType: "a" }, { display: "4.5", math: "4.5", errorType: "b" }, { display: "7", errorType: "c" }],
+      hints: {},
+      solution: [{ message: { key: "ui.title" }, math: "7\div 2=3.5" }],
+    }),
+  });
+
+  it("shows 3,5 in es, 3.5 in en, and gives KaTeX a TeX-safe comma", () => {
+    for (const [locale, sep] of [["es", ","], ["en", "."]] as const) {
+      const seen: string[] = [];
+      document.body.innerHTML = "";
+      const host = document.createElement("main");
+      document.body.append(host);
+      mount(host, { generators: [decimals], catalog, locales, renderMath: (l) => (seen.push(l), `<span>${l}</span>`) }, { generator: "test.decimals", level: 0, seed: "1", locale });
+      const texts = [...host.querySelectorAll("button.choice .text")].map((b) => b.textContent);
+      expect(texts).toContain(`3${sep}5`);
+      expect(texts).toContain(`2${sep}25`);
+      expect(seen).toContain(locale === "es" ? "4{,}5" : "4.5");
+      expect(seen).toContain(locale === "es" ? "\bar{x}=3{,}5" : "\bar{x}=3.5");
+      const correct = [...host.querySelectorAll<HTMLButtonElement>("button.choice")].find((b) => b.textContent!.includes(`3${sep}5`))!;
+      correct.click();
+      expect(host.querySelector(".answer")!.textContent).toContain(`3${sep}5`);
+    }
   });
 });

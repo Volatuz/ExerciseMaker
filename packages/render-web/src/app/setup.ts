@@ -1,11 +1,10 @@
 import type { ExerciseDefinition } from "@exammaker/core";
 import { Catalog } from "@exammaker/i18n";
 import { pack } from "@exammaker/pack-math-basics";
-import uiEn from "../../locales/en.json";
-import uiEs from "../../locales/es.json";
+import { webLocales } from "../locales.js";
 import type { PracticeState } from "../practice.js";
 
-export const uiLocales: Record<string, Record<string, string>> = { en: uiEn, es: uiEs };
+export const uiLocales = webLocales;
 
 export const generators: readonly ExerciseDefinition[] = pack.generators;
 

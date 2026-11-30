@@ -1,5 +1,7 @@
 import type { Answer } from "./types.js";
+import { decimalSeparator } from "./locale.js";
 import { eq, gcd, parseRational, toNumber } from "./rational.js";
+import type { DecimalInput } from "./rational.js";
 
 export interface MatchResult {
   correct: boolean;
@@ -14,11 +16,20 @@ const normText = (s: string) =>
     .replace(/\s+/g, "")
     .normalize("NFKC");
 
+export interface CheckOptions {
+  /**
+   * The reader's locale. A comma-decimal locale (es) accepts "3,5" and "3.5"; a point-decimal locale (en) accepts
+   * only "3.5". Without a locale both are accepted.
+   */
+  locale?: string;
+}
+
 /** Compare a student's text response with an answer using the answer's equivalence rule. */
-export function checkAnswer(answer: Answer, response: string): MatchResult {
+export function checkAnswer(answer: Answer, response: string, opts: CheckOptions = {}): MatchResult {
+  const decimal: DecimalInput = opts.locale === undefined || decimalSeparator(opts.locale) !== "." ? "either" : ".";
   switch (answer.kind) {
     case "rational": {
-      const r = parseRational(response);
+      const r = parseRational(response, decimal);
       if (!r) return { correct: false, note: "unparseable" };
       if (answer.equivalence === "decimal") {
         const tol = answer.tolerance ?? 0.01;
@@ -41,7 +52,7 @@ export function checkAnswer(answer: Answer, response: string): MatchResult {
     case "multi": {
       const lines = response.split(/[;\n]/).map((s) => s.trim());
       if (lines.length !== answer.parts.length) return { correct: false };
-      return { correct: answer.parts.every((p, i) => checkAnswer(p.answer, lines[i] ?? "").correct) };
+      return { correct: answer.parts.every((p, i) => checkAnswer(p.answer, lines[i] ?? "", opts).correct) };
     }
   }
 }

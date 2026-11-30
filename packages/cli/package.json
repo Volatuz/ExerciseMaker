@@ -6,5 +6,14 @@
   "license": "MIT",
   "main": "src/index.ts",
   "types": "src/index.ts",
-  "dependencies": {"@exammaker/core":"workspace:*","@exammaker/figures":"workspace:*","@exammaker/i18n":"workspace:*","@exammaker/render-web":"workspace:*","@exammaker/pack-math-basics":"workspace:*"}
+  "dependencies": {
+    "@exammaker/core": "workspace:*",
+    "@exammaker/figures": "workspace:*",
+    "@exammaker/i18n": "workspace:*",
+    "@exammaker/render-web": "workspace:*",
+    "@exammaker/pack-math-basics": "workspace:*"
+  },
+  "devDependencies": {
+    "@exammaker/verify": "workspace:*"
+  }
 }
