@@ -1,6 +1,9 @@
 import type { ExerciseInstance } from "@exammaker/core";
 import { renderSvg } from "@exammaker/figures";
 import type { Catalog } from "@exammaker/i18n";
+import { choicesFor } from "./choices.js";
+
+export { choicesFor, type Choice } from "./choices.js";
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
@@ -11,13 +14,6 @@ export interface ExamOptions {
   /** Show the answer key and worked solutions after the questions. */
   answerKey?: boolean;
   /** Label strings are kept minimal in M0; they move into the catalog in M1. */
-}
-
-/** Deterministic option order: answer plus distractors, ordered by a hash of the instance id. */
-export function choicesFor(inst: ExerciseInstance): { text: string; correct: boolean }[] {
-  const all = [{ text: inst.answer.kind === "multi" ? "" : inst.answer.display, correct: true }, ...inst.distractors.map((d) => ({ text: d.display, correct: false }))];
-  const h = (s: string) => [...(s + inst.id)].reduce((a, c) => (Math.imul(a, 31) + c.charCodeAt(0)) | 0, 7);
-  return all.sort((x, y) => h(x.text) - h(y.text));
 }
 
 function math(latex: string): string {
@@ -66,3 +62,5 @@ ${key}
 </body></html>
 `;
 }
+
+export * from "./practice.js";
