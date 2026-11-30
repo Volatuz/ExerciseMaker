@@ -22,6 +22,7 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm typecheck
+      - run: pnpm lint
       # CI mode: missing or changed golden files fail instead of being rewritten.
       - run: pnpm test
       - run: pnpm web:build

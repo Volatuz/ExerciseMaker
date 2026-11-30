@@ -6,17 +6,21 @@
   "license": "MIT",
   "type": "module",
   "packageManager": "pnpm@9.15.9",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit -p tsconfig.json",
+    "lint": "biome lint .",
     "exammaker": "tsx packages/cli/src/main.ts",
     "sample": "tsx packages/cli/src/main.ts exam --topic all --n 2 --seed 1 --level 1 --key --out samples/exam.html --svg-dir samples/figures",
     "web": "pnpm --filter @exammaker/render-web dev",
     "web:build": "pnpm --filter @exammaker/render-web build"
   },
   "devDependencies": {
+    "@biomejs/biome": "1.9.4",
     "@types/node": "^22.10.0",
     "tsx": "^4.19.0",
     "typescript": "^5.7.0",
