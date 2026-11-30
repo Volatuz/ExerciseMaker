@@ -58,8 +58,21 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState):
   function setState(next: PracticeState) {
     state = { ...next };
     deps.onStateChange?.(state);
+    // Re-rendering replaces every control; give focus back to the one the user was on (keyboard users).
+    const focused = document.activeElement instanceof HTMLElement && root.contains(document.activeElement) ? focusKey(document.activeElement) : null;
     render();
+    if (focused) root.querySelector<HTMLElement>(focused)?.focus();
   }
+
+  /** A selector that finds "the same" control after a re-render. */
+  function focusKey(e: HTMLElement): string | null {
+    if (e.id) return `#${e.id}`;
+    const locale = e.getAttribute("data-locale");
+    return locale ? `.lang-switch button[data-locale="${locale}"]` : null;
+  }
+
+  /** The seed typed in the form if it is valid, else the current one, so other controls do not drop it. */
+  const typedSeed = () => normalizeSeed(root.querySelector<HTMLInputElement>("#seed")?.value ?? "") ?? state.seed;
 
   function render() {
     document.documentElement.lang = state.locale;
@@ -74,7 +87,7 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState):
       ...deps.locales.map((l) => {
         const b = el("button", { type: "button", lang: l, "data-locale": l, "aria-label": t(`ui.locale.${l}`), "aria-pressed": String(l === state.locale) }, l.toUpperCase());
         b.addEventListener("click", () => {
-          if (l !== state.locale) setState({ ...state, locale: l });
+          if (l !== state.locale) setState({ ...state, seed: typedSeed(), locale: l });
         });
         return b;
       }),
@@ -135,12 +148,10 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState):
     });
     // Changing a select applies at once; the seed applies on submit so typing does not regenerate per keystroke.
     for (const sel of [genSel, levelSel]) sel.addEventListener("change", () => form.requestSubmit());
-    // A new area or subtopic jumps to its first exercise.
+    // A new area or subtopic jumps to its first exercise. It applies even if the seed field is invalid (keeping
+    // the current seed), so the three pickers never disagree with what is shown.
     const jump = (id: string | null) => {
-      if (id === null) return;
-      genSel.replaceChildren(el("option", { value: id }, id));
-      genSel.value = id;
-      form.requestSubmit();
+      if (id !== null) setState({ ...state, generator: id, level: Number(levelSel.value) as PracticeState["level"], seed: typedSeed() });
     };
     areaSel.addEventListener("change", () => jump(firstGenerator(tree, areaSel.value)));
     subSel.addEventListener("change", () => jump(firstGenerator(tree, areaSel.value, subSel.value)));

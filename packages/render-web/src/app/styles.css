@@ -50,6 +50,12 @@ main {
   margin: 0 auto;
   padding: 1rem 16px 3rem;
 }
+/* Wide screens: room for long exercise names in the one-row picker. */
+@media (min-width: 60rem) {
+  main {
+    max-width: 52rem;
+  }
+}
 h1 {
   font-size: 1.4rem;
   margin: 0.5rem 0 0.25rem;

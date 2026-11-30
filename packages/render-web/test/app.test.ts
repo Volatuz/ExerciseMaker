@@ -237,3 +237,41 @@ describe("Area > Topic > Exercise picker", () => {
     expect(sel("subtopic").value).toBe("central-tendency");
   });
 });
+
+describe("review fixes", () => {
+  it("changing area with an invalid seed still moves all three pickers and keeps the old seed", () => {
+    setup();
+    const seed = root.querySelector<HTMLInputElement>("#seed")!;
+    seed.value = "   ";
+    const area = root.querySelector<HTMLSelectElement>("#area")!;
+    area.value = "statistics";
+    area.dispatchEvent(new Event("change"));
+    expect(app.getState()).toEqual({ ...start, generator: "statistics.central-tendency" });
+    expect(root.querySelector<HTMLSelectElement>("#gen")!.value).toBe("statistics.central-tendency");
+    expect(root.querySelector<HTMLSelectElement>("#subtopic")!.value).toBe("central-tendency");
+  });
+
+  it("keeps a typed but unsubmitted seed when switching language or area", () => {
+    setup();
+    root.querySelector<HTMLInputElement>("#seed")!.value = "typed";
+    root.querySelector<HTMLButtonElement>(".lang-switch button[data-locale=es]")!.click();
+    expect(app.getState()).toEqual({ ...start, seed: "typed", locale: "es" });
+    root.querySelector<HTMLInputElement>("#seed")!.value = "again";
+    const area = root.querySelector<HTMLSelectElement>("#area")!;
+    area.value = "algebra";
+    area.dispatchEvent(new Event("change"));
+    expect(app.getState().seed).toBe("again");
+  });
+
+  it("returns focus to the control that triggered a re-render", () => {
+    setup();
+    const area = root.querySelector<HTMLSelectElement>("#area")!;
+    area.focus();
+    area.value = "probability";
+    area.dispatchEvent(new Event("change"));
+    expect(document.activeElement?.id).toBe("area");
+    root.querySelector<HTMLButtonElement>(".lang-switch button[data-locale=es]")!.focus();
+    root.querySelector<HTMLButtonElement>(".lang-switch button[data-locale=es]")!.click();
+    expect(document.activeElement?.getAttribute("data-locale")).toBe("es");
+  });
+});
