@@ -1,4 +1,5 @@
 import { IntlMessageFormat } from "intl-messageformat";
+import { localizeDecimals } from "@exammaker/core";
 import type { MessageRef } from "@exammaker/core";
 
 export type Messages = Record<string, string>;
@@ -35,9 +36,12 @@ export class Catalog {
     return this.locales.get(locale)?.[key] ?? this.locales.get(this.fallback)?.[key];
   }
 
-  /** Text to show for an answer or option: its `displayMessage` in this locale if it has one, else its `display`. */
+  /**
+   * Text to show for an answer or option: its `displayMessage` in this locale if it has one, else its `display`
+   * with decimals in the locale's form ("3.5" becomes "3,5" in es).
+   */
   display(item: { display: string; displayMessage?: MessageRef }, locale = this.fallback): string {
-    return item.displayMessage ? this.t(item.displayMessage, locale) : item.display;
+    return item.displayMessage ? this.t(item.displayMessage, locale) : localizeDecimals(item.display, locale);
   }
 
   /** Render a message reference. Throws on a missing key: untranslated prompts must never ship silently. */

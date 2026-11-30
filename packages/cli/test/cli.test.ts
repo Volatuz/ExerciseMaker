@@ -61,3 +61,33 @@ describe("no untranslated literal text in es", () => {
     expect(es).toMatch(/^\s+respuesta: .+ distractores: /);
   });
 });
+
+describe("decimal comma in es", () => {
+  // No generator on this branch emits decimals yet, so build one instance by hand on top of a real one.
+  const base = generate(pack.generators[0]!, { seed: "dec", level: 0 });
+  const inst = {
+    ...base,
+    math: "\bar{x}=\frac{7}{2}=3.5",
+    answer: { kind: "rational" as const, value: { num: 7, den: 2 }, display: "3.5", math: "3.5", equivalence: "decimal" as const, tolerance: 0.001 },
+    distractors: [{ display: "2.25", math: "2.25", errorType: "arithmetic" }, { display: "x = 4.5", errorType: "arithmetic" }, { display: "7", errorType: "arithmetic" }],
+    solution: [{ message: base.solution[0]!.message, math: "7\div 2=3.5" }],
+  };
+
+  it("--text shows 3,5 in es and 3.5 in en", () => {
+    const es = formatText([inst], catalog, "es").join("\n");
+    expect(es).toContain("respuesta: 3,5");
+    expect(es).toContain("2,25 | x = 4,5 | 7");
+    expect(es).toContain("[\bar{x}=\frac{7}{2}=3{,}5]");
+    expect(formatText([inst], catalog, "en").join("\n")).toContain("answer: 3.5");
+  });
+
+  it("the HTML exam localises options, answer key and formulas", () => {
+    const html = renderExamHtml([inst], { title: "t", locale: "es", catalog, answerKey: true });
+    expect(html).toContain("<li data-letter=");
+    expect(html).toMatch(/>2,25</);
+    expect(html).toMatch(/\) 3,5<\/b>/);
+    expect(html).toContain("7\div 2=3{,}5");
+    const body = html.slice(html.indexOf("<body>"), html.indexOf("<script"));
+    expect(body).not.toMatch(/\d\.\d/);
+  });
+});

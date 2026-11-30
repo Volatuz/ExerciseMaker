@@ -1,4 +1,4 @@
-import { generate, LEVELS } from "@exammaker/core";
+import { generate, LEVELS, localizeLatexDecimals } from "@exammaker/core";
 import type { ExerciseDefinition, ExerciseInstance, MessageRef } from "@exammaker/core";
 import { renderSvg } from "@exammaker/figures";
 import type { Catalog } from "@exammaker/i18n";
@@ -46,7 +46,7 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState):
   const mathOrText = (text: string, latex?: string): Node => {
     if (latex === undefined) return document.createTextNode(text);
     const span = el("span", { class: "math" });
-    span.innerHTML = deps.renderMath(latex);
+    span.innerHTML = deps.renderMath(localizeLatexDecimals(latex, state.locale));
     return span;
   };
 

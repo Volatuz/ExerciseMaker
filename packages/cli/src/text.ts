@@ -1,3 +1,4 @@
+import { localizeLatexDecimals } from "@exammaker/core";
 import type { ExerciseInstance } from "@exammaker/core";
 import { Catalog } from "@exammaker/i18n";
 import { pack } from "@exammaker/pack-math-basics";
@@ -20,7 +21,7 @@ export function formatText(items: ExerciseInstance[], catalog: Catalog, locale: 
     // Distractors in generator order, matching the JSON output.
     const ordered = it.distractors.map((d) => catalog.display(d, locale));
     return [
-      `${i + 1}. ${catalog.t(it.prompt, locale)}${it.math ? `   [${it.math}]` : ""}`,
+      `${i + 1}. ${catalog.t(it.prompt, locale)}${it.math ? `   [${localizeLatexDecimals(it.math, locale)}]` : ""}`,
       `   ${catalog.t({ key: "cli.text.answer", params: { answer: answerText(it.answer, catalog, locale) } }, locale)}   ${catalog.t({ key: "cli.text.distractors", params: { list: ordered.join(" | ") } }, locale)}`,
     ];
   });

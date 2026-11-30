@@ -1,3 +1,4 @@
+import { localizeLatexDecimals } from "@exammaker/core";
 import type { ExerciseInstance } from "@exammaker/core";
 import { renderSvg } from "@exammaker/figures";
 import type { Catalog } from "@exammaker/i18n";
@@ -16,8 +17,8 @@ export interface ExamOptions {
   answerKey?: boolean;
 }
 
-function math(latex: string): string {
-  return `<span class="math">\\(${esc(latex)}\\)</span>`;
+function math(latex: string, locale: string): string {
+  return `<span class="math">\\(${esc(localizeLatexDecimals(latex, locale))}\\)</span>`;
 }
 
 /** Render one standalone HTML page: questions, figures inline as SVG, optional answer key. KaTeX is loaded from a CDN. */
@@ -29,7 +30,7 @@ export function renderExamHtml(items: ExerciseInstance[], o: ExamOptions): strin
       const choices = choicesFor(it)
         .map((c, k) => `<li>${esc(choiceText(c, o.catalog, o.locale))}</li>`.replace("<li>", `<li data-letter="${String.fromCharCode(97 + k)}">`))
         .join("");
-      return `<section class="q"><h2>${i + 1}.</h2><p>${t(it.prompt)}</p>${it.math ? `<p class="eq">${math(it.math)}</p>` : ""}${fig}<ol class="choices" type="a">${choices}</ol></section>`;
+      return `<section class="q"><h2>${i + 1}.</h2><p>${t(it.prompt)}</p>${it.math ? `<p class="eq">${math(it.math, o.locale)}</p>` : ""}${fig}<ol class="choices" type="a">${choices}</ol></section>`;
     })
     .join("\n");
 
@@ -37,7 +38,7 @@ export function renderExamHtml(items: ExerciseInstance[], o: ExamOptions): strin
     ? `<section class="key"><h1>${t({ key: "exam.answerKey" })}</h1>${items
         .map((it, i) => {
           const letter = String.fromCharCode(97 + choicesFor(it).findIndex((c) => c.correct));
-          const steps = it.solution.map((s) => `<li>${t(s.message)}${s.math ? ` ${math(s.math)}` : ""}</li>`).join("");
+          const steps = it.solution.map((s) => `<li>${t(s.message)}${s.math ? ` ${math(s.math, o.locale)}` : ""}</li>`).join("");
           return `<div class="k"><b>${i + 1}. ${letter}) ${esc(answerText(it.answer, o.catalog, o.locale))}</b><ul>${steps}</ul></div>`;
         })
         .join("")}</section>`

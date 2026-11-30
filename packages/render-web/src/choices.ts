@@ -48,6 +48,6 @@ export function answerText(a: Answer, catalog: Catalog, locale: string): string 
     case "keyword":
       return catalog.display(a, locale);
     default:
-      return a.display;
+      return catalog.display({ display: a.display }, locale);
   }
 }
