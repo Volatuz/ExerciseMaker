@@ -1,0 +1,807 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "statistics.central-tendency/L0/golden/1",
+    "generator": "statistics.central-tendency",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5",
+      "US.CCSS.6.SP.A.3"
+    ],
+    "prompt": {
+      "key": "central.prompt.mode.2",
+      "params": {
+        "data": "12, 12, 9, 16, 10"
+      }
+    },
+    "params": {
+      "kind": "mode",
+      "data": [
+        12,
+        12,
+        9,
+        16,
+        10
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 12,
+        "den": 1
+      },
+      "display": "12",
+      "math": "12",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "largest-value"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "frequency-not-value"
+      },
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.central.mode"
+      },
+      "largest-value": {
+        "key": "hint.largest-value"
+      },
+      "frequency-not-value": {
+        "key": "hint.frequency-not-value"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mode",
+          "params": {
+            "value": 12,
+            "count": 2
+          }
+        },
+        "math": "9,\\ 10,\\ 12,\\ 12,\\ 16"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.central-tendency/L0/golden/2",
+    "generator": "statistics.central-tendency",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5",
+      "US.CCSS.6.SP.A.3"
+    ],
+    "prompt": {
+      "key": "central.prompt.mode.2",
+      "params": {
+        "data": "12, 16, 13, 10, 16"
+      }
+    },
+    "params": {
+      "kind": "mode",
+      "data": [
+        12,
+        16,
+        13,
+        10,
+        16
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 16,
+        "den": 1
+      },
+      "display": "16",
+      "math": "16",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "confused-median"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "frequency-not-value"
+      },
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.central.mode"
+      },
+      "confused-median": {
+        "key": "hint.confused-median"
+      },
+      "frequency-not-value": {
+        "key": "hint.frequency-not-value"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mode",
+          "params": {
+            "value": 16,
+            "count": 2
+          }
+        },
+        "math": "10,\\ 12,\\ 13,\\ 16,\\ 16"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.central-tendency/L0/golden/3",
+    "generator": "statistics.central-tendency",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5",
+      "US.CCSS.6.SP.A.3"
+    ],
+    "prompt": {
+      "key": "central.prompt.mean.1",
+      "params": {
+        "data": "14, 8, 5, 3, 10"
+      }
+    },
+    "params": {
+      "kind": "mean",
+      "data": [
+        14,
+        8,
+        5,
+        3,
+        10
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 1
+      },
+      "display": "8",
+      "math": "8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "confused-median"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "wrong-count"
+      },
+      {
+        "display": "40",
+        "math": "40",
+        "errorType": "sum-not-mean"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.central.mean"
+      },
+      "confused-median": {
+        "key": "hint.confused-median"
+      },
+      "wrong-count": {
+        "key": "hint.wrong-count"
+      },
+      "sum-not-mean": {
+        "key": "hint.sum-not-mean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 5
+          }
+        },
+        "math": "\\bar{x}=\\frac{14+8+5+3+10}{5}=\\frac{40}{5}=8"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.central-tendency/L1/golden/1",
+    "generator": "statistics.central-tendency",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5",
+      "US.CCSS.6.SP.A.3"
+    ],
+    "prompt": {
+      "key": "central.prompt.median.1",
+      "params": {
+        "data": "28, 42, 5, 29, 5, 24"
+      }
+    },
+    "params": {
+      "kind": "median",
+      "data": [
+        28,
+        42,
+        5,
+        29,
+        5,
+        24
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 26,
+        "den": 1
+      },
+      "display": "26",
+      "math": "26",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "unsorted-median"
+      },
+      {
+        "display": "24",
+        "math": "24",
+        "errorType": "one-middle"
+      },
+      {
+        "display": "28",
+        "math": "28",
+        "errorType": "one-middle"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.central.median"
+      },
+      "unsorted-median": {
+        "key": "hint.unsorted-median"
+      },
+      "one-middle": {
+        "key": "hint.one-middle"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.sort"
+        },
+        "math": "5,\\ 5,\\ 24,\\ 28,\\ 29,\\ 42"
+      },
+      {
+        "message": {
+          "key": "central.step.median.even",
+          "params": {
+            "a": 3,
+            "b": 4
+          }
+        },
+        "math": "\\tilde{x}=\\frac{24+28}{2}=26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.central-tendency/L1/golden/2",
+    "generator": "statistics.central-tendency",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5",
+      "US.CCSS.6.SP.A.3"
+    ],
+    "prompt": {
+      "key": "central.prompt.mean.1",
+      "params": {
+        "data": "28, 22, 19, 39, 24, 44, 6"
+      }
+    },
+    "params": {
+      "kind": "mean",
+      "data": [
+        28,
+        22,
+        19,
+        39,
+        24,
+        44,
+        6
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 26,
+        "den": 1
+      },
+      "display": "26",
+      "math": "26",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "182",
+        "math": "182",
+        "errorType": "sum-not-mean"
+      },
+      {
+        "display": "39",
+        "math": "39",
+        "errorType": "confused-median"
+      },
+      {
+        "display": "24",
+        "math": "24",
+        "errorType": "confused-median"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.central.mean"
+      },
+      "sum-not-mean": {
+        "key": "hint.sum-not-mean"
+      },
+      "confused-median": {
+        "key": "hint.confused-median"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 7
+          }
+        },
+        "math": "\\bar{x}=\\frac{28+22+19+39+24+44+6}{7}=\\frac{182}{7}=26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.central-tendency/L1/golden/3",
+    "generator": "statistics.central-tendency",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5",
+      "US.CCSS.6.SP.A.3"
+    ],
+    "prompt": {
+      "key": "central.prompt.mean.2",
+      "params": {
+        "data": "44, 27, 23, 34, 32, 7, 8"
+      }
+    },
+    "params": {
+      "kind": "mean",
+      "data": [
+        44,
+        27,
+        23,
+        34,
+        32,
+        7,
+        8
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 25,
+        "den": 1
+      },
+      "display": "25",
+      "math": "25",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "27",
+        "math": "27",
+        "errorType": "confused-median"
+      },
+      {
+        "display": "34",
+        "math": "34",
+        "errorType": "confused-median"
+      },
+      {
+        "display": "175",
+        "math": "175",
+        "errorType": "sum-not-mean"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.central.mean"
+      },
+      "confused-median": {
+        "key": "hint.confused-median"
+      },
+      "sum-not-mean": {
+        "key": "hint.sum-not-mean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 7
+          }
+        },
+        "math": "\\bar{x}=\\frac{44+27+23+34+32+7+8}{7}=\\frac{175}{7}=25"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.central-tendency/L2/golden/1",
+    "generator": "statistics.central-tendency",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5",
+      "US.CCSS.6.SP.A.3"
+    ],
+    "prompt": {
+      "key": "central.prompt.mean.3",
+      "params": {
+        "data": "69, 55, 94, 19, 18, 11, 33, 75, 76"
+      }
+    },
+    "params": {
+      "kind": "mean",
+      "data": [
+        69,
+        55,
+        94,
+        19,
+        18,
+        11,
+        33,
+        75,
+        76
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 50,
+        "den": 1
+      },
+      "display": "50",
+      "math": "50",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "450",
+        "math": "450",
+        "errorType": "sum-not-mean"
+      },
+      {
+        "display": "45",
+        "math": "45",
+        "errorType": "wrong-count"
+      },
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "confused-median"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.central.mean"
+      },
+      "sum-not-mean": {
+        "key": "hint.sum-not-mean"
+      },
+      "wrong-count": {
+        "key": "hint.wrong-count"
+      },
+      "confused-median": {
+        "key": "hint.confused-median"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 9
+          }
+        },
+        "math": "\\bar{x}=\\frac{69+55+94+19+18+11+33+75+76}{9}=\\frac{450}{9}=50"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.central-tendency/L2/golden/2",
+    "generator": "statistics.central-tendency",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5",
+      "US.CCSS.6.SP.A.3"
+    ],
+    "prompt": {
+      "key": "central.prompt.mean.1",
+      "params": {
+        "data": "70, 30, 12, 20, 72, 44, 28, 12, 18"
+      }
+    },
+    "params": {
+      "kind": "mean",
+      "data": [
+        70,
+        30,
+        12,
+        20,
+        72,
+        44,
+        28,
+        12,
+        18
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 34,
+        "den": 1
+      },
+      "display": "34",
+      "math": "34",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "28",
+        "math": "28",
+        "errorType": "confused-median"
+      },
+      {
+        "display": "72",
+        "math": "72",
+        "errorType": "confused-median"
+      },
+      {
+        "display": "306",
+        "math": "306",
+        "errorType": "sum-not-mean"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.central.mean"
+      },
+      "confused-median": {
+        "key": "hint.confused-median"
+      },
+      "sum-not-mean": {
+        "key": "hint.sum-not-mean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 9
+          }
+        },
+        "math": "\\bar{x}=\\frac{70+30+12+20+72+44+28+12+18}{9}=\\frac{306}{9}=34"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.central-tendency/L2/golden/3",
+    "generator": "statistics.central-tendency",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5",
+      "US.CCSS.6.SP.A.3"
+    ],
+    "prompt": {
+      "key": "central.prompt.mean.1",
+      "params": {
+        "data": "93, 38, 33, 67, 13, 12, 81, 79"
+      }
+    },
+    "params": {
+      "kind": "mean",
+      "data": [
+        93,
+        38,
+        33,
+        67,
+        13,
+        12,
+        81,
+        79
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 52,
+        "den": 1
+      },
+      "display": "52",
+      "math": "52",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "confused-median"
+      },
+      {
+        "display": "416",
+        "math": "416",
+        "errorType": "sum-not-mean"
+      },
+      {
+        "display": "51",
+        "math": "51",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.central.mean"
+      },
+      "confused-median": {
+        "key": "hint.confused-median"
+      },
+      "sum-not-mean": {
+        "key": "hint.sum-not-mean"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 8
+          }
+        },
+        "math": "\\bar{x}=\\frac{93+38+33+67+13+12+81+79}{8}=\\frac{416}{8}=52"
+      }
+    ]
+  }
+]

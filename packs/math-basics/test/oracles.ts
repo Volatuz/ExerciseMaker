@@ -178,4 +178,64 @@ export const slopeOracle: Oracle = (inst) => {
   return null;
 };
 
+// ---- central tendency ----
+/** Counting-based statistics: tallies instead of sorting, so the oracle shares no code path with the generator. */
+function tally(xs: number[]): Map<number, number> {
+  const t = new Map<number, number>();
+  for (const x of xs) t.set(x, (t.get(x) ?? 0) + 1);
+  return t;
+}
+/** k-th smallest (0-based) by walking the tally in increasing key order. */
+function kth(xs: number[], k: number): number {
+  const t = tally(xs);
+  const keys = [...t.keys()].sort((a, b) => a - b);
+  let seen = 0;
+  for (const key of keys) {
+    seen += t.get(key)!;
+    if (k < seen) return key;
+  }
+  throw new Error("k out of range");
+}
+
+export const centralOracle: Oracle = (inst) => {
+  const p = inst.params as { kind: string; data: number[]; mean?: number };
+  const xs = p.data;
+  if (!Array.isArray(xs) || xs.some((x) => !Number.isInteger(x) || x <= 0)) return "data must be positive integers";
+  const total = xs.reduce((a, b) => a + b, 0);
+  let expected: Q;
+  switch (p.kind) {
+    case "mean":
+      expected = q(total, xs.length);
+      break;
+    case "median": {
+      const n = xs.length;
+      expected = n % 2 ? q(kth(xs, (n - 1) / 2)) : q(kth(xs, n / 2 - 1) + kth(xs, n / 2), 2);
+      break;
+    }
+    case "mode": {
+      const t = tally(xs);
+      const top = Math.max(...t.values());
+      const modes = [...t.entries()].filter(([, c]) => c === top).map(([v]) => v);
+      if (modes.length !== 1 || top < 2) return `mode is not unique (${modes.join(", ")})`;
+      expected = q(modes[0]!);
+      break;
+    }
+    case "missing": {
+      if (!Number.isInteger(p.mean)) return "missing: mean must be an integer";
+      // brute force: the unique positive value v with (total + v) / (n + 1) = mean
+      let found: number | null = null;
+      for (let v = 1; v <= 1000; v++) if ((total + v) === p.mean! * (xs.length + 1)) found = v;
+      if (found === null) return "missing: no positive value gives that mean";
+      expected = q(found);
+      break;
+    }
+    default:
+      return `unknown kind ${p.kind}`;
+  }
+  if (expected[1] !== 1) return `answer ${expected[0]}/${expected[1]} is not an integer`;
+  if (inst.answer.kind !== "rational" || !qeq([inst.answer.value.num, inst.answer.value.den], expected)) return `answer != recomputed ${expected[0]}`;
+  for (const d of inst.distractors) if (qeq(parseQ(d.display), expected)) return `distractor ${d.display} equals the answer`;
+  return null;
+};
+
 export type { ExerciseInstance };
