@@ -1,0 +1,886 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "statistics.geometric-mean/L0/golden/1",
+    "generator": "statistics.geometric-mean",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "geometric-mean",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.geometric.prompt.1",
+      "params": {
+        "data": "16; 4",
+        "count": 2,
+        "rounding": "exact"
+      }
+    },
+    "math": "16,\\ 4",
+    "params": {
+      "values": [
+        16,
+        4
+      ],
+      "rounded": false
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 1
+      },
+      "display": "8",
+      "math": "8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4.47",
+        "math": "4.47",
+        "errorType": "root-of-sum"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "used-arithmetic-mean"
+      },
+      {
+        "display": "32",
+        "math": "32",
+        "errorType": "divided-instead-of-root"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.geometric"
+      },
+      "root-of-sum": {
+        "key": "hint.root-of-sum"
+      },
+      "used-arithmetic-mean": {
+        "key": "hint.used-arithmetic-mean"
+      },
+      "divided-instead-of-root": {
+        "key": "hint.divided-instead-of-root"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.geometric.step.formula"
+        },
+        "math": "G=\\sqrt[n]{x_1\\cdot x_2\\cdots x_n}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 2
+          }
+        },
+        "math": "G=\\sqrt[2]{16\\cdot 4}=\\sqrt[2]{64}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.geometric-mean/L0/golden/2",
+    "generator": "statistics.geometric-mean",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "geometric-mean",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.geometric.prompt.1",
+      "params": {
+        "data": "45; 80",
+        "count": 2,
+        "rounding": "exact"
+      }
+    },
+    "math": "45,\\ 80",
+    "params": {
+      "values": [
+        45,
+        80
+      ],
+      "rounded": false
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 60,
+        "den": 1
+      },
+      "display": "60",
+      "math": "60",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "15.33",
+        "math": "15.33",
+        "errorType": "wrong-root-index"
+      },
+      {
+        "display": "11.18",
+        "math": "11.18",
+        "errorType": "root-of-sum"
+      },
+      {
+        "display": "62.50",
+        "math": "62.50",
+        "errorType": "used-arithmetic-mean"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.geometric"
+      },
+      "wrong-root-index": {
+        "key": "hint.wrong-root-index"
+      },
+      "root-of-sum": {
+        "key": "hint.root-of-sum"
+      },
+      "used-arithmetic-mean": {
+        "key": "hint.used-arithmetic-mean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.geometric.step.formula"
+        },
+        "math": "G=\\sqrt[n]{x_1\\cdot x_2\\cdots x_n}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 2
+          }
+        },
+        "math": "G=\\sqrt[2]{45\\cdot 80}=\\sqrt[2]{3600}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.geometric-mean/L0/golden/3",
+    "generator": "statistics.geometric-mean",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "geometric-mean",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.geometric.prompt.1",
+      "params": {
+        "data": "20; 80",
+        "count": 2,
+        "rounding": "exact"
+      }
+    },
+    "math": "20,\\ 80",
+    "params": {
+      "values": [
+        20,
+        80
+      ],
+      "rounded": false
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 40,
+        "den": 1
+      },
+      "display": "40",
+      "math": "40",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "11.70",
+        "math": "11.70",
+        "errorType": "wrong-root-index"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "root-of-sum"
+      },
+      {
+        "display": "50",
+        "math": "50",
+        "errorType": "used-arithmetic-mean"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.geometric"
+      },
+      "wrong-root-index": {
+        "key": "hint.wrong-root-index"
+      },
+      "root-of-sum": {
+        "key": "hint.root-of-sum"
+      },
+      "used-arithmetic-mean": {
+        "key": "hint.used-arithmetic-mean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.geometric.step.formula"
+        },
+        "math": "G=\\sqrt[n]{x_1\\cdot x_2\\cdots x_n}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 2
+          }
+        },
+        "math": "G=\\sqrt[2]{20\\cdot 80}=\\sqrt[2]{1600}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.geometric-mean/L1/golden/1",
+    "generator": "statistics.geometric-mean",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "geometric-mean",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.geometric.prompt.1",
+      "params": {
+        "data": "27; 30; 4",
+        "count": 3,
+        "rounding": "round"
+      }
+    },
+    "math": "27,\\ 30,\\ 4",
+    "params": {
+      "values": [
+        27,
+        30,
+        4
+      ],
+      "rounded": true
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 74,
+        "den": 5
+      },
+      "display": "14.80",
+      "math": "14.80",
+      "equivalence": "decimal",
+      "tolerance": 0.01
+    },
+    "distractors": [
+      {
+        "display": "20.33",
+        "math": "20.33",
+        "errorType": "used-arithmetic-mean"
+      },
+      {
+        "display": "56.92",
+        "math": "56.92",
+        "errorType": "wrong-root-index"
+      },
+      {
+        "display": "7.81",
+        "math": "7.81",
+        "errorType": "root-of-sum"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.geometric"
+      },
+      "used-arithmetic-mean": {
+        "key": "hint.used-arithmetic-mean"
+      },
+      "wrong-root-index": {
+        "key": "hint.wrong-root-index"
+      },
+      "root-of-sum": {
+        "key": "hint.root-of-sum"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.geometric.step.formula"
+        },
+        "math": "G=\\sqrt[n]{x_1\\cdot x_2\\cdots x_n}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 3
+          }
+        },
+        "math": "G=\\sqrt[3]{27\\cdot 30\\cdot 4}=\\sqrt[3]{3240}"
+      },
+      {
+        "message": {
+          "key": "means.step.round",
+          "params": {
+            "value": "14.80"
+          }
+        },
+        "math": "\\approx 14.80"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.geometric-mean/L1/golden/2",
+    "generator": "statistics.geometric-mean",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "geometric-mean",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.geometric.prompt.4",
+      "params": {
+        "data": "29; 27; 4",
+        "count": 3,
+        "rounding": "round"
+      }
+    },
+    "math": "29,\\ 27,\\ 4",
+    "params": {
+      "values": [
+        29,
+        27,
+        4
+      ],
+      "rounded": true
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1463,
+        "den": 100
+      },
+      "display": "14.63",
+      "math": "14.63",
+      "equivalence": "decimal",
+      "tolerance": 0.01
+    },
+    "distractors": [
+      {
+        "display": "20.00",
+        "math": "20.00",
+        "errorType": "used-arithmetic-mean"
+      },
+      {
+        "display": "7.75",
+        "math": "7.75",
+        "errorType": "root-of-sum"
+      },
+      {
+        "display": "55.96",
+        "math": "55.96",
+        "errorType": "wrong-root-index"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.geometric"
+      },
+      "used-arithmetic-mean": {
+        "key": "hint.used-arithmetic-mean"
+      },
+      "root-of-sum": {
+        "key": "hint.root-of-sum"
+      },
+      "wrong-root-index": {
+        "key": "hint.wrong-root-index"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.geometric.step.formula"
+        },
+        "math": "G=\\sqrt[n]{x_1\\cdot x_2\\cdots x_n}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 3
+          }
+        },
+        "math": "G=\\sqrt[3]{29\\cdot 27\\cdot 4}=\\sqrt[3]{3132}"
+      },
+      {
+        "message": {
+          "key": "means.step.round",
+          "params": {
+            "value": "14.63"
+          }
+        },
+        "math": "\\approx 14.63"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.geometric-mean/L1/golden/3",
+    "generator": "statistics.geometric-mean",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "geometric-mean",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.geometric.prompt.3",
+      "params": {
+        "data": "19; 4; 23; 18",
+        "count": 4,
+        "rounding": "round"
+      }
+    },
+    "math": "19,\\ 4,\\ 23,\\ 18",
+    "params": {
+      "values": [
+        19,
+        4,
+        23,
+        18
+      ],
+      "rounded": true
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 333,
+        "den": 25
+      },
+      "display": "13.32",
+      "math": "13.32",
+      "equivalence": "decimal",
+      "tolerance": 0.01
+    },
+    "distractors": [
+      {
+        "display": "177.38",
+        "math": "177.38",
+        "errorType": "wrong-root-index"
+      },
+      {
+        "display": "16.00",
+        "math": "16.00",
+        "errorType": "used-arithmetic-mean"
+      },
+      {
+        "display": "8.00",
+        "math": "8.00",
+        "errorType": "root-of-sum"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.geometric"
+      },
+      "wrong-root-index": {
+        "key": "hint.wrong-root-index"
+      },
+      "used-arithmetic-mean": {
+        "key": "hint.used-arithmetic-mean"
+      },
+      "root-of-sum": {
+        "key": "hint.root-of-sum"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.geometric.step.formula"
+        },
+        "math": "G=\\sqrt[n]{x_1\\cdot x_2\\cdots x_n}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 4
+          }
+        },
+        "math": "G=\\sqrt[4]{19\\cdot 4\\cdot 23\\cdot 18}=\\sqrt[4]{31464}"
+      },
+      {
+        "message": {
+          "key": "means.step.round",
+          "params": {
+            "value": "13.32"
+          }
+        },
+        "math": "\\approx 13.32"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.geometric-mean/L2/golden/1",
+    "generator": "statistics.geometric-mean",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "geometric-mean",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.geometric.prompt.3",
+      "params": {
+        "data": "10; 32; 6; 33.6; 6",
+        "count": 5,
+        "rounding": "round"
+      }
+    },
+    "math": "10,\\ 32,\\ 6,\\ 33.6,\\ 6",
+    "params": {
+      "values": [
+        10,
+        32,
+        6,
+        33.6,
+        6
+      ],
+      "rounded": true
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1311,
+        "den": 100
+      },
+      "display": "13.11",
+      "math": "13.11",
+      "equivalence": "decimal",
+      "tolerance": 0.01
+    },
+    "distractors": [
+      {
+        "display": "622.15",
+        "math": "622.15",
+        "errorType": "wrong-root-index"
+      },
+      {
+        "display": "9.36",
+        "math": "9.36",
+        "errorType": "root-of-sum"
+      },
+      {
+        "display": "17.52",
+        "math": "17.52",
+        "errorType": "used-arithmetic-mean"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.geometric"
+      },
+      "wrong-root-index": {
+        "key": "hint.wrong-root-index"
+      },
+      "root-of-sum": {
+        "key": "hint.root-of-sum"
+      },
+      "used-arithmetic-mean": {
+        "key": "hint.used-arithmetic-mean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.geometric.step.formula"
+        },
+        "math": "G=\\sqrt[n]{x_1\\cdot x_2\\cdots x_n}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 5
+          }
+        },
+        "math": "G=\\sqrt[5]{10\\cdot 32\\cdot 6\\cdot 33.6\\cdot 6}=\\sqrt[5]{387072}"
+      },
+      {
+        "message": {
+          "key": "means.step.round",
+          "params": {
+            "value": "13.11"
+          }
+        },
+        "math": "\\approx 13.11"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.geometric-mean/L2/golden/2",
+    "generator": "statistics.geometric-mean",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "geometric-mean",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.geometric.prompt.2",
+      "params": {
+        "data": "7; 37; 9; 16; 12; 7.4",
+        "count": 6,
+        "rounding": "round"
+      }
+    },
+    "math": "7,\\ 37,\\ 9,\\ 16,\\ 12,\\ 7.4",
+    "params": {
+      "values": [
+        7,
+        37,
+        9,
+        16,
+        12,
+        7.4
+      ],
+      "rounded": true
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1221,
+        "den": 100
+      },
+      "display": "12.21",
+      "math": "12.21",
+      "equivalence": "decimal",
+      "tolerance": 0.01
+    },
+    "distractors": [
+      {
+        "display": "9.40",
+        "math": "9.40",
+        "errorType": "root-of-sum"
+      },
+      {
+        "display": "14.73",
+        "math": "14.73",
+        "errorType": "used-arithmetic-mean"
+      },
+      {
+        "display": "1819.86",
+        "math": "1819.86",
+        "errorType": "wrong-root-index"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.geometric"
+      },
+      "root-of-sum": {
+        "key": "hint.root-of-sum"
+      },
+      "used-arithmetic-mean": {
+        "key": "hint.used-arithmetic-mean"
+      },
+      "wrong-root-index": {
+        "key": "hint.wrong-root-index"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.geometric.step.formula"
+        },
+        "math": "G=\\sqrt[n]{x_1\\cdot x_2\\cdots x_n}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 6
+          }
+        },
+        "math": "G=\\sqrt[6]{7\\cdot 37\\cdot 9\\cdot 16\\cdot 12\\cdot 7.4}=\\sqrt[6]{3311884.8}"
+      },
+      {
+        "message": {
+          "key": "means.step.round",
+          "params": {
+            "value": "12.21"
+          }
+        },
+        "math": "\\approx 12.21"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "statistics.geometric-mean/L2/golden/3",
+    "generator": "statistics.geometric-mean",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "geometric-mean",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.geometric.prompt.4",
+      "params": {
+        "data": "28; 35; 16.4; 13; 13",
+        "count": 5,
+        "rounding": "round"
+      }
+    },
+    "math": "28,\\ 35,\\ 16.4,\\ 13,\\ 13",
+    "params": {
+      "values": [
+        28,
+        35,
+        16.4,
+        13,
+        13
+      ],
+      "rounded": true
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 387,
+        "den": 20
+      },
+      "display": "19.35",
+      "math": "19.35",
+      "equivalence": "decimal",
+      "tolerance": 0.01
+    },
+    "distractors": [
+      {
+        "display": "21.08",
+        "math": "21.08",
+        "errorType": "used-arithmetic-mean"
+      },
+      {
+        "display": "10.27",
+        "math": "10.27",
+        "errorType": "root-of-sum"
+      },
+      {
+        "display": "1648.08",
+        "math": "1648.08",
+        "errorType": "wrong-root-index"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.geometric"
+      },
+      "used-arithmetic-mean": {
+        "key": "hint.used-arithmetic-mean"
+      },
+      "root-of-sum": {
+        "key": "hint.root-of-sum"
+      },
+      "wrong-root-index": {
+        "key": "hint.wrong-root-index"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.geometric.step.formula"
+        },
+        "math": "G=\\sqrt[n]{x_1\\cdot x_2\\cdots x_n}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 5
+          }
+        },
+        "math": "G=\\sqrt[5]{28\\cdot 35\\cdot 16.4\\cdot 13\\cdot 13}=\\sqrt[5]{2716168}"
+      },
+      {
+        "message": {
+          "key": "means.step.round",
+          "params": {
+            "value": "19.35"
+          }
+        },
+        "math": "\\approx 19.35"
+      }
+    ]
+  }
+]

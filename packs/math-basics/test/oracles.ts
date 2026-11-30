@@ -178,4 +178,52 @@ export const slopeOracle: Oracle = (inst) => {
   return null;
 };
 
+// ---- means: exact rational arithmetic where possible, logarithms for the geometric mean ----
+/** Data values have at most one decimal place; read them as exact tenths. */
+const tenths = (x: number): Q => q(Math.round(x * 10), 10);
+
+function meanCheck(inst: ExerciseInstance, compute: (xs: number[]) => { exactInt: (k: number) => boolean; approx: number }): string | null {
+  const p = inst.params as { values: number[]; rounded: boolean };
+  const xs = p.values;
+  if (!Array.isArray(xs) || xs.length < 2) return "need at least two values";
+  if (xs.some((x) => !(x > 0) || Math.abs(x * 10 - Math.round(x * 10)) > 1e-9)) return "values must be positive with at most one decimal";
+  if (xs.every((x) => x === xs[0])) return "all values equal (degenerate)";
+  if (p.rounded !== (inst.level !== 0)) return "rounding must be off at level 0 and on above it";
+  if (inst.level === 0 && xs.some((x) => !Number.isInteger(x))) return "level 0 must use whole numbers";
+  if (inst.level === 2 && xs.length < 5) return "level 2 needs at least five values";
+  if (inst.answer.kind !== "rational") return "answer must be rational";
+  const a = inst.answer.value;
+  const { exactInt, approx } = compute(xs);
+  if (!p.rounded) {
+    if (a.den !== 1) return `level 0 answer ${a.num}/${a.den} is not an integer`;
+    if (!exactInt(a.num)) return `answer ${a.num} is not the exact mean`;
+    return null;
+  }
+  if (inst.answer.equivalence !== "decimal") return "rounded answers need decimal equivalence";
+  if (a.den !== 100 && 100 % a.den !== 0) return "answer is not given to hundredths";
+  if (Math.abs(a.num / a.den - approx) > 0.005 + 1e-9) return `answer ${a.num / a.den} is not ${approx} rounded to 2 decimals`;
+  for (const d of inst.distractors) if (Math.abs(Number(d.display) - approx) <= 0.01) return `distractor ${d.display} is within tolerance of ${approx}`;
+  return null;
+}
+
+export const geometricMeanOracle: Oracle = (inst) =>
+  meanCheck(inst, (xs) => ({
+    // exact check for integers: k^n equals the product, in BigInt
+    exactInt: (k) => BigInt(k) ** BigInt(xs.length) === xs.reduce((acc, x) => acc * BigInt(x), 1n),
+    approx: Math.exp(xs.reduce((s, x) => s + Math.log(x), 0) / xs.length),
+  }));
+
+export const harmonicMeanOracle: Oracle = (inst) =>
+  meanCheck(inst, (xs) => {
+    const recSum = xs.reduce<Q>((s, x) => qadd(s, qdiv(q(1), tenths(x))), q(0));
+    const h = qdiv(q(xs.length), recSum);
+    return { exactInt: (k) => qeq(h, q(k)), approx: h[0] / h[1] };
+  });
+
+export const quadraticMeanOracle: Oracle = (inst) =>
+  meanCheck(inst, (xs) => {
+    const ms = qdiv(xs.reduce<Q>((s, x) => qadd(s, qmul(tenths(x), tenths(x))), q(0)), q(xs.length));
+    return { exactInt: (k) => qeq(q(k * k), ms), approx: Math.sqrt(ms[0] / ms[1]) };
+  });
+
 export type { ExerciseInstance };
