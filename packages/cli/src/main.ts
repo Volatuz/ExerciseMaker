@@ -5,9 +5,9 @@ import { parseArgs } from "node:util";
 import { generate, LEVELS } from "@exammaker/core";
 import type { ExerciseDefinition, ExerciseInstance, Level } from "@exammaker/core";
 import { renderSvg } from "@exammaker/figures";
-import { Catalog } from "@exammaker/i18n";
 import { pack } from "@exammaker/pack-math-basics";
 import { renderExamHtml } from "@exammaker/render-web";
+import { buildCatalog, formatText } from "./text.js";
 
 const USAGE = `exammaker <command> [options]
 
@@ -28,8 +28,7 @@ Options (generate, exam)
   --key            exam: append the answer key
 `;
 
-const catalog = new Catalog("en");
-for (const [locale, messages] of Object.entries(pack.locales)) catalog.register(locale, messages);
+const catalog = buildCatalog();
 
 function select(topic: string): ExerciseDefinition[] {
   if (topic === "all") return pack.generators;
@@ -88,10 +87,7 @@ function main(argv: string[]): number {
 
   if (command === "generate") {
     if (values.text) {
-      items.forEach((it, i) => {
-        console.log(`${i + 1}. ${catalog.t(it.prompt, locale)}${it.math ? `   [${it.math}]` : ""}`);
-        console.log(`   answer: ${it.answer.kind === "multi" ? "(multi)" : it.answer.display}   distractors: ${it.distractors.map((d) => d.display).join(" | ")}`);
-      });
+      for (const line of formatText(items, catalog, locale)) console.log(line);
     } else {
       console.log(JSON.stringify(items, null, 2));
     }
@@ -101,7 +97,7 @@ function main(argv: string[]): number {
   if (command === "exam") {
     const out = values.out as string;
     mkdirSync(dirname(out), { recursive: true });
-    const html = renderExamHtml(items, { title: "ExamMaker sample exam", locale, catalog, answerKey: values.key });
+    const html = renderExamHtml(items, { title: catalog.t({ key: "cli.examTitle" }, locale), locale, catalog, answerKey: values.key });
     writeFileSync(out, html);
     console.error(`wrote ${out} (${items.length} questions). PDF export is a stub in M0: open the HTML and print to PDF.`);
     return 0;
