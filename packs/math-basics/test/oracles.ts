@@ -226,4 +226,210 @@ export const quadraticMeanOracle: Oracle = (inst) =>
     return { exactInt: (k) => qeq(q(k * k), ms), approx: Math.sqrt(ms[0] / ms[1]) };
   });
 
+// ---- central tendency ----
+/** Counting-based statistics: tallies instead of sorting, so the oracle shares no code path with the generator. */
+function tally(xs: number[]): Map<number, number> {
+  const t = new Map<number, number>();
+  for (const x of xs) t.set(x, (t.get(x) ?? 0) + 1);
+  return t;
+}
+/** k-th smallest (0-based) by walking the tally in increasing key order. */
+function kth(xs: number[], k: number): number {
+  const t = tally(xs);
+  const keys = [...t.keys()].sort((a, b) => a - b);
+  let seen = 0;
+  for (const key of keys) {
+    seen += t.get(key)!;
+    if (k < seen) return key;
+  }
+  throw new Error("k out of range");
+}
+
+export const centralOracle: Oracle = (inst) => {
+  const p = inst.params as { kind: string; data: number[]; mean?: number };
+  const xs = p.data;
+  if (!Array.isArray(xs) || xs.some((x) => !Number.isInteger(x) || x <= 0)) return "data must be positive integers";
+  const total = xs.reduce((a, b) => a + b, 0);
+  let expected: Q;
+  switch (p.kind) {
+    case "mean":
+      expected = q(total, xs.length);
+      break;
+    case "median": {
+      const n = xs.length;
+      expected = n % 2 ? q(kth(xs, (n - 1) / 2)) : q(kth(xs, n / 2 - 1) + kth(xs, n / 2), 2);
+      break;
+    }
+    case "mode": {
+      const t = tally(xs);
+      const top = Math.max(...t.values());
+      const modes = [...t.entries()].filter(([, c]) => c === top).map(([v]) => v);
+      if (modes.length !== 1 || top < 2) return `mode is not unique (${modes.join(", ")})`;
+      expected = q(modes[0]!);
+      break;
+    }
+    case "missing": {
+      if (!Number.isInteger(p.mean)) return "missing: mean must be an integer";
+      // brute force: the unique positive value v with (total + v) / (n + 1) = mean
+      let found: number | null = null;
+      for (let v = 1; v <= 1000; v++) if ((total + v) === p.mean! * (xs.length + 1)) found = v;
+      if (found === null) return "missing: no positive value gives that mean";
+      expected = q(found);
+      break;
+    }
+    default:
+      return `unknown kind ${p.kind}`;
+  }
+  if (expected[1] !== 1) return `answer ${expected[0]}/${expected[1]} is not an integer`;
+  if (inst.answer.kind !== "rational" || !qeq([inst.answer.value.num, inst.answer.value.den], expected)) return `answer != recomputed ${expected[0]}`;
+  for (const d of inst.distractors) if (qeq(parseQ(d.display), expected)) return `distractor ${d.display} equals the answer`;
+  return null;
+};
+
+// ---- range ----
+export const rangeOracle: Oracle = (inst) => {
+  const p = inst.params as { kind: string; data: number[]; range?: number };
+  const xs = p.data;
+  // one pass, no Math.max/min: track extremes by comparison
+  let hi = -Infinity, lo = Infinity;
+  for (const x of xs) {
+    if (x > hi) hi = x;
+    if (x < lo) lo = x;
+  }
+  let expected: number;
+  if (p.kind === "basic" || p.kind === "temps") {
+    expected = hi - lo;
+    if (p.kind === "temps" && lo >= 0) return "temperature data must include a negative value";
+    if (p.kind === "basic" && lo <= 0) return "basic data must be positive";
+  } else {
+    // brute force the extra value over a wide window and require exactly one fit that is a strict extreme
+    const fits: number[] = [];
+    for (let v = -500; v <= 500; v++) {
+      const all = [...xs, v];
+      let h = -Infinity, l = Infinity;
+      for (const x of all) {
+        if (x > h) h = x;
+        if (x < l) l = x;
+      }
+      const strict = p.kind === "greater" ? v > hi : v < lo;
+      if (strict && h - l === p.range) fits.push(v);
+    }
+    if (fits.length !== 1) return `expected one fitting value, found ${fits.length}`;
+    expected = fits[0]!;
+  }
+  if (inst.answer.kind !== "rational" || !qeq([inst.answer.value.num, inst.answer.value.den], q(expected))) return `answer != recomputed ${expected}`;
+  for (const d of inst.distractors) if (qeq(parseQ(d.display), q(expected))) return `distractor ${d.display} equals the answer`;
+  return null;
+};
+
+// ---- probability ----
+/** Enumerate the sample space explicitly and count, independent of the generator's arithmetic. */
+export const probabilityOracle: Oracle = (inst) => {
+  const p = inst.params as Record<string, any>;
+  let space: unknown[];
+  let hit: (o: any) => boolean;
+  switch (p.kind) {
+    case "bag":
+    case "bag-not": {
+      space = [];
+      for (const color of ["red", "blue", "green"]) for (let i = 0; i < p.counts[color]; i++) space.push(color);
+      hit = p.kind === "bag" ? (o) => o === p.color : (o) => o !== p.color;
+      break;
+    }
+    case "die": {
+      space = [1, 2, 3, 4, 5, 6];
+      const primes = new Set([2, 3, 5]);
+      const tests: Record<string, (x: number) => boolean> = {
+        even: (x) => x % 2 === 0, odd: (x) => x % 2 !== 0, gt: (x) => x > p.k, atmost: (x) => x <= p.k, mult3: (x) => x % 3 === 0, prime: (x) => primes.has(x),
+      };
+      if (!tests[p.event]) return `unknown die event ${p.event}`;
+      hit = tests[p.event]!;
+      break;
+    }
+    case "cards": {
+      space = Array.from({ length: p.n }, (_, i) => i + 1);
+      hit = p.event === "mult" ? (x) => x % p.m === 0 : (x) => x > p.k;
+      break;
+    }
+    case "two-dice": {
+      space = [];
+      for (const a of [1, 2, 3, 4, 5, 6]) for (const b of [1, 2, 3, 4, 5, 6]) space.push(a + b);
+      hit = p.event === "eq" ? (x) => x === p.s : (x) => x > p.s;
+      break;
+    }
+    default:
+      return `unknown kind ${p.kind}`;
+  }
+  const fav = space.filter(hit).length;
+  if (fav === 0 || fav === space.length) return "event is impossible or certain";
+  const expected = q(fav, space.length);
+  if (inst.answer.kind !== "rational" || !qeq([inst.answer.value.num, inst.answer.value.den], expected)) return `answer != recomputed ${expected.join("/")}`;
+  for (const d of inst.distractors) {
+    const v = parseQ(d.display);
+    if (qeq(v, expected)) return `distractor ${d.display} equals the answer`;
+    if (v[0] <= 0 || v[0] >= v[1]) return `distractor ${d.display} is not a probability strictly between 0 and 1`;
+  }
+  return null;
+};
+
+// ---- permutations ----
+/** Count arrangements by explicit enumeration (small n) so no factorial formula is shared with the generator. */
+function countSequences(pool: string[], len: number, reuse: boolean, accept: (seq: string[]) => boolean = () => true): number {
+  let total = 0;
+  const seen = new Set<string>();
+  const walk = (seq: string[], left: string[]) => {
+    if (seq.length === len) {
+      const key = seq.join(" ");
+      if (!seen.has(key) && accept(seq)) total++;
+      seen.add(key);
+      return;
+    }
+    left.forEach((x, i) => walk([...seq, x], reuse ? left : [...left.slice(0, i), ...left.slice(i + 1)]));
+  };
+  walk([], pool);
+  return total;
+}
+
+export const permutationsOracle: Oracle = (inst) => {
+  const p = inst.params as Record<string, any>;
+  const items = (n: number) => Array.from({ length: n }, (_, i) => `i${i}`);
+  let expected: number;
+  switch (p.kind) {
+    case "arrange":
+      expected = countSequences(items(p.n), p.n, false);
+      break;
+    case "podium":
+      // product of choices, cross-checked by enumeration when small enough
+      expected = 1;
+      for (let i = 0; i < p.r; i++) expected *= p.n - i;
+      if (p.n <= 9 && countSequences(items(p.n), p.r, false) !== expected) return "podium: enumeration disagrees";
+      break;
+    case "codes":
+      expected = countSequences(items(p.k), p.r, true);
+      break;
+    case "repeated": {
+      const letters = String(p.letters).split(", ");
+      if (letters.length !== p.n) return "repeated: letter count mismatch";
+      if (new Set(letters).size === letters.length) return "repeated: no letter repeats";
+      expected = countSequences(letters, letters.length, false);
+      break;
+    }
+    case "together":
+      expected = countSequences(items(p.n), p.n, false, (s) => Math.abs(s.indexOf("i0") - s.indexOf("i1")) === 1);
+      break;
+    case "unknown": {
+      const fits: number[] = [];
+      for (let n = 2; n <= 200; n++) if (n * (n - 1) === p.v) fits.push(n);
+      if (fits.length !== 1) return `unknown: ${fits.length} solutions`;
+      expected = fits[0]!;
+      break;
+    }
+    default:
+      return `unknown kind ${p.kind}`;
+  }
+  if (inst.answer.kind !== "rational" || !qeq([inst.answer.value.num, inst.answer.value.den], q(expected))) return `answer != recomputed ${expected}`;
+  for (const d of inst.distractors) if (qeq(parseQ(d.display), q(expected))) return `distractor ${d.display} equals the answer`;
+  return null;
+};
+
 export type { ExerciseInstance };

@@ -4,8 +4,8 @@ import { checkDeterminism, fuzz, variety } from "@exammaker/verify";
 import { generate, LEVELS } from "@exammaker/core";
 import type { ExerciseDefinition } from "@exammaker/core";
 import { pack } from "../src/index.js";
-import { combinations, geometricMean, harmonicMean, linearEquations, quadraticMean, slopeTwoPoints } from "../src/index.js";
-import { combinationsOracle, geometricMeanOracle, harmonicMeanOracle, linearOracle, quadraticMeanOracle, slopeOracle } from "./oracles.js";
+import { centralTendency, combinations, geometricMean, harmonicMean, linearEquations, permutations, probability, quadraticMean, range, slopeTwoPoints } from "../src/index.js";
+import { centralOracle, combinationsOracle, geometricMeanOracle, harmonicMeanOracle, linearOracle, permutationsOracle, probabilityOracle, quadraticMeanOracle, rangeOracle, slopeOracle } from "./oracles.js";
 
 const catalog = new Catalog("en");
 for (const [loc, msgs] of Object.entries(pack.locales)) catalog.register(loc, msgs);
@@ -19,6 +19,10 @@ const cases = [
   { def: geometricMean, oracle: geometricMeanOracle, minDistinct: [500, 1500, 1500] },
   { def: harmonicMean, oracle: harmonicMeanOracle, minDistinct: [500, 1500, 1500] },
   { def: quadraticMean, oracle: quadraticMeanOracle, minDistinct: [300, 1500, 1500] },
+  { def: centralTendency, oracle: centralOracle, minDistinct: [1500, 1500, 1500] },
+  { def: range, oracle: rangeOracle, minDistinct: [1500, 1500, 1500] },
+  { def: probability, oracle: probabilityOracle, minDistinct: [800, 1000, 1100] },
+  { def: permutations, oracle: permutationsOracle, minDistinct: [20, 70, 300] },
 ] satisfies { def: ExerciseDefinition; oracle: typeof combinationsOracle; minDistinct: number[] }[];
 
 describe.each(cases)("$def.id", ({ def, oracle, minDistinct }) => {
@@ -79,6 +83,28 @@ describe("generator coverage", () => {
     const kinds = new Set<string>();
     for (const level of LEVELS) for (let i = 0; i < 300; i++) kinds.add(String(generate(combinations, { seed: i, level }).params.kind));
     expect([...kinds].sort()).toEqual(["atleast", "context", "diagonals", "groups", "notation", "pairs", "unknown"]);
+  });
+  it("central tendency reaches every kind, with the missing-value kind at level 2 only", () => {
+    const byLevel = LEVELS.map((level) => new Set(Array.from({ length: 200 }, (_, i) => String(generate(centralTendency, { seed: i, level }).params.kind))));
+    expect([...byLevel[0]!].sort()).toEqual(["mean", "median", "mode"]);
+    expect([...byLevel[1]!].sort()).toEqual(["mean", "median", "mode"]);
+    expect([...byLevel[2]!].sort()).toEqual(["mean", "median", "missing"]);
+  });
+  it("range uses negative temperatures from level 1 and unknown extremes at level 2", () => {
+    const kinds = (level: 0 | 1 | 2) => [...new Set(Array.from({ length: 300 }, (_, i) => String(generate(range, { seed: i, level }).params.kind)))].sort();
+    expect(kinds(0)).toEqual(["basic"]);
+    expect(kinds(1)).toEqual(["temps"]);
+    expect(kinds(2)).toEqual(["greater", "smaller", "temps"]);
+  });
+  it("probability reaches every kind and every die and two-dice event", () => {
+    const seen = new Set<string>();
+    for (const level of LEVELS) for (let i = 0; i < 400; i++) { const p = generate(probability, { seed: i, level }).params; seen.add(`${p.kind}:${p.event ?? p.color ?? ""}`); }
+    for (const k of ["die:even", "die:odd", "die:gt", "die:atmost", "die:mult3", "die:prime", "cards:mult", "cards:gt", "two-dice:eq", "two-dice:gt", "bag:red", "bag-not:green"]) expect(seen, k).toContain(k);
+  });
+  it("permutations reaches every kind", () => {
+    const kinds = new Set<string>();
+    for (const level of LEVELS) for (let i = 0; i < 300; i++) kinds.add(String(generate(permutations, { seed: i, level }).params.kind));
+    expect([...kinds].sort()).toEqual(["arrange", "codes", "podium", "repeated", "together", "unknown"]);
   });
   it("slope reaches horizontal and vertical lines at level 2 only", () => {
     const cases = (level: 0 | 1 | 2) => new Set(Array.from({ length: 400 }, (_, i) => String(generate(slopeTwoPoints, { seed: i, level }).params.case)));
