@@ -16,7 +16,7 @@ This page is a stub; a generated JSON Schema is planned for M1.
 | `figure` | `FigureSpec`? | Declarative figure, see below. |
 | `params` | object | Raw parameters the generator drew. Independent checkers recompute the answer from these. |
 | `answer` | `Answer` | See below. |
-| `distractors` | `{display, math?, errorType}[]` | Plausible wrong answers; each tagged with the mistake that produces it. |
+| `distractors` | `{display, math?, displayMessage?, errorType}[]` | Plausible wrong answers; each tagged with the mistake that produces it. |
 | `hints` | `Record<errorType, MessageRef>` | One hint per error type present in `distractors`, plus optional `general`. |
 | `solution` | `{message, math?}[]` | Worked steps. |
 
@@ -25,13 +25,18 @@ This page is a stub; a generated JSON Schema is planned for M1.
 ```ts
 type Answer =
   | { kind: "rational"; value: {num, den}; display; math?; equivalence: "value" | "reduced" | "decimal"; tolerance? }
-  | { kind: "keyword";  accepted: string[]; display }
+  | { kind: "keyword";  accepted: string[]; display; displayMessage? }
   | { kind: "expression"; canonical; display; math?; equivalence: "normalized-string" | "symbolic" }  // symbolic: M1
   | { kind: "multi"; parts: { label; answer: Answer }[] }
 ```
 
 Equivalence rules (`checkAnswer` in core): `value` accepts any equal form (`1/2`, `2/4`, `0.5`, `0,5`, `\frac{1}{2}`);
 `reduced` accepts only integers and lowest-terms fractions; `decimal` accepts within `tolerance`.
+
+Word-valued answers and options (for example a slope that is "undefined") carry a `displayMessage`: renderers show
+that message in the reader's language, while `display` stays the stable English text used for ordering, comparison
+and tests. The verify harness rejects any answer or option whose `display` contains a word (three or more letters)
+without a `displayMessage`. Numbers, fractions and single-letter variables (`x = 3`) need none.
 
 ## FigureSpec
 

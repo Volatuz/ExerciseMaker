@@ -35,6 +35,11 @@ export class Catalog {
     return this.locales.get(locale)?.[key] ?? this.locales.get(this.fallback)?.[key];
   }
 
+  /** Text to show for an answer or option: its `displayMessage` in this locale if it has one, else its `display`. */
+  display(item: { display: string; displayMessage?: MessageRef }, locale = this.fallback): string {
+    return item.displayMessage ? this.t(item.displayMessage, locale) : item.display;
+  }
+
   /** Render a message reference. Throws on a missing key: untranslated prompts must never ship silently. */
   t(ref: MessageRef, locale = this.fallback): string {
     const template = this.raw(ref.key, locale);
