@@ -92,11 +92,9 @@ describe("UI catalog", () => {
     }
   });
 
-  it("names the M0 generators, every level and every locale", () => {
-    // Generators added later fall back to their English description until they get a ui.generatorName.* entry.
-    const m0 = ["combinatorics.combinations", "algebra.linear-equations", "geometry.slope-two-points"];
+  it("names every generator, every level and every locale", () => {
     for (const l of locales) {
-      for (const id of m0) expect(uiLocales[l]![`ui.generatorName.${id}`], `${l} ${id}`).toBeTruthy();
+      for (const id of generators.map((g) => g.id)) expect(uiLocales[l]![`ui.generatorName.${id}`], `${l} ${id}`).toBeTruthy();
       for (const lv of LEVELS) expect(uiLocales[l]![`ui.level.${lv}`]).toBeTruthy();
       for (const other of locales) expect(uiLocales[l]![`ui.locale.${other}`]).toBeTruthy();
     }
