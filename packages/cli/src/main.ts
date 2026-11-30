@@ -66,7 +66,7 @@ function main(argv: string[]): number {
   const level = Number(values.level);
   if (!LEVELS.includes(level as Level)) throw new Error(`--level must be 0, 1 or 2 (got "${values.level}")`);
   const n = Number(values.n);
-  if (!Number.isInteger(n) || n < 1 || n > 1000) throw new Error(`--n must be an integer from 1 to 1000`);
+  if (!Number.isInteger(n) || n < 1 || n > 1000) throw new Error("--n must be an integer from 1 to 1000");
   const locale = values.locale as string;
   if (!catalog.localesAvailable().includes(locale)) throw new Error(`Unknown locale "${locale}". Available: ${catalog.localesAvailable().join(", ")}`);
 

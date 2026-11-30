@@ -67,12 +67,14 @@ export class Catalog {
 export function placeholders(template: string): string[] {
   const ast = new IntlMessageFormat(template, "en").getAst();
   const names = new Set<string>();
-  const walk = (nodes: any[]) => {
+  // The slice of the ICU AST we read: argument-like nodes (types 1-6) carry a name; select/plural carry options.
+  type AstNode = { type: number; value?: unknown; options?: Record<string, { value: AstNode[] }> };
+  const walk = (nodes: AstNode[]) => {
     for (const n of nodes) {
-      if (n.type === 1 || n.type === 2 || n.type === 3 || n.type === 4 || n.type === 5 || n.type === 6) names.add(n.value);
-      if (n.options) for (const o of Object.values<any>(n.options)) walk(o.value);
+      if (n.type >= 1 && n.type <= 6 && typeof n.value === "string") names.add(n.value);
+      if (n.options) for (const o of Object.values(n.options)) walk(o.value);
     }
   };
-  walk(ast);
+  walk(ast as unknown as AstNode[]);
   return [...names].sort();
 }

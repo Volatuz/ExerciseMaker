@@ -40,7 +40,7 @@ function generate({ rng, level }: { rng: Rng; level: Level }) {
 
   const n = values.length;
   const product = values.reduce((a, b) => a * b, 1);
-  const exact = Math.pow(product, 1 / n);
+  const exact = product ** (1 / n);
   if (exactInteger !== null && Math.abs(exact - exactInteger) > 1e-9) return null;
 
   const mistakes: MeanCandidate[] = [
@@ -54,7 +54,7 @@ function generate({ rng, level }: { rng: Rng; level: Level }) {
   return meanBody({
     rng, level, name: "geometric", promptVariants: PROMPT_VARIANTS, values, exact, exactInteger, mistakes,
     steps: [
-      { message: { key: "means.geometric.step.formula" }, math: `G=\\sqrt[n]{x_1\\cdot x_2\\cdots x_n}` },
+      { message: { key: "means.geometric.step.formula" }, math: "G=\\sqrt[n]{x_1\\cdot x_2\\cdots x_n}" },
       { message: { key: "means.step.substitute", params: { count: n } }, math: `G=\\sqrt[${n}]{${values.map(String).join("\\cdot ")}}=\\sqrt[${n}]{${+product.toPrecision(12)}}` },
     ],
   });

@@ -58,7 +58,7 @@ function generate({ rng, level }: { rng: Rng; level: Level }) {
   return meanBody({
     rng, level, name: "quadratic", promptVariants: PROMPT_VARIANTS, values, exact, exactInteger, mistakes,
     steps: [
-      { message: { key: "means.quadratic.step.formula" }, math: `Q=\\sqrt{\\frac{x_1^2+x_2^2+\\cdots+x_n^2}{n}}` },
+      { message: { key: "means.quadratic.step.formula" }, math: "Q=\\sqrt{\\frac{x_1^2+x_2^2+\\cdots+x_n^2}{n}}" },
       { message: { key: "means.step.substitute", params: { count: n } }, math: `Q=\\sqrt{\\frac{${values.map((x) => `${x}^2`).join("+")}}{${n}}}=\\sqrt{\\frac{${+sumSquares.toPrecision(12)}}{${n}}}` },
     ],
   });

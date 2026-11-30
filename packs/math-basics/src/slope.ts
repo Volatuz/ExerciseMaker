@@ -91,7 +91,7 @@ export const slopeTwoPoints = defineExercise({
         if (sx.num !== 0) wrong.push({ value: div(sy, sx), errorType: "added-instead-of-subtracted" }, { value: div(dy, sx), errorType: "added-instead-of-subtracted" });
       }
       solution = [
-        { message: { key: "slope.step.formula" }, math: `m=\\frac{y_2-y_1}{x_2-x_1}` },
+        { message: { key: "slope.step.formula" }, math: "m=\\frac{y_2-y_1}{x_2-x_1}" },
         { message: { key: "slope.step.substitute" }, math: `m=\\frac{${ratLatex(b.y)}-${paren(a.y)}}{${ratLatex(b.x)}-${paren(a.x)}}=\\frac{${ratLatex(dy)}}{${ratLatex(dx)}}` },
         { message: { key: "slope.step.result" }, math: `m=${ratLatex(m)}` },
       ];

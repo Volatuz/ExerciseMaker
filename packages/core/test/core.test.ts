@@ -24,7 +24,7 @@ describe("Rng", () => {
     const r = new Rng("range");
     const counts = [0, 0, 0];
     for (let i = 0; i < 3000; i++) counts[r.int(1, 3) - 1]!++;
-    counts.forEach((c) => expect(c).toBeGreaterThan(850));
+    for (const c of counts) expect(c).toBeGreaterThan(850);
   });
 });
 

@@ -99,7 +99,11 @@ function evaluator(src: string, name: string): (x: Q) => Q {
       while (peek() === "*" || peek() === "/") v = src[i++] === "*" ? qmul(v, unary()) : qdiv(v, unary());
       return v;
     };
-    const unary = (): Q => (peek() === "-" ? (i++, qsub(q(0), unary())) : atom());
+    const unary = (): Q => {
+      if (peek() !== "-") return atom();
+      i++;
+      return qsub(q(0), unary());
+    };
     const atom = (): Q => {
       const c = peek();
       if (c === "(") {
@@ -108,7 +112,10 @@ function evaluator(src: string, name: string): (x: Q) => Q {
         if (src[i++] !== ")") throw new Error("expected )");
         return v;
       }
-      if (c === name) return i++, x;
+      if (c === name) {
+        i++;
+        return x;
+      }
       const m = /^\d+/.exec(src.slice(i));
       if (!m) throw new Error(`unexpected "${c}" at ${i} in ${src}`);
       i += m[0].length;
@@ -291,7 +298,7 @@ export const rangeOracle: Oracle = (inst) => {
   const p = inst.params as { kind: string; data: number[]; range?: number };
   const xs = p.data;
   // one pass, no Math.max/min: track extremes by comparison
-  let hi = -Infinity, lo = Infinity;
+  let hi = Number.NEGATIVE_INFINITY, lo = Number.POSITIVE_INFINITY;
   for (const x of xs) {
     if (x > hi) hi = x;
     if (x < lo) lo = x;
@@ -306,7 +313,7 @@ export const rangeOracle: Oracle = (inst) => {
     const fits: number[] = [];
     for (let v = -500; v <= 500; v++) {
       const all = [...xs, v];
-      let h = -Infinity, l = Infinity;
+      let h = Number.NEGATIVE_INFINITY, l = Number.POSITIVE_INFINITY;
       for (const x of all) {
         if (x > h) h = x;
         if (x < l) l = x;

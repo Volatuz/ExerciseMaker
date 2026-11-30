@@ -55,7 +55,7 @@ describe.each(cases)("$def.id", ({ def, oracle, minDistinct }) => {
 
   it("matches golden output for fixed seeds", async () => {
     const golden = LEVELS.flatMap((level) => [1, 2, 3].map((i) => generate(def, { seed: "golden", level, index: i })));
-    await expect(JSON.stringify(golden, null, 2) + "\n").toMatchFileSnapshot(`./golden/${def.id}.json`);
+    await expect(`${JSON.stringify(golden, null, 2)}\n`).toMatchFileSnapshot(`./golden/${def.id}.json`);
   });
 });
 

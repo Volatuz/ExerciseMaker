@@ -119,5 +119,5 @@ export function renderSvg(spec: FigureSpec, opts: RenderOptions = {}): string {
     }
   }
   out.push("</svg>");
-  return out.join("\n") + "\n";
+  return `${out.join("\n")}\n`;
 }

@@ -170,7 +170,10 @@ describe("decimal comma", () => {
       document.body.innerHTML = "";
       const host = document.createElement("main");
       document.body.append(host);
-      mount(host, { generators: [decimals], catalog, locales, renderMath: (l) => (seen.push(l), `<span>${l}</span>`) }, { generator: "test.decimals", level: 0, seed: "1", locale });
+      mount(host, { generators: [decimals], catalog, locales, renderMath: (l) => {
+        seen.push(l);
+        return `<span>${l}</span>`;
+      } }, { generator: "test.decimals", level: 0, seed: "1", locale });
       const texts = [...host.querySelectorAll("button.choice .text")].map((b) => b.textContent);
       expect(texts).toContain(`3${sep}5`);
       expect(texts).toContain(`2${sep}25`);

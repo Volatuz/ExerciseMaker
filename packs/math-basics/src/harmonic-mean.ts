@@ -49,7 +49,7 @@ function generate({ rng, level }: { rng: Rng; level: Level }) {
   return meanBody({
     rng, level, name: "harmonic", promptVariants: PROMPT_VARIANTS, values, exact, exactInteger, mistakes,
     steps: [
-      { message: { key: "means.harmonic.step.formula" }, math: `H=\\frac{n}{\\frac{1}{x_1}+\\frac{1}{x_2}+\\cdots+\\frac{1}{x_n}}` },
+      { message: { key: "means.harmonic.step.formula" }, math: "H=\\frac{n}{\\frac{1}{x_1}+\\frac{1}{x_2}+\\cdots+\\frac{1}{x_n}}" },
       { message: { key: "means.step.substitute", params: { count: n } }, math: `H=\\frac{${n}}{${values.map((x) => `\\frac{1}{${x}}`).join("+")}}` },
     ],
   });
