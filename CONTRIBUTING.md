@@ -21,6 +21,9 @@ Work in a pack, for example `packs/math-basics`. Read `packs/math-basics/src/slo
 3. **Add messages** to `packs/<pack>/locales/en.json` (several phrasings per prompt keep exams varied). If you
    speak another language, add the same keys to its locale file; `es.json` is the template. A test fails if
    locales drift apart.
+   Keep numbers language-neutral: write decimals with a point (`3.5`); renderers show `3,5` in Spanish. Separate
+   lists that can contain decimals with `"; "`, not `", "`. An answer or option that is a word (for example
+   "undefined") needs a `displayMessage` key; the test suite rejects untranslatable words.
 4. **Register** the generator in the pack's `src/index.ts`.
 5. **Write an independent oracle** in `packs/<pack>/test/oracles.ts`: code that recomputes the answer from
    `instance.params` with a *different method* (brute force, a parser, substitution). The generator must never

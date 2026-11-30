@@ -91,3 +91,13 @@ describe("decimal comma in es", () => {
     expect(body).not.toMatch(/\d\.\d/);
   });
 });
+
+describe("decimals inside prompt parameters", () => {
+  it("localises string and numeric params in es and leaves en alone", () => {
+    const c = buildCatalog();
+    c.register("en", { "test.decimals": "Data: {data}; mean {m}." }).register("es", { "test.decimals": "Datos: {data}; media {m}." });
+    const ref = { key: "test.decimals", params: { data: "41.4; 45.8; 7", m: 31.25 } };
+    expect(c.t(ref, "es")).toBe("Datos: 41,4; 45,8; 7; media 31,25.");
+    expect(c.t(ref, "en")).toBe("Data: 41.4; 45.8; 7; mean 31.25.");
+  });
+});
