@@ -84,7 +84,9 @@ describe("decimal comma in es", () => {
   it("the HTML exam localises options, answer key and formulas", () => {
     const html = renderExamHtml([inst], { title: "t", locale: "es", catalog, answerKey: true });
     expect(html).toContain("<li data-letter=");
-    expect(html).toMatch(/>2,25</);
+    // Options with LaTeX are typeset like in practice mode (TeX-safe comma); plain-text options read 4,5.
+    expect(html).toContain(String.raw`<span class="math">\(2{,}25\)</span>`);
+    expect(html).toMatch(/>x = 4,5</);
     expect(html).toMatch(/\) 3,5<\/b>/);
     expect(html).toContain("7\div 2=3{,}5");
     const body = html.slice(html.indexOf("<body>"), html.indexOf("<script"));

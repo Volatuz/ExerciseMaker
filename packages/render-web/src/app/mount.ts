@@ -5,6 +5,11 @@ import type { Catalog } from "@exammaker/i18n";
 import { answerText, choicesFor, choiceText, type Choice } from "../choices.js";
 import { feedbackFor, MAX_SEED_LENGTH, nextSeed, normalizeSeed, type PracticeState } from "../practice.js";
 import { areaLabelKey, browseTree, firstGenerator, locate, subtopicLabelKey } from "../taxonomy.js";
+import { downloadFile, el } from "./dom.js";
+import { DEFAULT_PICK_COUNT, examView, type ExamPick } from "./exam-view.js";
+import { emptyPlan, type ExamPlan } from "../exam-plan.js";
+
+export type View = "practice" | "exam";
 
 export interface AppDeps {
   generators: readonly ExerciseDefinition[];
@@ -17,7 +22,18 @@ export interface AppDeps {
   renderMath: (latex: string) => string;
   /** Called whenever the state changes, e.g. to update the URL hash. */
   onStateChange?: (s: PracticeState) => void;
+  /** Called after any change (practice state, exam plan or view), e.g. to update the URL hash. */
+  onChange?: (app: AppHandle) => void;
   random?: () => number;
+  /** Open the print dialog for the exam preview. Default: window.print. */
+  print?: () => void;
+  /** Save a generated standalone exam page. Default: a browser download. */
+  download?: (filename: string, html: string) => void;
+}
+
+export interface MountOptions {
+  view?: View;
+  plan?: ExamPlan;
 }
 
 export interface AppHandle {
@@ -25,21 +41,24 @@ export interface AppHandle {
   setState(s: PracticeState): void;
   /** The exercise currently shown, or null if generation failed. */
   current(): ExerciseInstance | null;
+  getView(): View;
+  getPlan(): ExamPlan;
+  /** Show the exam builder with this plan (keeps the language). */
+  showExam(plan: ExamPlan): void;
+  /** Show practice mode with this state. */
+  showPractice(s: PracticeState): void;
+  /** The exam the preview shows, or null if generation failed. Empty when the plan is empty. */
+  exam(): ExerciseInstance[] | null;
 }
 
-type Attrs = Record<string, string>;
-
-function el<K extends keyof HTMLElementTagNameMap>(tag: K, attrs: Attrs = {}, ...children: (Node | string)[]): HTMLElementTagNameMap[K] {
-  const e = document.createElement(tag);
-  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
-  e.append(...children);
-  return e;
-}
-
-/** Mount the practice app into `root`. All text goes through textContent except KaTeX and figure SVG, which we generate. */
-export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState): AppHandle {
+/** Mount the app (practice mode and exam builder) into `root`. All text goes through textContent except KaTeX and figure SVG, which we generate. */
+export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, opts: MountOptions = {}): AppHandle {
   let state = { ...initial };
   let inst: ExerciseInstance | null = null;
+  let view: View = opts.view ?? "practice";
+  let plan: ExamPlan = opts.plan ?? emptyPlan();
+  let examItems: ExerciseInstance[] | null = [];
+  const pick: ExamPick = { generator: initial.generator, level: initial.level, count: DEFAULT_PICK_COUNT };
   const { catalog } = deps;
   const t = (key: string, params?: MessageRef["params"]) => catalog.t(params ? { key, params } : { key }, state.locale);
   const generatorName = (def: ExerciseDefinition) => {
@@ -58,6 +77,11 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState):
   function setState(next: PracticeState) {
     state = { ...next };
     deps.onStateChange?.(state);
+    rerender();
+  }
+
+  function rerender() {
+    deps.onChange?.(handle);
     // Re-rendering replaces every control; give focus back to the one the user was on (keyboard users).
     const focused = document.activeElement instanceof HTMLElement && root.contains(document.activeElement) ? focusKey(document.activeElement) : null;
     render();
@@ -68,7 +92,9 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState):
   function focusKey(e: HTMLElement): string | null {
     if (e.id) return `#${e.id}`;
     const locale = e.getAttribute("data-locale");
-    return locale ? `.lang-switch button[data-locale="${locale}"]` : null;
+    if (locale) return `.lang-switch button[data-locale="${locale}"]`;
+    const v = e.getAttribute("data-view");
+    return v ? `.view-switch button[data-view="${v}"]` : null;
   }
 
   /** The seed typed in the form if it is valid, else the current one, so other controls do not drop it. */
@@ -76,7 +102,58 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState):
 
   function render() {
     document.documentElement.lang = state.locale;
-    root.replaceChildren(header(), controls(), exercise());
+    root.dataset.view = view;
+    if (view === "practice") {
+      document.title = t("ui.title");
+      root.replaceChildren(header(), viewSwitch(), controls(), exercise());
+      return;
+    }
+    const exam = examView({
+      generators: deps.generators,
+      tree,
+      catalog,
+      locale: state.locale,
+      renderMath: deps.renderMath,
+      plan,
+      pick,
+      commit: (p) => {
+        plan = p;
+        deps.onChange?.(handle);
+      },
+      onExam: (items) => {
+        examItems = items;
+      },
+      random: deps.random ?? Math.random,
+      print: deps.print ?? (() => window.print()),
+      download: deps.download ?? downloadFile,
+      generatorName: (id) => {
+        const def = deps.generators.find((g) => g.id === id);
+        return def ? generatorName(def) : id;
+      },
+      label,
+    });
+    root.replaceChildren(header(), viewSwitch(), ...exam);
+  }
+
+  function viewSwitch(): HTMLElement {
+    return el(
+      "nav",
+      { class: "view-switch", "aria-label": t("ui.views") },
+      ...(["practice", "exam"] as const).map((v) => {
+        const b = el("button", { type: "button", "data-view": v, "aria-pressed": String(v === view) }, t(`ui.view.${v}`));
+        b.addEventListener("click", () => {
+          if (v === view) return;
+          if (v === "exam") {
+            // Start the picker on the exercise just practised.
+            Object.assign(pick, { generator: state.generator, level: state.level });
+            state = { ...state, seed: typedSeed() };
+          }
+          view = v;
+          rerender();
+        });
+        return b;
+      }),
+    );
   }
 
   function header(): HTMLElement {
@@ -92,7 +169,8 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState):
         return b;
       }),
     );
-    return el("header", { class: "top" }, el("div", { class: "brand" }, el("h1", {}, t("ui.title")), el("p", { class: "tagline" }, t("ui.tagline"))), langs);
+    const exam = view === "exam";
+    return el("header", { class: "top" }, el("div", { class: "brand" }, el("h1", {}, t(exam ? "ui.exam.appTitle" : "ui.title")), el("p", { class: "tagline" }, t(exam ? "ui.exam.tagline" : "ui.tagline"))), langs);
   }
 
   function controls(): HTMLElement {
@@ -235,6 +313,23 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState):
     return section;
   }
 
+  const handle: AppHandle = {
+    getState: () => ({ ...state }),
+    setState,
+    current: () => inst,
+    getView: () => view,
+    getPlan: () => ({ ...plan, rows: plan.rows.map((r) => ({ ...r })) }),
+    showExam(p) {
+      plan = { ...p, rows: p.rows.map((r) => ({ ...r })) };
+      view = "exam";
+      rerender();
+    },
+    showPractice(s) {
+      view = "practice";
+      setState(s);
+    },
+    exam: () => examItems,
+  };
   render();
-  return { getState: () => ({ ...state }), setState, current: () => inst };
+  return handle;
 }

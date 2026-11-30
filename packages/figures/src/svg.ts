@@ -4,6 +4,11 @@ export interface RenderOptions {
   /** Resolved alt text (the spec only carries a message reference). */
   title?: string;
   size?: number;
+  /**
+   * Suffix for ids inside the SVG (the clip path), so several figures inlined in one HTML page have unique ids.
+   * Letters, digits, "-" and "_" only. Omitted: the id is "plot".
+   */
+  id?: string;
 }
 
 const PALETTE: Record<string, string> = {
@@ -53,6 +58,8 @@ export function renderSvg(spec: FigureSpec, opts: RenderOptions = {}): string {
   const sy = (size - 2 * margin) / (v.yMax - v.yMin);
   const X = (x: number) => margin + (x - v.xMin) * sx;
   const Y = (y: number) => size - margin - (y - v.yMin) * sy;
+  if (opts.id !== undefined && !/^[A-Za-z0-9_-]+$/.test(opts.id)) throw new Error(`renderSvg: invalid id "${opts.id}"`);
+  const clipId = opts.id === undefined ? "plot" : `plot-${opts.id}`;
   const color = (role?: string) => PALETTE[role ?? "default"] ?? PALETTE.default!;
 
   const out: string[] = [];
@@ -61,7 +68,7 @@ export function renderSvg(spec: FigureSpec, opts: RenderOptions = {}): string {
   );
   out.push(`<title>${esc(opts.title ?? "Coordinate plane")}</title>`);
   out.push(`<rect width="${size}" height="${size}" fill="#ffffff"/>`);
-  out.push(`<defs><clipPath id="plot"><rect x="${f(X(v.xMin))}" y="${f(Y(v.yMax))}" width="${f(X(v.xMax) - X(v.xMin))}" height="${f(Y(v.yMin) - Y(v.yMax))}"/></clipPath></defs>`);
+  out.push(`<defs><clipPath id="${clipId}"><rect x="${f(X(v.xMin))}" y="${f(Y(v.yMax))}" width="${f(X(v.xMax) - X(v.xMin))}" height="${f(Y(v.yMin) - Y(v.yMax))}"/></clipPath></defs>`);
 
   // grid
   const grid: string[] = [];
@@ -99,7 +106,7 @@ export function renderSvg(spec: FigureSpec, opts: RenderOptions = {}): string {
       const seg = clipLine(el.through[0], el.through[1], v);
       if (seg)
         out.push(
-          `<line clip-path="url(#plot)" x1="${f(X(seg[0].x))}" y1="${f(Y(seg[0].y))}" x2="${f(X(seg[1].x))}" y2="${f(Y(seg[1].y))}" stroke="${color(el.role ?? "line")}" stroke-width="2.2" stroke-linecap="round"/>`,
+          `<line clip-path="url(#${clipId})" x1="${f(X(seg[0].x))}" y1="${f(Y(seg[0].y))}" x2="${f(X(seg[1].x))}" y2="${f(Y(seg[1].y))}" stroke="${color(el.role ?? "line")}" stroke-width="2.2" stroke-linecap="round"/>`,
         );
     } else if (el.type === "segment") {
       out.push(
