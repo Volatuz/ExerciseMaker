@@ -158,7 +158,6 @@ button:disabled {
 }
 .eq {
   font-size: 1.25rem;
-  overflow-x: auto;
   margin: 0 0 0.75rem;
 }
 .figure {
@@ -193,7 +192,15 @@ button:disabled {
 }
 .choice .text {
   min-width: 0;
+  font-size: 1.1rem;
+}
+/* Wide formulas scroll sideways instead of widening the page; hide the vertical bar tall fractions would add. */
+.choice .text,
+.eq,
+.solution li {
   overflow-x: auto;
+  overflow-y: hidden;
+  padding-block: 0.15em;
 }
 .choice.is-correct {
   border-color: var(--ok);
@@ -246,7 +253,6 @@ button:disabled {
 }
 .solution li {
   margin-bottom: 0.35rem;
-  overflow-x: auto;
 }
 .answer {
   font-weight: 600;
