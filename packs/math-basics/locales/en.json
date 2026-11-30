@@ -258,5 +258,18 @@
   "hint.ignored-constraint": "That counts every arrangement; the two must stay together.",
   "hint.counted-apart": "That counts the arrangements where the two are apart. The question asks for together.",
   "hint.perm-halved": "P(n, 2) = n(n − 1), not 2n; find two consecutive numbers whose product is k.",
-  "hint.used-combinations": "P(n, 2) counts ordered pairs, so n(n − 1) = k without dividing by 2."
+  "hint.used-combinations": "P(n, 2) counts ordered pairs, so n(n − 1) = k without dividing by 2.",
+
+  "taxonomy.area.algebra": "Algebra",
+  "taxonomy.area.geometry": "Geometry",
+  "taxonomy.area.statistics": "Statistics",
+  "taxonomy.area.probability": "Probability",
+  "taxonomy.area.combinatorics": "Combinatorics",
+  "taxonomy.subtopic.algebra.linear-equations": "Linear equations",
+  "taxonomy.subtopic.geometry.analytic": "Analytic geometry",
+  "taxonomy.subtopic.statistics.central-tendency": "Measures of central tendency",
+  "taxonomy.subtopic.statistics.dispersion": "Measures of spread",
+  "taxonomy.subtopic.probability.simple-events": "Simple events",
+  "taxonomy.subtopic.combinatorics.combinations": "Combinations",
+  "taxonomy.subtopic.combinatorics.permutations": "Permutations and variations"
 }

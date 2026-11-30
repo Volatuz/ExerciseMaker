@@ -258,5 +258,18 @@
   "hint.ignored-constraint": "Eso cuenta todas las ordenaciones; las dos deben quedar juntas.",
   "hint.counted-apart": "Eso cuenta las ordenaciones en que las dos quedan separadas. La pregunta pide juntas.",
   "hint.perm-halved": "P(n, 2) = n(n − 1), no 2n; busca dos números consecutivos cuyo producto sea k.",
-  "hint.used-combinations": "P(n, 2) cuenta pares ordenados, así que n(n − 1) = k sin dividir entre 2."
+  "hint.used-combinations": "P(n, 2) cuenta pares ordenados, así que n(n − 1) = k sin dividir entre 2.",
+
+  "taxonomy.area.algebra": "Álgebra",
+  "taxonomy.area.geometry": "Geometría",
+  "taxonomy.area.statistics": "Estadística",
+  "taxonomy.area.probability": "Probabilidad",
+  "taxonomy.area.combinatorics": "Combinatoria",
+  "taxonomy.subtopic.algebra.linear-equations": "Ecuaciones lineales",
+  "taxonomy.subtopic.geometry.analytic": "Geometría analítica",
+  "taxonomy.subtopic.statistics.central-tendency": "Medidas de tendencia central",
+  "taxonomy.subtopic.statistics.dispersion": "Medidas de dispersión",
+  "taxonomy.subtopic.probability.simple-events": "Sucesos simples",
+  "taxonomy.subtopic.combinatorics.combinations": "Combinaciones",
+  "taxonomy.subtopic.combinatorics.permutations": "Permutaciones y variaciones"
 }
