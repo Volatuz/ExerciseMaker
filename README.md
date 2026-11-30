@@ -30,7 +30,14 @@ pnpm exammaker generate --topic slope --n 2 --seed 1 --level 1 --svg-dir out/fig
 
 # one-page HTML exam with answer key (print to PDF from the browser)
 pnpm sample          # writes samples/exam.html and samples/figures/*.svg
+
+# interactive practice app (pick exercise, level, seed, language; answer and get hints)
+pnpm web             # dev server, prints the local URL
+pnpm web:build       # static site in packages/render-web/dist
 ```
+
+The practice app keeps its state in the URL (`#g=<generator>&l=<level>&s=<seed>&lang=<locale>`), so a link
+reproduces the same exercise. UI strings live in `packages/render-web/locales/`.
 
 Topics match a generator id, a topic path, a tag, or a word in the id (`combinatorics`, `algebra`, `slope`, `all`).
 `--level` is `0` (easy), `1` or `2` (hard).

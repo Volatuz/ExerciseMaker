@@ -24,6 +24,7 @@ jobs:
       - run: pnpm typecheck
       # CI mode: missing or changed golden files fail instead of being rewritten.
       - run: pnpm test
+      - run: pnpm web:build
       - name: Smoke-test the CLI
         run: |
           pnpm exammaker list

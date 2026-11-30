@@ -12,7 +12,9 @@
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "exammaker": "tsx packages/cli/src/main.ts",
-    "sample": "tsx packages/cli/src/main.ts exam --topic all --n 2 --seed 1 --level 1 --key --out samples/exam.html --svg-dir samples/figures"
+    "sample": "tsx packages/cli/src/main.ts exam --topic all --n 2 --seed 1 --level 1 --key --out samples/exam.html --svg-dir samples/figures",
+    "web": "pnpm --filter @exammaker/render-web dev",
+    "web:build": "pnpm --filter @exammaker/render-web build"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
