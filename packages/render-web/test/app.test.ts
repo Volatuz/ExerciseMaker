@@ -100,8 +100,8 @@ describe("practice app", () => {
     const level = $<HTMLSelectElement>("#level");
     level.value = "2";
     level.dispatchEvent(new Event("change"));
-    expect(app.getState()).toEqual({ ...start, generator: "algebra.linear-equations", level: 2 });
-    expect(app.current()).toEqual(generate(generators.find((g) => g.id === "algebra.linear-equations")!, { seed: "7", level: 2 }));
+    expect(app.getState()).toEqual({ ...start, generator: "algebra.one-step-equations", level: 2 });
+    expect(app.current()).toEqual(generate(generators.find((g) => g.id === "algebra.one-step-equations")!, { seed: "7", level: 2 }));
     expect(root.querySelector(".eq code.tex")).not.toBeNull();
   });
 

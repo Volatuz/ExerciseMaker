@@ -1,0 +1,776 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "measurement.imperial-length/L0/golden/1",
+    "generator": "measurement.imperial-length",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "imperial",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "measure.imperial.prompt.3",
+      "params": {
+        "x": "12",
+        "from": "yd",
+        "to": "m",
+        "factor": "yd_m"
+      }
+    },
+    "params": {
+      "kind": "convert",
+      "x": "12",
+      "from": "yd",
+      "to": "m"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6858,
+        "den": 625
+      },
+      "display": "10.9728",
+      "math": "10.9728",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12.9144",
+        "math": "12.9144",
+        "errorType": "measure-added-factor"
+      },
+      {
+        "display": "10.8728",
+        "math": "10.8728",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "11.9728",
+        "math": "11.9728",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.measure.imperial"
+      },
+      "measure-added-factor": {
+        "key": "hint.measure-added-factor"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "measure.imperial.step.multiply",
+          "params": {
+            "factor": "yd_m"
+          }
+        },
+        "math": "12\\times 0.9144=10.9728"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "measurement.imperial-length/L0/golden/2",
+    "generator": "measurement.imperial-length",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "imperial",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "measure.imperial.prompt.1",
+      "params": {
+        "x": "4",
+        "from": "ft",
+        "to": "cm",
+        "factor": "ft_cm"
+      }
+    },
+    "params": {
+      "kind": "convert",
+      "x": "4",
+      "from": "ft",
+      "to": "cm"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3048,
+        "den": 25
+      },
+      "display": "121.92",
+      "math": "121.92",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "34.48",
+        "math": "34.48",
+        "errorType": "measure-added-factor"
+      },
+      {
+        "display": "122.92",
+        "math": "122.92",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "121.82",
+        "math": "121.82",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.measure.imperial"
+      },
+      "measure-added-factor": {
+        "key": "hint.measure-added-factor"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "measure.imperial.step.multiply",
+          "params": {
+            "factor": "ft_cm"
+          }
+        },
+        "math": "4\\times 30.48=121.92"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "measurement.imperial-length/L0/golden/3",
+    "generator": "measurement.imperial-length",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "imperial",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "measure.imperial.prompt.2",
+      "params": {
+        "x": "17",
+        "from": "yd",
+        "to": "ft",
+        "factor": "yd_ft"
+      }
+    },
+    "params": {
+      "kind": "convert",
+      "x": "17",
+      "from": "yd",
+      "to": "ft"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 51,
+        "den": 1
+      },
+      "display": "51",
+      "math": "51",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "measure-added-factor"
+      },
+      {
+        "display": "49",
+        "math": "49",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "50",
+        "math": "50",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.measure.imperial"
+      },
+      "measure-added-factor": {
+        "key": "hint.measure-added-factor"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "measure.imperial.step.multiply",
+          "params": {
+            "factor": "yd_ft"
+          }
+        },
+        "math": "17\\times 3=51"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "measurement.imperial-length/L1/golden/1",
+    "generator": "measurement.imperial-length",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "imperial",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "measure.imperial.prompt.1",
+      "params": {
+        "x": "41.91",
+        "from": "cm",
+        "to": "in",
+        "factor": "in_cm"
+      }
+    },
+    "params": {
+      "kind": "convert",
+      "x": "41.91",
+      "from": "cm",
+      "to": "in"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 33,
+        "den": 2
+      },
+      "display": "16.5",
+      "math": "16.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "39.37",
+        "math": "39.37",
+        "errorType": "measure-added-factor"
+      },
+      {
+        "display": "106.4514",
+        "math": "106.4514",
+        "errorType": "measure-wrong-direction"
+      },
+      {
+        "display": "18.5",
+        "math": "18.5",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.measure.imperial"
+      },
+      "measure-added-factor": {
+        "key": "hint.measure-added-factor"
+      },
+      "measure-wrong-direction": {
+        "key": "hint.measure-wrong-direction"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "measure.imperial.step.divide",
+          "params": {
+            "factor": "in_cm"
+          }
+        },
+        "math": "41.91\\div 2.54=16.5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "measurement.imperial-length/L1/golden/2",
+    "generator": "measurement.imperial-length",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "imperial",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "measure.imperial.prompt.3",
+      "params": {
+        "x": "312.42",
+        "from": "cm",
+        "to": "ft",
+        "factor": "ft_cm"
+      }
+    },
+    "params": {
+      "kind": "convert",
+      "x": "312.42",
+      "from": "cm",
+      "to": "ft"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 41,
+        "den": 4
+      },
+      "display": "10.25",
+      "math": "10.25",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "9522.5616",
+        "math": "9522.5616",
+        "errorType": "measure-wrong-direction"
+      },
+      {
+        "display": "281.94",
+        "math": "281.94",
+        "errorType": "measure-added-factor"
+      },
+      {
+        "display": "1.025",
+        "math": "1.025",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.measure.imperial"
+      },
+      "measure-wrong-direction": {
+        "key": "hint.measure-wrong-direction"
+      },
+      "measure-added-factor": {
+        "key": "hint.measure-added-factor"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "measure.imperial.step.divide",
+          "params": {
+            "factor": "ft_cm"
+          }
+        },
+        "math": "312.42\\div 30.48=10.25"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "measurement.imperial-length/L1/golden/3",
+    "generator": "measurement.imperial-length",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "imperial",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "measure.imperial.prompt.1",
+      "params": {
+        "x": "480",
+        "from": "in",
+        "to": "ft",
+        "factor": "ft_in"
+      }
+    },
+    "params": {
+      "kind": "convert",
+      "x": "480",
+      "from": "in",
+      "to": "ft"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 40,
+        "den": 1
+      },
+      "display": "40",
+      "math": "40",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "468",
+        "math": "468",
+        "errorType": "measure-added-factor"
+      },
+      {
+        "display": "48",
+        "math": "48",
+        "errorType": "measure-wrong-factor"
+      },
+      {
+        "display": "5760",
+        "math": "5760",
+        "errorType": "measure-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.measure.imperial"
+      },
+      "measure-added-factor": {
+        "key": "hint.measure-added-factor"
+      },
+      "measure-wrong-factor": {
+        "key": "hint.measure-wrong-factor"
+      },
+      "measure-wrong-direction": {
+        "key": "hint.measure-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "measure.imperial.step.divide",
+          "params": {
+            "factor": "ft_in"
+          }
+        },
+        "math": "480\\div 12=40"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "measurement.imperial-length/L2/golden/1",
+    "generator": "measurement.imperial-length",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "imperial",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "measure.imperial.prompt.feet-inches.2",
+      "params": {
+        "ft": 7,
+        "inch": 4
+      }
+    },
+    "params": {
+      "kind": "feet-inches",
+      "ft": 7,
+      "inch": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5588,
+        "den": 25
+      },
+      "display": "223.52",
+      "math": "223.52",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "88",
+        "math": "88",
+        "errorType": "measure-no-convert"
+      },
+      {
+        "display": "217.36",
+        "math": "217.36",
+        "errorType": "measure-partial"
+      },
+      {
+        "display": "187.96",
+        "math": "187.96",
+        "errorType": "measure-wrong-factor"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.measure.imperial"
+      },
+      "measure-no-convert": {
+        "key": "hint.measure-no-convert"
+      },
+      "measure-partial": {
+        "key": "hint.measure-partial"
+      },
+      "measure-wrong-factor": {
+        "key": "hint.measure-wrong-factor"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "measure.imperial.step.to-inches"
+        },
+        "math": "7\\times 12+4=88\\,\\text{in}"
+      },
+      {
+        "message": {
+          "key": "measure.imperial.step.multiply",
+          "params": {
+            "factor": "in_cm"
+          }
+        },
+        "math": "88\\times 2.54=223.52\\,\\text{cm}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "measurement.imperial-length/L2/golden/2",
+    "generator": "measurement.imperial-length",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "imperial",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "measure.imperial.prompt.feet-inches.2",
+      "params": {
+        "ft": 2,
+        "inch": 10
+      }
+    },
+    "params": {
+      "kind": "feet-inches",
+      "ft": 2,
+      "inch": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2159,
+        "den": 25
+      },
+      "display": "86.36",
+      "math": "86.36",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "70.96",
+        "math": "70.96",
+        "errorType": "measure-partial"
+      },
+      {
+        "display": "76.2",
+        "math": "76.2",
+        "errorType": "measure-wrong-factor"
+      },
+      {
+        "display": "34",
+        "math": "34",
+        "errorType": "measure-no-convert"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.measure.imperial"
+      },
+      "measure-partial": {
+        "key": "hint.measure-partial"
+      },
+      "measure-wrong-factor": {
+        "key": "hint.measure-wrong-factor"
+      },
+      "measure-no-convert": {
+        "key": "hint.measure-no-convert"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "measure.imperial.step.to-inches"
+        },
+        "math": "2\\times 12+10=34\\,\\text{in}"
+      },
+      {
+        "message": {
+          "key": "measure.imperial.step.multiply",
+          "params": {
+            "factor": "in_cm"
+          }
+        },
+        "math": "34\\times 2.54=86.36\\,\\text{cm}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "measurement.imperial-length/L2/golden/3",
+    "generator": "measurement.imperial-length",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "imperial",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "measure.imperial.prompt.feet-inches.3",
+      "params": {
+        "ft": 4,
+        "inch": 11
+      }
+    },
+    "params": {
+      "kind": "feet-inches",
+      "ft": 4,
+      "inch": 11
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7493,
+        "den": 50
+      },
+      "display": "149.86",
+      "math": "149.86",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "129.54",
+        "math": "129.54",
+        "errorType": "measure-wrong-factor"
+      },
+      {
+        "display": "59",
+        "math": "59",
+        "errorType": "measure-no-convert"
+      },
+      {
+        "display": "132.92",
+        "math": "132.92",
+        "errorType": "measure-partial"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.measure.imperial"
+      },
+      "measure-wrong-factor": {
+        "key": "hint.measure-wrong-factor"
+      },
+      "measure-no-convert": {
+        "key": "hint.measure-no-convert"
+      },
+      "measure-partial": {
+        "key": "hint.measure-partial"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "measure.imperial.step.to-inches"
+        },
+        "math": "4\\times 12+11=59\\,\\text{in}"
+      },
+      {
+        "message": {
+          "key": "measure.imperial.step.multiply",
+          "params": {
+            "factor": "in_cm"
+          }
+        },
+        "math": "59\\times 2.54=149.86\\,\\text{cm}"
+      }
+    ]
+  }
+]

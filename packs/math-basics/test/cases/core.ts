@@ -1,0 +1,30 @@
+import { centralTendency, combinations, geometricMean, harmonicMean, linearEquations, permutations, probability, quadraticMean, range, slopeTwoPoints } from "../../src/index.js";
+import type { Case } from "../harness.js";
+import {
+  centralOracle,
+  combinationsOracle,
+  geometricMeanOracle,
+  harmonicMeanOracle,
+  linearOracle,
+  permutationsOracle,
+  probabilityOracle,
+  quadraticMeanOracle,
+  rangeOracle,
+  slopeOracle,
+} from "../oracles/core.js";
+
+export const coreCases: Case[] = [
+  { def: combinations, oracle: combinationsOracle, minDistinct: [12, 30, 150], kinds: { all: ["atleast", "context", "diagonals", "groups", "notation", "pairs", "unknown"] } },
+  { def: linearEquations, oracle: linearOracle, minDistinct: [300, 800, 800] },
+  // Horizontal and vertical lines at level 2 only.
+  { def: slopeTwoPoints, oracle: slopeOracle, minDistinct: [150, 400, 600], kindParam: "case", kinds: { 0: ["general"], 1: ["general"], 2: ["general", "horizontal", "vertical"] } },
+  { def: geometricMean, oracle: geometricMeanOracle, minDistinct: [500, 1500, 1500] },
+  { def: harmonicMean, oracle: harmonicMeanOracle, minDistinct: [500, 1500, 1500] },
+  { def: quadraticMean, oracle: quadraticMeanOracle, minDistinct: [300, 1500, 1500] },
+  // The missing-value kind at level 2 only.
+  { def: centralTendency, oracle: centralOracle, minDistinct: [1500, 1500, 1500], kinds: { 0: ["mean", "median", "mode"], 1: ["mean", "median", "mode"], 2: ["mean", "median", "missing"] } },
+  // Negative temperatures from level 1, unknown extremes at level 2.
+  { def: range, oracle: rangeOracle, minDistinct: [1500, 1500, 1500], kinds: { 0: ["basic"], 1: ["temps"], 2: ["greater", "smaller", "temps"] } },
+  { def: probability, oracle: probabilityOracle, minDistinct: [800, 1000, 1100] },
+  { def: permutations, oracle: permutationsOracle, minDistinct: [20, 70, 300], kinds: { all: ["arrange", "codes", "podium", "repeated", "together", "unknown"] } },
+];

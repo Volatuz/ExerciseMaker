@@ -1,0 +1,746 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "integers.add-subtract/L0/golden/1",
+    "generator": "integers.add-subtract",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "addition",
+      "subtraction",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "2-(-3)",
+    "params": {
+      "expr": "(2)-(-3)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 1
+      },
+      "display": "5",
+      "math": "5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−1",
+        "math": "-1",
+        "errorType": "int-ignored-signs"
+      },
+      {
+        "display": "−5",
+        "math": "-5",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.addsub"
+      },
+      "int-ignored-signs": {
+        "key": "hint.int-ignored-signs"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.addsub.step.opposite"
+        },
+        "math": "2-(-3)=2+3"
+      },
+      {
+        "message": {
+          "key": "int.addsub.step.sum"
+        },
+        "math": "=5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.add-subtract/L0/golden/2",
+    "generator": "integers.add-subtract",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "addition",
+      "subtraction",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "-10-9",
+    "params": {
+      "expr": "(-10)-(9)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -19,
+        "den": 1
+      },
+      "display": "−19",
+      "math": "-19",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "int-ignored-signs"
+      },
+      {
+        "display": "19",
+        "math": "19",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "−18",
+        "math": "-18",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.addsub"
+      },
+      "int-ignored-signs": {
+        "key": "hint.int-ignored-signs"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.addsub.step.opposite"
+        },
+        "math": "-10-9=-10+(-9)"
+      },
+      {
+        "message": {
+          "key": "int.addsub.step.sum"
+        },
+        "math": "=-19"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.add-subtract/L0/golden/3",
+    "generator": "integers.add-subtract",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "addition",
+      "subtraction",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "-2-8",
+    "params": {
+      "expr": "(-2)-(8)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -10,
+        "den": 1
+      },
+      "display": "−10",
+      "math": "-10",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "−6",
+        "math": "-6",
+        "errorType": "int-ignored-signs"
+      },
+      {
+        "display": "−20",
+        "math": "-20",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.addsub"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "int-ignored-signs": {
+        "key": "hint.int-ignored-signs"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.addsub.step.opposite"
+        },
+        "math": "-2-8=-2+(-8)"
+      },
+      {
+        "message": {
+          "key": "int.addsub.step.sum"
+        },
+        "math": "=-10"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.add-subtract/L1/golden/1",
+    "generator": "integers.add-subtract",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "addition",
+      "subtraction",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "26-9-(-9)",
+    "params": {
+      "expr": "(26)-(9)-(-9)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 26,
+        "den": 1
+      },
+      "display": "26",
+      "math": "26",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "int-ignored-signs"
+      },
+      {
+        "display": "−26",
+        "math": "-26",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "24",
+        "math": "24",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.addsub"
+      },
+      "int-ignored-signs": {
+        "key": "hint.int-ignored-signs"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.addsub.step.opposite"
+        },
+        "math": "26-9-(-9)=26+(-9)+9"
+      },
+      {
+        "message": {
+          "key": "int.addsub.step.sum"
+        },
+        "math": "=26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.add-subtract/L1/golden/2",
+    "generator": "integers.add-subtract",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "addition",
+      "subtraction",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "24-(-13)-24",
+    "params": {
+      "expr": "(24)-(-13)-(24)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 13,
+        "den": 1
+      },
+      "display": "13",
+      "math": "13",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−13",
+        "math": "-13",
+        "errorType": "int-minus-negative"
+      },
+      {
+        "display": "26",
+        "math": "26",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.addsub"
+      },
+      "int-minus-negative": {
+        "key": "hint.int-minus-negative"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.addsub.step.opposite"
+        },
+        "math": "24-(-13)-24=24+13+(-24)"
+      },
+      {
+        "message": {
+          "key": "int.addsub.step.sum"
+        },
+        "math": "=13"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.add-subtract/L1/golden/3",
+    "generator": "integers.add-subtract",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "addition",
+      "subtraction",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "25-(-26)-(-14)",
+    "params": {
+      "expr": "(25)-(-26)-(-14)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 65,
+        "den": 1
+      },
+      "display": "65",
+      "math": "65",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−65",
+        "math": "-65",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "−15",
+        "math": "-15",
+        "errorType": "int-ignored-signs"
+      },
+      {
+        "display": "68",
+        "math": "68",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.addsub"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "int-ignored-signs": {
+        "key": "hint.int-ignored-signs"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.addsub.step.opposite"
+        },
+        "math": "25-(-26)-(-14)=25+26+14"
+      },
+      {
+        "message": {
+          "key": "int.addsub.step.sum"
+        },
+        "math": "=65"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.add-subtract/L2/golden/1",
+    "generator": "integers.add-subtract",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "addition",
+      "subtraction",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "-29-\\left(-6-(-20)\\right)-3",
+    "params": {
+      "expr": "(-29)-((-6)-(-20))-(3)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -46,
+        "den": 1
+      },
+      "display": "−46",
+      "math": "-46",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "40",
+        "math": "40",
+        "errorType": "int-ignored-signs"
+      },
+      {
+        "display": "46",
+        "math": "46",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "−43",
+        "math": "-43",
+        "errorType": "int-distribute-minus"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.addsub"
+      },
+      "int-ignored-signs": {
+        "key": "hint.int-ignored-signs"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "int-distribute-minus": {
+        "key": "hint.int-distribute-minus"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.addsub.step.parentheses"
+        },
+        "math": "-6-(-20)=14"
+      },
+      {
+        "message": {
+          "key": "int.addsub.step.opposite"
+        },
+        "math": "-29-14-3"
+      },
+      {
+        "message": {
+          "key": "int.addsub.step.sum"
+        },
+        "math": "=-46"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.add-subtract/L2/golden/2",
+    "generator": "integers.add-subtract",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "addition",
+      "subtraction",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "-27-\\left(4-28\\right)+34",
+    "params": {
+      "expr": "(-27)-((4)-(28))+(34)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 31,
+        "den": 1
+      },
+      "display": "31",
+      "math": "31",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−31",
+        "math": "-31",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "85",
+        "math": "85",
+        "errorType": "int-ignored-signs"
+      },
+      {
+        "display": "−3",
+        "math": "-3",
+        "errorType": "int-distribute-minus"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.addsub"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "int-ignored-signs": {
+        "key": "hint.int-ignored-signs"
+      },
+      "int-distribute-minus": {
+        "key": "hint.int-distribute-minus"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.addsub.step.parentheses"
+        },
+        "math": "4-28=-24"
+      },
+      {
+        "message": {
+          "key": "int.addsub.step.opposite"
+        },
+        "math": "-27-(-24)+34"
+      },
+      {
+        "message": {
+          "key": "int.addsub.step.sum"
+        },
+        "math": "=31"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.add-subtract/L2/golden/3",
+    "generator": "integers.add-subtract",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "addition",
+      "subtraction",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "33+\\left(-11+1\\right)-(-24)",
+    "params": {
+      "expr": "(33)+((-11)+(1))-(-24)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 47,
+        "den": 1
+      },
+      "display": "47",
+      "math": "47",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−47",
+        "math": "-47",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "21",
+        "math": "21",
+        "errorType": "int-ignored-signs"
+      },
+      {
+        "display": "50",
+        "math": "50",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.addsub"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "int-ignored-signs": {
+        "key": "hint.int-ignored-signs"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.addsub.step.parentheses"
+        },
+        "math": "-11+1=-10"
+      },
+      {
+        "message": {
+          "key": "int.addsub.step.opposite"
+        },
+        "math": "33+(-10)-(-24)"
+      },
+      {
+        "message": {
+          "key": "int.addsub.step.sum"
+        },
+        "math": "=47"
+      }
+    ]
+  }
+]

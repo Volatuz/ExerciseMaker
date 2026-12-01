@@ -3,7 +3,8 @@
 //   pnpm i18n:coverage              Markdown table: one row per catalog, one column per language
 //   pnpm i18n:coverage --missing es  also list the keys es does not translate yet
 //
-// Catalogs are found automatically: every packs/*/locales and packages/*/locales folder with an en.json.
+// Catalogs are found automatically: every packs/*/locales and packages/*/locales folder. Files are named
+// <lang>.json or <part>.<lang>.json (also in subfolders such as locales/parts/); a language's files are merged.
 // Only English must be complete; other languages may be partial (missing text shows in English).
 // This report never fails: validity of what is translated is checked by `pnpm test`.
 
@@ -20,10 +21,14 @@ const catalogs: { name: string; locales: Record<string, Messages> }[] = [];
 for (const group of ["packs", "packages"]) {
   for (const dir of readdirSync(join(root, group)).sort()) {
     const folder = join(root, group, dir, "locales");
-    if (!existsSync(join(folder, "en.json"))) continue;
+    if (!existsSync(folder)) continue;
     const locales: Record<string, Messages> = {};
-    for (const f of readdirSync(folder).filter((f) => f.endsWith(".json")).sort()) locales[basename(f, ".json")] = JSON.parse(readFileSync(join(folder, f), "utf8"));
-    catalogs.push({ name: `${group}/${dir}`, locales });
+    const files = (readdirSync(folder, { recursive: true }) as string[]).filter((f) => f.endsWith(".json")).sort();
+    for (const f of files) {
+      const lang = basename(f, ".json").split(".").at(-1)!;
+      locales[lang] = { ...locales[lang], ...JSON.parse(readFileSync(join(folder, f), "utf8")) };
+    }
+    if (locales.en) catalogs.push({ name: `${group}/${dir}`, locales });
   }
 }
 

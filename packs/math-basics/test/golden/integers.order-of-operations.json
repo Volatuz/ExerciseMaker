@@ -1,0 +1,785 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "integers.order-of-operations/L0/golden/1",
+    "generator": "integers.order-of-operations",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order-of-operations",
+      "parentheses",
+      "powers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "90\\div 9-11",
+    "params": {
+      "expr": "90/9-11"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -1,
+        "den": 1
+      },
+      "display": "−1",
+      "math": "-1",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "−45",
+        "math": "-45",
+        "errorType": "precedence"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.oo"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "precedence": {
+        "key": "hint.precedence"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.multiply"
+        },
+        "math": "10-11"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=-1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.order-of-operations/L0/golden/2",
+    "generator": "integers.order-of-operations",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order-of-operations",
+      "parentheses",
+      "powers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "14\\div 7-3",
+    "params": {
+      "expr": "14/7-3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -1,
+        "den": 1
+      },
+      "display": "−1",
+      "math": "-1",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.oo"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.multiply"
+        },
+        "math": "2-3"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=-1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.order-of-operations/L0/golden/3",
+    "generator": "integers.order-of-operations",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order-of-operations",
+      "parentheses",
+      "powers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "17+8\\times 6",
+    "params": {
+      "expr": "17+8*6"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 65,
+        "den": 1
+      },
+      "display": "65",
+      "math": "65",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−65",
+        "math": "-65",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "150",
+        "math": "150",
+        "errorType": "precedence"
+      },
+      {
+        "display": "130",
+        "math": "130",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.oo"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "precedence": {
+        "key": "hint.precedence"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.multiply"
+        },
+        "math": "17+48"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=65"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.order-of-operations/L1/golden/1",
+    "generator": "integers.order-of-operations",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order-of-operations",
+      "parentheses",
+      "powers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "\\left(-2+(-10)\\right)\\div (-3)-(-9)",
+    "params": {
+      "expr": "((-2)+(-10))/(-3)-(-9)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 13,
+        "den": 1
+      },
+      "display": "13",
+      "math": "13",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−5",
+        "math": "-5",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "−13",
+        "math": "-13",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.oo"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.parentheses"
+        },
+        "math": "(-12)\\div (-3)-(-9)"
+      },
+      {
+        "message": {
+          "key": "oo.step.multiply"
+        },
+        "math": "4-(-9)"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=13"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.order-of-operations/L1/golden/2",
+    "generator": "integers.order-of-operations",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order-of-operations",
+      "parentheses",
+      "powers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "-5-2\\times\\left(-7+(-5)\\right)",
+    "params": {
+      "expr": "(-5)-(2)*((-7)+(-5))"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 19,
+        "den": 1
+      },
+      "display": "19",
+      "math": "19",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "ignored-parentheses"
+      },
+      {
+        "display": "84",
+        "math": "84",
+        "errorType": "precedence"
+      },
+      {
+        "display": "−19",
+        "math": "-19",
+        "errorType": "int-sign-of-result"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.oo"
+      },
+      "ignored-parentheses": {
+        "key": "hint.ignored-parentheses"
+      },
+      "precedence": {
+        "key": "hint.precedence"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.parentheses"
+        },
+        "math": "-5-2\\times (-12)"
+      },
+      {
+        "message": {
+          "key": "oo.step.multiply"
+        },
+        "math": "-5-(-24)"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=19"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.order-of-operations/L1/golden/3",
+    "generator": "integers.order-of-operations",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order-of-operations",
+      "parentheses",
+      "powers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "\\left(3+12\\right)\\div 5-8",
+    "params": {
+      "expr": "((3)+(12))/(5)-(8)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -5,
+        "den": 1
+      },
+      "display": "−5",
+      "math": "-5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "−10",
+        "math": "-10",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.oo"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.parentheses"
+        },
+        "math": "15\\div 5-8"
+      },
+      {
+        "message": {
+          "key": "oo.step.multiply"
+        },
+        "math": "3-8"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=-5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.order-of-operations/L2/golden/1",
+    "generator": "integers.order-of-operations",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order-of-operations",
+      "parentheses",
+      "powers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "\\left(6-(-9)\\right)^{2}\\div 3+2",
+    "params": {
+      "expr": "((6)-(-9))^2/3+(2)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 77,
+        "den": 1
+      },
+      "display": "77",
+      "math": "77",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−13",
+        "math": "-13",
+        "errorType": "power-of-difference"
+      },
+      {
+        "display": "45",
+        "math": "45",
+        "errorType": "precedence"
+      },
+      {
+        "display": "−77",
+        "math": "-77",
+        "errorType": "int-sign-of-result"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.oo"
+      },
+      "power-of-difference": {
+        "key": "hint.power-of-difference"
+      },
+      "precedence": {
+        "key": "hint.precedence"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.parentheses"
+        },
+        "math": "15^{2}\\div 3+2"
+      },
+      {
+        "message": {
+          "key": "oo.step.power"
+        },
+        "math": "225\\div 3+2"
+      },
+      {
+        "message": {
+          "key": "oo.step.multiply"
+        },
+        "math": "75+2"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=77"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.order-of-operations/L2/golden/2",
+    "generator": "integers.order-of-operations",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order-of-operations",
+      "parentheses",
+      "powers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "13-4\\times\\left(-3-(-1)\\right)^{2}",
+    "params": {
+      "expr": "(13)-4*((-3)-(-1))^2"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -3,
+        "den": 1
+      },
+      "display": "−3",
+      "math": "-3",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "−19",
+        "math": "-19",
+        "errorType": "power-of-difference"
+      },
+      {
+        "display": "36",
+        "math": "36",
+        "errorType": "precedence"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.oo"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "power-of-difference": {
+        "key": "hint.power-of-difference"
+      },
+      "precedence": {
+        "key": "hint.precedence"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.parentheses"
+        },
+        "math": "13-4\\times (-2)^{2}"
+      },
+      {
+        "message": {
+          "key": "oo.step.power"
+        },
+        "math": "13-4\\times 4"
+      },
+      {
+        "message": {
+          "key": "oo.step.multiply"
+        },
+        "math": "13-16"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=-3"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.order-of-operations/L2/golden/3",
+    "generator": "integers.order-of-operations",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order-of-operations",
+      "parentheses",
+      "powers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "\\left(9-3\\right)^{2}\\div 9+10",
+    "params": {
+      "expr": "((9)-(3))^2/9+(10)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 14,
+        "den": 1
+      },
+      "display": "14",
+      "math": "14",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "power-of-difference"
+      },
+      {
+        "display": "−14",
+        "math": "-14",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.oo"
+      },
+      "power-of-difference": {
+        "key": "hint.power-of-difference"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.parentheses"
+        },
+        "math": "6^{2}\\div 9+10"
+      },
+      {
+        "message": {
+          "key": "oo.step.power"
+        },
+        "math": "36\\div 9+10"
+      },
+      {
+        "message": {
+          "key": "oo.step.multiply"
+        },
+        "math": "4+10"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=14"
+      }
+    ]
+  }
+]

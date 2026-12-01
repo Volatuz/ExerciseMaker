@@ -1,0 +1,776 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "decimals.fraction-to-decimal/L0/golden/1",
+    "generator": "decimals.fraction-to-decimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "dec.f2d.prompt.2"
+    },
+    "math": "\\frac{9}{10}",
+    "params": {
+      "n": 9,
+      "d": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 9,
+        "den": 10
+      },
+      "display": "0.9",
+      "math": "0.9",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "9.1",
+        "math": "9.1",
+        "errorType": "dec-concatenated"
+      },
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "0.09",
+        "math": "0.09",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.f2d"
+      },
+      "dec-concatenated": {
+        "key": "hint.dec-concatenated"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.f2d.step.scale",
+          "params": {
+            "m": 1,
+            "p": 10
+          }
+        },
+        "math": "\\frac{9}{10}=\\frac{9\\times 1}{10\\times 1}=\\frac{9}{10}"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.step.write",
+          "params": {
+            "k": 1
+          }
+        },
+        "math": "=0.9"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.fraction-to-decimal/L0/golden/2",
+    "generator": "decimals.fraction-to-decimal",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "dec.f2d.prompt.1"
+    },
+    "math": "\\frac{3}{5}",
+    "params": {
+      "n": 3,
+      "d": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 5
+      },
+      "display": "0.6",
+      "math": "0.6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3.5",
+        "math": "3.5",
+        "errorType": "dec-concatenated"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "0.06",
+        "math": "0.06",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.f2d"
+      },
+      "dec-concatenated": {
+        "key": "hint.dec-concatenated"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.f2d.step.scale",
+          "params": {
+            "m": 2,
+            "p": 10
+          }
+        },
+        "math": "\\frac{3}{5}=\\frac{3\\times 2}{5\\times 2}=\\frac{6}{10}"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.step.write",
+          "params": {
+            "k": 1
+          }
+        },
+        "math": "=0.6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.fraction-to-decimal/L0/golden/3",
+    "generator": "decimals.fraction-to-decimal",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "dec.f2d.prompt.1"
+    },
+    "math": "\\frac{3}{4}",
+    "params": {
+      "n": 3,
+      "d": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 4
+      },
+      "display": "0.75",
+      "math": "0.75",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.075",
+        "math": "0.075",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "3.4",
+        "math": "3.4",
+        "errorType": "dec-concatenated"
+      },
+      {
+        "display": "7.5",
+        "math": "7.5",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.f2d"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "dec-concatenated": {
+        "key": "hint.dec-concatenated"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.f2d.step.scale",
+          "params": {
+            "m": 25,
+            "p": 100
+          }
+        },
+        "math": "\\frac{3}{4}=\\frac{3\\times 25}{4\\times 25}=\\frac{75}{100}"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.step.write",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "=0.75"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.fraction-to-decimal/L1/golden/1",
+    "generator": "decimals.fraction-to-decimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "dec.f2d.prompt.1"
+    },
+    "math": "\\frac{59}{40}",
+    "params": {
+      "n": 59,
+      "d": 40
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 59,
+        "den": 40
+      },
+      "display": "1.475",
+      "math": "1.475",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "14.75",
+        "math": "14.75",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "59.4",
+        "math": "59.4",
+        "errorType": "dec-concatenated"
+      },
+      {
+        "display": "0.1475",
+        "math": "0.1475",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.f2d"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "dec-concatenated": {
+        "key": "hint.dec-concatenated"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.f2d.step.scale",
+          "params": {
+            "m": 25,
+            "p": 1000
+          }
+        },
+        "math": "\\frac{59}{40}=\\frac{59\\times 25}{40\\times 25}=\\frac{1475}{1000}"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.step.write",
+          "params": {
+            "k": 3
+          }
+        },
+        "math": "=1.475"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.fraction-to-decimal/L1/golden/2",
+    "generator": "decimals.fraction-to-decimal",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "dec.f2d.prompt.1"
+    },
+    "math": "\\frac{43}{40}",
+    "params": {
+      "n": 43,
+      "d": 40
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 43,
+        "den": 40
+      },
+      "display": "1.075",
+      "math": "1.075",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.1075",
+        "math": "0.1075",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "10.75",
+        "math": "10.75",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "43.4",
+        "math": "43.4",
+        "errorType": "dec-concatenated"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.f2d"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "dec-concatenated": {
+        "key": "hint.dec-concatenated"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.f2d.step.scale",
+          "params": {
+            "m": 25,
+            "p": 1000
+          }
+        },
+        "math": "\\frac{43}{40}=\\frac{43\\times 25}{40\\times 25}=\\frac{1075}{1000}"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.step.write",
+          "params": {
+            "k": 3
+          }
+        },
+        "math": "=1.075"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.fraction-to-decimal/L1/golden/3",
+    "generator": "decimals.fraction-to-decimal",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "dec.f2d.prompt.2"
+    },
+    "math": "\\frac{3}{8}",
+    "params": {
+      "n": 3,
+      "d": 8
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 8
+      },
+      "display": "0.375",
+      "math": "0.375",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3.75",
+        "math": "3.75",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "3.8",
+        "math": "3.8",
+        "errorType": "dec-concatenated"
+      },
+      {
+        "display": "0.0375",
+        "math": "0.0375",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.f2d"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "dec-concatenated": {
+        "key": "hint.dec-concatenated"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.f2d.step.scale",
+          "params": {
+            "m": 125,
+            "p": 1000
+          }
+        },
+        "math": "\\frac{3}{8}=\\frac{3\\times 125}{8\\times 125}=\\frac{375}{1000}"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.step.write",
+          "params": {
+            "k": 3
+          }
+        },
+        "math": "=0.375"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.fraction-to-decimal/L2/golden/1",
+    "generator": "decimals.fraction-to-decimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "dec.f2d.prompt.1"
+    },
+    "math": "\\frac{193}{125}",
+    "params": {
+      "n": 193,
+      "d": 125
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 193,
+        "den": 125
+      },
+      "display": "1.544",
+      "math": "1.544",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "193.125",
+        "math": "193.125",
+        "errorType": "dec-concatenated"
+      },
+      {
+        "display": "15.44",
+        "math": "15.44",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "0.1544",
+        "math": "0.1544",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.f2d"
+      },
+      "dec-concatenated": {
+        "key": "hint.dec-concatenated"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.f2d.step.scale",
+          "params": {
+            "m": 8,
+            "p": 1000
+          }
+        },
+        "math": "\\frac{193}{125}=\\frac{193\\times 8}{125\\times 8}=\\frac{1544}{1000}"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.step.write",
+          "params": {
+            "k": 3
+          }
+        },
+        "math": "=1.544"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.fraction-to-decimal/L2/golden/2",
+    "generator": "decimals.fraction-to-decimal",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "dec.f2d.prompt.1"
+    },
+    "math": "\\frac{13}{16}",
+    "params": {
+      "n": 13,
+      "d": 16
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 13,
+        "den": 16
+      },
+      "display": "0.8125",
+      "math": "0.8125",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.08125",
+        "math": "0.08125",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "8.125",
+        "math": "8.125",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "13.16",
+        "math": "13.16",
+        "errorType": "dec-concatenated"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.f2d"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "dec-concatenated": {
+        "key": "hint.dec-concatenated"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.f2d.step.scale",
+          "params": {
+            "m": 625,
+            "p": 10000
+          }
+        },
+        "math": "\\frac{13}{16}=\\frac{13\\times 625}{16\\times 625}=\\frac{8125}{10000}"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.step.write",
+          "params": {
+            "k": 4
+          }
+        },
+        "math": "=0.8125"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.fraction-to-decimal/L2/golden/3",
+    "generator": "decimals.fraction-to-decimal",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "dec.f2d.prompt.2"
+    },
+    "math": "-\\frac{246}{125}",
+    "params": {
+      "n": -246,
+      "d": 125
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -246,
+        "den": 125
+      },
+      "display": "−1.968",
+      "math": "-1.968",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−19.68",
+        "math": "-19.68",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "−246.125",
+        "math": "-246.125",
+        "errorType": "dec-concatenated"
+      },
+      {
+        "display": "−0.1968",
+        "math": "-0.1968",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.f2d"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "dec-concatenated": {
+        "key": "hint.dec-concatenated"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.f2d.step.scale",
+          "params": {
+            "m": 8,
+            "p": 1000
+          }
+        },
+        "math": "-\\frac{246}{125}=-\\frac{246\\times 8}{125\\times 8}=-\\frac{1968}{1000}"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.step.write",
+          "params": {
+            "k": 3
+          }
+        },
+        "math": "=-1.968"
+      }
+    ]
+  }
+]

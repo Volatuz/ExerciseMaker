@@ -23,6 +23,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Full history, to compare with the base commit and check only the exercises that changed.
+          fetch-depth: 0
       # pnpm version comes from "packageManager" in package.json.
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
@@ -32,8 +35,14 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm web:build
       - run: pnpm exec playwright install --with-deps chromium
+      - name: Choose which exercises to check
+        # PRs compare with their base, pushes with the previous tip of main; a manual run checks everything.
+        # Exercises whose output did not change were checked at that commit; shared code changes check all.
+        env:
+          BASE: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event_name == 'push' && github.event.before || '' }}
+        run: node scripts/changed-generators.mjs ${BASE:+--base "$BASE"} --out e2e-scope.json
       - name: Browser checks and screenshots
-        run: pnpm e2e
+        run: pnpm e2e --scope e2e-scope.json
       - name: Job summary
         if: always()
         run: cat e2e-results/summary.md >> "$GITHUB_STEP_SUMMARY" || echo "No browser-check summary (the build failed first)." >> "$GITHUB_STEP_SUMMARY"

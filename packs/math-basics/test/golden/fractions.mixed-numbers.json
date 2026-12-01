@@ -1,0 +1,790 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "fractions.mixed-numbers/L0/golden/1",
+    "generator": "fractions.mixed-numbers",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "mixed-numbers",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.B.3"
+    ],
+    "prompt": {
+      "key": "frac.mixed.prompt.to-improper.2"
+    },
+    "math": "6\\frac{2}{7}",
+    "params": {
+      "kind": "to-improper",
+      "sign": 1,
+      "whole": 6,
+      "num": 2,
+      "den": 7
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 44,
+        "den": 7
+      },
+      "display": "44/7",
+      "math": "\\frac{44}{7}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "19/7",
+        "math": "\\frac{19}{7}",
+        "errorType": "mixed-wrong-product"
+      },
+      {
+        "display": "44/42",
+        "math": "\\frac{44}{42}",
+        "errorType": "mixed-wrong-product"
+      },
+      {
+        "display": "40/7",
+        "math": "\\frac{40}{7}",
+        "errorType": "mixed-subtracted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mixed"
+      },
+      "mixed-wrong-product": {
+        "key": "hint.mixed-wrong-product"
+      },
+      "mixed-subtracted": {
+        "key": "hint.mixed-subtracted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mixed.step.to-improper",
+          "params": {
+            "w": 6,
+            "d": 7,
+            "a": 2
+          }
+        },
+        "math": "6\\times 7+2=44"
+      },
+      {
+        "message": {
+          "key": "frac.mixed.step.keep-den"
+        },
+        "math": "6\\frac{2}{7}=\\frac{44}{7}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.mixed-numbers/L0/golden/2",
+    "generator": "fractions.mixed-numbers",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "mixed-numbers",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.B.3"
+    ],
+    "prompt": {
+      "key": "frac.mixed.prompt.to-improper.3"
+    },
+    "math": "2\\frac{1}{6}",
+    "params": {
+      "kind": "to-improper",
+      "sign": 1,
+      "whole": 2,
+      "num": 1,
+      "den": 6
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 13,
+        "den": 6
+      },
+      "display": "13/6",
+      "math": "\\frac{13}{6}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "13/12",
+        "math": "\\frac{13}{12}",
+        "errorType": "mixed-wrong-product"
+      },
+      {
+        "display": "11/6",
+        "math": "\\frac{11}{6}",
+        "errorType": "mixed-subtracted"
+      },
+      {
+        "display": "3/6",
+        "math": "\\frac{3}{6}",
+        "errorType": "mixed-added-whole"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mixed"
+      },
+      "mixed-wrong-product": {
+        "key": "hint.mixed-wrong-product"
+      },
+      "mixed-subtracted": {
+        "key": "hint.mixed-subtracted"
+      },
+      "mixed-added-whole": {
+        "key": "hint.mixed-added-whole"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mixed.step.to-improper",
+          "params": {
+            "w": 2,
+            "d": 6,
+            "a": 1
+          }
+        },
+        "math": "2\\times 6+1=13"
+      },
+      {
+        "message": {
+          "key": "frac.mixed.step.keep-den"
+        },
+        "math": "2\\frac{1}{6}=\\frac{13}{6}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.mixed-numbers/L0/golden/3",
+    "generator": "fractions.mixed-numbers",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "mixed-numbers",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.B.3"
+    ],
+    "prompt": {
+      "key": "frac.mixed.prompt.to-improper.3"
+    },
+    "math": "2\\frac{1}{8}",
+    "params": {
+      "kind": "to-improper",
+      "sign": 1,
+      "whole": 2,
+      "num": 1,
+      "den": 8
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 17,
+        "den": 8
+      },
+      "display": "17/8",
+      "math": "\\frac{17}{8}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "17/16",
+        "math": "\\frac{17}{16}",
+        "errorType": "mixed-wrong-product"
+      },
+      {
+        "display": "10/8",
+        "math": "\\frac{10}{8}",
+        "errorType": "mixed-wrong-product"
+      },
+      {
+        "display": "3/8",
+        "math": "\\frac{3}{8}",
+        "errorType": "mixed-added-whole"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mixed"
+      },
+      "mixed-wrong-product": {
+        "key": "hint.mixed-wrong-product"
+      },
+      "mixed-added-whole": {
+        "key": "hint.mixed-added-whole"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mixed.step.to-improper",
+          "params": {
+            "w": 2,
+            "d": 8,
+            "a": 1
+          }
+        },
+        "math": "2\\times 8+1=17"
+      },
+      {
+        "message": {
+          "key": "frac.mixed.step.keep-den"
+        },
+        "math": "2\\frac{1}{8}=\\frac{17}{8}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.mixed-numbers/L1/golden/1",
+    "generator": "fractions.mixed-numbers",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "mixed-numbers",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.B.3"
+    ],
+    "prompt": {
+      "key": "frac.mixed.prompt.to-mixed.3"
+    },
+    "math": "\\frac{21}{8}",
+    "params": {
+      "kind": "to-mixed",
+      "num": 21,
+      "den": 8
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 21,
+        "den": 8
+      },
+      "display": "2 5/8",
+      "math": "2\\frac{5}{8}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2 5/21",
+        "math": "2\\frac{5}{21}",
+        "errorType": "mixed-wrong-denominator"
+      },
+      {
+        "display": "1 5/8",
+        "math": "1\\frac{5}{8}",
+        "errorType": "mixed-quotient-off"
+      },
+      {
+        "display": "5 1/4",
+        "math": "5\\frac{1}{4}",
+        "errorType": "mixed-swapped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mixed"
+      },
+      "mixed-wrong-denominator": {
+        "key": "hint.mixed-wrong-denominator"
+      },
+      "mixed-quotient-off": {
+        "key": "hint.mixed-quotient-off"
+      },
+      "mixed-swapped": {
+        "key": "hint.mixed-swapped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mixed.step.divide",
+          "params": {
+            "n": 21,
+            "d": 8,
+            "w": 2,
+            "a": 5
+          }
+        },
+        "math": "21=8\\times 2+5"
+      },
+      {
+        "message": {
+          "key": "frac.mixed.step.write"
+        },
+        "math": "\\frac{21}{8}=2\\frac{5}{8}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.mixed-numbers/L1/golden/2",
+    "generator": "fractions.mixed-numbers",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "mixed-numbers",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.B.3"
+    ],
+    "prompt": {
+      "key": "frac.mixed.prompt.to-mixed.2"
+    },
+    "math": "\\frac{19}{8}",
+    "params": {
+      "kind": "to-mixed",
+      "num": 19,
+      "den": 8
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 19,
+        "den": 8
+      },
+      "display": "2 3/8",
+      "math": "2\\frac{3}{8}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2 3/19",
+        "math": "2\\frac{3}{19}",
+        "errorType": "mixed-wrong-denominator"
+      },
+      {
+        "display": "3 3/8",
+        "math": "3\\frac{3}{8}",
+        "errorType": "mixed-quotient-off"
+      },
+      {
+        "display": "3 1/4",
+        "math": "3\\frac{1}{4}",
+        "errorType": "mixed-swapped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mixed"
+      },
+      "mixed-wrong-denominator": {
+        "key": "hint.mixed-wrong-denominator"
+      },
+      "mixed-quotient-off": {
+        "key": "hint.mixed-quotient-off"
+      },
+      "mixed-swapped": {
+        "key": "hint.mixed-swapped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mixed.step.divide",
+          "params": {
+            "n": 19,
+            "d": 8,
+            "w": 2,
+            "a": 3
+          }
+        },
+        "math": "19=8\\times 2+3"
+      },
+      {
+        "message": {
+          "key": "frac.mixed.step.write"
+        },
+        "math": "\\frac{19}{8}=2\\frac{3}{8}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.mixed-numbers/L1/golden/3",
+    "generator": "fractions.mixed-numbers",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "mixed-numbers",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.B.3"
+    ],
+    "prompt": {
+      "key": "frac.mixed.prompt.to-mixed.1"
+    },
+    "math": "\\frac{15}{7}",
+    "params": {
+      "kind": "to-mixed",
+      "num": 15,
+      "den": 7
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 15,
+        "den": 7
+      },
+      "display": "2 1/7",
+      "math": "2\\frac{1}{7}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1 2/7",
+        "math": "1\\frac{2}{7}",
+        "errorType": "mixed-swapped"
+      },
+      {
+        "display": "3 1/7",
+        "math": "3\\frac{1}{7}",
+        "errorType": "mixed-quotient-off"
+      },
+      {
+        "display": "1 1/7",
+        "math": "1\\frac{1}{7}",
+        "errorType": "mixed-quotient-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mixed"
+      },
+      "mixed-swapped": {
+        "key": "hint.mixed-swapped"
+      },
+      "mixed-quotient-off": {
+        "key": "hint.mixed-quotient-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mixed.step.divide",
+          "params": {
+            "n": 15,
+            "d": 7,
+            "w": 2,
+            "a": 1
+          }
+        },
+        "math": "15=7\\times 2+1"
+      },
+      {
+        "message": {
+          "key": "frac.mixed.step.write"
+        },
+        "math": "\\frac{15}{7}=2\\frac{1}{7}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.mixed-numbers/L2/golden/1",
+    "generator": "fractions.mixed-numbers",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "mixed-numbers",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.B.3"
+    ],
+    "prompt": {
+      "key": "frac.mixed.prompt.to-mixed.3"
+    },
+    "math": "\\frac{119}{11}",
+    "params": {
+      "kind": "to-mixed",
+      "num": 119,
+      "den": 11
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 119,
+        "den": 11
+      },
+      "display": "10 9/11",
+      "math": "10\\frac{9}{11}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "9 10/11",
+        "math": "9\\frac{10}{11}",
+        "errorType": "mixed-swapped"
+      },
+      {
+        "display": "10 9/119",
+        "math": "10\\frac{9}{119}",
+        "errorType": "mixed-wrong-denominator"
+      },
+      {
+        "display": "11 9/11",
+        "math": "11\\frac{9}{11}",
+        "errorType": "mixed-quotient-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mixed"
+      },
+      "mixed-swapped": {
+        "key": "hint.mixed-swapped"
+      },
+      "mixed-wrong-denominator": {
+        "key": "hint.mixed-wrong-denominator"
+      },
+      "mixed-quotient-off": {
+        "key": "hint.mixed-quotient-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mixed.step.divide",
+          "params": {
+            "n": 119,
+            "d": 11,
+            "w": 10,
+            "a": 9
+          }
+        },
+        "math": "119=11\\times 10+9"
+      },
+      {
+        "message": {
+          "key": "frac.mixed.step.write"
+        },
+        "math": "\\frac{119}{11}=10\\frac{9}{11}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.mixed-numbers/L2/golden/2",
+    "generator": "fractions.mixed-numbers",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "mixed-numbers",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.B.3"
+    ],
+    "prompt": {
+      "key": "frac.mixed.prompt.to-improper.2"
+    },
+    "math": "3\\frac{6}{7}",
+    "params": {
+      "kind": "to-improper",
+      "sign": 1,
+      "whole": 3,
+      "num": 6,
+      "den": 7
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 27,
+        "den": 7
+      },
+      "display": "27/7",
+      "math": "\\frac{27}{7}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "25/7",
+        "math": "\\frac{25}{7}",
+        "errorType": "mixed-wrong-product"
+      },
+      {
+        "display": "9/7",
+        "math": "\\frac{9}{7}",
+        "errorType": "mixed-added-whole"
+      },
+      {
+        "display": "15/7",
+        "math": "\\frac{15}{7}",
+        "errorType": "mixed-subtracted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mixed"
+      },
+      "mixed-wrong-product": {
+        "key": "hint.mixed-wrong-product"
+      },
+      "mixed-added-whole": {
+        "key": "hint.mixed-added-whole"
+      },
+      "mixed-subtracted": {
+        "key": "hint.mixed-subtracted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mixed.step.to-improper",
+          "params": {
+            "w": 3,
+            "d": 7,
+            "a": 6
+          }
+        },
+        "math": "3\\times 7+6=27"
+      },
+      {
+        "message": {
+          "key": "frac.mixed.step.keep-den"
+        },
+        "math": "3\\frac{6}{7}=\\frac{27}{7}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.mixed-numbers/L2/golden/3",
+    "generator": "fractions.mixed-numbers",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "mixed-numbers",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.B.3"
+    ],
+    "prompt": {
+      "key": "frac.mixed.prompt.to-improper.1"
+    },
+    "math": "-5\\frac{1}{3}",
+    "params": {
+      "kind": "to-improper",
+      "sign": -1,
+      "whole": 5,
+      "num": 1,
+      "den": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -16,
+        "den": 3
+      },
+      "display": "−16/3",
+      "math": "-\\frac{16}{3}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−6/3",
+        "math": "-\\frac{6}{3}",
+        "errorType": "mixed-added-whole"
+      },
+      {
+        "display": "−14/3",
+        "math": "-\\frac{14}{3}",
+        "errorType": "mixed-negative-part"
+      },
+      {
+        "display": "−8/3",
+        "math": "-\\frac{8}{3}",
+        "errorType": "mixed-wrong-product"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mixed"
+      },
+      "mixed-added-whole": {
+        "key": "hint.mixed-added-whole"
+      },
+      "mixed-negative-part": {
+        "key": "hint.mixed-negative-part"
+      },
+      "mixed-wrong-product": {
+        "key": "hint.mixed-wrong-product"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mixed.step.to-improper",
+          "params": {
+            "w": 5,
+            "d": 3,
+            "a": 1
+          }
+        },
+        "math": "5\\times 3+1=16"
+      },
+      {
+        "message": {
+          "key": "frac.mixed.step.keep-den"
+        },
+        "math": "-5\\frac{1}{3}=-\\frac{16}{3}"
+      }
+    ]
+  }
+]
