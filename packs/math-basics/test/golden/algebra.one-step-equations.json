@@ -1,0 +1,815 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "algebra.one-step-equations/L0/golden/1",
+    "generator": "algebra.one-step-equations",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "algebra.equations",
+    "tags": [
+      "equations",
+      "inverse-operations",
+      "one-step"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.B.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.1",
+      "params": {
+        "v": "n"
+      }
+    },
+    "math": "n+12=19",
+    "params": {
+      "kind": "add",
+      "a": "12",
+      "b": "19"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7,
+        "den": 1
+      },
+      "display": "7",
+      "math": "7",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−7",
+        "math": "-7",
+        "errorType": "sign-error"
+      },
+      {
+        "display": "31",
+        "math": "31",
+        "errorType": "wrong-inverse-operation"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "sign-error": {
+        "key": "hint.sign-error"
+      },
+      "wrong-inverse-operation": {
+        "key": "hint.wrong-inverse-operation"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "eq1.step.sub",
+          "params": {
+            "v": "n"
+          }
+        },
+        "math": "n=19-12"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "n",
+            "value": "7"
+          }
+        },
+        "math": "n=7"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "algebra.one-step-equations/L0/golden/2",
+    "generator": "algebra.one-step-equations",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "algebra.equations",
+    "tags": [
+      "equations",
+      "inverse-operations",
+      "one-step"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.B.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.3",
+      "params": {
+        "v": "a"
+      }
+    },
+    "math": "\\frac{a}{11}=5",
+    "params": {
+      "kind": "div",
+      "a": "11",
+      "b": "5"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 55,
+        "den": 1
+      },
+      "display": "55",
+      "math": "55",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−55",
+        "math": "-55",
+        "errorType": "sign-error"
+      },
+      {
+        "display": "−6",
+        "math": "-6",
+        "errorType": "wrong-inverse-operation"
+      },
+      {
+        "display": "5/11",
+        "math": "\\frac{5}{11}",
+        "errorType": "wrong-inverse-operation"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "sign-error": {
+        "key": "hint.sign-error"
+      },
+      "wrong-inverse-operation": {
+        "key": "hint.wrong-inverse-operation"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "eq1.step.mul",
+          "params": {
+            "v": "a"
+          }
+        },
+        "math": "a=5\\times 11"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "a",
+            "value": "55"
+          }
+        },
+        "math": "a=55"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "algebra.one-step-equations/L0/golden/3",
+    "generator": "algebra.one-step-equations",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "algebra.equations",
+    "tags": [
+      "equations",
+      "inverse-operations",
+      "one-step"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.B.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.5",
+      "params": {
+        "v": "z"
+      }
+    },
+    "math": "z+5=20",
+    "params": {
+      "kind": "add",
+      "a": "5",
+      "b": "20"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 15,
+        "den": 1
+      },
+      "display": "15",
+      "math": "15",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−15",
+        "math": "-15",
+        "errorType": "sign-error"
+      },
+      {
+        "display": "25",
+        "math": "25",
+        "errorType": "wrong-inverse-operation"
+      },
+      {
+        "display": "17",
+        "math": "17",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "sign-error": {
+        "key": "hint.sign-error"
+      },
+      "wrong-inverse-operation": {
+        "key": "hint.wrong-inverse-operation"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "eq1.step.sub",
+          "params": {
+            "v": "z"
+          }
+        },
+        "math": "z=20-5"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "z",
+            "value": "15"
+          }
+        },
+        "math": "z=15"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "algebra.one-step-equations/L1/golden/1",
+    "generator": "algebra.one-step-equations",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "algebra.equations",
+    "tags": [
+      "equations",
+      "inverse-operations",
+      "one-step"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.B.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.5",
+      "params": {
+        "v": "a"
+      }
+    },
+    "math": "\\frac{a}{8}=17",
+    "params": {
+      "kind": "div",
+      "a": "8",
+      "b": "17"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 136,
+        "den": 1
+      },
+      "display": "136",
+      "math": "136",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−136",
+        "math": "-136",
+        "errorType": "sign-error"
+      },
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "wrong-inverse-operation"
+      },
+      {
+        "display": "17/8",
+        "math": "\\frac{17}{8}",
+        "errorType": "wrong-inverse-operation"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "sign-error": {
+        "key": "hint.sign-error"
+      },
+      "wrong-inverse-operation": {
+        "key": "hint.wrong-inverse-operation"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "eq1.step.mul",
+          "params": {
+            "v": "a"
+          }
+        },
+        "math": "a=17\\times 8"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "a",
+            "value": "136"
+          }
+        },
+        "math": "a=136"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "algebra.one-step-equations/L1/golden/2",
+    "generator": "algebra.one-step-equations",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "algebra.equations",
+    "tags": [
+      "equations",
+      "inverse-operations",
+      "one-step"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.B.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.6",
+      "params": {
+        "v": "a"
+      }
+    },
+    "math": "\\frac{a}{8}=9",
+    "params": {
+      "kind": "div",
+      "a": "8",
+      "b": "9"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 72,
+        "den": 1
+      },
+      "display": "72",
+      "math": "72",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "wrong-inverse-operation"
+      },
+      {
+        "display": "9/8",
+        "math": "\\frac{9}{8}",
+        "errorType": "wrong-inverse-operation"
+      },
+      {
+        "display": "−72",
+        "math": "-72",
+        "errorType": "sign-error"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "wrong-inverse-operation": {
+        "key": "hint.wrong-inverse-operation"
+      },
+      "sign-error": {
+        "key": "hint.sign-error"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "eq1.step.mul",
+          "params": {
+            "v": "a"
+          }
+        },
+        "math": "a=9\\times 8"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "a",
+            "value": "72"
+          }
+        },
+        "math": "a=72"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "algebra.one-step-equations/L1/golden/3",
+    "generator": "algebra.one-step-equations",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "algebra.equations",
+    "tags": [
+      "equations",
+      "inverse-operations",
+      "one-step"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.B.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.5",
+      "params": {
+        "v": "y"
+      }
+    },
+    "math": "y-6=12",
+    "params": {
+      "kind": "sub",
+      "a": "6",
+      "b": "12"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 18,
+        "den": 1
+      },
+      "display": "18",
+      "math": "18",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−18",
+        "math": "-18",
+        "errorType": "sign-error"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "wrong-inverse-operation"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "sign-error": {
+        "key": "hint.sign-error"
+      },
+      "wrong-inverse-operation": {
+        "key": "hint.wrong-inverse-operation"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "eq1.step.add",
+          "params": {
+            "v": "y"
+          }
+        },
+        "math": "y=12+6"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "y",
+            "value": "18"
+          }
+        },
+        "math": "y=18"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "algebra.one-step-equations/L2/golden/1",
+    "generator": "algebra.one-step-equations",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "algebra.equations",
+    "tags": [
+      "equations",
+      "inverse-operations",
+      "one-step"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.B.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.2",
+      "params": {
+        "v": "z"
+      }
+    },
+    "math": "\\frac{1}{2}z=-7",
+    "params": {
+      "kind": "mul",
+      "a": "1/2",
+      "b": "-7"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -14,
+        "den": 1
+      },
+      "display": "−14",
+      "math": "-14",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−7/2",
+        "math": "-\\frac{7}{2}",
+        "errorType": "wrong-inverse-operation"
+      },
+      {
+        "display": "−1/14",
+        "math": "-\\frac{1}{14}",
+        "errorType": "eq-divided-wrong-way"
+      },
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "sign-error"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "wrong-inverse-operation": {
+        "key": "hint.wrong-inverse-operation"
+      },
+      "eq-divided-wrong-way": {
+        "key": "hint.eq-divided-wrong-way"
+      },
+      "sign-error": {
+        "key": "hint.sign-error"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "eq1.step.div",
+          "params": {
+            "v": "z"
+          }
+        },
+        "math": "z=-7\\div \\frac{1}{2}"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "z",
+            "value": "−14"
+          }
+        },
+        "math": "z=-14"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "algebra.one-step-equations/L2/golden/2",
+    "generator": "algebra.one-step-equations",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "algebra.equations",
+    "tags": [
+      "equations",
+      "inverse-operations",
+      "one-step"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.B.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.6",
+      "params": {
+        "v": "m"
+      }
+    },
+    "math": "-3m=15.3",
+    "params": {
+      "kind": "mul",
+      "a": "-3",
+      "b": "15.3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -51,
+        "den": 10
+      },
+      "display": "−5.1",
+      "math": "-5.1",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5.1",
+        "math": "5.1",
+        "errorType": "sign-error"
+      },
+      {
+        "display": "18.3",
+        "math": "18.3",
+        "errorType": "wrong-inverse-operation"
+      },
+      {
+        "display": "−45.9",
+        "math": "-45.9",
+        "errorType": "wrong-inverse-operation"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "sign-error": {
+        "key": "hint.sign-error"
+      },
+      "wrong-inverse-operation": {
+        "key": "hint.wrong-inverse-operation"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "eq1.step.div",
+          "params": {
+            "v": "m"
+          }
+        },
+        "math": "m=15.3\\div \\left(-3\\right)"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "m",
+            "value": "−5.1"
+          }
+        },
+        "math": "m=-5.1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "algebra.one-step-equations/L2/golden/3",
+    "generator": "algebra.one-step-equations",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "algebra.equations",
+    "tags": [
+      "equations",
+      "inverse-operations",
+      "one-step"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.B.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.4",
+      "params": {
+        "v": "m"
+      }
+    },
+    "math": "-4m=53",
+    "params": {
+      "kind": "mul",
+      "a": "-4",
+      "b": "53"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -53,
+        "den": 4
+      },
+      "display": "−13.25",
+      "math": "-13.25",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "57",
+        "math": "57",
+        "errorType": "wrong-inverse-operation"
+      },
+      {
+        "display": "13.25",
+        "math": "13.25",
+        "errorType": "sign-error"
+      },
+      {
+        "display": "−212",
+        "math": "-212",
+        "errorType": "wrong-inverse-operation"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "wrong-inverse-operation": {
+        "key": "hint.wrong-inverse-operation"
+      },
+      "sign-error": {
+        "key": "hint.sign-error"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "eq1.step.div",
+          "params": {
+            "v": "m"
+          }
+        },
+        "math": "m=53\\div \\left(-4\\right)"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "m",
+            "value": "−13.25"
+          }
+        },
+        "math": "m=-13.25"
+      }
+    ]
+  }
+]

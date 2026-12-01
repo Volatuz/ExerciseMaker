@@ -1,0 +1,713 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "geometry.circumference/L0/golden/1",
+    "generator": "geometry.circumference",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "geometry.circle",
+    "tags": [
+      "circumference",
+      "perimeter",
+      "circle",
+      "pi"
+    ],
+    "curriculum": [
+      "US.CCSS.7.G.B.4"
+    ],
+    "prompt": {
+      "key": "circle.c.prompt.radius.2",
+      "params": {
+        "r": "23",
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "radius",
+      "r": "23"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3611,
+        "den": 25
+      },
+      "display": "144.44",
+      "math": "144.44",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "288.88",
+        "math": "288.88",
+        "errorType": "circle-doubled-diameter"
+      },
+      {
+        "display": "1661.06",
+        "math": "1661.06",
+        "errorType": "circle-area-instead"
+      },
+      {
+        "display": "72.22",
+        "math": "72.22",
+        "errorType": "circle-forgot-double"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.circle.c"
+      },
+      "circle-doubled-diameter": {
+        "key": "hint.circle-doubled-diameter"
+      },
+      "circle-area-instead": {
+        "key": "hint.circle-area-instead"
+      },
+      "circle-forgot-double": {
+        "key": "hint.circle-forgot-double"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "circle.step.circumference"
+        },
+        "math": "C=2\\pi r\\approx 2\\times 3.14\\times 23=144.44"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.circumference/L0/golden/2",
+    "generator": "geometry.circumference",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "geometry.circle",
+    "tags": [
+      "circumference",
+      "perimeter",
+      "circle",
+      "pi"
+    ],
+    "curriculum": [
+      "US.CCSS.7.G.B.4"
+    ],
+    "prompt": {
+      "key": "circle.c.prompt.radius.3",
+      "params": {
+        "r": "1",
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "radius",
+      "r": "1"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 157,
+        "den": 25
+      },
+      "display": "6.28",
+      "math": "6.28",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12.56",
+        "math": "12.56",
+        "errorType": "circle-doubled-diameter"
+      },
+      {
+        "display": "3.14",
+        "math": "3.14",
+        "errorType": "circle-forgot-double"
+      },
+      {
+        "display": "62.8",
+        "math": "62.8",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.circle.c"
+      },
+      "circle-doubled-diameter": {
+        "key": "hint.circle-doubled-diameter"
+      },
+      "circle-forgot-double": {
+        "key": "hint.circle-forgot-double"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "circle.step.circumference"
+        },
+        "math": "C=2\\pi r\\approx 2\\times 3.14\\times 1=6.28"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.circumference/L0/golden/3",
+    "generator": "geometry.circumference",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "geometry.circle",
+    "tags": [
+      "circumference",
+      "perimeter",
+      "circle",
+      "pi"
+    ],
+    "curriculum": [
+      "US.CCSS.7.G.B.4"
+    ],
+    "prompt": {
+      "key": "circle.c.prompt.radius.2",
+      "params": {
+        "r": "28",
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "radius",
+      "r": "28"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4396,
+        "den": 25
+      },
+      "display": "175.84",
+      "math": "175.84",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "87.92",
+        "math": "87.92",
+        "errorType": "circle-forgot-double"
+      },
+      {
+        "display": "2461.76",
+        "math": "2461.76",
+        "errorType": "circle-area-instead"
+      },
+      {
+        "display": "351.68",
+        "math": "351.68",
+        "errorType": "circle-doubled-diameter"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.circle.c"
+      },
+      "circle-forgot-double": {
+        "key": "hint.circle-forgot-double"
+      },
+      "circle-area-instead": {
+        "key": "hint.circle-area-instead"
+      },
+      "circle-doubled-diameter": {
+        "key": "hint.circle-doubled-diameter"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "circle.step.circumference"
+        },
+        "math": "C=2\\pi r\\approx 2\\times 3.14\\times 28=175.84"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.circumference/L1/golden/1",
+    "generator": "geometry.circumference",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "geometry.circle",
+    "tags": [
+      "circumference",
+      "perimeter",
+      "circle",
+      "pi"
+    ],
+    "curriculum": [
+      "US.CCSS.7.G.B.4"
+    ],
+    "prompt": {
+      "key": "circle.c.prompt.diameter.3",
+      "params": {
+        "d": "43",
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "diameter",
+      "d": "43"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6751,
+        "den": 50
+      },
+      "display": "135.02",
+      "math": "135.02",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1451.465",
+        "math": "1451.465",
+        "errorType": "circle-area-instead"
+      },
+      {
+        "display": "67.51",
+        "math": "67.51",
+        "errorType": "circle-forgot-double"
+      },
+      {
+        "display": "270.04",
+        "math": "270.04",
+        "errorType": "circle-doubled-diameter"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.circle.c"
+      },
+      "circle-area-instead": {
+        "key": "hint.circle-area-instead"
+      },
+      "circle-forgot-double": {
+        "key": "hint.circle-forgot-double"
+      },
+      "circle-doubled-diameter": {
+        "key": "hint.circle-doubled-diameter"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "circle.step.circumference"
+        },
+        "math": "C=\\pi d\\approx 3.14\\times 43=135.02"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.circumference/L1/golden/2",
+    "generator": "geometry.circumference",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "geometry.circle",
+    "tags": [
+      "circumference",
+      "perimeter",
+      "circle",
+      "pi"
+    ],
+    "curriculum": [
+      "US.CCSS.7.G.B.4"
+    ],
+    "prompt": {
+      "key": "circle.c.prompt.diameter.1",
+      "params": {
+        "d": "28",
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "diameter",
+      "d": "28"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2198,
+        "den": 25
+      },
+      "display": "87.92",
+      "math": "87.92",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "175.84",
+        "math": "175.84",
+        "errorType": "circle-doubled-diameter"
+      },
+      {
+        "display": "43.96",
+        "math": "43.96",
+        "errorType": "circle-forgot-double"
+      },
+      {
+        "display": "615.44",
+        "math": "615.44",
+        "errorType": "circle-area-instead"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.circle.c"
+      },
+      "circle-doubled-diameter": {
+        "key": "hint.circle-doubled-diameter"
+      },
+      "circle-forgot-double": {
+        "key": "hint.circle-forgot-double"
+      },
+      "circle-area-instead": {
+        "key": "hint.circle-area-instead"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "circle.step.circumference"
+        },
+        "math": "C=\\pi d\\approx 3.14\\times 28=87.92"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.circumference/L1/golden/3",
+    "generator": "geometry.circumference",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "geometry.circle",
+    "tags": [
+      "circumference",
+      "perimeter",
+      "circle",
+      "pi"
+    ],
+    "curriculum": [
+      "US.CCSS.7.G.B.4"
+    ],
+    "prompt": {
+      "key": "circle.c.prompt.diameter.1",
+      "params": {
+        "d": "44",
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "diameter",
+      "d": "44"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3454,
+        "den": 25
+      },
+      "display": "138.16",
+      "math": "138.16",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "69.08",
+        "math": "69.08",
+        "errorType": "circle-forgot-double"
+      },
+      {
+        "display": "276.32",
+        "math": "276.32",
+        "errorType": "circle-doubled-diameter"
+      },
+      {
+        "display": "1519.76",
+        "math": "1519.76",
+        "errorType": "circle-area-instead"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.circle.c"
+      },
+      "circle-forgot-double": {
+        "key": "hint.circle-forgot-double"
+      },
+      "circle-doubled-diameter": {
+        "key": "hint.circle-doubled-diameter"
+      },
+      "circle-area-instead": {
+        "key": "hint.circle-area-instead"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "circle.step.circumference"
+        },
+        "math": "C=\\pi d\\approx 3.14\\times 44=138.16"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.circumference/L2/golden/1",
+    "generator": "geometry.circumference",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "geometry.circle",
+    "tags": [
+      "circumference",
+      "perimeter",
+      "circle",
+      "pi"
+    ],
+    "curriculum": [
+      "US.CCSS.7.G.B.4"
+    ],
+    "prompt": {
+      "key": "circle.c.prompt.find-diameter.2",
+      "params": {
+        "C": "18.84",
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "find-diameter",
+      "C": "18.84"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 1
+      },
+      "display": "6",
+      "math": "6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "59.1576",
+        "math": "59.1576",
+        "errorType": "circle-multiplied-pi"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "circle-doubled-diameter"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "circle-radius-not-diameter"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.circle.c"
+      },
+      "circle-multiplied-pi": {
+        "key": "hint.circle-multiplied-pi"
+      },
+      "circle-doubled-diameter": {
+        "key": "hint.circle-doubled-diameter"
+      },
+      "circle-radius-not-diameter": {
+        "key": "hint.circle-radius-not-diameter"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "circle.step.divide-pi"
+        },
+        "math": "d=\\frac{C}{\\pi}\\approx\\frac{18.84}{3.14}=6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.circumference/L2/golden/2",
+    "generator": "geometry.circumference",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "geometry.circle",
+    "tags": [
+      "circumference",
+      "perimeter",
+      "circle",
+      "pi"
+    ],
+    "curriculum": [
+      "US.CCSS.7.G.B.4"
+    ],
+    "prompt": {
+      "key": "circle.c.prompt.find-diameter.2",
+      "params": {
+        "C": "12.56",
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "find-diameter",
+      "C": "12.56"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4,
+        "den": 1
+      },
+      "display": "4",
+      "math": "4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "circle-radius-not-diameter"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "circle-doubled-diameter"
+      },
+      {
+        "display": "39.4384",
+        "math": "39.4384",
+        "errorType": "circle-multiplied-pi"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.circle.c"
+      },
+      "circle-radius-not-diameter": {
+        "key": "hint.circle-radius-not-diameter"
+      },
+      "circle-doubled-diameter": {
+        "key": "hint.circle-doubled-diameter"
+      },
+      "circle-multiplied-pi": {
+        "key": "hint.circle-multiplied-pi"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "circle.step.divide-pi"
+        },
+        "math": "d=\\frac{C}{\\pi}\\approx\\frac{12.56}{3.14}=4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.circumference/L2/golden/3",
+    "generator": "geometry.circumference",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "geometry.circle",
+    "tags": [
+      "circumference",
+      "perimeter",
+      "circle",
+      "pi"
+    ],
+    "curriculum": [
+      "US.CCSS.7.G.B.4"
+    ],
+    "prompt": {
+      "key": "circle.c.prompt.find-diameter.1",
+      "params": {
+        "C": "56.52",
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "find-diameter",
+      "C": "56.52"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 18,
+        "den": 1
+      },
+      "display": "18",
+      "math": "18",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "177.4728",
+        "math": "177.4728",
+        "errorType": "circle-multiplied-pi"
+      },
+      {
+        "display": "36",
+        "math": "36",
+        "errorType": "circle-doubled-diameter"
+      },
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "circle-radius-not-diameter"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.circle.c"
+      },
+      "circle-multiplied-pi": {
+        "key": "hint.circle-multiplied-pi"
+      },
+      "circle-doubled-diameter": {
+        "key": "hint.circle-doubled-diameter"
+      },
+      "circle-radius-not-diameter": {
+        "key": "hint.circle-radius-not-diameter"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "circle.step.divide-pi"
+        },
+        "math": "d=\\frac{C}{\\pi}\\approx\\frac{56.52}{3.14}=18"
+      }
+    ]
+  }
+]

@@ -1,0 +1,812 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "proportionality.compound/L0/golden/1",
+    "generator": "proportionality.compound",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "compound",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.7.RP.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.compound.prompt.direct-direct.3",
+      "params": {
+        "w1": 5,
+        "d1": 9,
+        "m1": 315,
+        "w2": 2,
+        "d2": 11
+      }
+    },
+    "params": {
+      "kind": "direct-direct",
+      "w1": 5,
+      "d1": 9,
+      "m1": 315,
+      "w2": 2,
+      "d2": 11
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 154,
+        "den": 1
+      },
+      "display": "154",
+      "math": "154",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "126",
+        "math": "126",
+        "errorType": "rule3-ignored-magnitude"
+      },
+      {
+        "display": "385",
+        "math": "385",
+        "errorType": "rule3-ignored-magnitude"
+      },
+      {
+        "display": "164",
+        "math": "164",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.compound"
+      },
+      "rule3-ignored-magnitude": {
+        "key": "hint.rule3-ignored-magnitude"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.compound.direct-direct"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.compound.multiply"
+        },
+        "math": "x=315\\times\\frac{2}{5}\\times\\frac{11}{9}=154"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "proportionality.compound/L0/golden/2",
+    "generator": "proportionality.compound",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "compound",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.7.RP.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.compound.prompt.direct-direct.3",
+      "params": {
+        "w1": 5,
+        "d1": 9,
+        "m1": 270,
+        "w2": 4,
+        "d2": 10
+      }
+    },
+    "params": {
+      "kind": "direct-direct",
+      "w1": 5,
+      "d1": 9,
+      "m1": 270,
+      "w2": 4,
+      "d2": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 240,
+        "den": 1
+      },
+      "display": "240",
+      "math": "240",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "216",
+        "math": "216",
+        "errorType": "rule3-ignored-magnitude"
+      },
+      {
+        "display": "375",
+        "math": "375",
+        "errorType": "rule3-mixed-relations"
+      },
+      {
+        "display": "300",
+        "math": "300",
+        "errorType": "rule3-ignored-magnitude"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.compound"
+      },
+      "rule3-ignored-magnitude": {
+        "key": "hint.rule3-ignored-magnitude"
+      },
+      "rule3-mixed-relations": {
+        "key": "hint.rule3-mixed-relations"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.compound.direct-direct"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.compound.multiply"
+        },
+        "math": "x=270\\times\\frac{4}{5}\\times\\frac{10}{9}=240"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "proportionality.compound/L0/golden/3",
+    "generator": "proportionality.compound",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "compound",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.7.RP.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.compound.prompt.direct-direct.2",
+      "params": {
+        "w1": 4,
+        "d1": 8,
+        "m1": 192,
+        "w2": 6,
+        "d2": 5
+      }
+    },
+    "params": {
+      "kind": "direct-direct",
+      "w1": 4,
+      "d1": 8,
+      "m1": 192,
+      "w2": 6,
+      "d2": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 180,
+        "den": 1
+      },
+      "display": "180",
+      "math": "180",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "120",
+        "math": "120",
+        "errorType": "rule3-ignored-magnitude"
+      },
+      {
+        "display": "288",
+        "math": "288",
+        "errorType": "rule3-ignored-magnitude"
+      },
+      {
+        "display": "80",
+        "math": "80",
+        "errorType": "rule3-mixed-relations"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.compound"
+      },
+      "rule3-ignored-magnitude": {
+        "key": "hint.rule3-ignored-magnitude"
+      },
+      "rule3-mixed-relations": {
+        "key": "hint.rule3-mixed-relations"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.compound.direct-direct"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.compound.multiply"
+        },
+        "math": "x=192\\times\\frac{6}{4}\\times\\frac{5}{8}=180"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "proportionality.compound/L1/golden/1",
+    "generator": "proportionality.compound",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "compound",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.7.RP.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.compound.prompt.direct-inverse.3",
+      "params": {
+        "w1": 8,
+        "d1": 3,
+        "m1": 72,
+        "w2": 12,
+        "m2": 432
+      }
+    },
+    "params": {
+      "kind": "direct-inverse",
+      "w1": 8,
+      "d1": 3,
+      "m1": 72,
+      "w2": 12,
+      "m2": 432
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 12,
+        "den": 1
+      },
+      "display": "12",
+      "math": "12",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "27",
+        "math": "27",
+        "errorType": "rule3-all-direct"
+      },
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "rule3-ignored-magnitude"
+      },
+      {
+        "display": "24",
+        "math": "24",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.compound"
+      },
+      "rule3-all-direct": {
+        "key": "hint.rule3-all-direct"
+      },
+      "rule3-ignored-magnitude": {
+        "key": "hint.rule3-ignored-magnitude"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.compound.direct-inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.compound.multiply"
+        },
+        "math": "x=3\\times\\frac{432}{72}\\times\\frac{8}{12}=12"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "proportionality.compound/L1/golden/2",
+    "generator": "proportionality.compound",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "compound",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.7.RP.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.compound.prompt.direct-inverse.1",
+      "params": {
+        "w1": 3,
+        "d1": 9,
+        "m1": 243,
+        "w2": 9,
+        "m2": 810
+      }
+    },
+    "params": {
+      "kind": "direct-inverse",
+      "w1": 3,
+      "d1": 9,
+      "m1": 243,
+      "w2": 9,
+      "m2": 810
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 10,
+        "den": 1
+      },
+      "display": "10",
+      "math": "10",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "90",
+        "math": "90",
+        "errorType": "rule3-all-direct"
+      },
+      {
+        "display": "30",
+        "math": "30",
+        "errorType": "rule3-ignored-magnitude"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.compound"
+      },
+      "rule3-all-direct": {
+        "key": "hint.rule3-all-direct"
+      },
+      "rule3-ignored-magnitude": {
+        "key": "hint.rule3-ignored-magnitude"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.compound.direct-inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.compound.multiply"
+        },
+        "math": "x=9\\times\\frac{810}{243}\\times\\frac{3}{9}=10"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "proportionality.compound/L1/golden/3",
+    "generator": "proportionality.compound",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "compound",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.7.RP.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.compound.prompt.direct-inverse.2",
+      "params": {
+        "w1": 2,
+        "d1": 9,
+        "m1": 72,
+        "w2": 3,
+        "m2": 144
+      }
+    },
+    "params": {
+      "kind": "direct-inverse",
+      "w1": 2,
+      "d1": 9,
+      "m1": 72,
+      "w2": 3,
+      "m2": 144
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 12,
+        "den": 1
+      },
+      "display": "12",
+      "math": "12",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "rule3-ignored-magnitude"
+      },
+      {
+        "display": "27",
+        "math": "27",
+        "errorType": "rule3-all-direct"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "rule3-all-inverse"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.compound"
+      },
+      "rule3-ignored-magnitude": {
+        "key": "hint.rule3-ignored-magnitude"
+      },
+      "rule3-all-direct": {
+        "key": "hint.rule3-all-direct"
+      },
+      "rule3-all-inverse": {
+        "key": "hint.rule3-all-inverse"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.compound.direct-inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.compound.multiply"
+        },
+        "math": "x=9\\times\\frac{144}{72}\\times\\frac{2}{3}=12"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "proportionality.compound/L2/golden/1",
+    "generator": "proportionality.compound",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "compound",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.7.RP.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.compound.prompt.inverse-inverse.2",
+      "params": {
+        "w1": 6,
+        "h1": 5,
+        "d1": 20,
+        "w2": 10,
+        "h2": 10
+      }
+    },
+    "params": {
+      "kind": "inverse-inverse",
+      "w1": 6,
+      "h1": 5,
+      "d1": 20,
+      "w2": 10,
+      "h2": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 1
+      },
+      "display": "6",
+      "math": "6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "rule3-ignored-magnitude"
+      },
+      {
+        "display": "24",
+        "math": "24",
+        "errorType": "rule3-mixed-relations"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.compound"
+      },
+      "rule3-ignored-magnitude": {
+        "key": "hint.rule3-ignored-magnitude"
+      },
+      "rule3-mixed-relations": {
+        "key": "hint.rule3-mixed-relations"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.compound.inverse-inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.compound.multiply"
+        },
+        "math": "x=20\\times\\frac{6}{10}\\times\\frac{5}{10}=6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "proportionality.compound/L2/golden/2",
+    "generator": "proportionality.compound",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "compound",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.7.RP.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.compound.prompt.inverse-inverse.2",
+      "params": {
+        "w1": 10,
+        "h1": 7,
+        "d1": 14,
+        "w2": 14,
+        "h2": 10
+      }
+    },
+    "params": {
+      "kind": "inverse-inverse",
+      "w1": 10,
+      "h1": 7,
+      "d1": 14,
+      "w2": 14,
+      "h2": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7,
+        "den": 1
+      },
+      "display": "7",
+      "math": "7",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "rule3-ignored-magnitude"
+      },
+      {
+        "display": "28",
+        "math": "28",
+        "errorType": "rule3-all-direct"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.compound"
+      },
+      "rule3-ignored-magnitude": {
+        "key": "hint.rule3-ignored-magnitude"
+      },
+      "rule3-all-direct": {
+        "key": "hint.rule3-all-direct"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.compound.inverse-inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.compound.multiply"
+        },
+        "math": "x=14\\times\\frac{10}{14}\\times\\frac{7}{10}=7"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "proportionality.compound/L2/golden/3",
+    "generator": "proportionality.compound",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "compound",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.7.RP.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.compound.prompt.inverse-inverse.1",
+      "params": {
+        "w1": 6,
+        "h1": 5,
+        "d1": 9,
+        "w2": 9,
+        "h2": 10
+      }
+    },
+    "params": {
+      "kind": "inverse-inverse",
+      "w1": 6,
+      "h1": 5,
+      "d1": 9,
+      "w2": 9,
+      "h2": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 1
+      },
+      "display": "3",
+      "math": "3",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "rule3-mixed-relations"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "rule3-ignored-magnitude"
+      },
+      {
+        "display": "27",
+        "math": "27",
+        "errorType": "rule3-all-direct"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.compound"
+      },
+      "rule3-mixed-relations": {
+        "key": "hint.rule3-mixed-relations"
+      },
+      "rule3-ignored-magnitude": {
+        "key": "hint.rule3-ignored-magnitude"
+      },
+      "rule3-all-direct": {
+        "key": "hint.rule3-all-direct"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.compound.inverse-inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.compound.multiply"
+        },
+        "math": "x=9\\times\\frac{6}{9}\\times\\frac{5}{10}=3"
+      }
+    ]
+  }
+]

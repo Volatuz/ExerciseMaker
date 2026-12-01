@@ -1,0 +1,737 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "integers.absolute-value/L0/golden/1",
+    "generator": "integers.absolute-value",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "absolute-value"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "\\left|-12\\right|-\\left|1\\right|",
+    "params": {
+      "expr": "abs(-12)-abs(1)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 11,
+        "den": 1
+      },
+      "display": "11",
+      "math": "11",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "abs-split"
+      },
+      {
+        "display": "−13",
+        "math": "-13",
+        "errorType": "abs-not-applied"
+      },
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.abs"
+      },
+      "abs-split": {
+        "key": "hint.abs-split"
+      },
+      "abs-not-applied": {
+        "key": "hint.abs-not-applied"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "abs.step.distance"
+        },
+        "math": "12-1"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=11"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.absolute-value/L0/golden/2",
+    "generator": "integers.absolute-value",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "absolute-value"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "\\left|12\\right|+\\left|-12\\right|",
+    "params": {
+      "expr": "abs(12)+abs(-12)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 24,
+        "den": 1
+      },
+      "display": "24",
+      "math": "24",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "abs-not-applied"
+      },
+      {
+        "display": "−24",
+        "math": "-24",
+        "errorType": "abs-negates"
+      },
+      {
+        "display": "22",
+        "math": "22",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.abs"
+      },
+      "abs-not-applied": {
+        "key": "hint.abs-not-applied"
+      },
+      "abs-negates": {
+        "key": "hint.abs-negates"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "abs.step.distance"
+        },
+        "math": "12+12"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=24"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.absolute-value/L0/golden/3",
+    "generator": "integers.absolute-value",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "absolute-value"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\left|-21\\right|-\\left|12\\right|",
+    "params": {
+      "expr": "abs(-21)-abs(12)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 9,
+        "den": 1
+      },
+      "display": "9",
+      "math": "9",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−33",
+        "math": "-33",
+        "errorType": "abs-not-applied"
+      },
+      {
+        "display": "33",
+        "math": "33",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "19",
+        "math": "19",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.abs"
+      },
+      "abs-not-applied": {
+        "key": "hint.abs-not-applied"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "abs.step.distance"
+        },
+        "math": "21-12"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=9"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.absolute-value/L1/golden/1",
+    "generator": "integers.absolute-value",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "absolute-value"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "-\\left|-19\\right|+\\left|17-11\\right|",
+    "params": {
+      "expr": "-abs(-19)+abs((17)-(11))"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -13,
+        "den": 1
+      },
+      "display": "−13",
+      "math": "-13",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "25",
+        "math": "25",
+        "errorType": "abs-negates"
+      },
+      {
+        "display": "−12",
+        "math": "-12",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "−10",
+        "math": "-10",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.abs"
+      },
+      "abs-negates": {
+        "key": "hint.abs-negates"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "abs.step.inside"
+        },
+        "math": "-\\left|-19\\right|+\\left|6\\right|"
+      },
+      {
+        "message": {
+          "key": "abs.step.distance"
+        },
+        "math": "-19+6"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=-13"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.absolute-value/L1/golden/2",
+    "generator": "integers.absolute-value",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "absolute-value"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "-\\left|-1\\right|+\\left|-19-(-7)\\right|",
+    "params": {
+      "expr": "-abs(-1)+abs((-19)-(-7))"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 11,
+        "den": 1
+      },
+      "display": "11",
+      "math": "11",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−13",
+        "math": "-13",
+        "errorType": "abs-not-applied"
+      },
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "abs-negates"
+      },
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.abs"
+      },
+      "abs-not-applied": {
+        "key": "hint.abs-not-applied"
+      },
+      "abs-negates": {
+        "key": "hint.abs-negates"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "abs.step.inside"
+        },
+        "math": "-\\left|-1\\right|+\\left|-12\\right|"
+      },
+      {
+        "message": {
+          "key": "abs.step.distance"
+        },
+        "math": "-1+12"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=11"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.absolute-value/L1/golden/3",
+    "generator": "integers.absolute-value",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "absolute-value"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\left|26-(-11)\\right|",
+    "params": {
+      "expr": "abs((26)-(-11))"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 37,
+        "den": 1
+      },
+      "display": "37",
+      "math": "37",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "abs-split"
+      },
+      {
+        "display": "36",
+        "math": "36",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "38",
+        "math": "38",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.abs"
+      },
+      "abs-split": {
+        "key": "hint.abs-split"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "abs.step.inside"
+        },
+        "math": "\\left|37\\right|"
+      },
+      {
+        "message": {
+          "key": "abs.step.distance"
+        },
+        "math": "37"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=37"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.absolute-value/L2/golden/1",
+    "generator": "integers.absolute-value",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "absolute-value"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "\\left|1\\right|\\times \\left|-1\\right|-\\left|6\\times (-2)\\right|",
+    "params": {
+      "expr": "abs(1)*abs(-1)-abs((6)*(-2))"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -11,
+        "den": 1
+      },
+      "display": "−11",
+      "math": "-11",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "abs-negates"
+      },
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "−10",
+        "math": "-10",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.abs"
+      },
+      "abs-negates": {
+        "key": "hint.abs-negates"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "abs.step.distance"
+        },
+        "math": "1\\times 1-12"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=-11"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.absolute-value/L2/golden/2",
+    "generator": "integers.absolute-value",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "absolute-value"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\left|5+3\\times (-4)\\right|",
+    "params": {
+      "expr": "abs((5)+(3)*(-4))"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7,
+        "den": 1
+      },
+      "display": "7",
+      "math": "7",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "17",
+        "math": "17",
+        "errorType": "abs-split"
+      },
+      {
+        "display": "32",
+        "math": "32",
+        "errorType": "precedence"
+      },
+      {
+        "display": "−7",
+        "math": "-7",
+        "errorType": "abs-not-applied"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.abs"
+      },
+      "abs-split": {
+        "key": "hint.abs-split"
+      },
+      "precedence": {
+        "key": "hint.precedence"
+      },
+      "abs-not-applied": {
+        "key": "hint.abs-not-applied"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "abs.step.inside"
+        },
+        "math": "\\left|5+(-12)\\right|"
+      },
+      {
+        "message": {
+          "key": "abs.step.distance"
+        },
+        "math": "\\left|-7\\right|=7"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=7"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.absolute-value/L2/golden/3",
+    "generator": "integers.absolute-value",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "absolute-value"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "\\left|-14+(-4)\\times 3\\right|",
+    "params": {
+      "expr": "abs((-14)+(-4)*(3))"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 26,
+        "den": 1
+      },
+      "display": "26",
+      "math": "26",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−26",
+        "math": "-26",
+        "errorType": "abs-not-applied"
+      },
+      {
+        "display": "54",
+        "math": "54",
+        "errorType": "precedence"
+      },
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.abs"
+      },
+      "abs-not-applied": {
+        "key": "hint.abs-not-applied"
+      },
+      "precedence": {
+        "key": "hint.precedence"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "abs.step.inside"
+        },
+        "math": "\\left|-14+(-12)\\right|"
+      },
+      {
+        "message": {
+          "key": "abs.step.distance"
+        },
+        "math": "\\left|-26\\right|=26"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=26"
+      }
+    ]
+  }
+]

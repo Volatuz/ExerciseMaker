@@ -1,0 +1,728 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "fractions.add-subtract/L0/golden/1",
+    "generator": "fractions.add-subtract",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "addition",
+      "subtraction",
+      "common-denominator"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "\\frac{1}{7}-\\frac{2}{7}",
+    "params": {
+      "expr": "(1/7)-(2/7)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -1,
+        "den": 7
+      },
+      "display": "−1/7",
+      "math": "-\\frac{1}{7}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−1/14",
+        "math": "-\\frac{1}{14}",
+        "errorType": "frac-added-denominators"
+      },
+      {
+        "display": "3/7",
+        "math": "\\frac{3}{7}",
+        "errorType": "frac-wrong-op"
+      },
+      {
+        "display": "−8/7",
+        "math": "-\\frac{8}{7}",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.add"
+      },
+      "frac-added-denominators": {
+        "key": "hint.frac-added-denominators"
+      },
+      "frac-wrong-op": {
+        "key": "hint.frac-wrong-op"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.add.step.same-den"
+        },
+        "math": "\\frac{1-2}{7}=\\frac{-1}{7}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.add-subtract/L0/golden/2",
+    "generator": "fractions.add-subtract",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "addition",
+      "subtraction",
+      "common-denominator"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\frac{7}{11}-\\frac{4}{11}",
+    "params": {
+      "expr": "(7/11)-(4/11)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 11
+      },
+      "display": "3/11",
+      "math": "\\frac{3}{11}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3/22",
+        "math": "\\frac{3}{22}",
+        "errorType": "frac-added-denominators"
+      },
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "frac-wrong-op"
+      },
+      {
+        "display": "15/11",
+        "math": "\\frac{15}{11}",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.add"
+      },
+      "frac-added-denominators": {
+        "key": "hint.frac-added-denominators"
+      },
+      "frac-wrong-op": {
+        "key": "hint.frac-wrong-op"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.add.step.same-den"
+        },
+        "math": "\\frac{7-4}{11}=\\frac{3}{11}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.add-subtract/L0/golden/3",
+    "generator": "fractions.add-subtract",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "addition",
+      "subtraction",
+      "common-denominator"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\frac{6}{12}+\\frac{7}{12}",
+    "params": {
+      "expr": "(6/12)+(7/12)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 13,
+        "den": 12
+      },
+      "display": "13/12",
+      "math": "\\frac{13}{12}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−1/12",
+        "math": "-\\frac{1}{12}",
+        "errorType": "frac-wrong-op"
+      },
+      {
+        "display": "13/24",
+        "math": "\\frac{13}{24}",
+        "errorType": "frac-added-across"
+      },
+      {
+        "display": "13/6",
+        "math": "\\frac{13}{6}",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.add"
+      },
+      "frac-wrong-op": {
+        "key": "hint.frac-wrong-op"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.add.step.same-den"
+        },
+        "math": "\\frac{6+7}{12}=\\frac{13}{12}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.add-subtract/L1/golden/1",
+    "generator": "fractions.add-subtract",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "addition",
+      "subtraction",
+      "common-denominator"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\frac{1}{2}-\\frac{1}{11}",
+    "params": {
+      "expr": "(1/2)-(1/11)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 9,
+        "den": 22
+      },
+      "display": "9/22",
+      "math": "\\frac{9}{22}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "frac-kept-numerators"
+      },
+      {
+        "display": "13/22",
+        "math": "\\frac{13}{22}",
+        "errorType": "frac-wrong-op"
+      },
+      {
+        "display": "16/11",
+        "math": "\\frac{16}{11}",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.add"
+      },
+      "frac-kept-numerators": {
+        "key": "hint.frac-kept-numerators"
+      },
+      "frac-wrong-op": {
+        "key": "hint.frac-wrong-op"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.add.step.lcd",
+          "params": {
+            "d": 22
+          }
+        },
+        "math": "\\frac{11}{22}-\\frac{2}{22}"
+      },
+      {
+        "message": {
+          "key": "frac.add.step.combine"
+        },
+        "math": "\\frac{9}{22}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.add-subtract/L1/golden/2",
+    "generator": "fractions.add-subtract",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "addition",
+      "subtraction",
+      "common-denominator"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\frac{1}{2}+\\frac{4}{11}",
+    "params": {
+      "expr": "(1/2)+(4/11)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 19,
+        "den": 22
+      },
+      "display": "19/22",
+      "math": "\\frac{19}{22}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5/22",
+        "math": "\\frac{5}{22}",
+        "errorType": "frac-kept-numerators"
+      },
+      {
+        "display": "5/13",
+        "math": "\\frac{5}{13}",
+        "errorType": "frac-added-across"
+      },
+      {
+        "display": "3/22",
+        "math": "\\frac{3}{22}",
+        "errorType": "frac-wrong-op"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.add"
+      },
+      "frac-kept-numerators": {
+        "key": "hint.frac-kept-numerators"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      },
+      "frac-wrong-op": {
+        "key": "hint.frac-wrong-op"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.add.step.lcd",
+          "params": {
+            "d": 22
+          }
+        },
+        "math": "\\frac{11}{22}+\\frac{8}{22}"
+      },
+      {
+        "message": {
+          "key": "frac.add.step.combine"
+        },
+        "math": "\\frac{19}{22}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.add-subtract/L1/golden/3",
+    "generator": "fractions.add-subtract",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "addition",
+      "subtraction",
+      "common-denominator"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "\\frac{2}{3}-\\frac{3}{5}",
+    "params": {
+      "expr": "(2/3)-(3/5)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 15
+      },
+      "display": "1/15",
+      "math": "\\frac{1}{15}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "19/15",
+        "math": "\\frac{19}{15}",
+        "errorType": "frac-wrong-op"
+      },
+      {
+        "display": "1/2",
+        "math": "\\frac{1}{2}",
+        "errorType": "frac-added-across"
+      },
+      {
+        "display": "−1/15",
+        "math": "-\\frac{1}{15}",
+        "errorType": "frac-kept-numerators"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.add"
+      },
+      "frac-wrong-op": {
+        "key": "hint.frac-wrong-op"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      },
+      "frac-kept-numerators": {
+        "key": "hint.frac-kept-numerators"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.add.step.lcd",
+          "params": {
+            "d": 15
+          }
+        },
+        "math": "\\frac{10}{15}-\\frac{9}{15}"
+      },
+      {
+        "message": {
+          "key": "frac.add.step.combine"
+        },
+        "math": "\\frac{1}{15}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.add-subtract/L2/golden/1",
+    "generator": "fractions.add-subtract",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "addition",
+      "subtraction",
+      "common-denominator"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "-\\frac{1}{3}-\\left(-\\frac{9}{10}\\right)-\\frac{1}{5}",
+    "params": {
+      "expr": "(-1/3)-(-9/10)-(1/5)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 11,
+        "den": 30
+      },
+      "display": "11/30",
+      "math": "\\frac{11}{30}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "7/30",
+        "math": "\\frac{7}{30}",
+        "errorType": "frac-kept-numerators"
+      },
+      {
+        "display": "7/150",
+        "math": "\\frac{7}{150}",
+        "errorType": "frac-kept-numerators"
+      },
+      {
+        "display": "−7/12",
+        "math": "-\\frac{7}{12}",
+        "errorType": "frac-added-across"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.add"
+      },
+      "frac-kept-numerators": {
+        "key": "hint.frac-kept-numerators"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.add.step.lcd",
+          "params": {
+            "d": 30
+          }
+        },
+        "math": "-\\frac{10}{30}-\\left(-\\frac{27}{30}\\right)-\\frac{6}{30}"
+      },
+      {
+        "message": {
+          "key": "frac.add.step.combine"
+        },
+        "math": "\\frac{11}{30}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.add-subtract/L2/golden/2",
+    "generator": "fractions.add-subtract",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "addition",
+      "subtraction",
+      "common-denominator"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "-\\frac{4}{5}-\\left(-\\frac{1}{3}\\right)+\\frac{3}{4}",
+    "params": {
+      "expr": "(-4/5)-(-1/3)+(3/4)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 17,
+        "den": 60
+      },
+      "display": "17/60",
+      "math": "\\frac{17}{60}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "frac-kept-numerators"
+      },
+      {
+        "display": "−113/60",
+        "math": "-\\frac{113}{60}",
+        "errorType": "frac-wrong-op"
+      },
+      {
+        "display": "77/60",
+        "math": "\\frac{77}{60}",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.add"
+      },
+      "frac-kept-numerators": {
+        "key": "hint.frac-kept-numerators"
+      },
+      "frac-wrong-op": {
+        "key": "hint.frac-wrong-op"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.add.step.lcd",
+          "params": {
+            "d": 60
+          }
+        },
+        "math": "-\\frac{48}{60}-\\left(-\\frac{20}{60}\\right)+\\frac{45}{60}"
+      },
+      {
+        "message": {
+          "key": "frac.add.step.combine"
+        },
+        "math": "\\frac{17}{60}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.add-subtract/L2/golden/3",
+    "generator": "fractions.add-subtract",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "addition",
+      "subtraction",
+      "common-denominator"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\frac{6}{7}+\\frac{2}{3}-\\frac{1}{2}",
+    "params": {
+      "expr": "(6/7)+(2/3)-(1/2)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 43,
+        "den": 42
+      },
+      "display": "43/42",
+      "math": "\\frac{43}{42}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "7/8",
+        "math": "\\frac{7}{8}",
+        "errorType": "frac-added-across"
+      },
+      {
+        "display": "1/6",
+        "math": "\\frac{1}{6}",
+        "errorType": "frac-kept-numerators"
+      },
+      {
+        "display": "29/42",
+        "math": "\\frac{29}{42}",
+        "errorType": "frac-wrong-op"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.add"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      },
+      "frac-kept-numerators": {
+        "key": "hint.frac-kept-numerators"
+      },
+      "frac-wrong-op": {
+        "key": "hint.frac-wrong-op"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.add.step.lcd",
+          "params": {
+            "d": 42
+          }
+        },
+        "math": "\\frac{36}{42}+\\frac{28}{42}-\\frac{21}{42}"
+      },
+      {
+        "message": {
+          "key": "frac.add.step.combine"
+        },
+        "math": "\\frac{43}{42}"
+      }
+    ]
+  }
+]

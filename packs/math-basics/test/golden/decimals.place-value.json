@@ -1,0 +1,737 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "decimals.place-value/L0/golden/1",
+    "generator": "decimals.place-value",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "place-value"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.1",
+      "US.CCSS.5.NBT.A.3"
+    ],
+    "prompt": {
+      "key": "dec.pv.prompt.value.3",
+      "params": {
+        "n": "3.79",
+        "d": 7
+      }
+    },
+    "params": {
+      "kind": "value",
+      "n": "3.79",
+      "d": 7
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7,
+        "den": 10
+      },
+      "display": "0.7",
+      "math": "0.7",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.07",
+        "math": "0.07",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "dec-digit-not-value"
+      },
+      {
+        "display": "70",
+        "math": "70",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.pv"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "dec-digit-not-value": {
+        "key": "hint.dec-digit-not-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.pv.step.place",
+          "params": {
+            "d": 7,
+            "place": "tenths"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.pv.step.value"
+        },
+        "math": "7\\times 0.1=0.7"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.place-value/L0/golden/2",
+    "generator": "decimals.place-value",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "place-value"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.1",
+      "US.CCSS.5.NBT.A.3"
+    ],
+    "prompt": {
+      "key": "dec.pv.prompt.value.3",
+      "params": {
+        "n": "8.05",
+        "d": 5
+      }
+    },
+    "params": {
+      "kind": "value",
+      "n": "8.05",
+      "d": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 20
+      },
+      "display": "0.05",
+      "math": "0.05",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.5",
+        "math": "0.5",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "dec-digit-not-value"
+      },
+      {
+        "display": "0.005",
+        "math": "0.005",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.pv"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "dec-digit-not-value": {
+        "key": "hint.dec-digit-not-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.pv.step.place",
+          "params": {
+            "d": 5,
+            "place": "hundredths"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.pv.step.value"
+        },
+        "math": "5\\times 0.01=0.05"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.place-value/L0/golden/3",
+    "generator": "decimals.place-value",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "place-value"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.1",
+      "US.CCSS.5.NBT.A.3"
+    ],
+    "prompt": {
+      "key": "dec.pv.prompt.value.1",
+      "params": {
+        "n": "46.23",
+        "d": 3
+      }
+    },
+    "params": {
+      "kind": "value",
+      "n": "46.23",
+      "d": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 100
+      },
+      "display": "0.03",
+      "math": "0.03",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.3",
+        "math": "0.3",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "0.003",
+        "math": "0.003",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "dec-digit-not-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.pv"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "dec-digit-not-value": {
+        "key": "hint.dec-digit-not-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.pv.step.place",
+          "params": {
+            "d": 3,
+            "place": "hundredths"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.pv.step.value"
+        },
+        "math": "3\\times 0.01=0.03"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.place-value/L1/golden/1",
+    "generator": "decimals.place-value",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "place-value"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.1",
+      "US.CCSS.5.NBT.A.3"
+    ],
+    "prompt": {
+      "key": "dec.pv.prompt.digit.1",
+      "params": {
+        "n": "31.798",
+        "place": "hundredths"
+      }
+    },
+    "params": {
+      "kind": "digit",
+      "n": "31.798",
+      "place": -2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 9,
+        "den": 1
+      },
+      "display": "9",
+      "math": "9",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "dec-place-neighbour"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "dec-place-neighbour"
+      },
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "dec-place-neighbour"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.pv"
+      },
+      "dec-place-neighbour": {
+        "key": "hint.dec-place-neighbour"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.pv.step.count"
+        },
+        "math": "31.7\\underline{9}8"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.place-value/L1/golden/2",
+    "generator": "decimals.place-value",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "place-value"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.1",
+      "US.CCSS.5.NBT.A.3"
+    ],
+    "prompt": {
+      "key": "dec.pv.prompt.value.3",
+      "params": {
+        "n": "9.245",
+        "d": 5
+      }
+    },
+    "params": {
+      "kind": "value",
+      "n": "9.245",
+      "d": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 200
+      },
+      "display": "0.005",
+      "math": "0.005",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.5",
+        "math": "0.5",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "0.05",
+        "math": "0.05",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "0.0005",
+        "math": "0.0005",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.pv"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.pv.step.place",
+          "params": {
+            "d": 5,
+            "place": "thousandths"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.pv.step.value"
+        },
+        "math": "5\\times 0.001=0.005"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.place-value/L1/golden/3",
+    "generator": "decimals.place-value",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "place-value"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.1",
+      "US.CCSS.5.NBT.A.3"
+    ],
+    "prompt": {
+      "key": "dec.pv.prompt.value.1",
+      "params": {
+        "n": "0.756",
+        "d": 6
+      }
+    },
+    "params": {
+      "kind": "value",
+      "n": "0.756",
+      "d": 6
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 500
+      },
+      "display": "0.006",
+      "math": "0.006",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.0006",
+        "math": "0.0006",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "dec-digit-not-value"
+      },
+      {
+        "display": "0.6",
+        "math": "0.6",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.pv"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "dec-digit-not-value": {
+        "key": "hint.dec-digit-not-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.pv.step.place",
+          "params": {
+            "d": 6,
+            "place": "thousandths"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.pv.step.value"
+        },
+        "math": "6\\times 0.001=0.006"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.place-value/L2/golden/1",
+    "generator": "decimals.place-value",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "place-value"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.1",
+      "US.CCSS.5.NBT.A.3"
+    ],
+    "prompt": {
+      "key": "dec.pv.prompt.value.2",
+      "params": {
+        "n": "213.4856",
+        "d": 6
+      }
+    },
+    "params": {
+      "kind": "value",
+      "n": "213.4856",
+      "d": 6
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 5000
+      },
+      "display": "0.0006",
+      "math": "0.0006",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.006",
+        "math": "0.006",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "0.00006",
+        "math": "0.00006",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "0.06",
+        "math": "0.06",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.pv"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.pv.step.place",
+          "params": {
+            "d": 6,
+            "place": "tenthousandths"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.pv.step.value"
+        },
+        "math": "6\\times 0.0001=0.0006"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.place-value/L2/golden/2",
+    "generator": "decimals.place-value",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "place-value"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.1",
+      "US.CCSS.5.NBT.A.3"
+    ],
+    "prompt": {
+      "key": "dec.pv.prompt.value.1",
+      "params": {
+        "n": "857.6204",
+        "d": 2
+      }
+    },
+    "params": {
+      "kind": "value",
+      "n": "857.6204",
+      "d": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 50
+      },
+      "display": "0.02",
+      "math": "0.02",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.2",
+        "math": "0.2",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "dec-digit-not-value"
+      },
+      {
+        "display": "0.002",
+        "math": "0.002",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.pv"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "dec-digit-not-value": {
+        "key": "hint.dec-digit-not-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.pv.step.place",
+          "params": {
+            "d": 2,
+            "place": "hundredths"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.pv.step.value"
+        },
+        "math": "2\\times 0.01=0.02"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.place-value/L2/golden/3",
+    "generator": "decimals.place-value",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "place-value"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.1",
+      "US.CCSS.5.NBT.A.3"
+    ],
+    "prompt": {
+      "key": "dec.pv.prompt.digit.1",
+      "params": {
+        "n": "691.2745",
+        "place": "thousandths"
+      }
+    },
+    "params": {
+      "kind": "digit",
+      "n": "691.2745",
+      "place": -3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4,
+        "den": 1
+      },
+      "display": "4",
+      "math": "4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "dec-place-neighbour"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "dec-place-neighbour"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "dec-place-neighbour"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.pv"
+      },
+      "dec-place-neighbour": {
+        "key": "hint.dec-place-neighbour"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.pv.step.count"
+        },
+        "math": "691.27\\underline{4}5"
+      }
+    ]
+  }
+]

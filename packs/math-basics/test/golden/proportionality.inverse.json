@@ -1,0 +1,773 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "proportionality.inverse/L0/golden/1",
+    "generator": "proportionality.inverse",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "inverse-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-CED.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.inverse.prompt.4",
+      "params": {
+        "a": 6,
+        "b": 4,
+        "c": 3
+      }
+    },
+    "params": {
+      "kind": "inverse",
+      "a": 6,
+      "b": 4,
+      "c": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 1
+      },
+      "display": "8",
+      "math": "8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "rule3-direct-instead"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "rule3-additive"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.inverse"
+      },
+      "rule3-direct-instead": {
+        "key": "hint.rule3-direct-instead"
+      },
+      "rule3-additive": {
+        "key": "hint.rule3-additive"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.product"
+        },
+        "math": "6\\times 4=3\\times x\\Rightarrow x=\\frac{24}{3}=8"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "proportionality.inverse/L0/golden/2",
+    "generator": "proportionality.inverse",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "inverse-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-CED.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.inverse.prompt.3",
+      "params": {
+        "a": 8,
+        "b": 6,
+        "c": 2
+      }
+    },
+    "params": {
+      "kind": "inverse",
+      "a": 8,
+      "b": 6,
+      "c": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 24,
+        "den": 1
+      },
+      "display": "24",
+      "math": "24",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "rule3-additive"
+      },
+      {
+        "display": "34",
+        "math": "34",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.inverse"
+      },
+      "rule3-additive": {
+        "key": "hint.rule3-additive"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.product"
+        },
+        "math": "8\\times 6=2\\times x\\Rightarrow x=\\frac{48}{2}=24"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "proportionality.inverse/L0/golden/3",
+    "generator": "proportionality.inverse",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "inverse-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-CED.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.inverse.prompt.2",
+      "params": {
+        "a": 4,
+        "b": 30,
+        "c": 2
+      }
+    },
+    "params": {
+      "kind": "inverse",
+      "a": 4,
+      "b": 30,
+      "c": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 60,
+        "den": 1
+      },
+      "display": "60",
+      "math": "60",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "rule3-direct-instead"
+      },
+      {
+        "display": "32",
+        "math": "32",
+        "errorType": "rule3-additive"
+      },
+      {
+        "display": "63",
+        "math": "63",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.inverse"
+      },
+      "rule3-direct-instead": {
+        "key": "hint.rule3-direct-instead"
+      },
+      "rule3-additive": {
+        "key": "hint.rule3-additive"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.product"
+        },
+        "math": "4\\times 30=2\\times x\\Rightarrow x=\\frac{120}{2}=60"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "proportionality.inverse/L1/golden/1",
+    "generator": "proportionality.inverse",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "inverse-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-CED.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.inverse.prompt.1",
+      "params": {
+        "a": 8,
+        "b": 3,
+        "c": 4
+      }
+    },
+    "params": {
+      "kind": "inverse",
+      "a": 8,
+      "b": 3,
+      "c": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 1
+      },
+      "display": "6",
+      "math": "6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "rule3-additive"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.inverse"
+      },
+      "rule3-additive": {
+        "key": "hint.rule3-additive"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.product"
+        },
+        "math": "8\\times 3=4\\times x\\Rightarrow x=\\frac{24}{4}=6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "proportionality.inverse/L1/golden/2",
+    "generator": "proportionality.inverse",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "inverse-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-CED.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.inverse.prompt.1",
+      "params": {
+        "a": 11,
+        "b": 26,
+        "c": 13
+      }
+    },
+    "params": {
+      "kind": "inverse",
+      "a": 11,
+      "b": 26,
+      "c": 13
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 22,
+        "den": 1
+      },
+      "display": "22",
+      "math": "22",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "24",
+        "math": "24",
+        "errorType": "rule3-additive"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.inverse"
+      },
+      "rule3-additive": {
+        "key": "hint.rule3-additive"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.product"
+        },
+        "math": "11\\times 26=13\\times x\\Rightarrow x=\\frac{286}{13}=22"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "proportionality.inverse/L1/golden/3",
+    "generator": "proportionality.inverse",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "inverse-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-CED.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.inverse.prompt.2",
+      "params": {
+        "a": 4,
+        "b": 30,
+        "c": 15
+      }
+    },
+    "params": {
+      "kind": "inverse",
+      "a": 4,
+      "b": 30,
+      "c": 15
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 1
+      },
+      "display": "8",
+      "math": "8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "19",
+        "math": "19",
+        "errorType": "rule3-additive"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "rule3-swapped"
+      },
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.inverse"
+      },
+      "rule3-additive": {
+        "key": "hint.rule3-additive"
+      },
+      "rule3-swapped": {
+        "key": "hint.rule3-swapped"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.product"
+        },
+        "math": "4\\times 30=15\\times x\\Rightarrow x=\\frac{120}{15}=8"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "proportionality.inverse/L2/golden/1",
+    "generator": "proportionality.inverse",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "inverse-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-CED.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.inverse.prompt.1",
+      "params": {
+        "a": 2,
+        "b": 29,
+        "c": 10
+      }
+    },
+    "params": {
+      "kind": "inverse",
+      "a": 2,
+      "b": 29,
+      "c": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 29,
+        "den": 5
+      },
+      "display": "5.8",
+      "math": "5.8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "21",
+        "math": "21",
+        "errorType": "rule3-additive"
+      },
+      {
+        "display": "145",
+        "math": "145",
+        "errorType": "rule3-direct-instead"
+      },
+      {
+        "display": "5.7",
+        "math": "5.7",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.inverse"
+      },
+      "rule3-additive": {
+        "key": "hint.rule3-additive"
+      },
+      "rule3-direct-instead": {
+        "key": "hint.rule3-direct-instead"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.product"
+        },
+        "math": "2\\times 29=10\\times x\\Rightarrow x=\\frac{58}{10}=5.8"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "proportionality.inverse/L2/golden/2",
+    "generator": "proportionality.inverse",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "inverse-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-CED.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.inverse.prompt.1",
+      "params": {
+        "a": 12,
+        "b": 11,
+        "c": 20
+      }
+    },
+    "params": {
+      "kind": "inverse",
+      "a": 12,
+      "b": 11,
+      "c": 20
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 33,
+        "den": 5
+      },
+      "display": "6.6",
+      "math": "6.6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "rule3-additive"
+      },
+      {
+        "display": "6.61",
+        "math": "6.61",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "6.59",
+        "math": "6.59",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.inverse"
+      },
+      "rule3-additive": {
+        "key": "hint.rule3-additive"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.product"
+        },
+        "math": "12\\times 11=20\\times x\\Rightarrow x=\\frac{132}{20}=6.6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "proportionality.inverse/L2/golden/3",
+    "generator": "proportionality.inverse",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "inverse-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-CED.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.inverse.prompt.3",
+      "params": {
+        "a": 8,
+        "b": 5,
+        "c": 16
+      }
+    },
+    "params": {
+      "kind": "inverse",
+      "a": 8,
+      "b": 5,
+      "c": 16
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 2
+      },
+      "display": "2.5",
+      "math": "2.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "25.6",
+        "math": "25.6",
+        "errorType": "rule3-swapped"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "rule3-direct-instead"
+      },
+      {
+        "display": "1.5",
+        "math": "1.5",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.inverse"
+      },
+      "rule3-swapped": {
+        "key": "hint.rule3-swapped"
+      },
+      "rule3-direct-instead": {
+        "key": "hint.rule3-direct-instead"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.product"
+        },
+        "math": "8\\times 5=16\\times x\\Rightarrow x=\\frac{40}{16}=2.5"
+      }
+    ]
+  }
+]

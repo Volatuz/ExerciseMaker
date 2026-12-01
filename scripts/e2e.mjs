@@ -5,15 +5,17 @@
 // It serves dist/ under /ExerciseMaker/ (the Pages sub-path), opens it in headless Chromium and:
 //   - fails on any console error, uncaught exception, failed request, or request to another host
 //     (the app must work offline: no CDN, no remote API);
-//   - opens every exercise at every level in English and Spanish and checks that it renders
+//   - opens every exercise (or, with --scope, the changed ones) at every level in English and Spanish and checks that it renders
 //     (prompt, at least two choices, KaTeX output where there is math, no unfilled {placeholders});
 //   - answers each exercise by clicking choices until one is marked correct, then checks the solution;
 //   - saves screenshots plus an HTML gallery and a Markdown summary into e2e-results/.
 //
 // Options: --dist <dir>  --out <dir>  --base </sub/path/>
+//          --scope <file>  JSON from scripts/changed-generators.mjs: open only the exercises it lists under
+//                          "check" (unless "all" is true); the report names the ones skipped as unchanged.
 // Exit code 1 if any check fails.
 
-import { createReadStream, existsSync, mkdirSync, rmSync, statSync, writeFileSync } from "node:fs";
+import { createReadStream, existsSync, mkdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { createServer } from "node:http";
 import { extname, join, normalize, resolve, sep } from "node:path";
 import { chromium } from "playwright";
@@ -29,6 +31,8 @@ const LOCALES = ["en", "es"];
 const LEVELS = [0, 1, 2];
 const DESKTOP = { width: 1280, height: 900 };
 const MOBILE = { width: 390, height: 844 };
+const scopeFile = arg("scope");
+const scope = scopeFile ? JSON.parse(readFileSync(scopeFile, "utf8")) : { all: true, reason: "no --scope given", check: [], skipped: [] };
 
 if (!existsSync(join(dist, "index.html"))) {
   console.error(`No build at ${dist}. Run "pnpm web:build" first.`);
@@ -97,6 +101,10 @@ const generators = await page.evaluate(() => {
   return ids;
 });
 if (generators.length === 0) fail("startup", "the exercise picker is empty");
+const inPicker = new Set(generators.map((g) => g.id));
+for (const id of scope.all ? [] : scope.check) if (!inPicker.has(id)) fail("startup", `exercise ${id} is missing from the pickers`);
+const toCheck = scope.all ? generators : generators.filter((g) => scope.check.includes(g.id));
+const skipped = scope.all ? [] : generators.filter((g) => !scope.check.includes(g.id)).map((g) => g.id);
 
 /** Inspect the exercise on screen; returns a short description or pushes problems. */
 async function inspect(label) {
@@ -146,7 +154,7 @@ async function solve(label) {
 const rows = [];
 const shots = [];
 const slug = (s) => s.replace(/[^\w.-]+/g, "_");
-for (const g of generators) {
+for (const g of toCheck) {
   for (const locale of LOCALES) {
     for (const level of LEVELS) {
       where = `${g.id} · ${locale} · level ${level}`;
@@ -192,15 +200,24 @@ server.close();
 // --- Reports. ---
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const ok = problems.length === 0;
-const headline = ok
-  ? `All browser checks passed: ${generators.length} exercises × ${LOCALES.length} languages × ${LEVELS.length} levels (${rows.length} views).`
-  : `${problems.length} browser check(s) failed.`;
+const counted = `${toCheck.length} ${scope.all ? "" : "changed or new "}exercise${toCheck.length === 1 ? "" : "s"} × ${LOCALES.length} languages × ${LEVELS.length} levels (${rows.length} views)`;
+const headline = ok ? `All browser checks passed: ${counted}.` : `${problems.length} browser check(s) failed (${counted}).`;
+const scopeNote = scope.all
+  ? `Every exercise was checked (${scope.reason}).`
+  : `${skipped.length} unchanged exercise${skipped.length === 1 ? "" : "s"} not re-checked: same output as commit ${String(scope.base).slice(0, 7)}, where ${skipped.length === 1 ? "it was" : "they were"} checked (${scope.reason}).`;
 const sha = process.env.GITHUB_SHA ? ` · commit ${process.env.GITHUB_SHA.slice(0, 7)}` : "";
 
-writeFileSync(join(out, "results.json"), JSON.stringify({ ok, problems, rows }, null, 2));
+writeFileSync(join(out, "results.json"), JSON.stringify({ ok, problems, rows, scope: { ...scope, skipped } }, null, 2));
 writeFileSync(
   join(out, "summary.md"),
-  `${[`### ${ok ? "✅" : "❌"} ${headline}`, "", ...problems.map((p) => `- **${p.where}**: ${p.what}`)].join("\n")}\n`,
+  `${[
+    `### ${ok ? "✅" : "❌"} ${headline}`,
+    "",
+    scopeNote,
+    ...(skipped.length ? ["", `<details><summary>Not re-checked (${skipped.length})</summary>`, "", skipped.join(", "), "", "</details>"] : []),
+    "",
+    ...problems.map((p) => `- **${p.where}**: ${p.what}`),
+  ].join("\n")}\n`,
 );
 writeFileSync(
   join(out, "index.html"),
@@ -216,6 +233,7 @@ img{max-width:100%;border:1px solid var(--line);border-radius:6px;background:#ff
 </style></head><body>
 <h1 class="${ok ? "ok" : "ko"}">${esc(headline)}</h1>
 <p><small>Generated ${new Date().toISOString()}${esc(sha)} · <a href="../">open the app</a></small></p>
+<p>${esc(scopeNote)}</p>${skipped.length ? `<details><summary>Not re-checked (${skipped.length})</summary><p>${skipped.map(esc).join(", ")}</p></details>` : ""}
 ${ok ? "" : `<h2>Problems</h2><ul>${problems.map((p) => `<li><b>${esc(p.where)}</b>: ${esc(p.what)}</li>`).join("")}</ul>`}
 <h2>Screenshots</h2><div class="grid">${shots.map((s) => `<figure><a href="${s.file}"><img src="${s.file}" alt="${esc(s.caption)}" loading="lazy"></a><figcaption>${esc(s.caption)}</figcaption></figure>`).join("")}</div>
 <h2>Every view</h2><table><tr><th>Exercise</th><th>Lang</th><th>Level</th><th>Prompt</th><th>Clicks to correct</th><th>Solution steps</th></tr>
@@ -224,6 +242,7 @@ ${rows.map((r) => `<tr><td>${esc(r.id)}</td><td>${r.locale}</td><td>${r.level}</
 );
 
 console.log(headline);
+console.log(scopeNote);
 for (const p of problems) console.log(`  - ${p.where}: ${p.what}`);
 console.log(`Report: ${join(out, "index.html")}`);
 process.exit(ok ? 0 : 1);

@@ -1,0 +1,716 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "integers.roots/L0/golden/1",
+    "generator": "integers.roots",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "roots",
+      "square-root",
+      "cube-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.EE.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "\\sqrt{361}",
+    "params": {
+      "kind": "square",
+      "expr": "sqrt(361)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 19,
+        "den": 1
+      },
+      "display": "19",
+      "math": "19",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "38",
+        "math": "38",
+        "errorType": "root-divided-by-index"
+      },
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "root-near-square"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "root-near-square"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.root"
+      },
+      "root-divided-by-index": {
+        "key": "hint.root-divided-by-index"
+      },
+      "root-near-square": {
+        "key": "hint.root-near-square"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "root.step.square",
+          "params": {
+            "k": 19,
+            "x": 361
+          }
+        },
+        "math": "19^{2}=361\\Rightarrow \\sqrt{361}=19"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.roots/L0/golden/2",
+    "generator": "integers.roots",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "roots",
+      "square-root",
+      "cube-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.EE.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\sqrt{4}",
+    "params": {
+      "kind": "square",
+      "expr": "sqrt(4)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2,
+        "den": 1
+      },
+      "display": "2",
+      "math": "2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "root-near-square"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "root-divided-by-index"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "root-near-square"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.root"
+      },
+      "root-near-square": {
+        "key": "hint.root-near-square"
+      },
+      "root-divided-by-index": {
+        "key": "hint.root-divided-by-index"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "root.step.square",
+          "params": {
+            "k": 2,
+            "x": 4
+          }
+        },
+        "math": "2^{2}=4\\Rightarrow \\sqrt{4}=2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.roots/L0/golden/3",
+    "generator": "integers.roots",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "roots",
+      "square-root",
+      "cube-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.EE.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "\\sqrt{144}",
+    "params": {
+      "kind": "square",
+      "expr": "sqrt(144)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 12,
+        "den": 1
+      },
+      "display": "12",
+      "math": "12",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "root-near-square"
+      },
+      {
+        "display": "72",
+        "math": "72",
+        "errorType": "root-divided-by-index"
+      },
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "root-near-square"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.root"
+      },
+      "root-near-square": {
+        "key": "hint.root-near-square"
+      },
+      "root-divided-by-index": {
+        "key": "hint.root-divided-by-index"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "root.step.square",
+          "params": {
+            "k": 12,
+            "x": 144
+          }
+        },
+        "math": "12^{2}=144\\Rightarrow \\sqrt{144}=12"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.roots/L1/golden/1",
+    "generator": "integers.roots",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "roots",
+      "square-root",
+      "cube-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.EE.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\sqrt[3]{64}",
+    "params": {
+      "kind": "cube",
+      "expr": "root(3,64)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4,
+        "den": 1
+      },
+      "display": "4",
+      "math": "4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−4",
+        "math": "-4",
+        "errorType": "root-sign"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "root-divided-by-index"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.root"
+      },
+      "root-sign": {
+        "key": "hint.root-sign"
+      },
+      "root-divided-by-index": {
+        "key": "hint.root-divided-by-index"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "root.step.power",
+          "params": {
+            "index": 3
+          }
+        },
+        "math": "4^{3}=64\\Rightarrow \\sqrt[3]{64}=4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.roots/L1/golden/2",
+    "generator": "integers.roots",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "roots",
+      "square-root",
+      "cube-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.EE.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "\\sqrt[3]{-512}",
+    "params": {
+      "kind": "cube",
+      "expr": "root(3,-512)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -8,
+        "den": 1
+      },
+      "display": "−8",
+      "math": "-8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "root-sign"
+      },
+      {
+        "display": "−24",
+        "math": "-24",
+        "errorType": "root-divided-by-index"
+      },
+      {
+        "display": "−18",
+        "math": "-18",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.root"
+      },
+      "root-sign": {
+        "key": "hint.root-sign"
+      },
+      "root-divided-by-index": {
+        "key": "hint.root-divided-by-index"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "root.step.power",
+          "params": {
+            "index": 3
+          }
+        },
+        "math": "(-8)^{3}=-512\\Rightarrow \\sqrt[3]{-512}=-8"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.roots/L1/golden/3",
+    "generator": "integers.roots",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "roots",
+      "square-root",
+      "cube-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.EE.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "\\sqrt[4]{625}",
+    "params": {
+      "kind": "fourth",
+      "expr": "root(4,625)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 1
+      },
+      "display": "5",
+      "math": "5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "root-divided-by-index"
+      },
+      {
+        "display": "−5",
+        "math": "-5",
+        "errorType": "root-sign"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.root"
+      },
+      "root-divided-by-index": {
+        "key": "hint.root-divided-by-index"
+      },
+      "root-sign": {
+        "key": "hint.root-sign"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "root.step.power",
+          "params": {
+            "index": 4
+          }
+        },
+        "math": "5^{4}=625\\Rightarrow \\sqrt[4]{625}=5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.roots/L2/golden/1",
+    "generator": "integers.roots",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "roots",
+      "square-root",
+      "cube-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.EE.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\sqrt{121}\\times \\sqrt[3]{125}",
+    "params": {
+      "kind": "product",
+      "expr": "sqrt(121)*root(3,125)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 55,
+        "den": 1
+      },
+      "display": "55",
+      "math": "55",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "int-wrong-operation"
+      },
+      {
+        "display": "−55",
+        "math": "-55",
+        "errorType": "root-sign"
+      },
+      {
+        "display": "58",
+        "math": "58",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.root"
+      },
+      "int-wrong-operation": {
+        "key": "hint.int-wrong-operation"
+      },
+      "root-sign": {
+        "key": "hint.root-sign"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "root.step.each"
+        },
+        "math": "\\sqrt{121}=11,\\quad \\sqrt[3]{125}=5"
+      },
+      {
+        "message": {
+          "key": "oo.step.combine"
+        },
+        "math": "11\\times 5=55"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.roots/L2/golden/2",
+    "generator": "integers.roots",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "roots",
+      "square-root",
+      "cube-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.EE.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "\\sqrt{36}\\times \\sqrt[3]{8}",
+    "params": {
+      "kind": "product",
+      "expr": "sqrt(36)*root(3,8)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 12,
+        "den": 1
+      },
+      "display": "12",
+      "math": "12",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−12",
+        "math": "-12",
+        "errorType": "root-sign"
+      },
+      {
+        "display": "36",
+        "math": "36",
+        "errorType": "root-divided-by-index"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "int-wrong-operation"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.root"
+      },
+      "root-sign": {
+        "key": "hint.root-sign"
+      },
+      "root-divided-by-index": {
+        "key": "hint.root-divided-by-index"
+      },
+      "int-wrong-operation": {
+        "key": "hint.int-wrong-operation"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "root.step.each"
+        },
+        "math": "\\sqrt{36}=6,\\quad \\sqrt[3]{8}=2"
+      },
+      {
+        "message": {
+          "key": "oo.step.combine"
+        },
+        "math": "6\\times 2=12"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.roots/L2/golden/3",
+    "generator": "integers.roots",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "roots",
+      "square-root",
+      "cube-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.EE.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "\\sqrt{81}-\\sqrt[3]{-27}",
+    "params": {
+      "kind": "sum",
+      "expr": "sqrt(81)-root(3,-27)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 12,
+        "den": 1
+      },
+      "display": "12",
+      "math": "12",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−12",
+        "math": "-12",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "root-sign"
+      },
+      {
+        "display": "22",
+        "math": "22",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.root"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "root-sign": {
+        "key": "hint.root-sign"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "root.step.each"
+        },
+        "math": "\\sqrt{81}=9,\\quad \\sqrt[3]{-27}=-3"
+      },
+      {
+        "message": {
+          "key": "oo.step.combine"
+        },
+        "math": "9-(-3)=12"
+      }
+    ]
+  }
+]

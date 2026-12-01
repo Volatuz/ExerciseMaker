@@ -5,7 +5,7 @@ the same exercise on any machine), **verified** (answers are recomputed independ
 generator), and **localisable** (prompts are message keys plus parameters, English first, other languages as
 drop-in locale packs).
 
-> Status: **M0**. Three generators, a CLI, a declarative figure renderer and the verification harness.
+> Status: **M0**. 50 generators (integers, fractions, decimals, equations, rule of three, lengths, geometry, statistics, probability, combinatorics), a CLI, a declarative figure renderer and the verification harness.
 > Not yet usable by students; see [docs/plan.md](docs/plan.md) for the roadmap.
 
 ## Quick start

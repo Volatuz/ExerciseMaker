@@ -1,0 +1,791 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "measurement.metric-length/L0/golden/1",
+    "generator": "measurement.metric-length",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "metric",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "measure.metric.prompt.2",
+      "params": {
+        "x": "82",
+        "from": "m",
+        "to": "cm"
+      }
+    },
+    "params": {
+      "kind": "convert",
+      "x": "82",
+      "from": "m",
+      "to": "cm"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8200,
+        "den": 1
+      },
+      "display": "8200",
+      "math": "8200",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.82",
+        "math": "0.82",
+        "errorType": "measure-wrong-direction"
+      },
+      {
+        "display": "82000",
+        "math": "82000",
+        "errorType": "measure-step-off"
+      },
+      {
+        "display": "820",
+        "math": "820",
+        "errorType": "measure-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.measure.metric"
+      },
+      "measure-wrong-direction": {
+        "key": "hint.measure-wrong-direction"
+      },
+      "measure-step-off": {
+        "key": "hint.measure-step-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "measure.step.smaller",
+          "params": {
+            "from": "m",
+            "to": "cm",
+            "f": "100"
+          }
+        },
+        "math": "82\\,\\text{m}=8200\\,\\text{cm}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "measurement.metric-length/L0/golden/2",
+    "generator": "measurement.metric-length",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "metric",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "measure.metric.prompt.3",
+      "params": {
+        "x": "33",
+        "from": "cm",
+        "to": "mm"
+      }
+    },
+    "params": {
+      "kind": "convert",
+      "x": "33",
+      "from": "cm",
+      "to": "mm"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 330,
+        "den": 1
+      },
+      "display": "330",
+      "math": "330",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3.3",
+        "math": "3.3",
+        "errorType": "measure-wrong-direction"
+      },
+      {
+        "display": "3300",
+        "math": "3300",
+        "errorType": "measure-step-off"
+      },
+      {
+        "display": "33",
+        "math": "33",
+        "errorType": "measure-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.measure.metric"
+      },
+      "measure-wrong-direction": {
+        "key": "hint.measure-wrong-direction"
+      },
+      "measure-step-off": {
+        "key": "hint.measure-step-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "measure.step.smaller",
+          "params": {
+            "from": "cm",
+            "to": "mm",
+            "f": "10"
+          }
+        },
+        "math": "33\\,\\text{cm}=330\\,\\text{mm}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "measurement.metric-length/L0/golden/3",
+    "generator": "measurement.metric-length",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "metric",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "measure.metric.prompt.3",
+      "params": {
+        "x": "15",
+        "from": "m",
+        "to": "mm"
+      }
+    },
+    "params": {
+      "kind": "convert",
+      "x": "15",
+      "from": "m",
+      "to": "mm"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 15000,
+        "den": 1
+      },
+      "display": "15000",
+      "math": "15000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.015",
+        "math": "0.015",
+        "errorType": "measure-wrong-direction"
+      },
+      {
+        "display": "150000",
+        "math": "150000",
+        "errorType": "measure-step-off"
+      },
+      {
+        "display": "1500",
+        "math": "1500",
+        "errorType": "measure-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.measure.metric"
+      },
+      "measure-wrong-direction": {
+        "key": "hint.measure-wrong-direction"
+      },
+      "measure-step-off": {
+        "key": "hint.measure-step-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "measure.step.smaller",
+          "params": {
+            "from": "m",
+            "to": "mm",
+            "f": "1000"
+          }
+        },
+        "math": "15\\,\\text{m}=15000\\,\\text{mm}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "measurement.metric-length/L1/golden/1",
+    "generator": "measurement.metric-length",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "metric",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "measure.metric.prompt.3",
+      "params": {
+        "x": "173",
+        "from": "m",
+        "to": "km"
+      }
+    },
+    "params": {
+      "kind": "convert",
+      "x": "173",
+      "from": "m",
+      "to": "km"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 173,
+        "den": 1000
+      },
+      "display": "0.173",
+      "math": "0.173",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1.73",
+        "math": "1.73",
+        "errorType": "measure-step-off"
+      },
+      {
+        "display": "173000",
+        "math": "173000",
+        "errorType": "measure-wrong-direction"
+      },
+      {
+        "display": "0.0173",
+        "math": "0.0173",
+        "errorType": "measure-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.measure.metric"
+      },
+      "measure-step-off": {
+        "key": "hint.measure-step-off"
+      },
+      "measure-wrong-direction": {
+        "key": "hint.measure-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "measure.step.larger",
+          "params": {
+            "from": "m",
+            "to": "km",
+            "f": "1000"
+          }
+        },
+        "math": "173\\,\\text{m}=0.173\\,\\text{km}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "measurement.metric-length/L1/golden/2",
+    "generator": "measurement.metric-length",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "metric",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "measure.metric.prompt.1",
+      "params": {
+        "x": "82.7",
+        "from": "mm",
+        "to": "dm"
+      }
+    },
+    "params": {
+      "kind": "convert",
+      "x": "82.7",
+      "from": "mm",
+      "to": "dm"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 827,
+        "den": 1000
+      },
+      "display": "0.827",
+      "math": "0.827",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "8270",
+        "math": "8270",
+        "errorType": "measure-wrong-direction"
+      },
+      {
+        "display": "0.0827",
+        "math": "0.0827",
+        "errorType": "measure-step-off"
+      },
+      {
+        "display": "8.27",
+        "math": "8.27",
+        "errorType": "measure-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.measure.metric"
+      },
+      "measure-wrong-direction": {
+        "key": "hint.measure-wrong-direction"
+      },
+      "measure-step-off": {
+        "key": "hint.measure-step-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "measure.step.larger",
+          "params": {
+            "from": "mm",
+            "to": "dm",
+            "f": "100"
+          }
+        },
+        "math": "82.7\\,\\text{mm}=0.827\\,\\text{dm}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "measurement.metric-length/L1/golden/3",
+    "generator": "measurement.metric-length",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "metric",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "measure.metric.prompt.1",
+      "params": {
+        "x": "62",
+        "from": "cm",
+        "to": "m"
+      }
+    },
+    "params": {
+      "kind": "convert",
+      "x": "62",
+      "from": "cm",
+      "to": "m"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 31,
+        "den": 50
+      },
+      "display": "0.62",
+      "math": "0.62",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "6200",
+        "math": "6200",
+        "errorType": "measure-wrong-direction"
+      },
+      {
+        "display": "6.2",
+        "math": "6.2",
+        "errorType": "measure-step-off"
+      },
+      {
+        "display": "0.062",
+        "math": "0.062",
+        "errorType": "measure-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.measure.metric"
+      },
+      "measure-wrong-direction": {
+        "key": "hint.measure-wrong-direction"
+      },
+      "measure-step-off": {
+        "key": "hint.measure-step-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "measure.step.larger",
+          "params": {
+            "from": "cm",
+            "to": "m",
+            "f": "100"
+          }
+        },
+        "math": "62\\,\\text{cm}=0.62\\,\\text{m}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "measurement.metric-length/L2/golden/1",
+    "generator": "measurement.metric-length",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "metric",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "measure.metric.prompt.sum.2",
+      "params": {
+        "x1": "3.1",
+        "u1": "km",
+        "x2": "877",
+        "u2": "hm",
+        "to": "km"
+      }
+    },
+    "params": {
+      "kind": "sum",
+      "x1": "3.1",
+      "u1": "km",
+      "x2": "877",
+      "u2": "hm",
+      "to": "km"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 454,
+        "den": 5
+      },
+      "display": "90.8",
+      "math": "90.8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "880.1",
+        "math": "880.1",
+        "errorType": "measure-step-off"
+      },
+      {
+        "display": "8773.1",
+        "math": "8773.1",
+        "errorType": "measure-wrong-direction"
+      },
+      {
+        "display": "9.08",
+        "math": "9.08",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.measure.metric"
+      },
+      "measure-step-off": {
+        "key": "hint.measure-step-off"
+      },
+      "measure-wrong-direction": {
+        "key": "hint.measure-wrong-direction"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "measure.step.same-unit",
+          "params": {
+            "to": "km"
+          }
+        },
+        "math": "3.1\\,\\text{km}=3.1\\,\\text{km},\\quad 877\\,\\text{hm}=87.7\\,\\text{km}"
+      },
+      {
+        "message": {
+          "key": "measure.step.add"
+        },
+        "math": "3.1+87.7=90.8\\,\\text{km}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "measurement.metric-length/L2/golden/2",
+    "generator": "measurement.metric-length",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "metric",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "measure.metric.prompt.sum.1",
+      "params": {
+        "x1": "0.7",
+        "u1": "km",
+        "x2": "859",
+        "u2": "m",
+        "to": "km"
+      }
+    },
+    "params": {
+      "kind": "sum",
+      "x1": "0.7",
+      "u1": "km",
+      "x2": "859",
+      "u2": "m",
+      "to": "km"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1559,
+        "den": 1000
+      },
+      "display": "1.559",
+      "math": "1.559",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "859000.7",
+        "math": "859000.7",
+        "errorType": "measure-wrong-direction"
+      },
+      {
+        "display": "859.7",
+        "math": "859.7",
+        "errorType": "measure-no-convert"
+      },
+      {
+        "display": "9.29",
+        "math": "9.29",
+        "errorType": "measure-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.measure.metric"
+      },
+      "measure-wrong-direction": {
+        "key": "hint.measure-wrong-direction"
+      },
+      "measure-no-convert": {
+        "key": "hint.measure-no-convert"
+      },
+      "measure-step-off": {
+        "key": "hint.measure-step-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "measure.step.same-unit",
+          "params": {
+            "to": "km"
+          }
+        },
+        "math": "0.7\\,\\text{km}=0.7\\,\\text{km},\\quad 859\\,\\text{m}=0.859\\,\\text{km}"
+      },
+      {
+        "message": {
+          "key": "measure.step.add"
+        },
+        "math": "0.7+0.859=1.559\\,\\text{km}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "measurement.metric-length/L2/golden/3",
+    "generator": "measurement.metric-length",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "metric",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "measure.metric.prompt.sum.2",
+      "params": {
+        "x1": "23",
+        "u1": "km",
+        "x2": "818",
+        "u2": "hm",
+        "to": "hm"
+      }
+    },
+    "params": {
+      "kind": "sum",
+      "x1": "23",
+      "u1": "km",
+      "x2": "818",
+      "u2": "hm",
+      "to": "hm"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1048,
+        "den": 1
+      },
+      "display": "1048",
+      "math": "1048",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3118",
+        "math": "3118",
+        "errorType": "measure-step-off"
+      },
+      {
+        "display": "820.3",
+        "math": "820.3",
+        "errorType": "measure-wrong-direction"
+      },
+      {
+        "display": "841",
+        "math": "841",
+        "errorType": "measure-no-convert"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.measure.metric"
+      },
+      "measure-step-off": {
+        "key": "hint.measure-step-off"
+      },
+      "measure-wrong-direction": {
+        "key": "hint.measure-wrong-direction"
+      },
+      "measure-no-convert": {
+        "key": "hint.measure-no-convert"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "measure.step.same-unit",
+          "params": {
+            "to": "hm"
+          }
+        },
+        "math": "23\\,\\text{km}=230\\,\\text{hm},\\quad 818\\,\\text{hm}=818\\,\\text{hm}"
+      },
+      {
+        "message": {
+          "key": "measure.step.add"
+        },
+        "math": "230+818=1048\\,\\text{hm}"
+      }
+    ]
+  }
+]

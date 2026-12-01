@@ -1,0 +1,731 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "geometry.triangle-area/L0/golden/1",
+    "generator": "geometry.triangle-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "triangle"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "tri.prompt.base-height.2",
+      "params": {
+        "b": 18,
+        "h": 9,
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "base-height",
+      "b": 18,
+      "h": 9
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 81,
+        "den": 1
+      },
+      "display": "81",
+      "math": "81",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "40.5",
+        "math": "40.5",
+        "errorType": "area-halved-twice"
+      },
+      {
+        "display": "162",
+        "math": "162",
+        "errorType": "area-forgot-half"
+      },
+      {
+        "display": "13.5",
+        "math": "13.5",
+        "errorType": "area-added"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.triangle"
+      },
+      "area-halved-twice": {
+        "key": "hint.area-halved-twice"
+      },
+      "area-forgot-half": {
+        "key": "hint.area-forgot-half"
+      },
+      "area-added": {
+        "key": "hint.area-added"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.formula"
+        },
+        "math": "A=\\frac{b\\times h}{2}=\\frac{18\\times 9}{2}=81"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.triangle-area/L0/golden/2",
+    "generator": "geometry.triangle-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "triangle"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "tri.prompt.base-height.3",
+      "params": {
+        "b": 17,
+        "h": 4,
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "base-height",
+      "b": 17,
+      "h": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 34,
+        "den": 1
+      },
+      "display": "34",
+      "math": "34",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "68",
+        "math": "68",
+        "errorType": "area-forgot-half"
+      },
+      {
+        "display": "10.5",
+        "math": "10.5",
+        "errorType": "area-added"
+      },
+      {
+        "display": "21",
+        "math": "21",
+        "errorType": "area-perimeter-confusion"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.triangle"
+      },
+      "area-forgot-half": {
+        "key": "hint.area-forgot-half"
+      },
+      "area-added": {
+        "key": "hint.area-added"
+      },
+      "area-perimeter-confusion": {
+        "key": "hint.area-perimeter-confusion"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.formula"
+        },
+        "math": "A=\\frac{b\\times h}{2}=\\frac{17\\times 4}{2}=34"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.triangle-area/L0/golden/3",
+    "generator": "geometry.triangle-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "triangle"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "tri.prompt.base-height.1",
+      "params": {
+        "b": 8,
+        "h": 4,
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "base-height",
+      "b": 8,
+      "h": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 16,
+        "den": 1
+      },
+      "display": "16",
+      "math": "16",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "area-halved-twice"
+      },
+      {
+        "display": "32",
+        "math": "32",
+        "errorType": "area-forgot-half"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "area-added"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.triangle"
+      },
+      "area-halved-twice": {
+        "key": "hint.area-halved-twice"
+      },
+      "area-forgot-half": {
+        "key": "hint.area-forgot-half"
+      },
+      "area-added": {
+        "key": "hint.area-added"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.formula"
+        },
+        "math": "A=\\frac{b\\times h}{2}=\\frac{8\\times 4}{2}=16"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.triangle-area/L1/golden/1",
+    "generator": "geometry.triangle-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "triangle"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "tri.prompt.right.3",
+      "params": {
+        "b": 16,
+        "h": 30,
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "right",
+      "b": 16,
+      "h": 30
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 240,
+        "den": 1
+      },
+      "display": "240",
+      "math": "240",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "23",
+        "math": "23",
+        "errorType": "area-added"
+      },
+      {
+        "display": "46",
+        "math": "46",
+        "errorType": "area-perimeter-confusion"
+      },
+      {
+        "display": "120",
+        "math": "120",
+        "errorType": "area-halved-twice"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.triangle"
+      },
+      "area-added": {
+        "key": "hint.area-added"
+      },
+      "area-perimeter-confusion": {
+        "key": "hint.area-perimeter-confusion"
+      },
+      "area-halved-twice": {
+        "key": "hint.area-halved-twice"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.formula"
+        },
+        "math": "A=\\frac{b\\times h}{2}=\\frac{16\\times 30}{2}=240"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.triangle-area/L1/golden/2",
+    "generator": "geometry.triangle-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "triangle"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "tri.prompt.base-height.2",
+      "params": {
+        "b": 13,
+        "h": 7,
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "base-height",
+      "b": 13,
+      "h": 7
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 91,
+        "den": 2
+      },
+      "display": "45.5",
+      "math": "45.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "area-perimeter-confusion"
+      },
+      {
+        "display": "22.75",
+        "math": "22.75",
+        "errorType": "area-halved-twice"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "area-added"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.triangle"
+      },
+      "area-perimeter-confusion": {
+        "key": "hint.area-perimeter-confusion"
+      },
+      "area-halved-twice": {
+        "key": "hint.area-halved-twice"
+      },
+      "area-added": {
+        "key": "hint.area-added"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.formula"
+        },
+        "math": "A=\\frac{b\\times h}{2}=\\frac{13\\times 7}{2}=45.5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.triangle-area/L1/golden/3",
+    "generator": "geometry.triangle-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "triangle"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "tri.prompt.base-height.2",
+      "params": {
+        "b": 9,
+        "h": 25,
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "base-height",
+      "b": 9,
+      "h": 25
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 225,
+        "den": 2
+      },
+      "display": "112.5",
+      "math": "112.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "225",
+        "math": "225",
+        "errorType": "area-forgot-half"
+      },
+      {
+        "display": "56.25",
+        "math": "56.25",
+        "errorType": "area-halved-twice"
+      },
+      {
+        "display": "17",
+        "math": "17",
+        "errorType": "area-added"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.triangle"
+      },
+      "area-forgot-half": {
+        "key": "hint.area-forgot-half"
+      },
+      "area-halved-twice": {
+        "key": "hint.area-halved-twice"
+      },
+      "area-added": {
+        "key": "hint.area-added"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.formula"
+        },
+        "math": "A=\\frac{b\\times h}{2}=\\frac{9\\times 25}{2}=112.5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.triangle-area/L2/golden/1",
+    "generator": "geometry.triangle-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "triangle"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "tri.prompt.find-height.1",
+      "params": {
+        "area": "325",
+        "known": 26,
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "find-height",
+      "area": "325",
+      "known": 26
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 25,
+        "den": 1
+      },
+      "display": "25",
+      "math": "25",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12.5",
+        "math": "12.5",
+        "errorType": "area-forgot-double"
+      },
+      {
+        "display": "299",
+        "math": "299",
+        "errorType": "area-subtracted"
+      },
+      {
+        "display": "8450",
+        "math": "8450",
+        "errorType": "area-multiplied"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.triangle"
+      },
+      "area-forgot-double": {
+        "key": "hint.area-forgot-double"
+      },
+      "area-subtracted": {
+        "key": "hint.area-subtracted"
+      },
+      "area-multiplied": {
+        "key": "hint.area-multiplied"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.formula"
+        },
+        "math": "325=\\frac{26\\times h}{2}"
+      },
+      {
+        "message": {
+          "key": "tri.step.solve"
+        },
+        "math": "h=\\frac{2\\times 325}{26}=25"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.triangle-area/L2/golden/2",
+    "generator": "geometry.triangle-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "triangle"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "tri.prompt.find-height.2",
+      "params": {
+        "area": "350",
+        "known": 28,
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "find-height",
+      "area": "350",
+      "known": 28
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 25,
+        "den": 1
+      },
+      "display": "25",
+      "math": "25",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "9800",
+        "math": "9800",
+        "errorType": "area-multiplied"
+      },
+      {
+        "display": "322",
+        "math": "322",
+        "errorType": "area-subtracted"
+      },
+      {
+        "display": "12.5",
+        "math": "12.5",
+        "errorType": "area-forgot-double"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.triangle"
+      },
+      "area-multiplied": {
+        "key": "hint.area-multiplied"
+      },
+      "area-subtracted": {
+        "key": "hint.area-subtracted"
+      },
+      "area-forgot-double": {
+        "key": "hint.area-forgot-double"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.formula"
+        },
+        "math": "350=\\frac{28\\times h}{2}"
+      },
+      {
+        "message": {
+          "key": "tri.step.solve"
+        },
+        "math": "h=\\frac{2\\times 350}{28}=25"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.triangle-area/L2/golden/3",
+    "generator": "geometry.triangle-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "triangle"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "tri.prompt.find-base.3",
+      "params": {
+        "area": "80",
+        "known": 16,
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "find-base",
+      "area": "80",
+      "known": 16
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 10,
+        "den": 1
+      },
+      "display": "10",
+      "math": "10",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "area-forgot-double"
+      },
+      {
+        "display": "1280",
+        "math": "1280",
+        "errorType": "area-multiplied"
+      },
+      {
+        "display": "64",
+        "math": "64",
+        "errorType": "area-subtracted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.triangle"
+      },
+      "area-forgot-double": {
+        "key": "hint.area-forgot-double"
+      },
+      "area-multiplied": {
+        "key": "hint.area-multiplied"
+      },
+      "area-subtracted": {
+        "key": "hint.area-subtracted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.formula"
+        },
+        "math": "80=\\frac{b\\times 16}{2}"
+      },
+      {
+        "message": {
+          "key": "tri.step.solve"
+        },
+        "math": "b=\\frac{2\\times 80}{16}=10"
+      }
+    ]
+  }
+]

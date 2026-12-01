@@ -1,6 +1,4 @@
 import type { ExerciseDefinition } from "@exammaker/core";
-import en from "../locales/en.json";
-import es from "../locales/es.json";
 import { centralTendency } from "./central-tendency.js";
 import { combinations } from "./combinations.js";
 import { geometricMean } from "./geometric-mean.js";
@@ -12,12 +10,24 @@ import { linearEquations } from "./linear-equations.js";
 import { quadraticMean } from "./quadratic-mean.js";
 import { slopeTwoPoints } from "./slope.js";
 import { taxonomy } from "./taxonomy.js";
+import { locales } from "./locales.js";
+import { integers } from "./integers.js";
+import { fractions } from "./fractions.js";
+import { decimals } from "./decimals.js";
+import { proportionMeasure } from "./proportion-measure.js";
+import { geometryMeasures } from "./geometry-measures.js";
 
 export const pack = {
   id: "math-basics",
-  generators: [combinations, linearEquations, slopeTwoPoints, geometricMean, harmonicMean, quadraticMean, centralTendency, range, probability, permutations] as ExerciseDefinition[],
-  locales: { en, es } as Record<string, Record<string, string>>,
+  generators: [combinations, linearEquations, slopeTwoPoints, geometricMean, harmonicMean, quadraticMean, centralTendency, range, probability, permutations, ...integers, ...fractions, ...decimals, ...proportionMeasure, ...geometryMeasures] as ExerciseDefinition[],
+  locales,
   taxonomy,
 };
 
 export { centralTendency, combinations, geometricMean, harmonicMean, linearEquations, permutations, probability, quadraticMean, range, slopeTwoPoints };
+export * from "./integers.js";
+export * from "./fractions.js";
+export * from "./decimals.js";
+export * from "./proportion-measure.js";
+export * from "./geometry-measures.js";
+export { localeParts } from "./locales.js";

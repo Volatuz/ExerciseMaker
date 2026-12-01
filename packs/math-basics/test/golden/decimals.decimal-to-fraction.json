@@ -1,0 +1,758 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "decimals.decimal-to-fraction/L0/golden/1",
+    "generator": "decimals.decimal-to-fraction",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6"
+    ],
+    "prompt": {
+      "key": "dec.d2f.prompt.1"
+    },
+    "math": "0.71",
+    "params": {
+      "x": "0.71"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 71,
+        "den": 100
+      },
+      "display": "71/100",
+      "math": "\\frac{71}{100}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "71/10",
+        "math": "\\frac{71}{10}",
+        "errorType": "dec-wrong-power"
+      },
+      {
+        "display": "100/71",
+        "math": "\\frac{100}{71}",
+        "errorType": "frac-inverted"
+      },
+      {
+        "display": "71/1000",
+        "math": "\\frac{71}{1000}",
+        "errorType": "dec-wrong-power"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.d2f"
+      },
+      "dec-wrong-power": {
+        "key": "hint.dec-wrong-power"
+      },
+      "frac-inverted": {
+        "key": "hint.frac-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.d2f.step.power",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "0.71=\\frac{71}{100}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.decimal-to-fraction/L0/golden/2",
+    "generator": "decimals.decimal-to-fraction",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6"
+    ],
+    "prompt": {
+      "key": "dec.d2f.prompt.3"
+    },
+    "math": "0.4",
+    "params": {
+      "x": "0.4"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2,
+        "den": 5
+      },
+      "display": "2/5",
+      "math": "\\frac{2}{5}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "4/10",
+        "math": "\\frac{4}{10}",
+        "errorType": "frac-partial-simplify"
+      },
+      {
+        "display": "5/2",
+        "math": "\\frac{5}{2}",
+        "errorType": "frac-inverted"
+      },
+      {
+        "display": "1/25",
+        "math": "\\frac{1}{25}",
+        "errorType": "dec-wrong-power"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.d2f"
+      },
+      "frac-partial-simplify": {
+        "key": "hint.frac-partial-simplify"
+      },
+      "frac-inverted": {
+        "key": "hint.frac-inverted"
+      },
+      "dec-wrong-power": {
+        "key": "hint.dec-wrong-power"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.d2f.step.power",
+          "params": {
+            "k": 1
+          }
+        },
+        "math": "0.4=\\frac{4}{10}"
+      },
+      {
+        "message": {
+          "key": "frac.simp.step.divide",
+          "params": {
+            "g": 2
+          }
+        },
+        "math": "=\\frac{2}{5}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.decimal-to-fraction/L0/golden/3",
+    "generator": "decimals.decimal-to-fraction",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6"
+    ],
+    "prompt": {
+      "key": "dec.d2f.prompt.2"
+    },
+    "math": "0.6",
+    "params": {
+      "x": "0.6"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 5
+      },
+      "display": "3/5",
+      "math": "\\frac{3}{5}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "3/50",
+        "math": "\\frac{3}{50}",
+        "errorType": "dec-wrong-power"
+      },
+      {
+        "display": "6/10",
+        "math": "\\frac{6}{10}",
+        "errorType": "frac-partial-simplify"
+      },
+      {
+        "display": "5/3",
+        "math": "\\frac{5}{3}",
+        "errorType": "frac-inverted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.d2f"
+      },
+      "dec-wrong-power": {
+        "key": "hint.dec-wrong-power"
+      },
+      "frac-partial-simplify": {
+        "key": "hint.frac-partial-simplify"
+      },
+      "frac-inverted": {
+        "key": "hint.frac-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.d2f.step.power",
+          "params": {
+            "k": 1
+          }
+        },
+        "math": "0.6=\\frac{6}{10}"
+      },
+      {
+        "message": {
+          "key": "frac.simp.step.divide",
+          "params": {
+            "g": 2
+          }
+        },
+        "math": "=\\frac{3}{5}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.decimal-to-fraction/L1/golden/1",
+    "generator": "decimals.decimal-to-fraction",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6"
+    ],
+    "prompt": {
+      "key": "dec.d2f.prompt.3"
+    },
+    "math": "3.14",
+    "params": {
+      "x": "3.14"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 157,
+        "den": 50
+      },
+      "display": "157/50",
+      "math": "\\frac{157}{50}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "50/157",
+        "math": "\\frac{50}{157}",
+        "errorType": "frac-inverted"
+      },
+      {
+        "display": "314/100",
+        "math": "\\frac{314}{100}",
+        "errorType": "frac-partial-simplify"
+      },
+      {
+        "display": "157/500",
+        "math": "\\frac{157}{500}",
+        "errorType": "dec-wrong-power"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.d2f"
+      },
+      "frac-inverted": {
+        "key": "hint.frac-inverted"
+      },
+      "frac-partial-simplify": {
+        "key": "hint.frac-partial-simplify"
+      },
+      "dec-wrong-power": {
+        "key": "hint.dec-wrong-power"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.d2f.step.power",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "3.14=\\frac{314}{100}"
+      },
+      {
+        "message": {
+          "key": "frac.simp.step.divide",
+          "params": {
+            "g": 2
+          }
+        },
+        "math": "=\\frac{157}{50}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.decimal-to-fraction/L1/golden/2",
+    "generator": "decimals.decimal-to-fraction",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6"
+    ],
+    "prompt": {
+      "key": "dec.d2f.prompt.2"
+    },
+    "math": "2.44",
+    "params": {
+      "x": "2.44"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 61,
+        "den": 25
+      },
+      "display": "61/25",
+      "math": "\\frac{61}{25}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "61/250",
+        "math": "\\frac{61}{250}",
+        "errorType": "dec-wrong-power"
+      },
+      {
+        "display": "25/61",
+        "math": "\\frac{25}{61}",
+        "errorType": "frac-inverted"
+      },
+      {
+        "display": "122/50",
+        "math": "\\frac{122}{50}",
+        "errorType": "frac-partial-simplify"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.d2f"
+      },
+      "dec-wrong-power": {
+        "key": "hint.dec-wrong-power"
+      },
+      "frac-inverted": {
+        "key": "hint.frac-inverted"
+      },
+      "frac-partial-simplify": {
+        "key": "hint.frac-partial-simplify"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.d2f.step.power",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "2.44=\\frac{244}{100}"
+      },
+      {
+        "message": {
+          "key": "frac.simp.step.divide",
+          "params": {
+            "g": 4
+          }
+        },
+        "math": "=\\frac{61}{25}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.decimal-to-fraction/L1/golden/3",
+    "generator": "decimals.decimal-to-fraction",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6"
+    ],
+    "prompt": {
+      "key": "dec.d2f.prompt.3"
+    },
+    "math": "1.45",
+    "params": {
+      "x": "1.45"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 29,
+        "den": 20
+      },
+      "display": "29/20",
+      "math": "\\frac{29}{20}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "20/29",
+        "math": "\\frac{20}{29}",
+        "errorType": "frac-inverted"
+      },
+      {
+        "display": "29/200",
+        "math": "\\frac{29}{200}",
+        "errorType": "dec-wrong-power"
+      },
+      {
+        "display": "145/100",
+        "math": "\\frac{145}{100}",
+        "errorType": "frac-partial-simplify"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.d2f"
+      },
+      "frac-inverted": {
+        "key": "hint.frac-inverted"
+      },
+      "dec-wrong-power": {
+        "key": "hint.dec-wrong-power"
+      },
+      "frac-partial-simplify": {
+        "key": "hint.frac-partial-simplify"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.d2f.step.power",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "1.45=\\frac{145}{100}"
+      },
+      {
+        "message": {
+          "key": "frac.simp.step.divide",
+          "params": {
+            "g": 5
+          }
+        },
+        "math": "=\\frac{29}{20}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.decimal-to-fraction/L2/golden/1",
+    "generator": "decimals.decimal-to-fraction",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6"
+    ],
+    "prompt": {
+      "key": "dec.d2f.prompt.2"
+    },
+    "math": "2.71",
+    "params": {
+      "x": "2.71"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 271,
+        "den": 100
+      },
+      "display": "271/100",
+      "math": "\\frac{271}{100}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "271/1000",
+        "math": "\\frac{271}{1000}",
+        "errorType": "dec-wrong-power"
+      },
+      {
+        "display": "100/271",
+        "math": "\\frac{100}{271}",
+        "errorType": "frac-inverted"
+      },
+      {
+        "display": "271/10",
+        "math": "\\frac{271}{10}",
+        "errorType": "dec-wrong-power"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.d2f"
+      },
+      "dec-wrong-power": {
+        "key": "hint.dec-wrong-power"
+      },
+      "frac-inverted": {
+        "key": "hint.frac-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.d2f.step.power",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "2.71=\\frac{271}{100}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.decimal-to-fraction/L2/golden/2",
+    "generator": "decimals.decimal-to-fraction",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6"
+    ],
+    "prompt": {
+      "key": "dec.d2f.prompt.1"
+    },
+    "math": "1.555",
+    "params": {
+      "x": "1.555"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 311,
+        "den": 200
+      },
+      "display": "311/200",
+      "math": "\\frac{311}{200}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "200/311",
+        "math": "\\frac{200}{311}",
+        "errorType": "frac-inverted"
+      },
+      {
+        "display": "311/20",
+        "math": "\\frac{311}{20}",
+        "errorType": "dec-wrong-power"
+      },
+      {
+        "display": "1555/1000",
+        "math": "\\frac{1555}{1000}",
+        "errorType": "frac-partial-simplify"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.d2f"
+      },
+      "frac-inverted": {
+        "key": "hint.frac-inverted"
+      },
+      "dec-wrong-power": {
+        "key": "hint.dec-wrong-power"
+      },
+      "frac-partial-simplify": {
+        "key": "hint.frac-partial-simplify"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.d2f.step.power",
+          "params": {
+            "k": 3
+          }
+        },
+        "math": "1.555=\\frac{1555}{1000}"
+      },
+      {
+        "message": {
+          "key": "frac.simp.step.divide",
+          "params": {
+            "g": 5
+          }
+        },
+        "math": "=\\frac{311}{200}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.decimal-to-fraction/L2/golden/3",
+    "generator": "decimals.decimal-to-fraction",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6"
+    ],
+    "prompt": {
+      "key": "dec.d2f.prompt.3"
+    },
+    "math": "3.64",
+    "params": {
+      "x": "3.64"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 91,
+        "den": 25
+      },
+      "display": "91/25",
+      "math": "\\frac{91}{25}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "182/5",
+        "math": "\\frac{182}{5}",
+        "errorType": "dec-wrong-power"
+      },
+      {
+        "display": "91/250",
+        "math": "\\frac{91}{250}",
+        "errorType": "dec-wrong-power"
+      },
+      {
+        "display": "25/91",
+        "math": "\\frac{25}{91}",
+        "errorType": "frac-inverted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.d2f"
+      },
+      "dec-wrong-power": {
+        "key": "hint.dec-wrong-power"
+      },
+      "frac-inverted": {
+        "key": "hint.frac-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.d2f.step.power",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "3.64=\\frac{364}{100}"
+      },
+      {
+        "message": {
+          "key": "frac.simp.step.divide",
+          "params": {
+            "g": 4
+          }
+        },
+        "math": "=\\frac{91}{25}"
+      }
+    ]
+  }
+]

@@ -1,0 +1,779 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "geometry.pythagorean/L0/golden/1",
+    "generator": "geometry.pythagorean",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "geometry.right-triangles",
+    "tags": [
+      "pythagorean-theorem",
+      "right-triangle",
+      "square-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.7"
+    ],
+    "prompt": {
+      "key": "pyth.prompt.hypotenuse.1",
+      "params": {
+        "a": 15,
+        "b": 8,
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "hypotenuse",
+      "a": 15,
+      "b": 8
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 17,
+        "den": 1
+      },
+      "display": "17",
+      "math": "17",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "289",
+        "math": "289",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "23",
+        "math": "23",
+        "errorType": "pyth-added-sides"
+      },
+      {
+        "display": "19",
+        "math": "19",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pyth"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pyth.step.hyp"
+        },
+        "math": "c^{2}=a^{2}+b^{2}=15^{2}+8^{2}=225+64=289"
+      },
+      {
+        "message": {
+          "key": "pyth.step.root"
+        },
+        "math": "c=\\sqrt{289}=17"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.pythagorean/L0/golden/2",
+    "generator": "geometry.pythagorean",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "geometry.right-triangles",
+    "tags": [
+      "pythagorean-theorem",
+      "right-triangle",
+      "square-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.7"
+    ],
+    "prompt": {
+      "key": "pyth.prompt.hypotenuse.3",
+      "params": {
+        "a": 5,
+        "b": 12,
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "hypotenuse",
+      "a": 5,
+      "b": 12
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 13,
+        "den": 1
+      },
+      "display": "13",
+      "math": "13",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "169",
+        "math": "169",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "17",
+        "math": "17",
+        "errorType": "pyth-added-sides"
+      },
+      {
+        "display": "26",
+        "math": "26",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pyth"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pyth.step.hyp"
+        },
+        "math": "c^{2}=a^{2}+b^{2}=5^{2}+12^{2}=25+144=169"
+      },
+      {
+        "message": {
+          "key": "pyth.step.root"
+        },
+        "math": "c=\\sqrt{169}=13"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.pythagorean/L0/golden/3",
+    "generator": "geometry.pythagorean",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "geometry.right-triangles",
+    "tags": [
+      "pythagorean-theorem",
+      "right-triangle",
+      "square-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.7"
+    ],
+    "prompt": {
+      "key": "pyth.prompt.hypotenuse.1",
+      "params": {
+        "a": 15,
+        "b": 8,
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "hypotenuse",
+      "a": 15,
+      "b": 8
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 17,
+        "den": 1
+      },
+      "display": "17",
+      "math": "17",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "289",
+        "math": "289",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "23",
+        "math": "23",
+        "errorType": "pyth-added-sides"
+      },
+      {
+        "display": "27",
+        "math": "27",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pyth"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pyth.step.hyp"
+        },
+        "math": "c^{2}=a^{2}+b^{2}=15^{2}+8^{2}=225+64=289"
+      },
+      {
+        "message": {
+          "key": "pyth.step.root"
+        },
+        "math": "c=\\sqrt{289}=17"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.pythagorean/L1/golden/1",
+    "generator": "geometry.pythagorean",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "geometry.right-triangles",
+    "tags": [
+      "pythagorean-theorem",
+      "right-triangle",
+      "square-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.7"
+    ],
+    "prompt": {
+      "key": "pyth.prompt.leg.1",
+      "params": {
+        "a": 12,
+        "c": 20,
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "leg",
+      "a": 12,
+      "c": 20
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 16,
+        "den": 1
+      },
+      "display": "16",
+      "math": "16",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "pyth-subtracted-sides"
+      },
+      {
+        "display": "256",
+        "math": "256",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "32",
+        "math": "32",
+        "errorType": "pyth-added-sides"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pyth"
+      },
+      "pyth-subtracted-sides": {
+        "key": "hint.pyth-subtracted-sides"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pyth.step.leg"
+        },
+        "math": "b^{2}=c^{2}-a^{2}=20^{2}-12^{2}=400-144=256"
+      },
+      {
+        "message": {
+          "key": "pyth.step.root"
+        },
+        "math": "b=\\sqrt{256}=16"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.pythagorean/L1/golden/2",
+    "generator": "geometry.pythagorean",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "geometry.right-triangles",
+    "tags": [
+      "pythagorean-theorem",
+      "right-triangle",
+      "square-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.7"
+    ],
+    "prompt": {
+      "key": "pyth.prompt.leg.2",
+      "params": {
+        "a": 21,
+        "c": 29,
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "leg",
+      "a": 21,
+      "c": 29
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 20,
+        "den": 1
+      },
+      "display": "20",
+      "math": "20",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "400",
+        "math": "400",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "pyth-subtracted-sides"
+      },
+      {
+        "display": "50",
+        "math": "50",
+        "errorType": "pyth-added-sides"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pyth"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "pyth-subtracted-sides": {
+        "key": "hint.pyth-subtracted-sides"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pyth.step.leg"
+        },
+        "math": "b^{2}=c^{2}-a^{2}=29^{2}-21^{2}=841-441=400"
+      },
+      {
+        "message": {
+          "key": "pyth.step.root"
+        },
+        "math": "b=\\sqrt{400}=20"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.pythagorean/L1/golden/3",
+    "generator": "geometry.pythagorean",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "geometry.right-triangles",
+    "tags": [
+      "pythagorean-theorem",
+      "right-triangle",
+      "square-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.7"
+    ],
+    "prompt": {
+      "key": "pyth.prompt.leg.2",
+      "params": {
+        "a": 15,
+        "c": 17,
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "leg",
+      "a": 15,
+      "c": 17
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 1
+      },
+      "display": "8",
+      "math": "8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "32",
+        "math": "32",
+        "errorType": "pyth-added-sides"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "pyth-subtracted-sides"
+      },
+      {
+        "display": "64",
+        "math": "64",
+        "errorType": "pyth-no-root"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pyth"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      },
+      "pyth-subtracted-sides": {
+        "key": "hint.pyth-subtracted-sides"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pyth.step.leg"
+        },
+        "math": "b^{2}=c^{2}-a^{2}=17^{2}-15^{2}=289-225=64"
+      },
+      {
+        "message": {
+          "key": "pyth.step.root"
+        },
+        "math": "b=\\sqrt{64}=8"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.pythagorean/L2/golden/1",
+    "generator": "geometry.pythagorean",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "geometry.right-triangles",
+    "tags": [
+      "pythagorean-theorem",
+      "right-triangle",
+      "square-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.7"
+    ],
+    "prompt": {
+      "key": "pyth.prompt.ladder",
+      "params": {
+        "a": 12,
+        "c": 15,
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "word-leg",
+      "a": 12,
+      "c": 15,
+      "context": "ladder"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 9,
+        "den": 1
+      },
+      "display": "9",
+      "math": "9",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "27",
+        "math": "27",
+        "errorType": "pyth-added-sides"
+      },
+      {
+        "display": "81",
+        "math": "81",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "pyth-subtracted-sides"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pyth"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "pyth-subtracted-sides": {
+        "key": "hint.pyth-subtracted-sides"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pyth.step.leg"
+        },
+        "math": "b^{2}=c^{2}-a^{2}=15^{2}-12^{2}=225-144=81"
+      },
+      {
+        "message": {
+          "key": "pyth.step.root"
+        },
+        "math": "b=\\sqrt{81}=9"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.pythagorean/L2/golden/2",
+    "generator": "geometry.pythagorean",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "geometry.right-triangles",
+    "tags": [
+      "pythagorean-theorem",
+      "right-triangle",
+      "square-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.7"
+    ],
+    "prompt": {
+      "key": "pyth.prompt.rectangle",
+      "params": {
+        "a": 42,
+        "b": 40,
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "word-hyp",
+      "a": 42,
+      "b": 40,
+      "context": "rectangle"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 58,
+        "den": 1
+      },
+      "display": "58",
+      "math": "58",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "82",
+        "math": "82",
+        "errorType": "pyth-added-sides"
+      },
+      {
+        "display": "3364",
+        "math": "3364",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "1682",
+        "math": "1682",
+        "errorType": "pyth-halved"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pyth"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "pyth-halved": {
+        "key": "hint.pyth-halved"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pyth.step.hyp"
+        },
+        "math": "c^{2}=a^{2}+b^{2}=42^{2}+40^{2}=1764+1600=3364"
+      },
+      {
+        "message": {
+          "key": "pyth.step.root"
+        },
+        "math": "c=\\sqrt{3364}=58"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.pythagorean/L2/golden/3",
+    "generator": "geometry.pythagorean",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "geometry.right-triangles",
+    "tags": [
+      "pythagorean-theorem",
+      "right-triangle",
+      "square-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.7"
+    ],
+    "prompt": {
+      "key": "pyth.prompt.ramp",
+      "params": {
+        "a": 42,
+        "b": 40,
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "word-hyp",
+      "a": 42,
+      "b": 40,
+      "context": "ramp"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 58,
+        "den": 1
+      },
+      "display": "58",
+      "math": "58",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3364",
+        "math": "3364",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "1682",
+        "math": "1682",
+        "errorType": "pyth-halved"
+      },
+      {
+        "display": "82",
+        "math": "82",
+        "errorType": "pyth-added-sides"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pyth"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "pyth-halved": {
+        "key": "hint.pyth-halved"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pyth.step.hyp"
+        },
+        "math": "c^{2}=a^{2}+b^{2}=42^{2}+40^{2}=1764+1600=3364"
+      },
+      {
+        "message": {
+          "key": "pyth.step.root"
+        },
+        "math": "c=\\sqrt{3364}=58"
+      }
+    ]
+  }
+]

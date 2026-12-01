@@ -1,0 +1,794 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "fractions.word-problems/L0/golden/1",
+    "generator": "fractions.word-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.6",
+      "US.CCSS.6.NS.A.1"
+    ],
+    "prompt": {
+      "key": "frac.word.prompt.of-quantity.2",
+      "params": {
+        "a": 1,
+        "b": 2,
+        "total": 6
+      }
+    },
+    "params": {
+      "kind": "of-quantity",
+      "a": 1,
+      "b": 2,
+      "total": 6
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 1
+      },
+      "display": "3",
+      "math": "3",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "frac-only-multiplied"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.word.of"
+      },
+      "frac-only-multiplied": {
+        "key": "hint.frac-only-multiplied"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.word.step.unit",
+          "params": {
+            "total": 6,
+            "b": 2
+          }
+        },
+        "math": "6\\div 2=3"
+      },
+      {
+        "message": {
+          "key": "frac.word.step.times",
+          "params": {
+            "a": 1
+          }
+        },
+        "math": "3\\times 1=3"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.word-problems/L0/golden/2",
+    "generator": "fractions.word-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.6",
+      "US.CCSS.6.NS.A.1"
+    ],
+    "prompt": {
+      "key": "frac.word.prompt.of-quantity.4",
+      "params": {
+        "a": 3,
+        "b": 4,
+        "total": 8
+      }
+    },
+    "params": {
+      "kind": "of-quantity",
+      "a": 3,
+      "b": 4,
+      "total": 8
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 1
+      },
+      "display": "6",
+      "math": "6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "frac-complement"
+      },
+      {
+        "display": "24",
+        "math": "24",
+        "errorType": "frac-only-multiplied"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.word.of"
+      },
+      "frac-complement": {
+        "key": "hint.frac-complement"
+      },
+      "frac-only-multiplied": {
+        "key": "hint.frac-only-multiplied"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.word.step.unit",
+          "params": {
+            "total": 8,
+            "b": 4
+          }
+        },
+        "math": "8\\div 4=2"
+      },
+      {
+        "message": {
+          "key": "frac.word.step.times",
+          "params": {
+            "a": 3
+          }
+        },
+        "math": "2\\times 3=6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.word-problems/L0/golden/3",
+    "generator": "fractions.word-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.6",
+      "US.CCSS.6.NS.A.1"
+    ],
+    "prompt": {
+      "key": "frac.word.prompt.of-quantity.1",
+      "params": {
+        "a": 1,
+        "b": 2,
+        "total": 24
+      }
+    },
+    "params": {
+      "kind": "of-quantity",
+      "a": 1,
+      "b": 2,
+      "total": 24
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 12,
+        "den": 1
+      },
+      "display": "12",
+      "math": "12",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "24",
+        "math": "24",
+        "errorType": "frac-only-multiplied"
+      },
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.word.of"
+      },
+      "frac-only-multiplied": {
+        "key": "hint.frac-only-multiplied"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.word.step.unit",
+          "params": {
+            "total": 24,
+            "b": 2
+          }
+        },
+        "math": "24\\div 2=12"
+      },
+      {
+        "message": {
+          "key": "frac.word.step.times",
+          "params": {
+            "a": 1
+          }
+        },
+        "math": "12\\times 1=12"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.word-problems/L1/golden/1",
+    "generator": "fractions.word-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.6",
+      "US.CCSS.6.NS.A.1"
+    ],
+    "prompt": {
+      "key": "frac.word.prompt.remaining.3",
+      "params": {
+        "a": "1/3",
+        "c": "1/2"
+      }
+    },
+    "params": {
+      "kind": "remaining",
+      "a": "1/3",
+      "c": "1/2"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 6
+      },
+      "display": "1/6",
+      "math": "\\frac{1}{6}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3/5",
+        "math": "\\frac{3}{5}",
+        "errorType": "frac-added-across"
+      },
+      {
+        "display": "5/6",
+        "math": "\\frac{5}{6}",
+        "errorType": "int-wrong-operation"
+      },
+      {
+        "display": "4/3",
+        "math": "\\frac{4}{3}",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.word.left"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      },
+      "int-wrong-operation": {
+        "key": "hint.int-wrong-operation"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.word.step.used"
+        },
+        "math": "\\frac{1}{3}+\\frac{1}{2}=\\frac{5}{6}"
+      },
+      {
+        "message": {
+          "key": "frac.word.step.left"
+        },
+        "math": "1-\\frac{5}{6}=\\frac{1}{6}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.word-problems/L1/golden/2",
+    "generator": "fractions.word-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.6",
+      "US.CCSS.6.NS.A.1"
+    ],
+    "prompt": {
+      "key": "frac.word.prompt.remaining.3",
+      "params": {
+        "a": "1/4",
+        "c": "5/7"
+      }
+    },
+    "params": {
+      "kind": "remaining",
+      "a": "1/4",
+      "c": "5/7"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 28
+      },
+      "display": "1/28",
+      "math": "\\frac{1}{28}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5/11",
+        "math": "\\frac{5}{11}",
+        "errorType": "frac-added-across"
+      },
+      {
+        "display": "23/28",
+        "math": "\\frac{23}{28}",
+        "errorType": "int-wrong-operation"
+      },
+      {
+        "display": "27/28",
+        "math": "\\frac{27}{28}",
+        "errorType": "frac-used-not-left"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.word.left"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      },
+      "int-wrong-operation": {
+        "key": "hint.int-wrong-operation"
+      },
+      "frac-used-not-left": {
+        "key": "hint.frac-used-not-left"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.word.step.used"
+        },
+        "math": "\\frac{1}{4}+\\frac{5}{7}=\\frac{27}{28}"
+      },
+      {
+        "message": {
+          "key": "frac.word.step.left"
+        },
+        "math": "1-\\frac{27}{28}=\\frac{1}{28}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.word-problems/L1/golden/3",
+    "generator": "fractions.word-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.6",
+      "US.CCSS.6.NS.A.1"
+    ],
+    "prompt": {
+      "key": "frac.word.prompt.remaining.2",
+      "params": {
+        "a": "1/7",
+        "c": "1/2"
+      }
+    },
+    "params": {
+      "kind": "remaining",
+      "a": "1/7",
+      "c": "1/2"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 14
+      },
+      "display": "5/14",
+      "math": "\\frac{5}{14}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "13/14",
+        "math": "\\frac{13}{14}",
+        "errorType": "int-wrong-operation"
+      },
+      {
+        "display": "9/14",
+        "math": "\\frac{9}{14}",
+        "errorType": "frac-used-not-left"
+      },
+      {
+        "display": "7/9",
+        "math": "\\frac{7}{9}",
+        "errorType": "frac-added-across"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.word.left"
+      },
+      "int-wrong-operation": {
+        "key": "hint.int-wrong-operation"
+      },
+      "frac-used-not-left": {
+        "key": "hint.frac-used-not-left"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.word.step.used"
+        },
+        "math": "\\frac{1}{7}+\\frac{1}{2}=\\frac{9}{14}"
+      },
+      {
+        "message": {
+          "key": "frac.word.step.left"
+        },
+        "math": "1-\\frac{9}{14}=\\frac{5}{14}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.word-problems/L2/golden/1",
+    "generator": "fractions.word-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.6",
+      "US.CCSS.6.NS.A.1"
+    ],
+    "prompt": {
+      "key": "frac.word.prompt.of-remaining.2",
+      "params": {
+        "a": "2/7",
+        "c": "1/2"
+      }
+    },
+    "params": {
+      "kind": "of-remaining",
+      "a": "2/7",
+      "c": "1/2"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 14
+      },
+      "display": "5/14",
+      "math": "\\frac{5}{14}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3/14",
+        "math": "\\frac{3}{14}",
+        "errorType": "frac-remainder-of-total"
+      },
+      {
+        "display": "9/14",
+        "math": "\\frac{9}{14}",
+        "errorType": "frac-used-not-left"
+      },
+      {
+        "display": "2/7",
+        "math": "\\frac{2}{7}",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.word.left"
+      },
+      "frac-remainder-of-total": {
+        "key": "hint.frac-remainder-of-total"
+      },
+      "frac-used-not-left": {
+        "key": "hint.frac-used-not-left"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.word.step.left-fraction"
+        },
+        "math": "1-\\frac{2}{7}=\\frac{5}{7}"
+      },
+      {
+        "message": {
+          "key": "frac.word.step.of-rest"
+        },
+        "math": "\\frac{1}{2}\\times \\frac{5}{7}=\\frac{5}{14}"
+      },
+      {
+        "message": {
+          "key": "frac.word.step.left"
+        },
+        "math": "\\frac{5}{7}-\\frac{5}{14}=\\frac{5}{14}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.word-problems/L2/golden/2",
+    "generator": "fractions.word-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.6",
+      "US.CCSS.6.NS.A.1"
+    ],
+    "prompt": {
+      "key": "frac.word.prompt.whole.3",
+      "params": {
+        "a": "2/3",
+        "left": 4
+      }
+    },
+    "params": {
+      "kind": "whole",
+      "a": "2/3",
+      "left": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 12,
+        "den": 1
+      },
+      "display": "12",
+      "math": "12",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "frac-whole-from-spent"
+      },
+      {
+        "display": "20/3",
+        "math": "\\frac{20}{3}",
+        "errorType": "frac-added-part"
+      },
+      {
+        "display": "4/3",
+        "math": "\\frac{4}{3}",
+        "errorType": "frac-only-multiplied"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.word.whole"
+      },
+      "frac-whole-from-spent": {
+        "key": "hint.frac-whole-from-spent"
+      },
+      "frac-added-part": {
+        "key": "hint.frac-added-part"
+      },
+      "frac-only-multiplied": {
+        "key": "hint.frac-only-multiplied"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.word.step.left-fraction"
+        },
+        "math": "1-\\frac{2}{3}=\\frac{1}{3}"
+      },
+      {
+        "message": {
+          "key": "frac.word.step.whole"
+        },
+        "math": "4\\div \\frac{1}{3}=12"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.word-problems/L2/golden/3",
+    "generator": "fractions.word-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.6",
+      "US.CCSS.6.NS.A.1"
+    ],
+    "prompt": {
+      "key": "frac.word.prompt.whole.2",
+      "params": {
+        "a": "1/4",
+        "left": 12
+      }
+    },
+    "params": {
+      "kind": "whole",
+      "a": "1/4",
+      "left": 12
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 16,
+        "den": 1
+      },
+      "display": "16",
+      "math": "16",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "48",
+        "math": "48",
+        "errorType": "frac-whole-from-spent"
+      },
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "frac-only-multiplied"
+      },
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "frac-added-part"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.word.whole"
+      },
+      "frac-whole-from-spent": {
+        "key": "hint.frac-whole-from-spent"
+      },
+      "frac-only-multiplied": {
+        "key": "hint.frac-only-multiplied"
+      },
+      "frac-added-part": {
+        "key": "hint.frac-added-part"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.word.step.left-fraction"
+        },
+        "math": "1-\\frac{1}{4}=\\frac{3}{4}"
+      },
+      {
+        "message": {
+          "key": "frac.word.step.whole"
+        },
+        "math": "12\\div \\frac{3}{4}=16"
+      }
+    ]
+  }
+]

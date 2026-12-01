@@ -1,0 +1,686 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "fractions.multiply/L0/golden/1",
+    "generator": "fractions.multiply",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.4"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "\\frac{3}{4}\\times \\frac{5}{6}",
+    "params": {
+      "kind": "fractions",
+      "expr": "(3/4)*(5/6)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 8
+      },
+      "display": "5/8",
+      "math": "\\frac{5}{8}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4/5",
+        "math": "\\frac{4}{5}",
+        "errorType": "frac-added-across"
+      },
+      {
+        "display": "9/10",
+        "math": "\\frac{9}{10}",
+        "errorType": "frac-cross-multiplied"
+      },
+      {
+        "display": "−5/8",
+        "math": "-\\frac{5}{8}",
+        "errorType": "frac-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mul"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      },
+      "frac-cross-multiplied": {
+        "key": "hint.frac-cross-multiplied"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "\\frac{3\\times 5}{4\\times 6}=\\frac{15}{24}"
+      },
+      {
+        "message": {
+          "key": "frac.step.simplify"
+        },
+        "math": "\\frac{15}{24}=\\frac{5}{8}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.multiply/L0/golden/2",
+    "generator": "fractions.multiply",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.4"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "\\frac{1}{6}\\times \\frac{1}{3}",
+    "params": {
+      "kind": "fractions",
+      "expr": "(1/6)*(1/3)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 18
+      },
+      "display": "1/18",
+      "math": "\\frac{1}{18}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−1/18",
+        "math": "-\\frac{1}{18}",
+        "errorType": "frac-sign"
+      },
+      {
+        "display": "1/2",
+        "math": "\\frac{1}{2}",
+        "errorType": "frac-cross-multiplied"
+      },
+      {
+        "display": "2/9",
+        "math": "\\frac{2}{9}",
+        "errorType": "frac-added-across"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mul"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      },
+      "frac-cross-multiplied": {
+        "key": "hint.frac-cross-multiplied"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "\\frac{1\\times 1}{6\\times 3}=\\frac{1}{18}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.multiply/L0/golden/3",
+    "generator": "fractions.multiply",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.4"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "\\frac{1}{2}\\times \\frac{3}{8}",
+    "params": {
+      "kind": "fractions",
+      "expr": "(1/2)*(3/8)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 16
+      },
+      "display": "3/16",
+      "math": "\\frac{3}{16}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4/3",
+        "math": "\\frac{4}{3}",
+        "errorType": "frac-cross-multiplied"
+      },
+      {
+        "display": "−3/16",
+        "math": "-\\frac{3}{16}",
+        "errorType": "frac-sign"
+      },
+      {
+        "display": "2/5",
+        "math": "\\frac{2}{5}",
+        "errorType": "frac-added-across"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mul"
+      },
+      "frac-cross-multiplied": {
+        "key": "hint.frac-cross-multiplied"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "\\frac{1\\times 3}{2\\times 8}=\\frac{3}{16}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.multiply/L1/golden/1",
+    "generator": "fractions.multiply",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.4"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "-\\frac{1}{7}\\times \\frac{1}{4}",
+    "params": {
+      "kind": "fractions",
+      "expr": "(-1/7)*(1/4)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -1,
+        "den": 28
+      },
+      "display": "−1/28",
+      "math": "-\\frac{1}{28}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−4/7",
+        "math": "-\\frac{4}{7}",
+        "errorType": "frac-cross-multiplied"
+      },
+      {
+        "display": "1/28",
+        "math": "\\frac{1}{28}",
+        "errorType": "frac-sign"
+      },
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "frac-added-across"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mul"
+      },
+      "frac-cross-multiplied": {
+        "key": "hint.frac-cross-multiplied"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "\\frac{(-1)\\times 1}{7\\times 4}=-\\frac{1}{28}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.multiply/L1/golden/2",
+    "generator": "fractions.multiply",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.4"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "\\frac{1}{3}\\times 9",
+    "params": {
+      "kind": "integer",
+      "expr": "(1/3)*(9)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 1
+      },
+      "display": "3",
+      "math": "3",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "10/3",
+        "math": "\\frac{10}{3}",
+        "errorType": "frac-added-across"
+      },
+      {
+        "display": "1/27",
+        "math": "\\frac{1}{27}",
+        "errorType": "frac-cross-multiplied"
+      },
+      {
+        "display": "9/27",
+        "math": "\\frac{9}{27}",
+        "errorType": "frac-scaled-both"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mul"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      },
+      "frac-cross-multiplied": {
+        "key": "hint.frac-cross-multiplied"
+      },
+      "frac-scaled-both": {
+        "key": "hint.frac-scaled-both"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "\\frac{1\\times 9}{3\\times 1}=\\frac{9}{3}"
+      },
+      {
+        "message": {
+          "key": "frac.step.simplify"
+        },
+        "math": "\\frac{9}{3}=3"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.multiply/L1/golden/3",
+    "generator": "fractions.multiply",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.4"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "\\frac{1}{5}\\times \\left(-9\\right)",
+    "params": {
+      "kind": "integer",
+      "expr": "(1/5)*(-9)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -9,
+        "den": 5
+      },
+      "display": "−9/5",
+      "math": "-\\frac{9}{5}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "9/5",
+        "math": "\\frac{9}{5}",
+        "errorType": "frac-sign"
+      },
+      {
+        "display": "−9/45",
+        "math": "-\\frac{9}{45}",
+        "errorType": "frac-scaled-both"
+      },
+      {
+        "display": "−1/45",
+        "math": "-\\frac{1}{45}",
+        "errorType": "frac-cross-multiplied"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mul"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      },
+      "frac-scaled-both": {
+        "key": "hint.frac-scaled-both"
+      },
+      "frac-cross-multiplied": {
+        "key": "hint.frac-cross-multiplied"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "\\frac{1\\times (-9)}{5\\times 1}=-\\frac{9}{5}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.multiply/L2/golden/1",
+    "generator": "fractions.multiply",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.4"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "\\frac{3}{10}\\times \\frac{1}{2}\\times \\frac{4}{11}",
+    "params": {
+      "kind": "fractions",
+      "expr": "(3/10)*(1/2)*(4/11)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 55
+      },
+      "display": "3/55",
+      "math": "\\frac{3}{55}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "8/23",
+        "math": "\\frac{8}{23}",
+        "errorType": "frac-added-across"
+      },
+      {
+        "display": "3/5",
+        "math": "\\frac{3}{5}",
+        "errorType": "frac-cross-multiplied"
+      },
+      {
+        "display": "−3/55",
+        "math": "-\\frac{3}{55}",
+        "errorType": "frac-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mul"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      },
+      "frac-cross-multiplied": {
+        "key": "hint.frac-cross-multiplied"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "\\frac{3\\times 1\\times 4}{10\\times 2\\times 11}=\\frac{12}{220}"
+      },
+      {
+        "message": {
+          "key": "frac.step.simplify"
+        },
+        "math": "\\frac{12}{220}=\\frac{3}{55}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.multiply/L2/golden/2",
+    "generator": "fractions.multiply",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.4"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\frac{1}{2}\\times \\left(-\\frac{1}{8}\\right)\\times \\frac{1}{3}",
+    "params": {
+      "kind": "fractions",
+      "expr": "(1/2)*(-1/8)*(1/3)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -1,
+        "den": 48
+      },
+      "display": "−1/48",
+      "math": "-\\frac{1}{48}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1/13",
+        "math": "\\frac{1}{13}",
+        "errorType": "frac-added-across"
+      },
+      {
+        "display": "−4",
+        "math": "-4",
+        "errorType": "frac-cross-multiplied"
+      },
+      {
+        "display": "1/48",
+        "math": "\\frac{1}{48}",
+        "errorType": "frac-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mul"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      },
+      "frac-cross-multiplied": {
+        "key": "hint.frac-cross-multiplied"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "\\frac{1\\times (-1)\\times 1}{2\\times 8\\times 3}=-\\frac{1}{48}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.multiply/L2/golden/3",
+    "generator": "fractions.multiply",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.4"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "-\\frac{1}{7}\\times \\frac{4}{9}\\times \\frac{1}{7}",
+    "params": {
+      "kind": "fractions",
+      "expr": "(-1/7)*(4/9)*(1/7)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -4,
+        "den": 441
+      },
+      "display": "−4/441",
+      "math": "-\\frac{4}{441}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−9/28",
+        "math": "-\\frac{9}{28}",
+        "errorType": "frac-cross-multiplied"
+      },
+      {
+        "display": "4/441",
+        "math": "\\frac{4}{441}",
+        "errorType": "frac-sign"
+      },
+      {
+        "display": "4/23",
+        "math": "\\frac{4}{23}",
+        "errorType": "frac-added-across"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mul"
+      },
+      "frac-cross-multiplied": {
+        "key": "hint.frac-cross-multiplied"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "\\frac{(-1)\\times 4\\times 1}{7\\times 9\\times 7}=-\\frac{4}{441}"
+      }
+    ]
+  }
+]

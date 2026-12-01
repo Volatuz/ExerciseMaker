@@ -1,0 +1,687 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "integers.logarithms/L0/golden/1",
+    "generator": "integers.logarithms",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "logarithms",
+      "powers"
+    ],
+    "curriculum": [
+      "US.CCSS.HSF-BF.B.5"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "\\log_{10}10000",
+    "params": {
+      "kind": "basic",
+      "expr": "log(10,10000)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4,
+        "den": 1
+      },
+      "display": "4",
+      "math": "4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "log-off-by-one"
+      },
+      {
+        "display": "1000",
+        "math": "1000",
+        "errorType": "log-divided-by-base"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "log-off-by-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.log"
+      },
+      "log-off-by-one": {
+        "key": "hint.log-off-by-one"
+      },
+      "log-divided-by-base": {
+        "key": "hint.log-divided-by-base"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "log.step.power",
+          "params": {
+            "b": 10,
+            "x": 10000
+          }
+        },
+        "math": "10^{4}=10000\\Rightarrow \\log_{10}10000=4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.logarithms/L0/golden/2",
+    "generator": "integers.logarithms",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "logarithms",
+      "powers"
+    ],
+    "curriculum": [
+      "US.CCSS.HSF-BF.B.5"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "\\log_{3}243",
+    "params": {
+      "kind": "basic",
+      "expr": "log(3,243)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 1
+      },
+      "display": "5",
+      "math": "5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "81",
+        "math": "81",
+        "errorType": "log-divided-by-base"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "log-off-by-one"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "log-off-by-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.log"
+      },
+      "log-divided-by-base": {
+        "key": "hint.log-divided-by-base"
+      },
+      "log-off-by-one": {
+        "key": "hint.log-off-by-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "log.step.power",
+          "params": {
+            "b": 3,
+            "x": 243
+          }
+        },
+        "math": "3^{5}=243\\Rightarrow \\log_{3}243=5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.logarithms/L0/golden/3",
+    "generator": "integers.logarithms",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "logarithms",
+      "powers"
+    ],
+    "curriculum": [
+      "US.CCSS.HSF-BF.B.5"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\log_{2}16",
+    "params": {
+      "kind": "basic",
+      "expr": "log(2,16)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4,
+        "den": 1
+      },
+      "display": "4",
+      "math": "4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "log-divided-by-base"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "log-off-by-one"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "log-off-by-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.log"
+      },
+      "log-divided-by-base": {
+        "key": "hint.log-divided-by-base"
+      },
+      "log-off-by-one": {
+        "key": "hint.log-off-by-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "log.step.power",
+          "params": {
+            "b": 2,
+            "x": 16
+          }
+        },
+        "math": "2^{4}=16\\Rightarrow \\log_{2}16=4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.logarithms/L1/golden/1",
+    "generator": "integers.logarithms",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "logarithms",
+      "powers"
+    ],
+    "curriculum": [
+      "US.CCSS.HSF-BF.B.5"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "\\log_{2}64",
+    "params": {
+      "kind": "basic",
+      "expr": "log(2,64)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 1
+      },
+      "display": "6",
+      "math": "6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "log-off-by-one"
+      },
+      {
+        "display": "32",
+        "math": "32",
+        "errorType": "log-divided-by-base"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "log-off-by-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.log"
+      },
+      "log-off-by-one": {
+        "key": "hint.log-off-by-one"
+      },
+      "log-divided-by-base": {
+        "key": "hint.log-divided-by-base"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "log.step.power",
+          "params": {
+            "b": 2,
+            "x": 64
+          }
+        },
+        "math": "2^{6}=64\\Rightarrow \\log_{2}64=6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.logarithms/L1/golden/2",
+    "generator": "integers.logarithms",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "logarithms",
+      "powers"
+    ],
+    "curriculum": [
+      "US.CCSS.HSF-BF.B.5"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "\\log_{6}216",
+    "params": {
+      "kind": "basic",
+      "expr": "log(6,216)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 1
+      },
+      "display": "3",
+      "math": "3",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "log-off-by-one"
+      },
+      {
+        "display": "36",
+        "math": "36",
+        "errorType": "log-divided-by-base"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "log-off-by-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.log"
+      },
+      "log-off-by-one": {
+        "key": "hint.log-off-by-one"
+      },
+      "log-divided-by-base": {
+        "key": "hint.log-divided-by-base"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "log.step.power",
+          "params": {
+            "b": 6,
+            "x": 216
+          }
+        },
+        "math": "6^{3}=216\\Rightarrow \\log_{6}216=3"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.logarithms/L1/golden/3",
+    "generator": "integers.logarithms",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "logarithms",
+      "powers"
+    ],
+    "curriculum": [
+      "US.CCSS.HSF-BF.B.5"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "\\log_{7}7",
+    "params": {
+      "kind": "basic",
+      "expr": "log(7,7)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 1
+      },
+      "display": "1",
+      "math": "1",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "log-of-one"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "log-of-base"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.log"
+      },
+      "log-of-one": {
+        "key": "hint.log-of-one"
+      },
+      "log-of-base": {
+        "key": "hint.log-of-base"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "log.step.power",
+          "params": {
+            "b": 7,
+            "x": 7
+          }
+        },
+        "math": "7^{1}=7\\Rightarrow \\log_{7}7=1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.logarithms/L2/golden/1",
+    "generator": "integers.logarithms",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "logarithms",
+      "powers"
+    ],
+    "curriculum": [
+      "US.CCSS.HSF-BF.B.5"
+    ],
+    "prompt": {
+      "key": "log.prompt.base.1",
+      "params": {
+        "x": 27,
+        "n": 3
+      }
+    },
+    "math": "\\log_{b}27=3",
+    "params": {
+      "kind": "unknown-base",
+      "expr": "root(3,27)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 1
+      },
+      "display": "3",
+      "math": "3",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "log-divided-by-exponent"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "log-off-by-one"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.log"
+      },
+      "log-divided-by-exponent": {
+        "key": "hint.log-divided-by-exponent"
+      },
+      "log-off-by-one": {
+        "key": "hint.log-off-by-one"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "log.step.definition"
+        },
+        "math": "b^{3}=27\\Rightarrow b=3"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.logarithms/L2/golden/2",
+    "generator": "integers.logarithms",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "logarithms",
+      "powers"
+    ],
+    "curriculum": [
+      "US.CCSS.HSF-BF.B.5"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "\\log_{4}\\frac{1}{64}",
+    "params": {
+      "kind": "negative",
+      "expr": "log(4,1/64)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -3,
+        "den": 1
+      },
+      "display": "−3",
+      "math": "-3",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−16",
+        "math": "-16",
+        "errorType": "log-divided-by-base"
+      },
+      {
+        "display": "−4",
+        "math": "-4",
+        "errorType": "log-off-by-one"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "log-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.log"
+      },
+      "log-divided-by-base": {
+        "key": "hint.log-divided-by-base"
+      },
+      "log-off-by-one": {
+        "key": "hint.log-off-by-one"
+      },
+      "log-sign": {
+        "key": "hint.log-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "log.step.reciprocal",
+          "params": {
+            "b": 4
+          }
+        },
+        "math": "\\frac{1}{64}=4^{-3}\\Rightarrow \\log_{4}\\frac{1}{64}=-3"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.logarithms/L2/golden/3",
+    "generator": "integers.logarithms",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "logarithms",
+      "powers"
+    ],
+    "curriculum": [
+      "US.CCSS.HSF-BF.B.5"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\log_{2}8+\\log_{2}4",
+    "params": {
+      "kind": "sum",
+      "expr": "log(2,8)+log(2,4)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 1
+      },
+      "display": "5",
+      "math": "5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "log-multiplied"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.log"
+      },
+      "log-multiplied": {
+        "key": "hint.log-multiplied"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "log.step.each"
+        },
+        "math": "\\log_{2}8=3,\\quad \\log_{2}4=2"
+      },
+      {
+        "message": {
+          "key": "oo.step.combine"
+        },
+        "math": "3+2=5"
+      }
+    ]
+  }
+]
