@@ -17,11 +17,13 @@
     "exammaker": "tsx packages/cli/src/main.ts",
     "sample": "tsx packages/cli/src/main.ts exam --topic all --n 2 --seed 1 --level 1 --key --out samples/exam.html --svg-dir samples/figures",
     "web": "pnpm --filter @exammaker/render-web dev",
-    "web:build": "pnpm --filter @exammaker/render-web build"
+    "web:build": "pnpm --filter @exammaker/render-web build",
+    "e2e": "node scripts/e2e.mjs"
   },
   "devDependencies": {
     "@biomejs/biome": "1.9.4",
     "@types/node": "^22.10.0",
+    "playwright": "1.63.0",
     "tsx": "^4.19.0",
     "typescript": "^5.7.0",
     "vitest": "^2.1.8"
