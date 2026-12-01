@@ -1,4 +1,4 @@
-import { generate, LEVELS, localizeLatexDecimals } from "@exammaker/core";
+import { generate, LEVELS, localizeLatexDecimals, messageRefs } from "@exammaker/core";
 import type { ExerciseDefinition, ExerciseInstance, MessageRef, TaxonomyArea } from "@exammaker/core";
 import { renderSvg } from "@exammaker/figures";
 import type { Catalog } from "@exammaker/i18n";
@@ -256,6 +256,10 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, 
     }
     const it = inst;
 
+    // Only English must be complete. If this exercise has text the chosen language lacks, that text shows in
+    // English (the catalog falls back per key), and a short note says so.
+    if (messageRefs(it).some((r) => !catalog.has(r.key, state.locale)))
+      section.append(el("p", { class: "lang-notice", role: "note" }, t("ui.untranslated")));
     section.append(el("p", { class: "prompt" }, t(it.prompt.key, it.prompt.params)));
     if (it.math !== undefined) section.append(el("p", { class: "eq" }, mathOrText(it.math, it.math)));
     if (it.figure) {

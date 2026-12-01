@@ -2,7 +2,7 @@ import type { TaxonomyArea } from "@exammaker/core";
 
 /**
  * Where each generator sits when browsing: Area > Subtopic > exercise. Every generator in the pack must appear
- * exactly once (a test enforces it), and every label must exist in every locale.
+ * exactly once (a test enforces it), and every label must exist in English (other locales fall back to it).
  */
 export const taxonomy: TaxonomyArea[] = [
   {

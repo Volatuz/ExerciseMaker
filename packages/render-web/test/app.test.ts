@@ -1,9 +1,11 @@
 // @vitest-environment happy-dom
 import { beforeEach, describe, expect, it } from "vitest";
 import { defineExercise, generate } from "@exammaker/core";
+import { Catalog } from "@exammaker/i18n";
 import { choicesFor, type PracticeState } from "../src/index.js";
 import { mount, type AppHandle } from "../src/app/mount.js";
-import { buildCatalog, generators, locales, taxonomy } from "../src/app/setup.js";
+import { pack } from "@exammaker/pack-math-basics";
+import { buildCatalog, generators, locales, taxonomy, uiLocales } from "../src/app/setup.js";
 
 const catalog = buildCatalog();
 const start: PracticeState = { generator: "geometry.slope-two-points", level: 1, seed: "7", locale: "en" };
@@ -120,6 +122,27 @@ describe("practice app", () => {
     $<HTMLButtonElement>("button.next").click();
     expect(app.getState().seed).not.toBe("7");
     expect(app.getState().generator).toBe(start.generator);
+  });
+
+  it("shows no language note when the exercise is fully translated", () => {
+    expect(root.querySelector(".lang-notice")).toBeNull();
+    $<HTMLButtonElement>("header .lang-switch button[data-locale=es]").click();
+    expect(root.querySelector(".lang-notice")).toBeNull();
+  });
+
+  it("shows untranslated text in English, with a short note in the chosen language", () => {
+    const inst = generate(generators.find((g) => g.id === start.generator)!, { seed: start.seed, level: start.level });
+    // Spanish lacks this exercise's prompt: the prompt falls back to English, everything else stays Spanish.
+    const { [inst.prompt.key]: _, ...packEs } = pack.locales.es!;
+    const withGap = new Catalog("en").register("en", pack.locales.en!).register("es", packEs);
+    for (const [l, m] of Object.entries(uiLocales)) withGap.register(l, m);
+    document.body.innerHTML = "";
+    root = document.createElement("main");
+    document.body.append(root);
+    mount(root, { generators, taxonomy, catalog: withGap, locales, renderMath: (l) => l }, { ...start, locale: "es" });
+    expect($(".lang-notice").textContent).toBe("Este ejercicio aún no está disponible en español, así que se muestra en inglés.");
+    expect($(".prompt").textContent).toBe(catalog.t(inst.prompt, "en"));
+    expect($("h1").textContent).toBe("Práctica ExamMaker");
   });
 
   it("is reproducible: the same state renders identical markup", () => {

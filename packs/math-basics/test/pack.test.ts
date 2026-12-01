@@ -4,7 +4,7 @@
  */
 import { describe, expect, it } from "vitest";
 import { generate } from "@exammaker/core";
-import { placeholders } from "@exammaker/i18n";
+import { translationProblems } from "@exammaker/i18n";
 import { packFingerprints } from "@exammaker/verify";
 import { combinations, localeParts, pack } from "../src/index.js";
 import { coreCases } from "./cases/core.js";
@@ -33,23 +33,21 @@ describe("taxonomy", () => {
     }
   });
 
-  it("has every area and subtopic label in every locale", () => {
-    for (const [loc, msgs] of Object.entries(pack.locales))
-      for (const a of pack.taxonomy) {
-        expect(msgs[`taxonomy.area.${a.id}`], `${loc} area ${a.id}`).toBeTruthy();
-        for (const s of a.subtopics) expect(msgs[`taxonomy.subtopic.${a.id}.${s.id}`], `${loc} ${a.id}.${s.id}`).toBeTruthy();
-      }
+  it("has every area and subtopic label in English", () => {
+    const en = pack.locales.en!;
+    for (const a of pack.taxonomy) {
+      expect(en[`taxonomy.area.${a.id}`], `area ${a.id}`).toBeTruthy();
+      for (const s of a.subtopics) expect(en[`taxonomy.subtopic.${a.id}.${s.id}`], `${a.id}.${s.id}`).toBeTruthy();
+    }
   });
 });
 
 describe("message catalogs", () => {
-  it("every locale has exactly the English keys and the same placeholders", () => {
+  // English is required and complete (every generator test renders its keys in English). Other locales may be
+  // partial: what they translate must use English keys and the same placeholders.
+  it("translations only use English keys, with the same placeholders", () => {
     const en = pack.locales.en!;
-    for (const [loc, msgs] of Object.entries(pack.locales)) {
-      if (loc === "en") continue;
-      expect(Object.keys(msgs).sort(), loc).toEqual(Object.keys(en).sort());
-      for (const k of Object.keys(en)) expect(placeholders(msgs[k]!), `${loc}:${k}`).toEqual(placeholders(en[k]!));
-    }
+    for (const [loc, msgs] of Object.entries(pack.locales)) if (loc !== "en") expect(translationProblems(en, msgs), loc).toEqual([]);
   });
 
   it("defines each key in only one catalog file per language", () => {

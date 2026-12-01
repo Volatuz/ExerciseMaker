@@ -20,8 +20,9 @@ Work in a pack, for example `packs/math-basics`. Read `packs/math-basics/src/slo
    and `pickDistractors` from `src/kit.ts`) to guarantee they are distinct and never equal the answer.
 3. **Add messages** to `packs/<pack>/locales/en.json`, or to a topic file such as
    `packs/math-basics/locales/parts/<topic>.en.json` registered in `src/locales.ts` (several phrasings per prompt
-   keep exams varied). A key may be defined in only one file per language. If you speak another language, add the
-   same keys to its locale file; `es.json` is the template. A test fails if locales drift apart. Add the
+   keep exams varied). A key may be defined in only one file per language. Only English is required: a new
+   exercise can merge without other languages, and shows in English (with a short note) until someone translates
+   it. If you speak another language, add the keys to its locale file too. Add the
    exercise's name for the web pickers as `ui.generatorName.<id>` in `packages/render-web/locales/*.json`.
    Keep numbers language-neutral: write decimals with a point (`3.5`); renderers show `3,5` in Spanish. Separate
    lists that can contain decimals with `"; "`, not `", "`. An answer or option that is a word (for example
@@ -59,8 +60,18 @@ welcome to comment on [docs/plan.md](docs/plan.md).
 
 ## Translations
 
-Copy `packs/<pack>/locales/en.json` to `<locale>.json`, translate the values (keep `{placeholders}` exactly),
-import it in the pack's `src/index.ts`, and run `pnpm test`. Use natural phrasing, not word-for-word.
+English (`en.json`) is the source text and must always be complete. Every other language is optional and can
+be partial: any key a language lacks is shown in English, and the web app shows a short note on that exercise.
+
+To start a language, create `<locale>.json` next to each `en.json` (and `<part>.<locale>.json` next to each
+`<part>.en.json` in `packs/math-basics/locales/parts/`) in `packs/<pack>/locales/`, `packages/render-web/locales/`
+and `packages/cli/locales/`. Translate as many values as you like (keep `{placeholders}` exactly), and register
+the files (the pack's `src/locales.ts`, `packages/render-web/src/locales.ts`, `packages/cli/src/text.ts`). Add its name as `ui.locale.<locale>` in the web `en.json`. Use natural phrasing, not
+word-for-word.
+
+- `pnpm test` checks what you translated: only English keys, the same `{placeholders}`, valid ICU syntax.
+- `pnpm i18n:coverage` shows each language's progress; `pnpm i18n:coverage --missing <locale>` lists what is
+  left. CI adds the same table to each run's summary.
 
 ## Licensing and conduct
 

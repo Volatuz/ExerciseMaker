@@ -25,6 +25,9 @@ jobs:
       # CI mode: missing or changed golden files fail instead of being rewritten.
       - run: pnpm test
       - run: pnpm web:build
+      - name: Translation coverage (report only; English is required, other languages may be partial)
+        if: matrix.node == 22
+        run: pnpm -s i18n:coverage | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Smoke-test the CLI
         run: |
           pnpm exammaker list
