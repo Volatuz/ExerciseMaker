@@ -1,0 +1,863 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "fractions.compare/L0/golden/1",
+    "generator": "fractions.compare",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.2"
+    ],
+    "prompt": {
+      "key": "cmp.frac.prompt.least.3",
+      "params": {
+        "list": "3/6, 2/6, 1/6, 5/6"
+      }
+    },
+    "math": "\\frac{3}{6},\\quad \\frac{2}{6},\\quad \\frac{1}{6},\\quad \\frac{5}{6}",
+    "params": {
+      "kind": "least",
+      "form": "same-den",
+      "numbers": [
+        "3/6",
+        "2/6",
+        "1/6",
+        "5/6"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 6
+      },
+      "display": "1/6",
+      "math": "\\frac{1}{6}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2/6",
+        "math": "\\frac{2}{6}",
+        "errorType": "frac-compare-misread"
+      },
+      {
+        "display": "5/6",
+        "math": "\\frac{5}{6}",
+        "errorType": "frac-reversed-order"
+      },
+      {
+        "display": "3/6",
+        "math": "\\frac{3}{6}",
+        "errorType": "frac-compare-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.frac"
+      },
+      "frac-compare-misread": {
+        "key": "hint.frac-compare-misread"
+      },
+      "frac-reversed-order": {
+        "key": "hint.frac-reversed-order"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.frac.step.same-den"
+        }
+      },
+      {
+        "message": {
+          "key": "cmp.frac.step.order"
+        },
+        "math": "\\frac{1}{6}<\\frac{2}{6}<\\frac{3}{6}<\\frac{5}{6}"
+      },
+      {
+        "message": {
+          "key": "cmp.step.least"
+        },
+        "math": "\\frac{1}{6}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.compare/L0/golden/2",
+    "generator": "fractions.compare",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.2"
+    ],
+    "prompt": {
+      "key": "cmp.frac.prompt.greatest.1",
+      "params": {
+        "list": "1/6, 5/6, 2/6, 4/6"
+      }
+    },
+    "math": "\\frac{1}{6},\\quad \\frac{5}{6},\\quad \\frac{2}{6},\\quad \\frac{4}{6}",
+    "params": {
+      "kind": "greatest",
+      "form": "same-den",
+      "numbers": [
+        "1/6",
+        "5/6",
+        "2/6",
+        "4/6"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 6
+      },
+      "display": "5/6",
+      "math": "\\frac{5}{6}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1/6",
+        "math": "\\frac{1}{6}",
+        "errorType": "frac-reversed-order"
+      },
+      {
+        "display": "4/6",
+        "math": "\\frac{4}{6}",
+        "errorType": "frac-compare-misread"
+      },
+      {
+        "display": "2/6",
+        "math": "\\frac{2}{6}",
+        "errorType": "frac-compare-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.frac"
+      },
+      "frac-reversed-order": {
+        "key": "hint.frac-reversed-order"
+      },
+      "frac-compare-misread": {
+        "key": "hint.frac-compare-misread"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.frac.step.same-den"
+        }
+      },
+      {
+        "message": {
+          "key": "cmp.frac.step.order"
+        },
+        "math": "\\frac{1}{6}<\\frac{2}{6}<\\frac{4}{6}<\\frac{5}{6}"
+      },
+      {
+        "message": {
+          "key": "cmp.step.greatest"
+        },
+        "math": "\\frac{5}{6}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.compare/L0/golden/3",
+    "generator": "fractions.compare",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.2"
+    ],
+    "prompt": {
+      "key": "cmp.frac.prompt.least.1",
+      "params": {
+        "list": "1/5, 4/5, 2/5, 3/5"
+      }
+    },
+    "math": "\\frac{1}{5},\\quad \\frac{4}{5},\\quad \\frac{2}{5},\\quad \\frac{3}{5}",
+    "params": {
+      "kind": "least",
+      "form": "same-den",
+      "numbers": [
+        "1/5",
+        "4/5",
+        "2/5",
+        "3/5"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 5
+      },
+      "display": "1/5",
+      "math": "\\frac{1}{5}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2/5",
+        "math": "\\frac{2}{5}",
+        "errorType": "frac-compare-misread"
+      },
+      {
+        "display": "4/5",
+        "math": "\\frac{4}{5}",
+        "errorType": "frac-reversed-order"
+      },
+      {
+        "display": "3/5",
+        "math": "\\frac{3}{5}",
+        "errorType": "frac-compare-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.frac"
+      },
+      "frac-compare-misread": {
+        "key": "hint.frac-compare-misread"
+      },
+      "frac-reversed-order": {
+        "key": "hint.frac-reversed-order"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.frac.step.same-den"
+        }
+      },
+      {
+        "message": {
+          "key": "cmp.frac.step.order"
+        },
+        "math": "\\frac{1}{5}<\\frac{2}{5}<\\frac{3}{5}<\\frac{4}{5}"
+      },
+      {
+        "message": {
+          "key": "cmp.step.least"
+        },
+        "math": "\\frac{1}{5}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.compare/L1/golden/1",
+    "generator": "fractions.compare",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.2"
+    ],
+    "prompt": {
+      "key": "cmp.frac.prompt.greatest.2",
+      "params": {
+        "list": "6/11, 5/8, 5/11, 1/2"
+      }
+    },
+    "math": "\\frac{6}{11},\\quad \\frac{5}{8},\\quad \\frac{5}{11},\\quad \\frac{1}{2}",
+    "params": {
+      "kind": "greatest",
+      "form": "different",
+      "numbers": [
+        "6/11",
+        "5/8",
+        "5/11",
+        "1/2"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 8
+      },
+      "display": "5/8",
+      "math": "\\frac{5}{8}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1/2",
+        "math": "\\frac{1}{2}",
+        "errorType": "frac-compare-misread"
+      },
+      {
+        "display": "5/11",
+        "math": "\\frac{5}{11}",
+        "errorType": "frac-reversed-order"
+      },
+      {
+        "display": "6/11",
+        "math": "\\frac{6}{11}",
+        "errorType": "frac-bigger-numerator"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.frac"
+      },
+      "frac-compare-misread": {
+        "key": "hint.frac-compare-misread"
+      },
+      "frac-reversed-order": {
+        "key": "hint.frac-reversed-order"
+      },
+      "frac-bigger-numerator": {
+        "key": "hint.frac-bigger-numerator"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.frac.step.common",
+          "params": {
+            "d": 88
+          }
+        },
+        "math": "\\frac{48}{88},\\quad \\frac{55}{88},\\quad \\frac{40}{88},\\quad \\frac{44}{88}"
+      },
+      {
+        "message": {
+          "key": "cmp.frac.step.order"
+        },
+        "math": "\\frac{5}{11}<\\frac{1}{2}<\\frac{6}{11}<\\frac{5}{8}"
+      },
+      {
+        "message": {
+          "key": "cmp.step.greatest"
+        },
+        "math": "\\frac{5}{8}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.compare/L1/golden/2",
+    "generator": "fractions.compare",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.2"
+    ],
+    "prompt": {
+      "key": "cmp.frac.prompt.greatest.2",
+      "params": {
+        "list": "1/3, 5/11, 2/3, 10/11"
+      }
+    },
+    "math": "\\frac{1}{3},\\quad \\frac{5}{11},\\quad \\frac{2}{3},\\quad \\frac{10}{11}",
+    "params": {
+      "kind": "greatest",
+      "form": "different",
+      "numbers": [
+        "1/3",
+        "5/11",
+        "2/3",
+        "10/11"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 10,
+        "den": 11
+      },
+      "display": "10/11",
+      "math": "\\frac{10}{11}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5/11",
+        "math": "\\frac{5}{11}",
+        "errorType": "frac-compare-misread"
+      },
+      {
+        "display": "1/3",
+        "math": "\\frac{1}{3}",
+        "errorType": "frac-reversed-order"
+      },
+      {
+        "display": "2/3",
+        "math": "\\frac{2}{3}",
+        "errorType": "frac-compare-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.frac"
+      },
+      "frac-compare-misread": {
+        "key": "hint.frac-compare-misread"
+      },
+      "frac-reversed-order": {
+        "key": "hint.frac-reversed-order"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.frac.step.common",
+          "params": {
+            "d": 33
+          }
+        },
+        "math": "\\frac{11}{33},\\quad \\frac{15}{33},\\quad \\frac{22}{33},\\quad \\frac{30}{33}"
+      },
+      {
+        "message": {
+          "key": "cmp.frac.step.order"
+        },
+        "math": "\\frac{1}{3}<\\frac{5}{11}<\\frac{2}{3}<\\frac{10}{11}"
+      },
+      {
+        "message": {
+          "key": "cmp.step.greatest"
+        },
+        "math": "\\frac{10}{11}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.compare/L1/golden/3",
+    "generator": "fractions.compare",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.2"
+    ],
+    "prompt": {
+      "key": "cmp.frac.prompt.least.1",
+      "params": {
+        "list": "3/8, 1/4, 3/11, 5/8"
+      }
+    },
+    "math": "\\frac{3}{8},\\quad \\frac{1}{4},\\quad \\frac{3}{11},\\quad \\frac{5}{8}",
+    "params": {
+      "kind": "least",
+      "form": "different",
+      "numbers": [
+        "3/8",
+        "1/4",
+        "3/11",
+        "5/8"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 4
+      },
+      "display": "1/4",
+      "math": "\\frac{1}{4}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3/11",
+        "math": "\\frac{3}{11}",
+        "errorType": "frac-compare-misread"
+      },
+      {
+        "display": "5/8",
+        "math": "\\frac{5}{8}",
+        "errorType": "frac-reversed-order"
+      },
+      {
+        "display": "3/8",
+        "math": "\\frac{3}{8}",
+        "errorType": "frac-compare-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.frac"
+      },
+      "frac-compare-misread": {
+        "key": "hint.frac-compare-misread"
+      },
+      "frac-reversed-order": {
+        "key": "hint.frac-reversed-order"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.frac.step.common",
+          "params": {
+            "d": 88
+          }
+        },
+        "math": "\\frac{33}{88},\\quad \\frac{22}{88},\\quad \\frac{24}{88},\\quad \\frac{55}{88}"
+      },
+      {
+        "message": {
+          "key": "cmp.frac.step.order"
+        },
+        "math": "\\frac{1}{4}<\\frac{3}{11}<\\frac{3}{8}<\\frac{5}{8}"
+      },
+      {
+        "message": {
+          "key": "cmp.step.least"
+        },
+        "math": "\\frac{1}{4}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.compare/L2/golden/1",
+    "generator": "fractions.compare",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.2"
+    ],
+    "prompt": {
+      "key": "cmp.frac.prompt.least.2",
+      "params": {
+        "list": "−13/12, 6/5, −7/6, −1/3"
+      }
+    },
+    "math": "-\\frac{13}{12},\\quad \\frac{6}{5},\\quad -\\frac{7}{6},\\quad -\\frac{1}{3}",
+    "params": {
+      "kind": "least",
+      "form": "signed",
+      "numbers": [
+        "-13/12",
+        "6/5",
+        "-7/6",
+        "-1/3"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -7,
+        "den": 6
+      },
+      "display": "−7/6",
+      "math": "-\\frac{7}{6}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−13/12",
+        "math": "-\\frac{13}{12}",
+        "errorType": "frac-bigger-numerator"
+      },
+      {
+        "display": "−1/3",
+        "math": "-\\frac{1}{3}",
+        "errorType": "frac-bigger-denominator"
+      },
+      {
+        "display": "6/5",
+        "math": "\\frac{6}{5}",
+        "errorType": "frac-reversed-order"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.frac"
+      },
+      "frac-bigger-numerator": {
+        "key": "hint.frac-bigger-numerator"
+      },
+      "frac-bigger-denominator": {
+        "key": "hint.frac-bigger-denominator"
+      },
+      "frac-reversed-order": {
+        "key": "hint.frac-reversed-order"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.frac.step.common",
+          "params": {
+            "d": 60
+          }
+        },
+        "math": "-\\frac{65}{60},\\quad \\frac{72}{60},\\quad -\\frac{70}{60},\\quad -\\frac{20}{60}"
+      },
+      {
+        "message": {
+          "key": "cmp.frac.step.order"
+        },
+        "math": "-\\frac{7}{6}<-\\frac{13}{12}<-\\frac{1}{3}<\\frac{6}{5}"
+      },
+      {
+        "message": {
+          "key": "cmp.step.least"
+        },
+        "math": "-\\frac{7}{6}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.compare/L2/golden/2",
+    "generator": "fractions.compare",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.2"
+    ],
+    "prompt": {
+      "key": "cmp.frac.prompt.least.1",
+      "params": {
+        "list": "17/9, 3/5, −1/2, 3/2"
+      }
+    },
+    "math": "\\frac{17}{9},\\quad \\frac{3}{5},\\quad -\\frac{1}{2},\\quad \\frac{3}{2}",
+    "params": {
+      "kind": "least",
+      "form": "signed",
+      "numbers": [
+        "17/9",
+        "3/5",
+        "-1/2",
+        "3/2"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -1,
+        "den": 2
+      },
+      "display": "−1/2",
+      "math": "-\\frac{1}{2}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3/5",
+        "math": "\\frac{3}{5}",
+        "errorType": "frac-compare-misread"
+      },
+      {
+        "display": "17/9",
+        "math": "\\frac{17}{9}",
+        "errorType": "frac-reversed-order"
+      },
+      {
+        "display": "3/2",
+        "math": "\\frac{3}{2}",
+        "errorType": "frac-compare-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.frac"
+      },
+      "frac-compare-misread": {
+        "key": "hint.frac-compare-misread"
+      },
+      "frac-reversed-order": {
+        "key": "hint.frac-reversed-order"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.frac.step.common",
+          "params": {
+            "d": 90
+          }
+        },
+        "math": "\\frac{170}{90},\\quad \\frac{54}{90},\\quad -\\frac{45}{90},\\quad \\frac{135}{90}"
+      },
+      {
+        "message": {
+          "key": "cmp.frac.step.order"
+        },
+        "math": "-\\frac{1}{2}<\\frac{3}{5}<\\frac{3}{2}<\\frac{17}{9}"
+      },
+      {
+        "message": {
+          "key": "cmp.step.least"
+        },
+        "math": "-\\frac{1}{2}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.compare/L2/golden/3",
+    "generator": "fractions.compare",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.2"
+    ],
+    "prompt": {
+      "key": "cmp.frac.prompt.greatest.3",
+      "params": {
+        "list": "9/5, −2/5, 1/2, 1/8"
+      }
+    },
+    "math": "\\frac{9}{5},\\quad -\\frac{2}{5},\\quad \\frac{1}{2},\\quad \\frac{1}{8}",
+    "params": {
+      "kind": "greatest",
+      "form": "signed",
+      "numbers": [
+        "9/5",
+        "-2/5",
+        "1/2",
+        "1/8"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 9,
+        "den": 5
+      },
+      "display": "9/5",
+      "math": "\\frac{9}{5}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1/8",
+        "math": "\\frac{1}{8}",
+        "errorType": "frac-bigger-denominator"
+      },
+      {
+        "display": "−2/5",
+        "math": "-\\frac{2}{5}",
+        "errorType": "frac-reversed-order"
+      },
+      {
+        "display": "1/2",
+        "math": "\\frac{1}{2}",
+        "errorType": "frac-compare-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.frac"
+      },
+      "frac-bigger-denominator": {
+        "key": "hint.frac-bigger-denominator"
+      },
+      "frac-reversed-order": {
+        "key": "hint.frac-reversed-order"
+      },
+      "frac-compare-misread": {
+        "key": "hint.frac-compare-misread"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.frac.step.common",
+          "params": {
+            "d": 40
+          }
+        },
+        "math": "\\frac{72}{40},\\quad -\\frac{16}{40},\\quad \\frac{20}{40},\\quad \\frac{5}{40}"
+      },
+      {
+        "message": {
+          "key": "cmp.frac.step.order"
+        },
+        "math": "-\\frac{2}{5}<\\frac{1}{8}<\\frac{1}{2}<\\frac{9}{5}"
+      },
+      {
+        "message": {
+          "key": "cmp.step.greatest"
+        },
+        "math": "\\frac{9}{5}"
+      }
+    ]
+  }
+]

@@ -1,0 +1,788 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "integers.multiply-divide/L0/golden/1",
+    "generator": "integers.multiply-divide",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "multiplication",
+      "division",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "3\\times (-5)",
+    "params": {
+      "expr": "(3)*(-5)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -15,
+        "den": 1
+      },
+      "display": "−15",
+      "math": "-15",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "int-sign-rule"
+      },
+      {
+        "display": "−2",
+        "math": "-2",
+        "errorType": "int-wrong-operation"
+      },
+      {
+        "display": "−14",
+        "math": "-14",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.muldiv"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      },
+      "int-wrong-operation": {
+        "key": "hint.int-wrong-operation"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.muldiv.step.sign",
+          "params": {
+            "count": 1
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "int.muldiv.step.magnitude"
+        },
+        "math": "3\\times 5=15"
+      },
+      {
+        "message": {
+          "key": "int.muldiv.step.result"
+        },
+        "math": "3\\times (-5)=-15"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.multiply-divide/L0/golden/2",
+    "generator": "integers.multiply-divide",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "multiplication",
+      "division",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "-6\\times 6",
+    "params": {
+      "expr": "(-6)*(6)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -36,
+        "den": 1
+      },
+      "display": "−36",
+      "math": "-36",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "36",
+        "math": "36",
+        "errorType": "int-sign-rule"
+      },
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "int-wrong-operation"
+      },
+      {
+        "display": "−35",
+        "math": "-35",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.muldiv"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      },
+      "int-wrong-operation": {
+        "key": "hint.int-wrong-operation"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.muldiv.step.sign",
+          "params": {
+            "count": 1
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "int.muldiv.step.magnitude"
+        },
+        "math": "6\\times 6=36"
+      },
+      {
+        "message": {
+          "key": "int.muldiv.step.result"
+        },
+        "math": "-6\\times 6=-36"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.multiply-divide/L0/golden/3",
+    "generator": "integers.multiply-divide",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "multiplication",
+      "division",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "-20\\div (-10)",
+    "params": {
+      "expr": "(-20)/(-10)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2,
+        "den": 1
+      },
+      "display": "2",
+      "math": "2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−2",
+        "math": "-2",
+        "errorType": "int-sign-rule"
+      },
+      {
+        "display": "−10",
+        "math": "-10",
+        "errorType": "int-wrong-operation"
+      },
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.muldiv"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      },
+      "int-wrong-operation": {
+        "key": "hint.int-wrong-operation"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.muldiv.step.sign",
+          "params": {
+            "count": 2
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "int.muldiv.step.magnitude"
+        },
+        "math": "20\\div 10=2"
+      },
+      {
+        "message": {
+          "key": "int.muldiv.step.result"
+        },
+        "math": "-20\\div (-10)=2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.multiply-divide/L1/golden/1",
+    "generator": "integers.multiply-divide",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "multiplication",
+      "division",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "7\\times (-8)\\times 9",
+    "params": {
+      "expr": "(7)*(-8)*(9)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -504,
+        "den": 1
+      },
+      "display": "−504",
+      "math": "-504",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "504",
+        "math": "504",
+        "errorType": "int-sign-rule"
+      },
+      {
+        "display": "−506",
+        "math": "-506",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "−503",
+        "math": "-503",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.muldiv"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.muldiv.step.sign",
+          "params": {
+            "count": 1
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "int.muldiv.step.magnitude"
+        },
+        "math": "7\\times 8\\times 9=504"
+      },
+      {
+        "message": {
+          "key": "int.muldiv.step.result"
+        },
+        "math": "7\\times (-8)\\times 9=-504"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.multiply-divide/L1/golden/2",
+    "generator": "integers.multiply-divide",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "multiplication",
+      "division",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "54\\div (-9)\\div (-3)",
+    "params": {
+      "expr": "(54)/(-9)/(-3)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2,
+        "den": 1
+      },
+      "display": "2",
+      "math": "2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1458",
+        "math": "1458",
+        "errorType": "int-wrong-operation"
+      },
+      {
+        "display": "−2",
+        "math": "-2",
+        "errorType": "int-sign-rule"
+      },
+      {
+        "display": "−8",
+        "math": "-8",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.muldiv"
+      },
+      "int-wrong-operation": {
+        "key": "hint.int-wrong-operation"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.muldiv.step.sign",
+          "params": {
+            "count": 2
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "int.muldiv.step.magnitude"
+        },
+        "math": "54\\div 9\\div 3=2"
+      },
+      {
+        "message": {
+          "key": "int.muldiv.step.result"
+        },
+        "math": "54\\div (-9)\\div (-3)=2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.multiply-divide/L1/golden/3",
+    "generator": "integers.multiply-divide",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "multiplication",
+      "division",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "5\\times (-3)\\times (-7)",
+    "params": {
+      "expr": "(5)*(-3)*(-7)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 105,
+        "den": 1
+      },
+      "display": "105",
+      "math": "105",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−105",
+        "math": "-105",
+        "errorType": "int-sign-rule"
+      },
+      {
+        "display": "106",
+        "math": "106",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "103",
+        "math": "103",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.muldiv"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.muldiv.step.sign",
+          "params": {
+            "count": 2
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "int.muldiv.step.magnitude"
+        },
+        "math": "5\\times 3\\times 7=105"
+      },
+      {
+        "message": {
+          "key": "int.muldiv.step.result"
+        },
+        "math": "5\\times (-3)\\times (-7)=105"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.multiply-divide/L2/golden/1",
+    "generator": "integers.multiply-divide",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "multiplication",
+      "division",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "5\\times (-2)\\times (-9)\\times (-6)",
+    "params": {
+      "expr": "(5)*(-2)*(-9)*(-6)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -540,
+        "den": 1
+      },
+      "display": "−540",
+      "math": "-540",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "540",
+        "math": "540",
+        "errorType": "int-sign-rule"
+      },
+      {
+        "display": "−542",
+        "math": "-542",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "−550",
+        "math": "-550",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.muldiv"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.muldiv.step.sign",
+          "params": {
+            "count": 3
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "int.muldiv.step.magnitude"
+        },
+        "math": "5\\times 2\\times 9\\times 6=540"
+      },
+      {
+        "message": {
+          "key": "int.muldiv.step.result"
+        },
+        "math": "5\\times (-2)\\times (-9)\\times (-6)=-540"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.multiply-divide/L2/golden/2",
+    "generator": "integers.multiply-divide",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "multiplication",
+      "division",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "4\\times (-7)\\times (-6)\\times 5",
+    "params": {
+      "expr": "(4)*(-7)*(-6)*(5)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 840,
+        "den": 1
+      },
+      "display": "840",
+      "math": "840",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−840",
+        "math": "-840",
+        "errorType": "int-sign-rule"
+      },
+      {
+        "display": "842",
+        "math": "842",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "838",
+        "math": "838",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.muldiv"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.muldiv.step.sign",
+          "params": {
+            "count": 2
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "int.muldiv.step.magnitude"
+        },
+        "math": "4\\times 7\\times 6\\times 5=840"
+      },
+      {
+        "message": {
+          "key": "int.muldiv.step.result"
+        },
+        "math": "4\\times (-7)\\times (-6)\\times 5=840"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.multiply-divide/L2/golden/3",
+    "generator": "integers.multiply-divide",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "multiplication",
+      "division",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "4\\times 2\\times (-5)\\times 3",
+    "params": {
+      "expr": "(4)*(2)*(-5)*(3)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -120,
+        "den": 1
+      },
+      "display": "−120",
+      "math": "-120",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "120",
+        "math": "120",
+        "errorType": "int-sign-rule"
+      },
+      {
+        "display": "−117",
+        "math": "-117",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "−119",
+        "math": "-119",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.muldiv"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.muldiv.step.sign",
+          "params": {
+            "count": 1
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "int.muldiv.step.magnitude"
+        },
+        "math": "4\\times 2\\times 5\\times 3=120"
+      },
+      {
+        "message": {
+          "key": "int.muldiv.step.result"
+        },
+        "math": "4\\times 2\\times (-5)\\times 3=-120"
+      }
+    ]
+  }
+]

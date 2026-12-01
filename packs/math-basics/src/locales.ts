@@ -1,0 +1,31 @@
+/**
+ * Message catalogs, assembled from one base file per language plus one file per group of generators
+ * (locales/parts/<part>.<lang>.json). A key must be defined in exactly one file per language
+ * (test/catalogs.test.ts checks it), so merging never silently overrides a message.
+ */
+import en from "../locales/en.json";
+import es from "../locales/es.json";
+import commonEn from "../locales/parts/common.en.json";
+import commonEs from "../locales/parts/common.es.json";
+import integersEn from "../locales/parts/integers.en.json";
+import integersEs from "../locales/parts/integers.es.json";
+import fractionsEn from "../locales/parts/fractions.en.json";
+import fractionsEs from "../locales/parts/fractions.es.json";
+import decimalsEn from "../locales/parts/decimals.en.json";
+import decimalsEs from "../locales/parts/decimals.es.json";
+import proportionMeasureEn from "../locales/parts/proportion-measure.en.json";
+import proportionMeasureEs from "../locales/parts/proportion-measure.es.json";
+import geometryEn from "../locales/parts/geometry.en.json";
+import geometryEs from "../locales/parts/geometry.es.json";
+
+type Messages = Record<string, string>;
+
+/** Every catalog file, by language and part name. */
+export const localeParts: Record<string, Record<string, Messages>> = {
+  en: { base: en, common: commonEn, integers: integersEn, fractions: fractionsEn, decimals: decimalsEn, "proportion-measure": proportionMeasureEn, geometry: geometryEn },
+  es: { base: es, common: commonEs, integers: integersEs, fractions: fractionsEs, decimals: decimalsEs, "proportion-measure": proportionMeasureEs, geometry: geometryEs },
+};
+
+export const locales: Record<string, Messages> = Object.fromEntries(
+  Object.entries(localeParts).map(([lang, parts]) => [lang, Object.assign({}, ...Object.values(parts)) as Messages]),
+);

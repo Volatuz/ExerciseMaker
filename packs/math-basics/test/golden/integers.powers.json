@@ -1,0 +1,720 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "integers.powers/L0/golden/1",
+    "generator": "integers.powers",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "powers",
+      "exponents"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "4^{4}",
+    "params": {
+      "kind": "basic",
+      "expr": "4^4"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 256,
+        "den": 1
+      },
+      "display": "256",
+      "math": "256",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "64",
+        "math": "64",
+        "errorType": "power-off-by-one"
+      },
+      {
+        "display": "1024",
+        "math": "1024",
+        "errorType": "power-off-by-one"
+      },
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "power-times-exponent"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pow"
+      },
+      "power-off-by-one": {
+        "key": "hint.power-off-by-one"
+      },
+      "power-times-exponent": {
+        "key": "hint.power-times-exponent"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pow.step.repeated",
+          "params": {
+            "a": 4,
+            "n": 4
+          }
+        },
+        "math": "4\\times 4\\times 4\\times 4=256"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.powers/L0/golden/2",
+    "generator": "integers.powers",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "powers",
+      "exponents"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "9^{3}",
+    "params": {
+      "kind": "basic",
+      "expr": "9^3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 729,
+        "den": 1
+      },
+      "display": "729",
+      "math": "729",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "19683",
+        "math": "19683",
+        "errorType": "power-swapped"
+      },
+      {
+        "display": "27",
+        "math": "27",
+        "errorType": "power-times-exponent"
+      },
+      {
+        "display": "6561",
+        "math": "6561",
+        "errorType": "power-off-by-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pow"
+      },
+      "power-swapped": {
+        "key": "hint.power-swapped"
+      },
+      "power-times-exponent": {
+        "key": "hint.power-times-exponent"
+      },
+      "power-off-by-one": {
+        "key": "hint.power-off-by-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pow.step.repeated",
+          "params": {
+            "a": 9,
+            "n": 3
+          }
+        },
+        "math": "9\\times 9\\times 9=729"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.powers/L0/golden/3",
+    "generator": "integers.powers",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "powers",
+      "exponents"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "6^{3}",
+    "params": {
+      "kind": "basic",
+      "expr": "6^3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 216,
+        "den": 1
+      },
+      "display": "216",
+      "math": "216",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1296",
+        "math": "1296",
+        "errorType": "power-off-by-one"
+      },
+      {
+        "display": "729",
+        "math": "729",
+        "errorType": "power-swapped"
+      },
+      {
+        "display": "36",
+        "math": "36",
+        "errorType": "power-off-by-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pow"
+      },
+      "power-off-by-one": {
+        "key": "hint.power-off-by-one"
+      },
+      "power-swapped": {
+        "key": "hint.power-swapped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pow.step.repeated",
+          "params": {
+            "a": 6,
+            "n": 3
+          }
+        },
+        "math": "6\\times 6\\times 6=216"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.powers/L1/golden/1",
+    "generator": "integers.powers",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "powers",
+      "exponents"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "(-5)^{2}",
+    "params": {
+      "kind": "negative-base",
+      "expr": "(-5)^2"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 25,
+        "den": 1
+      },
+      "display": "25",
+      "math": "25",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−10",
+        "math": "-10",
+        "errorType": "power-times-exponent"
+      },
+      {
+        "display": "−5",
+        "math": "-5",
+        "errorType": "power-off-by-one"
+      },
+      {
+        "display": "−25",
+        "math": "-25",
+        "errorType": "power-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pow"
+      },
+      "power-times-exponent": {
+        "key": "hint.power-times-exponent"
+      },
+      "power-off-by-one": {
+        "key": "hint.power-off-by-one"
+      },
+      "power-sign": {
+        "key": "hint.power-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pow.step.negative-base",
+          "params": {
+            "n": 2
+          }
+        },
+        "math": "(-5)\\times (-5)=25"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.powers/L1/golden/2",
+    "generator": "integers.powers",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "powers",
+      "exponents"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "-4^{3}",
+    "params": {
+      "kind": "minus-power",
+      "expr": "-(4^3)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -64,
+        "den": 1
+      },
+      "display": "−64",
+      "math": "-64",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−12",
+        "math": "-12",
+        "errorType": "power-times-exponent"
+      },
+      {
+        "display": "64",
+        "math": "64",
+        "errorType": "power-sign"
+      },
+      {
+        "display": "−16",
+        "math": "-16",
+        "errorType": "power-off-by-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pow"
+      },
+      "power-times-exponent": {
+        "key": "hint.power-times-exponent"
+      },
+      "power-sign": {
+        "key": "hint.power-sign"
+      },
+      "power-off-by-one": {
+        "key": "hint.power-off-by-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pow.step.minus-power",
+          "params": {
+            "a": 4,
+            "n": 3
+          }
+        },
+        "math": "-(4\\times 4\\times 4)=-64"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.powers/L1/golden/3",
+    "generator": "integers.powers",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "powers",
+      "exponents"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "(-5)^{3}",
+    "params": {
+      "kind": "negative-base",
+      "expr": "(-5)^3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -125,
+        "den": 1
+      },
+      "display": "−125",
+      "math": "-125",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "25",
+        "math": "25",
+        "errorType": "power-off-by-one"
+      },
+      {
+        "display": "−15",
+        "math": "-15",
+        "errorType": "power-times-exponent"
+      },
+      {
+        "display": "125",
+        "math": "125",
+        "errorType": "power-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pow"
+      },
+      "power-off-by-one": {
+        "key": "hint.power-off-by-one"
+      },
+      "power-times-exponent": {
+        "key": "hint.power-times-exponent"
+      },
+      "power-sign": {
+        "key": "hint.power-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pow.step.negative-base",
+          "params": {
+            "n": 3
+          }
+        },
+        "math": "(-5)\\times (-5)\\times (-5)=-125"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.powers/L2/golden/1",
+    "generator": "integers.powers",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "powers",
+      "exponents"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "2^{8}\\times 2^{2}\\div 2^{8}",
+    "params": {
+      "kind": "product-quotient",
+      "expr": "2^8*2^2/2^8"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4,
+        "den": 1
+      },
+      "display": "4",
+      "math": "4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "power-exponent-only"
+      },
+      {
+        "display": "256",
+        "math": "256",
+        "errorType": "power-multiplied-exponents"
+      },
+      {
+        "display": "−6",
+        "math": "-6",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pow"
+      },
+      "power-exponent-only": {
+        "key": "hint.power-exponent-only"
+      },
+      "power-multiplied-exponents": {
+        "key": "hint.power-multiplied-exponents"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pow.step.same-base"
+        },
+        "math": "2^{8+2-8}=2^{2}"
+      },
+      {
+        "message": {
+          "key": "pow.step.evaluate"
+        },
+        "math": "2^{2}=4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.powers/L2/golden/2",
+    "generator": "integers.powers",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "powers",
+      "exponents"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "5^{7}\\times 5^{2}\\div 5^{6}",
+    "params": {
+      "kind": "product-quotient",
+      "expr": "5^7*5^2/5^6"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 125,
+        "den": 1
+      },
+      "display": "125",
+      "math": "125",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "390625",
+        "math": "390625",
+        "errorType": "power-multiplied-exponents"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "power-exponent-only"
+      },
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "power-times-exponent"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pow"
+      },
+      "power-multiplied-exponents": {
+        "key": "hint.power-multiplied-exponents"
+      },
+      "power-exponent-only": {
+        "key": "hint.power-exponent-only"
+      },
+      "power-times-exponent": {
+        "key": "hint.power-times-exponent"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pow.step.same-base"
+        },
+        "math": "5^{7+2-6}=5^{3}"
+      },
+      {
+        "message": {
+          "key": "pow.step.evaluate"
+        },
+        "math": "5^{3}=125"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "integers.powers/L2/golden/3",
+    "generator": "integers.powers",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "powers",
+      "exponents"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "\\left(4^{2}\\right)^{2}",
+    "params": {
+      "kind": "power-of-power",
+      "expr": "(4^2)^2"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 256,
+        "den": 1
+      },
+      "display": "256",
+      "math": "256",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "64",
+        "math": "64",
+        "errorType": "power-off-by-one"
+      },
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "power-times-exponent"
+      },
+      {
+        "display": "254",
+        "math": "254",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pow"
+      },
+      "power-off-by-one": {
+        "key": "hint.power-off-by-one"
+      },
+      "power-times-exponent": {
+        "key": "hint.power-times-exponent"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pow.step.power-of-power"
+        },
+        "math": "4^{2\\times 2}=4^{4}"
+      },
+      {
+        "message": {
+          "key": "pow.step.evaluate"
+        },
+        "math": "=256"
+      }
+    ]
+  }
+]

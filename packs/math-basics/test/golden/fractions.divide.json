@@ -1,0 +1,749 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "fractions.divide/L0/golden/1",
+    "generator": "fractions.divide",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "division",
+      "reciprocal"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\frac{1}{2}\\div \\frac{2}{3}",
+    "params": {
+      "kind": "fractions",
+      "expr": "(1/2)/(2/3)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 4
+      },
+      "display": "3/4",
+      "math": "\\frac{3}{4}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4/3",
+        "math": "\\frac{4}{3}",
+        "errorType": "frac-inverted-first"
+      },
+      {
+        "display": "−3/4",
+        "math": "-\\frac{3}{4}",
+        "errorType": "frac-sign"
+      },
+      {
+        "display": "1/3",
+        "math": "\\frac{1}{3}",
+        "errorType": "frac-multiplied-instead"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.div"
+      },
+      "frac-inverted-first": {
+        "key": "hint.frac-inverted-first"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      },
+      "frac-multiplied-instead": {
+        "key": "hint.frac-multiplied-instead"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.div.step.reciprocal"
+        },
+        "math": "\\frac{1}{2}\\times \\frac{3}{2}"
+      },
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "=\\frac{3}{4}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.divide/L0/golden/2",
+    "generator": "fractions.divide",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "division",
+      "reciprocal"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "\\frac{3}{7}\\div \\frac{1}{2}",
+    "params": {
+      "kind": "fractions",
+      "expr": "(3/7)/(1/2)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 7
+      },
+      "display": "6/7",
+      "math": "\\frac{6}{7}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1/5",
+        "math": "\\frac{1}{5}",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "3/14",
+        "math": "\\frac{3}{14}",
+        "errorType": "frac-multiplied-instead"
+      },
+      {
+        "display": "−6/7",
+        "math": "-\\frac{6}{7}",
+        "errorType": "frac-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.div"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      },
+      "frac-multiplied-instead": {
+        "key": "hint.frac-multiplied-instead"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.div.step.reciprocal"
+        },
+        "math": "\\frac{3}{7}\\times 2"
+      },
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "=\\frac{6}{7}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.divide/L0/golden/3",
+    "generator": "fractions.divide",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "division",
+      "reciprocal"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\frac{1}{6}\\div \\frac{3}{4}",
+    "params": {
+      "kind": "fractions",
+      "expr": "(1/6)/(3/4)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2,
+        "den": 9
+      },
+      "display": "2/9",
+      "math": "\\frac{2}{9}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1/8",
+        "math": "\\frac{1}{8}",
+        "errorType": "frac-multiplied-instead"
+      },
+      {
+        "display": "−2/9",
+        "math": "-\\frac{2}{9}",
+        "errorType": "frac-sign"
+      },
+      {
+        "display": "3/25",
+        "math": "\\frac{3}{25}",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.div"
+      },
+      "frac-multiplied-instead": {
+        "key": "hint.frac-multiplied-instead"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.div.step.reciprocal"
+        },
+        "math": "\\frac{1}{6}\\times \\frac{4}{3}"
+      },
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "=\\frac{2}{9}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.divide/L1/golden/1",
+    "generator": "fractions.divide",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "division",
+      "reciprocal"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "2\\div \\frac{1}{2}",
+    "params": {
+      "kind": "integer-dividend",
+      "expr": "(2)/(1/2)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4,
+        "den": 1
+      },
+      "display": "4",
+      "math": "4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−4",
+        "math": "-4",
+        "errorType": "frac-sign"
+      },
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "frac-multiplied-instead"
+      },
+      {
+        "display": "1/4",
+        "math": "\\frac{1}{4}",
+        "errorType": "frac-inverted-first"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.div"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      },
+      "frac-multiplied-instead": {
+        "key": "hint.frac-multiplied-instead"
+      },
+      "frac-inverted-first": {
+        "key": "hint.frac-inverted-first"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.div.step.reciprocal"
+        },
+        "math": "2\\times 2"
+      },
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "=4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.divide/L1/golden/2",
+    "generator": "fractions.divide",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "division",
+      "reciprocal"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\frac{5}{9}\\div \\frac{1}{3}",
+    "params": {
+      "kind": "fractions",
+      "expr": "(5/9)/(1/3)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 3
+      },
+      "display": "5/3",
+      "math": "\\frac{5}{3}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−5/3",
+        "math": "-\\frac{5}{3}",
+        "errorType": "frac-sign"
+      },
+      {
+        "display": "3/5",
+        "math": "\\frac{3}{5}",
+        "errorType": "frac-inverted-first"
+      },
+      {
+        "display": "5/27",
+        "math": "\\frac{5}{27}",
+        "errorType": "frac-multiplied-instead"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.div"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      },
+      "frac-inverted-first": {
+        "key": "hint.frac-inverted-first"
+      },
+      "frac-multiplied-instead": {
+        "key": "hint.frac-multiplied-instead"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.div.step.reciprocal"
+        },
+        "math": "\\frac{5}{9}\\times 3"
+      },
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "=\\frac{5}{3}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.divide/L1/golden/3",
+    "generator": "fractions.divide",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "division",
+      "reciprocal"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "\\frac{3}{8}\\div \\frac{5}{9}",
+    "params": {
+      "kind": "fractions",
+      "expr": "(3/8)/(5/9)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 27,
+        "den": 40
+      },
+      "display": "27/40",
+      "math": "\\frac{27}{40}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "40/27",
+        "math": "\\frac{40}{27}",
+        "errorType": "frac-inverted-first"
+      },
+      {
+        "display": "5/24",
+        "math": "\\frac{5}{24}",
+        "errorType": "frac-multiplied-instead"
+      },
+      {
+        "display": "−27/40",
+        "math": "-\\frac{27}{40}",
+        "errorType": "frac-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.div"
+      },
+      "frac-inverted-first": {
+        "key": "hint.frac-inverted-first"
+      },
+      "frac-multiplied-instead": {
+        "key": "hint.frac-multiplied-instead"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.div.step.reciprocal"
+        },
+        "math": "\\frac{3}{8}\\times \\frac{9}{5}"
+      },
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "=\\frac{27}{40}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.divide/L2/golden/1",
+    "generator": "fractions.divide",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "division",
+      "reciprocal"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "3\\frac{1}{2}\\div \\frac{1}{4}",
+    "params": {
+      "kind": "mixed",
+      "expr": "(7/2)/(1/4)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 14,
+        "den": 1
+      },
+      "display": "14",
+      "math": "14",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−14",
+        "math": "-14",
+        "errorType": "frac-sign"
+      },
+      {
+        "display": "7/9",
+        "math": "\\frac{7}{9}",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "7/8",
+        "math": "\\frac{7}{8}",
+        "errorType": "frac-multiplied-instead"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.div"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      },
+      "frac-multiplied-instead": {
+        "key": "hint.frac-multiplied-instead"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.div.step.improper"
+        },
+        "math": "\\frac{7}{2}\\div \\frac{1}{4}"
+      },
+      {
+        "message": {
+          "key": "frac.div.step.reciprocal"
+        },
+        "math": "\\frac{7}{2}\\times 4"
+      },
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "=14"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.divide/L2/golden/2",
+    "generator": "fractions.divide",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "division",
+      "reciprocal"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "2\\frac{1}{7}\\div 1\\frac{5}{7}",
+    "params": {
+      "kind": "mixed",
+      "expr": "(15/7)/(12/7)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 4
+      },
+      "display": "5/4",
+      "math": "\\frac{5}{4}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4/5",
+        "math": "\\frac{4}{5}",
+        "errorType": "frac-inverted-first"
+      },
+      {
+        "display": "180/49",
+        "math": "\\frac{180}{49}",
+        "errorType": "frac-multiplied-instead"
+      },
+      {
+        "display": "18/5",
+        "math": "\\frac{18}{5}",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.div"
+      },
+      "frac-inverted-first": {
+        "key": "hint.frac-inverted-first"
+      },
+      "frac-multiplied-instead": {
+        "key": "hint.frac-multiplied-instead"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.div.step.improper"
+        },
+        "math": "\\frac{15}{7}\\div \\frac{12}{7}"
+      },
+      {
+        "message": {
+          "key": "frac.div.step.reciprocal"
+        },
+        "math": "\\frac{15}{7}\\times \\frac{7}{12}"
+      },
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "=\\frac{5}{4}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.divide/L2/golden/3",
+    "generator": "fractions.divide",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "division",
+      "reciprocal"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "-2\\frac{8}{9}\\div \\frac{2}{5}",
+    "params": {
+      "kind": "mixed",
+      "expr": "(-26/9)/(2/5)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -65,
+        "den": 9
+      },
+      "display": "−65/9",
+      "math": "-\\frac{65}{9}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−52/45",
+        "math": "-\\frac{52}{45}",
+        "errorType": "frac-multiplied-instead"
+      },
+      {
+        "display": "65/9",
+        "math": "\\frac{65}{9}",
+        "errorType": "frac-sign"
+      },
+      {
+        "display": "−9/65",
+        "math": "-\\frac{9}{65}",
+        "errorType": "frac-inverted-first"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.div"
+      },
+      "frac-multiplied-instead": {
+        "key": "hint.frac-multiplied-instead"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      },
+      "frac-inverted-first": {
+        "key": "hint.frac-inverted-first"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.div.step.improper"
+        },
+        "math": "-\\frac{26}{9}\\div \\frac{2}{5}"
+      },
+      {
+        "message": {
+          "key": "frac.div.step.reciprocal"
+        },
+        "math": "-\\frac{26}{9}\\times \\frac{5}{2}"
+      },
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "=-\\frac{65}{9}"
+      }
+    ]
+  }
+]

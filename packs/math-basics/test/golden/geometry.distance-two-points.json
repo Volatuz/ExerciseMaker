@@ -1,0 +1,1256 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "geometry.distance-two-points/L0/golden/1",
+    "generator": "geometry.distance-two-points",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "analytic-geometry.distance",
+    "tags": [
+      "distance",
+      "coordinate-plane",
+      "pythagorean-theorem",
+      "figure"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.8"
+    ],
+    "prompt": {
+      "key": "dist.prompt.2",
+      "params": {
+        "a": "A(0, 2)",
+        "b": "B(0, 6)"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 7,
+        "yMin": 0,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "dist.figure.alt",
+        "params": {
+          "a": "A(0, 2)",
+          "b": "B(0, 6)"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 0,
+            "y": 6
+          },
+          "role": "segment"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 2
+          },
+          "label": "A",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 6
+          },
+          "label": "B",
+          "role": "b"
+        }
+      ]
+    },
+    "params": {
+      "a": [
+        0,
+        2
+      ],
+      "b": [
+        0,
+        6
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4,
+        "den": 1
+      },
+      "display": "4",
+      "math": "4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "dist-added-coordinates"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dist"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "dist-added-coordinates": {
+        "key": "hint.dist-added-coordinates"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dist.step.differences"
+        },
+        "math": "\\Delta x=0-0=0,\\quad \\Delta y=6-2=4"
+      },
+      {
+        "message": {
+          "key": "dist.step.formula"
+        },
+        "math": "d=\\sqrt{0^{2}+4^{2}}=\\sqrt{16}=4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.distance-two-points/L0/golden/2",
+    "generator": "geometry.distance-two-points",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "analytic-geometry.distance",
+    "tags": [
+      "distance",
+      "coordinate-plane",
+      "pythagorean-theorem",
+      "figure"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.8"
+    ],
+    "prompt": {
+      "key": "dist.prompt.2",
+      "params": {
+        "a": "A(3, 9)",
+        "b": "B(5, 9)"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "dist.figure.alt",
+        "params": {
+          "a": "A(3, 9)",
+          "b": "B(5, 9)"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 3,
+            "y": 9
+          },
+          "to": {
+            "x": 5,
+            "y": 9
+          },
+          "role": "segment"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 9
+          },
+          "label": "A",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": 9
+          },
+          "label": "B",
+          "role": "b"
+        }
+      ]
+    },
+    "params": {
+      "a": [
+        3,
+        9
+      ],
+      "b": [
+        5,
+        9
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2,
+        "den": 1
+      },
+      "display": "2",
+      "math": "2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dist"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dist.step.differences"
+        },
+        "math": "\\Delta x=5-3=2,\\quad \\Delta y=9-9=0"
+      },
+      {
+        "message": {
+          "key": "dist.step.formula"
+        },
+        "math": "d=\\sqrt{2^{2}+0^{2}}=\\sqrt{4}=2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.distance-two-points/L0/golden/3",
+    "generator": "geometry.distance-two-points",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "analytic-geometry.distance",
+    "tags": [
+      "distance",
+      "coordinate-plane",
+      "pythagorean-theorem",
+      "figure"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.8"
+    ],
+    "prompt": {
+      "key": "dist.prompt.1",
+      "params": {
+        "a": "A(8, 5)",
+        "b": "B(4, 5)"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 9,
+        "yMin": 0,
+        "yMax": 9
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "dist.figure.alt",
+        "params": {
+          "a": "A(8, 5)",
+          "b": "B(4, 5)"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 8,
+            "y": 5
+          },
+          "to": {
+            "x": 4,
+            "y": 5
+          },
+          "role": "segment"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 8,
+            "y": 5
+          },
+          "label": "A",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": 5
+          },
+          "label": "B",
+          "role": "b"
+        }
+      ]
+    },
+    "params": {
+      "a": [
+        8,
+        5
+      ],
+      "b": [
+        4,
+        5
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4,
+        "den": 1
+      },
+      "display": "4",
+      "math": "4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dist"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dist.step.differences"
+        },
+        "math": "\\Delta x=4-8=-4,\\quad \\Delta y=5-5=0"
+      },
+      {
+        "message": {
+          "key": "dist.step.formula"
+        },
+        "math": "d=\\sqrt{(-4)^{2}+0^{2}}=\\sqrt{16}=4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.distance-two-points/L1/golden/1",
+    "generator": "geometry.distance-two-points",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "analytic-geometry.distance",
+    "tags": [
+      "distance",
+      "coordinate-plane",
+      "pythagorean-theorem",
+      "figure"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.8"
+    ],
+    "prompt": {
+      "key": "dist.prompt.1",
+      "params": {
+        "a": "A(−4, 0)",
+        "b": "B(0, −3)"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -6,
+        "xMax": 6,
+        "yMin": -6,
+        "yMax": 6
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "dist.figure.alt",
+        "params": {
+          "a": "A(−4, 0)",
+          "b": "B(0, −3)"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -4,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": -3
+          },
+          "role": "segment"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": 0
+          },
+          "label": "A",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": -3
+          },
+          "label": "B",
+          "role": "b"
+        }
+      ]
+    },
+    "params": {
+      "a": [
+        -4,
+        0
+      ],
+      "b": [
+        0,
+        -3
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 1
+      },
+      "display": "5",
+      "math": "5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "pyth-added-sides"
+      },
+      {
+        "display": "25",
+        "math": "25",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dist"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dist.step.differences"
+        },
+        "math": "\\Delta x=0-(-4)=4,\\quad \\Delta y=-3-0=-3"
+      },
+      {
+        "message": {
+          "key": "dist.step.formula"
+        },
+        "math": "d=\\sqrt{4^{2}+(-3)^{2}}=\\sqrt{25}=5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.distance-two-points/L1/golden/2",
+    "generator": "geometry.distance-two-points",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "analytic-geometry.distance",
+    "tags": [
+      "distance",
+      "coordinate-plane",
+      "pythagorean-theorem",
+      "figure"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.8"
+    ],
+    "prompt": {
+      "key": "dist.prompt.2",
+      "params": {
+        "a": "A(−4, −4)",
+        "b": "B(8, 5)"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -9,
+        "xMax": 9,
+        "yMin": -9,
+        "yMax": 9
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "dist.figure.alt",
+        "params": {
+          "a": "A(−4, −4)",
+          "b": "B(8, 5)"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -4,
+            "y": -4
+          },
+          "to": {
+            "x": 8,
+            "y": 5
+          },
+          "role": "segment"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": -4
+          },
+          "label": "A",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 8,
+            "y": 5
+          },
+          "label": "B",
+          "role": "b"
+        }
+      ]
+    },
+    "params": {
+      "a": [
+        -4,
+        -4
+      ],
+      "b": [
+        8,
+        5
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 15,
+        "den": 1
+      },
+      "display": "15",
+      "math": "15",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "21",
+        "math": "21",
+        "errorType": "pyth-added-sides"
+      },
+      {
+        "display": "225",
+        "math": "225",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dist"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dist.step.differences"
+        },
+        "math": "\\Delta x=8-(-4)=12,\\quad \\Delta y=5-(-4)=9"
+      },
+      {
+        "message": {
+          "key": "dist.step.formula"
+        },
+        "math": "d=\\sqrt{12^{2}+9^{2}}=\\sqrt{225}=15"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.distance-two-points/L1/golden/3",
+    "generator": "geometry.distance-two-points",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "analytic-geometry.distance",
+    "tags": [
+      "distance",
+      "coordinate-plane",
+      "pythagorean-theorem",
+      "figure"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.8"
+    ],
+    "prompt": {
+      "key": "dist.prompt.3",
+      "params": {
+        "a": "A(6, 1)",
+        "b": "B(0, −7)"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -8,
+        "xMax": 8,
+        "yMin": -8,
+        "yMax": 8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "dist.figure.alt",
+        "params": {
+          "a": "A(6, 1)",
+          "b": "B(0, −7)"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 6,
+            "y": 1
+          },
+          "to": {
+            "x": 0,
+            "y": -7
+          },
+          "role": "segment"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 1
+          },
+          "label": "A",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": -7
+          },
+          "label": "B",
+          "role": "b"
+        }
+      ]
+    },
+    "params": {
+      "a": [
+        6,
+        1
+      ],
+      "b": [
+        0,
+        -7
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 10,
+        "den": 1
+      },
+      "display": "10",
+      "math": "10",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "pyth-added-sides"
+      },
+      {
+        "display": "100",
+        "math": "100",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dist"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dist.step.differences"
+        },
+        "math": "\\Delta x=0-6=-6,\\quad \\Delta y=-7-1=-8"
+      },
+      {
+        "message": {
+          "key": "dist.step.formula"
+        },
+        "math": "d=\\sqrt{(-6)^{2}+(-8)^{2}}=\\sqrt{100}=10"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.distance-two-points/L2/golden/1",
+    "generator": "geometry.distance-two-points",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "analytic-geometry.distance",
+    "tags": [
+      "distance",
+      "coordinate-plane",
+      "pythagorean-theorem",
+      "figure"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.8"
+    ],
+    "prompt": {
+      "key": "dist.prompt.3",
+      "params": {
+        "a": "A(−5, −8)",
+        "b": "B(3, −14)"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -15,
+        "xMax": 15,
+        "yMin": -15,
+        "yMax": 15
+      },
+      "gridStep": 2,
+      "alt": {
+        "key": "dist.figure.alt",
+        "params": {
+          "a": "A(−5, −8)",
+          "b": "B(3, −14)"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -5,
+            "y": -8
+          },
+          "to": {
+            "x": 3,
+            "y": -14
+          },
+          "role": "segment"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -5,
+            "y": -8
+          },
+          "label": "A",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": -14
+          },
+          "label": "B",
+          "role": "b"
+        }
+      ]
+    },
+    "params": {
+      "a": [
+        -5,
+        -8
+      ],
+      "b": [
+        3,
+        -14
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 10,
+        "den": 1
+      },
+      "display": "10",
+      "math": "10",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "pyth-added-sides"
+      },
+      {
+        "display": "100",
+        "math": "100",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dist"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dist.step.differences"
+        },
+        "math": "\\Delta x=3-(-5)=8,\\quad \\Delta y=-14-(-8)=-6"
+      },
+      {
+        "message": {
+          "key": "dist.step.formula"
+        },
+        "math": "d=\\sqrt{8^{2}+(-6)^{2}}=\\sqrt{100}=10"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.distance-two-points/L2/golden/2",
+    "generator": "geometry.distance-two-points",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "analytic-geometry.distance",
+    "tags": [
+      "distance",
+      "coordinate-plane",
+      "pythagorean-theorem",
+      "figure"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.8"
+    ],
+    "prompt": {
+      "key": "dist.prompt.2",
+      "params": {
+        "a": "A(−13, −1)",
+        "b": "B(−8, 11)"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -14,
+        "xMax": 14,
+        "yMin": -14,
+        "yMax": 14
+      },
+      "gridStep": 2,
+      "alt": {
+        "key": "dist.figure.alt",
+        "params": {
+          "a": "A(−13, −1)",
+          "b": "B(−8, 11)"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -13,
+            "y": -1
+          },
+          "to": {
+            "x": -8,
+            "y": 11
+          },
+          "role": "segment"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -13,
+            "y": -1
+          },
+          "label": "A",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -8,
+            "y": 11
+          },
+          "label": "B",
+          "role": "b"
+        }
+      ]
+    },
+    "params": {
+      "a": [
+        -13,
+        -1
+      ],
+      "b": [
+        -8,
+        11
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 13,
+        "den": 1
+      },
+      "display": "13",
+      "math": "13",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "17",
+        "math": "17",
+        "errorType": "pyth-added-sides"
+      },
+      {
+        "display": "169",
+        "math": "169",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dist"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dist.step.differences"
+        },
+        "math": "\\Delta x=-8-(-13)=5,\\quad \\Delta y=11-(-1)=12"
+      },
+      {
+        "message": {
+          "key": "dist.step.formula"
+        },
+        "math": "d=\\sqrt{5^{2}+12^{2}}=\\sqrt{169}=13"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.distance-two-points/L2/golden/3",
+    "generator": "geometry.distance-two-points",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "analytic-geometry.distance",
+    "tags": [
+      "distance",
+      "coordinate-plane",
+      "pythagorean-theorem",
+      "figure"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.8"
+    ],
+    "prompt": {
+      "key": "dist.prompt.3",
+      "params": {
+        "a": "A(−6, 0)",
+        "b": "B(3, 12)"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -13,
+        "xMax": 13,
+        "yMin": -13,
+        "yMax": 13
+      },
+      "gridStep": 2,
+      "alt": {
+        "key": "dist.figure.alt",
+        "params": {
+          "a": "A(−6, 0)",
+          "b": "B(3, 12)"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -6,
+            "y": 0
+          },
+          "to": {
+            "x": 3,
+            "y": 12
+          },
+          "role": "segment"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -6,
+            "y": 0
+          },
+          "label": "A",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 12
+          },
+          "label": "B",
+          "role": "b"
+        }
+      ]
+    },
+    "params": {
+      "a": [
+        -6,
+        0
+      ],
+      "b": [
+        3,
+        12
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 15,
+        "den": 1
+      },
+      "display": "15",
+      "math": "15",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "225",
+        "math": "225",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "21",
+        "math": "21",
+        "errorType": "pyth-added-sides"
+      },
+      {
+        "display": "25",
+        "math": "25",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dist"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dist.step.differences"
+        },
+        "math": "\\Delta x=3-(-6)=9,\\quad \\Delta y=12-0=12"
+      },
+      {
+        "message": {
+          "key": "dist.step.formula"
+        },
+        "math": "d=\\sqrt{9^{2}+12^{2}}=\\sqrt{225}=15"
+      }
+    ]
+  }
+]

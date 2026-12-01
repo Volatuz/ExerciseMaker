@@ -1,0 +1,794 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "decimals.unit-price/L0/golden/1",
+    "generator": "decimals.unit-price",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "money",
+      "unit-rate",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.6.RP.A.2",
+      "US.CCSS.6.RP.A.3.B"
+    ],
+    "prompt": {
+      "key": "dec.unit.prompt.unit.2",
+      "params": {
+        "n": 12,
+        "total": "235.80"
+      }
+    },
+    "params": {
+      "kind": "unit",
+      "n": 12,
+      "total": "235.8"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 393,
+        "den": 20
+      },
+      "display": "19.65",
+      "math": "19.65",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2829.60",
+        "math": "2829.60",
+        "errorType": "unit-multiplied"
+      },
+      {
+        "display": "223.80",
+        "math": "223.80",
+        "errorType": "unit-subtracted"
+      },
+      {
+        "display": "196.50",
+        "math": "196.50",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.unit"
+      },
+      "unit-multiplied": {
+        "key": "hint.unit-multiplied"
+      },
+      "unit-subtracted": {
+        "key": "hint.unit-subtracted"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.unit.step.divide"
+        },
+        "math": "235.8\\div 12=19.65"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.unit-price/L0/golden/2",
+    "generator": "decimals.unit-price",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "money",
+      "unit-rate",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.6.RP.A.2",
+      "US.CCSS.6.RP.A.3.B"
+    ],
+    "prompt": {
+      "key": "dec.unit.prompt.unit.3",
+      "params": {
+        "n": 8,
+        "total": "102.80"
+      }
+    },
+    "params": {
+      "kind": "unit",
+      "n": 8,
+      "total": "102.8"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 257,
+        "den": 20
+      },
+      "display": "12.85",
+      "math": "12.85",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "822.40",
+        "math": "822.40",
+        "errorType": "unit-multiplied"
+      },
+      {
+        "display": "94.80",
+        "math": "94.80",
+        "errorType": "unit-subtracted"
+      },
+      {
+        "display": "12.75",
+        "math": "12.75",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.unit"
+      },
+      "unit-multiplied": {
+        "key": "hint.unit-multiplied"
+      },
+      "unit-subtracted": {
+        "key": "hint.unit-subtracted"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.unit.step.divide"
+        },
+        "math": "102.8\\div 8=12.85"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.unit-price/L0/golden/3",
+    "generator": "decimals.unit-price",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "money",
+      "unit-rate",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.6.RP.A.2",
+      "US.CCSS.6.RP.A.3.B"
+    ],
+    "prompt": {
+      "key": "dec.unit.prompt.unit.2",
+      "params": {
+        "n": 9,
+        "total": "151.65"
+      }
+    },
+    "params": {
+      "kind": "unit",
+      "n": 9,
+      "total": "151.65"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 337,
+        "den": 20
+      },
+      "display": "16.85",
+      "math": "16.85",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1364.85",
+        "math": "1364.85",
+        "errorType": "unit-multiplied"
+      },
+      {
+        "display": "142.65",
+        "math": "142.65",
+        "errorType": "unit-subtracted"
+      },
+      {
+        "display": "18.85",
+        "math": "18.85",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.unit"
+      },
+      "unit-multiplied": {
+        "key": "hint.unit-multiplied"
+      },
+      "unit-subtracted": {
+        "key": "hint.unit-subtracted"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.unit.step.divide"
+        },
+        "math": "151.65\\div 9=16.85"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.unit-price/L1/golden/1",
+    "generator": "decimals.unit-price",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "money",
+      "unit-rate",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.6.RP.A.2",
+      "US.CCSS.6.RP.A.3.B"
+    ],
+    "prompt": {
+      "key": "dec.unit.prompt.scale.4",
+      "params": {
+        "n": 10,
+        "m": 12,
+        "total": "84.50"
+      }
+    },
+    "params": {
+      "kind": "scale",
+      "n": 10,
+      "m": 12,
+      "total": "84.5"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 507,
+        "den": 5
+      },
+      "display": "101.40",
+      "math": "101.40",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "8.45",
+        "math": "8.45",
+        "errorType": "unit-stopped-early"
+      },
+      {
+        "display": "1014.00",
+        "math": "1014.00",
+        "errorType": "unit-forgot-divide"
+      },
+      {
+        "display": "86.50",
+        "math": "86.50",
+        "errorType": "unit-additive"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.unit"
+      },
+      "unit-stopped-early": {
+        "key": "hint.unit-stopped-early"
+      },
+      "unit-forgot-divide": {
+        "key": "hint.unit-forgot-divide"
+      },
+      "unit-additive": {
+        "key": "hint.unit-additive"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.unit.step.divide"
+        },
+        "math": "84.5\\div 10=8.45"
+      },
+      {
+        "message": {
+          "key": "dec.unit.step.times",
+          "params": {
+            "m": 12
+          }
+        },
+        "math": "8.45\\times 12=101.40"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.unit-price/L1/golden/2",
+    "generator": "decimals.unit-price",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "money",
+      "unit-rate",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.6.RP.A.2",
+      "US.CCSS.6.RP.A.3.B"
+    ],
+    "prompt": {
+      "key": "dec.unit.prompt.scale.1",
+      "params": {
+        "n": 11,
+        "m": 6,
+        "total": "143.00"
+      }
+    },
+    "params": {
+      "kind": "scale",
+      "n": 11,
+      "m": 6,
+      "total": "143"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 78,
+        "den": 1
+      },
+      "display": "78.00",
+      "math": "78.00",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "858.00",
+        "math": "858.00",
+        "errorType": "unit-forgot-divide"
+      },
+      {
+        "display": "13.00",
+        "math": "13.00",
+        "errorType": "unit-stopped-early"
+      },
+      {
+        "display": "138.00",
+        "math": "138.00",
+        "errorType": "unit-additive"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.unit"
+      },
+      "unit-forgot-divide": {
+        "key": "hint.unit-forgot-divide"
+      },
+      "unit-stopped-early": {
+        "key": "hint.unit-stopped-early"
+      },
+      "unit-additive": {
+        "key": "hint.unit-additive"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.unit.step.divide"
+        },
+        "math": "143\\div 11=13.00"
+      },
+      {
+        "message": {
+          "key": "dec.unit.step.times",
+          "params": {
+            "m": 6
+          }
+        },
+        "math": "13.00\\times 6=78.00"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.unit-price/L1/golden/3",
+    "generator": "decimals.unit-price",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "money",
+      "unit-rate",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.6.RP.A.2",
+      "US.CCSS.6.RP.A.3.B"
+    ],
+    "prompt": {
+      "key": "dec.unit.prompt.scale.1",
+      "params": {
+        "n": 11,
+        "m": 3,
+        "total": "122.10"
+      }
+    },
+    "params": {
+      "kind": "scale",
+      "n": 11,
+      "m": 3,
+      "total": "122.1"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 333,
+        "den": 10
+      },
+      "display": "33.30",
+      "math": "33.30",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "11.10",
+        "math": "11.10",
+        "errorType": "unit-stopped-early"
+      },
+      {
+        "display": "447.70",
+        "math": "447.70",
+        "errorType": "unit-inverted"
+      },
+      {
+        "display": "366.30",
+        "math": "366.30",
+        "errorType": "unit-forgot-divide"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.unit"
+      },
+      "unit-stopped-early": {
+        "key": "hint.unit-stopped-early"
+      },
+      "unit-inverted": {
+        "key": "hint.unit-inverted"
+      },
+      "unit-forgot-divide": {
+        "key": "hint.unit-forgot-divide"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.unit.step.divide"
+        },
+        "math": "122.1\\div 11=11.10"
+      },
+      {
+        "message": {
+          "key": "dec.unit.step.times",
+          "params": {
+            "m": 3
+          }
+        },
+        "math": "11.10\\times 3=33.30"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.unit-price/L2/golden/1",
+    "generator": "decimals.unit-price",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "money",
+      "unit-rate",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.6.RP.A.2",
+      "US.CCSS.6.RP.A.3.B"
+    ],
+    "prompt": {
+      "key": "dec.unit.prompt.best.3",
+      "params": {
+        "n1": 7,
+        "t1": "49.70",
+        "n2": 8,
+        "t2": "80.40"
+      }
+    },
+    "params": {
+      "kind": "best",
+      "n1": 7,
+      "t1": "49.7",
+      "n2": 8,
+      "t2": "80.4"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 71,
+        "den": 10
+      },
+      "display": "7.10",
+      "math": "7.10",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2.95",
+        "math": "2.95",
+        "errorType": "unit-difference"
+      },
+      {
+        "display": "10.05",
+        "math": "10.05",
+        "errorType": "unit-chose-higher"
+      },
+      {
+        "display": "49.70",
+        "math": "49.70",
+        "errorType": "unit-total-not-unit"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.unit.best"
+      },
+      "unit-difference": {
+        "key": "hint.unit-difference"
+      },
+      "unit-chose-higher": {
+        "key": "hint.unit-chose-higher"
+      },
+      "unit-total-not-unit": {
+        "key": "hint.unit-total-not-unit"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.unit.step.both"
+        },
+        "math": "49.7\\div 7=7.10,\\quad 80.4\\div 8=10.05"
+      },
+      {
+        "message": {
+          "key": "dec.unit.step.lower"
+        },
+        "math": "7.10"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.unit-price/L2/golden/2",
+    "generator": "decimals.unit-price",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "money",
+      "unit-rate",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.6.RP.A.2",
+      "US.CCSS.6.RP.A.3.B"
+    ],
+    "prompt": {
+      "key": "dec.unit.prompt.best.2",
+      "params": {
+        "n1": 2,
+        "t1": "24.50",
+        "n2": 9,
+        "t2": "11.25"
+      }
+    },
+    "params": {
+      "kind": "best",
+      "n1": 2,
+      "t1": "24.5",
+      "n2": 9,
+      "t2": "11.25"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 4
+      },
+      "display": "1.25",
+      "math": "1.25",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12.25",
+        "math": "12.25",
+        "errorType": "unit-chose-higher"
+      },
+      {
+        "display": "11.00",
+        "math": "11.00",
+        "errorType": "unit-difference"
+      },
+      {
+        "display": "11.25",
+        "math": "11.25",
+        "errorType": "unit-total-not-unit"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.unit.best"
+      },
+      "unit-chose-higher": {
+        "key": "hint.unit-chose-higher"
+      },
+      "unit-difference": {
+        "key": "hint.unit-difference"
+      },
+      "unit-total-not-unit": {
+        "key": "hint.unit-total-not-unit"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.unit.step.both"
+        },
+        "math": "24.5\\div 2=12.25,\\quad 11.25\\div 9=1.25"
+      },
+      {
+        "message": {
+          "key": "dec.unit.step.lower"
+        },
+        "math": "1.25"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "decimals.unit-price/L2/golden/3",
+    "generator": "decimals.unit-price",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "money",
+      "unit-rate",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.6.RP.A.2",
+      "US.CCSS.6.RP.A.3.B"
+    ],
+    "prompt": {
+      "key": "dec.unit.prompt.best.1",
+      "params": {
+        "n1": 5,
+        "t1": "74.50",
+        "n2": 9,
+        "t2": "63.00"
+      }
+    },
+    "params": {
+      "kind": "best",
+      "n1": 5,
+      "t1": "74.5",
+      "n2": 9,
+      "t2": "63"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7,
+        "den": 1
+      },
+      "display": "7.00",
+      "math": "7.00",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "14.90",
+        "math": "14.90",
+        "errorType": "unit-chose-higher"
+      },
+      {
+        "display": "7.90",
+        "math": "7.90",
+        "errorType": "unit-difference"
+      },
+      {
+        "display": "63.00",
+        "math": "63.00",
+        "errorType": "unit-total-not-unit"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.unit.best"
+      },
+      "unit-chose-higher": {
+        "key": "hint.unit-chose-higher"
+      },
+      "unit-difference": {
+        "key": "hint.unit-difference"
+      },
+      "unit-total-not-unit": {
+        "key": "hint.unit-total-not-unit"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.unit.step.both"
+        },
+        "math": "74.5\\div 5=14.90,\\quad 63\\div 9=7.00"
+      },
+      {
+        "message": {
+          "key": "dec.unit.step.lower"
+        },
+        "math": "7.00"
+      }
+    ]
+  }
+]

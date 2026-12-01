@@ -1,0 +1,707 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "fractions.powers-roots/L0/golden/1",
+    "generator": "fractions.powers-roots",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "powers",
+      "roots"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "\\left(\\frac{3}{4}\\right)^{3}",
+    "params": {
+      "kind": "power",
+      "expr": "(3/4)^3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 27,
+        "den": 64
+      },
+      "display": "27/64",
+      "math": "\\frac{27}{64}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "27/4",
+        "math": "\\frac{27}{4}",
+        "errorType": "frac-power-numerator-only"
+      },
+      {
+        "display": "3/64",
+        "math": "\\frac{3}{64}",
+        "errorType": "frac-power-numerator-only"
+      },
+      {
+        "display": "9/4",
+        "math": "\\frac{9}{4}",
+        "errorType": "power-times-exponent"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.pow"
+      },
+      "frac-power-numerator-only": {
+        "key": "hint.frac-power-numerator-only"
+      },
+      "power-times-exponent": {
+        "key": "hint.power-times-exponent"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.pow.step.both",
+          "params": {
+            "e": 3
+          }
+        },
+        "math": "\\frac{3^{3}}{4^{3}}=\\frac{27}{64}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.powers-roots/L0/golden/2",
+    "generator": "fractions.powers-roots",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "powers",
+      "roots"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "\\left(\\frac{3}{5}\\right)^{2}",
+    "params": {
+      "kind": "power",
+      "expr": "(3/5)^2"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 9,
+        "den": 25
+      },
+      "display": "9/25",
+      "math": "\\frac{9}{25}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "6/5",
+        "math": "\\frac{6}{5}",
+        "errorType": "power-times-exponent"
+      },
+      {
+        "display": "3/25",
+        "math": "\\frac{3}{25}",
+        "errorType": "frac-power-numerator-only"
+      },
+      {
+        "display": "9/5",
+        "math": "\\frac{9}{5}",
+        "errorType": "frac-power-numerator-only"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.pow"
+      },
+      "power-times-exponent": {
+        "key": "hint.power-times-exponent"
+      },
+      "frac-power-numerator-only": {
+        "key": "hint.frac-power-numerator-only"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.pow.step.both",
+          "params": {
+            "e": 2
+          }
+        },
+        "math": "\\frac{3^{2}}{5^{2}}=\\frac{9}{25}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.powers-roots/L0/golden/3",
+    "generator": "fractions.powers-roots",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "powers",
+      "roots"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "\\left(\\frac{2}{5}\\right)^{3}",
+    "params": {
+      "kind": "power",
+      "expr": "(2/5)^3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 125
+      },
+      "display": "8/125",
+      "math": "\\frac{8}{125}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "6/5",
+        "math": "\\frac{6}{5}",
+        "errorType": "power-times-exponent"
+      },
+      {
+        "display": "8/5",
+        "math": "\\frac{8}{5}",
+        "errorType": "frac-power-numerator-only"
+      },
+      {
+        "display": "2/125",
+        "math": "\\frac{2}{125}",
+        "errorType": "frac-power-numerator-only"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.pow"
+      },
+      "power-times-exponent": {
+        "key": "hint.power-times-exponent"
+      },
+      "frac-power-numerator-only": {
+        "key": "hint.frac-power-numerator-only"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.pow.step.both",
+          "params": {
+            "e": 3
+          }
+        },
+        "math": "\\frac{2^{3}}{5^{3}}=\\frac{8}{125}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.powers-roots/L1/golden/1",
+    "generator": "fractions.powers-roots",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "powers",
+      "roots"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "\\left(-\\frac{5}{6}\\right)^{2}",
+    "params": {
+      "kind": "negative-base",
+      "expr": "(-5/6)^2"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 25,
+        "den": 36
+      },
+      "display": "25/36",
+      "math": "\\frac{25}{36}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "25/6",
+        "math": "\\frac{25}{6}",
+        "errorType": "frac-power-numerator-only"
+      },
+      {
+        "display": "−25/36",
+        "math": "-\\frac{25}{36}",
+        "errorType": "power-sign"
+      },
+      {
+        "display": "−5/3",
+        "math": "-\\frac{5}{3}",
+        "errorType": "power-times-exponent"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.pow"
+      },
+      "frac-power-numerator-only": {
+        "key": "hint.frac-power-numerator-only"
+      },
+      "power-sign": {
+        "key": "hint.power-sign"
+      },
+      "power-times-exponent": {
+        "key": "hint.power-times-exponent"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.pow.step.both",
+          "params": {
+            "e": 2
+          }
+        },
+        "math": "\\frac{(-5)^{2}}{6^{2}}=\\frac{25}{36}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.powers-roots/L1/golden/2",
+    "generator": "fractions.powers-roots",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "powers",
+      "roots"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "\\left(-\\frac{2}{3}\\right)^{-1}",
+    "params": {
+      "kind": "negative-exponent",
+      "expr": "(-2/3)^(-1)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -3,
+        "den": 2
+      },
+      "display": "−3/2",
+      "math": "-\\frac{3}{2}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−2/3",
+        "math": "-\\frac{2}{3}",
+        "errorType": "frac-negative-exponent"
+      },
+      {
+        "display": "3/2",
+        "math": "\\frac{3}{2}",
+        "errorType": "frac-negative-exponent"
+      },
+      {
+        "display": "2/3",
+        "math": "\\frac{2}{3}",
+        "errorType": "power-times-exponent"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.pow"
+      },
+      "frac-negative-exponent": {
+        "key": "hint.frac-negative-exponent"
+      },
+      "power-times-exponent": {
+        "key": "hint.power-times-exponent"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.pow.step.negative"
+        },
+        "math": "\\left(-\\frac{2}{3}\\right)^{-1}=\\left(-\\frac{3}{2}\\right)^{1}"
+      },
+      {
+        "message": {
+          "key": "frac.pow.step.both",
+          "params": {
+            "e": 1
+          }
+        },
+        "math": "=-\\frac{3}{2}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.powers-roots/L1/golden/3",
+    "generator": "fractions.powers-roots",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "powers",
+      "roots"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "\\left(\\frac{1}{2}\\right)^{-1}",
+    "params": {
+      "kind": "negative-exponent",
+      "expr": "(1/2)^(-1)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2,
+        "den": 1
+      },
+      "display": "2",
+      "math": "2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−1/2",
+        "math": "-\\frac{1}{2}",
+        "errorType": "power-times-exponent"
+      },
+      {
+        "display": "1/2",
+        "math": "\\frac{1}{2}",
+        "errorType": "frac-negative-exponent"
+      },
+      {
+        "display": "−2",
+        "math": "-2",
+        "errorType": "frac-negative-exponent"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.pow"
+      },
+      "power-times-exponent": {
+        "key": "hint.power-times-exponent"
+      },
+      "frac-negative-exponent": {
+        "key": "hint.frac-negative-exponent"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.pow.step.negative"
+        },
+        "math": "\\left(\\frac{1}{2}\\right)^{-1}=\\left(2\\right)^{1}"
+      },
+      {
+        "message": {
+          "key": "frac.pow.step.both",
+          "params": {
+            "e": 1
+          }
+        },
+        "math": "=2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.powers-roots/L2/golden/1",
+    "generator": "fractions.powers-roots",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "powers",
+      "roots"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "\\sqrt{\\frac{1}{49}}",
+    "params": {
+      "kind": "square-root",
+      "expr": "sqrt(1/49)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 7
+      },
+      "display": "1/7",
+      "math": "\\frac{1}{7}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1/98",
+        "math": "\\frac{1}{98}",
+        "errorType": "root-divided-by-index"
+      },
+      {
+        "display": "−1/7",
+        "math": "-\\frac{1}{7}",
+        "errorType": "root-sign"
+      },
+      {
+        "display": "1/49",
+        "math": "\\frac{1}{49}",
+        "errorType": "frac-root-numerator-only"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.pow"
+      },
+      "root-divided-by-index": {
+        "key": "hint.root-divided-by-index"
+      },
+      "root-sign": {
+        "key": "hint.root-sign"
+      },
+      "frac-root-numerator-only": {
+        "key": "hint.frac-root-numerator-only"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.root.step.both",
+          "params": {
+            "index": 2
+          }
+        },
+        "math": "\\sqrt{\\frac{1}{49}}=\\frac{1}{7}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.powers-roots/L2/golden/2",
+    "generator": "fractions.powers-roots",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "powers",
+      "roots"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\sqrt{\\frac{1}{4}}",
+    "params": {
+      "kind": "square-root",
+      "expr": "sqrt(1/4)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 2
+      },
+      "display": "1/2",
+      "math": "\\frac{1}{2}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1/8",
+        "math": "\\frac{1}{8}",
+        "errorType": "root-divided-by-index"
+      },
+      {
+        "display": "1/4",
+        "math": "\\frac{1}{4}",
+        "errorType": "frac-root-numerator-only"
+      },
+      {
+        "display": "−1/2",
+        "math": "-\\frac{1}{2}",
+        "errorType": "root-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.pow"
+      },
+      "root-divided-by-index": {
+        "key": "hint.root-divided-by-index"
+      },
+      "frac-root-numerator-only": {
+        "key": "hint.frac-root-numerator-only"
+      },
+      "root-sign": {
+        "key": "hint.root-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.root.step.both",
+          "params": {
+            "index": 2
+          }
+        },
+        "math": "\\sqrt{\\frac{1}{4}}=\\frac{1}{2}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "fractions.powers-roots/L2/golden/3",
+    "generator": "fractions.powers-roots",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "powers",
+      "roots"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "\\sqrt[3]{-\\frac{8}{27}}",
+    "params": {
+      "kind": "cube-root",
+      "expr": "root(3,-8/27)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -2,
+        "den": 3
+      },
+      "display": "−2/3",
+      "math": "-\\frac{2}{3}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2/3",
+        "math": "\\frac{2}{3}",
+        "errorType": "root-sign"
+      },
+      {
+        "display": "−8/3",
+        "math": "-\\frac{8}{3}",
+        "errorType": "frac-root-numerator-only"
+      },
+      {
+        "display": "2/27",
+        "math": "\\frac{2}{27}",
+        "errorType": "frac-root-numerator-only"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.pow"
+      },
+      "root-sign": {
+        "key": "hint.root-sign"
+      },
+      "frac-root-numerator-only": {
+        "key": "hint.frac-root-numerator-only"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.root.step.both",
+          "params": {
+            "index": 3
+          }
+        },
+        "math": "\\sqrt[3]{-\\frac{8}{27}}=-\\frac{2}{3}"
+      }
+    ]
+  }
+]

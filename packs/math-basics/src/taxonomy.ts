@@ -6,12 +6,49 @@ import type { TaxonomyArea } from "@exammaker/core";
  */
 export const taxonomy: TaxonomyArea[] = [
   {
+    id: "integers",
+    subtopics: [
+      { id: "operations", generators: ["integers.add-subtract", "integers.multiply-divide", "integers.order-of-operations"] },
+      { id: "order-absolute", generators: ["integers.compare", "integers.absolute-value"] },
+      { id: "powers-roots", generators: ["integers.powers", "integers.roots", "integers.logarithms"] },
+    ],
+  },
+  {
+    id: "fractions",
+    subtopics: [
+      { id: "concepts", generators: ["fractions.equivalent", "fractions.simplify", "fractions.compare", "fractions.mixed-numbers"] },
+      { id: "operations", generators: ["fractions.add-subtract", "fractions.multiply", "fractions.divide", "fractions.powers-roots", "fractions.order-of-operations"] },
+      { id: "problems", generators: ["fractions.word-problems"] },
+    ],
+  },
+  {
+    id: "decimals",
+    subtopics: [
+      { id: "concepts", generators: ["decimals.fraction-to-decimal", "decimals.decimal-to-fraction", "decimals.place-value", "decimals.compare", "decimals.rounding"] },
+      { id: "operations", generators: ["decimals.add-subtract", "decimals.powers-of-ten", "decimals.multiply", "decimals.divide"] },
+      { id: "problems", generators: ["decimals.unit-price"] },
+    ],
+  },
+  {
     id: "algebra",
-    subtopics: [{ id: "linear-equations", generators: ["algebra.linear-equations"] }],
+    subtopics: [{ id: "linear-equations", generators: ["algebra.one-step-equations", "algebra.linear-equations"] }],
+  },
+  {
+    id: "proportionality",
+    subtopics: [{ id: "rule-of-three", generators: ["proportionality.direct", "proportionality.inverse", "proportionality.compound"] }],
+  },
+  {
+    id: "measurement",
+    subtopics: [{ id: "length", generators: ["measurement.metric-length", "measurement.imperial-length"] }],
   },
   {
     id: "geometry",
-    subtopics: [{ id: "analytic", generators: ["geometry.slope-two-points"] }],
+    subtopics: [
+      { id: "right-triangles", generators: ["geometry.pythagorean"] },
+      { id: "polygon-areas", generators: ["geometry.triangle-area", "geometry.quadrilateral-area"] },
+      { id: "circle", generators: ["geometry.circle-area", "geometry.circumference"] },
+      { id: "analytic", generators: ["geometry.slope-two-points", "geometry.distance-two-points"] },
+    ],
   },
   {
     id: "statistics",

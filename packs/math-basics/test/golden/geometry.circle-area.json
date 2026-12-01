@@ -1,0 +1,740 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "geometry.circle-area/L0/golden/1",
+    "generator": "geometry.circle-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "geometry.circle",
+    "tags": [
+      "area",
+      "circle",
+      "pi"
+    ],
+    "curriculum": [
+      "US.CCSS.7.G.B.4"
+    ],
+    "prompt": {
+      "key": "circle.area.prompt.radius.2",
+      "params": {
+        "r": "25",
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "radius",
+      "r": "25"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3925,
+        "den": 2
+      },
+      "display": "1962.5",
+      "math": "1962.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "7850",
+        "math": "7850",
+        "errorType": "circle-used-diameter"
+      },
+      {
+        "display": "78.5",
+        "math": "78.5",
+        "errorType": "circle-forgot-square"
+      },
+      {
+        "display": "157",
+        "math": "157",
+        "errorType": "circle-circumference"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.circle.area"
+      },
+      "circle-used-diameter": {
+        "key": "hint.circle-used-diameter"
+      },
+      "circle-forgot-square": {
+        "key": "hint.circle-forgot-square"
+      },
+      "circle-circumference": {
+        "key": "hint.circle-circumference"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "circle.step.area"
+        },
+        "math": "A=\\pi r^{2}\\approx 3.14\\times 25^{2}=1962.5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.circle-area/L0/golden/2",
+    "generator": "geometry.circle-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "geometry.circle",
+    "tags": [
+      "area",
+      "circle",
+      "pi"
+    ],
+    "curriculum": [
+      "US.CCSS.7.G.B.4"
+    ],
+    "prompt": {
+      "key": "circle.area.prompt.radius.2",
+      "params": {
+        "r": "20",
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "radius",
+      "r": "20"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1256,
+        "den": 1
+      },
+      "display": "1256",
+      "math": "1256",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5024",
+        "math": "5024",
+        "errorType": "circle-used-diameter"
+      },
+      {
+        "display": "62.8",
+        "math": "62.8",
+        "errorType": "circle-forgot-square"
+      },
+      {
+        "display": "125.6",
+        "math": "125.6",
+        "errorType": "circle-circumference"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.circle.area"
+      },
+      "circle-used-diameter": {
+        "key": "hint.circle-used-diameter"
+      },
+      "circle-forgot-square": {
+        "key": "hint.circle-forgot-square"
+      },
+      "circle-circumference": {
+        "key": "hint.circle-circumference"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "circle.step.area"
+        },
+        "math": "A=\\pi r^{2}\\approx 3.14\\times 20^{2}=1256"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.circle-area/L0/golden/3",
+    "generator": "geometry.circle-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "difficulty": 0,
+    "topic": "geometry.circle",
+    "tags": [
+      "area",
+      "circle",
+      "pi"
+    ],
+    "curriculum": [
+      "US.CCSS.7.G.B.4"
+    ],
+    "prompt": {
+      "key": "circle.area.prompt.radius.1",
+      "params": {
+        "r": "3",
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "radius",
+      "r": "3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1413,
+        "den": 50
+      },
+      "display": "28.26",
+      "math": "28.26",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "18.84",
+        "math": "18.84",
+        "errorType": "circle-circumference"
+      },
+      {
+        "display": "9.42",
+        "math": "9.42",
+        "errorType": "circle-forgot-square"
+      },
+      {
+        "display": "113.04",
+        "math": "113.04",
+        "errorType": "circle-used-diameter"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.circle.area"
+      },
+      "circle-circumference": {
+        "key": "hint.circle-circumference"
+      },
+      "circle-forgot-square": {
+        "key": "hint.circle-forgot-square"
+      },
+      "circle-used-diameter": {
+        "key": "hint.circle-used-diameter"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "circle.step.area"
+        },
+        "math": "A=\\pi r^{2}\\approx 3.14\\times 3^{2}=28.26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.circle-area/L1/golden/1",
+    "generator": "geometry.circle-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "geometry.circle",
+    "tags": [
+      "area",
+      "circle",
+      "pi"
+    ],
+    "curriculum": [
+      "US.CCSS.7.G.B.4"
+    ],
+    "prompt": {
+      "key": "circle.area.prompt.diameter.3",
+      "params": {
+        "d": "29",
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "diameter",
+      "d": "29"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 132037,
+        "den": 200
+      },
+      "display": "660.185",
+      "math": "660.185",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "91.06",
+        "math": "91.06",
+        "errorType": "circle-circumference"
+      },
+      {
+        "display": "2640.74",
+        "math": "2640.74",
+        "errorType": "circle-used-diameter"
+      },
+      {
+        "display": "45.53",
+        "math": "45.53",
+        "errorType": "circle-forgot-square"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.circle.area"
+      },
+      "circle-circumference": {
+        "key": "hint.circle-circumference"
+      },
+      "circle-used-diameter": {
+        "key": "hint.circle-used-diameter"
+      },
+      "circle-forgot-square": {
+        "key": "hint.circle-forgot-square"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "circle.step.radius"
+        },
+        "math": "r=\\frac{29}{2}=14.5"
+      },
+      {
+        "message": {
+          "key": "circle.step.area"
+        },
+        "math": "A=\\pi r^{2}\\approx 3.14\\times 14.5^{2}=660.185"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.circle-area/L1/golden/2",
+    "generator": "geometry.circle-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "geometry.circle",
+    "tags": [
+      "area",
+      "circle",
+      "pi"
+    ],
+    "curriculum": [
+      "US.CCSS.7.G.B.4"
+    ],
+    "prompt": {
+      "key": "circle.area.prompt.diameter.2",
+      "params": {
+        "d": "38",
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "diameter",
+      "d": "38"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 56677,
+        "den": 50
+      },
+      "display": "1133.54",
+      "math": "1133.54",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "59.66",
+        "math": "59.66",
+        "errorType": "circle-forgot-square"
+      },
+      {
+        "display": "119.32",
+        "math": "119.32",
+        "errorType": "circle-circumference"
+      },
+      {
+        "display": "4534.16",
+        "math": "4534.16",
+        "errorType": "circle-used-diameter"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.circle.area"
+      },
+      "circle-forgot-square": {
+        "key": "hint.circle-forgot-square"
+      },
+      "circle-circumference": {
+        "key": "hint.circle-circumference"
+      },
+      "circle-used-diameter": {
+        "key": "hint.circle-used-diameter"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "circle.step.radius"
+        },
+        "math": "r=\\frac{38}{2}=19"
+      },
+      {
+        "message": {
+          "key": "circle.step.area"
+        },
+        "math": "A=\\pi r^{2}\\approx 3.14\\times 19^{2}=1133.54"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.circle-area/L1/golden/3",
+    "generator": "geometry.circle-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "difficulty": 1,
+    "topic": "geometry.circle",
+    "tags": [
+      "area",
+      "circle",
+      "pi"
+    ],
+    "curriculum": [
+      "US.CCSS.7.G.B.4"
+    ],
+    "prompt": {
+      "key": "circle.area.prompt.diameter.1",
+      "params": {
+        "d": "28",
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "diameter",
+      "d": "28"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 15386,
+        "den": 25
+      },
+      "display": "615.44",
+      "math": "615.44",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "43.96",
+        "math": "43.96",
+        "errorType": "circle-forgot-square"
+      },
+      {
+        "display": "2461.76",
+        "math": "2461.76",
+        "errorType": "circle-used-diameter"
+      },
+      {
+        "display": "87.92",
+        "math": "87.92",
+        "errorType": "circle-circumference"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.circle.area"
+      },
+      "circle-forgot-square": {
+        "key": "hint.circle-forgot-square"
+      },
+      "circle-used-diameter": {
+        "key": "hint.circle-used-diameter"
+      },
+      "circle-circumference": {
+        "key": "hint.circle-circumference"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "circle.step.radius"
+        },
+        "math": "r=\\frac{28}{2}=14"
+      },
+      {
+        "message": {
+          "key": "circle.step.area"
+        },
+        "math": "A=\\pi r^{2}\\approx 3.14\\times 14^{2}=615.44"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.circle-area/L2/golden/1",
+    "generator": "geometry.circle-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "geometry.circle",
+    "tags": [
+      "area",
+      "circle",
+      "pi"
+    ],
+    "curriculum": [
+      "US.CCSS.7.G.B.4"
+    ],
+    "prompt": {
+      "key": "circle.area.prompt.find-radius.1",
+      "params": {
+        "area": "1808.64",
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "find-radius",
+      "area": "1808.64"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 24,
+        "den": 1
+      },
+      "display": "24",
+      "math": "24",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "576",
+        "math": "576",
+        "errorType": "circle-forgot-root"
+      },
+      {
+        "display": "48",
+        "math": "48",
+        "errorType": "circle-used-diameter"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "circle-halved"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.circle.area"
+      },
+      "circle-forgot-root": {
+        "key": "hint.circle-forgot-root"
+      },
+      "circle-used-diameter": {
+        "key": "hint.circle-used-diameter"
+      },
+      "circle-halved": {
+        "key": "hint.circle-halved"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "circle.step.divide-pi"
+        },
+        "math": "r^{2}=\\frac{1808.64}{3.14}=576"
+      },
+      {
+        "message": {
+          "key": "pyth.step.root"
+        },
+        "math": "r=\\sqrt{576}=24"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.circle-area/L2/golden/2",
+    "generator": "geometry.circle-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "geometry.circle",
+    "tags": [
+      "area",
+      "circle",
+      "pi"
+    ],
+    "curriculum": [
+      "US.CCSS.7.G.B.4"
+    ],
+    "prompt": {
+      "key": "circle.area.prompt.find-radius.1",
+      "params": {
+        "area": "314",
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "find-radius",
+      "area": "314"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 10,
+        "den": 1
+      },
+      "display": "10",
+      "math": "10",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "100",
+        "math": "100",
+        "errorType": "circle-forgot-root"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "circle-used-diameter"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "circle-halved"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.circle.area"
+      },
+      "circle-forgot-root": {
+        "key": "hint.circle-forgot-root"
+      },
+      "circle-used-diameter": {
+        "key": "hint.circle-used-diameter"
+      },
+      "circle-halved": {
+        "key": "hint.circle-halved"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "circle.step.divide-pi"
+        },
+        "math": "r^{2}=\\frac{314}{3.14}=100"
+      },
+      {
+        "message": {
+          "key": "pyth.step.root"
+        },
+        "math": "r=\\sqrt{100}=10"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "geometry.circle-area/L2/golden/3",
+    "generator": "geometry.circle-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "difficulty": 2,
+    "topic": "geometry.circle",
+    "tags": [
+      "area",
+      "circle",
+      "pi"
+    ],
+    "curriculum": [
+      "US.CCSS.7.G.B.4"
+    ],
+    "prompt": {
+      "key": "circle.area.prompt.semicircle.2",
+      "params": {
+        "r": "10",
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "semicircle",
+      "r": "10"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 157,
+        "den": 1
+      },
+      "display": "157",
+      "math": "157",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "31.4",
+        "math": "31.4",
+        "errorType": "circle-circumference"
+      },
+      {
+        "display": "15.7",
+        "math": "15.7",
+        "errorType": "circle-forgot-square"
+      },
+      {
+        "display": "314",
+        "math": "314",
+        "errorType": "circle-whole-not-half"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.circle.area"
+      },
+      "circle-circumference": {
+        "key": "hint.circle-circumference"
+      },
+      "circle-forgot-square": {
+        "key": "hint.circle-forgot-square"
+      },
+      "circle-whole-not-half": {
+        "key": "hint.circle-whole-not-half"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "circle.step.area"
+        },
+        "math": "\\pi r^{2}\\approx 3.14\\times 10^{2}=314"
+      },
+      {
+        "message": {
+          "key": "circle.step.half"
+        },
+        "math": "\\frac{314}{2}=157"
+      }
+    ]
+  }
+]
