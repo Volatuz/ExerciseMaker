@@ -14,12 +14,16 @@
 ## Packages
 
 - **core**: `ExerciseInstance` types, `defineExercise`/`generate`, `Rng` (xmur3 seed hash into mulberry32), exact
-  rational arithmetic, `pickRationalDistractors`, `checkAnswer`.
+  rational arithmetic, `pickRationalDistractors`, `checkAnswer`, and `assembleExam`, which turns an exam plan
+  (generator, level, count rows) and a seed into instances deterministically: rows sharing a generator and level
+  continue one index sequence, and repeated exercises are skipped while new ones can be drawn.
 - **i18n**: `Catalog` over `intl-messageformat`. Missing keys throw; no silent English fallback inside a key.
 - **figures**: `renderSvg(FigureSpec)`: grid, axes, clipped lines, segments, labelled points. Pure and deterministic.
 - **verify**: `fuzz`, `checkInvariants`, `variety`, `checkDeterminism`. Used by every pack's tests.
-- **render-web**: single-page HTML exam with inline SVG; KaTeX via CDN in M0.
-- **cli**: `exammaker list | generate | exam`.
+- **render-web**: the web app (practice mode and exam builder) and the printable exam sheet with inline SVG and
+  answer key. The app prints the sheet with KaTeX bundled; the standalone HTML loads KaTeX CSS (and, from the CLI,
+  KaTeX itself) from a CDN.
+- **cli**: `exammaker list | generate | exam` (`exam --items` takes the same plan as the web exam builder).
 - **packs/math-basics**: generators, `locales/en.json`, `locales/es.json`, tests and independent oracles.
 
 Planned: `render-pdf`, `export` (GIFT/Moodle, QTI, JSONL), `template-dsl` (YAML tier).

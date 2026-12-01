@@ -319,3 +319,239 @@ button:disabled {
 [hidden] {
   display: none !important;
 }
+
+/* ---- Practice | Build exam ---- */
+.view-switch {
+  display: flex;
+  gap: 0.25rem;
+  margin: 0 0 1rem;
+  padding: 0.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+.view-switch button {
+  flex: 1;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-weight: 600;
+}
+.view-switch button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+/* ---- Exam builder ---- */
+.panel {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.panel:first-of-type {
+  margin-top: 0;
+}
+.exam-add-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+@media (min-width: 34rem) {
+  .exam-add-form {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .exam-add-form .picker {
+    grid-template-columns: 1fr 1.4fr 1.4fr;
+  }
+}
+.field-end {
+  justify-content: flex-end;
+  grid-column: 1 / -1;
+}
+@media (min-width: 34rem) {
+  .field-end {
+    grid-column: auto;
+  }
+}
+.status {
+  margin: 0.75rem 0 0;
+  font-size: 0.9rem;
+  color: var(--ok);
+}
+.status:empty {
+  display: none;
+}
+.status.is-problem {
+  color: var(--ko);
+}
+.exam-rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: row;
+}
+.exam-row {
+  counter-increment: row;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--border);
+}
+.exam-row:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.row-name {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1 1 12rem;
+}
+.row-title::before {
+  content: counter(row) ". ";
+  color: var(--muted);
+  font-weight: 600;
+}
+.row-title {
+  font-weight: 600;
+}
+.row-path {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.row-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+.row-controls select {
+  width: auto;
+}
+.row-controls input {
+  width: 5rem;
+}
+.row-buttons {
+  display: flex;
+  gap: 0.25rem;
+}
+button.icon {
+  min-width: 44px;
+  padding: 0.5rem;
+  font-size: 1.1rem;
+  line-height: 1;
+}
+button.icon.remove {
+  color: var(--ko);
+}
+button:disabled {
+  opacity: 0.5;
+}
+.exam-total {
+  margin: 0.75rem 0 0;
+  font-weight: 600;
+}
+.exam-rows:not([hidden]) + .exam-total {
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+.settings-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+@media (min-width: 34rem) {
+  .settings-grid {
+    grid-template-columns: 1.4fr 1fr;
+  }
+}
+.inline {
+  display: flex;
+  gap: 0.5rem;
+}
+.inline input {
+  min-width: 0;
+}
+.inline button {
+  flex-shrink: 0;
+}
+.help {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.75rem 0;
+}
+.check input {
+  width: 1.25rem;
+  min-height: 1.25rem;
+  height: 1.25rem;
+  margin: 0;
+  accent-color: var(--accent);
+}
+.check label {
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--text);
+}
+.exam-settings .field-error {
+  margin-top: 0.5rem;
+}
+
+/* The preview is a sheet of paper: always light, whatever the app theme. */
+.exam-preview {
+  margin-top: 1.5rem;
+}
+.preview-body {
+  padding: 1.5rem 1.25rem;
+  background: #fff;
+  color: #111;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.12);
+  overflow-x: auto;
+}
+.preview-body .key {
+  border-top-style: dashed;
+}
+.preview-empty {
+  margin: 0;
+  color: #555;
+}
+
+/* Print only the exam sheet. */
+@page {
+  margin: 16mm;
+}
+@media print {
+  body {
+    background: #fff;
+  }
+  main {
+    max-width: none;
+    padding: 0;
+  }
+  main[data-view="exam"] > :not(.exam-preview),
+  .preview-heading {
+    display: none !important;
+  }
+  .exam-preview,
+  .preview-body {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    overflow: visible;
+  }
+  .preview-body .key {
+    border-top-style: solid;
+  }
+}
