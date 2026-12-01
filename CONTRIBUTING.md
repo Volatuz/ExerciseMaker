@@ -7,14 +7,21 @@ Thank you! The most valuable contribution is **a new exercise generator**. Trans
 Work in a pack, for example `packs/math-basics`. Read `packs/math-basics/src/slope.ts` (figure + distractors) or
 `combinations.ts` (several problem kinds) first; each is a few hundred lines.
 
-1. **Create `src/<name>.ts`** and export `defineExercise({ id, topic, tags, curriculum, description, generate })`.
+1. **Create `src/<name>.ts`** and export `defineExercise({ id, topic, tags, curriculum, description, levels, formats, generate })`.
    - `id` is dotted and stable, e.g. `algebra.quadratic-roots`. Never rename it later.
-   - `generate({ rng, level })` returns an exercise body, or `null` to redraw. Levels are `0`, `1`, `2`.
+   - `levels` is how many difficulty levels the exercise has, from 1 to 5; `generate` gets `level` from `0` to
+     `levels - 1`. Use as many as the topic really has: one for a fact to learn, five for a skill that grows.
+   - `formats` lists how students can answer, the default first: `STANDARD_FORMATS` (`choice`, `open`,
+     `true-false`, all built from one answer and its distractors), and/or `multi-select`, `order` and `match`,
+     which need answers of their own (see `docs/schema.md`). `generate({ rng, level, format })` gets the format
+     being asked for; for a single value it can ignore it.
+   - `generate` returns an exercise body, or `null` to redraw.
    - **Use `rng` for all randomness.** `Math.random` is forbidden and the test suite fails if you use it.
    - **Choose the answer first, then derive the problem** (as the linear-equation generator does), so answers
      are exact and never need rounding.
 2. **Fill in the whole instance**: `prompt` (a message key plus params, never English prose), `math` (LaTeX),
-   `params` (the raw numbers you drew, as plain JSON), `answer`, exactly three `distractors`, `hints`
+   `params` (the raw numbers you drew, as plain JSON), `answer`, exactly three `distractors` (for a single-value
+   answer; `multi`, `select`, `order` and `match` answers have none), `hints`
    for each distractor's `errorType`, and `solution` steps. Distractors should model real student mistakes
    (sign slip, inverted ratio, forgot to divide). Use `pickRationalDistractors` (or, in math-basics, `finish`
    and `pickDistractors` from `src/kit.ts`) to guarantee they are distinct and never equal the answer.
@@ -31,8 +38,9 @@ Work in a pack, for example `packs/math-basics`. Read `packs/math-basics/src/slo
 5. **Write an independent oracle** in `packs/<pack>/test/oracles/`: code that recomputes the answer from
    `instance.params` with a *different method* (brute force, a parser, substitution, exact rationals in
    `oracles/exact.ts`). The generator must never vouch for itself.
-6. **Add one line to a case table** in `test/cases/<topic>.ts`: `{ def, oracle, minDistinct, kinds? }`. The shared
-   harness (`test/harness.ts`) runs everything else for it: fuzzing with invariants and the oracle, determinism,
+6. **Add one line to a case table** in `test/cases/<topic>.ts`: `{ def, oracle, minDistinct, kinds? }`, with one
+   `minDistinct` number per level. The shared harness (`test/harness.ts`) runs everything else for it, at every
+   level and in every format: fuzzing with invariants and the oracle, determinism,
    variety, the problem kinds each level must reach, and the golden file. A test fails if a generator has no case.
 7. Run `pnpm test` (creates golden files under `test/golden/` and updates `test/fingerprints.json`; review and
    commit them) and `pnpm typecheck`. Look at the wording with
@@ -48,7 +56,7 @@ already checked and did not change are not checked again.
   distractors unique and never equal to the answer.
 - Same seed gives the same exercise.
 - Every prompt, hint and solution step is a message key present in `en`.
-- Level 0 is approachable, level 2 is a real step up. Say how in `description`.
+- The first level is approachable and each level is a real step up. Say how in `description`.
 
 ## Coming later: no-code YAML tier
 
