@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { generate, LEVELS } from "@exammaker/core";
-import { placeholders } from "@exammaker/i18n";
+import { translationProblems } from "@exammaker/i18n";
 import { choicesFor, feedbackFor, nextSeed, normalizeSeed, parseState, serializeState, type PracticeState } from "../src/index.js";
 import { buildCatalog, defaultState, generators, locales, uiLocales } from "../src/app/setup.js";
 
@@ -84,19 +84,15 @@ describe("UI catalog", () => {
     expect([...locales].sort()).toEqual(["en", "es"]);
   });
 
-  it("has the same keys and placeholders in every locale", () => {
+  it("translations only use English keys, with the same placeholders", () => {
     const en = uiLocales.en!;
-    for (const [l, msgs] of Object.entries(uiLocales)) {
-      expect(Object.keys(msgs).sort(), l).toEqual(Object.keys(en).sort());
-      for (const k of Object.keys(en)) expect(placeholders(msgs[k]!), `${l} ${k}`).toEqual(placeholders(en[k]!));
-    }
+    for (const [l, msgs] of Object.entries(uiLocales)) if (l !== "en") expect(translationProblems(en, msgs), l).toEqual([]);
   });
 
-  it("names every generator, every level and every locale", () => {
-    for (const l of locales) {
-      for (const id of generators.map((g) => g.id)) expect(uiLocales[l]![`ui.generatorName.${id}`], `${l} ${id}`).toBeTruthy();
-      for (const lv of LEVELS) expect(uiLocales[l]![`ui.level.${lv}`]).toBeTruthy();
-      for (const other of locales) expect(uiLocales[l]![`ui.locale.${other}`]).toBeTruthy();
-    }
+  it("names every generator, every level and every offered locale in English (the fallback)", () => {
+    const en = uiLocales.en!;
+    for (const id of generators.map((g) => g.id)) expect(en[`ui.generatorName.${id}`], id).toBeTruthy();
+    for (const lv of LEVELS) expect(en[`ui.level.${lv}`]).toBeTruthy();
+    for (const l of locales) expect(en[`ui.locale.${l}`], l).toBeTruthy();
   });
 });

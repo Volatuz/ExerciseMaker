@@ -26,7 +26,7 @@ Goal: an open, verifiable, localisable exercise and exam generator with a large 
 2. Answer recomputed by an independent oracle on thousands of seeds per level.
 3. Distractors model real mistakes, are unique and never equal the answer; each error type has a hint.
 4. No degenerate draws (trivial values, zero, equal points, etc.).
-5. Prompts are message keys with at least several phrasings; every locale has every key.
+5. Prompts are message keys with at least several phrasings; English has every key; other locales may be partial and fall back to English per key.
 6. A worked solution is included.
 
 ## Open questions

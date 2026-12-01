@@ -1,4 +1,6 @@
-import { checkAnswer, generate, LEVELS } from "@exammaker/core";
+import { checkAnswer, generate, LEVELS, messageRefs } from "@exammaker/core";
+
+export { messageRefs };
 import type { Answer, ExerciseDefinition, ExerciseInstance, Level, MessageRef } from "@exammaker/core";
 import type { Catalog } from "@exammaker/i18n";
 
@@ -20,17 +22,6 @@ function hasBadValue(v: unknown): boolean {
 }
 
 const stripVar = (s: string) => s.replace(/^\s*[A-Za-z]\s*=\s*/, "");
-
-export function messageRefs(inst: ExerciseInstance): MessageRef[] {
-  const shown = [...(inst.answer.kind === "keyword" ? [inst.answer] : []), ...inst.distractors];
-  return [
-    inst.prompt,
-    ...Object.values(inst.hints),
-    ...inst.solution.map((s) => s.message),
-    ...(inst.figure ? [inst.figure.alt] : []),
-    ...shown.flatMap((x) => (x.displayMessage ? [x.displayMessage] : [])),
-  ];
-}
 
 /**
  * A display string that contains a word (3+ letters in a row) is prose, so it must come with a `displayMessage`.

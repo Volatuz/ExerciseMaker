@@ -20,6 +20,7 @@ export class Catalog {
     return this;
   }
 
+  /** True if `locale` itself has the key (no fallback). */
   has(key: string, locale = this.fallback): boolean {
     return this.locales.get(locale)?.[key] !== undefined;
   }
@@ -44,7 +45,10 @@ export class Catalog {
     return item.displayMessage ? this.t(item.displayMessage, locale) : localizeDecimals(item.display, locale);
   }
 
-  /** Render a message reference. Throws on a missing key: untranslated prompts must never ship silently. */
+  /**
+   * Render a message reference in `locale`, falling back to English for a key that locale does not translate.
+   * Throws on a key missing from English too: English is the source text and must always be complete.
+   */
   t(ref: MessageRef, locale = this.fallback): string {
     const template = this.raw(ref.key, locale);
     if (template === undefined) throw new Error(`Missing message "${ref.key}" (locale ${locale})`);
@@ -77,4 +81,36 @@ export function placeholders(template: string): string[] {
   };
   walk(ast as unknown as AstNode[]);
   return [...names].sort();
+}
+
+/**
+ * Problems in a translation, checked against the English catalog. Only English must be complete: a key a
+ * translation leaves out falls back to English at runtime. What a translation does contain must be valid:
+ * no keys English lacks (typos or leftovers), the same {placeholders}, and ICU syntax that parses.
+ */
+export function translationProblems(en: Messages, translation: Messages): string[] {
+  const problems: string[] = [];
+  for (const [key, text] of Object.entries(translation)) {
+    if (!(key in en)) {
+      problems.push(`"${key}" is not an English key`);
+      continue;
+    }
+    let got: string[];
+    try {
+      got = placeholders(text);
+    } catch (e) {
+      problems.push(`"${key}" is not valid ICU MessageFormat: ${(e as Error).message}`);
+      continue;
+    }
+    const want = placeholders(en[key]!);
+    if (got.join() !== want.join()) problems.push(`"${key}" has placeholders {${got.join("}, {")}} but English has {${want.join("}, {")}}`);
+  }
+  return problems;
+}
+
+/** How much of the English catalog a translation covers. */
+export function translationCoverage(en: Messages, translation: Messages): { translated: number; total: number; missing: string[] } {
+  const keys = Object.keys(en);
+  const missing = keys.filter((k) => translation[k] === undefined);
+  return { translated: keys.length - missing.length, total: keys.length, missing };
 }

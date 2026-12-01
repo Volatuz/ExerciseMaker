@@ -206,6 +206,14 @@ button:disabled {
   border: 1px solid var(--border);
   border-radius: 12px;
 }
+/* Small, quiet note when part of the exercise falls back to English. */
+.lang-notice {
+  margin: 0 0 0.75rem;
+  padding: 0.25rem 0.6rem;
+  border-left: 3px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
 .prompt {
   margin: 0 0 0.75rem;
   font-size: 1.05rem;

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { generate, LEVELS } from "@exammaker/core";
-import { placeholders } from "@exammaker/i18n";
+import { translationProblems } from "@exammaker/i18n";
 import { pack } from "@exammaker/pack-math-basics";
 import { renderExamHtml, webLocales } from "@exammaker/render-web";
 import { untranslatedDisplays } from "@exammaker/verify";
@@ -12,12 +12,9 @@ const all = () => pack.generators.flatMap((def) => LEVELS.flatMap((level) => Arr
 
 describe("catalog parity", () => {
   for (const [name, locales] of Object.entries(sources)) {
-    it(`${name}: en and es have exactly the same keys and placeholders`, () => {
-      expect(Object.keys(locales).sort()).toEqual(["en", "es"]);
-      const en = locales.en!, es = locales.es!;
-      expect(Object.keys(en).filter((k) => !(k in es)), "missing in es").toEqual([]);
-      expect(Object.keys(es).filter((k) => !(k in en)), "missing in en").toEqual([]);
-      for (const k of Object.keys(en)) expect(placeholders(es[k]!), k).toEqual(placeholders(en[k]!));
+    it(`${name}: has English, and translations only use English keys with the same placeholders`, () => {
+      expect(Object.keys(locales)).toContain("en");
+      for (const [l, msgs] of Object.entries(locales)) if (l !== "en") expect(translationProblems(locales.en!, msgs), l).toEqual([]);
     });
   }
 

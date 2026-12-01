@@ -112,6 +112,8 @@ async function inspect(label) {
       katex: section?.querySelectorAll(".math .katex").length ?? 0,
       katexErrors: section?.querySelectorAll(".katex-error").length ?? 0,
       text: clone?.textContent ?? "",
+      lang: document.documentElement.lang,
+      langNotice: section?.querySelector(".lang-notice") !== null,
     };
   });
   if (info.error) fail(label, `generation error: ${info.error}`);
@@ -119,6 +121,8 @@ async function inspect(label) {
   if (info.choices < 2) fail(label, `only ${info.choices} answer choice(s)`);
   if (info.katex < info.mathSlots) fail(label, `${info.mathSlots - info.katex} math slot(s) without KaTeX output`);
   if (info.katexErrors) fail(label, `${info.katexErrors} KaTeX parse error(s)`);
+  // English is the complete source text, so the "shown in English" note must never appear in English.
+  if (info.langNotice && info.lang === "en") fail(label, "untranslated-language note shown in English");
   const placeholder = info.text.match(/\{[A-Za-z_]\w*\}/);
   if (placeholder) fail(label, `unfilled placeholder ${placeholder[0]}`);
   return info;
