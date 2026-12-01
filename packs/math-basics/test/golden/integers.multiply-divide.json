@@ -1,12 +1,13 @@
 [
   {
-    "schemaVersion": 1,
+    "schemaVersion": 2,
     "id": "integers.multiply-divide/L0/golden/1",
     "generator": "integers.multiply-divide",
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "difficulty": 0,
+    "levels": 3,
+    "format": "choice",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -89,13 +90,14 @@
     ]
   },
   {
-    "schemaVersion": 1,
+    "schemaVersion": 2,
     "id": "integers.multiply-divide/L0/golden/2",
     "generator": "integers.multiply-divide",
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "difficulty": 0,
+    "levels": 3,
+    "format": "choice",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -178,13 +180,14 @@
     ]
   },
   {
-    "schemaVersion": 1,
+    "schemaVersion": 2,
     "id": "integers.multiply-divide/L0/golden/3",
     "generator": "integers.multiply-divide",
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "difficulty": 0,
+    "levels": 3,
+    "format": "choice",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -267,13 +270,14 @@
     ]
   },
   {
-    "schemaVersion": 1,
+    "schemaVersion": 2,
     "id": "integers.multiply-divide/L1/golden/1",
     "generator": "integers.multiply-divide",
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "difficulty": 1,
+    "levels": 3,
+    "format": "choice",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -353,13 +357,14 @@
     ]
   },
   {
-    "schemaVersion": 1,
+    "schemaVersion": 2,
     "id": "integers.multiply-divide/L1/golden/2",
     "generator": "integers.multiply-divide",
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "difficulty": 1,
+    "levels": 3,
+    "format": "choice",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -442,13 +447,14 @@
     ]
   },
   {
-    "schemaVersion": 1,
+    "schemaVersion": 2,
     "id": "integers.multiply-divide/L1/golden/3",
     "generator": "integers.multiply-divide",
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "difficulty": 1,
+    "levels": 3,
+    "format": "choice",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -528,13 +534,14 @@
     ]
   },
   {
-    "schemaVersion": 1,
+    "schemaVersion": 2,
     "id": "integers.multiply-divide/L2/golden/1",
     "generator": "integers.multiply-divide",
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "difficulty": 2,
+    "levels": 3,
+    "format": "choice",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -614,13 +621,14 @@
     ]
   },
   {
-    "schemaVersion": 1,
+    "schemaVersion": 2,
     "id": "integers.multiply-divide/L2/golden/2",
     "generator": "integers.multiply-divide",
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "difficulty": 2,
+    "levels": 3,
+    "format": "choice",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -700,13 +708,14 @@
     ]
   },
   {
-    "schemaVersion": 1,
+    "schemaVersion": 2,
     "id": "integers.multiply-divide/L2/golden/3",
     "generator": "integers.multiply-divide",
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "difficulty": 2,
+    "levels": 3,
+    "format": "choice",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",

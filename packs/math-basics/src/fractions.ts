@@ -2,7 +2,7 @@
  * Fractions: equivalent fractions, simplifying, comparing, mixed numbers, the four operations, powers and roots,
  * combined operations and word problems. Answers are fractions in lowest terms (or integers and mixed numbers).
  */
-import { defineExercise, rat, ratLatex, ratText, rational } from "@exammaker/core";
+import { defineExercise, rat, ratLatex, ratText, rational, STANDARD_FORMATS } from "@exammaker/core";
 import type { Rational, Rng, SolutionStep } from "@exammaker/core";
 import { type Cand, R, cand, fracAscii, fracTex, finish, gcd, lcm, showLatex, variant } from "./kit.js";
 
@@ -38,6 +38,8 @@ export const fractionEquivalent = defineExercise({
   curriculum: ["US.CCSS.4.NF.A.1"],
   description:
     "Find the missing term of two equivalent fractions. Level 0: multiply both terms by the same number; level 1: divide both terms; level 2: go through the simplest form.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const base = proper(rng, 2, level === 2 ? 9 : 10);
     if (!base) return null;
@@ -97,6 +99,8 @@ export const fractionSimplify = defineExercise({
   curriculum: ["US.CCSS.4.NF.A.1"],
   description:
     "Simplify a fraction to lowest terms (the answer must be fully reduced). Level 0: small common factors; level 1: larger common factors; level 2: improper and negative fractions.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const q = rng.int(2, level === 0 ? 10 : level === 1 ? 15 : 20);
     const p = level === 2 ? rng.int(1, 2 * q) : rng.int(1, q - 1);
@@ -141,6 +145,8 @@ export const fractionCompare = defineExercise({
   curriculum: ["US.CCSS.4.NF.A.2"],
   description:
     "Pick the greatest or least of four fractions. Level 0: same denominator or same numerator; level 1: different denominators; level 2: negative and improper fractions.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const kind = rng.chance(0.5) ? "greatest" : "least";
     let form: string;
@@ -214,6 +220,8 @@ export const fractionMixedNumbers = defineExercise({
   curriculum: ["US.CCSS.4.NF.B.3"],
   description:
     "Convert between mixed numbers and improper fractions. Level 0: mixed number to improper fraction; level 1: improper fraction to mixed number; level 2: both directions with negative numbers and larger values.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const kind = level === 0 ? "to-improper" : level === 1 ? "to-mixed" : rng.pick(["to-improper", "to-mixed"]);
     const d = rng.int(2, level === 2 ? 15 : 9), w = rng.int(1, level === 2 ? 12 : 6), a = rng.int(1, d - 1);
@@ -281,6 +289,8 @@ export const fractionAddSubtract = defineExercise({
   curriculum: ["US.CCSS.5.NF.A.1"],
   description:
     "Add and subtract fractions. Level 0: same denominator; level 1: different denominators; level 2: three fractions, some negative.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const n = level === 2 ? 3 : 2;
     const xs: Rational[] = [];
@@ -340,6 +350,8 @@ export const fractionMultiply = defineExercise({
   curriculum: ["US.CCSS.5.NF.B.4"],
   description:
     "Multiply fractions. Level 0: two proper fractions; level 1: a fraction times an integer, or with a negative factor; level 2: three factors.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const n = level === 2 ? 3 : 2;
     const xs: Rational[] = [];
@@ -388,6 +400,8 @@ export const fractionDivide = defineExercise({
   curriculum: ["US.CCSS.6.NS.A.1"],
   description:
     "Divide fractions by multiplying by the reciprocal. Level 0: two proper fractions; level 1: with integers and negative numbers; level 2: mixed numbers.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     let x = proper(rng, 2, 10), y = proper(rng, 2, 10);
     if (!x || !y || eq(x, y)) return null;
@@ -449,6 +463,8 @@ export const fractionPowersRoots = defineExercise({
   curriculum: ["US.CCSS.6.EE.A.1", "US.CCSS.8.EE.A.2"],
   description:
     "Powers and roots of fractions. Level 0: squares and cubes; level 1: negative bases and zero or negative exponents; level 2: square and cube roots, and roots combined with powers.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const f = proper(rng, 2, level === 0 ? 6 : 9);
     if (!f) return null;
@@ -618,6 +634,8 @@ export const fractionOrderOfOperations = defineExercise({
   curriculum: ["US.CCSS.6.EE.A.1"],
   description:
     "Combined operations with fractions. Level 0: a product or quotient with a sum or difference; level 1: parentheses; level 2: powers and two pairs of parentheses.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const b = rng.pick(FOO[level]!)(rng);
     if (!b || b.value.num === 0 || b.value.den > 400) return null;
@@ -645,6 +663,8 @@ export const fractionWordProblems = defineExercise({
   curriculum: ["US.CCSS.5.NF.B.6", "US.CCSS.6.NS.A.1"],
   description:
     "Everyday problems with fractions. Level 0: a fraction of a quantity; level 1: the fraction left after two parts are used; level 2: the whole from the part that is left, or a fraction of what remains.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     if (level === 0) {
       const f = proper(rng, 2, 10);

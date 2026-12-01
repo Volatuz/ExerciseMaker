@@ -2,7 +2,7 @@
  * Decimal numbers: conversion to and from fractions, place value, comparing, rounding and truncating, the four
  * operations, multiplying and dividing by powers of ten, and unit prices. Answers are terminating decimals.
  */
-import { defineExercise, rat, ratLatex, rational } from "@exammaker/core";
+import { defineExercise, rat, ratLatex, rational, STANDARD_FORMATS } from "@exammaker/core";
 import type { Rational, Rng, SolutionStep } from "@exammaker/core";
 import { type Cand, R, cand, decAscii, decLatex, decTex, decText, finish, gcd, show, variant } from "./kit.js";
 
@@ -35,6 +35,8 @@ export const fractionToDecimal = defineExercise({
   curriculum: ["US.CCSS.4.NF.C.6", "US.CCSS.7.NS.A.2.D"],
   description:
     "Write a fraction as a decimal. Level 0: denominators 2, 4, 5, 10 and 100; level 1: denominators such as 8, 20 and 25, and improper fractions; level 2: negative fractions and denominators such as 16 and 125.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const d = rng.pick(DENS[level]!);
     const n = level === 0 ? rng.int(1, d - 1) : rng.int(1, 2 * d);
@@ -74,6 +76,8 @@ export const decimalToFraction = defineExercise({
   curriculum: ["US.CCSS.4.NF.C.6"],
   description:
     "Write a decimal as a fraction in lowest terms. Level 0: one or two decimal places, less than 1; level 1: up to three places, possibly greater than 1; level 2: negative numbers with up to four places.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const k = level === 0 ? rng.int(1, 2) : level === 1 ? rng.int(2, 3) : rng.int(2, 4);
     const x0 = decimal(rng, 0, level === 0 ? 1 : 4, k);
@@ -119,6 +123,8 @@ export const decimalPlaceValue = defineExercise({
   curriculum: ["US.CCSS.5.NBT.A.1", "US.CCSS.5.NBT.A.3"],
   description:
     "Place value in decimal numbers. Level 0: the value of a digit in a number with two decimal places; level 1: three decimal places, and which digit sits in a given place; level 2: four decimal places and a larger whole part.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const k = level + 2, intDigits = level === 2 ? 3 : rng.int(1, 2);
     const digits: number[] = [];
@@ -179,6 +185,8 @@ export const decimalCompare = defineExercise({
   curriculum: ["US.CCSS.5.NBT.A.3"],
   description:
     "Pick the greatest or least of four decimals with different numbers of decimal places. Level 0: between 0 and 1; level 1: the same whole part; level 2: negative decimals too.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const kind = rng.chance(0.5) ? "greatest" : "least";
     const whole = level === 1 ? rng.int(1, 20) : 0;
@@ -241,6 +249,8 @@ export const decimalRounding = defineExercise({
   curriculum: ["US.CCSS.5.NBT.A.4"],
   description:
     "Round or truncate a decimal. Level 0: round to the nearest whole number or tenth; level 1: also hundredths, and truncation; level 2: both, with more digits and harder cases (a 5 or a 9 in the deciding place).",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const kind = level === 0 ? "round" : rng.pick(["round", "truncate"]);
     const k = rng.int(0, level === 0 ? 1 : 2);
@@ -282,6 +292,8 @@ export const decimalAddSubtract = defineExercise({
   curriculum: ["US.CCSS.6.NS.B.3"],
   description:
     "Add and subtract decimals. Level 0: two numbers with one decimal place; level 1: different numbers of decimal places; level 2: three terms, some negative.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const n = level === 2 ? 3 : 2;
     const xs = Array.from({ length: n }, () => {
@@ -325,6 +337,8 @@ export const decimalPowersOfTen = defineExercise({
   curriculum: ["US.CCSS.5.NBT.A.2"],
   description:
     "Multiply and divide decimals by 10, 100 and 1000. Level 0: multiplying; level 1: multiplying and dividing; level 2: also multiplying and dividing by 0.1, 0.01 and 0.001.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const x = decimal(rng, 0, 100, rng.int(1, 3));
     const e = rng.int(1, 3);
@@ -359,6 +373,8 @@ export const decimalMultiply = defineExercise({
   curriculum: ["US.CCSS.5.NBT.B.7", "US.CCSS.6.NS.B.3"],
   description:
     "Multiply decimals. Level 0: a decimal times a whole number; level 1: a decimal times a decimal; level 2: with negative numbers or three factors.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     let xs: Rational[];
     if (level === 0) xs = [decimal(rng, 0, 20, rng.int(1, 2)), R(rng.int(2, 12))];
@@ -396,6 +412,8 @@ export const decimalDivide = defineExercise({
   curriculum: ["US.CCSS.6.NS.B.3"],
   description:
     "Divide decimals (exact quotients). Level 0: a decimal divided by a whole number; level 1: divided by a decimal; level 2: negative numbers and quotients with up to three decimal places.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const q = level === 2 ? decimal(rng, 0, 20, rng.int(1, 3)) : decimal(rng, 0, 20, rng.int(0, 2));
     const b = level === 0 ? R(rng.int(2, 12)) : decimal(rng, 0, 10, rng.int(1, 2));
@@ -439,6 +457,8 @@ export const decimalUnitPrice = defineExercise({
   curriculum: ["US.CCSS.6.RP.A.2", "US.CCSS.6.RP.A.3.B"],
   description:
     "Prices with decimals. Level 0: the price of one item; level 1: the price of a different number of items; level 2: which of two packs is the better buy (lower unit price).",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const cents = (lo: number, hi: number) => R(rng.int(lo, hi) * 5, 100);
     if (level <= 1) {

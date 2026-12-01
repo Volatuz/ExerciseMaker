@@ -2,10 +2,11 @@
  * Table-driven test harness: one entry per generator, the same checks for all of them.
  *
  * Adding a generator means adding one row to a table in test/cases/ (its oracle, how varied each level must be,
- * and which kinds each level reaches). The harness then checks, for every generator:
- *   - 2000 seeds per level pass the structural invariants and the independent oracle;
+ * and which kinds each level reaches). The harness then checks, for every generator, at each of its levels (1 to
+ * 5) and in each response format it declares:
+ *   - 2000 seeds pass the structural invariants (including the rules of the format) and the independent oracle;
  *   - same seed => same output, and Math.random is never used;
- *   - different seeds => different output, with enough variety per level;
+ *   - different seeds => different output, with enough variety;
  *   - golden output for fixed seeds (test/golden/<id>.json), so any change to an approved exercise shows up in review;
  *   - optional: the set of `params.kind` values each level reaches.
  * test/coverage.test.ts makes sure every generator in the pack has exactly one row.
@@ -13,17 +14,19 @@
 import { describe, expect, it } from "vitest";
 import { Catalog } from "@exammaker/i18n";
 import { checkDeterminism, fuzz, variety } from "@exammaker/verify";
-import { generate, LEVELS } from "@exammaker/core";
-import type { ExerciseDefinition, Level } from "@exammaker/core";
+import { generate, levelsOf } from "@exammaker/core";
+import type { ExerciseDefinition, ExerciseInstance, Level, ResponseFormat } from "@exammaker/core";
 import type { Oracle } from "@exammaker/verify";
 import { pack } from "../src/index.js";
 
 export interface Case {
   def: ExerciseDefinition;
   oracle: Oracle;
-  /** Minimum distinct instances per level out of SEEDS. */
-  minDistinct: [number, number, number];
-  /** Values of params[kindParam] each level must reach, exactly. `all` = the union over the three levels. */
+  /** Minimum distinct instances per level out of SEEDS, one number per level of the generator. */
+  minDistinct: number[];
+  /** Same, for a format whose questions differ from the default format's (default: minDistinct). */
+  formatMinDistinct?: Partial<Record<ResponseFormat, number[]>>;
+  /** Values of params[kindParam] each level must reach, exactly, in the default format. `all` = the union over the levels. */
   kinds?: Partial<Record<Level, string[]>> | { all: string[] };
   /** Default "kind". */
   kindParam?: string;
@@ -34,43 +37,62 @@ for (const [loc, msgs] of Object.entries(pack.locales)) catalog.register(loc, ms
 
 export const SEEDS = Number(process.env.FUZZ_SEEDS ?? 2000);
 
-export function testGenerators(cases: Case[]): void {
-  describe.each(cases)("$def.id", ({ def, oracle, minDistinct, kinds, kindParam = "kind" }) => {
-    const report = fuzz(def, { seeds: SEEDS, oracle, catalog });
+/** An instance without what only names its format, to tell whether two formats ask the same question. */
+const body = (i: ExerciseInstance) => JSON.stringify({ ...i, id: undefined, format: undefined });
 
-    it(`passes invariants and the independent oracle on ${SEEDS * 3} seeds`, () => {
+export function testGenerators(cases: Case[]): void {
+  describe.each(cases)("$def.id", ({ def, oracle, minDistinct, formatMinDistinct = {}, kinds, kindParam = "kind" }) => {
+    const report = fuzz(def, { seeds: SEEDS, oracle, catalog });
+    const levels = levelsOf(def);
+
+    it("has one minDistinct entry per level", () => {
+      expect(minDistinct.length).toBe(def.levels);
+      for (const [f, mins] of Object.entries(formatMinDistinct)) expect(mins!.length, f).toBe(def.levels);
+    });
+
+    it(`passes invariants and the independent oracle on ${SEEDS} seeds per level and format`, () => {
       expect(report.failures.slice(0, 5)).toEqual([]);
     });
 
     it("is deterministic per seed and never touches Math.random", () => {
-      for (const level of LEVELS) expect(checkDeterminism(def, level, ["a", "b", "42", "seed with spaces"])).toEqual([]);
+      for (const format of def.formats) for (const level of levels) expect(checkDeterminism(def, level, ["a", "b", "42", "seed with spaces"], format)).toEqual([]);
     });
 
-    it("differs across seeds and has enough variety per level", () => {
-      for (const level of LEVELS) {
-        expect(JSON.stringify(generate(def, { seed: "one", level }))).not.toBe(JSON.stringify(generate(def, { seed: "two", level })));
-        const v = variety(report.byLevel[level]!);
-        const min = Math.min(minDistinct[level]!, SEEDS);
-        expect(v.distinctInstances, `L${level}: ${JSON.stringify(v)}`).toBeGreaterThanOrEqual(min);
-        expect(v.distinctPromptKeys, `L${level} prompt templates`).toBeGreaterThanOrEqual(3);
-        expect(v.distinctAnswers, `L${level} answers`).toBeGreaterThanOrEqual(5);
-      }
+    it("differs across seeds and has enough variety per level and format", () => {
+      for (const format of def.formats)
+        for (const level of levels) {
+          const at = `${format} L${level}`;
+          expect(JSON.stringify(generate(def, { seed: "one", level, format })), at).not.toBe(JSON.stringify(generate(def, { seed: "two", level, format })));
+          const v = variety(report.byFormat[format]![level]!);
+          const min = Math.min((formatMinDistinct[format] ?? minDistinct)[level]!, SEEDS);
+          expect(v.distinctInstances, `${at}: ${JSON.stringify(v)}`).toBeGreaterThanOrEqual(min);
+          expect(v.distinctPromptKeys, `${at} prompt templates`).toBeGreaterThanOrEqual(3);
+          expect(v.distinctAnswers, `${at} answers`).toBeGreaterThanOrEqual(5);
+        }
     });
 
     if (kinds) {
       it("reaches exactly the expected kinds", () => {
         const seen = (level: Level) => new Set(report.byLevel[level]!.map((i) => String(i.params[kindParam])));
         if ("all" in kinds) {
-          const union = new Set(LEVELS.flatMap((l) => [...seen(l)]));
+          const union = new Set(levels.flatMap((l) => [...seen(l)]));
           expect([...union].sort()).toEqual([...kinds.all].sort());
         } else {
-          for (const level of LEVELS) if (kinds[level]) expect([...seen(level)].sort(), `L${level}`).toEqual([...kinds[level]!].sort());
+          for (const level of levels) if (kinds[level]) expect([...seen(level)].sort(), `L${level}`).toEqual([...kinds[level]!].sort());
         }
       });
     }
 
+    // Default format: three seeds per level. Other formats: one seed per level, and only when the format asks a
+    // different question (choice, open and true-false usually share one), so the file does not repeat itself.
     it("matches golden output for fixed seeds", async () => {
-      const golden = LEVELS.flatMap((level) => [1, 2, 3].map((i) => generate(def, { seed: "golden", level, index: i })));
+      const [first, ...others] = def.formats;
+      const golden = levels.flatMap((level) => [1, 2, 3].map((i) => generate(def, { seed: "golden", level, index: i, format: first })));
+      for (const format of others)
+        for (const level of levels) {
+          const inst = generate(def, { seed: "golden", level, index: 1, format });
+          if (body(inst) !== body(generate(def, { seed: "golden", level, index: 1, format: first }))) golden.push(inst);
+        }
       await expect(`${JSON.stringify(golden, null, 2)}\n`).toMatchFileSnapshot(`./golden/${def.id}.json`);
     });
   });

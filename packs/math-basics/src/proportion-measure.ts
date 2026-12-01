@@ -1,7 +1,7 @@
 /**
  * One-step equations, rule of three (direct, inverse, compound) and length conversions (metric and imperial).
  */
-import { defineExercise, rational } from "@exammaker/core";
+import { defineExercise, rational, STANDARD_FORMATS } from "@exammaker/core";
 import type { Rational, Rng, SolutionStep } from "@exammaker/core";
 import { type Cand, type Fmt, R, cand, decAscii, decLatex, decText, finish, fracAscii, nearby, show, showLatex, variant } from "./kit.js";
 
@@ -24,6 +24,8 @@ export const oneStepEquations = defineExercise({
   curriculum: ["US.CCSS.6.EE.B.7"],
   description:
     "One-step equations x + a = b, x − a = b, a·x = b and x/a = b. Level 0: whole numbers; level 1: integers; level 2: decimals and fractions.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     let kind = rng.pick<EqKind>(["add", "sub", "mul", "div"]);
     const v = rng.pick(VARIABLES);
@@ -105,6 +107,8 @@ export const ruleOfThreeDirect = defineExercise({
   curriculum: ["US.CCSS.7.RP.A.2", "US.CCSS.6.RP.A.3"],
   description:
     "Direct rule of three. Level 0: the new quantity is a multiple of the given one; level 1: any whole-number case; level 2: answers with decimals.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const a = rng.int(2, 12);
     const c = level === 0 ? a * rng.int(2, 6) : rng.int(2, 30);
@@ -137,6 +141,8 @@ export const ruleOfThreeInverse = defineExercise({
   curriculum: ["US.CCSS.HSA-CED.A.2"],
   description:
     "Inverse rule of three (more of one quantity, less of the other). Level 0: one quantity is a multiple of the other; level 1: any whole-number case; level 2: answers with decimals.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const a = rng.int(2, 12), b = rng.int(2, 30);
     const k = a * b;
@@ -170,6 +176,8 @@ export const ruleOfThreeCompound = defineExercise({
   curriculum: ["US.CCSS.7.RP.A.2"],
   description:
     "Compound rule of three with three quantities. Level 0: both relations direct; level 1: one direct and one inverse; level 2: both inverse.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const kind = level === 0 ? "direct-direct" : level === 1 ? "direct-inverse" : "inverse-inverse";
     const r = rng.int(2, 9);
@@ -234,6 +242,8 @@ export const metricLength = defineExercise({
   curriculum: ["US.CCSS.5.MD.A.1"],
   description:
     "Convert lengths between metric units (km, hm, dam, m, dm, cm, mm). Level 0: common pairs and whole numbers; level 1: any pair up to three steps apart, with decimals; level 2: add two lengths in different units.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const pairs = [["km", "m"], ["m", "cm"], ["m", "mm"], ["cm", "mm"], ["m", "km"], ["cm", "m"]];
     let from: string, to: string;
@@ -297,6 +307,8 @@ export const imperialLength = defineExercise({
   curriculum: ["US.CCSS.5.MD.A.1"],
   description:
     "Convert between inches, feet, yards and metric units with the given factors. Level 0: from the larger unit to the smaller (multiply); level 1: the other way (divide); level 2: feet and inches together into centimetres.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const conv = (x: Rational, from: string, to: string) => div(mul(x, IN[from]!), IN[to]!);
     if (level < 2) {

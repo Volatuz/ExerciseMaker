@@ -1,10 +1,33 @@
 /**
- * ExerciseInstance schema, version 1. See docs/schema.md.
+ * ExerciseInstance schema, version 2. See docs/schema.md.
  * Everything here is plain JSON: no functions, no class instances.
  */
 
-export type Level = 0 | 1 | 2;
-export const LEVELS: readonly Level[] = [0, 1, 2];
+/** Difficulty level, 0 = easiest. A generator has from 1 to 5 levels (`ExerciseDefinition.levels`). */
+export type Level = 0 | 1 | 2 | 3 | 4;
+/** How many difficulty levels a generator has. */
+export type LevelCount = 1 | 2 | 3 | 4 | 5;
+export const MAX_LEVELS = 5;
+/** Every level a generator may have, easiest first. Use `levelsOf(def)` for the levels of one generator. */
+export const ALL_LEVELS: readonly Level[] = [0, 1, 2, 3, 4];
+/** Levels 0 .. count-1. */
+export const levelRange = (count: number): Level[] => ALL_LEVELS.slice(0, Math.max(0, Math.min(count, MAX_LEVELS)));
+
+/**
+ * How the student answers.
+ *  - choice:       pick the one correct option among the answer and its distractors
+ *  - open:         type the answer (several fields when the answer has several parts)
+ *  - true-false:   say whether a proposed answer (the answer or one distractor) is right
+ *  - multi-select: tick every correct option (answer kind "select")
+ *  - order:        put items in order (answer kind "order")
+ *  - match:        pair each item on the left with one on the right (answer kind "match")
+ * choice, open and true-false work for any instance whose answer is a single value with distractors, so most
+ * generators support all three without extra code. The other formats need an answer built for them.
+ */
+export type ResponseFormat = "choice" | "open" | "true-false" | "multi-select" | "order" | "match";
+export const RESPONSE_FORMATS: readonly ResponseFormat[] = ["choice", "open", "true-false", "multi-select", "order", "match"];
+/** The formats an ordinary value answer with three distractors supports. */
+export const STANDARD_FORMATS: readonly ResponseFormat[] = ["choice", "open", "true-false"];
 
 export type Scalar = string | number;
 
@@ -27,8 +50,30 @@ export interface Rational {
  */
 export type Equivalence = "value" | "reduced" | "decimal";
 
-export type Answer =
-  | { kind: "rational"; value: Rational; display: string; math?: string; equivalence: Equivalence; tolerance?: number }
+/**
+ * The written form a typed answer must have, on top of being equal in value (open answers only; options are
+ * always shown in the right form). "fraction": an integer or a/b; "mixed": an integer, a proper fraction or a
+ * mixed number like 2 1/3; "decimal": an integer or a decimal number, no fraction bar.
+ */
+export type NumberForm = "fraction" | "mixed" | "decimal";
+
+/** Something shown to the student: an option, an item to order, one side of a pair. */
+export interface Item {
+  display: string;
+  math?: string;
+  /** Localisable form of a word-valued item; see Distractor.displayMessage. */
+  displayMessage?: MessageRef;
+}
+
+/** An option of a multi-select question. Wrong options name the mistake that makes them look right. */
+export interface SelectOption extends Item {
+  correct: boolean;
+  errorType?: string;
+}
+
+/** A single value: what choice, open and true-false questions are about. */
+export type ValueAnswer =
+  | { kind: "rational"; value: Rational; display: string; math?: string; equivalence: Equivalence; tolerance?: number; form?: NumberForm }
   | {
       kind: "keyword";
       /** Accepted typed responses, in any supported language. */
@@ -37,8 +82,28 @@ export type Answer =
       display: string;
       displayMessage?: MessageRef;
     }
-  | { kind: "expression"; canonical: string; display: string; math?: string; equivalence: "normalized-string" | "symbolic" }
-  | { kind: "multi"; parts: { label: string; answer: Answer }[] };
+  | { kind: "expression"; canonical: string; display: string; math?: string; equivalence: "normalized-string" | "symbolic" };
+
+export type Answer =
+  | ValueAnswer
+  /** Several values, each typed in its own field (open format). */
+  | { kind: "multi"; parts: { label: MessageRef; answer: ValueAnswer }[] }
+  /** Multi-select: every option, in display order; one or more are correct and at least one is not. */
+  | { kind: "select"; options: SelectOption[] }
+  /** Order: `items` in display order; `order` lists item indices in the correct order. */
+  | { kind: "order"; items: Item[]; order: number[] }
+  /** Match: `left[i]` goes with `right[pairs[i]]`. `right` is in display order and may hold extra items. */
+  | { kind: "match"; left: Item[]; right: Item[]; pairs: number[] };
+
+/** The answer kinds each format accepts. */
+export const FORMAT_ANSWER_KINDS: Record<ResponseFormat, readonly Answer["kind"][]> = {
+  choice: ["rational", "keyword", "expression"],
+  open: ["rational", "keyword", "expression", "multi"],
+  "true-false": ["rational", "keyword", "expression"],
+  "multi-select": ["select"],
+  order: ["order"],
+  match: ["match"],
+};
 
 /** A plausible wrong answer, tagged with the mistake that produces it. */
 export interface Distractor {
@@ -79,15 +144,18 @@ export interface FigureSpec {
 }
 
 export interface ExerciseInstance {
-  schemaVersion: 1;
-  /** Deterministic: `${generator}/L${level}/${seed}/${index}`. */
+  schemaVersion: 2;
+  /** Deterministic: `${generator}/L${level}/${seed}/${index}`, plus `/${format}` when the format is not "choice". */
   id: string;
   generator: string;
   seed: string;
   index: number;
+  /** 0 = easiest, up to `levels - 1`. */
   level: Level;
-  /** 0 = easy, 1 = medium, 2 = hard. Currently equal to `level`. */
-  difficulty: Level;
+  /** How many levels the generator has (1 to 5), so `level` can be read as "level 2 of 4". */
+  levels: LevelCount;
+  /** How the student answers. */
+  format: ResponseFormat;
   topic: string;
   tags: string[];
   curriculum: string[];
@@ -100,6 +168,7 @@ export interface ExerciseInstance {
   params: Record<string, unknown>;
 
   answer: Answer;
+  /** Plausible wrong values (three for choice and true-false). Empty for multi-select, order and match. */
   distractors: Distractor[];
   /** Keyed by distractor errorType, plus an optional "general" hint. */
   hints: Record<string, MessageRef>;
