@@ -166,3 +166,4 @@ export function checkDeterminism(def: ExerciseDefinition, level: Level, seeds: s
   }
   return problems;
 }
+export * from "./fingerprint.js";

@@ -1,0 +1,88 @@
+/**
+ * Pack-wide checks: the picker tree, the message catalogs, that every generator has a test case, and the
+ * fingerprints that let the browser checks skip exercises whose output did not change.
+ */
+import { describe, expect, it } from "vitest";
+import { generate } from "@exammaker/core";
+import { placeholders } from "@exammaker/i18n";
+import { packFingerprints } from "@exammaker/verify";
+import { combinations, localeParts, pack } from "../src/index.js";
+import { coreCases } from "./cases/core.js";
+import { decimalCases } from "./cases/decimals.js";
+import { fractionCases } from "./cases/fractions.js";
+import { integerCases } from "./cases/integers.js";
+import { geometryCases, measureCases } from "./cases/measures.js";
+import { catalog } from "./harness.js";
+
+const allCases = [...coreCases, ...integerCases, ...fractionCases, ...decimalCases, ...measureCases, ...geometryCases];
+
+describe("taxonomy", () => {
+  const listed = pack.taxonomy.flatMap((a) => a.subtopics.flatMap((s) => s.generators));
+
+  it("places every generator exactly once and lists no unknown ids", () => {
+    expect([...listed].sort()).toEqual(pack.generators.map((g) => g.id).sort());
+    expect(new Set(listed).size).toBe(listed.length);
+  });
+
+  it("has no empty area or subtopic and unique ids", () => {
+    expect(new Set(pack.taxonomy.map((a) => a.id)).size).toBe(pack.taxonomy.length);
+    for (const a of pack.taxonomy) {
+      expect(a.subtopics.length, a.id).toBeGreaterThan(0);
+      expect(new Set(a.subtopics.map((s) => s.id)).size, a.id).toBe(a.subtopics.length);
+      for (const s of a.subtopics) expect(s.generators.length, `${a.id}.${s.id}`).toBeGreaterThan(0);
+    }
+  });
+
+  it("has every area and subtopic label in every locale", () => {
+    for (const [loc, msgs] of Object.entries(pack.locales))
+      for (const a of pack.taxonomy) {
+        expect(msgs[`taxonomy.area.${a.id}`], `${loc} area ${a.id}`).toBeTruthy();
+        for (const s of a.subtopics) expect(msgs[`taxonomy.subtopic.${a.id}.${s.id}`], `${loc} ${a.id}.${s.id}`).toBeTruthy();
+      }
+  });
+});
+
+describe("message catalogs", () => {
+  it("every locale has exactly the English keys and the same placeholders", () => {
+    const en = pack.locales.en!;
+    for (const [loc, msgs] of Object.entries(pack.locales)) {
+      if (loc === "en") continue;
+      expect(Object.keys(msgs).sort(), loc).toEqual(Object.keys(en).sort());
+      for (const k of Object.keys(en)) expect(placeholders(msgs[k]!), `${loc}:${k}`).toEqual(placeholders(en[k]!));
+    }
+  });
+
+  it("defines each key in only one catalog file per language", () => {
+    for (const [loc, parts] of Object.entries(localeParts)) {
+      const owner = new Map<string, string>();
+      for (const [part, msgs] of Object.entries(parts))
+        for (const k of Object.keys(msgs)) {
+          expect(owner.get(k), `${loc}: "${k}" is in both ${owner.get(k)} and ${part}`).toBeUndefined();
+          owner.set(k, part);
+        }
+    }
+  });
+
+  it("renders in English and Spanish", () => {
+    const inst = generate(combinations, { seed: "i18n", level: 2 });
+    const en = catalog.t(inst.prompt, "en"), es = catalog.t(inst.prompt, "es");
+    expect(en).not.toBe(es);
+    expect(en).not.toMatch(/[{}]/);
+    expect(es).not.toMatch(/[{}]/);
+  });
+});
+
+describe("test coverage", () => {
+  it("has exactly one test case per generator", () => {
+    expect(allCases.map((c) => c.def.id).sort()).toEqual(pack.generators.map((g) => g.id).sort());
+  });
+});
+
+describe("fingerprints", () => {
+  // Committed so that CI can tell which exercises changed since the base commit and run the browser checks only
+  // for those (scripts/changed-generators.mjs). Refresh with `pnpm test -u` after changing a generator or its texts.
+  it("match test/fingerprints.json", async () => {
+    const fp = packFingerprints(pack, catalog, Object.keys(pack.locales));
+    await expect(`${JSON.stringify(fp, null, 2)}\n`).toMatchFileSnapshot("./fingerprints.json");
+  });
+});
