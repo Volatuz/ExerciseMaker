@@ -4,7 +4,7 @@
  */
 import { defineExercise, rational, STANDARD_FORMATS } from "@exammaker/core";
 import type { Rational, Rng, SolutionStep } from "@exammaker/core";
-import { type Cand, R, cand, distinctInts, finish, int, intTex, variant } from "./kit.js";
+import { type Cand, R, cand, distinctInts, finish, int, intTex, orderBody, orderSteps, variant } from "./kit.js";
 
 const { add, sub, mul, div } = rational;
 
@@ -480,16 +480,28 @@ export const integerCompare = defineExercise({
   tags: ["integers", "order", "number-line"],
   curriculum: ["US.CCSS.6.NS.C.7"],
   description:
-    "Order integers. Levels 0 and 1: pick the greatest or least of four integers (level 1 adds negatives with large absolute value); level 2: the number in a given position after ordering five integers.",
+    "Order integers. Levels 0 and 1: pick the greatest or least of four integers (level 1 adds negatives with large absolute value); level 2: the number in a given position after ordering five integers. In the order format: put the four (level 2: five) integers in order, from least to greatest or the other way round.",
   levels: 3,
-  formats: STANDARD_FORMATS,
-  generate({ rng, level }) {
+  formats: [...STANDARD_FORMATS, "order"],
+  generate({ rng, level, format }) {
     const lim = level === 0 ? 10 : level === 1 ? 60 : 99;
     const n = level === 2 ? 5 : 4;
     const nums = distinctInts(rng, n, -lim, lim);
     if (!nums || nums.filter((v) => v < 0).length < 2) return null;
     const asc = [...nums].sort((a, b) => a - b);
     const byAbs = [...nums].sort((a, b) => Math.abs(a) - Math.abs(b) || a - b);
+    if (format === "order") {
+      const direction = rng.chance(0.5) ? "asc" : "desc";
+      return orderBody({
+        values: nums.map((v) => R(v)),
+        fmt: "frac",
+        direction,
+        prompt: variant(rng, `cmp.order.prompt.${direction}`, 3),
+        params: { kind: "order", direction, numbers: nums },
+        solution: orderSteps({ message: { key: "cmp.int.step.order" } }, asc.map((v) => R(v)), direction, "frac"),
+        hint: "hint.cmp.int",
+      });
+    }
     let kind: string, k = 0, value: number, typed: Cand[];
     if (level < 2) {
       kind = rng.chance(0.5) ? "greatest" : "least";

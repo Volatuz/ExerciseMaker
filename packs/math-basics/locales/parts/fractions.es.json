@@ -1,6 +1,5 @@
 {
   "frac.step.simplify": "Simplifica el resultado al máximo.",
-
   "frac.eq.prompt.1": "Halla el número que falta para que las dos fracciones sean equivalentes.",
   "frac.eq.prompt.2": "¿Qué número va en el recuadro?",
   "frac.eq.prompt.3": "Completa la fracción equivalente:",
@@ -10,7 +9,6 @@
   "hint.frac-additive": "Sumar el mismo número a ambos términos no da una fracción equivalente; multiplica o divide.",
   "hint.frac-factor-only": "Ese es el factor entre los denominadores (o los numeradores). Aplícalo también al otro término.",
   "hint.frac-cross-wrong": "Compara numerador con numerador y denominador con denominador; los mezclaste.",
-
   "frac.simp.prompt.1": "Simplifica la fracción hasta su mínima expresión.",
   "frac.simp.prompt.2": "Escribe esta fracción en su forma más simple.",
   "frac.simp.prompt.3": "Reduce la fracción todo lo posible:",
@@ -21,7 +19,6 @@
   "hint.frac-inverted": "El numerador va arriba y el denominador abajo.",
   "hint.frac-subtracted": "Restar el mismo número a ambos términos cambia el valor de la fracción. Divide en su lugar.",
   "hint.frac-divided-one-term": "Divide tanto el numerador como el denominador, no solo uno de ellos.",
-
   "cmp.frac.prompt.greatest.1": "¿Cuál de estas fracciones es la mayor? {list}",
   "cmp.frac.prompt.greatest.2": "Encuentra la fracción más grande: {list}.",
   "cmp.frac.prompt.greatest.3": "De las fracciones {list}, ¿cuál tiene el mayor valor?",
@@ -37,7 +34,6 @@
   "hint.frac-bigger-numerator": "Cuando los denominadores son distintos, compara la fracción completa, no solo los numeradores.",
   "hint.frac-reversed-order": "Esa está en el otro extremo del orden. Revisa si la pregunta pide la mayor o la menor.",
   "hint.frac-compare-misread": "Escribe todas las fracciones con el mismo denominador y compara otra vez.",
-
   "frac.mixed.prompt.to-improper.1": "Escribe el número mixto como fracción impropia.",
   "frac.mixed.prompt.to-improper.2": "Convierte a fracción impropia:",
   "frac.mixed.prompt.to-improper.3": "¿Qué fracción impropia es igual a este número mixto?",
@@ -56,7 +52,6 @@
   "hint.mixed-swapped": "El cociente es la parte entera y el residuo es el numerador; los intercambiaste.",
   "hint.mixed-wrong-denominator": "La parte fraccionaria conserva el denominador original.",
   "hint.mixed-quotient-off": "Revisa el cociente: ¿cuántas veces completas cabe el denominador en el numerador?",
-
   "frac.add.step.same-den": "Los denominadores son iguales: suma o resta los numeradores y conserva el denominador.",
   "frac.add.step.lcd": "Escribe todas las fracciones con el mínimo común denominador, {d}.",
   "frac.add.step.combine": "Suma o resta los numeradores y conserva el denominador común.",
@@ -65,19 +60,16 @@
   "hint.frac-added-denominators": "Con denominadores iguales, el denominador se conserva; solo se suman los numeradores.",
   "hint.frac-kept-numerators": "Al cambiar un denominador, multiplica su numerador por el mismo factor.",
   "hint.frac-wrong-op": "Revisa cada signo: sumaste donde había que restar, o al revés.",
-
   "frac.mul.step.multiply": "Multiplica numerador por numerador y denominador por denominador.",
   "hint.frac.mul": "Multiplica los numeradores entre sí y los denominadores entre sí, y luego simplifica.",
   "hint.frac-cross-multiplied": "Multiplicar en cruz es para dividir (o para comparar). Para multiplicar, se hace en línea recta.",
   "hint.frac-scaled-both": "Multiplicar por un número entero multiplica solo el numerador: 3 × 2/5 = 6/5.",
   "hint.frac-sign": "Revisa el signo del resultado con la ley de los signos.",
-
   "frac.div.step.improper": "Escribe los números mixtos como fracciones impropias.",
   "frac.div.step.reciprocal": "Dividir entre una fracción es multiplicar por su inverso (voltea la segunda fracción).",
   "hint.frac.div": "Deja la primera fracción, cambia ÷ por × y voltea la segunda fracción.",
   "hint.frac-inverted-first": "Se voltea la segunda fracción (el divisor), no la primera.",
   "hint.frac-multiplied-instead": "Multiplicaste las fracciones. Para dividir, multiplica por el inverso de la segunda.",
-
   "frac.pow.step.both": "Eleva el numerador y el denominador a la potencia {e}.",
   "frac.pow.step.negative": "Un exponente negativo significa el inverso con exponente positivo.",
   "frac.root.step.both": "Saca la raíz de índice {index} del numerador y del denominador.",
@@ -85,7 +77,6 @@
   "hint.frac-power-numerator-only": "Eleva a la potencia tanto el numerador como el denominador.",
   "hint.frac-negative-exponent": "Un exponente negativo no hace negativo el resultado: invierte la fracción.",
   "hint.frac-root-numerator-only": "Saca la raíz tanto del numerador como del denominador.",
-
   "frac.word.prompt.of-quantity.1": "Un curso tiene {total} estudiantes y {a}/{b} de ellos van a pie al colegio. ¿Cuántos estudiantes van a pie?",
   "frac.word.prompt.of-quantity.2": "Un tanque tiene capacidad para {total} litros de agua y está lleno en sus {a}/{b} partes. ¿Cuántos litros de agua tiene?",
   "frac.word.prompt.of-quantity.3": "Un libro tiene {total} páginas. Laura ha leído {a}/{b} del libro. ¿Cuántas páginas ha leído?",
@@ -115,5 +106,12 @@
   "hint.frac-used-not-left": "Esa es la parte usada. La pregunta pide lo que queda.",
   "hint.frac-whole-from-spent": "La cantidad dada es lo que queda, no lo que se gastó. Divide entre la fracción que queda.",
   "hint.frac-added-part": "La parte usada es una fracción del total, no de lo que queda.",
-  "hint.frac-remainder-of-total": "La segunda fracción es de lo que quedaba, no del total: multiplícala primero por el resto."
+  "hint.frac-remainder-of-total": "La segunda fracción es de lo que quedaba, no del total: multiplícala primero por el resto.",
+  "frac.eq.select.prompt.1": "¿Cuáles de estas fracciones son equivalentes a la fracción de abajo? Marca todas las que lo sean.",
+  "frac.eq.select.prompt.2": "Marca todas las fracciones iguales a esta:",
+  "frac.eq.select.prompt.3": "Selecciona todas las fracciones equivalentes a:",
+  "frac.eq.select.step.simplest": "Primero simplifica la fracción dada: divide los dos términos entre {k}.",
+  "frac.eq.select.step.right": "Estas opciones son equivalentes: los dos términos se multiplicaron o dividieron por el mismo número.",
+  "frac.eq.select.step.wrong": "Estas no lo son: sus términos no se multiplicaron ni dividieron por el mismo número.",
+  "hint.frac-one-term": "Multiplica o divide el numerador y el denominador por el mismo número, no solo uno de ellos."
 }

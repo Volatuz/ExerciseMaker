@@ -12,9 +12,10 @@ import { decimalCases } from "./cases/decimals.js";
 import { fractionCases } from "./cases/fractions.js";
 import { integerCases } from "./cases/integers.js";
 import { geometryCases, measureCases } from "./cases/measures.js";
+import { moreCases } from "./cases/more.js";
 import { catalog } from "./harness.js";
 
-const allCases = [...coreCases, ...integerCases, ...fractionCases, ...decimalCases, ...measureCases, ...geometryCases];
+const allCases = [...coreCases, ...integerCases, ...fractionCases, ...decimalCases, ...measureCases, ...geometryCases, ...moreCases];
 
 describe("taxonomy", () => {
   const listed = pack.taxonomy.flatMap((a) => a.subtopics.flatMap((s) => s.generators));

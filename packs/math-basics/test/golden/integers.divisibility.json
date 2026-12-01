@@ -1,0 +1,3573 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L0/golden/1/multi-select",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.select.prompt.2",
+      "params": {
+        "d": 2
+      }
+    },
+    "params": {
+      "kind": "select",
+      "d": 2,
+      "numbers": [
+        471,
+        796,
+        551,
+        139,
+        818
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "471",
+          "correct": false,
+          "errorType": "div-wrong-digit"
+        },
+        {
+          "display": "796",
+          "correct": true
+        },
+        {
+          "display": "551",
+          "correct": false,
+          "errorType": "div-remainder"
+        },
+        {
+          "display": "139",
+          "correct": false,
+          "errorType": "div-remainder"
+        },
+        {
+          "display": "818",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "div.rule.2"
+      },
+      "div-wrong-digit": {
+        "key": "hint.div-wrong-digit",
+        "params": {
+          "d": 2
+        }
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 2
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.2"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "471",
+            "d": 2,
+            "r": 1
+          }
+        },
+        "math": "471=2\\cdot 235+1"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "796",
+            "d": 2
+          }
+        },
+        "math": "796=2\\cdot 398"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "551",
+            "d": 2,
+            "r": 1
+          }
+        },
+        "math": "551=2\\cdot 275+1"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "139",
+            "d": 2,
+            "r": 1
+          }
+        },
+        "math": "139=2\\cdot 69+1"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "818",
+            "d": 2
+          }
+        },
+        "math": "818=2\\cdot 409"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L0/golden/2/multi-select",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.select.prompt.2",
+      "params": {
+        "d": 10
+      }
+    },
+    "params": {
+      "kind": "select",
+      "d": 10,
+      "numbers": [
+        85,
+        260,
+        280,
+        306,
+        650
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "85",
+          "correct": false,
+          "errorType": "div-wrong-digit"
+        },
+        {
+          "display": "260",
+          "correct": true
+        },
+        {
+          "display": "280",
+          "correct": true
+        },
+        {
+          "display": "306",
+          "correct": false,
+          "errorType": "div-wrong-digit"
+        },
+        {
+          "display": "650",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "div.rule.10"
+      },
+      "div-wrong-digit": {
+        "key": "hint.div-wrong-digit",
+        "params": {
+          "d": 10
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.10"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "85",
+            "d": 10,
+            "r": 5
+          }
+        },
+        "math": "85=10\\cdot 8+5"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "260",
+            "d": 10
+          }
+        },
+        "math": "260=10\\cdot 26"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "280",
+            "d": 10
+          }
+        },
+        "math": "280=10\\cdot 28"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "306",
+            "d": 10,
+            "r": 6
+          }
+        },
+        "math": "306=10\\cdot 30+6"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "650",
+            "d": 10
+          }
+        },
+        "math": "650=10\\cdot 65"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L0/golden/3/multi-select",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.select.prompt.2",
+      "params": {
+        "d": 5
+      }
+    },
+    "params": {
+      "kind": "select",
+      "d": 5,
+      "numbers": [
+        200,
+        690,
+        481,
+        857,
+        890
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "200",
+          "correct": true
+        },
+        {
+          "display": "690",
+          "correct": true
+        },
+        {
+          "display": "481",
+          "correct": false,
+          "errorType": "div-remainder"
+        },
+        {
+          "display": "857",
+          "correct": false,
+          "errorType": "div-wrong-digit"
+        },
+        {
+          "display": "890",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "div.rule.5"
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 5
+        }
+      },
+      "div-wrong-digit": {
+        "key": "hint.div-wrong-digit",
+        "params": {
+          "d": 5
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.5"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "200",
+            "d": 5
+          }
+        },
+        "math": "200=5\\cdot 40"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "690",
+            "d": 5
+          }
+        },
+        "math": "690=5\\cdot 138"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "481",
+            "d": 5,
+            "r": 1
+          }
+        },
+        "math": "481=5\\cdot 96+1"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "857",
+            "d": 5,
+            "r": 2
+          }
+        },
+        "math": "857=5\\cdot 171+2"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "890",
+            "d": 5
+          }
+        },
+        "math": "890=5\\cdot 178"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L1/golden/1/multi-select",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.select.prompt.3",
+      "params": {
+        "d": 3
+      }
+    },
+    "params": {
+      "kind": "select",
+      "d": 3,
+      "numbers": [
+        319,
+        576,
+        861,
+        981,
+        773
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "319",
+          "correct": false,
+          "errorType": "div-last-digit-3"
+        },
+        {
+          "display": "576",
+          "correct": true
+        },
+        {
+          "display": "861",
+          "correct": true
+        },
+        {
+          "display": "981",
+          "correct": true
+        },
+        {
+          "display": "773",
+          "correct": false,
+          "errorType": "div-last-digit-3"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "div.rule.3"
+      },
+      "div-last-digit-3": {
+        "key": "hint.div-last-digit-3",
+        "params": {
+          "d": 3
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.3"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "319",
+            "d": 3,
+            "r": 1
+          }
+        },
+        "math": "319=3\\cdot 106+1"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "576",
+            "d": 3
+          }
+        },
+        "math": "576=3\\cdot 192"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "861",
+            "d": 3
+          }
+        },
+        "math": "861=3\\cdot 287"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "981",
+            "d": 3
+          }
+        },
+        "math": "981=3\\cdot 327"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "773",
+            "d": 3,
+            "r": 2
+          }
+        },
+        "math": "773=3\\cdot 257+2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L1/golden/2/multi-select",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.select.prompt.2",
+      "params": {
+        "d": 3
+      }
+    },
+    "params": {
+      "kind": "select",
+      "d": 3,
+      "numbers": [
+        907,
+        507,
+        549,
+        168,
+        889
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "907",
+          "correct": false,
+          "errorType": "div-remainder"
+        },
+        {
+          "display": "507",
+          "correct": true
+        },
+        {
+          "display": "549",
+          "correct": true
+        },
+        {
+          "display": "168",
+          "correct": true
+        },
+        {
+          "display": "889",
+          "correct": false,
+          "errorType": "div-last-digit-3"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "div.rule.3"
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 3
+        }
+      },
+      "div-last-digit-3": {
+        "key": "hint.div-last-digit-3",
+        "params": {
+          "d": 3
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.3"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "907",
+            "d": 3,
+            "r": 1
+          }
+        },
+        "math": "907=3\\cdot 302+1"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "507",
+            "d": 3
+          }
+        },
+        "math": "507=3\\cdot 169"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "549",
+            "d": 3
+          }
+        },
+        "math": "549=3\\cdot 183"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "168",
+            "d": 3
+          }
+        },
+        "math": "168=3\\cdot 56"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "889",
+            "d": 3,
+            "r": 1
+          }
+        },
+        "math": "889=3\\cdot 296+1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L1/golden/3/multi-select",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.select.prompt.3",
+      "params": {
+        "d": 9
+      }
+    },
+    "params": {
+      "kind": "select",
+      "d": 9,
+      "numbers": [
+        351,
+        150,
+        630,
+        333,
+        445
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "351",
+          "correct": true
+        },
+        {
+          "display": "150",
+          "correct": false,
+          "errorType": "div-sum-3-not-9"
+        },
+        {
+          "display": "630",
+          "correct": true
+        },
+        {
+          "display": "333",
+          "correct": true
+        },
+        {
+          "display": "445",
+          "correct": false,
+          "errorType": "div-remainder"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "div.rule.9"
+      },
+      "div-sum-3-not-9": {
+        "key": "hint.div-sum-3-not-9",
+        "params": {
+          "d": 9
+        }
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 9
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.9"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "351",
+            "d": 9
+          }
+        },
+        "math": "351=9\\cdot 39"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "150",
+            "d": 9,
+            "r": 6
+          }
+        },
+        "math": "150=9\\cdot 16+6"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "630",
+            "d": 9
+          }
+        },
+        "math": "630=9\\cdot 70"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "333",
+            "d": 9
+          }
+        },
+        "math": "333=9\\cdot 37"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "445",
+            "d": 9,
+            "r": 4
+          }
+        },
+        "math": "445=9\\cdot 49+4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L2/golden/1/multi-select",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.select.prompt.3",
+      "params": {
+        "d": 4
+      }
+    },
+    "params": {
+      "kind": "select",
+      "d": 4,
+      "numbers": [
+        2729,
+        3856,
+        1175,
+        7744,
+        8305,
+        9474
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "2729",
+          "correct": false,
+          "errorType": "div-remainder"
+        },
+        {
+          "display": "3856",
+          "correct": true
+        },
+        {
+          "display": "1175",
+          "correct": false,
+          "errorType": "div-remainder"
+        },
+        {
+          "display": "7744",
+          "correct": true
+        },
+        {
+          "display": "8305",
+          "correct": false,
+          "errorType": "div-remainder"
+        },
+        {
+          "display": "9474",
+          "correct": false,
+          "errorType": "div-even-not-4"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "div.rule.4"
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 4
+        }
+      },
+      "div-even-not-4": {
+        "key": "hint.div-even-not-4",
+        "params": {
+          "d": 4
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.4"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "2729",
+            "d": 4,
+            "r": 1
+          }
+        },
+        "math": "2729=4\\cdot 682+1"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "3856",
+            "d": 4
+          }
+        },
+        "math": "3856=4\\cdot 964"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "1175",
+            "d": 4,
+            "r": 3
+          }
+        },
+        "math": "1175=4\\cdot 293+3"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "7744",
+            "d": 4
+          }
+        },
+        "math": "7744=4\\cdot 1936"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "8305",
+            "d": 4,
+            "r": 1
+          }
+        },
+        "math": "8305=4\\cdot 2076+1"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "9474",
+            "d": 4,
+            "r": 2
+          }
+        },
+        "math": "9474=4\\cdot 2368+2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L2/golden/2/multi-select",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.select.prompt.1",
+      "params": {
+        "d": 6
+      }
+    },
+    "params": {
+      "kind": "select",
+      "d": 6,
+      "numbers": [
+        4434,
+        7593,
+        2720,
+        390,
+        8318,
+        480
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "4434",
+          "correct": true
+        },
+        {
+          "display": "7593",
+          "correct": false,
+          "errorType": "div-one-factor"
+        },
+        {
+          "display": "2720",
+          "correct": false,
+          "errorType": "div-one-factor"
+        },
+        {
+          "display": "390",
+          "correct": true
+        },
+        {
+          "display": "8318",
+          "correct": false,
+          "errorType": "div-one-factor"
+        },
+        {
+          "display": "480",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "div.rule.6"
+      },
+      "div-one-factor": {
+        "key": "hint.div-one-factor",
+        "params": {
+          "d": 6
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.6"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "4434",
+            "d": 6
+          }
+        },
+        "math": "4434=6\\cdot 739"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "7593",
+            "d": 6,
+            "r": 3
+          }
+        },
+        "math": "7593=6\\cdot 1265+3"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "2720",
+            "d": 6,
+            "r": 2
+          }
+        },
+        "math": "2720=6\\cdot 453+2"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "390",
+            "d": 6
+          }
+        },
+        "math": "390=6\\cdot 65"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "8318",
+            "d": 6,
+            "r": 2
+          }
+        },
+        "math": "8318=6\\cdot 1386+2"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "480",
+            "d": 6
+          }
+        },
+        "math": "480=6\\cdot 80"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L2/golden/3/multi-select",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.select.prompt.3",
+      "params": {
+        "d": 6
+      }
+    },
+    "params": {
+      "kind": "select",
+      "d": 6,
+      "numbers": [
+        424,
+        4692,
+        5305,
+        7284,
+        6242,
+        3624
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "424",
+          "correct": false,
+          "errorType": "div-one-factor"
+        },
+        {
+          "display": "4692",
+          "correct": true
+        },
+        {
+          "display": "5305",
+          "correct": false,
+          "errorType": "div-remainder"
+        },
+        {
+          "display": "7284",
+          "correct": true
+        },
+        {
+          "display": "6242",
+          "correct": false,
+          "errorType": "div-one-factor"
+        },
+        {
+          "display": "3624",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "div.rule.6"
+      },
+      "div-one-factor": {
+        "key": "hint.div-one-factor",
+        "params": {
+          "d": 6
+        }
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 6
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.6"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "424",
+            "d": 6,
+            "r": 4
+          }
+        },
+        "math": "424=6\\cdot 70+4"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "4692",
+            "d": 6
+          }
+        },
+        "math": "4692=6\\cdot 782"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "5305",
+            "d": 6,
+            "r": 1
+          }
+        },
+        "math": "5305=6\\cdot 884+1"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "7284",
+            "d": 6
+          }
+        },
+        "math": "7284=6\\cdot 1214"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "6242",
+            "d": 6,
+            "r": 2
+          }
+        },
+        "math": "6242=6\\cdot 1040+2"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "3624",
+            "d": 6
+          }
+        },
+        "math": "3624=6\\cdot 604"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L3/golden/1/multi-select",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.select.prompt.2",
+      "params": {
+        "d": 11
+      }
+    },
+    "params": {
+      "kind": "select",
+      "d": 11,
+      "numbers": [
+        7304,
+        7955,
+        3170,
+        4175,
+        7667,
+        6589
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "7304",
+          "correct": true
+        },
+        {
+          "display": "7955",
+          "correct": false,
+          "errorType": "div-remainder"
+        },
+        {
+          "display": "3170",
+          "correct": false,
+          "errorType": "div-11-sum"
+        },
+        {
+          "display": "4175",
+          "correct": false,
+          "errorType": "div-remainder"
+        },
+        {
+          "display": "7667",
+          "correct": true
+        },
+        {
+          "display": "6589",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "div.rule.11"
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 11
+        }
+      },
+      "div-11-sum": {
+        "key": "hint.div-11-sum",
+        "params": {
+          "d": 11
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.11"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "7304",
+            "d": 11
+          }
+        },
+        "math": "7304=11\\cdot 664"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "7955",
+            "d": 11,
+            "r": 2
+          }
+        },
+        "math": "7955=11\\cdot 723+2"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "3170",
+            "d": 11,
+            "r": 2
+          }
+        },
+        "math": "3170=11\\cdot 288+2"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "4175",
+            "d": 11,
+            "r": 6
+          }
+        },
+        "math": "4175=11\\cdot 379+6"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "7667",
+            "d": 11
+          }
+        },
+        "math": "7667=11\\cdot 697"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "6589",
+            "d": 11
+          }
+        },
+        "math": "6589=11\\cdot 599"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L3/golden/2/multi-select",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.select.prompt.1",
+      "params": {
+        "d": 11
+      }
+    },
+    "params": {
+      "kind": "select",
+      "d": 11,
+      "numbers": [
+        4099,
+        2839,
+        110,
+        853,
+        242,
+        6178
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "4099",
+          "correct": false,
+          "errorType": "div-11-sum"
+        },
+        {
+          "display": "2839",
+          "correct": false,
+          "errorType": "div-11-sum"
+        },
+        {
+          "display": "110",
+          "correct": true
+        },
+        {
+          "display": "853",
+          "correct": false,
+          "errorType": "div-remainder"
+        },
+        {
+          "display": "242",
+          "correct": true
+        },
+        {
+          "display": "6178",
+          "correct": false,
+          "errorType": "div-11-sum"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "div.rule.11"
+      },
+      "div-11-sum": {
+        "key": "hint.div-11-sum",
+        "params": {
+          "d": 11
+        }
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 11
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.11"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "4099",
+            "d": 11,
+            "r": 7
+          }
+        },
+        "math": "4099=11\\cdot 372+7"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "2839",
+            "d": 11,
+            "r": 1
+          }
+        },
+        "math": "2839=11\\cdot 258+1"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "110",
+            "d": 11
+          }
+        },
+        "math": "110=11\\cdot 10"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "853",
+            "d": 11,
+            "r": 6
+          }
+        },
+        "math": "853=11\\cdot 77+6"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "242",
+            "d": 11
+          }
+        },
+        "math": "242=11\\cdot 22"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "6178",
+            "d": 11,
+            "r": 7
+          }
+        },
+        "math": "6178=11\\cdot 561+7"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L3/golden/3/multi-select",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.select.prompt.3",
+      "params": {
+        "d": 8
+      }
+    },
+    "params": {
+      "kind": "select",
+      "d": 8,
+      "numbers": [
+        6416,
+        5004,
+        8857,
+        5064,
+        1416,
+        9405
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "6416",
+          "correct": true
+        },
+        {
+          "display": "5004",
+          "correct": false,
+          "errorType": "div-4-not-8"
+        },
+        {
+          "display": "8857",
+          "correct": false,
+          "errorType": "div-remainder"
+        },
+        {
+          "display": "5064",
+          "correct": true
+        },
+        {
+          "display": "1416",
+          "correct": true
+        },
+        {
+          "display": "9405",
+          "correct": false,
+          "errorType": "div-remainder"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "div.rule.8"
+      },
+      "div-4-not-8": {
+        "key": "hint.div-4-not-8",
+        "params": {
+          "d": 8
+        }
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 8
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.8"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "6416",
+            "d": 8
+          }
+        },
+        "math": "6416=8\\cdot 802"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "5004",
+            "d": 8,
+            "r": 4
+          }
+        },
+        "math": "5004=8\\cdot 625+4"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "8857",
+            "d": 8,
+            "r": 1
+          }
+        },
+        "math": "8857=8\\cdot 1107+1"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "5064",
+            "d": 8
+          }
+        },
+        "math": "5064=8\\cdot 633"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "1416",
+            "d": 8
+          }
+        },
+        "math": "1416=8\\cdot 177"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "9405",
+            "d": 8,
+            "r": 5
+          }
+        },
+        "math": "9405=8\\cdot 1175+5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L4/golden/1/multi-select",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.select.prompt.2",
+      "params": {
+        "d": 15
+      }
+    },
+    "params": {
+      "kind": "select",
+      "d": 15,
+      "numbers": [
+        2221,
+        7908,
+        7515,
+        3465,
+        1900,
+        3255
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "2221",
+          "correct": false,
+          "errorType": "div-remainder"
+        },
+        {
+          "display": "7908",
+          "correct": false,
+          "errorType": "div-one-factor"
+        },
+        {
+          "display": "7515",
+          "correct": true
+        },
+        {
+          "display": "3465",
+          "correct": true
+        },
+        {
+          "display": "1900",
+          "correct": false,
+          "errorType": "div-one-factor"
+        },
+        {
+          "display": "3255",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "div.rule.15"
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 15
+        }
+      },
+      "div-one-factor": {
+        "key": "hint.div-one-factor",
+        "params": {
+          "d": 15
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.15"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "2221",
+            "d": 15,
+            "r": 1
+          }
+        },
+        "math": "2221=15\\cdot 148+1"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "7908",
+            "d": 15,
+            "r": 3
+          }
+        },
+        "math": "7908=15\\cdot 527+3"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "7515",
+            "d": 15
+          }
+        },
+        "math": "7515=15\\cdot 501"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "3465",
+            "d": 15
+          }
+        },
+        "math": "3465=15\\cdot 231"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "1900",
+            "d": 15,
+            "r": 10
+          }
+        },
+        "math": "1900=15\\cdot 126+10"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "3255",
+            "d": 15
+          }
+        },
+        "math": "3255=15\\cdot 217"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L4/golden/2/multi-select",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.select.prompt.3",
+      "params": {
+        "d": 12
+      }
+    },
+    "params": {
+      "kind": "select",
+      "d": 12,
+      "numbers": [
+        3260,
+        7981,
+        3324,
+        5585,
+        9750,
+        1044
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "3260",
+          "correct": false,
+          "errorType": "div-one-factor"
+        },
+        {
+          "display": "7981",
+          "correct": false,
+          "errorType": "div-remainder"
+        },
+        {
+          "display": "3324",
+          "correct": true
+        },
+        {
+          "display": "5585",
+          "correct": false,
+          "errorType": "div-remainder"
+        },
+        {
+          "display": "9750",
+          "correct": false,
+          "errorType": "div-one-factor"
+        },
+        {
+          "display": "1044",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "div.rule.12"
+      },
+      "div-one-factor": {
+        "key": "hint.div-one-factor",
+        "params": {
+          "d": 12
+        }
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 12
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.12"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "3260",
+            "d": 12,
+            "r": 8
+          }
+        },
+        "math": "3260=12\\cdot 271+8"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "7981",
+            "d": 12,
+            "r": 1
+          }
+        },
+        "math": "7981=12\\cdot 665+1"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "3324",
+            "d": 12
+          }
+        },
+        "math": "3324=12\\cdot 277"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "5585",
+            "d": 12,
+            "r": 5
+          }
+        },
+        "math": "5585=12\\cdot 465+5"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "9750",
+            "d": 12,
+            "r": 6
+          }
+        },
+        "math": "9750=12\\cdot 812+6"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "1044",
+            "d": 12
+          }
+        },
+        "math": "1044=12\\cdot 87"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L4/golden/3/multi-select",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.select.prompt.2",
+      "params": {
+        "d": 12
+      }
+    },
+    "params": {
+      "kind": "select",
+      "d": 12,
+      "numbers": [
+        8851,
+        5422,
+        852,
+        9988,
+        8724,
+        7944
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "8851",
+          "correct": false,
+          "errorType": "div-remainder"
+        },
+        {
+          "display": "5422",
+          "correct": false,
+          "errorType": "div-remainder"
+        },
+        {
+          "display": "852",
+          "correct": true
+        },
+        {
+          "display": "9988",
+          "correct": false,
+          "errorType": "div-one-factor"
+        },
+        {
+          "display": "8724",
+          "correct": true
+        },
+        {
+          "display": "7944",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "div.rule.12"
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 12
+        }
+      },
+      "div-one-factor": {
+        "key": "hint.div-one-factor",
+        "params": {
+          "d": 12
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.12"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "8851",
+            "d": 12,
+            "r": 7
+          }
+        },
+        "math": "8851=12\\cdot 737+7"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "5422",
+            "d": 12,
+            "r": 10
+          }
+        },
+        "math": "5422=12\\cdot 451+10"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "852",
+            "d": 12
+          }
+        },
+        "math": "852=12\\cdot 71"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "9988",
+            "d": 12,
+            "r": 4
+          }
+        },
+        "math": "9988=12\\cdot 832+4"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "8724",
+            "d": 12
+          }
+        },
+        "math": "8724=12\\cdot 727"
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "7944",
+            "d": 12
+          }
+        },
+        "math": "7944=12\\cdot 662"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L0/golden/1",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.choice.prompt.1",
+      "params": {
+        "d": 2
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "d": 2,
+      "numbers": [
+        412,
+        215,
+        471,
+        551
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 412,
+        "den": 1
+      },
+      "display": "412",
+      "math": "412",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "215",
+        "math": "215",
+        "errorType": "div-wrong-digit"
+      },
+      {
+        "display": "471",
+        "math": "471",
+        "errorType": "div-wrong-digit"
+      },
+      {
+        "display": "551",
+        "math": "551",
+        "errorType": "div-remainder"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "div.rule.2"
+      },
+      "div-wrong-digit": {
+        "key": "hint.div-wrong-digit",
+        "params": {
+          "d": 2
+        }
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 2
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.2"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "412",
+            "d": 2
+          }
+        },
+        "math": "412=2\\cdot 206"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "215",
+            "d": 2,
+            "r": 1
+          }
+        },
+        "math": "215=2\\cdot 107+1"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "471",
+            "d": 2,
+            "r": 1
+          }
+        },
+        "math": "471=2\\cdot 235+1"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "551",
+            "d": 2,
+            "r": 1
+          }
+        },
+        "math": "551=2\\cdot 275+1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L1/golden/1",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.choice.prompt.1",
+      "params": {
+        "d": 3
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "d": 3,
+      "numbers": [
+        624,
+        859,
+        833,
+        565
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 624,
+        "den": 1
+      },
+      "display": "624",
+      "math": "624",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "859",
+        "math": "859",
+        "errorType": "div-last-digit-3"
+      },
+      {
+        "display": "833",
+        "math": "833",
+        "errorType": "div-last-digit-3"
+      },
+      {
+        "display": "565",
+        "math": "565",
+        "errorType": "div-remainder"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "div.rule.3"
+      },
+      "div-last-digit-3": {
+        "key": "hint.div-last-digit-3",
+        "params": {
+          "d": 3
+        }
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 3
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.3"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "624",
+            "d": 3
+          }
+        },
+        "math": "624=3\\cdot 208"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "859",
+            "d": 3,
+            "r": 1
+          }
+        },
+        "math": "859=3\\cdot 286+1"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "833",
+            "d": 3,
+            "r": 2
+          }
+        },
+        "math": "833=3\\cdot 277+2"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "565",
+            "d": 3,
+            "r": 1
+          }
+        },
+        "math": "565=3\\cdot 188+1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L2/golden/1",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.choice.prompt.3",
+      "params": {
+        "d": 4
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "d": 4,
+      "numbers": [
+        4624,
+        3858,
+        9474,
+        2729
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4624,
+        "den": 1
+      },
+      "display": "4624",
+      "math": "4624",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3858",
+        "math": "3858",
+        "errorType": "div-even-not-4"
+      },
+      {
+        "display": "9474",
+        "math": "9474",
+        "errorType": "div-even-not-4"
+      },
+      {
+        "display": "2729",
+        "math": "2729",
+        "errorType": "div-remainder"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "div.rule.4"
+      },
+      "div-even-not-4": {
+        "key": "hint.div-even-not-4",
+        "params": {
+          "d": 4
+        }
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 4
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.4"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "4624",
+            "d": 4
+          }
+        },
+        "math": "4624=4\\cdot 1156"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "3858",
+            "d": 4,
+            "r": 2
+          }
+        },
+        "math": "3858=4\\cdot 964+2"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "9474",
+            "d": 4,
+            "r": 2
+          }
+        },
+        "math": "9474=4\\cdot 2368+2"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "2729",
+            "d": 4,
+            "r": 1
+          }
+        },
+        "math": "2729=4\\cdot 682+1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L3/golden/1",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.choice.prompt.2",
+      "params": {
+        "d": 11
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "d": 11,
+      "numbers": [
+        5368,
+        7301,
+        3170,
+        7955
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5368,
+        "den": 1
+      },
+      "display": "5368",
+      "math": "5368",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "7301",
+        "math": "7301",
+        "errorType": "div-11-sum"
+      },
+      {
+        "display": "3170",
+        "math": "3170",
+        "errorType": "div-11-sum"
+      },
+      {
+        "display": "7955",
+        "math": "7955",
+        "errorType": "div-remainder"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "div.rule.11"
+      },
+      "div-11-sum": {
+        "key": "hint.div-11-sum",
+        "params": {
+          "d": 11
+        }
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 11
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.11"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "5368",
+            "d": 11
+          }
+        },
+        "math": "5368=11\\cdot 488"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "7301",
+            "d": 11,
+            "r": 8
+          }
+        },
+        "math": "7301=11\\cdot 663+8"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "3170",
+            "d": 11,
+            "r": 2
+          }
+        },
+        "math": "3170=11\\cdot 288+2"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "7955",
+            "d": 11,
+            "r": 2
+          }
+        },
+        "math": "7955=11\\cdot 723+2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L4/golden/1",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.choice.prompt.1",
+      "params": {
+        "d": 15
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "d": 15,
+      "numbers": [
+        9060,
+        7908,
+        1900,
+        1686
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 9060,
+        "den": 1
+      },
+      "display": "9060",
+      "math": "9060",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "7908",
+        "math": "7908",
+        "errorType": "div-one-factor"
+      },
+      {
+        "display": "1900",
+        "math": "1900",
+        "errorType": "div-one-factor"
+      },
+      {
+        "display": "1686",
+        "math": "1686",
+        "errorType": "div-one-factor"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "div.rule.15"
+      },
+      "div-one-factor": {
+        "key": "hint.div-one-factor",
+        "params": {
+          "d": 15
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.15"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "9060",
+            "d": 15
+          }
+        },
+        "math": "9060=15\\cdot 604"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "7908",
+            "d": 15,
+            "r": 3
+          }
+        },
+        "math": "7908=15\\cdot 527+3"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "1900",
+            "d": 15,
+            "r": 10
+          }
+        },
+        "math": "1900=15\\cdot 126+10"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "1686",
+            "d": 15,
+            "r": 6
+          }
+        },
+        "math": "1686=15\\cdot 112+6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L0/golden/1/true-false",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.choice.prompt.1",
+      "params": {
+        "d": 2
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "d": 2,
+      "numbers": [
+        412,
+        215,
+        471,
+        551
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 412,
+        "den": 1
+      },
+      "display": "412",
+      "math": "412",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "215",
+        "math": "215",
+        "errorType": "div-wrong-digit"
+      },
+      {
+        "display": "471",
+        "math": "471",
+        "errorType": "div-wrong-digit"
+      },
+      {
+        "display": "551",
+        "math": "551",
+        "errorType": "div-remainder"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "div.rule.2"
+      },
+      "div-wrong-digit": {
+        "key": "hint.div-wrong-digit",
+        "params": {
+          "d": 2
+        }
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 2
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.2"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "412",
+            "d": 2
+          }
+        },
+        "math": "412=2\\cdot 206"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "215",
+            "d": 2,
+            "r": 1
+          }
+        },
+        "math": "215=2\\cdot 107+1"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "471",
+            "d": 2,
+            "r": 1
+          }
+        },
+        "math": "471=2\\cdot 235+1"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "551",
+            "d": 2,
+            "r": 1
+          }
+        },
+        "math": "551=2\\cdot 275+1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L1/golden/1/true-false",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.choice.prompt.1",
+      "params": {
+        "d": 3
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "d": 3,
+      "numbers": [
+        624,
+        859,
+        833,
+        565
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 624,
+        "den": 1
+      },
+      "display": "624",
+      "math": "624",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "859",
+        "math": "859",
+        "errorType": "div-last-digit-3"
+      },
+      {
+        "display": "833",
+        "math": "833",
+        "errorType": "div-last-digit-3"
+      },
+      {
+        "display": "565",
+        "math": "565",
+        "errorType": "div-remainder"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "div.rule.3"
+      },
+      "div-last-digit-3": {
+        "key": "hint.div-last-digit-3",
+        "params": {
+          "d": 3
+        }
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 3
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.3"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "624",
+            "d": 3
+          }
+        },
+        "math": "624=3\\cdot 208"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "859",
+            "d": 3,
+            "r": 1
+          }
+        },
+        "math": "859=3\\cdot 286+1"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "833",
+            "d": 3,
+            "r": 2
+          }
+        },
+        "math": "833=3\\cdot 277+2"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "565",
+            "d": 3,
+            "r": 1
+          }
+        },
+        "math": "565=3\\cdot 188+1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L2/golden/1/true-false",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.choice.prompt.3",
+      "params": {
+        "d": 4
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "d": 4,
+      "numbers": [
+        4624,
+        3858,
+        9474,
+        2729
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4624,
+        "den": 1
+      },
+      "display": "4624",
+      "math": "4624",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3858",
+        "math": "3858",
+        "errorType": "div-even-not-4"
+      },
+      {
+        "display": "9474",
+        "math": "9474",
+        "errorType": "div-even-not-4"
+      },
+      {
+        "display": "2729",
+        "math": "2729",
+        "errorType": "div-remainder"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "div.rule.4"
+      },
+      "div-even-not-4": {
+        "key": "hint.div-even-not-4",
+        "params": {
+          "d": 4
+        }
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 4
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.4"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "4624",
+            "d": 4
+          }
+        },
+        "math": "4624=4\\cdot 1156"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "3858",
+            "d": 4,
+            "r": 2
+          }
+        },
+        "math": "3858=4\\cdot 964+2"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "9474",
+            "d": 4,
+            "r": 2
+          }
+        },
+        "math": "9474=4\\cdot 2368+2"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "2729",
+            "d": 4,
+            "r": 1
+          }
+        },
+        "math": "2729=4\\cdot 682+1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L3/golden/1/true-false",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.choice.prompt.2",
+      "params": {
+        "d": 11
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "d": 11,
+      "numbers": [
+        5368,
+        7301,
+        3170,
+        7955
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5368,
+        "den": 1
+      },
+      "display": "5368",
+      "math": "5368",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "7301",
+        "math": "7301",
+        "errorType": "div-11-sum"
+      },
+      {
+        "display": "3170",
+        "math": "3170",
+        "errorType": "div-11-sum"
+      },
+      {
+        "display": "7955",
+        "math": "7955",
+        "errorType": "div-remainder"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "div.rule.11"
+      },
+      "div-11-sum": {
+        "key": "hint.div-11-sum",
+        "params": {
+          "d": 11
+        }
+      },
+      "div-remainder": {
+        "key": "hint.div-remainder",
+        "params": {
+          "d": 11
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.11"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "5368",
+            "d": 11
+          }
+        },
+        "math": "5368=11\\cdot 488"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "7301",
+            "d": 11,
+            "r": 8
+          }
+        },
+        "math": "7301=11\\cdot 663+8"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "3170",
+            "d": 11,
+            "r": 2
+          }
+        },
+        "math": "3170=11\\cdot 288+2"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "7955",
+            "d": 11,
+            "r": 2
+          }
+        },
+        "math": "7955=11\\cdot 723+2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisibility/L4/golden/1/true-false",
+    "generator": "integers.divisibility",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "divisibility",
+      "divisors",
+      "multiples"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4"
+    ],
+    "prompt": {
+      "key": "div.choice.prompt.1",
+      "params": {
+        "d": 15
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "d": 15,
+      "numbers": [
+        9060,
+        7908,
+        1900,
+        1686
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 9060,
+        "den": 1
+      },
+      "display": "9060",
+      "math": "9060",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "7908",
+        "math": "7908",
+        "errorType": "div-one-factor"
+      },
+      {
+        "display": "1900",
+        "math": "1900",
+        "errorType": "div-one-factor"
+      },
+      {
+        "display": "1686",
+        "math": "1686",
+        "errorType": "div-one-factor"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "div.rule.15"
+      },
+      "div-one-factor": {
+        "key": "hint.div-one-factor",
+        "params": {
+          "d": 15
+        }
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "div.rule.15"
+        }
+      },
+      {
+        "message": {
+          "key": "div.step.yes",
+          "params": {
+            "n": "9060",
+            "d": 15
+          }
+        },
+        "math": "9060=15\\cdot 604"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "7908",
+            "d": 15,
+            "r": 3
+          }
+        },
+        "math": "7908=15\\cdot 527+3"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "1900",
+            "d": 15,
+            "r": 10
+          }
+        },
+        "math": "1900=15\\cdot 126+10"
+      },
+      {
+        "message": {
+          "key": "div.step.no",
+          "params": {
+            "n": "1686",
+            "d": 15,
+            "r": 6
+          }
+        },
+        "math": "1686=15\\cdot 112+6"
+      }
+    ]
+  }
+]

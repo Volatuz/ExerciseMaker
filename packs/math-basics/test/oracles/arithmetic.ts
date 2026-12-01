@@ -2,7 +2,21 @@
 import type { Oracle } from "@exammaker/verify";
 import { Q, same } from "./exact.js";
 
-/** params: { kind: "greatest" | "least" | "position", numbers: (number | string)[], k? }. Numbers may be "a/b" or decimals. */
+/** The shown items are the given numbers, in the given order, and the answer lists them from least to greatest (or reversed). */
+function orderCheck(inst: Parameters<Oracle>[0], xs: Q[], ordered: Q[], direction: string | undefined): string | null {
+  const a = inst.answer;
+  if (a.kind !== "order") return `expected an order answer, got ${a.kind}`;
+  const shown = a.items.map((x) => Q.of(x.display.replace(/−/g, "-")));
+  if (shown.length !== xs.length || shown.some((v, i) => !v.eq(xs[i]!))) return "items differ from the given numbers";
+  const want = direction === "asc" ? ordered : direction === "desc" ? [...ordered].reverse() : null;
+  if (!want) return `bad direction ${direction}`;
+  return a.order.every((k, pos) => shown[k]!.eq(want[pos]!)) ? null : `wrong order ${a.order.join(",")}`;
+}
+
+/**
+ * params: { kind: "greatest" | "least" | "position" | "order", numbers: (number | string)[], k?, direction? }.
+ * Numbers may be "a/b" or decimals.
+ */
 export const compareOracle: Oracle = (inst) => {
   const p = inst.params as { kind: string; numbers: (number | string)[]; k?: number };
   const xs = p.numbers.map((v) => Q.of(v));
@@ -15,6 +29,7 @@ export const compareOracle: Oracle = (inst) => {
     ordered.push(pool.splice(m, 1)[0]!);
   }
   if (new Set(xs.map(String)).size !== xs.length) return "numbers are not distinct";
+  if (p.kind === "order") return orderCheck(inst, xs, ordered, (p as { direction?: string }).direction);
   const expected = p.kind === "greatest" ? ordered[ordered.length - 1]! : p.kind === "least" ? ordered[0]! : ordered[(p.k ?? 0) - 1];
   if (!expected) return `bad kind/k ${p.kind}/${p.k}`;
   return same(inst, expected);
@@ -24,6 +39,7 @@ const qs = (v: unknown) => Q.of(String(v));
 
 /** params: { left: [a, b], right: [x | null, y | null] }: the missing term from equal cross products. */
 export const equivalentOracle: Oracle = (inst) => {
+  if (inst.params.kind === "select") return selectEquivalentOracle(inst);
   const p = inst.params as { left: [number, number]; right: [number | null, number | null] };
   const [a, b] = p.left.map(qs) as [Q, Q];
   const [x, y] = p.right;
@@ -57,7 +73,37 @@ export const fractionWordOracle: Oracle = (inst) => {
   }
 };
 
-export const fractionToDecimalOracle: Oracle = (inst) => same(inst, qs(inst.params.n).div(qs(inst.params.d)));
+/** Multi-select: an option is right exactly when it has the value of the given fraction (cross products). */
+function selectEquivalentOracle(inst: Parameters<Oracle>[0]): string | null {
+  const p = inst.params as { given: [number, number]; options: [number, number][] };
+  const a = inst.answer;
+  if (a.kind !== "select") return `expected a select answer, got ${a.kind}`;
+  if (a.options.length !== p.options.length) return "options differ from params";
+  for (const [i, o] of a.options.entries()) {
+    const [c, d] = p.options[i]!;
+    if (o.display !== `${c}/${d}`) return `option ${i} shows ${o.display}, params say ${c}/${d}`;
+    const equal = BigInt(c) * BigInt(p.given[1]) === BigInt(d) * BigInt(p.given[0]);
+    if (o.correct !== equal) return `option ${o.display} is marked ${o.correct ? "right" : "wrong"}`;
+  }
+  return null;
+}
+
+/** Match: each fraction is paired with the decimal equal to it; the one decimal left over equals none. */
+function matchDecimalsOracle(inst: Parameters<Oracle>[0]): string | null {
+  const p = inst.params as { fractions: string[]; decimals: string[] };
+  const a = inst.answer;
+  if (a.kind !== "match") return `expected a match answer, got ${a.kind}`;
+  const fs = p.fractions.map(qs), ds = p.decimals.map(qs);
+  if (a.left.some((x, i) => !Q.of(x.display).eq(fs[i]!)) || a.right.some((x, i) => !Q.of(x.display).eq(ds[i]!))) return "items differ from params";
+  for (const [i, f] of fs.entries()) {
+    const hits = ds.flatMap((d, k) => (d.eq(f) ? [k] : []));
+    if (hits.length !== 1 || hits[0] !== a.pairs[i]) return `fraction ${p.fractions[i]} should pair with decimal ${hits.join("/")}, answer says ${a.pairs[i]}`;
+  }
+  if (ds.filter((d) => !fs.some((f) => f.eq(d))).length !== ds.length - fs.length) return "the decoy equals a fraction";
+  return null;
+}
+
+export const fractionToDecimalOracle: Oracle = (inst) => (inst.params.kind === "match" ? matchDecimalsOracle(inst) : same(inst, qs(inst.params.n).div(qs(inst.params.d))));
 export const decimalToFractionOracle: Oracle = (inst) => same(inst, qs(inst.params.x));
 
 /** Place value read off the digit string. */

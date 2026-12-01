@@ -868,5 +868,262 @@
         "math": "\\frac{9}{5}"
       }
     ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.compare/L0/golden/1/order",
+    "generator": "fractions.compare",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "order",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.2"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.desc.2"
+    },
+    "params": {
+      "kind": "order",
+      "direction": "desc",
+      "form": "same-den",
+      "numbers": [
+        "3/6",
+        "2/6",
+        "1/6",
+        "5/6"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "3/6",
+          "math": "\\frac{3}{6}"
+        },
+        {
+          "display": "2/6",
+          "math": "\\frac{2}{6}"
+        },
+        {
+          "display": "1/6",
+          "math": "\\frac{1}{6}"
+        },
+        {
+          "display": "5/6",
+          "math": "\\frac{5}{6}"
+        }
+      ],
+      "order": [
+        3,
+        0,
+        1,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.frac"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.frac.step.same-den"
+        }
+      },
+      {
+        "message": {
+          "key": "cmp.frac.step.order"
+        },
+        "math": "\\frac{1}{6}<\\frac{2}{6}<\\frac{3}{6}<\\frac{5}{6}"
+      },
+      {
+        "message": {
+          "key": "cmp.step.reverse"
+        },
+        "math": "\\frac{5}{6}>\\frac{3}{6}>\\frac{2}{6}>\\frac{1}{6}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.compare/L1/golden/1/order",
+    "generator": "fractions.compare",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "order",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.2"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.asc.2"
+    },
+    "params": {
+      "kind": "order",
+      "direction": "asc",
+      "form": "different",
+      "numbers": [
+        "6/11",
+        "5/8",
+        "5/11",
+        "1/2"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "6/11",
+          "math": "\\frac{6}{11}"
+        },
+        {
+          "display": "5/8",
+          "math": "\\frac{5}{8}"
+        },
+        {
+          "display": "5/11",
+          "math": "\\frac{5}{11}"
+        },
+        {
+          "display": "1/2",
+          "math": "\\frac{1}{2}"
+        }
+      ],
+      "order": [
+        2,
+        3,
+        0,
+        1
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.frac"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.frac.step.common",
+          "params": {
+            "d": 88
+          }
+        },
+        "math": "\\frac{48}{88},\\quad \\frac{55}{88},\\quad \\frac{40}{88},\\quad \\frac{44}{88}"
+      },
+      {
+        "message": {
+          "key": "cmp.frac.step.order"
+        },
+        "math": "\\frac{5}{11}<\\frac{1}{2}<\\frac{6}{11}<\\frac{5}{8}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.compare/L2/golden/1/order",
+    "generator": "fractions.compare",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "order",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.2"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.desc.1"
+    },
+    "params": {
+      "kind": "order",
+      "direction": "desc",
+      "form": "signed",
+      "numbers": [
+        "-13/12",
+        "6/5",
+        "-7/6",
+        "-1/3"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "−13/12",
+          "math": "-\\frac{13}{12}"
+        },
+        {
+          "display": "6/5",
+          "math": "\\frac{6}{5}"
+        },
+        {
+          "display": "−7/6",
+          "math": "-\\frac{7}{6}"
+        },
+        {
+          "display": "−1/3",
+          "math": "-\\frac{1}{3}"
+        }
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.frac"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.frac.step.common",
+          "params": {
+            "d": 60
+          }
+        },
+        "math": "-\\frac{65}{60},\\quad \\frac{72}{60},\\quad -\\frac{70}{60},\\quad -\\frac{20}{60}"
+      },
+      {
+        "message": {
+          "key": "cmp.frac.step.order"
+        },
+        "math": "-\\frac{7}{6}<-\\frac{13}{12}<-\\frac{1}{3}<\\frac{6}{5}"
+      },
+      {
+        "message": {
+          "key": "cmp.step.reverse"
+        },
+        "math": "\\frac{6}{5}>-\\frac{1}{3}>-\\frac{13}{12}>-\\frac{7}{6}"
+      }
+    ]
   }
 ]

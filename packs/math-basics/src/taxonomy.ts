@@ -10,6 +10,7 @@ export const taxonomy: TaxonomyArea[] = [
     subtopics: [
       { id: "operations", generators: ["integers.add-subtract", "integers.multiply-divide", "integers.order-of-operations"] },
       { id: "order-absolute", generators: ["integers.compare", "integers.absolute-value"] },
+      { id: "divisibility", generators: ["integers.divisibility", "integers.division-remainder"] },
       { id: "powers-roots", generators: ["integers.powers", "integers.roots", "integers.logarithms"] },
     ],
   },
@@ -39,7 +40,10 @@ export const taxonomy: TaxonomyArea[] = [
   },
   {
     id: "measurement",
-    subtopics: [{ id: "length", generators: ["measurement.metric-length", "measurement.imperial-length"] }],
+    subtopics: [
+      { id: "length", generators: ["measurement.metric-length", "measurement.imperial-length"] },
+      { id: "prefixes", generators: ["measurement.metric-prefixes"] },
+    ],
   },
   {
     id: "geometry",
@@ -55,7 +59,7 @@ export const taxonomy: TaxonomyArea[] = [
     subtopics: [
       {
         id: "central-tendency",
-        generators: ["statistics.central-tendency", "statistics.geometric-mean", "statistics.harmonic-mean", "statistics.quadratic-mean"],
+        generators: ["statistics.central-tendency", "statistics.mean-median-mode", "statistics.geometric-mean", "statistics.harmonic-mean", "statistics.quadratic-mean"],
       },
       { id: "dispersion", generators: ["statistics.range"] },
     ],

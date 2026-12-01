@@ -790,5 +790,355 @@
         "math": "\\frac{1}{4}=\\frac{5}{20}"
       }
     ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.equivalent/L0/golden/1/multi-select",
+    "generator": "fractions.equivalent",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "equivalent-fractions",
+      "amplification",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.eq.select.prompt.1"
+    },
+    "math": "\\frac{1}{2}",
+    "params": {
+      "kind": "select",
+      "given": [
+        1,
+        2
+      ],
+      "options": [
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          7,
+          14
+        ]
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "2/4",
+          "math": "\\frac{2}{4}",
+          "correct": true
+        },
+        {
+          "display": "2/3",
+          "math": "\\frac{2}{3}",
+          "correct": false,
+          "errorType": "frac-additive"
+        },
+        {
+          "display": "2/2",
+          "math": "\\frac{2}{2}",
+          "correct": false,
+          "errorType": "frac-one-term"
+        },
+        {
+          "display": "7/14",
+          "math": "\\frac{7}{14}",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.eq"
+      },
+      "frac-one-term": {
+        "key": "hint.frac-one-term"
+      },
+      "frac-additive": {
+        "key": "hint.frac-additive"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.eq.select.step.right"
+        },
+        "math": "\\frac{2}{4}=\\frac{1}{2},\\quad \\frac{7}{14}=\\frac{1}{2}"
+      },
+      {
+        "message": {
+          "key": "frac.eq.select.step.wrong"
+        },
+        "math": "\\frac{2}{2},\\quad \\frac{2}{3}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.equivalent/L1/golden/1/multi-select",
+    "generator": "fractions.equivalent",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "equivalent-fractions",
+      "amplification",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.eq.select.prompt.3"
+    },
+    "math": "\\frac{8}{14}",
+    "params": {
+      "kind": "select",
+      "given": [
+        8,
+        14
+      ],
+      "options": [
+        [
+          5,
+          7
+        ],
+        [
+          24,
+          42
+        ],
+        [
+          32,
+          14
+        ],
+        [
+          8,
+          56
+        ],
+        [
+          4,
+          7
+        ]
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "5/7",
+          "math": "\\frac{5}{7}",
+          "correct": false,
+          "errorType": "frac-one-term"
+        },
+        {
+          "display": "24/42",
+          "math": "\\frac{24}{42}",
+          "correct": true
+        },
+        {
+          "display": "32/14",
+          "math": "\\frac{32}{14}",
+          "correct": false,
+          "errorType": "frac-one-term"
+        },
+        {
+          "display": "8/56",
+          "math": "\\frac{8}{56}",
+          "correct": false,
+          "errorType": "frac-one-term"
+        },
+        {
+          "display": "4/7",
+          "math": "\\frac{4}{7}",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.eq"
+      },
+      "frac-one-term": {
+        "key": "hint.frac-one-term"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.eq.select.step.simplest",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "\\frac{8}{14}=\\frac{4}{7}"
+      },
+      {
+        "message": {
+          "key": "frac.eq.select.step.right"
+        },
+        "math": "\\frac{4}{7},\\quad \\frac{24}{42}=\\frac{4}{7}"
+      },
+      {
+        "message": {
+          "key": "frac.eq.select.step.wrong"
+        },
+        "math": "\\frac{32}{14},\\quad \\frac{8}{56},\\quad \\frac{5}{7}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.equivalent/L2/golden/1/multi-select",
+    "generator": "fractions.equivalent",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "equivalent-fractions",
+      "amplification",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.eq.select.prompt.3"
+    },
+    "math": "\\frac{4}{28}",
+    "params": {
+      "kind": "select",
+      "given": [
+        4,
+        28
+      ],
+      "options": [
+        [
+          16,
+          28
+        ],
+        [
+          6,
+          42
+        ],
+        [
+          1,
+          25
+        ],
+        [
+          7,
+          49
+        ],
+        [
+          4,
+          112
+        ],
+        [
+          1,
+          7
+        ]
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "16/28",
+          "math": "\\frac{16}{28}",
+          "correct": false,
+          "errorType": "frac-one-term"
+        },
+        {
+          "display": "6/42",
+          "math": "\\frac{6}{42}",
+          "correct": true
+        },
+        {
+          "display": "1/25",
+          "math": "\\frac{1}{25}",
+          "correct": false,
+          "errorType": "frac-subtracted"
+        },
+        {
+          "display": "7/49",
+          "math": "\\frac{7}{49}",
+          "correct": true
+        },
+        {
+          "display": "4/112",
+          "math": "\\frac{4}{112}",
+          "correct": false,
+          "errorType": "frac-one-term"
+        },
+        {
+          "display": "1/7",
+          "math": "\\frac{1}{7}",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.eq"
+      },
+      "frac-one-term": {
+        "key": "hint.frac-one-term"
+      },
+      "frac-subtracted": {
+        "key": "hint.frac-subtracted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.eq.select.step.simplest",
+          "params": {
+            "k": 4
+          }
+        },
+        "math": "\\frac{4}{28}=\\frac{1}{7}"
+      },
+      {
+        "message": {
+          "key": "frac.eq.select.step.right"
+        },
+        "math": "\\frac{1}{7},\\quad \\frac{6}{42}=\\frac{1}{7},\\quad \\frac{7}{49}=\\frac{1}{7}"
+      },
+      {
+        "message": {
+          "key": "frac.eq.select.step.wrong"
+        },
+        "math": "\\frac{4}{112},\\quad \\frac{16}{28},\\quad \\frac{1}{25}"
+      }
+    ]
   }
 ]

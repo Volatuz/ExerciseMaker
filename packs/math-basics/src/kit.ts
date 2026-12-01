@@ -4,7 +4,7 @@
  * same way as the answer, and `finish`, which assembles an InstanceBody from the pieces every generator has.
  */
 import { rat, ratLatex, ratText, rational } from "@exammaker/core";
-import type { Distractor, Equivalence, FigureSpec, InstanceBody, MessageRef, Rational, Rng, SolutionStep } from "@exammaker/core";
+import type { Distractor, Equivalence, FigureSpec, InstanceBody, MessageRef, NumberForm, Rational, Rng, SolutionStep } from "@exammaker/core";
 
 const { eq } = rational;
 
@@ -171,6 +171,8 @@ export interface FinishSpec {
   equivalence?: Equivalence;
   /** Tolerance for "decimal" equivalence. */
   tolerance?: number;
+  /** The written form a typed answer must have (e.g. "decimal" when the question asks to write a decimal). */
+  form?: NumberForm;
   candidates: Cand[];
   /** Default: `nearby(answer, fmt)`. */
   fallbacks?: Cand[];
@@ -196,7 +198,15 @@ export function finish(rng: Rng, s: FinishSpec): InstanceBody | null {
     math: s.math,
     figure: s.figure,
     params: s.params,
-    answer: { kind: "rational", value: s.answer, display, math, equivalence: s.equivalence ?? "value", ...(s.tolerance !== undefined && { tolerance: s.tolerance }) },
+    answer: {
+      kind: "rational",
+      value: s.answer,
+      display,
+      math,
+      equivalence: s.equivalence ?? "value",
+      ...(s.tolerance !== undefined && { tolerance: s.tolerance }),
+      ...(s.form !== undefined && { form: s.form }),
+    },
     distractors,
     hints,
     solution: s.solution,
@@ -226,3 +236,41 @@ export const gcd = (a: number, b: number): number => {
   return a;
 };
 export const lcm = (a: number, b: number) => Math.abs(a * b) / gcd(a, b);
+
+/** Sign of a − b for rationals with positive denominators. */
+export const compareRat = (a: Rational, b: Rational) => Math.sign(a.num * b.den - b.num * a.den);
+
+export interface OrderSpec {
+  /** The numbers, in the order they are shown. */
+  values: Rational[];
+  fmt: Fmt;
+  direction: "asc" | "desc";
+  prompt: MessageRef;
+  params: Record<string, unknown>;
+  solution: SolutionStep[];
+  /** Catalog key of the general hint. */
+  hint: string;
+}
+
+/**
+ * An "order" question: put the numbers from least to greatest (asc) or greatest to least (desc). Null (redraw) if
+ * the numbers are already shown in that order, two of them look the same, or one cannot be shown in `fmt`.
+ */
+export function orderBody(s: OrderSpec): InstanceBody | null {
+  const items: { display: string; math: string }[] = [];
+  for (const v of s.values) {
+    const display = show(v, s.fmt), math = showLatex(v, s.fmt);
+    if (display === null || math === null || items.some((x) => x.display === display)) return null;
+    items.push({ display, math });
+  }
+  const sign = s.direction === "asc" ? 1 : -1;
+  const order = s.values.map((_, i) => i).sort((a, b) => sign * compareRat(s.values[a]!, s.values[b]!));
+  if (order.every((k, i) => k === i)) return null;
+  return { prompt: s.prompt, params: s.params, answer: { kind: "order", items, order }, distractors: [], hints: { general: { key: s.hint } }, solution: s.solution };
+}
+
+/** Solution steps for an order question: the list from least to greatest, then (if asked) read backwards. */
+export function orderSteps(first: SolutionStep, asc: Rational[], direction: "asc" | "desc", fmt: Fmt): SolutionStep[] {
+  const tex = (xs: Rational[], rel: string) => xs.map((x) => showLatex(x, fmt)).join(rel);
+  return direction === "asc" ? [{ ...first, math: tex(asc, "<") }] : [{ ...first, math: tex(asc, "<") }, { message: { key: "cmp.step.reverse" }, math: tex([...asc].reverse(), ">") }];
+}

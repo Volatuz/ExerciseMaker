@@ -1,6 +1,5 @@
 {
   "frac.step.simplify": "Simplify the result to lowest terms.",
-
   "frac.eq.prompt.1": "Find the missing number so that the two fractions are equivalent.",
   "frac.eq.prompt.2": "Which number goes in the box?",
   "frac.eq.prompt.3": "Complete the equivalent fraction:",
@@ -10,7 +9,6 @@
   "hint.frac-additive": "Adding the same number to both terms does not give an equivalent fraction; multiply or divide instead.",
   "hint.frac-factor-only": "That is the factor between the denominators (or numerators). Apply it to the other term too.",
   "hint.frac-cross-wrong": "Compare numerator with numerator and denominator with denominator; you mixed them up.",
-
   "frac.simp.prompt.1": "Simplify the fraction to lowest terms.",
   "frac.simp.prompt.2": "Write this fraction in its simplest form.",
   "frac.simp.prompt.3": "Reduce the fraction as much as possible:",
@@ -21,7 +19,6 @@
   "hint.frac-inverted": "Keep the numerator on top and the denominator below.",
   "hint.frac-subtracted": "Subtracting the same number from both terms changes the value of the fraction. Divide instead.",
   "hint.frac-divided-one-term": "Divide both the numerator and the denominator, not just one of them.",
-
   "cmp.frac.prompt.greatest.1": "Which of these fractions is the greatest? {list}",
   "cmp.frac.prompt.greatest.2": "Find the largest fraction: {list}.",
   "cmp.frac.prompt.greatest.3": "Of the fractions {list}, which one has the greatest value?",
@@ -37,7 +34,6 @@
   "hint.frac-bigger-numerator": "Compare the whole fraction, not just the numerators, when the denominators differ.",
   "hint.frac-reversed-order": "That is the other end of the order. Check whether the question asks for the greatest or the least.",
   "hint.frac-compare-misread": "Rewrite all the fractions with the same denominator and compare again.",
-
   "frac.mixed.prompt.to-improper.1": "Write the mixed number as an improper fraction.",
   "frac.mixed.prompt.to-improper.2": "Convert to an improper fraction:",
   "frac.mixed.prompt.to-improper.3": "Which improper fraction is equal to this mixed number?",
@@ -56,7 +52,6 @@
   "hint.mixed-swapped": "The quotient is the whole part and the remainder is the numerator; you swapped them.",
   "hint.mixed-wrong-denominator": "The fraction part keeps the original denominator.",
   "hint.mixed-quotient-off": "Check the quotient: how many whole times does the denominator fit in the numerator?",
-
   "frac.add.step.same-den": "The denominators are equal: add or subtract the numerators and keep the denominator.",
   "frac.add.step.lcd": "Write every fraction with the least common denominator, {d}.",
   "frac.add.step.combine": "Add or subtract the numerators and keep the common denominator.",
@@ -65,19 +60,16 @@
   "hint.frac-added-denominators": "With equal denominators, keep the denominator; only the numerators are added.",
   "hint.frac-kept-numerators": "When you change a denominator, multiply its numerator by the same factor.",
   "hint.frac-wrong-op": "Check each sign: you added where you had to subtract, or the other way round.",
-
   "frac.mul.step.multiply": "Multiply numerator by numerator and denominator by denominator.",
   "hint.frac.mul": "Multiply the numerators together and the denominators together, then simplify.",
   "hint.frac-cross-multiplied": "Cross-multiplying is for division (or for comparing). To multiply, go straight across.",
   "hint.frac-scaled-both": "Multiplying by a whole number multiplies only the numerator: 3 × 2/5 = 6/5.",
   "hint.frac-sign": "Check the sign of the result with the rule of signs.",
-
   "frac.div.step.improper": "Write the mixed numbers as improper fractions.",
   "frac.div.step.reciprocal": "Dividing by a fraction is multiplying by its reciprocal (flip the second fraction).",
   "hint.frac.div": "Keep the first fraction, change ÷ into ×, and flip the second fraction.",
   "hint.frac-inverted-first": "Flip the second fraction (the divisor), not the first one.",
   "hint.frac-multiplied-instead": "You multiplied the fractions. To divide, multiply by the reciprocal of the second one.",
-
   "frac.pow.step.both": "Raise the numerator and the denominator to the power {e}.",
   "frac.pow.step.negative": "A negative exponent means the reciprocal with a positive exponent.",
   "frac.root.step.both": "Take the root of index {index} of the numerator and of the denominator.",
@@ -85,7 +77,6 @@
   "hint.frac-power-numerator-only": "Raise both the numerator and the denominator to the power.",
   "hint.frac-negative-exponent": "A negative exponent does not make the result negative: it flips the fraction.",
   "hint.frac-root-numerator-only": "Take the root of both the numerator and the denominator.",
-
   "frac.word.prompt.of-quantity.1": "A class has {total} students and {a}/{b} of them walk to school. How many students walk to school?",
   "frac.word.prompt.of-quantity.2": "A tank holds {total} litres of water and is {a}/{b} full. How many litres of water are in it?",
   "frac.word.prompt.of-quantity.3": "A book has {total} pages. Laura has read {a}/{b} of it. How many pages has she read?",
@@ -115,5 +106,12 @@
   "hint.frac-used-not-left": "That is the part used. The question asks what is left.",
   "hint.frac-whole-from-spent": "The amount given is what is left, not what was spent. Divide by the fraction that is left.",
   "hint.frac-added-part": "The part used is a fraction of the whole, not of the amount left.",
-  "hint.frac-remainder-of-total": "The second fraction is of what was left, not of the whole: multiply it by the rest first."
+  "hint.frac-remainder-of-total": "The second fraction is of what was left, not of the whole: multiply it by the rest first.",
+  "frac.eq.select.prompt.1": "Which of these fractions are equivalent to the fraction below? Tick all that apply.",
+  "frac.eq.select.prompt.2": "Tick every fraction that is equal to this one:",
+  "frac.eq.select.prompt.3": "Select all the fractions equivalent to:",
+  "frac.eq.select.step.simplest": "Simplify the given fraction first: divide both terms by {k}.",
+  "frac.eq.select.step.right": "These options are equivalent: both terms were multiplied or divided by the same number.",
+  "frac.eq.select.step.wrong": "These are not: their terms were not multiplied or divided by the same number.",
+  "hint.frac-one-term": "Multiply or divide both the numerator and the denominator by the same number, not just one of them."
 }

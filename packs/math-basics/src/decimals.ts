@@ -3,8 +3,8 @@
  * operations, multiplying and dividing by powers of ten, and unit prices. Answers are terminating decimals.
  */
 import { defineExercise, rat, ratLatex, rational, STANDARD_FORMATS } from "@exammaker/core";
-import type { Rational, Rng, SolutionStep } from "@exammaker/core";
-import { type Cand, R, cand, decAscii, decLatex, decTex, decText, finish, gcd, show, variant } from "./kit.js";
+import type { InstanceBody, Rational, Rng, SolutionStep } from "@exammaker/core";
+import { type Cand, R, cand, decAscii, decLatex, decTex, decText, finish, gcd, orderBody, orderSteps, show, variant } from "./kit.js";
 
 const { add, sub, mul, div, eq, neg } = rational;
 
@@ -28,16 +28,61 @@ const shift = (r: Rational, k: number) => (k >= 0 ? mul(r, R(P10(k))) : div(r, R
 
 const DENS: Record<number, number[]> = { 0: [2, 4, 5, 10, 100], 1: [8, 20, 25, 40, 50], 2: [8, 16, 40, 80, 125, 200, 250] };
 
+/** A fraction of the level's kind, as in fraction-to-decimal: n/d in lowest terms, maybe negative at level 2. */
+function f2dFraction(rng: Rng, level: number): Rational | null {
+  const d = rng.pick(DENS[level]!);
+  const n = level === 0 ? rng.int(1, d - 1) : rng.int(1, 2 * d);
+  if (gcd(n, d) !== 1) return null;
+  return R(level === 2 && rng.chance(0.4) ? -n : n, d);
+}
+
+/**
+ * Match format: four fractions with different decimals on the left, their decimals shuffled on the right, plus
+ * one decoy decimal: what a typical mistake (reading the digits side by side) makes of one of the fractions.
+ */
+function matchFractionsToDecimals(rng: Rng, level: number): InstanceBody | null {
+  const fs: Rational[] = [];
+  for (let t = 0; t < 40 && fs.length < 4; t++) {
+    const f = f2dFraction(rng, level);
+    if (f && !fs.some((g) => eq(g, f)) && placesOf(f) <= 4) fs.push(f);
+  }
+  if (fs.length < 4) return null;
+  const victim = rng.pick(fs);
+  const decoy = rat(Math.sign(victim.num) * Number(`${Math.abs(victim.num)}${victim.den}`), P10(String(victim.den).length));
+  if (fs.some((f) => eq(f, decoy)) || decText(decoy) === null) return null;
+  const right = rng.shuffle([...fs, decoy]);
+  const pairs = fs.map((f) => right.findIndex((r) => eq(r, f)));
+  if (pairs.every((p, i) => p === i)) return null;
+  return {
+    prompt: variant(rng, "dec.f2d.match.prompt", 3),
+    params: { kind: "match", fractions: fs.map((f) => `${f.num}/${f.den}`), decimals: right.map(decAscii) },
+    answer: {
+      kind: "match",
+      left: fs.map((f) => ({ display: show(f, "frac")!, math: ratLatex(f) })),
+      right: right.map((r) => ({ display: dt(r), math: dl(r) })),
+      pairs,
+    },
+    distractors: [],
+    hints: { general: { key: "hint.dec.f2d" } },
+    solution: [
+      { message: { key: "dec.f2d.match.step.divide" } },
+      ...fs.map((f) => ({ message: { key: "dec.f2d.match.step.pair" }, math: `${ratLatex(f)}=${dl(f)}` })),
+      { message: { key: "dec.f2d.match.step.decoy" }, math: dl(decoy) },
+    ],
+  };
+}
+
 export const fractionToDecimal = defineExercise({
   id: "decimals.fraction-to-decimal",
   topic: "arithmetic.decimals",
   tags: ["decimals", "fractions", "conversion"],
   curriculum: ["US.CCSS.4.NF.C.6", "US.CCSS.7.NS.A.2.D"],
   description:
-    "Write a fraction as a decimal. Level 0: denominators 2, 4, 5, 10 and 100; level 1: denominators such as 8, 20 and 25, and improper fractions; level 2: negative fractions and denominators such as 16 and 125.",
+    "Write a fraction as a decimal. Level 0: denominators 2, 4, 5, 10 and 100; level 1: denominators such as 8, 20 and 25, and improper fractions; level 2: negative fractions and denominators such as 16 and 125. In the match format: pair four fractions with their decimals (plus one decimal that matches none).",
   levels: 3,
-  formats: STANDARD_FORMATS,
-  generate({ rng, level }) {
+  formats: [...STANDARD_FORMATS, "match"],
+  generate({ rng, level, format }) {
+    if (format === "match") return matchFractionsToDecimals(rng, level);
     const d = rng.pick(DENS[level]!);
     const n = level === 0 ? rng.int(1, d - 1) : rng.int(1, 2 * d);
     if (gcd(n, d) !== 1) return null;
@@ -50,6 +95,8 @@ export const fractionToDecimal = defineExercise({
       params: { n: sign * n, d },
       answer: value,
       fmt: "dec",
+      // Typed answers must be decimals: "3/4" is the question, not the answer.
+      form: "decimal",
       candidates: [
         { value: rat(sign * Number(`${n}${d}`), P10(String(d).length)), errorType: "dec-concatenated" },
         cand(R(sign * d, n), "dec-inverted-division"),
@@ -184,10 +231,10 @@ export const decimalCompare = defineExercise({
   tags: ["decimals", "order", "comparison"],
   curriculum: ["US.CCSS.5.NBT.A.3"],
   description:
-    "Pick the greatest or least of four decimals with different numbers of decimal places. Level 0: between 0 and 1; level 1: the same whole part; level 2: negative decimals too.",
+    "Pick the greatest or least of four decimals with different numbers of decimal places. Level 0: between 0 and 1; level 1: the same whole part; level 2: negative decimals too. In the order format: put the four decimals in order, from least to greatest or the other way round.",
   levels: 3,
-  formats: STANDARD_FORMATS,
-  generate({ rng, level }) {
+  formats: [...STANDARD_FORMATS, "order"],
+  generate({ rng, level, format }) {
     const kind = rng.chance(0.5) ? "greatest" : "least";
     const whole = level === 1 ? rng.int(1, 20) : 0;
     const xs: Rational[] = [];
@@ -213,6 +260,19 @@ export const decimalCompare = defineExercise({
       candidates.push(c);
     }
     const maxP = Math.max(...xs.map(placesOf));
+    const padStep: SolutionStep = { message: { key: "cmp.dec.step.pad", params: { k: maxP } }, math: xs.map((x) => decLatex(x, maxP)).join(";\\quad ") };
+    if (format === "order") {
+      const direction = rng.chance(0.5) ? "asc" : "desc";
+      return orderBody({
+        values: xs,
+        fmt: "dec",
+        direction,
+        prompt: variant(rng, `cmp.order.prompt.${direction}`, 3),
+        params: { kind: "order", direction, numbers: xs.map(decAscii) },
+        solution: [padStep, ...orderSteps({ message: { key: "cmp.step.order" } }, asc, direction, "dec")],
+        hint: "hint.cmp.dec",
+      });
+    }
     return finish(rng, {
       prompt: variant(rng, `cmp.dec.prompt.${kind}`, 3, { list: xs.map(dt).join("; ") }),
       math: xs.map(dl).join(";\\quad "),
@@ -222,7 +282,7 @@ export const decimalCompare = defineExercise({
       candidates: candidates.slice(0, 3),
       fallbacks: candidates.slice(3),
       solution: [
-        { message: { key: "cmp.dec.step.pad", params: { k: maxP } }, math: xs.map((x) => decLatex(x, maxP)).join(";\\quad ") },
+        padStep,
         { message: { key: "cmp.step.order" }, math: asc.map(dl).join("<") },
         { message: { key: `cmp.step.${kind}` }, math: dl(answer) },
       ],

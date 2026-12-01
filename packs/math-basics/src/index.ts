@@ -16,16 +16,20 @@ import { fractions } from "./fractions.js";
 import { decimals } from "./decimals.js";
 import { proportionMeasure } from "./proportion-measure.js";
 import { geometryMeasures } from "./geometry-measures.js";
+import { divisibility } from "./divisibility.js";
+import { meanMedianMode } from "./mean-median-mode.js";
+import { metricPrefixes } from "./metric-prefixes.js";
 
 export const pack = {
   id: "math-basics",
-  generators: [combinations, linearEquations, slopeTwoPoints, geometricMean, harmonicMean, quadraticMean, centralTendency, range, probability, permutations, ...integers, ...fractions, ...decimals, ...proportionMeasure, ...geometryMeasures] as ExerciseDefinition[],
+  generators: [combinations, linearEquations, slopeTwoPoints, geometricMean, harmonicMean, quadraticMean, centralTendency, meanMedianMode, range, probability, permutations, ...integers, ...divisibility, ...fractions, ...decimals, ...proportionMeasure, metricPrefixes, ...geometryMeasures] as ExerciseDefinition[],
   locales,
   taxonomy,
 };
 
-export { centralTendency, combinations, geometricMean, harmonicMean, linearEquations, permutations, probability, quadraticMean, range, slopeTwoPoints };
+export { centralTendency, combinations, meanMedianMode, metricPrefixes, geometricMean, harmonicMean, linearEquations, permutations, probability, quadraticMean, range, slopeTwoPoints };
 export * from "./integers.js";
+export { integerDivisibility, integerDivisionRemainder, divisibilityTrap } from "./divisibility.js";
 export * from "./fractions.js";
 export * from "./decimals.js";
 export * from "./proportion-measure.js";
