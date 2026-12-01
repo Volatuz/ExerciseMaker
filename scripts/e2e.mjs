@@ -5,9 +5,12 @@
 // It serves dist/ under /ExerciseMaker/ (the Pages sub-path), opens it in headless Chromium and:
 //   - fails on any console error, uncaught exception, failed request, or request to another host
 //     (the app must work offline: no CDN, no remote API);
-//   - opens every exercise (or, with --scope, the changed ones) at every level in English and Spanish and checks that it renders
-//     (prompt, at least two choices, KaTeX output where there is math, no unfilled {placeholders});
-//   - answers each exercise by clicking choices until one is marked correct, then checks the solution;
+//   - opens every exercise (or, with --scope, the changed ones) at each of its levels and in each of its answer types,
+//     in English and Spanish, and checks that it renders (prompt, the controls of its answer type, KaTeX output where
+//     there is math, no unfilled {placeholders});
+//   - answers each one: clicks choices until one is marked correct (choice, true/false); for typed answers, ticks,
+//     ordering and matching, first sends a wrong answer, opens the solution, then enters the answer it shows.
+//     Either way it checks that the answer is accepted and the worked solution appears;
 //   - saves screenshots plus an HTML gallery and a Markdown summary into e2e-results/.
 //
 // Options: --dist <dir>  --out <dir>  --base </sub/path/>
@@ -28,7 +31,6 @@ const dist = resolve(arg("dist", "packages/render-web/dist"));
 const out = resolve(arg("out", "e2e-results"));
 const base = `/${arg("base", "/ExerciseMaker/").replace(/^\/+|\/+$/g, "")}/`.replace(/^\/\/$/, "/");
 const LOCALES = ["en", "es"];
-const LEVELS = [0, 1, 2];
 const DESKTOP = { width: 1280, height: 900 };
 const MOBILE = { width: 390, height: 844 };
 const scopeFile = arg("scope");
@@ -107,7 +109,7 @@ const toCheck = scope.all ? generators : generators.filter((g) => scope.check.in
 const skipped = scope.all ? [] : generators.filter((g) => !scope.check.includes(g.id)).map((g) => g.id);
 
 /** Inspect the exercise on screen; returns a short description or pushes problems. */
-async function inspect(label) {
+async function inspect(label, format) {
   const info = await page.evaluate(() => {
     const section = document.querySelector("section.exercise");
     const clone = section?.cloneNode(true);
@@ -116,6 +118,11 @@ async function inspect(label) {
       error: section?.querySelector(".error")?.textContent ?? null,
       prompt: section?.querySelector(".prompt")?.textContent?.trim() ?? "",
       choices: section?.querySelectorAll("button.choice").length ?? 0,
+      inputs: section?.querySelectorAll("input.answer-input").length ?? 0,
+      boxes: section?.querySelectorAll("li.option input[type=checkbox]").length ?? 0,
+      orderItems: section?.querySelectorAll(".order-item").length ?? 0,
+      matchSelects: section?.querySelectorAll(".match-left select").length ?? 0,
+      claim: section?.querySelector(".claim") !== null,
       mathSlots: section?.querySelectorAll(".math").length ?? 0,
       katex: section?.querySelectorAll(".math .katex").length ?? 0,
       katexErrors: section?.querySelectorAll(".katex-error").length ?? 0,
@@ -126,7 +133,15 @@ async function inspect(label) {
   });
   if (info.error) fail(label, `generation error: ${info.error}`);
   if (!info.prompt) fail(label, "empty prompt");
-  if (info.choices < 2) fail(label, `only ${info.choices} answer choice(s)`);
+  const controls = {
+    choice: info.choices >= 2,
+    "true-false": info.choices === 2 && info.claim,
+    open: info.inputs >= 1,
+    "multi-select": info.boxes >= 3,
+    order: info.orderItems >= 3,
+    match: info.matchSelects >= 2,
+  }[format];
+  if (!controls) fail(label, `missing the controls of the ${format} answer type (${JSON.stringify({ choices: info.choices, inputs: info.inputs, boxes: info.boxes, order: info.orderItems, match: info.matchSelects })})`);
   if (info.katex < info.mathSlots) fail(label, `${info.mathSlots - info.katex} math slot(s) without KaTeX output`);
   if (info.katexErrors) fail(label, `${info.katexErrors} KaTeX parse error(s)`);
   // English is the complete source text, so the "shown in English" note must never appear in English.
@@ -136,19 +151,105 @@ async function inspect(label) {
   return info;
 }
 
+/** After a correct answer: the worked solution and its answer line are shown. */
+async function solved(label, tries) {
+  const steps = await page.locator(".solution:not([hidden]) li").count();
+  const answer = await page.locator(".solution:not([hidden]) .answer").count();
+  if (!answer) fail(label, "correct answer given but no answer line in the solution");
+  return { tries, steps };
+}
+
+/** Send a wrong (or empty) answer, open the solution and return the values of its answer line, in order. */
+async function wrongThenReveal(label, submit) {
+  await submit();
+  if (await page.locator(".feedback.ok").count()) return null;
+  if (!(await page.locator(".feedback.ko").count())) fail(label, "a wrong answer gave no feedback");
+  await page.locator("button.show-solution").click();
+  return page.locator(".solution:not([hidden]) .answer .answer-value").allTextContents();
+}
+
+const check = () => page.locator("button.check").click();
+
+/** Answer the exercise on screen in its answer type; check it is accepted and the solution appears. */
+async function solve(label, format) {
+  switch (format) {
+    case "choice":
+      return solveChoices(label);
+    case "true-false": {
+      for (const [k, v] of ["true", "false"].entries()) {
+        await page.locator(`button.choice[data-value="${v}"]`).click();
+        if (await page.locator(".feedback.ok").count()) return solved(label, k + 1);
+      }
+      fail(label, "neither true nor false was accepted");
+      return { tries: 2, steps: 0 };
+    }
+    case "open": {
+      const inputs = page.locator("input.answer-input");
+      const n = await inputs.count();
+      const values = await wrongThenReveal(label, async () => {
+        for (let k = 0; k < n; k++) await inputs.nth(k).fill("0");
+        await check();
+      });
+      if (values === null) return solved(label, 1);
+      if (values.length !== n) fail(label, `${n} answer field(s) but ${values.length} value(s) in the solution`);
+      for (let k = 0; k < n; k++) await inputs.nth(k).fill(values[k] ?? "");
+      break;
+    }
+    case "multi-select": {
+      const values = await wrongThenReveal(label, check);
+      if (values === null) break;
+      const rows = page.locator("li.option");
+      const texts = await rows.evaluateAll((els) => els.map((e) => e.dataset.text));
+      for (const v of values) {
+        const k = texts.indexOf(v);
+        if (k < 0) fail(label, `the solution's option "${v}" is not on screen`);
+        else await page.locator(`#option-${k}`).check();
+      }
+      break;
+    }
+    case "order": {
+      const values = await wrongThenReveal(label, check);
+      if (values === null) break;
+      for (let pos = 0; pos < values.length; pos++) {
+        const items = await page.locator(".order-item").evaluateAll((els) => els.map((e) => ({ text: e.dataset.text, k: e.dataset.index })));
+        let at = items.findIndex((x, i) => i >= pos && x.text === values[pos]);
+        if (at < 0) {
+          fail(label, `the solution's item "${values[pos]}" is not on screen`);
+          break;
+        }
+        for (const k = items[at].k; at > pos; at--) await page.locator(`#order-${k}-up`).click();
+      }
+      break;
+    }
+    case "match": {
+      const values = await wrongThenReveal(label, check);
+      if (values === null) break;
+      const pairs = await page.locator(".solution .answer .answer-parts li").evaluateAll((els) => els.map((e) => [e.querySelector(".answer-left")?.textContent, e.querySelector(".answer-value")?.textContent]));
+      const lefts = await page.locator(".match-left > li").evaluateAll((els) => els.map((e) => e.dataset.text));
+      const rights = await page.locator(".match-right > li").evaluateAll((els) => els.map((e) => e.dataset.text));
+      for (const [i, left] of lefts.entries()) {
+        const value = pairs.find(([l]) => l === left)?.[1];
+        const k = rights.indexOf(value);
+        if (k < 0) fail(label, `no match for "${left}" on screen`);
+        else await page.locator(`#match-${i}`).selectOption(String(k));
+      }
+      break;
+    }
+  }
+  await check();
+  if (await page.locator(".feedback.ok").count()) return solved(label, 2);
+  fail(label, `the answer shown in the solution was not accepted (${format})`);
+  return { tries: 2, steps: 0 };
+}
+
 /** Click choices in order until one is marked correct; check the worked solution appears. */
-async function solve(label) {
+async function solveChoices(label) {
   const n = await page.locator("button.choice").count();
   for (let k = 0; k < n; k++) {
     const b = page.locator(`button.choice[data-index="${k}"]`);
     if (await b.isDisabled()) continue;
     await b.click();
-    if (await page.locator(".feedback.ok").count()) {
-      const steps = await page.locator(".solution:not([hidden]) li").count();
-      const answer = await page.locator(".solution:not([hidden]) .answer").count();
-      if (!answer) fail(label, "correct answer chosen but no answer line in the solution");
-      return { tries: k + 1, steps };
-    }
+    if (await page.locator(".feedback.ok").count()) return solved(label, k + 1);
     if (!(await page.locator(".feedback.ko").count())) fail(label, `choice ${k} gave no feedback`);
   }
   fail(label, "no choice was accepted as correct");
@@ -158,25 +259,44 @@ async function solve(label) {
 const rows = [];
 const shots = [];
 const slug = (s) => s.replace(/[^\w.-]+/g, "_");
+const show = async (hash, [id, level, format, locale]) => {
+  await page.evaluate((h) => {
+    location.hash = h;
+  }, hash);
+  // hashchange is handled asynchronously: wait until the controls show the requested view.
+  await page.waitForFunction(
+    ([id, lvl, f, lang]) =>
+      document.querySelector("#gen")?.value === id &&
+      document.querySelector("#seed")?.value === "e2e" &&
+      (lvl === null || document.querySelector("#level")?.value === lvl) &&
+      (f === null || document.querySelector("#format")?.value === f) &&
+      document.documentElement.lang === lang,
+    [id, level, format, locale],
+  );
+};
+let views = 0;
 for (const g of toCheck) {
-  for (const locale of LOCALES) {
-    for (const level of LEVELS) {
-      where = `${g.id} · ${locale} · level ${level}`;
-      await page.evaluate((h) => {
-        location.hash = h;
-      }, `g=${encodeURIComponent(g.id)}&l=${level}&s=e2e&lang=${locale}`);
-      // hashchange is handled asynchronously: wait until the controls show the requested view.
-      await page.waitForFunction(
-        ([id, lvl, lang]) => document.querySelector("#gen")?.value === id && document.querySelector("#seed")?.value === "e2e" && document.querySelector("#level")?.value === lvl && document.documentElement.lang === lang,
-        [g.id, String(level), locale],
-      );
-      const info = await inspect(where);
-      const res = info.choices >= 2 ? await solve(where) : { tries: 0, steps: 0 };
-      rows.push({ id: g.id, locale, level, prompt: info.prompt, ...res });
-      if (level === 1) {
-        const file = `screens/${slug(g.id)}.${locale}.png`;
-        await page.locator("section.exercise").screenshot({ path: join(out, file) });
-        shots.push({ file, caption: `${g.id} (${locale}, level 1, after answering)` });
+  // Each exercise has its own levels (1 to 5) and answer types: read them from its pickers.
+  where = `${g.id} · pickers`;
+  await show(`g=${encodeURIComponent(g.id)}&s=e2e&lang=en`, [g.id, null, null, "en"]);
+  const levels = await page.locator("#level option").evaluateAll((els) => els.map((e) => e.value));
+  const formats = await page.locator("#format option").evaluateAll((els) => els.map((e) => e.value));
+  const shotLevel = levels[Math.min(1, levels.length - 1)];
+  for (const [fi, format] of formats.entries()) {
+    for (const locale of LOCALES) {
+      for (const level of levels) {
+        where = `${g.id} · ${format} · ${locale} · level ${level}`;
+        await show(`g=${encodeURIComponent(g.id)}&l=${level}&f=${format}&s=e2e&lang=${locale}`, [g.id, level, format, locale]);
+        views++;
+        const info = await inspect(where, format);
+        const res = await solve(where, format);
+        rows.push({ id: g.id, format, locale, level, prompt: info.prompt, ...res });
+        // Screenshots: the default answer type in both languages, the others in English.
+        if (level === shotLevel && (fi === 0 || locale === "en")) {
+          const file = `screens/${slug(g.id)}.${format}.${locale}.png`;
+          await page.locator("section.exercise").screenshot({ path: join(out, file) });
+          shots.push({ file, caption: `${g.id} (${format}, ${locale}, level ${Number(level) + 1}, after answering)` });
+        }
       }
     }
   }
@@ -204,7 +324,7 @@ server.close();
 // --- Reports. ---
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const ok = problems.length === 0;
-const counted = `${toCheck.length} ${scope.all ? "" : "changed or new "}exercise${toCheck.length === 1 ? "" : "s"} × ${LOCALES.length} languages × ${LEVELS.length} levels (${rows.length} views)`;
+const counted = `${toCheck.length} ${scope.all ? "" : "changed or new "}exercise${toCheck.length === 1 ? "" : "s"} × their levels and answer types × ${LOCALES.length} languages (${views} views)`;
 const headline = ok ? `All browser checks passed: ${counted}.` : `${problems.length} browser check(s) failed (${counted}).`;
 const scopeNote = scope.all
   ? `Every exercise was checked (${scope.reason}).`
@@ -240,8 +360,8 @@ img{max-width:100%;border:1px solid var(--line);border-radius:6px;background:#ff
 <p>${esc(scopeNote)}</p>${skipped.length ? `<details><summary>Not re-checked (${skipped.length})</summary><p>${skipped.map(esc).join(", ")}</p></details>` : ""}
 ${ok ? "" : `<h2>Problems</h2><ul>${problems.map((p) => `<li><b>${esc(p.where)}</b>: ${esc(p.what)}</li>`).join("")}</ul>`}
 <h2>Screenshots</h2><div class="grid">${shots.map((s) => `<figure><a href="${s.file}"><img src="${s.file}" alt="${esc(s.caption)}" loading="lazy"></a><figcaption>${esc(s.caption)}</figcaption></figure>`).join("")}</div>
-<h2>Every view</h2><table><tr><th>Exercise</th><th>Lang</th><th>Level</th><th>Prompt</th><th>Clicks to correct</th><th>Solution steps</th></tr>
-${rows.map((r) => `<tr><td>${esc(r.id)}</td><td>${r.locale}</td><td>${r.level}</td><td><a href="../#${esc(new URLSearchParams({ g: r.id, l: String(r.level), s: "e2e", lang: r.locale }).toString())}">${esc(r.prompt)}</a></td><td>${r.tries}</td><td>${r.steps}</td></tr>`).join("")}</table>
+<h2>Every view</h2><table><tr><th>Exercise</th><th>Answer type</th><th>Lang</th><th>Level</th><th>Prompt</th><th>Attempts to correct</th><th>Solution steps</th></tr>
+${rows.map((r) => `<tr><td>${esc(r.id)}</td><td>${r.format}</td><td>${r.locale}</td><td>${Number(r.level) + 1}</td><td><a href="../#${esc(new URLSearchParams({ g: r.id, l: String(r.level), f: r.format, s: "e2e", lang: r.locale }).toString())}">${esc(r.prompt)}</a></td><td>${r.tries}</td><td>${r.steps}</td></tr>`).join("")}</table>
 </body></html>`,
 );
 

@@ -26,5 +26,6 @@ export function buildCatalog(): Catalog {
 /** Prefer the browser language when we have it, else English. */
 export function defaultState(browserLanguages: readonly string[] = []): PracticeState {
   const lang = browserLanguages.map((l) => l.toLowerCase().split("-")[0]!).find((l) => locales.includes(l)) ?? "en";
-  return { generator: generators[0]!.id, level: 0, seed: "1", locale: lang };
+  const first = generators[0]!;
+  return { generator: first.id, level: 0, format: first.formats[0]!, seed: "1", locale: lang };
 }

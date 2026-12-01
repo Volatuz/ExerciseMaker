@@ -1,13 +1,13 @@
 import { describe, expect, it } from "vitest";
-import { assembleExam } from "@exammaker/core";
-import { choicesFor, examSheetHtml, renderExamHtml } from "../src/index.js";
+import { assembleExam, type ExamItem } from "@exammaker/core";
+import { choicesFor, examSheetHtml, keyEntry, renderExamHtml } from "../src/index.js";
 import { buildCatalog, generators } from "../src/app/setup.js";
 
 const catalog = buildCatalog();
-const rows = [
-  { generator: "geometry.slope-two-points", level: 2 as const, count: 4 },
-  { generator: "algebra.linear-equations", level: 1 as const, count: 3 },
-  { generator: "statistics.central-tendency", level: 0 as const, count: 3 },
+const rows: ExamItem[] = [
+  { generator: "geometry.slope-two-points", level: 2 as const, count: 4, format: "choice" },
+  { generator: "algebra.linear-equations", level: 1 as const, count: 3, format: "choice" },
+  { generator: "statistics.central-tendency", level: 0 as const, count: 3, format: "choice" },
 ];
 const items = assembleExam(generators, rows, "sheet");
 
@@ -57,3 +57,47 @@ describe("exam sheet", () => {
     expect(pre).toContain("katex.min.css");
   });
 });
+
+describe("exam sheet with several answer types", () => {
+  const mixed = assembleExam(
+    generators,
+    [
+      { generator: "integers.divisibility", level: 1, count: 1, format: "multi-select" },
+      { generator: "integers.division-remainder", level: 0, count: 1, format: "open" },
+      { generator: "integers.compare", level: 0, count: 1, format: "order" },
+      { generator: "measurement.metric-prefixes", level: 0, count: 1, format: "match" },
+      { generator: "statistics.range", level: 0, count: 1, format: "true-false" },
+      { generator: "statistics.range", level: 0, count: 1, format: "choice" },
+    ],
+    "mixed",
+  );
+
+  it("says what to do in each question and gives each answer type its space and key entry", () => {
+    const html = examSheetHtml(mixed, { title: "T", locale: "en", catalog, answerKey: true });
+    expect(html.match(/<li class="q"/g)).toHaveLength(6);
+    expect(html).toContain(catalog.t({ key: "exam.instructionsMixed" }, "en"));
+    for (const f of ["multi-select", "open", "order", "match", "true-false", "choice"]) expect(html).toContain(esc(catalog.t({ key: `exam.directive.${f}` }, "en")));
+    expect(html).toContain('class="choices ticks');
+    expect(html).toContain('class="blank"');
+    expect(html).toContain('class="match"');
+    expect(html).toContain('class="tf"');
+    const grid = [...html.matchAll(/<li value="(\d+)"(?: class="wide")?><b>\d+\.<\/b> ([^<]*)<\/li>/g)].map((m) => m[2]);
+    expect(grid).toEqual(mixed.map((it) => esc(keyEntry(it, catalog, "en"))));
+    const [select, open, order, match, tf, choice] = grid;
+    expect(select).toMatch(/^[a-e](, [a-e])*$/);
+    expect(open).toMatch(/^Quotient: \d+; Remainder: \d+$/);
+    expect(order).toMatch(/^[a-e](, [a-e]){2,}$/);
+    expect(match).toMatch(/^1[a-e] 2[a-e] 3[a-e] 4[a-e]$/);
+    expect(["T", "F"]).toContain(tf);
+    expect(choice).toMatch(/^[a-d]$/);
+  });
+
+  it("is fully Spanish, with the Spanish prefix names", () => {
+    const html = examSheetHtml(mixed, { title: "Examen", locale: "es", catalog, answerKey: true });
+    expect(html).toContain(catalog.t({ key: "exam.instructionsMixed" }, "es"));
+    const text = html.replace(/<[^>]*>/g, " ");
+    expect(text).not.toMatch(/\b(Quotient|Remainder|True|False|milli-|undefined)\b/);
+  });
+});
+
+const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");

@@ -1,14 +1,16 @@
 import { describe, expect, it } from "vitest";
-import type { ExamItem } from "@exammaker/core";
+import type { ExamItem, ResponseFormat } from "@exammaker/core";
 import {
   addRow, emptyPlan, isExamHash, MAX_ITEM_COUNT, MAX_QUESTIONS, MAX_ROWS, MAX_TITLE_LENGTH, maxCountFor, moveRow, normalizeTitle,
-  parsePlan, parseState, removeRow, serializePlan, setCount, setLevel, totalQuestions, type ExamPlan, type PracticeState,
+  parsePlan, parseState, removeRow, serializePlan, setCount, setFormat, setLevel, totalQuestions, type ExamPlan, type PracticeState,
 } from "../src/index.js";
 import { generators, locales } from "../src/app/setup.js";
 
 const ids = generators.map((g) => g.id);
 const [A, B, C] = ids as [string, string, string];
-const row = (generator: string, level: 0 | 1 | 2, count: number): ExamItem => ({ generator, level, count });
+const row = (generator: string, level: 0 | 1 | 2 | 3 | 4, count: number, format: ResponseFormat = "choice"): ExamItem => ({ generator, level, format, count });
+const five = generators.find((g) => g.levels === 5)!;
+const single = generators.find((g) => g.levels === 1)!;
 
 describe("exam plan rows", () => {
   it("adds rows in order and merges a repeated generator and level into the existing row", () => {
@@ -19,6 +21,9 @@ describe("exam plan rows", () => {
     r = addRow(r.rows, row(A, 0, 4));
     expect(r.rows).toEqual([row(A, 0, 7), row(B, 1, 2), row(A, 1, 1)]);
     expect(r).toMatchObject({ added: 4, index: 0 });
+    // Another answer type is another row.
+    r = addRow(r.rows, row(A, 0, 2, "open"));
+    expect(r.rows).toEqual([row(A, 0, 7), row(B, 1, 2), row(A, 1, 1), row(A, 0, 2, "open")]);
   });
 
   it("never passes MAX_ITEM_COUNT per row, MAX_QUESTIONS in total or MAX_ROWS rows", () => {
@@ -49,6 +54,14 @@ describe("exam plan rows", () => {
     expect(setLevel([row(A, 0, 3), row(B, 0, 1), row(A, 1, 2)], 0, 1)).toEqual({ rows: [row(A, 1, 5), row(B, 0, 1)], index: 0 });
   });
 
+  it("setFormat changes a row, or merges it into a row that already has that level and format", () => {
+    expect(setFormat([row(A, 0, 2), row(B, 0, 1)], 0, "open")).toEqual({ rows: [row(A, 0, 2, "open"), row(B, 0, 1)], index: 0 });
+    expect(setFormat([row(A, 0, 2, "open"), row(B, 0, 1), row(A, 0, 3)], 2, "open")).toEqual({ rows: [row(A, 0, 5, "open"), row(B, 0, 1)], index: 0 });
+    expect(setFormat([row(A, 0, 2), row(B, 0, 1)], 0, "choice")).toEqual({ rows: [row(A, 0, 2), row(B, 0, 1)], index: 0 });
+    // Same format, other level: no merge.
+    expect(setFormat([row(A, 0, 2), row(A, 1, 1, "open")], 0, "open").rows).toHaveLength(2);
+  });
+
   it("moves and removes rows", () => {
     const rows = [row(A, 0, 1), row(B, 0, 2), row(C, 0, 3)];
     expect(moveRow(rows, 0, 1)).toEqual([row(B, 0, 2), row(A, 0, 1), row(C, 0, 3)]);
@@ -65,8 +78,8 @@ describe("exam plan rows", () => {
 });
 
 describe("exam plan in the URL hash", () => {
-  const c = { generators: ids };
-  const plan: ExamPlan = { rows: [row(A, 1, 3), row(B, 0, 2)], seed: "abc 1.5", title: "Parcial & 1 · Álgebra", key: false };
+  const c = { generators };
+  const plan: ExamPlan = { rows: [row(A, 1, 3), row(B, 0, 2, "true-false"), row(five.id, 4, 1, five.formats[1])], seed: "abc 1.5", title: "Parcial & 1 · Álgebra", key: false };
 
   it("round-trips through the hash", () => {
     const hash = serializePlan(plan, "es");
@@ -76,8 +89,13 @@ describe("exam plan in the URL hash", () => {
   });
 
   it("drops invalid rows, merges repeats and clamps counts", () => {
-    const hash = `#view=exam&q=${A}_1_3&q=nope.x_0_1&q=${A}_7_1&q=${B}_0_0&q=${A}_1_2&q=${C}_2_999&q=garbage&seed=%20%20`;
+    const hash = `#view=exam&q=${A}_1_3&q=nope.x_0_1&q=${A}_7_1&q=${B}_0_0&q=${A}_1_2_choice&q=${C}_2_999&q=garbage&q=${A}_0_1_match&q=${single.id}_1_1&seed=%20%20`;
     expect(parsePlan(hash, emptyPlan(), c)).toEqual({ rows: [row(A, 1, 5), row(C, 2, MAX_ITEM_COUNT)], seed: "1", title: "", key: true });
+  });
+
+  it("reads rows without a format (older links) as the exercise's default format", () => {
+    expect(parsePlan(`#view=exam&q=${five.id}_3_2`, emptyPlan(), c).rows).toEqual([row(five.id, 3, 2, five.formats[0])]);
+    expect(parsePlan(`#view=exam&q=${A}_2_2`, emptyPlan(), c).rows).toEqual([row(A, 2, 2)]);
   });
 
   it("falls back to the defaults for missing fields", () => {
@@ -87,8 +105,8 @@ describe("exam plan in the URL hash", () => {
   });
 
   it("the practice parser ignores exam parameters except the language", () => {
-    const defaults: PracticeState = { generator: A, level: 0, seed: "1", locale: "en" };
-    const s = parseState(serializePlan(plan, "es"), defaults, { generators: ids, locales });
+    const defaults: PracticeState = { generator: A, level: 0, format: "choice", seed: "1", locale: "en" };
+    const s = parseState(serializePlan(plan, "es"), defaults, { generators, locales });
     expect(s).toEqual({ ...defaults, locale: "es" });
   });
 });

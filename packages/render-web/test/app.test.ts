@@ -8,7 +8,7 @@ import { pack } from "@exammaker/pack-math-basics";
 import { buildCatalog, generators, locales, taxonomy, uiLocales } from "../src/app/setup.js";
 
 const catalog = buildCatalog();
-const start: PracticeState = { generator: "geometry.slope-two-points", level: 1, seed: "7", locale: "en" };
+const start: PracticeState = { generator: "geometry.slope-two-points", level: 1, format: "choice", seed: "7", locale: "en" };
 
 let root: HTMLElement;
 let app: AppHandle;
@@ -63,7 +63,7 @@ describe("practice app", () => {
     expect(choiceButtons().every((b) => b.disabled)).toBe(true);
     expect($(".solution").hidden).toBe(false);
     expect(root.querySelectorAll(".solution li")).toHaveLength(inst.solution.length);
-    expect($(".answer").textContent).toContain(inst.answer.kind === "multi" ? "" : inst.answer.display);
+    expect($(".answer").textContent).toContain("display" in inst.answer ? inst.answer.display : "");
   });
 
   it("show-solution reveals the solution after a wrong attempt", () => {
@@ -164,7 +164,7 @@ describe("localised option text", () => {
     let seed = "";
     for (let i = 0; i < 500 && !seed; i++) if (generate(def, { seed: `v${i}`, level: 2 }).answer.kind === "keyword") seed = `v${i}`;
     expect(seed).not.toBe("");
-    setup({ generator: def.id, level: 2, seed, locale: "es" });
+    setup({ generator: def.id, level: 2, format: "choice", seed, locale: "es" });
     const texts = choiceButtons().map((b) => b.textContent);
     expect(texts.some((t) => t!.includes("indefinida"))).toBe(true);
     expect(texts.some((t) => t!.includes("undefined"))).toBe(false);
@@ -181,6 +181,8 @@ describe("decimal comma", () => {
     tags: [],
     curriculum: [],
     description: "decimal stand-in",
+    levels: 1,
+    formats: ["choice"],
     generate: () => ({
       prompt: { key: "ui.title" },
       math: "\bar{x}=3.5",
@@ -201,7 +203,7 @@ describe("decimal comma", () => {
       mount(host, { generators: [decimals], catalog, locales, renderMath: (l) => {
         seen.push(l);
         return `<span>${l}</span>`;
-      } }, { generator: "test.decimals", level: 0, seed: "1", locale });
+      } }, { generator: "test.decimals", level: 0, format: "choice", seed: "1", locale });
       const texts = [...host.querySelectorAll("button.choice .text")].map((b) => b.textContent);
       expect(texts).toContain(`3${sep}5`);
       expect(texts).toContain(`2${sep}25`);
@@ -228,7 +230,7 @@ describe("Area > Topic > Exercise picker", () => {
     expect(sel("subtopic").value).toBe("central-tendency");
     expect(sel("gen").value).toBe("statistics.harmonic-mean");
     expect(options("subtopic")).toEqual(["central-tendency", "dispersion"]);
-    expect(options("gen")).toEqual(["statistics.central-tendency", "statistics.geometric-mean", "statistics.harmonic-mean", "statistics.quadratic-mean"]);
+    expect(options("gen")).toEqual(["statistics.central-tendency", "statistics.mean-median-mode", "statistics.geometric-mean", "statistics.harmonic-mean", "statistics.quadratic-mean"]);
     expect(options("area")).toEqual(taxonomy.map((a) => a.id));
   });
 

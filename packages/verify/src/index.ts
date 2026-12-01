@@ -166,7 +166,8 @@ export function fuzz(def: ExerciseDefinition, opts: FuzzOptions): FuzzReport {
   const byFormat: FuzzReport["byFormat"] = {};
   let total = 0;
   for (const format of opts.formats ?? def.formats) {
-    const byLevel: Record<number, ExerciseInstance[]> = (byFormat[format] = {});
+    const byLevel: Record<number, ExerciseInstance[]> = {};
+    byFormat[format] = byLevel;
     for (const level of opts.levels ?? levelsOf(def)) {
       byLevel[level] = [];
       for (let i = 0; i < opts.seeds; i++) {

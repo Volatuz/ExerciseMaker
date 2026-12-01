@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { defineExercise, rat } from "@exammaker/core";
 import { checkDeterminism, fuzz } from "../src/index.js";
+import type { ExerciseDefinition } from "@exammaker/core";
 
 /** Meta-tests: the harness must catch broken generators, otherwise a green run means nothing. */
 const base = (over: Record<string, unknown>) =>
@@ -10,6 +11,8 @@ const base = (over: Record<string, unknown>) =>
     tags: [],
     curriculum: [],
     description: "",
+    levels: 3,
+    formats: ["choice", "open", "true-false"],
     generate: ({ rng }) => {
       const v = rng.int(2, 50);
       return {
@@ -32,7 +35,7 @@ describe("verify harness", () => {
   });
   it("flags a distractor equal to the answer", () => {
     const def = defineExercise({ ...base({}), generate: (c) => ({ ...base({}).generate(c)!, distractors: [1, 2, 3].map((d) => ({ display: "7", errorType: "arithmetic" })) }) });
-    expect(fuzz(def, { seeds: 5, oracle, levels: [0] }).failures.length).toBe(5);
+    expect(fuzz(def, { seeds: 5, oracle, levels: [0], formats: ["choice"] }).failures.length).toBe(5);
   });
   it("flags a wrong answer through the oracle", () => {
     const def = defineExercise({ ...base({}), generate: (c) => { const b = base({}).generate(c)!; return { ...b, params: { v: 0 } }; } });
@@ -40,7 +43,7 @@ describe("verify harness", () => {
   });
   it("flags NaN values", () => {
     const def = defineExercise({ ...base({}), generate: (c) => ({ ...base({}).generate(c)!, params: { v: Number.NaN } }) });
-    expect(fuzz(def, { seeds: 3, oracle: () => null, levels: [0] }).failures.length).toBe(3);
+    expect(fuzz(def, { seeds: 3, oracle: () => null, levels: [0], formats: ["choice"] }).failures.length).toBe(3);
   });
   it("flags word-valued display text that has no displayMessage, and accepts it with one", () => {
     const words = (withMessage: boolean) => (c: Parameters<ReturnType<typeof base>["generate"]>[0]) => {
@@ -52,6 +55,43 @@ describe("verify harness", () => {
     expect(fuzz(bad, { seeds: 3, oracle, levels: [0] }).failures[0]?.problems.join()).toContain("cannot be translated");
     const good = defineExercise({ ...base({}), generate: words(true) });
     expect(fuzz(good, { seeds: 3, oracle, levels: [0] }).failures).toEqual([]);
+  });
+  it("checks every level and format the generator declares", () => {
+    const def = defineExercise({ ...base({}), levels: 5 });
+    const r = fuzz(def, { seeds: 4, oracle });
+    expect(r.failures).toEqual([]);
+    expect(r.total).toBe(4 * 5 * 3);
+    expect(Object.keys(r.byFormat)).toEqual(["choice", "open", "true-false"]);
+    expect(Object.keys(r.byLevel)).toEqual(["0", "1", "2", "3", "4"]);
+  });
+  it("lets open answers go without distractors, but not choice", () => {
+    const none = defineExercise({ ...base({}), generate: (c) => ({ ...base({}).generate(c)!, distractors: [] }) });
+    expect(fuzz(none, { seeds: 2, oracle, formats: ["open"] }).failures).toEqual([]);
+    expect(fuzz(none, { seeds: 2, oracle, formats: ["choice"] }).failures[0]?.problems.join()).toContain("expected 3 distractors");
+  });
+
+  const item = (display: string) => ({ display });
+  const custom = (formats: ExerciseDefinition["formats"], answer: unknown, distractors: unknown[] = []) =>
+    defineExercise({ ...base({}), formats, generate: (c) => ({ ...base({}).generate(c)!, answer, distractors, params: { v: 0 } }) as never });
+  const problemsOf = (def: ExerciseDefinition) => fuzz(def, { seeds: 1, oracle: () => null, levels: [0] }).failures.flatMap((f) => f.problems).join(" / ");
+
+  it("checks multi-select, order and match answers", () => {
+    expect(problemsOf(custom(["multi-select"], { kind: "select", options: [{ display: "1", correct: true }, { display: "2", correct: false, errorType: "arithmetic" }, { display: "3", correct: true }] }))).toBe("");
+    expect(problemsOf(custom(["multi-select"], { kind: "select", options: [1, 2, 3].map((d) => ({ display: String(d), correct: true })) }))).toContain("at least one correct and one wrong");
+    expect(problemsOf(custom(["multi-select"], { kind: "select", options: [{ display: "1", correct: true }, { display: "2", correct: false, errorType: "nohint" }, { display: "3", correct: false }] }))).toContain('no hint for error type "nohint"');
+    expect(problemsOf(custom(["order"], { kind: "order", items: [item("3"), item("1"), item("2")], order: [1, 2, 0] }))).toBe("");
+    expect(problemsOf(custom(["order"], { kind: "order", items: [item("1"), item("2"), item("3")], order: [0, 1, 2] }))).toContain("already shown in the correct order");
+    expect(problemsOf(custom(["order"], { kind: "order", items: [item("1"), item("2"), item("3")], order: [0, 0, 2] }))).toContain("not a permutation");
+    expect(problemsOf(custom(["match"], { kind: "match", left: [item("a"), item("b")], right: [item("2"), item("1")], pairs: [1, 0] }))).toBe("");
+    expect(problemsOf(custom(["match"], { kind: "match", left: [item("a"), item("b")], right: [item("1"), item("2")], pairs: [0, 0] }))).toContain("different right item");
+    expect(problemsOf(custom(["match"], { kind: "match", left: [item("a"), item("b")], right: [item("1"), item("2")], pairs: [0, 1] }))).toContain("same order");
+  });
+  it("checks multi-part answers and that an answer fits its format", () => {
+    const part = (v: number) => ({ kind: "rational", value: { num: v, den: 1 }, display: String(v), equivalence: "value" });
+    expect(problemsOf(custom(["open"], { kind: "multi", parts: [{ label: { key: "q" }, answer: part(3) }, { label: { key: "r" }, answer: part(1) }] }))).toBe("");
+    expect(problemsOf(custom(["open"], { kind: "multi", parts: [{ label: { key: "q" }, answer: part(3) }, { label: { key: "q" }, answer: part(1) }] }))).toContain("same label");
+    expect(problemsOf(custom(["open"], { kind: "multi", parts: [{ label: { key: "q" }, answer: part(3) }] }))).toContain("at least two parts");
+    expect(problemsOf(custom(["choice"], { kind: "multi", parts: [] }))).toContain("generator threw");
   });
   it("flags Math.random use", () => {
     const def = defineExercise({ ...base({}), generate: (c) => { Math.random(); return base({}).generate(c); } });

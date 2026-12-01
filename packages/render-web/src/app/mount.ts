@@ -1,9 +1,25 @@
-import { generate, LEVELS, localizeLatexDecimals, messageRefs } from "@exammaker/core";
-import type { ExerciseDefinition, ExerciseInstance, MessageRef, TaxonomyArea } from "@exammaker/core";
+import { generate, levelsOf, localizeLatexDecimals, messageRefs } from "@exammaker/core";
+import type { ExerciseDefinition, ExerciseInstance, Item, MessageRef, TaxonomyArea } from "@exammaker/core";
 import { renderSvg } from "@exammaker/figures";
 import type { Catalog } from "@exammaker/i18n";
-import { answerText, choicesFor, choiceText, type Choice } from "../choices.js";
-import { feedbackFor, MAX_SEED_LENGTH, nextSeed, normalizeSeed, type PracticeState } from "../practice.js";
+import { choicesFor, choiceText, itemChoice, trueFalseClaim, type Choice } from "../choices.js";
+import {
+  feedbackFor,
+  fitToGenerator,
+  formatLabelKey,
+  levelLabelKey,
+  matchFeedback,
+  MAX_SEED_LENGTH,
+  nextSeed,
+  normalizeSeed,
+  openFeedback,
+  orderFeedback,
+  selectFeedback,
+  trueFalseFeedback,
+  type Feedback,
+  type PracticeState,
+} from "../practice.js";
+import { optionLetter } from "../sheet.js";
 import { areaLabelKey, browseTree, firstGenerator, locate, subtopicLabelKey } from "../taxonomy.js";
 import { downloadFile, el } from "./dom.js";
 import { DEFAULT_PICK_COUNT, examView, type ExamPick } from "./exam-view.js";
@@ -53,12 +69,17 @@ export interface AppHandle {
 
 /** Mount the app (practice mode and exam builder) into `root`. All text goes through textContent except KaTeX and figure SVG, which we generate. */
 export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, opts: MountOptions = {}): AppHandle {
-  let state = { ...initial };
+  /** A state whose level and answer type the generator supports (its hardest level, its default answer type). */
+  const fit = (s: PracticeState): PracticeState => {
+    const def = deps.generators.find((g) => g.id === s.generator);
+    return def ? { ...s, ...fitToGenerator(def, s.level, s.format) } : { ...s };
+  };
+  let state = fit(initial);
   let inst: ExerciseInstance | null = null;
   let view: View = opts.view ?? "practice";
   let plan: ExamPlan = opts.plan ?? emptyPlan();
   let examItems: ExerciseInstance[] | null = [];
-  const pick: ExamPick = { generator: initial.generator, level: initial.level, count: DEFAULT_PICK_COUNT };
+  const pick: ExamPick = { generator: state.generator, level: state.level, format: state.format, count: DEFAULT_PICK_COUNT };
   const { catalog } = deps;
   const t = (key: string, params?: MessageRef["params"]) => catalog.t(params ? { key, params } : { key }, state.locale);
   const generatorName = (def: ExerciseDefinition) => {
@@ -75,7 +96,7 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, 
   };
 
   function setState(next: PracticeState) {
-    state = { ...next };
+    state = fit(next);
     deps.onStateChange?.(state);
     rerender();
   }
@@ -145,7 +166,7 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, 
           if (v === view) return;
           if (v === "exam") {
             // Start the picker on the exercise just practised.
-            Object.assign(pick, { generator: state.generator, level: state.level });
+            Object.assign(pick, { generator: state.generator, level: state.level, format: state.format });
             state = { ...state, seed: typedSeed() };
           }
           view = v;
@@ -173,6 +194,9 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, 
     return el("header", { class: "top" }, el("div", { class: "brand" }, el("h1", {}, t(exam ? "ui.exam.appTitle" : "ui.title")), el("p", { class: "tagline" }, t(exam ? "ui.exam.tagline" : "ui.tagline"))), langs);
   }
 
+  /** The definition of a generator id, or undefined. */
+  const defOf = (id: string) => deps.generators.find((g) => g.id === id);
+
   function controls(): HTMLElement {
     // Cascading pickers derived from the current generator: Area > Subtopic > Exercise.
     const here = locate(tree, state.generator) ?? { area: tree[0]?.id ?? "", subtopic: tree[0]?.subtopics[0]?.id ?? "" };
@@ -185,8 +209,14 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, 
     const byId = new Map(deps.generators.map((g) => [g.id, g]));
     const genSel = el("select", { id: "gen", name: "generator" }, ...(sub?.generators ?? []).map((id) => el("option", { value: id }, byId.has(id) ? generatorName(byId.get(id)!) : id)));
     genSel.value = state.generator;
-    const levelSel = el("select", { id: "level", name: "level" }, ...LEVELS.map((l) => el("option", { value: String(l) }, t(`ui.level.${l}`))));
+    // Levels and answer types are those of the exercise shown: from 1 to 5 levels, and the formats it supports.
+    const def = defOf(state.generator);
+    const levelSel = el("select", { id: "level", name: "level" }, ...(def ? levelsOf(def) : []).map((l) => el("option", { value: String(l) }, t(levelLabelKey(def!.levels, l)))));
     levelSel.value = String(state.level);
+    levelSel.disabled = (def?.levels ?? 1) < 2;
+    const formatSel = el("select", { id: "format", name: "format" }, ...(def?.formats ?? []).map((f) => el("option", { value: f }, t(formatLabelKey(f)))));
+    formatSel.value = state.format;
+    formatSel.disabled = (def?.formats.length ?? 1) < 2;
     const seedIn = el("input", { id: "seed", name: "seed", type: "text", inputmode: "text", autocomplete: "off", spellcheck: "false", maxlength: String(MAX_SEED_LENGTH), "aria-describedby": "seed-error" });
     seedIn.value = state.seed;
     const seedErr = el("p", { id: "seed-error", class: "field-error", role: "alert" });
@@ -203,11 +233,18 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, 
         el("div", { class: "field" }, el("label", { for: "gen" }, t("ui.generator")), genSel),
       ),
       el("div", { class: "field" }, el("label", { for: "level" }, t("ui.level")), levelSel),
+      el("div", { class: "field" }, el("label", { for: "format" }, t("ui.format")), formatSel),
       el("div", { class: "field" }, el("label", { for: "seed" }, t("ui.seed")), seedIn),
       seedErr,
       el("div", { class: "actions" }, el("button", { type: "submit", class: "primary" }, t("ui.show")), el("button", { type: "button", class: "next" }, t("ui.next"))),
     );
 
+    /** A state for `generator` that keeps the chosen level and format where that exercise has them. */
+    const fitted = (generator: string, seed: string): PracticeState => {
+      const info = defOf(generator);
+      const fit = info ? fitToGenerator(info, Number(levelSel.value), formatSel.value) : { level: state.level, format: state.format };
+      return { generator, ...fit, seed, locale: state.locale };
+    };
     const read = (): PracticeState | null => {
       const seed = normalizeSeed(seedIn.value);
       if (seed === null) {
@@ -217,7 +254,7 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, 
         seedIn.focus();
         return null;
       }
-      return { generator: genSel.value, level: Number(levelSel.value) as PracticeState["level"], seed, locale: state.locale };
+      return fitted(genSel.value, seed);
     };
     form.addEventListener("submit", (e) => {
       e.preventDefault();
@@ -225,11 +262,11 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, 
       if (s) setState(s);
     });
     // Changing a select applies at once; the seed applies on submit so typing does not regenerate per keystroke.
-    for (const sel of [genSel, levelSel]) sel.addEventListener("change", () => form.requestSubmit());
+    for (const sel of [genSel, levelSel, formatSel]) sel.addEventListener("change", () => form.requestSubmit());
     // A new area or subtopic jumps to its first exercise. It applies even if the seed field is invalid (keeping
     // the current seed), so the three pickers never disagree with what is shown.
     const jump = (id: string | null) => {
-      if (id !== null) setState({ ...state, generator: id, level: Number(levelSel.value) as PracticeState["level"], seed: typedSeed() });
+      if (id !== null) setState(fitted(id, typedSeed()));
     };
     areaSel.addEventListener("change", () => jump(firstGenerator(tree, areaSel.value)));
     subSel.addEventListener("change", () => jump(firstGenerator(tree, areaSel.value, subSel.value)));
@@ -245,16 +282,17 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, 
 
   function exercise(): HTMLElement {
     const section = el("section", { class: "exercise" });
-    const def = deps.generators.find((g) => g.id === state.generator);
+    const def = defOf(state.generator);
     try {
       if (!def) throw new Error(`unknown generator ${state.generator}`);
-      inst = generate(def, { seed: state.seed, level: state.level });
+      inst = generate(def, { seed: state.seed, level: state.level, format: state.format });
     } catch (e) {
       inst = null;
       section.append(el("p", { class: "error", role: "alert" }, t("ui.error", { message: (e as Error).message })));
       return section;
     }
     const it = inst;
+    section.dataset.format = it.format;
 
     // Only English must be complete. If this exercise has text the chosen language lacks, that text shows in
     // English (the catalog falls back per key), and a short note says so.
@@ -267,6 +305,7 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, 
       fig.innerHTML = renderSvg(it.figure, { title: catalog.t(it.figure.alt, state.locale) });
       section.append(fig);
     }
+    if (it.format !== "choice") section.append(el("p", { class: "directive" }, t(`ui.directive.${it.format}`)));
 
     const feedback = el("div", { class: "feedback", "aria-live": "polite" });
     const solution = el("div", { class: "solution" });
@@ -275,46 +314,243 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, 
     showSolution.hidden = true;
     showSolution.addEventListener("click", () => revealSolution());
 
-    const list = el("div", { class: "choices", role: "group", "aria-label": t("ui.choices") });
-    const choices = choicesFor(it);
-    const buttons = choices.map((c, k) => {
-      const b = el("button", { type: "button", class: "choice", "data-index": String(k), "aria-pressed": "false" }, el("span", { class: "letter", "aria-hidden": "true" }, `${String.fromCharCode(97 + k)})`), el("span", { class: "text" }, mathOrText(choiceText(c, catalog, state.locale), c.math)));
-      b.addEventListener("click", () => choose(c, b));
-      return b;
-    });
-    list.append(...buttons);
+    const plain = (c: Choice) => choiceText(c, catalog, state.locale);
+    const shown = (c: Choice) => mathOrText(plain(c), c.math);
 
-    function choose(c: Choice, b: HTMLButtonElement) {
-      const f = feedbackFor(it, c);
-      b.setAttribute("aria-pressed", "true");
-      b.classList.add(f.correct ? "is-correct" : "is-wrong");
+    /** Show the verdict, any notes and hint; on a right answer lock the controls and reveal the solution. */
+    function report(f: Feedback, retryKey: string, lock: () => void, extra: Node[] = []) {
       feedback.className = `feedback ${f.correct ? "ok" : "ko"}`;
       feedback.replaceChildren(el("p", { class: "verdict" }, t(f.correct ? "ui.feedback.correct" : "ui.feedback.incorrect")));
       if (f.correct) {
-        for (const other of buttons) other.disabled = true;
+        lock();
         revealSolution();
         return;
       }
-      b.disabled = true;
+      feedback.append(...extra);
       if (f.hint) feedback.append(el("p", { class: "hint" }, el("strong", {}, `${t("ui.hint")}: `), catalog.t(f.hint, state.locale)));
-      feedback.append(el("p", { class: "retry" }, t("ui.tryAgain")));
+      feedback.append(el("p", { class: "retry" }, t(retryKey)));
       showSolution.hidden = false;
+    }
+
+    const checkButton = () => el("button", { type: "submit", class: "primary check" }, t("ui.check"));
+
+    switch (it.format) {
+      case "choice": {
+        const list = el("div", { class: "choices", role: "group", "aria-label": t("ui.choices") });
+        const buttons = choicesFor(it).map((c, k) => {
+          const b = el("button", { type: "button", class: "choice", "data-index": String(k), "aria-pressed": "false" }, el("span", { class: "letter", "aria-hidden": "true" }, `${optionLetter(k)})`), el("span", { class: "text" }, shown(c)));
+          b.addEventListener("click", () => {
+            const f = feedbackFor(it, c);
+            b.setAttribute("aria-pressed", "true");
+            b.classList.add(f.correct ? "is-correct" : "is-wrong");
+            if (!f.correct) b.disabled = true;
+            report(f, "ui.tryAgain", () => {
+              for (const other of buttons) other.disabled = true;
+            });
+          });
+          return b;
+        });
+        list.append(...buttons);
+        section.append(list);
+        break;
+      }
+
+      case "true-false": {
+        const claim = trueFalseClaim(it);
+        section.append(el("p", { class: "claim" }, el("span", { class: "claim-label" }, `${t("ui.claim")}: `), el("strong", {}, shown(claim))));
+        const list = el("div", { class: "choices tf", role: "group", "aria-label": t("ui.directive.true-false") });
+        const buttons = [true, false].map((value) => {
+          const b = el("button", { type: "button", class: "choice", "data-value": String(value), "aria-pressed": "false" }, el("span", { class: "text" }, t(value ? "ui.true" : "ui.false")));
+          b.addEventListener("click", () => {
+            const f = trueFalseFeedback(it, value);
+            b.setAttribute("aria-pressed", "true");
+            b.classList.add(f.correct ? "is-correct" : "is-wrong");
+            if (!f.correct) b.disabled = true;
+            report(f, "ui.retry.tf", () => {
+              for (const other of buttons) other.disabled = true;
+            });
+          });
+          return b;
+        });
+        list.append(...buttons);
+        section.append(list);
+        break;
+      }
+
+      case "open": {
+        const a = it.answer;
+        const parts = a.kind === "multi" ? a.parts.map((p) => ({ label: catalog.t(p.label, state.locale), numeric: p.answer.kind === "rational" })) : [{ label: t("ui.yourAnswer"), numeric: a.kind === "rational" }];
+        const inputs = parts.map((_, k) => el("input", { id: `answer-${k}`, name: `answer-${k}`, type: "text", class: "answer-input", autocomplete: "off", autocapitalize: "off", spellcheck: "false", "aria-describedby": "open-help" }));
+        const button = checkButton();
+        const form = el(
+          "form",
+          { class: "open-answer", novalidate: "" },
+          ...parts.map((p, k) => el("div", { class: "field" }, el("label", { for: `answer-${k}` }, p.label), inputs[k]!)),
+          el("p", { id: "open-help", class: "help" }, parts.some((p) => p.numeric) ? t("ui.open.help") : ""),
+          el("div", { class: "actions" }, button),
+        );
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const f = openFeedback(it, inputs.map((i) => i.value), state.locale);
+          inputs.forEach((input, k) => {
+            const bad = f.wrong?.includes(k) ?? false;
+            input.classList.toggle("is-wrong", bad);
+            if (bad) input.setAttribute("aria-invalid", "true");
+            else input.removeAttribute("aria-invalid");
+          });
+          const notes = (f.notes ?? []).flatMap((n, k) => (n ? [el("p", { class: "note" }, parts.length > 1 ? `${parts[k]!.label}: ${t(`ui.note.${n}`)}` : t(`ui.note.${n}`))] : []));
+          report(f, "ui.retry.open", () => {
+            for (const input of inputs) {
+              input.readOnly = true;
+              input.classList.add("is-correct");
+            }
+            button.disabled = true;
+          }, notes);
+          if (!f.correct) inputs[f.wrong?.[0] ?? 0]?.focus();
+        });
+        section.append(form);
+        break;
+      }
+
+      case "multi-select": {
+        const a = it.answer;
+        if (a.kind !== "select") break;
+        const boxes = a.options.map((_, k) => el("input", { type: "checkbox", id: `option-${k}`, name: "option", value: String(k) }));
+        const rows = a.options.map((o, k) => {
+          const c = itemChoice(o);
+          return el("li", { class: "option", "data-text": plain(c) }, boxes[k]!, el("label", { for: `option-${k}` }, el("span", { class: "letter", "aria-hidden": "true" }, `${optionLetter(k)})`), el("span", { class: "text" }, shown(c))));
+        });
+        const button = checkButton();
+        const form = el("form", { class: "select-answer", novalidate: "" }, el("fieldset", {}, el("legend", { class: "visually-hidden" }, t("ui.directive.multi-select")), el("ul", { class: "options" }, ...rows)), el("div", { class: "actions" }, button));
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const ticked = boxes.flatMap((b, k) => (b.checked ? [k] : []));
+          const f = selectFeedback(it, ticked);
+          rows.forEach((r, k) => r.classList.toggle("is-wrong", f.wrong?.includes(k) ?? false));
+          const extra = f.missed?.length ? [el("p", { class: "note" }, t("ui.retry.missed", { n: f.missed.length }))] : [];
+          report(f, "ui.retry.marked", () => {
+            for (const b of boxes) b.disabled = true;
+            rows.forEach((r, k) => r.classList.toggle("is-correct", a.options[k]!.correct));
+            button.disabled = true;
+          }, extra);
+        });
+        section.append(form);
+        break;
+      }
+
+      case "order": {
+        const a = it.answer;
+        if (a.kind !== "order") break;
+        let seq = a.items.map((_, k) => k);
+        let locked = false;
+        const list = el("ol", { class: "order-list", "aria-label": t("ui.order.list") });
+        const button = checkButton();
+        const draw = (focus?: string) => {
+          list.replaceChildren(
+            ...seq.map((k, pos) => {
+              const c = itemChoice(a.items[k]!);
+              const name = plain(c);
+              const up = el("button", { type: "button", class: "icon", id: `order-${k}-up`, "aria-label": t("ui.order.up", { item: name }), title: t("ui.order.up", { item: name }) }, "↑");
+              const down = el("button", { type: "button", class: "icon", id: `order-${k}-down`, "aria-label": t("ui.order.down", { item: name }), title: t("ui.order.down", { item: name }) }, "↓");
+              up.disabled = locked || pos === 0;
+              down.disabled = locked || pos === seq.length - 1;
+              const move = (by: -1 | 1) => {
+                const next = [...seq];
+                [next[pos], next[pos + by]] = [next[pos + by]!, next[pos]!];
+                seq = next;
+                for (const x of list.querySelectorAll(".is-wrong")) x.classList.remove("is-wrong");
+                // Keep focus on the moved item; at the top or bottom, on its other arrow.
+                const to = pos + by;
+                draw(`order-${k}-${(by < 0 && to === 0) || (by > 0 && to < seq.length - 1) ? "down" : "up"}`);
+              };
+              up.addEventListener("click", () => move(-1));
+              down.addEventListener("click", () => move(1));
+              return el("li", { class: "order-item", "data-text": name, "data-index": String(k) }, el("span", { class: "text" }, shown(c)), el("span", { class: "row-buttons" }, up, down));
+            }),
+          );
+          if (focus) list.querySelector<HTMLElement>(`#${focus}`)?.focus();
+        };
+        draw();
+        const form = el("form", { class: "order-answer", novalidate: "" }, list, el("div", { class: "actions" }, button));
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const f = orderFeedback(it, seq);
+          const items = [...list.children];
+          items.forEach((li, pos) => li.classList.toggle("is-wrong", f.wrong?.includes(pos) ?? false));
+          report(f, "ui.retry.marked", () => {
+            locked = true;
+            draw();
+            for (const li of list.children) li.classList.add("is-correct");
+            button.disabled = true;
+          });
+        });
+        section.append(form);
+        break;
+      }
+
+      case "match": {
+        const a = it.answer;
+        if (a.kind !== "match") break;
+        const selects = a.left.map((x, i) => {
+          const s = el("select", { id: `match-${i}`, name: `match-${i}`, "aria-label": t("ui.match.for", { item: plain(itemChoice(x)) }) }, el("option", { value: "" }, t("ui.match.none")), ...a.right.map((_, k) => el("option", { value: String(k) }, optionLetter(k))));
+          s.addEventListener("change", () => s.closest("li")?.classList.remove("is-wrong"));
+          return s;
+        });
+        const left = el("ol", { class: "match-left" }, ...a.left.map((x, i) => el("li", { "data-text": plain(itemChoice(x)) }, el("span", { class: "text" }, shown(itemChoice(x))), selects[i]!)));
+        const right = el("ol", { class: "match-right", type: "a" }, ...a.right.map((x, k) => el("li", { "data-text": plain(itemChoice(x)), "data-letter": optionLetter(k) }, shown(itemChoice(x)))));
+        const button = checkButton();
+        const form = el("form", { class: "match-answer", novalidate: "" }, el("div", { class: "match-columns" }, left, right), el("div", { class: "actions" }, button));
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const f = matchFeedback(it, selects.map((s) => (s.value === "" ? null : Number(s.value))));
+          [...left.children].forEach((li, i) => li.classList.toggle("is-wrong", f.wrong?.includes(i) ?? false));
+          report(f, "ui.retry.marked", () => {
+            for (const s of selects) s.disabled = true;
+            for (const li of left.children) li.classList.add("is-correct");
+            button.disabled = true;
+          });
+        });
+        section.append(form);
+        break;
+      }
     }
 
     function revealSolution() {
       showSolution.hidden = true;
       if (!solution.hidden) return;
-      const shown = answerText(it.answer, catalog, state.locale);
       solution.replaceChildren(
         el("h2", {}, t("ui.solution")),
         el("ol", {}, ...it.solution.map((s) => el("li", {}, catalog.t(s.message, state.locale), ...(s.math !== undefined ? [" ", mathOrText(s.math, s.math)] : [])))),
-        el("p", { class: "answer" }, t("ui.answer", { answer: shown })),
+        answerLine(it),
       );
       solution.hidden = false;
     }
 
-    section.append(list, feedback, showSolution, solution);
+    section.append(feedback, showSolution, solution);
     return section;
+  }
+
+  /**
+   * "Answer: …" under the worked solution. Each value sits in its own `.answer-value` (the browser checks read
+   * them); several values are listed one per line.
+   */
+  function answerLine(it: ExerciseInstance): HTMLElement {
+    const a = it.answer;
+    const value = (x: Item) => el("span", { class: "answer-value" }, catalog.display(x, state.locale));
+    const list = (rows: (Node | string)[][]) => el("ul", { class: "answer-parts" }, ...rows.map((r) => el("li", {}, ...r)));
+    const [before, after] = t("ui.answer", { answer: "\u0000" }).split("\u0000") as [string, string];
+    switch (a.kind) {
+      case "multi":
+        return el("div", { class: "answer" }, before.trim(), list(a.parts.map((p) => [`${catalog.t(p.label, state.locale)}: `, value(p.answer)])));
+      case "select":
+        return el("div", { class: "answer" }, before.trim(), list(a.options.filter((o) => o.correct).map((o) => [value(o)])));
+      case "order":
+        return el("div", { class: "answer" }, before.trim(), el("ol", { class: "answer-parts" }, ...a.order.map((k) => el("li", {}, value(a.items[k]!)))));
+      case "match":
+        return el("div", { class: "answer" }, before.trim(), list(a.left.map((l, i) => [el("span", { class: "answer-left" }, catalog.display(l, state.locale)), " → ", value(a.right[a.pairs[i]!]!)])));
+      default:
+        return el("p", { class: "answer" }, before, value(a), after);
+    }
   }
 
   const handle: AppHandle = {

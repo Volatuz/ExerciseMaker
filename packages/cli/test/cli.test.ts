@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { generate, LEVELS } from "@exammaker/core";
+import { generate, levelsOf } from "@exammaker/core";
 import { translationProblems } from "@exammaker/i18n";
 import { pack } from "@exammaker/pack-math-basics";
 import { renderExamHtml, webLocales } from "@exammaker/render-web";
@@ -8,7 +8,8 @@ import { buildCatalog, cliLocales, formatText } from "../src/text.js";
 
 const catalog = buildCatalog();
 const sources = { pack: pack.locales, web: webLocales, cli: cliLocales };
-const all = () => pack.generators.flatMap((def) => LEVELS.flatMap((level) => Array.from({ length: 60 }, (_, i) => generate(def, { seed: `i18n-${i}`, level }))));
+const all = () =>
+  pack.generators.flatMap((def) => def.formats.flatMap((format) => levelsOf(def).flatMap((level) => Array.from({ length: 60 }, (_, i) => generate(def, { seed: `i18n-${i}`, level, format })))));
 
 describe("catalog parity", () => {
   for (const [name, locales] of Object.entries(sources)) {
@@ -37,23 +38,27 @@ describe("no untranslated literal text in es", () => {
   });
 
   it("the slope 'undefined' answer and option read in Spanish", () => {
-    const lines = formatText(items.filter((it) => it.distractors.some((d) => d.displayMessage) || it.answer.kind === "keyword"), catalog, "es").join("\n");
+    const lines = formatText(items.filter((it) => it.format === "choice" && (it.distractors.some((d) => d.displayMessage) || it.answer.kind === "keyword")), catalog, "es").join("\n");
     expect(lines).toContain("indefinida");
     expect(lines).not.toMatch(/\bundefined\b/);
   });
 
   it("the exam and its answer key are fully Spanish", () => {
+    // Keyword answers, plus one exercise of every answer type.
     const sample = items.filter((it) => it.answer.kind === "keyword").slice(0, 2).concat(items.slice(0, 3));
+    for (const f of ["open", "true-false", "multi-select", "order", "match"]) sample.push(items.find((it) => it.format === f)!);
     const html = renderExamHtml(sample, { title: catalog.t({ key: "cli.examTitle" }, "es"), locale: "es", catalog, answerKey: true });
     expect(html).toContain("Clave de respuestas");
     expect(html).toContain("Examen de muestra de ExamMaker");
     expect(html).toContain('<html lang="es">');
-    expect(html).not.toMatch(/Answer key|\bundefined\b|sample exam/);
+    expect(html).not.toMatch(/Answer key|\bundefined\b|sample exam|Proposed answer|True|False|Answer:|Write the|Tick every/);
+    expect(html).toContain("Respuesta propuesta");
   });
 
   it("--text labels follow the locale", () => {
-    const [, en] = formatText(items.slice(0, 1), catalog, "en");
-    const [, es] = formatText(items.slice(0, 1), catalog, "es");
+    const choice = items.filter((it) => it.format === "choice").slice(0, 1);
+    const [, en] = formatText(choice, catalog, "en");
+    const [, es] = formatText(choice, catalog, "es");
     expect(en).toMatch(/^\s+answer: .+ distractors: /);
     expect(es).toMatch(/^\s+respuesta: .+ distractores: /);
   });
