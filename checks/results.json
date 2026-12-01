@@ -1,0 +1,486 @@
+{
+  "ok": true,
+  "problems": [],
+  "rows": [
+    {
+      "id": "algebra.linear-equations",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Work out the value of m in the equation:",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "algebra.linear-equations",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Find the value of the unknown x:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "algebra.linear-equations",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Determine the integer z that satisfies the equation:",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "algebra.linear-equations",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Calcula el valor de m en la ecuación:",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "algebra.linear-equations",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Encuentra el valor de la incógnita x:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "algebra.linear-equations",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Determina el número entero z que cumple la ecuación:",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "geometry.slope-two-points",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Determine the steepness (slope) of the line through A(7, 1) and B(5, 5).",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "geometry.slope-two-points",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Find m for the line containing the points A(−5, −2) and B(3, −6).",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "geometry.slope-two-points",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Determine the steepness (slope) of the line through A(1/2, 0) and B(3/2, −2).",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "geometry.slope-two-points",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Determina la inclinación (pendiente) de la recta que pasa por A(7, 1) y B(5, 5).",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "geometry.slope-two-points",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Encuentra m para la recta que contiene a los puntos A(−5, −2) y B(3, −6).",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "geometry.slope-two-points",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Determina la inclinación (pendiente) de la recta que pasa por A(1/2, 0) y B(3/2, −2).",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "statistics.central-tendency",
+      "locale": "en",
+      "level": 0,
+      "prompt": "What is the middle value (median) of this data set: 6, 20, 13, 14, 9?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.central-tendency",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Which value appears most often in this data set: 37, 2, 9, 37, 4, 37?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "statistics.central-tendency",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Find the mean (average) of the data: 96, 89, 91, 34, 66, 29, 42, 13, 80.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "statistics.central-tendency",
+      "locale": "es",
+      "level": 0,
+      "prompt": "¿Cuál es el valor central (mediana) de este conjunto de datos: 6, 20, 13, 14, 9?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.central-tendency",
+      "locale": "es",
+      "level": 1,
+      "prompt": "¿Qué valor aparece con más frecuencia en este conjunto de datos: 37, 2, 9, 37, 4, 37?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "statistics.central-tendency",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Halla la media (promedio) de los datos: 96, 89, 91, 34, 66, 29, 42, 13, 80.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "statistics.geometric-mean",
+      "locale": "en",
+      "level": 0,
+      "prompt": "A study recorded the values 16; 64; 4. What is their geometric mean?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "statistics.geometric-mean",
+      "locale": "en",
+      "level": 1,
+      "prompt": "What is the geometric mean of the data set shown below? Round your answer to two decimal places.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "statistics.geometric-mean",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Find the geometric mean of the following data: 19; 24; 23; 24; 6.6. Round your answer to two decimal places.",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "statistics.geometric-mean",
+      "locale": "es",
+      "level": 0,
+      "prompt": "En un estudio se registraron los valores 16; 64; 4. ¿Cuál es su media geométrica?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "statistics.geometric-mean",
+      "locale": "es",
+      "level": 1,
+      "prompt": "¿Cuál es la media geométrica del conjunto de datos que se muestra? Redondea tu respuesta a dos cifras decimales.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "statistics.geometric-mean",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Halla la media geométrica de los siguientes datos: 19; 24; 23; 24; 6,6. Redondea tu respuesta a dos cifras decimales.",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "statistics.harmonic-mean",
+      "locale": "en",
+      "level": 0,
+      "prompt": "A cyclist rides 3 stretches of equal length at speeds of 6; 24; 8 km/h. What is the average speed for the whole trip (the harmonic mean of the speeds)?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "statistics.harmonic-mean",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Calculate the harmonic mean of these 4 values: 29; 6; 24; 13. Round your answer to two decimal places.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "statistics.harmonic-mean",
+      "locale": "en",
+      "level": 2,
+      "prompt": "What is the harmonic mean of the data set shown below? Round your answer to two decimal places.",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "statistics.harmonic-mean",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Un ciclista recorre 3 tramos de igual longitud a velocidades de 6; 24; 8 km/h. ¿Cuál es su velocidad media en todo el recorrido (la media armónica de las velocidades)?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "statistics.harmonic-mean",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Calcula la media armónica de estos 4 valores: 29; 6; 24; 13. Redondea tu respuesta a dos cifras decimales.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "statistics.harmonic-mean",
+      "locale": "es",
+      "level": 2,
+      "prompt": "¿Cuál es la media armónica del conjunto de datos que se muestra? Redondea tu respuesta a dos cifras decimales.",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "statistics.quadratic-mean",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Calculate the quadratic mean of these 2 values: 21; 51.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "statistics.quadratic-mean",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Calculate the quadratic mean of these 4 values: 9; 10; 6; 15. Round your answer to two decimal places.",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "statistics.quadratic-mean",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Find the quadratic mean (root mean square) of the following data: 21; 34; 12; 38.8; 30. Round your answer to two decimal places.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "statistics.quadratic-mean",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Calcula la media cuadrática de estos 2 valores: 21; 51.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "statistics.quadratic-mean",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Calcula la media cuadrática de estos 4 valores: 9; 10; 6; 15. Redondea tu respuesta a dos cifras decimales.",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "statistics.quadratic-mean",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Halla la media cuadrática de los siguientes datos: 21; 34; 12; 38,8; 30. Redondea tu respuesta a dos cifras decimales.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "statistics.range",
+      "locale": "en",
+      "level": 0,
+      "prompt": "What is the difference between the largest and the smallest value in 18, 15, 26, 17, 12, 17?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "statistics.range",
+      "locale": "en",
+      "level": 1,
+      "prompt": "The midday temperatures (°C) in a town over several days were 14, 0, 10, −2, 1, 17, 3. What was the range of temperatures?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "statistics.range",
+      "locale": "en",
+      "level": 2,
+      "prompt": "A data set contains 67, 79, 87, 54, 46, 57 and one more value that is larger than all of them. If the range of the whole set is 80, what is that value?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "statistics.range",
+      "locale": "es",
+      "level": 0,
+      "prompt": "¿Cuál es la diferencia entre el valor mayor y el menor de 18, 15, 26, 17, 12, 17?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "statistics.range",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Las temperaturas al mediodía (°C) en un pueblo durante varios días fueron 14, 0, 10, −2, 1, 17, 3. ¿Cuál fue el rango de las temperaturas?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "statistics.range",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Un conjunto de datos contiene 67, 79, 87, 54, 46, 57 y un valor más que es mayor que todos ellos. Si el rango del conjunto completo es 80, ¿cuál es ese valor?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "probability.simple-events",
+      "locale": "en",
+      "level": 0,
+      "prompt": "You roll a fair die numbered 1 to 6. Find the probability of getting an even number.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "probability.simple-events",
+      "locale": "en",
+      "level": 1,
+      "prompt": "A box has 8 red, 12 blue and 7 green counters. A counter is drawn at random. Find the probability that it is not blue.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "probability.simple-events",
+      "locale": "en",
+      "level": 2,
+      "prompt": "A bag contains 8 red, 8 blue and 4 green marbles. One marble is taken at random. What is the probability that it is not green?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.simple-events",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Lanzas un dado justo numerado del 1 al 6. Halla la probabilidad de obtener un número par.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "probability.simple-events",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Una caja tiene 8 fichas rojas, 12 azules y 7 verdes. Se saca una ficha al azar. Halla la probabilidad de que no sea azul.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "probability.simple-events",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Una bolsa contiene 8 canicas rojas, 8 azules y 4 verdes. Se saca una canica al azar. ¿Cuál es la probabilidad de que no sea verde?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "combinatorics.combinations",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Calculate C(4, 2), the number of combinations of 4 elements taken 2 at a time.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.combinations",
+      "locale": "en",
+      "level": 1,
+      "prompt": "At a meeting there are 10 people and each one shakes hands once with every other person. How many handshakes take place?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "combinatorics.combinations",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Find the number of diagonals of a convex polygon with 10 vertices.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.combinations",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Calcula C(4, 2), el número de combinaciones de 4 elementos tomados de 2 en 2.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.combinations",
+      "locale": "es",
+      "level": 1,
+      "prompt": "En una reunión hay 10 personas y cada una saluda con un apretón de manos a todas las demás. ¿Cuántos apretones se dan?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "combinatorics.combinations",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Halla el número de diagonales de un polígono convexo de 10 vértices.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.permutations",
+      "locale": "en",
+      "level": 0,
+      "prompt": "How many ways are there to arrange 4 different objects in a row?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.permutations",
+      "locale": "en",
+      "level": 1,
+      "prompt": "How many ways are there to arrange 6 different objects in a row?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.permutations",
+      "locale": "en",
+      "level": 2,
+      "prompt": "How many different arrangements can be made using all of these 6 letters: C, C, A, C, B, B?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.permutations",
+      "locale": "es",
+      "level": 0,
+      "prompt": "¿De cuántas maneras se pueden ordenar 4 objetos diferentes en una fila?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.permutations",
+      "locale": "es",
+      "level": 1,
+      "prompt": "¿De cuántas maneras se pueden ordenar 6 objetos diferentes en una fila?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.permutations",
+      "locale": "es",
+      "level": 2,
+      "prompt": "¿Cuántas ordenaciones distintas se pueden formar usando todas estas 6 letras: C, C, A, C, B, B?",
+      "tries": 3,
+      "steps": 1
+    }
+  ]
+}
