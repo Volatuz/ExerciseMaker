@@ -3,6 +3,1398 @@
   "problems": [],
   "rows": [
     {
+      "id": "integers.add-subtract",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Work out the result:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "integers.add-subtract",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Find the value of the expression:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.add-subtract",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Calculate:",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "integers.add-subtract",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Resuelve la operación:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "integers.add-subtract",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.add-subtract",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Calcula:",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "integers.multiply-divide",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Evaluate the expression below.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "integers.multiply-divide",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Evaluate the expression below.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "integers.multiply-divide",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Find the value of the expression:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "integers.multiply-divide",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "integers.multiply-divide",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "integers.multiply-divide",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "integers.order-of-operations",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Find the value of the expression:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.order-of-operations",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Find the value of the expression:",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "integers.order-of-operations",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Work out the result:",
+      "tries": 1,
+      "steps": 4
+    },
+    {
+      "id": "integers.order-of-operations",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.order-of-operations",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "integers.order-of-operations",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Resuelve la operación:",
+      "tries": 1,
+      "steps": 4
+    },
+    {
+      "id": "integers.compare",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Find the smallest number in the list: 8, 6, −7, −4.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Of the numbers −24, −52, −35, 13, which one is greatest?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Order the numbers −28, 48, −90, 77, 83 from least to greatest. Which number is in position 2?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Encuentra el número más pequeño de la lista: 8, 6, −7, −4.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "locale": "es",
+      "level": 1,
+      "prompt": "De los números −24, −52, −35, 13, ¿cuál es el mayor?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Ordena los números −28, 48, −90, 77, 83 de menor a mayor. ¿Qué número queda en la posición 2?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.absolute-value",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Evaluate the expression below.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.absolute-value",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Work out the result:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "integers.absolute-value",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Calculate:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.absolute-value",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.absolute-value",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Resuelve la operación:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "integers.absolute-value",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Calcula:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.powers",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Evaluate the expression below.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "integers.powers",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Calculate:",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "integers.powers",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Work out the result:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.powers",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "integers.powers",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Calcula:",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "integers.powers",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Resuelve la operación:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.roots",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Work out the result:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.roots",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Calculate:",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "integers.roots",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Work out the result:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.roots",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Resuelve la operación:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.roots",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Calcula:",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "integers.roots",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Resuelve la operación:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.logarithms",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Calculate:",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "integers.logarithms",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Evaluate the expression below.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "integers.logarithms",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Evaluate the expression below.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.logarithms",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Calcula:",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "integers.logarithms",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "integers.logarithms",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "fractions.equivalent",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Complete the equivalent fraction:",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "fractions.equivalent",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Which number goes in the box?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "fractions.equivalent",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Which number goes in the box?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "fractions.equivalent",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Completa la fracción equivalente:",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "fractions.equivalent",
+      "locale": "es",
+      "level": 1,
+      "prompt": "¿Qué número va en el recuadro?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "fractions.equivalent",
+      "locale": "es",
+      "level": 2,
+      "prompt": "¿Qué número va en el recuadro?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Simplify the fraction to lowest terms.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Reduce the fraction as much as possible:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Simplify the fraction to lowest terms.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Simplifica la fracción hasta su mínima expresión.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Reduce la fracción todo lo posible:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Simplifica la fracción hasta su mínima expresión.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.compare",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Which of these fractions is the greatest? 1/6, 1/5, 1/10, 1/8",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Of the fractions 1/2, 1/11, 2/11, 7/11, which one has the least value?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Of the fractions −3/2, 10/7, 7/12, 3/4, which one has the least value?",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "locale": "es",
+      "level": 0,
+      "prompt": "¿Cuál de estas fracciones es la mayor? 1/6, 1/5, 1/10, 1/8",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "locale": "es",
+      "level": 1,
+      "prompt": "De las fracciones 1/2, 1/11, 2/11, 7/11, ¿cuál tiene el menor valor?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "locale": "es",
+      "level": 2,
+      "prompt": "De las fracciones −3/2, 10/7, 7/12, 3/4, ¿cuál tiene el menor valor?",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "fractions.mixed-numbers",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Which improper fraction is equal to this mixed number?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.mixed-numbers",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Convert to a mixed number:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.mixed-numbers",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Write the mixed number as an improper fraction.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.mixed-numbers",
+      "locale": "es",
+      "level": 0,
+      "prompt": "¿Qué fracción impropia es igual a este número mixto?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.mixed-numbers",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Convierte a número mixto:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.mixed-numbers",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Escribe el número mixto como fracción impropia.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.add-subtract",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Work out the result:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "fractions.add-subtract",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Calculate:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "fractions.add-subtract",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Work out the result:",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "fractions.add-subtract",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Resuelve la operación:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "fractions.add-subtract",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Calcula:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "fractions.add-subtract",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Resuelve la operación:",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "fractions.multiply",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Evaluate the expression below.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "fractions.multiply",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Find the value of the expression:",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "fractions.multiply",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Evaluate the expression below.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "fractions.multiply",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "fractions.multiply",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "fractions.multiply",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "fractions.divide",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Work out the result:",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.divide",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Calculate:",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.divide",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Evaluate the expression below.",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "fractions.divide",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Resuelve la operación:",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.divide",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Calcula:",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.divide",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "fractions.powers-roots",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Find the value of the expression:",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "fractions.powers-roots",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Evaluate the expression below.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "fractions.powers-roots",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Calculate:",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "fractions.powers-roots",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "fractions.powers-roots",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "fractions.powers-roots",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Calcula:",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "fractions.order-of-operations",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Evaluate the expression below.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "fractions.order-of-operations",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Calculate:",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.order-of-operations",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Calculate:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.order-of-operations",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "fractions.order-of-operations",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Calcula:",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.order-of-operations",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Calcula:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.word-problems",
+      "locale": "en",
+      "level": 0,
+      "prompt": "A class has 42 students and 1/3 of them walk to school. How many students walk to school?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.word-problems",
+      "locale": "en",
+      "level": 1,
+      "prompt": "A field is planted with 1/2 corn and 1/3 beans. What fraction of the field is still free?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.word-problems",
+      "locale": "en",
+      "level": 2,
+      "prompt": "A tank lost 1/7 of its water, and then 1/2 of the remaining water. What fraction of the water is left?",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "fractions.word-problems",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Un curso tiene 42 estudiantes y 1/3 de ellos van a pie al colegio. ¿Cuántos estudiantes van a pie?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.word-problems",
+      "locale": "es",
+      "level": 1,
+      "prompt": "En un terreno se sembró 1/2 de maíz y 1/3 de fríjol. ¿Qué fracción del terreno queda libre?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.word-problems",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Un tanque perdió 1/7 de su agua y después 1/2 del agua restante. ¿Qué fracción del agua queda?",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "decimals.fraction-to-decimal",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Write the fraction as a decimal number.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.fraction-to-decimal",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Convert the fraction to a decimal:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.fraction-to-decimal",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Convert the fraction to a decimal:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.fraction-to-decimal",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Escribe la fracción como número decimal.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.fraction-to-decimal",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Convierte la fracción en decimal:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.fraction-to-decimal",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Convierte la fracción en decimal:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.decimal-to-fraction",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Write the decimal as a fraction in lowest terms.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.decimal-to-fraction",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Which fraction in lowest terms is equal to this decimal?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.decimal-to-fraction",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Which fraction in lowest terms is equal to this decimal?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.decimal-to-fraction",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Escribe el número decimal como fracción simplificada.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.decimal-to-fraction",
+      "locale": "es",
+      "level": 1,
+      "prompt": "¿Qué fracción simplificada es igual a este decimal?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.decimal-to-fraction",
+      "locale": "es",
+      "level": 2,
+      "prompt": "¿Qué fracción simplificada es igual a este decimal?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.place-value",
+      "locale": "en",
+      "level": 0,
+      "prompt": "What is the value of the digit 4 in the number 7.46?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.place-value",
+      "locale": "en",
+      "level": 1,
+      "prompt": "In 16.589, how much is the digit 5 worth?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.place-value",
+      "locale": "en",
+      "level": 2,
+      "prompt": "In 159.0743, how much is the digit 9 worth?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.place-value",
+      "locale": "es",
+      "level": 0,
+      "prompt": "¿Cuál es el valor de la cifra 4 en el número 7,46?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.place-value",
+      "locale": "es",
+      "level": 1,
+      "prompt": "En 16,589, ¿cuánto vale la cifra 5?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.place-value",
+      "locale": "es",
+      "level": 2,
+      "prompt": "En 159,0743, ¿cuánto vale la cifra 9?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.compare",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Of the numbers 0.99; 0.397; 0.819; 0.5, which one is greatest?",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Find the largest number: 3.663; 3.2; 3.1; 3.933.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Which of these decimals is the least? 0.3; −0.885; 1.8; −2.774",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "locale": "es",
+      "level": 0,
+      "prompt": "De los números 0,99; 0,397; 0,819; 0,5, ¿cuál es el mayor?",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Encuentra el número más grande: 3,663; 3,2; 3,1; 3,933.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "locale": "es",
+      "level": 2,
+      "prompt": "¿Cuál de estos decimales es el menor? 0,3; −0,885; 1,8; −2,774",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "decimals.rounding",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Approximate 23.4 by rounding to the nearest whole number.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.rounding",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Cut 82.33 off (truncate it) at one decimal place.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.rounding",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Round 928.461 to the nearest whole number.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "decimals.rounding",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Aproxima 23,4 redondeando a la unidad más cercana.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.rounding",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Corta (trunca) el número 82,33 en las décimas.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.rounding",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Redondea 928,461 a la unidad más cercana.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "decimals.add-subtract",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Calculate:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.add-subtract",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Find the value of the expression:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.add-subtract",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Calculate:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.add-subtract",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Calcula:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.add-subtract",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.add-subtract",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Calcula:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.powers-of-ten",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Calculate:",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "decimals.powers-of-ten",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Work out the result:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.powers-of-ten",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Evaluate the expression below.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "decimals.powers-of-ten",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Calcula:",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "decimals.powers-of-ten",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Resuelve la operación:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.powers-of-ten",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "decimals.multiply",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Calculate:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.multiply",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Find the value of the expression:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.multiply",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Find the value of the expression:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.multiply",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Calcula:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.multiply",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.multiply",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.divide",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Evaluate the expression below.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.divide",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Find the value of the expression:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.divide",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Calculate:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.divide",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.divide",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.divide",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Calcula:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.unit-price",
+      "locale": "en",
+      "level": 0,
+      "prompt": "12 litres of milk cost $204.60. What is the price of one litre?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.unit-price",
+      "locale": "en",
+      "level": 1,
+      "prompt": "If 7 kg of apples cost $133.35, how much do 9 kg cost?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.unit-price",
+      "locale": "en",
+      "level": 2,
+      "prompt": "One shop sells 2 pencils for $22.70 and another sells 8 pencils for $111.20. What is the lower price per pencil?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.unit-price",
+      "locale": "es",
+      "level": 0,
+      "prompt": "12 litros de leche cuestan $204,60. ¿Cuál es el precio de un litro?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.unit-price",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Si 7 kg de manzanas cuestan $133,35, ¿cuánto cuestan 9 kg?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.unit-price",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Una tienda vende 2 lápices por $22,70 y otra vende 8 lápices por $111,20. ¿Cuál es el menor precio por lápiz?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "algebra.one-step-equations",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Solve for n in the following equation:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "algebra.one-step-equations",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Solve the equation and find the value of y:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "algebra.one-step-equations",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Find the value of the unknown m:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "algebra.one-step-equations",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Despeja n en la siguiente ecuación:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "algebra.one-step-equations",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Resuelve la ecuación y halla el valor de y:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "algebra.one-step-equations",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Encuentra el valor de la incógnita m:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
       "id": "algebra.linear-equations",
       "locale": "en",
       "level": 0,
@@ -51,6 +1443,486 @@
       "steps": 3
     },
     {
+      "id": "proportionality.direct",
+      "locale": "en",
+      "level": 0,
+      "prompt": "A car travels 63 km on 3 litres of fuel. How many kilometres can it travel on 6 litres at the same rate?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.direct",
+      "locale": "en",
+      "level": 1,
+      "prompt": "5 notebooks cost $105. How much do 11 notebooks cost?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.direct",
+      "locale": "en",
+      "level": 2,
+      "prompt": "A car travels 88.2 km on 6 litres of fuel. How many kilometres can it travel on 15 litres at the same rate?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.direct",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Un carro recorre 63 km con 3 litros de gasolina. ¿Cuántos kilómetros puede recorrer con 6 litros al mismo ritmo?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.direct",
+      "locale": "es",
+      "level": 1,
+      "prompt": "5 cuadernos cuestan $105. ¿Cuánto cuestan 11 cuadernos?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.direct",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Un carro recorre 88,2 km con 6 litros de gasolina. ¿Cuántos kilómetros puede recorrer con 15 litros al mismo ritmo?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.inverse",
+      "locale": "en",
+      "level": 0,
+      "prompt": "At 12 km/h a trip takes 13 hours. How many hours does the same trip take at 2 km/h?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.inverse",
+      "locale": "en",
+      "level": 1,
+      "prompt": "8 identical taps fill a tank in 21 hours. How many hours do 7 of those taps take?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.inverse",
+      "locale": "en",
+      "level": 2,
+      "prompt": "7 workers finish a job in 21 days. How many days would 12 workers take, working at the same pace?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.inverse",
+      "locale": "es",
+      "level": 0,
+      "prompt": "A 12 km/h un viaje dura 13 horas. ¿Cuántas horas dura el mismo viaje a 2 km/h?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.inverse",
+      "locale": "es",
+      "level": 1,
+      "prompt": "8 llaves iguales llenan un tanque en 21 horas. ¿Cuántas horas tardan 7 de esas llaves?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.inverse",
+      "locale": "es",
+      "level": 2,
+      "prompt": "7 obreros terminan una obra en 21 días. ¿Cuántos días tardarían 12 obreros trabajando al mismo ritmo?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.compound",
+      "locale": "en",
+      "level": 0,
+      "prompt": "2 cows eat 16 kg of hay in 4 days. How many kilograms do 3 cows eat in 8 days?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.compound",
+      "locale": "en",
+      "level": 1,
+      "prompt": "5 printers print 120 posters in 3 hours. How many hours do 10 printers need for 800 posters?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.compound",
+      "locale": "en",
+      "level": 2,
+      "prompt": "8 workers working 9 hours a day finish a job in 18 days. How many days do 2 workers need working 6 hours a day?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.compound",
+      "locale": "es",
+      "level": 0,
+      "prompt": "2 vacas comen 16 kg de heno en 4 días. ¿Cuántos kilogramos comen 3 vacas en 8 días?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.compound",
+      "locale": "es",
+      "level": 1,
+      "prompt": "5 impresoras imprimen 120 afiches en 3 horas. ¿Cuántas horas necesitan 10 impresoras para 800 afiches?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.compound",
+      "locale": "es",
+      "level": 2,
+      "prompt": "8 obreros que trabajan 9 horas diarias terminan una obra en 18 días. ¿Cuántos días necesitan 2 obreros trabajando 6 horas diarias?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.metric-length",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Convert 4 cm to m.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.metric-length",
+      "locale": "en",
+      "level": 1,
+      "prompt": "How many dam are there in 36.5 dm?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "measurement.metric-length",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Add 0.7 cm and 292 mm. Give the result in mm.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "measurement.metric-length",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Convierte 4 cm a m.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.metric-length",
+      "locale": "es",
+      "level": 1,
+      "prompt": "¿Cuántos dam hay en 36,5 dm?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "measurement.metric-length",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Suma 0,7 cm y 292 mm. Da el resultado en mm.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "measurement.imperial-length",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Knowing that 1 yd = 0.9144 m, express 2 yards in metres.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "measurement.imperial-length",
+      "locale": "en",
+      "level": 1,
+      "prompt": "How many inches are 29.21 centimetres? (1 in = 2.54 cm)",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "measurement.imperial-length",
+      "locale": "en",
+      "level": 2,
+      "prompt": "Convert 5 ft 3 in to centimetres (1 ft = 12 in, 1 in = 2.54 cm).",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.imperial-length",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Sabiendo que 1 yarda = 0,9144 m, expresa 2 yardas en metros.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "measurement.imperial-length",
+      "locale": "es",
+      "level": 1,
+      "prompt": "¿Cuántas o cuántos pulgadas son 29,21 centímetros? (1 pulgada = 2,54 cm)",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "measurement.imperial-length",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Convierte 5 pies y 3 pulgadas a centímetros (1 pie = 12 pulgadas, 1 pulgada = 2,54 cm).",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.pythagorean",
+      "locale": "en",
+      "level": 0,
+      "prompt": "A right triangle has legs of 15 m and 8 m. What is the length of its longest side, in m?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.pythagorean",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Find the missing leg of a right triangle with hypotenuse 20 m and one leg 16 m.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.pythagorean",
+      "locale": "en",
+      "level": 2,
+      "prompt": "A screen is 24 cm wide and 10 cm high. How long is its diagonal, in cm?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.pythagorean",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Un triángulo rectángulo tiene catetos de 15 m y 8 m. ¿Cuánto mide su lado más largo, en m?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.pythagorean",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Halla el cateto que falta en un triángulo rectángulo con hipotenusa de 20 m y un cateto de 16 m.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.pythagorean",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Una pantalla mide 24 cm de ancho y 10 cm de alto. ¿Cuánto mide su diagonal, en cm?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.triangle-area",
+      "locale": "en",
+      "level": 0,
+      "prompt": "A triangle has a base of 10 m and a height of 2 m. What is its area, in m²?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.triangle-area",
+      "locale": "en",
+      "level": 1,
+      "prompt": "What is the area, in cm², of a triangle whose base is 12 cm and whose height is 20 cm?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.triangle-area",
+      "locale": "en",
+      "level": 2,
+      "prompt": "The area of a triangle is 93.5 cm² and its height is 17 cm. Find the base, in cm.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.triangle-area",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Un triángulo tiene 10 m de base y 2 m de altura. ¿Cuál es su área, en m²?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.triangle-area",
+      "locale": "es",
+      "level": 1,
+      "prompt": "¿Cuál es el área, en cm², de un triángulo cuya base mide 12 cm y cuya altura mide 20 cm?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.triangle-area",
+      "locale": "es",
+      "level": 2,
+      "prompt": "El área de un triángulo es 93,5 cm² y su altura mide 17 cm. Halla la base, en cm.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.quadrilateral-area",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Find the area of a square with side 10 m (in m²).",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.quadrilateral-area",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Find the area of a rhombus with diagonals 8 cm and 4 cm (in cm²).",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "geometry.quadrilateral-area",
+      "locale": "en",
+      "level": 2,
+      "prompt": "A trapezoid has parallel sides of 8 cm and 3 cm and a height of 15 cm. What is its area, in cm²?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.quadrilateral-area",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Halla el área de un cuadrado de lado 10 m (en m²).",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.quadrilateral-area",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Halla el área de un rombo con diagonales de 8 cm y 4 cm (en cm²).",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "geometry.quadrilateral-area",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Un trapecio tiene lados paralelos de 8 cm y 3 cm y una altura de 15 cm. ¿Cuál es su área, en cm²?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.circle-area",
+      "locale": "en",
+      "level": 0,
+      "prompt": "Find the area of a circle with radius 14 cm (use π ≈ 3.14, answer in cm²).",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.circle-area",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Find the area of a circle with diameter 37 cm (use π ≈ 3.14, answer in cm²).",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.circle-area",
+      "locale": "en",
+      "level": 2,
+      "prompt": "What is the area of a half circle with radius 2 cm, in cm²? Use π ≈ 3.14.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.circle-area",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Halla el área de un círculo de radio 14 cm (usa π ≈ 3,14; respuesta en cm²).",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.circle-area",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Halla el área de un círculo de diámetro 37 cm (usa π ≈ 3,14; respuesta en cm²).",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.circle-area",
+      "locale": "es",
+      "level": 2,
+      "prompt": "¿Cuál es el área de un semicírculo de radio 2 cm, en cm²? Usa π ≈ 3,14.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.circumference",
+      "locale": "en",
+      "level": 0,
+      "prompt": "A round pond has a radius of 12 m. How long is the path around it, in m? (π ≈ 3.14)",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.circumference",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Find the circumference of a circle with diameter 58 cm (use π ≈ 3.14).",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "geometry.circumference",
+      "locale": "en",
+      "level": 2,
+      "prompt": "A semicircular garden has a diameter of 48 m. How much fence goes all around it, in m? (π ≈ 3.14)",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.circumference",
+      "locale": "es",
+      "level": 0,
+      "prompt": "Un estanque redondo tiene un radio de 12 m. ¿Cuánto mide el camino que lo rodea, en m? (π ≈ 3,14)",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.circumference",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Halla la longitud de una circunferencia de diámetro 58 cm (usa π ≈ 3,14).",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "geometry.circumference",
+      "locale": "es",
+      "level": 2,
+      "prompt": "Un jardín semicircular tiene un diámetro de 48 m. ¿Cuánta cerca se necesita para rodearlo, en m? (π ≈ 3,14)",
+      "tries": 3,
+      "steps": 2
+    },
+    {
       "id": "geometry.slope-two-points",
       "locale": "en",
       "level": 0,
@@ -97,6 +1969,54 @@
       "prompt": "Determina la inclinación (pendiente) de la recta que pasa por A(1/2, 0) y B(3/2, −2).",
       "tries": 3,
       "steps": 3
+    },
+    {
+      "id": "geometry.distance-two-points",
+      "locale": "en",
+      "level": 0,
+      "prompt": "How long is the segment that joins A(6, 6) and B(2, 3)?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.distance-two-points",
+      "locale": "en",
+      "level": 1,
+      "prompt": "Find the distance between the points A(−7, 7) and B(5, 2).",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.distance-two-points",
+      "locale": "en",
+      "level": 2,
+      "prompt": "How long is the segment that joins A(−6, −6) and B(3, 6)?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.distance-two-points",
+      "locale": "es",
+      "level": 0,
+      "prompt": "¿Cuánto mide el segmento que une A(6, 6) y B(2, 3)?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.distance-two-points",
+      "locale": "es",
+      "level": 1,
+      "prompt": "Halla la distancia entre los puntos A(−7, 7) y B(5, 2).",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.distance-two-points",
+      "locale": "es",
+      "level": 2,
+      "prompt": "¿Cuánto mide el segmento que une A(−6, −6) y B(3, 6)?",
+      "tries": 2,
+      "steps": 2
     },
     {
       "id": "statistics.central-tendency",
@@ -482,5 +2402,63 @@
       "tries": 3,
       "steps": 1
     }
-  ]
+  ],
+  "scope": {
+    "all": true,
+    "reason": "shared code changed since ca97d8e: .github/workflows/web.yml, scripts/changed-generators.mjs, scripts/e2e.mjs",
+    "base": "ca97d8e4e79703f80ee3b4de4406588d3d80fa98",
+    "check": [
+      "algebra.linear-equations",
+      "algebra.one-step-equations",
+      "combinatorics.combinations",
+      "combinatorics.permutations",
+      "decimals.add-subtract",
+      "decimals.compare",
+      "decimals.decimal-to-fraction",
+      "decimals.divide",
+      "decimals.fraction-to-decimal",
+      "decimals.multiply",
+      "decimals.place-value",
+      "decimals.powers-of-ten",
+      "decimals.rounding",
+      "decimals.unit-price",
+      "fractions.add-subtract",
+      "fractions.compare",
+      "fractions.divide",
+      "fractions.equivalent",
+      "fractions.mixed-numbers",
+      "fractions.multiply",
+      "fractions.order-of-operations",
+      "fractions.powers-roots",
+      "fractions.simplify",
+      "fractions.word-problems",
+      "geometry.circle-area",
+      "geometry.circumference",
+      "geometry.distance-two-points",
+      "geometry.pythagorean",
+      "geometry.quadrilateral-area",
+      "geometry.slope-two-points",
+      "geometry.triangle-area",
+      "integers.absolute-value",
+      "integers.add-subtract",
+      "integers.compare",
+      "integers.logarithms",
+      "integers.multiply-divide",
+      "integers.order-of-operations",
+      "integers.powers",
+      "integers.roots",
+      "measurement.imperial-length",
+      "measurement.metric-length",
+      "probability.simple-events",
+      "proportionality.compound",
+      "proportionality.direct",
+      "proportionality.inverse",
+      "statistics.central-tendency",
+      "statistics.geometric-mean",
+      "statistics.harmonic-mean",
+      "statistics.quadratic-mean",
+      "statistics.range"
+    ],
+    "skipped": []
+  }
 }
