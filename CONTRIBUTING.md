@@ -16,21 +16,30 @@ Work in a pack, for example `packs/math-basics`. Read `packs/math-basics/src/slo
 2. **Fill in the whole instance**: `prompt` (a message key plus params, never English prose), `math` (LaTeX),
    `params` (the raw numbers you drew, as plain JSON), `answer`, exactly three `distractors`, `hints`
    for each distractor's `errorType`, and `solution` steps. Distractors should model real student mistakes
-   (sign slip, inverted ratio, forgot to divide). Use `pickRationalDistractors` to guarantee they are distinct
-   and never equal the answer.
-3. **Add messages** to `packs/<pack>/locales/en.json` (several phrasings per prompt keep exams varied). If you
-   speak another language, add the same keys to its locale file; `es.json` is the template. A test fails if
-   locales drift apart.
+   (sign slip, inverted ratio, forgot to divide). Use `pickRationalDistractors` (or, in math-basics, `finish`
+   and `pickDistractors` from `src/kit.ts`) to guarantee they are distinct and never equal the answer.
+3. **Add messages** to `packs/<pack>/locales/en.json`, or to a topic file such as
+   `packs/math-basics/locales/parts/<topic>.en.json` registered in `src/locales.ts` (several phrasings per prompt
+   keep exams varied). A key may be defined in only one file per language. If you speak another language, add the
+   same keys to its locale file; `es.json` is the template. A test fails if locales drift apart. Add the
+   exercise's name for the web pickers as `ui.generatorName.<id>` in `packages/render-web/locales/*.json`.
    Keep numbers language-neutral: write decimals with a point (`3.5`); renderers show `3,5` in Spanish. Separate
    lists that can contain decimals with `"; "`, not `", "`. An answer or option that is a word (for example
    "undefined") needs a `displayMessage` key; the test suite rejects untranslatable words.
-4. **Register** the generator in the pack's `src/index.ts`.
-5. **Write an independent oracle** in `packs/<pack>/test/oracles.ts`: code that recomputes the answer from
-   `instance.params` with a *different method* (brute force, a parser, substitution). The generator must never
-   vouch for itself. Add a case to `test/math-basics.test.ts` (or your pack's test file) with minimum-variety
-   thresholds.
-6. Run `pnpm test` (creates golden files under `test/golden/` on first run; review and commit them) and
-   `pnpm typecheck`. Try it: `pnpm exammaker generate --topic <your-topic> --n 5 --level 2 --text`.
+4. **Register** the generator in the pack's `src/index.ts` and place it in `src/taxonomy.ts`.
+5. **Write an independent oracle** in `packs/<pack>/test/oracles/`: code that recomputes the answer from
+   `instance.params` with a *different method* (brute force, a parser, substitution, exact rationals in
+   `oracles/exact.ts`). The generator must never vouch for itself.
+6. **Add one line to a case table** in `test/cases/<topic>.ts`: `{ def, oracle, minDistinct, kinds? }`. The shared
+   harness (`test/harness.ts`) runs everything else for it: fuzzing with invariants and the oracle, determinism,
+   variety, the problem kinds each level must reach, and the golden file. A test fails if a generator has no case.
+7. Run `pnpm test` (creates golden files under `test/golden/` and updates `test/fingerprints.json`; review and
+   commit them) and `pnpm typecheck`. Look at the wording with
+   `pnpm exec tsx packs/math-basics/test/peek.ts <id-prefix> 2 es`, or try it:
+   `pnpm exammaker generate --topic <your-topic> --n 5 --level 2 --text`.
+
+CI then opens in the browser only the exercises whose output changed (see `docs/deploy.md`); exercises that were
+already checked and did not change are not checked again.
 
 ### Definition of done
 

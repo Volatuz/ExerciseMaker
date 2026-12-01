@@ -11,7 +11,7 @@ in the browser, so it needs no server and makes no network calls (no CDN, no API
 
 The workflow is `.github/workflows/web.yml`:
 
-1. **build**: `pnpm web:build`, then `pnpm e2e` (below). If any check fails nothing is published; the report is still
+1. **build**: `pnpm web:build`, then `pnpm e2e` (below) on the exercises that changed since the base commit. If any check fails nothing is published; the report is still
    attached to the run as the `browser-checks` artifact and summarised on the run page.
 2. **deploy** (push to `main`): publishes the site to the root of the `gh-pages` branch, keeping `pr-preview/`.
 3. **preview** (pull request from this repository): publishes it to `pr-preview/pr-<N>/` and keeps one comment on
@@ -42,4 +42,28 @@ It writes `e2e-results/index.html` (gallery and table of every view, each linkin
 corepack pnpm web:build
 corepack pnpm exec playwright install chromium   # first time only
 corepack pnpm e2e
+```
+
+### Only the exercises that changed
+
+An exercise that shows exactly what it showed at the base commit was already checked there, so CI does not open
+it again. `scripts/changed-generators.mjs --base <ref>` decides, and `pnpm e2e --scope <file>` follows it:
+
+- Each exercise has a **fingerprint**: a hash of the instances the browser opens (and a few more seeds), as JSON
+  and as rendered text in every language (`packages/verify/src/fingerprint.ts`). The pack commits them in
+  `packs/math-basics/test/fingerprints.json`; `pnpm test` fails when that file is stale (`pnpm test -u` refreshes
+  it), so a review also shows which exercises a change touched.
+- Exercises whose fingerprint differs from the base, or that are new, are checked. The rest are listed in the
+  report as not re-checked.
+- **Everything** is checked when the base is unknown (first push, manual run), when code every exercise runs
+  through changed (`packages/` except the CLI, `packages/verify` and tests; `scripts/`; package and lock files;
+  this workflow), or when the pickers' tree or labels changed. Adding or renaming an exercise's name in
+  `packages/render-web/locales` only checks that exercise.
+
+Pull requests compare with their base commit, pushes to `main` with the previous tip of `main`, and a manual
+run (Actions > Web app > Run workflow) checks every exercise. Locally, for example:
+
+```sh
+node scripts/changed-generators.mjs --base origin/main --out e2e-scope.json
+corepack pnpm e2e --scope e2e-scope.json
 ```

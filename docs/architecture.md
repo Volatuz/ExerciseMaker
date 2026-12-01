@@ -19,7 +19,7 @@
   continue one index sequence, and repeated exercises are skipped while new ones can be drawn.
 - **i18n**: `Catalog` over `intl-messageformat`. Missing keys throw; no silent English fallback inside a key.
 - **figures**: `renderSvg(FigureSpec)`: grid, axes, clipped lines, segments, labelled points. Pure and deterministic.
-- **verify**: `fuzz`, `checkInvariants`, `variety`, `checkDeterminism`. Used by every pack's tests.
+- **verify**: `fuzz`, `checkInvariants`, `variety`, `checkDeterminism`, and `packFingerprints` (which exercises changed, so CI re-checks only those in the browser). Used by every pack's tests.
 - **render-web**: the web app (practice mode and exam builder) and the printable exam sheet with inline SVG and
   answer key. The app prints the sheet with KaTeX bundled; the standalone HTML loads KaTeX CSS (and, from the CLI,
   KaTeX itself) from a CDN.
