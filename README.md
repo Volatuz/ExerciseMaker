@@ -31,13 +31,24 @@ pnpm exammaker generate --topic slope --n 2 --seed 1 --level 1 --svg-dir out/fig
 # one-page HTML exam with answer key (print to PDF from the browser)
 pnpm sample          # writes samples/exam.html and samples/figures/*.svg
 
-# interactive practice app (pick exercise, level, seed, language; answer and get hints)
+# an exact exam plan: generator:level:count, in order (same exam as the web exam builder)
+pnpm exammaker exam --items algebra.linear-equations:1:3,geometry.slope-two-points:0:2 --seed 7 --key --locale es --title "Parcial 1" --out out/parcial.html
+
+# web app: practice mode (answer, get hints) and exam builder (pick exercises and how many, print with answer key)
 pnpm web             # dev server, prints the local URL
 pnpm web:build       # static site in packages/render-web/dist
 ```
 
 The practice app keeps its state in the URL (`#g=<generator>&l=<level>&s=<seed>&lang=<locale>`), so a link
 reproduces the same exercise. UI strings live in `packages/render-web/locales/`.
+
+**Build exam** (the second tab) makes a printable exam: choose Area › Topic › Exercise, a level and how many, and
+add it; repeat for each kind of exercise, reorder or remove rows, set a title and a seed. The preview below is
+exactly what prints: questions on the first pages, then (optionally) the answer key with a quick-grading grid and
+worked solutions on a new page. **Print / Save as PDF** opens the browser's print dialog (choose "Save as PDF");
+**Download HTML** saves a standalone page. The plan lives in the URL
+(`#view=exam&seed=<s>&q=<generator>_<level>_<count>&...`), so a link regenerates the same exam. Limits: 50 per
+row, 200 questions per exam.
 
 Topics match a generator id, a topic path, a tag, or a word in the id (`combinatorics`, `algebra`, `slope`, `all`).
 `--level` is `0` (easy), `1` or `2` (hard).
@@ -66,7 +77,7 @@ See [docs/schema.md](docs/schema.md) and [docs/architecture.md](docs/architectur
 | `packages/i18n` | ICU MessageFormat catalog, pluggable locales |
 | `packages/figures` | Declarative figure spec to SVG |
 | `packages/verify` | Test harness: invariants, independent-oracle fuzzing, variety, determinism |
-| `packages/render-web` | HTML exam renderer (KaTeX from CDN) |
+| `packages/render-web` | Web app (practice and exam builder) and the printable exam sheet / standalone HTML renderer |
 | `packages/cli` | The `exammaker` command |
 | `packs/math-basics` | The first generator pack and its `en`/`es` catalogs |
 

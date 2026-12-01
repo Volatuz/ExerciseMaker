@@ -8,3 +8,4 @@ export * from "./distractors.js";
 export * from "./match.js";
 export * from "./locale.js";
 export * from "./messages.js";
+export * from "./exam.js";

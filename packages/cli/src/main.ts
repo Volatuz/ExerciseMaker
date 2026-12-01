@@ -2,12 +2,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { parseArgs } from "node:util";
-import { generate, LEVELS } from "@exammaker/core";
+import { assembleExam, generate, LEVELS } from "@exammaker/core";
 import type { ExerciseDefinition, ExerciseInstance, Level } from "@exammaker/core";
 import { renderSvg } from "@exammaker/figures";
 import { pack } from "@exammaker/pack-math-basics";
 import { renderExamHtml } from "@exammaker/render-web";
-import { buildCatalog, formatText } from "./text.js";
+import { buildCatalog, formatText, parseItems } from "./text.js";
 
 const USAGE = `exammaker <command> [options]
 
@@ -21,11 +21,14 @@ Options (generate, exam)
   --n <count>      number of exercises per generator (default: 3)
   --seed <s>       seed; same seed + level gives identical output (default: 1)
   --level <0|1|2>  difficulty (default: 0)
+  --items <list>   exact exam plan instead of --topic/--n/--level: comma-separated generator:level:count,
+                   e.g. algebra.linear-equations:1:3,geometry.slope-two-points:0:2 (same as the web exam builder)
   --locale <l>     message locale, e.g. en, es (default: en)
   --text           generate: human-readable output instead of JSON
   --svg-dir <dir>  write each figure as an .svg file into <dir>
   --out <file>     exam: output HTML path (default: exam.html)
   --key            exam: append the answer key
+  --title <t>      exam: title (default: localised "ExamMaker sample exam")
 `;
 
 const catalog = buildCatalog();
@@ -55,6 +58,8 @@ function main(argv: string[]): number {
       key: { type: "boolean", default: false },
       "svg-dir": { type: "string" },
       out: { type: "string", default: "exam.html" },
+      items: { type: "string" },
+      title: { type: "string" },
     },
   });
 
@@ -70,9 +75,12 @@ function main(argv: string[]): number {
   const locale = values.locale as string;
   if (!catalog.localesAvailable().includes(locale)) throw new Error(`Unknown locale "${locale}". Available: ${catalog.localesAvailable().join(", ")}`);
 
-  const items: ExerciseInstance[] = select(values.topic as string).flatMap((def) =>
-    Array.from({ length: n }, (_, i) => generate(def, { seed: values.seed as string, level: level as Level, index: i })),
-  );
+  const items: ExerciseInstance[] =
+    values.items !== undefined
+      ? assembleExam(pack.generators, parseItems(values.items, pack.generators.map((g) => g.id)), values.seed as string)
+      : select(values.topic as string).flatMap((def) =>
+          Array.from({ length: n }, (_, i) => generate(def, { seed: values.seed as string, level: level as Level, index: i })),
+        );
 
   const svgDir = values["svg-dir"];
   if (svgDir) {
@@ -97,9 +105,10 @@ function main(argv: string[]): number {
   if (command === "exam") {
     const out = values.out as string;
     mkdirSync(dirname(out), { recursive: true });
-    const html = renderExamHtml(items, { title: catalog.t({ key: "cli.examTitle" }, locale), locale, catalog, answerKey: values.key });
+    const title = values.title?.trim() || catalog.t({ key: "cli.examTitle" }, locale);
+    const html = renderExamHtml(items, { title, locale, catalog, answerKey: values.key, seed: values.seed as string });
     writeFileSync(out, html);
-    console.error(`wrote ${out} (${items.length} questions). PDF export is a stub in M0: open the HTML and print to PDF.`);
+    console.error(`wrote ${out} (${items.length} questions). Open it in a browser and print it, choosing "Save as PDF" for a PDF.`);
     return 0;
   }
 
