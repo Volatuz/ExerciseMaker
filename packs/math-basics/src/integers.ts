@@ -22,17 +22,91 @@ const nz = (rng: Rng, lo: number, hi: number) => {
 type Op = "+" | "-";
 const apply = (a: number, op: Op, b: number) => (op === "+" ? a + b : a - b);
 
+// Nested grouping signs: ( ) inside [ ] inside { }, worked from the inside out.
+
+type Leaf = { n: number };
+type Group = { left: number; op: Op; inner: Leaf | Group; depth: number };
+const isLeaf = (x: Leaf | Group): x is Leaf => "n" in x;
+const GROUP_TEX: ((s: string) => string)[] = [(s) => `\\left(${s}\\right)`, (s) => `\\left[${s}\\right]`, (s) => `\\left\\{${s}\\right\\}`];
+
+/** Value of a group, worked correctly. */
+function groupValue(g: Group): number {
+  return apply(g.left, g.op, isLeaf(g.inner) ? g.inner.n : groupValue(g.inner));
+}
+/**
+ * a − (p op q) with the classic slip: the minus changes only the first term inside, so the brackets are just
+ * dropped (a − p op q). Groups further in are worked with the same slip.
+ */
+function minusGroup(a: number, g: Group): number {
+  if (isLeaf(g.inner)) return apply(a - g.left, g.op, g.inner.n);
+  return g.op === "-" ? minusGroup(a - g.left, g.inner) : a - g.left + groupSlipValue(g.inner);
+}
+/** A group's value when every minus in front of a group inside it is worked with the slip. */
+function groupSlipValue(g: Group): number {
+  if (isLeaf(g.inner)) return apply(g.left, g.op, g.inner.n);
+  return g.op === "-" ? minusGroup(g.left, g.inner) : g.left + groupSlipValue(g.inner);
+}
+
+/** TeX of a group; groups deeper than `solved` levels are already replaced by their value. */
+function groupTex(g: Group, solved: number): string {
+  if (g.depth < solved) return intTex(groupValue(g));
+  const inner = isLeaf(g.inner) ? intTex(g.inner.n) : groupTex(g.inner, solved);
+  return GROUP_TEX[g.depth]!(`${g.left}${g.op}${inner}`);
+}
+const groupAscii = (g: Group): string => `((${g.left})${g.op}${isLeaf(g.inner) ? `(${g.inner.n})` : groupAscii(g.inner)})`;
+
+/**
+ * Levels 3 and 4 of integers.add-subtract: a ± {b ± [c ± (d ± e)]} ± f with two (level 3) or three (level 4)
+ * nested grouping signs, and numbers up to 250 (level 3) or 999 (level 4). At least one group has a minus in
+ * front, so forgetting to change the signs inside is a real (and modelled) mistake.
+ */
+function nestedAddSubtract(rng: Rng, depth: number, lim: number, op: () => Op) {
+  let g: Group = { left: nz(rng, -lim, lim), op: op(), inner: { n: nz(rng, -lim, lim) }, depth: 0 };
+  for (let d = 1; d < depth; d++) g = { left: nz(rng, -lim, lim), op: op(), inner: g, depth: d };
+  const a = nz(rng, -lim, lim), f = nz(rng, -lim, lim), o1: Op = rng.chance(0.7) ? "-" : "+", o2 = op();
+  const v = groupValue(g);
+  const value = apply(apply(a, o1, v), o2, f);
+  const slipped = apply(o1 === "-" ? minusGroup(a, g) : a + groupSlipValue(g), o2, f);
+  if (slipped === value) return null;
+  const tex = (solved: number) => `${a}${o1}${groupTex(g, solved)}${o2}${intTex(f)}`;
+  const ignoredSigns = apply(apply(Math.abs(a), o1, Math.abs(v)), o2, Math.abs(f));
+  const steps: SolutionStep[] = [];
+  for (let solved = 1; solved <= depth; solved++) steps.push({ message: { key: ["oo.step.parentheses", "oo.step.brackets", "oo.step.braces"][solved - 1]! }, math: `=${tex(solved)}` });
+  return {
+    math: tex(0),
+    expr: `(${a})${o1}${groupAscii(g)}${o2}(${f})`,
+    value,
+    candidates: [cand(slipped, "int-distribute-minus"), cand(-value, "int-sign-of-result"), cand(ignoredSigns, "int-ignored-signs")],
+    steps,
+  };
+}
+
 export const integerAddSubtract = defineExercise({
   id: "integers.add-subtract",
   topic: "arithmetic.integers",
   tags: ["integers", "addition", "subtraction", "signs"],
   curriculum: ["US.CCSS.7.NS.A.1"],
   description:
-    "Add and subtract integers. Level 0: two terms; level 1: three terms with subtraction of negatives; level 2: four terms with a parenthesised group.",
-  levels: 3,
+    "Add and subtract integers. Level 0: two terms; level 1: three terms with subtraction of negatives; level 2: four terms with a parenthesised group; level 3: parentheses inside square brackets, numbers up to 250; level 4: ( ) inside [ ] inside { }, numbers up to 999.",
+  levels: 5,
   formats: OPEN_FIRST,
   generate({ rng, level }) {
     const op = (): Op => (rng.chance(0.5) ? "+" : "-");
+    if (level >= 3) {
+      const built = level === 3 ? nestedAddSubtract(rng, 2, 250, op) : nestedAddSubtract(rng, 3, 999, op);
+      if (!built) return null;
+      return finish(rng, {
+        prompt: CALC(rng),
+        math: built.math,
+        params: { expr: built.expr },
+        answer: R(built.value),
+        fmt: "frac",
+        candidates: built.candidates,
+        pick: onlyIntegers,
+        solution: [...built.steps, { message: { key: "int.addsub.step.sum" }, math: `=${built.value}` }],
+        hint: "hint.grouping",
+      });
+    }
     if (level < 2) {
       const n = level === 0 ? 2 : 3, lim = level === 0 ? 20 : 30;
       const nums = Array.from({ length: n }, () => nz(rng, -lim, lim));
@@ -322,14 +396,118 @@ const OO_TEMPLATES: Record<number, ((rng: Rng) => Built | null)[]> = {
   ],
 };
 
+const Pa = (x: string) => `\\left(${x}\\right)`;
+const Br = (x: string) => `\\left[${x}\\right]`;
+const Bc = (x: string) => `\\left\\{${x}\\right\\}`;
+
+// Level 3: parentheses inside square brackets. Level 4: ( ) inside [ ] inside { }, with powers and exact divisions.
+OO_TEMPLATES[3] = [
+  (rng) => {
+    const a = nz(rng, -30, 30), b = nz(rng, -9, 9), c = nz(rng, -12, 12), d = nz(rng, -12, 12), e = nz(rng, -20, 20);
+    const inner = b * (c - d) + e;
+    return {
+      tex: `${a}-${Br(`${b}\\times ${Pa(`${c}-${T(d)}`)}+${T(e)}`)}`, ascii: `(${a})-((${b})*((${c})-(${d}))+(${e}))`, value: q(a - inner),
+      wrong: [cand(a - b * (c - d) + e, "int-distribute-minus"), cand(a - (b * c - d + e), "ignored-parentheses")],
+      steps: [
+        { message: { key: "oo.step.parentheses" }, math: `${a}-${Br(`${b}\\times ${T(c - d)}+${T(e)}`)}` },
+        { message: { key: "oo.step.multiply" }, math: `${a}-${Br(`${b * (c - d)}+${T(e)}`)}` },
+        { message: { key: "oo.step.brackets" }, math: `${a}-${T(inner)}` },
+      ],
+    };
+  },
+  (rng) => {
+    const a = nz(rng, -30, 30), b = nz(rng, -9, 9), c = nz(rng, -12, 12), d = nz(rng, -12, 12), e = nz(rng, -9, 9);
+    const inner = a + b * (c - d);
+    if (Math.abs(e) < 2 || inner === 0 || inner % e !== 0) return null;
+    return {
+      tex: `${Br(`${a}+${T(b)}\\times ${Pa(`${c}-${T(d)}`)}`)}\\div ${T(e)}`, ascii: `((${a})+(${b})*((${c})-(${d})))/(${e})`, value: q(inner / e),
+      wrong: [cand(div(q((a + b) * (c - d)), q(e)), "precedence"), cand(add(q(a), div(q(b * (c - d)), q(e))), "ignored-parentheses")],
+      steps: [
+        { message: { key: "oo.step.parentheses" }, math: `${Br(`${a}+${T(b)}\\times ${T(c - d)}`)}\\div ${T(e)}` },
+        { message: { key: "oo.step.brackets" }, math: `${T(inner)}\\div ${T(e)}` },
+      ],
+    };
+  },
+  (rng) => {
+    const a = nz(rng, -6, 6), b = nz(rng, -30, 30), c = nz(rng, -6, 6), d = nz(rng, -6, 6), e = nz(rng, -30, 30);
+    if (c === d || Math.abs(a) < 2) return null;
+    const p = (c - d) ** 2;
+    return {
+      tex: `${a}\\times ${Br(`${b}-${Pa(`${c}-${T(d)}`)}^{2}`)}+${T(e)}`, ascii: `(${a})*((${b})-((${c})-(${d}))^2)+(${e})`, value: q(a * (b - p) + e),
+      wrong: [cand(a * (b - (c * c - d * d)) + e, "power-of-difference"), cand(a * b - p + e, "precedence")],
+      steps: [
+        { message: { key: "oo.step.parentheses" }, math: `${a}\\times ${Br(`${b}-${T(c - d)}^{2}`)}+${T(e)}` },
+        { message: { key: "oo.step.power" }, math: `${a}\\times ${Br(`${b}-${p}`)}+${T(e)}` },
+        { message: { key: "oo.step.brackets" }, math: `${a}\\times ${T(b - p)}+${T(e)}` },
+        { message: { key: "oo.step.multiply" }, math: `${T(a * (b - p))}+${T(e)}` },
+      ],
+    };
+  },
+];
+
+OO_TEMPLATES[4] = [
+  (rng) => {
+    const a = nz(rng, -50, 50), b = nz(rng, -50, 50), c = nz(rng, -12, 12), d = nz(rng, -15, 15), e = nz(rng, -15, 15), f = nz(rng, -40, 40), g = nz(rng, -9, 9);
+    const br = c * (d - e) - f;
+    if (Math.abs(g) < 2 || br === 0 || br % g !== 0) return null;
+    const brace = b + br / g;
+    return {
+      tex: `${a}-${Bc(`${b}+${Br(`${c}\\times ${Pa(`${d}-${T(e)}`)}-${T(f)}`)}\\div ${T(g)}`)}`,
+      ascii: `(${a})-((${b})+((${c})*((${d})-(${e}))-(${f}))/(${g}))`,
+      value: q(a - brace),
+      wrong: [cand(a - b + br / g, "int-distribute-minus"), cand(sub(q(a), add(q(b + c * (d - e)), div(q(-f), q(g)))), "precedence")],
+      steps: [
+        { message: { key: "oo.step.parentheses" }, math: `${a}-${Bc(`${b}+${Br(`${c}\\times ${T(d - e)}-${T(f)}`)}\\div ${T(g)}`)}` },
+        { message: { key: "oo.step.brackets" }, math: `${a}-${Bc(`${b}+${T(br)}\\div ${T(g)}`)}` },
+        { message: { key: "oo.step.braces" }, math: `${a}-${Bc(`${b}+${T(br / g)}`)}=${a}-${T(brace)}` },
+      ],
+    };
+  },
+  (rng) => {
+    const a = nz(rng, -40, 40), b = nz(rng, -40, 40), c = nz(rng, -9, 9), d = nz(rng, -9, 9), e = nz(rng, -9, 9), f = nz(rng, -50, 50);
+    if (c === d || Math.abs(e) < 2) return null;
+    const p = (c - d) ** 2, br = b - p, brace = a - br;
+    return {
+      tex: `${Bc(`${a}-${Br(`${b}-${Pa(`${c}-${T(d)}`)}^{2}`)}`)}\\times ${T(e)}+${T(f)}`,
+      ascii: `((${a})-((${b})-((${c})-(${d}))^2))*(${e})+(${f})`,
+      value: q(brace * e + f),
+      wrong: [cand((a - (b - (c * c - d * d))) * e + f, "power-of-difference"), cand((a - b - p) * e + f, "int-distribute-minus"), cand(a - br * e + f, "precedence")],
+      steps: [
+        { message: { key: "oo.step.parentheses" }, math: `${Bc(`${a}-${Br(`${b}-${T(c - d)}^{2}`)}`)}\\times ${T(e)}+${T(f)}` },
+        { message: { key: "oo.step.power" }, math: `${Bc(`${a}-${Br(`${b}-${p}`)}`)}\\times ${T(e)}+${T(f)}` },
+        { message: { key: "oo.step.brackets" }, math: `${Bc(`${a}-${T(br)}`)}\\times ${T(e)}+${T(f)}` },
+        { message: { key: "oo.step.braces" }, math: `${T(brace)}\\times ${T(e)}+${T(f)}` },
+        { message: { key: "oo.step.multiply" }, math: `${T(brace * e)}+${T(f)}` },
+      ],
+    };
+  },
+  (rng) => {
+    const a = rng.int(2, 9), k = nz(rng, -9, 9), m = nz(rng, -12, 12), d = nz(rng, -15, 15), b = nz(rng, -30, 30), f = nz(rng, -30, 30), g = nz(rng, -6, 6);
+    if (Math.abs(k) < 2 || Math.abs(g) < 2) return null;
+    const c = k * m, e = d - k, br = m + f, brace = b - br;
+    return {
+      tex: `-${a}^{2}+${Bc(`${b}-${Br(`${c}\\div ${Pa(`${d}-${T(e)}`)}+${T(f)}`)}`)}\\times ${T(g)}`,
+      ascii: `-(${a}^2)+((${b})-((${c})/((${d})-(${e}))+(${f})))*(${g})`,
+      value: q(-a * a + brace * g),
+      wrong: [cand(a * a + brace * g, "power-sign"), cand(-a * a + (b - m + f) * g, "int-distribute-minus"), cand(-a * a + b - br * g, "precedence")],
+      steps: [
+        { message: { key: "oo.step.parentheses" }, math: `-${a}^{2}+${Bc(`${b}-${Br(`${c}\\div ${T(k)}+${T(f)}`)}`)}\\times ${T(g)}` },
+        { message: { key: "oo.step.brackets" }, math: `-${a}^{2}+${Bc(`${b}-${Br(`${T(m)}+${T(f)}`)}`)}\\times ${T(g)}=-${a}^{2}+${Bc(`${b}-${T(br)}`)}\\times ${T(g)}` },
+        { message: { key: "oo.step.braces" }, math: `-${a}^{2}+${T(brace)}\\times ${T(g)}` },
+        { message: { key: "oo.step.power-sign", params: { a } }, math: `-${a * a}+${T(brace * g)}` },
+      ],
+    };
+  },
+];
+
 export const integerOrderOfOperations = defineExercise({
   id: "integers.order-of-operations",
   topic: "arithmetic.integers",
   tags: ["integers", "order-of-operations", "parentheses", "powers"],
   curriculum: ["US.CCSS.6.EE.A.1", "US.CCSS.7.NS.A.3"],
   description:
-    "Combined operations with integers. Level 0: products or quotients with a sum; level 1: negatives and parentheses; level 2: powers and the sign of -a².",
-  levels: 3,
+    "Combined operations with integers. Level 0: products or quotients with a sum; level 1: negatives and parentheses; level 2: powers and the sign of -a²; level 3: parentheses inside square brackets; level 4: ( ) inside [ ] inside { }, with powers and exact divisions.",
+  levels: 5,
   formats: OPEN_FIRST,
   generate({ rng, level }) {
     const built = rng.pick(OO_TEMPLATES[level]!)(rng);
@@ -344,7 +522,7 @@ export const integerOrderOfOperations = defineExercise({
       candidates: [...built.wrong, cand(-v, "int-sign-of-result")],
       pick: onlyIntegers,
       solution: [...built.steps, { message: { key: "oo.step.result" }, math: `=${v}` }],
-      hint: "hint.oo",
+      hint: level >= 3 ? "hint.grouping" : "hint.oo",
     });
   },
 });
@@ -474,19 +652,34 @@ export const integerAbsoluteValue = defineExercise({
 // ---------------------------------------------------------------------------------------------
 // integers.compare
 
+/**
+ * Levels 3 and 4 of integers.compare: `n` integers written with the same `digits` digits in different orders
+ * (4053, −4035, 4503, −4350…), half of them negative or so. Only place value tells them apart.
+ */
+function sameDigitInts(rng: Rng, n: number, digits: number): number[] | null {
+  const pool = rng.shuffle([0, 1, 2, 3, 4, 5, 6, 7, 8, 9]).slice(0, digits);
+  const out: number[] = [];
+  for (let t = 0; t < 60 && out.length < n; t++) {
+    const ds = rng.shuffle(pool);
+    if (ds[0] === 0) continue;
+    const v = Number(ds.join("")) * (rng.chance(0.5) ? -1 : 1);
+    if (!out.includes(v) && !out.includes(-v)) out.push(v);
+  }
+  return out.length === n ? out : null;
+}
+
 export const integerCompare = defineExercise({
   id: "integers.compare",
   topic: "arithmetic.integers",
   tags: ["integers", "order", "number-line"],
   curriculum: ["US.CCSS.6.NS.C.7"],
   description:
-    "Order integers. Levels 0 and 1: pick the greatest or least of four integers (level 1 adds negatives with large absolute value); level 2: the number in a given position after ordering five integers. In the order format: put the four (level 2: five) integers in order, from least to greatest or the other way round.",
-  levels: 3,
+    "Order integers. Levels 0 and 1: pick the greatest or least of four integers (level 1 adds negatives with large absolute value); level 2: the number in a given position after ordering five integers; level 3: five four-digit integers written with the same digits, some negative; level 4: six five-digit integers with the same digits. In the order format: put the four (level 2 and 3: five; level 4: six) integers in order, from least to greatest or the other way round.",
+  levels: 5,
   formats: ["order", ...STANDARD_FORMATS],
   generate({ rng, level, format }) {
-    const lim = level === 0 ? 10 : level === 1 ? 60 : 99;
-    const n = level === 2 ? 5 : 4;
-    const nums = distinctInts(rng, n, -lim, lim);
+    const n = level <= 1 ? 4 : level === 2 ? 5 : level === 3 ? 5 : 6;
+    const nums = level <= 2 ? distinctInts(rng, n, -(level === 0 ? 10 : level === 1 ? 60 : 99), level === 0 ? 10 : level === 1 ? 60 : 99) : sameDigitInts(rng, n, level + 1);
     if (!nums || nums.filter((v) => v < 0).length < 2) return null;
     const asc = [...nums].sort((a, b) => a - b);
     const byAbs = [...nums].sort((a, b) => Math.abs(a) - Math.abs(b) || a - b);
@@ -512,7 +705,7 @@ export const integerCompare = defineExercise({
       typed = [cand(kind === "greatest" ? asc[0]! : asc[n - 1]!, "int-reversed-order"), cand(absPick, "int-abs-compare")];
     } else {
       kind = "position";
-      k = rng.int(2, 4);
+      k = rng.int(2, n - 1);
       value = asc[k - 1]!;
       typed = [cand(asc[n - k]!, "int-reversed-order"), cand(byAbs[k - 1]!, "int-abs-compare")];
     }

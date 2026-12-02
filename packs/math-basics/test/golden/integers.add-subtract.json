@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
@@ -88,7 +88,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
@@ -170,7 +170,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
@@ -252,7 +252,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
@@ -334,7 +334,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
@@ -413,7 +413,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
@@ -495,7 +495,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
@@ -583,7 +583,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
@@ -671,7 +671,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
@@ -749,6 +749,552 @@
           "key": "int.addsub.step.sum"
         },
         "math": "=47"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.add-subtract/L3/golden/1/open",
+    "generator": "integers.add-subtract",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "addition",
+      "subtraction",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "-28-\\left[197+\\left(-66-129\\right)\\right]-(-113)",
+    "params": {
+      "expr": "(-28)-((197)+((-66)-(129)))-(-113)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 83,
+        "den": 1
+      },
+      "display": "83",
+      "math": "83",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−307",
+        "math": "-307",
+        "errorType": "int-distribute-minus"
+      },
+      {
+        "display": "−83",
+        "math": "-83",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "−87",
+        "math": "-87",
+        "errorType": "int-ignored-signs"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.grouping"
+      },
+      "int-distribute-minus": {
+        "key": "hint.int-distribute-minus"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "int-ignored-signs": {
+        "key": "hint.int-ignored-signs"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.parentheses"
+        },
+        "math": "=-28-\\left[197+(-195)\\right]-(-113)"
+      },
+      {
+        "message": {
+          "key": "oo.step.brackets"
+        },
+        "math": "=-28-2-(-113)"
+      },
+      {
+        "message": {
+          "key": "int.addsub.step.sum"
+        },
+        "math": "=83"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.add-subtract/L3/golden/2/open",
+    "generator": "integers.add-subtract",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "addition",
+      "subtraction",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "93-\\left[-86+\\left(219-2\\right)\\right]-90",
+    "params": {
+      "expr": "(93)-((-86)+((219)-(2)))-(90)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -128,
+        "den": 1
+      },
+      "display": "−128",
+      "math": "-128",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "128",
+        "math": "128",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "306",
+        "math": "306",
+        "errorType": "int-distribute-minus"
+      },
+      {
+        "display": "−138",
+        "math": "-138",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.grouping"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "int-distribute-minus": {
+        "key": "hint.int-distribute-minus"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.parentheses"
+        },
+        "math": "=93-\\left[-86+217\\right]-90"
+      },
+      {
+        "message": {
+          "key": "oo.step.brackets"
+        },
+        "math": "=93-131-90"
+      },
+      {
+        "message": {
+          "key": "int.addsub.step.sum"
+        },
+        "math": "=-128"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.add-subtract/L3/golden/3/open",
+    "generator": "integers.add-subtract",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "addition",
+      "subtraction",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "150-\\left[-239+\\left(-51+(-220)\\right)\\right]-234",
+    "params": {
+      "expr": "(150)-((-239)+((-51)+(-220)))-(234)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 426,
+        "den": 1
+      },
+      "display": "426",
+      "math": "426",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−594",
+        "math": "-594",
+        "errorType": "int-ignored-signs"
+      },
+      {
+        "display": "−116",
+        "math": "-116",
+        "errorType": "int-distribute-minus"
+      },
+      {
+        "display": "−426",
+        "math": "-426",
+        "errorType": "int-sign-of-result"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.grouping"
+      },
+      "int-ignored-signs": {
+        "key": "hint.int-ignored-signs"
+      },
+      "int-distribute-minus": {
+        "key": "hint.int-distribute-minus"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.parentheses"
+        },
+        "math": "=150-\\left[-239+(-271)\\right]-234"
+      },
+      {
+        "message": {
+          "key": "oo.step.brackets"
+        },
+        "math": "=150-(-510)-234"
+      },
+      {
+        "message": {
+          "key": "int.addsub.step.sum"
+        },
+        "math": "=426"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.add-subtract/L4/golden/1/open",
+    "generator": "integers.add-subtract",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "addition",
+      "subtraction",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "644-\\left\\{150+\\left[540-\\left(-785-(-895)\\right)\\right]\\right\\}+(-915)",
+    "params": {
+      "expr": "(644)-((150)+((540)-((-785)-(-895))))+(-915)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -851,
+        "den": 1
+      },
+      "display": "−851",
+      "math": "-851",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "851",
+        "math": "851",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "1799",
+        "math": "1799",
+        "errorType": "int-distribute-minus"
+      },
+      {
+        "display": "979",
+        "math": "979",
+        "errorType": "int-ignored-signs"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.grouping"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "int-distribute-minus": {
+        "key": "hint.int-distribute-minus"
+      },
+      "int-ignored-signs": {
+        "key": "hint.int-ignored-signs"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.parentheses"
+        },
+        "math": "=644-\\left\\{150+\\left[540-110\\right]\\right\\}+(-915)"
+      },
+      {
+        "message": {
+          "key": "oo.step.brackets"
+        },
+        "math": "=644-\\left\\{150+430\\right\\}+(-915)"
+      },
+      {
+        "message": {
+          "key": "oo.step.braces"
+        },
+        "math": "=644-580+(-915)"
+      },
+      {
+        "message": {
+          "key": "int.addsub.step.sum"
+        },
+        "math": "=-851"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.add-subtract/L4/golden/2/open",
+    "generator": "integers.add-subtract",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "addition",
+      "subtraction",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "-798-\\left\\{-627+\\left[471+\\left(711-591\\right)\\right]\\right\\}-(-377)",
+    "params": {
+      "expr": "(-798)-((-627)+((471)+((711)-(591))))-(-377)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -385,
+        "den": 1
+      },
+      "display": "−385",
+      "math": "-385",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "797",
+        "math": "797",
+        "errorType": "int-distribute-minus"
+      },
+      {
+        "display": "385",
+        "math": "385",
+        "errorType": "int-ignored-signs"
+      },
+      {
+        "display": "−387",
+        "math": "-387",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.grouping"
+      },
+      "int-distribute-minus": {
+        "key": "hint.int-distribute-minus"
+      },
+      "int-ignored-signs": {
+        "key": "hint.int-ignored-signs"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.parentheses"
+        },
+        "math": "=-798-\\left\\{-627+\\left[471+120\\right]\\right\\}-(-377)"
+      },
+      {
+        "message": {
+          "key": "oo.step.brackets"
+        },
+        "math": "=-798-\\left\\{-627+591\\right\\}-(-377)"
+      },
+      {
+        "message": {
+          "key": "oo.step.braces"
+        },
+        "math": "=-798-(-36)-(-377)"
+      },
+      {
+        "message": {
+          "key": "int.addsub.step.sum"
+        },
+        "math": "=-385"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.add-subtract/L4/golden/3/open",
+    "generator": "integers.add-subtract",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "addition",
+      "subtraction",
+      "signs"
+    ],
+    "curriculum": [
+      "US.CCSS.7.NS.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "655-\\left\\{524+\\left[334+\\left(12+(-767)\\right)\\right]\\right\\}-318",
+    "params": {
+      "expr": "(655)-((524)+((334)+((12)+(-767))))-(318)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 234,
+        "den": 1
+      },
+      "display": "234",
+      "math": "234",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−234",
+        "math": "-234",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "−608",
+        "math": "-608",
+        "errorType": "int-distribute-minus"
+      },
+      {
+        "display": "237",
+        "math": "237",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.grouping"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "int-distribute-minus": {
+        "key": "hint.int-distribute-minus"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.parentheses"
+        },
+        "math": "=655-\\left\\{524+\\left[334+(-755)\\right]\\right\\}-318"
+      },
+      {
+        "message": {
+          "key": "oo.step.brackets"
+        },
+        "math": "=655-\\left\\{524+(-421)\\right\\}-318"
+      },
+      {
+        "message": {
+          "key": "oo.step.braces"
+        },
+        "math": "=655-103-318"
+      },
+      {
+        "message": {
+          "key": "int.addsub.step.sum"
+        },
+        "math": "=234"
       }
     ]
   }
