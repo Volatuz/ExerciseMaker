@@ -23,7 +23,7 @@ export const taxonomy: TaxonomyArea[] = [
   {
     id: "integers",
     subtopics: [
-      { id: "operations", generators: ["integers.add-subtract", "integers.multiply-divide", "integers.order-of-operations", "integers.long-multiplication"] },
+      { id: "operations", generators: ["integers.add-subtract", "integers.multiply-divide", "integers.order-of-operations", "integers.parentheses", "integers.long-multiplication"] },
       { id: "order-absolute", generators: ["integers.compare", "integers.absolute-value"] },
       { id: "divisibility", generators: ["integers.divisibility", "integers.division-remainder"] },
       { id: "number-theory", generators: ["integers.multiples", "integers.divisors", "integers.primes", "integers.prime-factorization", "integers.gcd", "integers.lcm"] },
@@ -46,7 +46,7 @@ export const taxonomy: TaxonomyArea[] = [
   {
     id: "decimals",
     subtopics: [
-      { id: "concepts", generators: ["decimals.fraction-to-decimal", "decimals.decimal-to-fraction", "decimals.place-value", "decimals.compare", "decimals.rounding", "decimals.words-to-number", "decimals.from-grid", "decimals.number-line"] },
+      { id: "concepts", generators: ["decimals.fraction-to-decimal", "decimals.decimal-to-fraction", "decimals.repeating", "decimals.place-value", "decimals.compare", "decimals.rounding", "decimals.words-to-number", "decimals.from-grid", "decimals.number-line"] },
       { id: "operations", generators: ["decimals.add-subtract", "decimals.powers-of-ten", "decimals.multiply", "decimals.divide"] },
       { id: "estimation", generators: ["decimals.scientific-notation", "decimals.estimation"] },
       { id: "problems", generators: ["decimals.unit-price", "decimals.word-problems"] },
@@ -65,7 +65,7 @@ export const taxonomy: TaxonomyArea[] = [
     subtopics: [
       { id: "rule-of-three", generators: ["proportionality.direct", "proportionality.inverse", "proportionality.compound"] },
       { id: "ratios", generators: ["proportionality.ratios", "proportionality.scale", "proportionality.sharing", "proportionality.variation-type"] },
-      { id: "percent", generators: ["proportionality.percent-problems", "proportionality.simple-interest", "proportionality.percent-change"] },
+      { id: "percent", generators: ["proportionality.fraction-percent", "proportionality.percent-problems", "proportionality.simple-interest", "proportionality.percent-change"] },
     ],
   },
   {
@@ -82,7 +82,7 @@ export const taxonomy: TaxonomyArea[] = [
     subtopics: [
       { id: "coordinate-plane", generators: ["geometry.coordinates"] },
       { id: "angles", generators: ["geometry.angle-measure", "geometry.angle-classify"] },
-      { id: "polygons", generators: ["geometry.polygon-identify", "geometry.convex-concave"] },
+      { id: "polygons", generators: ["geometry.polygon-identify", "geometry.convex-concave", "geometry.polygon-perimeter"] },
       { id: "transformations", generators: ["geometry.reflection", "geometry.translation", "geometry.rotation"] },
       { id: "right-triangles", generators: ["geometry.pythagorean"] },
       { id: "polygon-areas", generators: ["geometry.triangle-area", "geometry.quadrilateral-area", "geometry.composite-area", "geometry.regular-polygon-area"] },
