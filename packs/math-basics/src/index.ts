@@ -31,10 +31,13 @@ import { transformations } from "./transformations.js";
 import { graphs } from "./graphs.js";
 import { numbersExtra } from "./numbers-extra.js";
 import { ratiosPack } from "./ratios.js";
+import { parentheses } from "./parentheses.js";
+import { fractionPercent, repeatingDecimals } from "./conversions.js";
+import { polygonPerimeter } from "./perimeter.js";
 
 export const pack = {
   id: "math-basics",
-  generators: [combinations, linearEquations, slopeTwoPoints, geometricMean, harmonicMean, quadraticMean, centralTendency, meanMedianMode, range, probability, permutations, ...integers, ...divisibility, ...fractions, ...decimals, ...proportionMeasure, metricPrefixes, ...geometryMeasures, ...numeration, ...numberTheory, ...fractionTypes, ...sets, ...measuresStats, ...percent, ...decimalContext, ...geometryFigures, ...transformations, ...graphs, ...numbersExtra, ...ratiosPack] as ExerciseDefinition[],
+  generators: [combinations, linearEquations, slopeTwoPoints, geometricMean, harmonicMean, quadraticMean, centralTendency, meanMedianMode, range, probability, permutations, ...integers, ...divisibility, ...fractions, ...decimals, ...proportionMeasure, metricPrefixes, ...geometryMeasures, ...numeration, ...numberTheory, ...fractionTypes, ...sets, ...measuresStats, ...percent, ...decimalContext, ...geometryFigures, ...transformations, ...graphs, parentheses, repeatingDecimals, fractionPercent, polygonPerimeter, ...numbersExtra, ...ratiosPack] as ExerciseDefinition[],
   locales,
   taxonomy,
 };
@@ -55,6 +58,9 @@ export * from "./percent.js";
 export * from "./geometry-figures.js";
 export * from "./transformations.js";
 export * from "./graphs.js";
+export { parentheses } from "./parentheses.js";
+export { fractionPercent, repeatingDecimals } from "./conversions.js";
+export { polygonPerimeter } from "./perimeter.js";
 export * from "./decimal-context.js";
 export * from "./numbers-extra.js";
 export * from "./ratios.js";
