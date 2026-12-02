@@ -3081,6 +3081,366 @@
       "steps": 4
     },
     {
+      "id": "integers.parentheses",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Where do the parentheses go so that the result is 40?",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Which grouping makes the expression equal to 27?",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Choose where to put one pair of parentheses so that the expression equals 112.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Choose where to put one pair of parentheses so that the expression equals 84.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Choose where to put brackets with parentheses inside them so that the expression equals 610.",
+      "tries": 4,
+      "steps": 4
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Dónde van los paréntesis para que el resultado sea 40?",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Con cuál agrupación la expresión da 27?",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Elige dónde poner un par de paréntesis para que la expresión valga 112.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Elige dónde poner un par de paréntesis para que la expresión valga 84.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Elige dónde poner corchetes, con paréntesis dentro, para que la expresión valga 610.",
+      "tries": 4,
+      "steps": 4
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Put one pair of parentheses in the expression to get the largest possible result. What is that result?",
+      "tries": 2,
+      "steps": 4
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Put one pair of parentheses in the expression to get the largest possible result. What is that result?",
+      "tries": 2,
+      "steps": 4
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Put one pair of parentheses in the expression to get the largest possible result. What is that result?",
+      "tries": 2,
+      "steps": 4
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Where you put one pair of parentheses changes the result. What is the largest result you can get?",
+      "tries": 2,
+      "steps": 4
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Try every way to place brackets with parentheses inside them. Write the largest result.",
+      "tries": 2,
+      "steps": 5
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Pon un par de paréntesis en la expresión para obtener el mayor resultado posible. ¿Cuál es ese resultado?",
+      "tries": 2,
+      "steps": 4
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Pon un par de paréntesis en la expresión para obtener el mayor resultado posible. ¿Cuál es ese resultado?",
+      "tries": 2,
+      "steps": 4
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Pon un par de paréntesis en la expresión para obtener el mayor resultado posible. ¿Cuál es ese resultado?",
+      "tries": 2,
+      "steps": 4
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "El lugar donde pongas un par de paréntesis cambia el resultado. ¿Cuál es el mayor resultado que puedes obtener?",
+      "tries": 2,
+      "steps": 4
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Prueba todas las formas de poner corchetes con paréntesis dentro. Escribe el mayor resultado.",
+      "tries": 2,
+      "steps": 5
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Where do the parentheses go so that the result is 40?",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Which grouping makes the expression equal to 27?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Choose where to put one pair of parentheses so that the expression equals 112.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Choose where to put one pair of parentheses so that the expression equals 84.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Choose where to put brackets with parentheses inside them so that the expression equals 610.",
+      "tries": 1,
+      "steps": 4
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Dónde van los paréntesis para que el resultado sea 40?",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Con cuál agrupación la expresión da 27?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Elige dónde poner un par de paréntesis para que la expresión valga 112.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Elige dónde poner un par de paréntesis para que la expresión valga 84.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Elige dónde poner corchetes, con paréntesis dentro, para que la expresión valga 610.",
+      "tries": 1,
+      "steps": 4
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "match",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Work out each expression and match it with its result. One result does not belong to any expression.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "match",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Work out each expression and match it with its result. One result does not belong to any expression.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "match",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Work out each expression and match it with its result. One result does not belong to any expression.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "match",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Match each grouping with its result. One of the results is left over.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "match",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Match each grouping with its result. One of the results is left over.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "match",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Resuelve cada expresión y únela con su resultado. Un resultado no pertenece a ninguna expresión.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "match",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Resuelve cada expresión y únela con su resultado. Un resultado no pertenece a ninguna expresión.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "match",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Resuelve cada expresión y únela con su resultado. Un resultado no pertenece a ninguna expresión.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "match",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Une cada agrupación con su resultado. Sobra uno de los resultados.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "integers.parentheses",
+      "format": "match",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Une cada agrupación con su resultado. Sobra uno de los resultados.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
       "id": "integers.long-multiplication",
       "format": "open",
       "locale": "en",
@@ -7563,6 +7923,276 @@
       "steps": 2
     },
     {
+      "id": "fractions.from-picture",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Which fraction does the shaded part of the bar show?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The circle is split into equal parts. Write the fraction that is shaded.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "What fraction of the rectangle is shaded?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Each bar is one whole. What fraction is shaded in all?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "What fraction of the rectangle is shaded? Write it in lowest terms.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Qué fracción representa la parte sombreada de la barra?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "El círculo está dividido en partes iguales. Escribe la fracción sombreada.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Qué fracción del rectángulo está sombreada?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Cada barra es una unidad. ¿Qué fracción está sombreada en total?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Qué fracción del rectángulo está sombreada? Escríbela simplificada al máximo.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Which fraction does the shaded part of the bar show?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The circle is split into equal parts. Write the fraction that is shaded.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "What fraction of the rectangle is shaded?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Each bar is one whole. What fraction is shaded in all?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "What fraction of the rectangle is shaded? Write it in lowest terms.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Qué fracción representa la parte sombreada de la barra?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "El círculo está dividido en partes iguales. Escribe la fracción sombreada.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Qué fracción del rectángulo está sombreada?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Cada barra es una unidad. ¿Qué fracción está sombreada en total?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Qué fracción del rectángulo está sombreada? Escríbela simplificada al máximo.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Which fraction does the shaded part of the bar show?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The circle is split into equal parts. Write the fraction that is shaded.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "What fraction of the rectangle is shaded?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Each bar is one whole. What fraction is shaded in all?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "What fraction of the rectangle is shaded? Write it in lowest terms.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Qué fracción representa la parte sombreada de la barra?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "El círculo está dividido en partes iguales. Escribe la fracción sombreada.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Qué fracción del rectángulo está sombreada?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Cada barra es una unidad. ¿Qué fracción está sombreada en total?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "fractions.from-picture",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Qué fracción del rectángulo está sombreada? Escríbela simplificada al máximo.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
       "id": "fractions.add-subtract",
       "format": "open",
       "locale": "en",
@@ -9489,6 +10119,276 @@
       "steps": 2
     },
     {
+      "id": "decimals.repeating",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Which fraction in lowest terms is equal to this repeating decimal?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Write the repeating decimal as a fraction in lowest terms.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Which fraction in lowest terms is equal to this repeating decimal?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Find the generating fraction of this decimal, in lowest terms.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Write the repeating decimal as a fraction in lowest terms.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Qué fracción irreducible es igual a este decimal periódico?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Escribe el decimal periódico como fracción irreducible.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Qué fracción irreducible es igual a este decimal periódico?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Halla la fracción generatriz de este decimal, simplificada al máximo.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Escribe el decimal periódico como fracción irreducible.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Write the repeating decimal as a fraction in lowest terms.",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Write the fraction as a decimal.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Write the repeating decimal as a fraction in lowest terms.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Write the repeating decimal as a fraction in lowest terms.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Write the fraction as a decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Escribe el decimal periódico como fracción irreducible.",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Escribe la fracción como número decimal.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Escribe el decimal periódico como fracción irreducible.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Escribe el decimal periódico como fracción irreducible.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Escribe la fracción como número decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Write the repeating decimal as a fraction in lowest terms.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Write the fraction as a decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Write the repeating decimal as a fraction in lowest terms.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Write the repeating decimal as a fraction in lowest terms.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Write the fraction as a decimal.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Escribe el decimal periódico como fracción irreducible.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Escribe la fracción como número decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Escribe el decimal periódico como fracción irreducible.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Escribe el decimal periódico como fracción irreducible.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.repeating",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Escribe la fracción como número decimal.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
       "id": "decimals.place-value",
       "format": "choice",
       "locale": "en",
@@ -10659,6 +11559,492 @@
       "steps": 2
     },
     {
+      "id": "decimals.from-grid",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Each square of the strip is a tenth. How much is shaded? Answer with a decimal.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "What decimal number does the shaded part of the grid show?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "The grid is one whole split into 100 equal squares. Write the shaded part as a decimal.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Each grid of 100 squares is one whole. Write the shaded amount as a decimal.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Cada cuadro de la tira es una décima. ¿Cuánto está sombreado? Responde con un decimal.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Qué número decimal representa la parte sombreada de la cuadrícula?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "La cuadrícula es una unidad dividida en 100 cuadros iguales. Escribe la parte sombreada como un número decimal.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Cada cuadrícula de 100 cuadros es una unidad. Escribe la cantidad sombreada como un número decimal.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Each square of the strip is a tenth. How much is shaded? Answer with a decimal.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "What decimal number does the shaded part of the grid show?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "The grid is one whole split into 100 equal squares. Write the shaded part as a decimal.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Each grid of 100 squares is one whole. Write the shaded amount as a decimal.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Cada cuadro de la tira es una décima. ¿Cuánto está sombreado? Responde con un decimal.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Qué número decimal representa la parte sombreada de la cuadrícula?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "La cuadrícula es una unidad dividida en 100 cuadros iguales. Escribe la parte sombreada como un número decimal.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Cada cuadrícula de 100 cuadros es una unidad. Escribe la cantidad sombreada como un número decimal.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Each square of the strip is a tenth. How much is shaded? Answer with a decimal.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "What decimal number does the shaded part of the grid show?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "The grid is one whole split into 100 equal squares. Write the shaded part as a decimal.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Each grid of 100 squares is one whole. Write the shaded amount as a decimal.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Cada cuadro de la tira es una décima. ¿Cuánto está sombreado? Responde con un decimal.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Qué número decimal representa la parte sombreada de la cuadrícula?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "La cuadrícula es una unidad dividida en 100 cuadros iguales. Escribe la parte sombreada como un número decimal.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.from-grid",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Cada cuadrícula de 100 cuadros es una unidad. Escribe la cantidad sombreada como un número decimal.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "What decimal number is marked with the point A on the number line?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Write the decimal that corresponds to the point M.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Read the number line: which number is at A?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Write the decimal that corresponds to the point M.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Read the number line: which number is at A?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Qué número decimal está marcado con el punto A en la recta numérica?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Escribe el decimal que corresponde al punto M.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Lee la recta numérica: ¿qué número está en A?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Escribe el decimal que corresponde al punto M.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Lee la recta numérica: ¿qué número está en A?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "What decimal number is marked with the point A on the number line?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Write the decimal that corresponds to the point M.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Read the number line: which number is at A?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Write the decimal that corresponds to the point M.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Read the number line: which number is at A?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Qué número decimal está marcado con el punto A en la recta numérica?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Escribe el decimal que corresponde al punto M.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Lee la recta numérica: ¿qué número está en A?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Escribe el decimal que corresponde al punto M.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Lee la recta numérica: ¿qué número está en A?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "What decimal number is marked with the point A on the number line?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Write the decimal that corresponds to the point M.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Read the number line: which number is at A?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Write the decimal that corresponds to the point M.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Read the number line: which number is at A?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Qué número decimal está marcado con el punto A en la recta numérica?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Escribe el decimal que corresponde al punto M.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Lee la recta numérica: ¿qué número está en A?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Escribe el decimal que corresponde al punto M.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.number-line",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Lee la recta numérica: ¿qué número está en A?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
       "id": "decimals.add-subtract",
       "format": "open",
       "locale": "en",
@@ -13411,6 +14797,366 @@
       "prompt": "8 obreros que trabajan 9 horas diarias terminan una obra en 18 días. ¿Cuántos días necesitan 2 obreros trabajando 6 horas diarias?",
       "tries": 2,
       "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Write 75 % as a fraction in lowest terms.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "What fraction in lowest terms is 48 %?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Express 220 % as a fraction, simplified as far as possible.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "What fraction in lowest terms is 18.75 %?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "What percentage is this fraction? Round to one decimal and write only the number.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Escribe 75 % como fracción irreducible.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Qué fracción irreducible es el 48 %?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Expresa el 220 % como fracción, simplificada al máximo.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Qué fracción irreducible es el 18,75 %?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Qué porcentaje es esta fracción? Redondea a una cifra decimal y escribe solo el número.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Write 75 % as a fraction in lowest terms.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "What fraction in lowest terms is 48 %?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Express 220 % as a fraction, simplified as far as possible.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "What fraction in lowest terms is 18.75 %?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "What percentage is this fraction? Round to one decimal and write only the number.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Escribe 75 % como fracción irreducible.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Qué fracción irreducible es el 48 %?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Expresa el 220 % como fracción, simplificada al máximo.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Qué fracción irreducible es el 18,75 %?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Qué porcentaje es esta fracción? Redondea a una cifra decimal y escribe solo el número.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Write 75 % as a fraction in lowest terms.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "What fraction in lowest terms is 48 %?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Express 220 % as a fraction, simplified as far as possible.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "What fraction in lowest terms is 18.75 %?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "What percentage is this fraction? Round to one decimal and write only the number.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Escribe 75 % como fracción irreducible.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Qué fracción irreducible es el 48 %?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Expresa el 220 % como fracción, simplificada al máximo.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Qué fracción irreducible es el 18,75 %?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Qué porcentaje es esta fracción? Redondea a una cifra decimal y escribe solo el número.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "match",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Pair each fraction with the percentage it equals. One percentage is left over.",
+      "tries": 2,
+      "steps": 10
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "match",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Which percentage goes with each fraction? One of the percentages does not go with any.",
+      "tries": 2,
+      "steps": 10
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "match",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Which percentage goes with each fraction? One of the percentages does not go with any.",
+      "tries": 2,
+      "steps": 10
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "match",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Pair each fraction with the percentage it equals. One percentage is left over.",
+      "tries": 2,
+      "steps": 10
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "match",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Which percentage goes with each fraction? One of the percentages does not go with any.",
+      "tries": 2,
+      "steps": 10
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "match",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Empareja cada fracción con el porcentaje que le corresponde. Sobra un porcentaje.",
+      "tries": 2,
+      "steps": 10
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "match",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Qué porcentaje va con cada fracción? Uno de los porcentajes no va con ninguna.",
+      "tries": 2,
+      "steps": 10
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "match",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Qué porcentaje va con cada fracción? Uno de los porcentajes no va con ninguna.",
+      "tries": 2,
+      "steps": 10
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "match",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Empareja cada fracción con el porcentaje que le corresponde. Sobra un porcentaje.",
+      "tries": 2,
+      "steps": 10
+    },
+    {
+      "id": "proportionality.fraction-percent",
+      "format": "match",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Qué porcentaje va con cada fracción? Uno de los porcentajes no va con ninguna.",
+      "tries": 2,
+      "steps": 10
     },
     {
       "id": "proportionality.percent-problems",
@@ -15517,6 +17263,276 @@
       "prompt": "Encuentra el polígono cóncavo.",
       "tries": 1,
       "steps": 3
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "What is the perimeter of the figure, in centimeters?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the perimeter of the figure in cm.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Find the perimeter of the figure in cm.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "A rectangle with a perimeter of 23 cm has one side as shown. What is x, in cm?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "What is the perimeter of the figure in cm? Not every length is in centimeters.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuál es el perímetro de la figura, en centímetros?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Halla el perímetro de la figura en cm.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Halla el perímetro de la figura en cm.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Un rectángulo de 23 cm de perímetro tiene un lado como el de la figura. ¿Cuánto vale x, en cm?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Cuál es el perímetro de la figura en cm? No todas las medidas están en centímetros.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "What is the perimeter of the figure, in centimeters?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the perimeter of the figure in cm.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Find the perimeter of the figure in cm.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "A rectangle with a perimeter of 23 cm has one side as shown. What is x, in cm?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "What is the perimeter of the figure in cm? Not every length is in centimeters.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuál es el perímetro de la figura, en centímetros?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Halla el perímetro de la figura en cm.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Halla el perímetro de la figura en cm.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Un rectángulo de 23 cm de perímetro tiene un lado como el de la figura. ¿Cuánto vale x, en cm?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Cuál es el perímetro de la figura en cm? No todas las medidas están en centímetros.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "What is the perimeter of the figure, in centimeters?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the perimeter of the figure in cm.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Find the perimeter of the figure in cm.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "A rectangle with a perimeter of 23 cm has one side as shown. What is x, in cm?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "What is the perimeter of the figure in cm? Not every length is in centimeters.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuál es el perímetro de la figura, en centímetros?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Halla el perímetro de la figura en cm.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Halla el perímetro de la figura en cm.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Un rectángulo de 23 cm de perímetro tiene un lado como el de la figura. ¿Cuánto vale x, en cm?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.polygon-perimeter",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Cuál es el perímetro de la figura en cm? No todas las medidas están en centímetros.",
+      "tries": 2,
+      "steps": 2
     },
     {
       "id": "geometry.reflection",
@@ -19587,6 +21603,1032 @@
       "steps": 3
     },
     {
+      "id": "statistics.bar-chart",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "In the survey about favorite sport, how many votes did “Volleyball” get?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "In the survey about way of getting to school, how many more votes did “Walking” get than “Bus”?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "In the survey about favorite pet, how many more votes did “Bird” get than “Rabbit”?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "How many votes are there in all in the bar chart?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "On average, how many votes did each option of the chart get?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "En la encuesta sobre deporte favorito, ¿cuántos votos tuvo «Voleibol»?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "En la encuesta sobre forma de llegar al colegio, ¿cuántos votos más tuvo «A pie» que «Bus»?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "En la encuesta sobre mascota favorita, ¿cuántos votos más tuvo «Pájaro» que «Conejo»?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Cuántos votos hay en total en el diagrama de barras?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "En promedio, ¿cuántos votos tuvo cada opción del gráfico?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "In the survey about favorite sport, how many votes did “Volleyball” get?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "In the survey about way of getting to school, how many more votes did “Walking” get than “Bus”?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "In the survey about favorite pet, how many more votes did “Bird” get than “Rabbit”?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "How many votes are there in all in the bar chart?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "On average, how many votes did each option of the chart get?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "En la encuesta sobre deporte favorito, ¿cuántos votos tuvo «Voleibol»?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "En la encuesta sobre forma de llegar al colegio, ¿cuántos votos más tuvo «A pie» que «Bus»?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "En la encuesta sobre mascota favorita, ¿cuántos votos más tuvo «Pájaro» que «Conejo»?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Cuántos votos hay en total en el diagrama de barras?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "En promedio, ¿cuántos votos tuvo cada opción del gráfico?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "In the survey about favorite sport, how many votes did “Volleyball” get?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "In the survey about way of getting to school, how many more votes did “Walking” get than “Bus”?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "In the survey about favorite pet, how many more votes did “Bird” get than “Rabbit”?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "How many votes are there in all in the bar chart?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "On average, how many votes did each option of the chart get?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "En la encuesta sobre deporte favorito, ¿cuántos votos tuvo «Voleibol»?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "En la encuesta sobre forma de llegar al colegio, ¿cuántos votos más tuvo «A pie» que «Bus»?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "En la encuesta sobre mascota favorita, ¿cuántos votos más tuvo «Pájaro» que «Conejo»?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Cuántos votos hay en total en el diagrama de barras?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.bar-chart",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "En promedio, ¿cuántos votos tuvo cada opción del gráfico?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "The chart shows the ice creams a shop sold each day of a week. How many ice creams were sold on Tuesday?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The chart shows the ice creams a shop sold each day of a week. How many ice creams were sold on Wednesday?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "The chart shows the books a library lent. What is the difference between the highest and the lowest day?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "The chart shows the temperature at noon (°C). What is the total for the whole week?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "On average, how many books per day?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "El gráfico muestra los helados que vendió una tienda cada día de una semana. ¿Cuántos helados se vendieron el martes?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "El gráfico muestra los helados que vendió una tienda cada día de una semana. ¿Cuántos helados se vendieron el miércoles?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "El gráfico muestra los libros que prestó una biblioteca. ¿Cuál es la diferencia entre el día más alto y el más bajo?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "El gráfico muestra la temperatura al mediodía (°C). ¿Cuál es el total de toda la semana?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "En promedio, ¿cuántos libros por día?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "The chart shows the ice creams a shop sold each day of a week. How many ice creams were sold on Tuesday?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The chart shows the ice creams a shop sold each day of a week. How many ice creams were sold on Wednesday?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "The chart shows the books a library lent. What is the difference between the highest and the lowest day?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "The chart shows the temperature at noon (°C). What is the total for the whole week?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "On average, how many books per day?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "El gráfico muestra los helados que vendió una tienda cada día de una semana. ¿Cuántos helados se vendieron el martes?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "El gráfico muestra los helados que vendió una tienda cada día de una semana. ¿Cuántos helados se vendieron el miércoles?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "El gráfico muestra los libros que prestó una biblioteca. ¿Cuál es la diferencia entre el día más alto y el más bajo?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "El gráfico muestra la temperatura al mediodía (°C). ¿Cuál es el total de toda la semana?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "En promedio, ¿cuántos libros por día?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "The chart shows the ice creams a shop sold each day of a week. How many ice creams were sold on Tuesday?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The chart shows the ice creams a shop sold each day of a week. How many ice creams were sold on Wednesday?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "The chart shows the books a library lent. What is the difference between the highest and the lowest day?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "The chart shows the temperature at noon (°C). What is the total for the whole week?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "On average, how many books per day?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "El gráfico muestra los helados que vendió una tienda cada día de una semana. ¿Cuántos helados se vendieron el martes?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "El gráfico muestra los helados que vendió una tienda cada día de una semana. ¿Cuántos helados se vendieron el miércoles?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "El gráfico muestra los libros que prestó una biblioteca. ¿Cuál es la diferencia entre el día más alto y el más bajo?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "El gráfico muestra la temperatura al mediodía (°C). ¿Cuál es el total de toda la semana?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "statistics.line-chart",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "En promedio, ¿cuántos libros por día?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "In a group of 32 students, how many answered “Bus”?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "In a group of 90 students, how many answered “Volleyball”?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "100 students answered a survey about their favorite pet. How many chose “Cat”?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "The chart shows the angle of each sector. What percentage of the students chose “Banana”?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "In a survey about favorite pet, 60 students chose “Rabbit”. How many students answered the survey?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "En un grupo de 32 estudiantes, ¿cuántos respondieron «Bus»?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "En un grupo de 90 estudiantes, ¿cuántos respondieron «Voleibol»?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "100 estudiantes respondieron una encuesta sobre su mascota favorita. ¿Cuántos eligieron «Gato»?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "El gráfico muestra el ángulo de cada sector. ¿Qué porcentaje de los estudiantes eligió «Banano»?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "En una encuesta sobre mascota favorita, 60 estudiantes eligieron «Conejo». ¿Cuántos estudiantes respondieron la encuesta?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "In a group of 32 students, how many answered “Bus”?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "In a group of 90 students, how many answered “Volleyball”?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "100 students answered a survey about their favorite pet. How many chose “Cat”?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "The chart shows the angle of each sector. What percentage of the students chose “Banana”?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "In a survey about favorite pet, 60 students chose “Rabbit”. How many students answered the survey?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "En un grupo de 32 estudiantes, ¿cuántos respondieron «Bus»?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "En un grupo de 90 estudiantes, ¿cuántos respondieron «Voleibol»?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "100 estudiantes respondieron una encuesta sobre su mascota favorita. ¿Cuántos eligieron «Gato»?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "El gráfico muestra el ángulo de cada sector. ¿Qué porcentaje de los estudiantes eligió «Banano»?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "En una encuesta sobre mascota favorita, 60 estudiantes eligieron «Conejo». ¿Cuántos estudiantes respondieron la encuesta?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "In a group of 32 students, how many answered “Bus”?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "In a group of 90 students, how many answered “Volleyball”?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "100 students answered a survey about their favorite pet. How many chose “Cat”?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "The chart shows the angle of each sector. What percentage of the students chose “Banana”?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "In a survey about favorite pet, 60 students chose “Rabbit”. How many students answered the survey?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "En un grupo de 32 estudiantes, ¿cuántos respondieron «Bus»?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "En un grupo de 90 estudiantes, ¿cuántos respondieron «Voleibol»?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "100 estudiantes respondieron una encuesta sobre su mascota favorita. ¿Cuántos eligieron «Gato»?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "El gráfico muestra el ángulo de cada sector. ¿Qué porcentaje de los estudiantes eligió «Banano»?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "statistics.pie-chart",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "En una encuesta sobre mascota favorita, 60 estudiantes eligieron «Conejo». ¿Cuántos estudiantes respondieron la encuesta?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "The histogram shows the scores of a test (points). How many students scored from 60 to less than 70 points?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "How many data are below 50?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "How many data were collected?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "What percentage of the data lies at 140 or above?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "El histograma muestra los puntajes de una prueba (puntos). ¿Cuántos estudiantes obtuvieron desde 60 hasta menos de 70 puntos?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Cuántos datos están por debajo de 50?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuántos datos se recogieron?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Qué porcentaje de los datos está en 140 o por encima?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "The histogram shows the scores of a test (points). How many students scored from 60 to less than 70 points?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "How many data are below 50?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "How many data were collected?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "What percentage of the data lies at 140 or above?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "El histograma muestra los puntajes de una prueba (puntos). ¿Cuántos estudiantes obtuvieron desde 60 hasta menos de 70 puntos?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Cuántos datos están por debajo de 50?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuántos datos se recogieron?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Qué porcentaje de los datos está en 140 o por encima?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "The histogram shows the scores of a test (points). How many students scored from 60 to less than 70 points?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "How many data are below 50?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "How many data were collected?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "What percentage of the data lies at 140 or above?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "El histograma muestra los puntajes de una prueba (puntos). ¿Cuántos estudiantes obtuvieron desde 60 hasta menos de 70 puntos?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Cuántos datos están por debajo de 50?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuántos datos se recogieron?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "statistics.histogram",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Qué porcentaje de los datos está en 140 o por encima?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
       "id": "probability.simple-events",
       "format": "open",
       "locale": "en",
@@ -20075,8 +23117,8 @@
   ],
   "scope": {
     "all": true,
-    "reason": "shared code changed since 77403b8: packages/core/src/types.ts, packages/figures/src/svg.ts",
-    "base": "77403b84a0fdc85bdda75c802e73e0128c597e85",
+    "reason": "the exercise pickers changed since 9246412: exercises of integers/operations were removed or reordered",
+    "base": "9246412b7ca072a214b15b4a54a3d5913952ca42",
     "check": [
       "algebra.linear-equations",
       "algebra.one-step-equations",
@@ -20087,9 +23129,12 @@
       "decimals.decimal-to-fraction",
       "decimals.divide",
       "decimals.fraction-to-decimal",
+      "decimals.from-grid",
       "decimals.multiply",
+      "decimals.number-line",
       "decimals.place-value",
       "decimals.powers-of-ten",
+      "decimals.repeating",
       "decimals.rounding",
       "decimals.unit-price",
       "decimals.word-problems",
@@ -20098,6 +23143,7 @@
       "fractions.compare",
       "fractions.divide",
       "fractions.equivalent",
+      "fractions.from-picture",
       "fractions.like-unlike",
       "fractions.mixed-numbers",
       "fractions.multiply",
@@ -20114,6 +23160,7 @@
       "geometry.coordinates",
       "geometry.distance-two-points",
       "geometry.polygon-identify",
+      "geometry.polygon-perimeter",
       "geometry.pythagorean",
       "geometry.quadrilateral-area",
       "geometry.reflection",
@@ -20134,6 +23181,7 @@
       "integers.multiples",
       "integers.multiply-divide",
       "integers.order-of-operations",
+      "integers.parentheses",
       "integers.powers",
       "integers.prime-factorization",
       "integers.primes",
@@ -20150,6 +23198,7 @@
       "probability.simple-events",
       "proportionality.compound",
       "proportionality.direct",
+      "proportionality.fraction-percent",
       "proportionality.inverse",
       "proportionality.percent-problems",
       "sets.cardinality",
@@ -20159,10 +23208,14 @@
       "sets.membership",
       "sets.operations",
       "sets.venn-problems",
+      "statistics.bar-chart",
       "statistics.central-tendency",
       "statistics.geometric-mean",
       "statistics.harmonic-mean",
+      "statistics.histogram",
+      "statistics.line-chart",
       "statistics.mean-median-mode",
+      "statistics.pie-chart",
       "statistics.quadratic-mean",
       "statistics.range",
       "statistics.summation",
