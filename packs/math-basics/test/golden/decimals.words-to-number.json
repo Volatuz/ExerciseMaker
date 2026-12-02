@@ -1,0 +1,1568 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "decimals.words-to-number/L0/golden/1/open",
+    "generator": "decimals.words-to-number",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "reading-decimals",
+      "place-value",
+      "number-words"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.5.NBT.A.3.A"
+    ],
+    "prompt": {
+      "key": "dec.words.prompt.1",
+      "params": {
+        "imode": "zero",
+        "ih": "0",
+        "itu": "0",
+        "fkmode": "none",
+        "fkh": "0",
+        "fktu": "0",
+        "fsep": "no",
+        "frh": "0",
+        "frtu": "4",
+        "unit": "tenths",
+        "fnum": "other"
+      }
+    },
+    "params": {
+      "kind": "tenths",
+      "int": 0,
+      "num": 4,
+      "places": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2,
+        "den": 5
+      },
+      "display": "0.4",
+      "math": "0.4",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "0.04",
+        "math": "0.04",
+        "errorType": "dec-words-wrong-place"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "dec-words-glued"
+      },
+      {
+        "display": "0.3",
+        "math": "0.3",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.words"
+      },
+      "dec-words-wrong-place": {
+        "key": "hint.dec-words-wrong-place"
+      },
+      "dec-words-glued": {
+        "key": "hint.dec-words-glued"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.words.step.place",
+          "params": {
+            "unit": "tenths",
+            "places": 1
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.words.step.write",
+          "params": {
+            "places": 1
+          }
+        },
+        "math": "0+\\frac{4}{10}=0.4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.words-to-number/L0/golden/2/open",
+    "generator": "decimals.words-to-number",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "reading-decimals",
+      "place-value",
+      "number-words"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.5.NBT.A.3.A"
+    ],
+    "prompt": {
+      "key": "dec.words.prompt.1",
+      "params": {
+        "imode": "other",
+        "ih": "0",
+        "itu": "19",
+        "fkmode": "none",
+        "fkh": "0",
+        "fktu": "0",
+        "fsep": "no",
+        "frh": "0",
+        "frtu": "73",
+        "unit": "hundredths",
+        "fnum": "other"
+      }
+    },
+    "params": {
+      "kind": "hundredths",
+      "int": 19,
+      "num": 73,
+      "places": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1973,
+        "den": 100
+      },
+      "display": "19.73",
+      "math": "19.73",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "73.19",
+        "math": "73.19",
+        "errorType": "dec-words-swapped"
+      },
+      {
+        "display": "19.073",
+        "math": "19.073",
+        "errorType": "dec-words-wrong-place"
+      },
+      {
+        "display": "1973",
+        "math": "1973",
+        "errorType": "dec-words-glued"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.words"
+      },
+      "dec-words-swapped": {
+        "key": "hint.dec-words-swapped"
+      },
+      "dec-words-wrong-place": {
+        "key": "hint.dec-words-wrong-place"
+      },
+      "dec-words-glued": {
+        "key": "hint.dec-words-glued"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.words.step.place",
+          "params": {
+            "unit": "hundredths",
+            "places": 2
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.words.step.write",
+          "params": {
+            "places": 2
+          }
+        },
+        "math": "19+\\frac{73}{100}=19.73"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.words-to-number/L0/golden/3/open",
+    "generator": "decimals.words-to-number",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "reading-decimals",
+      "place-value",
+      "number-words"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.5.NBT.A.3.A"
+    ],
+    "prompt": {
+      "key": "dec.words.prompt.3",
+      "params": {
+        "imode": "zero",
+        "ih": "0",
+        "itu": "0",
+        "fkmode": "none",
+        "fkh": "0",
+        "fktu": "0",
+        "fsep": "no",
+        "frh": "0",
+        "frtu": "7",
+        "unit": "hundredths",
+        "fnum": "other"
+      }
+    },
+    "params": {
+      "kind": "hundredths",
+      "int": 0,
+      "num": 7,
+      "places": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7,
+        "den": 100
+      },
+      "display": "0.07",
+      "math": "0.07",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "0.7",
+        "math": "0.7",
+        "errorType": "dec-words-no-zeros"
+      },
+      {
+        "display": "0.007",
+        "math": "0.007",
+        "errorType": "dec-words-wrong-place"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "dec-words-glued"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.words"
+      },
+      "dec-words-no-zeros": {
+        "key": "hint.dec-words-no-zeros"
+      },
+      "dec-words-wrong-place": {
+        "key": "hint.dec-words-wrong-place"
+      },
+      "dec-words-glued": {
+        "key": "hint.dec-words-glued"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.words.step.place",
+          "params": {
+            "unit": "hundredths",
+            "places": 2
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.words.step.write",
+          "params": {
+            "places": 2
+          }
+        },
+        "math": "0+\\frac{7}{100}=0.07"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.words-to-number/L1/golden/1/open",
+    "generator": "decimals.words-to-number",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "reading-decimals",
+      "place-value",
+      "number-words"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.5.NBT.A.3.A"
+    ],
+    "prompt": {
+      "key": "dec.words.prompt.2",
+      "params": {
+        "imode": "other",
+        "ih": "0",
+        "itu": "71",
+        "fkmode": "none",
+        "fkh": "0",
+        "fktu": "0",
+        "fsep": "no",
+        "frh": "0",
+        "frtu": "58",
+        "unit": "thousandths",
+        "fnum": "other"
+      }
+    },
+    "params": {
+      "kind": "thousandths",
+      "int": 71,
+      "num": 58,
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 35529,
+        "den": 500
+      },
+      "display": "71.058",
+      "math": "71.058",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "71.0058",
+        "math": "71.0058",
+        "errorType": "dec-words-wrong-place"
+      },
+      {
+        "display": "71.58",
+        "math": "71.58",
+        "errorType": "dec-words-no-zeros"
+      },
+      {
+        "display": "58.71",
+        "math": "58.71",
+        "errorType": "dec-words-swapped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.words"
+      },
+      "dec-words-wrong-place": {
+        "key": "hint.dec-words-wrong-place"
+      },
+      "dec-words-no-zeros": {
+        "key": "hint.dec-words-no-zeros"
+      },
+      "dec-words-swapped": {
+        "key": "hint.dec-words-swapped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.words.step.place",
+          "params": {
+            "unit": "thousandths",
+            "places": 3
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.words.step.write",
+          "params": {
+            "places": 3
+          }
+        },
+        "math": "71+\\frac{58}{1000}=71.058"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.words-to-number/L1/golden/2/open",
+    "generator": "decimals.words-to-number",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "reading-decimals",
+      "place-value",
+      "number-words"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.5.NBT.A.3.A"
+    ],
+    "prompt": {
+      "key": "dec.words.prompt.3",
+      "params": {
+        "imode": "other",
+        "ih": "0",
+        "itu": "31",
+        "fkmode": "none",
+        "fkh": "0",
+        "fktu": "0",
+        "fsep": "no",
+        "frh": "4",
+        "frtu": "s7",
+        "unit": "thousandths",
+        "fnum": "other"
+      }
+    },
+    "params": {
+      "kind": "thousandths",
+      "int": 31,
+      "num": 407,
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 31407,
+        "den": 1000
+      },
+      "display": "31.407",
+      "math": "31.407",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "31.0407",
+        "math": "31.0407",
+        "errorType": "dec-words-wrong-place"
+      },
+      {
+        "display": "31407",
+        "math": "31407",
+        "errorType": "dec-words-glued"
+      },
+      {
+        "display": "35.07",
+        "math": "35.07",
+        "errorType": "dec-words-wrong-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.words"
+      },
+      "dec-words-wrong-place": {
+        "key": "hint.dec-words-wrong-place"
+      },
+      "dec-words-glued": {
+        "key": "hint.dec-words-glued"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.words.step.place",
+          "params": {
+            "unit": "thousandths",
+            "places": 3
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.words.step.write",
+          "params": {
+            "places": 3
+          }
+        },
+        "math": "31+\\frac{407}{1000}=31.407"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.words-to-number/L1/golden/3/open",
+    "generator": "decimals.words-to-number",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "reading-decimals",
+      "place-value",
+      "number-words"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.5.NBT.A.3.A"
+    ],
+    "prompt": {
+      "key": "dec.words.prompt.2",
+      "params": {
+        "imode": "other",
+        "ih": "0",
+        "itu": "64",
+        "fkmode": "none",
+        "fkh": "0",
+        "fktu": "0",
+        "fsep": "no",
+        "frh": "0",
+        "frtu": "9",
+        "unit": "hundredths",
+        "fnum": "other"
+      }
+    },
+    "params": {
+      "kind": "hundredths",
+      "int": 64,
+      "num": 9,
+      "places": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6409,
+        "den": 100
+      },
+      "display": "64.09",
+      "math": "64.09",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "64.9",
+        "math": "64.9",
+        "errorType": "dec-words-no-zeros"
+      },
+      {
+        "display": "64.009",
+        "math": "64.009",
+        "errorType": "dec-words-wrong-place"
+      },
+      {
+        "display": "649",
+        "math": "649",
+        "errorType": "dec-words-glued"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.words"
+      },
+      "dec-words-no-zeros": {
+        "key": "hint.dec-words-no-zeros"
+      },
+      "dec-words-wrong-place": {
+        "key": "hint.dec-words-wrong-place"
+      },
+      "dec-words-glued": {
+        "key": "hint.dec-words-glued"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.words.step.place",
+          "params": {
+            "unit": "hundredths",
+            "places": 2
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.words.step.write",
+          "params": {
+            "places": 2
+          }
+        },
+        "math": "64+\\frac{9}{100}=64.09"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.words-to-number/L2/golden/1/open",
+    "generator": "decimals.words-to-number",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "reading-decimals",
+      "place-value",
+      "number-words"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.5.NBT.A.3.A"
+    ],
+    "prompt": {
+      "key": "dec.words.prompt.2",
+      "params": {
+        "imode": "other",
+        "ih": "4",
+        "itu": "s90",
+        "fkmode": "none",
+        "fkh": "0",
+        "fktu": "0",
+        "fsep": "no",
+        "frh": "0",
+        "frtu": "41",
+        "unit": "thousandths",
+        "fnum": "other"
+      }
+    },
+    "params": {
+      "kind": "thousandths",
+      "int": 490,
+      "num": 41,
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 490041,
+        "den": 1000
+      },
+      "display": "490.041",
+      "math": "490.041",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "41.49",
+        "math": "41.49",
+        "errorType": "dec-words-swapped"
+      },
+      {
+        "display": "490.41",
+        "math": "490.41",
+        "errorType": "dec-words-no-zeros"
+      },
+      {
+        "display": "49041",
+        "math": "49041",
+        "errorType": "dec-words-glued"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.words"
+      },
+      "dec-words-swapped": {
+        "key": "hint.dec-words-swapped"
+      },
+      "dec-words-no-zeros": {
+        "key": "hint.dec-words-no-zeros"
+      },
+      "dec-words-glued": {
+        "key": "hint.dec-words-glued"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.words.step.place",
+          "params": {
+            "unit": "thousandths",
+            "places": 3
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.words.step.write",
+          "params": {
+            "places": 3
+          }
+        },
+        "math": "490+\\frac{41}{1000}=490.041"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.words-to-number/L2/golden/2/open",
+    "generator": "decimals.words-to-number",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "reading-decimals",
+      "place-value",
+      "number-words"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.5.NBT.A.3.A"
+    ],
+    "prompt": {
+      "key": "dec.words.prompt.2",
+      "params": {
+        "imode": "other",
+        "ih": "2",
+        "itu": "s31",
+        "fkmode": "none",
+        "fkh": "0",
+        "fktu": "0",
+        "fsep": "no",
+        "frh": "5",
+        "frtu": "s31",
+        "unit": "tenthousandths",
+        "fnum": "other"
+      }
+    },
+    "params": {
+      "kind": "tenthousandths",
+      "int": 231,
+      "num": 531,
+      "places": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2310531,
+        "den": 10000
+      },
+      "display": "231.0531",
+      "math": "231.0531",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "231531",
+        "math": "231531",
+        "errorType": "dec-words-glued"
+      },
+      {
+        "display": "231.531",
+        "math": "231.531",
+        "errorType": "dec-words-no-zeros"
+      },
+      {
+        "display": "231.00531",
+        "math": "231.00531",
+        "errorType": "dec-words-wrong-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.words"
+      },
+      "dec-words-glued": {
+        "key": "hint.dec-words-glued"
+      },
+      "dec-words-no-zeros": {
+        "key": "hint.dec-words-no-zeros"
+      },
+      "dec-words-wrong-place": {
+        "key": "hint.dec-words-wrong-place"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.words.step.place",
+          "params": {
+            "unit": "tenthousandths",
+            "places": 4
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.words.step.write",
+          "params": {
+            "places": 4
+          }
+        },
+        "math": "231+\\frac{531}{10000}=231.0531"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.words-to-number/L2/golden/3/open",
+    "generator": "decimals.words-to-number",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "reading-decimals",
+      "place-value",
+      "number-words"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.5.NBT.A.3.A"
+    ],
+    "prompt": {
+      "key": "dec.words.prompt.2",
+      "params": {
+        "imode": "other",
+        "ih": "1",
+        "itu": "s54",
+        "fkmode": "none",
+        "fkh": "0",
+        "fktu": "0",
+        "fsep": "no",
+        "frh": "0",
+        "frtu": "26",
+        "unit": "thousandths",
+        "fnum": "other"
+      }
+    },
+    "params": {
+      "kind": "thousandths",
+      "int": 154,
+      "num": 26,
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 77013,
+        "den": 500
+      },
+      "display": "154.026",
+      "math": "154.026",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "26.154",
+        "math": "26.154",
+        "errorType": "dec-words-swapped"
+      },
+      {
+        "display": "154.0026",
+        "math": "154.0026",
+        "errorType": "dec-words-wrong-place"
+      },
+      {
+        "display": "15426",
+        "math": "15426",
+        "errorType": "dec-words-glued"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.words"
+      },
+      "dec-words-swapped": {
+        "key": "hint.dec-words-swapped"
+      },
+      "dec-words-wrong-place": {
+        "key": "hint.dec-words-wrong-place"
+      },
+      "dec-words-glued": {
+        "key": "hint.dec-words-glued"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.words.step.place",
+          "params": {
+            "unit": "thousandths",
+            "places": 3
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.words.step.write",
+          "params": {
+            "places": 3
+          }
+        },
+        "math": "154+\\frac{26}{1000}=154.026"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.words-to-number/L3/golden/1/open",
+    "generator": "decimals.words-to-number",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "reading-decimals",
+      "place-value",
+      "number-words"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.5.NBT.A.3.A"
+    ],
+    "prompt": {
+      "key": "dec.words.prompt.3",
+      "params": {
+        "imode": "zero",
+        "ih": "0",
+        "itu": "0",
+        "fkmode": "none",
+        "fkh": "0",
+        "fktu": "0",
+        "fsep": "no",
+        "frh": "1",
+        "frtu": "s33",
+        "unit": "hundredthousandths",
+        "fnum": "other"
+      }
+    },
+    "params": {
+      "kind": "hundredthousandths",
+      "int": 0,
+      "num": 133,
+      "places": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 133,
+        "den": 100000
+      },
+      "display": "0.00133",
+      "math": "0.00133",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "0.000133",
+        "math": "0.000133",
+        "errorType": "dec-words-wrong-place"
+      },
+      {
+        "display": "133",
+        "math": "133",
+        "errorType": "dec-words-glued"
+      },
+      {
+        "display": "0.133",
+        "math": "0.133",
+        "errorType": "dec-words-no-zeros"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.words"
+      },
+      "dec-words-wrong-place": {
+        "key": "hint.dec-words-wrong-place"
+      },
+      "dec-words-glued": {
+        "key": "hint.dec-words-glued"
+      },
+      "dec-words-no-zeros": {
+        "key": "hint.dec-words-no-zeros"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.words.step.place",
+          "params": {
+            "unit": "hundredthousandths",
+            "places": 5
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.words.step.write",
+          "params": {
+            "places": 5
+          }
+        },
+        "math": "0+\\frac{133}{100000}=0.00133"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.words-to-number/L3/golden/2/open",
+    "generator": "decimals.words-to-number",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "reading-decimals",
+      "place-value",
+      "number-words"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.5.NBT.A.3.A"
+    ],
+    "prompt": {
+      "key": "dec.words.prompt.2",
+      "params": {
+        "imode": "other",
+        "ih": "0",
+        "itu": "45",
+        "fkmode": "other",
+        "fkh": "0",
+        "fktu": "23",
+        "fsep": "yes",
+        "frh": "6",
+        "frtu": "s84",
+        "unit": "hundredthousandths",
+        "fnum": "other"
+      }
+    },
+    "params": {
+      "kind": "hundredthousandths",
+      "int": 45,
+      "num": 23684,
+      "places": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1130921,
+        "den": 25000
+      },
+      "display": "45.23684",
+      "math": "45.23684",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "47.3684",
+        "math": "47.3684",
+        "errorType": "dec-words-wrong-place"
+      },
+      {
+        "display": "45.023684",
+        "math": "45.023684",
+        "errorType": "dec-words-wrong-place"
+      },
+      {
+        "display": "23684.45",
+        "math": "23684.45",
+        "errorType": "dec-words-swapped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.words"
+      },
+      "dec-words-wrong-place": {
+        "key": "hint.dec-words-wrong-place"
+      },
+      "dec-words-swapped": {
+        "key": "hint.dec-words-swapped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.words.step.place",
+          "params": {
+            "unit": "hundredthousandths",
+            "places": 5
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.words.step.write",
+          "params": {
+            "places": 5
+          }
+        },
+        "math": "45+\\frac{23684}{100000}=45.23684"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.words-to-number/L3/golden/3/open",
+    "generator": "decimals.words-to-number",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "reading-decimals",
+      "place-value",
+      "number-words"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.5.NBT.A.3.A"
+    ],
+    "prompt": {
+      "key": "dec.words.prompt.3",
+      "params": {
+        "imode": "other",
+        "ih": "0",
+        "itu": "89",
+        "fkmode": "none",
+        "fkh": "0",
+        "fktu": "0",
+        "fsep": "no",
+        "frh": "0",
+        "frtu": "84",
+        "unit": "hundredthousandths",
+        "fnum": "other"
+      }
+    },
+    "params": {
+      "kind": "hundredthousandths",
+      "int": 89,
+      "num": 84,
+      "places": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2225021,
+        "den": 25000
+      },
+      "display": "89.00084",
+      "math": "89.00084",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "89.0084",
+        "math": "89.0084",
+        "errorType": "dec-words-wrong-place"
+      },
+      {
+        "display": "84.89",
+        "math": "84.89",
+        "errorType": "dec-words-swapped"
+      },
+      {
+        "display": "89.000084",
+        "math": "89.000084",
+        "errorType": "dec-words-wrong-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.words"
+      },
+      "dec-words-wrong-place": {
+        "key": "hint.dec-words-wrong-place"
+      },
+      "dec-words-swapped": {
+        "key": "hint.dec-words-swapped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.words.step.place",
+          "params": {
+            "unit": "hundredthousandths",
+            "places": 5
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.words.step.write",
+          "params": {
+            "places": 5
+          }
+        },
+        "math": "89+\\frac{84}{100000}=89.00084"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.words-to-number/L4/golden/1/open",
+    "generator": "decimals.words-to-number",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "reading-decimals",
+      "place-value",
+      "number-words"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.5.NBT.A.3.A"
+    ],
+    "prompt": {
+      "key": "dec.words.prompt.2",
+      "params": {
+        "imode": "other",
+        "ih": "1",
+        "itu": "s4",
+        "fkmode": "none",
+        "fkh": "0",
+        "fktu": "0",
+        "fsep": "no",
+        "frh": "0",
+        "frtu": "9",
+        "unit": "hundredthousandths",
+        "fnum": "other"
+      }
+    },
+    "params": {
+      "kind": "hundredthousandths",
+      "int": 104,
+      "num": 9,
+      "places": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 10400009,
+        "den": 100000
+      },
+      "display": "104.00009",
+      "math": "104.00009",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "9.104",
+        "math": "9.104",
+        "errorType": "dec-words-swapped"
+      },
+      {
+        "display": "104.9",
+        "math": "104.9",
+        "errorType": "dec-words-no-zeros"
+      },
+      {
+        "display": "1049",
+        "math": "1049",
+        "errorType": "dec-words-glued"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.words"
+      },
+      "dec-words-swapped": {
+        "key": "hint.dec-words-swapped"
+      },
+      "dec-words-no-zeros": {
+        "key": "hint.dec-words-no-zeros"
+      },
+      "dec-words-glued": {
+        "key": "hint.dec-words-glued"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.words.step.place",
+          "params": {
+            "unit": "hundredthousandths",
+            "places": 5
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.words.step.write",
+          "params": {
+            "places": 5
+          }
+        },
+        "math": "104+\\frac{9}{100000}=104.00009"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.words-to-number/L4/golden/2/open",
+    "generator": "decimals.words-to-number",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "reading-decimals",
+      "place-value",
+      "number-words"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.5.NBT.A.3.A"
+    ],
+    "prompt": {
+      "key": "dec.words.prompt.2",
+      "params": {
+        "imode": "other",
+        "ih": "2",
+        "itu": "s95",
+        "fkmode": "none",
+        "fkh": "0",
+        "fktu": "0",
+        "fsep": "no",
+        "frh": "0",
+        "frtu": "1",
+        "unit": "tenthousandths",
+        "fnum": "one"
+      }
+    },
+    "params": {
+      "kind": "tenthousandths",
+      "int": 295,
+      "num": 1,
+      "places": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2950001,
+        "den": 10000
+      },
+      "display": "295.0001",
+      "math": "295.0001",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "295.1",
+        "math": "295.1",
+        "errorType": "dec-words-no-zeros"
+      },
+      {
+        "display": "295.00001",
+        "math": "295.00001",
+        "errorType": "dec-words-wrong-place"
+      },
+      {
+        "display": "1.295",
+        "math": "1.295",
+        "errorType": "dec-words-swapped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.words"
+      },
+      "dec-words-no-zeros": {
+        "key": "hint.dec-words-no-zeros"
+      },
+      "dec-words-wrong-place": {
+        "key": "hint.dec-words-wrong-place"
+      },
+      "dec-words-swapped": {
+        "key": "hint.dec-words-swapped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.words.step.place",
+          "params": {
+            "unit": "tenthousandths",
+            "places": 4
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.words.step.write",
+          "params": {
+            "places": 4
+          }
+        },
+        "math": "295+\\frac{1}{10000}=295.0001"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.words-to-number/L4/golden/3/open",
+    "generator": "decimals.words-to-number",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "reading-decimals",
+      "place-value",
+      "number-words"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.5.NBT.A.3.A"
+    ],
+    "prompt": {
+      "key": "dec.words.prompt.3",
+      "params": {
+        "imode": "other",
+        "ih": "0",
+        "itu": "32",
+        "fkmode": "none",
+        "fkh": "0",
+        "fktu": "0",
+        "fsep": "no",
+        "frh": "0",
+        "frtu": "7",
+        "unit": "tenthousandths",
+        "fnum": "other"
+      }
+    },
+    "params": {
+      "kind": "tenthousandths",
+      "int": 32,
+      "num": 7,
+      "places": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 320007,
+        "den": 10000
+      },
+      "display": "32.0007",
+      "math": "32.0007",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "32.7",
+        "math": "32.7",
+        "errorType": "dec-words-no-zeros"
+      },
+      {
+        "display": "7.32",
+        "math": "7.32",
+        "errorType": "dec-words-swapped"
+      },
+      {
+        "display": "327",
+        "math": "327",
+        "errorType": "dec-words-glued"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.words"
+      },
+      "dec-words-no-zeros": {
+        "key": "hint.dec-words-no-zeros"
+      },
+      "dec-words-swapped": {
+        "key": "hint.dec-words-swapped"
+      },
+      "dec-words-glued": {
+        "key": "hint.dec-words-glued"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.words.step.place",
+          "params": {
+            "unit": "tenthousandths",
+            "places": 4
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "dec.words.step.write",
+          "params": {
+            "places": 4
+          }
+        },
+        "math": "32+\\frac{7}{10000}=32.0007"
+      }
+    ]
+  }
+]

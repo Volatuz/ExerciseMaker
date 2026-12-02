@@ -1,0 +1,1686 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "statistics.variable-types/L0/golden/1/multi-select",
+    "generator": "statistics.variable-types",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "variables",
+      "qualitative",
+      "quantitative",
+      "discrete",
+      "continuous"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD"
+    ],
+    "prompt": {
+      "key": "var.select.qualitative.3"
+    },
+    "params": {
+      "kind": "qualitative",
+      "variables": [
+        "siblings",
+        "pet-kind",
+        "favorite-fruit",
+        "goals",
+        "school-grade",
+        "weight"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "siblings",
+          "displayMessage": {
+            "key": "var.siblings"
+          },
+          "correct": false,
+          "errorType": "var-is-discrete"
+        },
+        {
+          "display": "pet-kind",
+          "displayMessage": {
+            "key": "var.pet-kind"
+          },
+          "correct": true
+        },
+        {
+          "display": "favorite-fruit",
+          "displayMessage": {
+            "key": "var.favorite-fruit"
+          },
+          "correct": true
+        },
+        {
+          "display": "goals",
+          "displayMessage": {
+            "key": "var.goals"
+          },
+          "correct": false,
+          "errorType": "var-is-discrete"
+        },
+        {
+          "display": "school-grade",
+          "displayMessage": {
+            "key": "var.school-grade"
+          },
+          "correct": true
+        },
+        {
+          "display": "weight",
+          "displayMessage": {
+            "key": "var.weight"
+          },
+          "correct": false,
+          "errorType": "var-is-continuous"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.var"
+      },
+      "var-is-discrete": {
+        "key": "hint.var-is-discrete"
+      },
+      "var-is-continuous": {
+        "key": "hint.var-is-continuous"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "var.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.siblings"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.pet-kind"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.favorite-fruit"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.goals"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.school-grade"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.weight"
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.variable-types/L0/golden/2/multi-select",
+    "generator": "statistics.variable-types",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "variables",
+      "qualitative",
+      "quantitative",
+      "discrete",
+      "continuous"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD"
+    ],
+    "prompt": {
+      "key": "var.select.qualitative.2"
+    },
+    "params": {
+      "kind": "qualitative",
+      "variables": [
+        "favorite-sport",
+        "books-read",
+        "medal",
+        "favorite-fruit",
+        "goals",
+        "pets-count"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "favorite-sport",
+          "displayMessage": {
+            "key": "var.favorite-sport"
+          },
+          "correct": true
+        },
+        {
+          "display": "books-read",
+          "displayMessage": {
+            "key": "var.books-read"
+          },
+          "correct": false,
+          "errorType": "var-is-discrete"
+        },
+        {
+          "display": "medal",
+          "displayMessage": {
+            "key": "var.medal"
+          },
+          "correct": true
+        },
+        {
+          "display": "favorite-fruit",
+          "displayMessage": {
+            "key": "var.favorite-fruit"
+          },
+          "correct": true
+        },
+        {
+          "display": "goals",
+          "displayMessage": {
+            "key": "var.goals"
+          },
+          "correct": false,
+          "errorType": "var-is-discrete"
+        },
+        {
+          "display": "pets-count",
+          "displayMessage": {
+            "key": "var.pets-count"
+          },
+          "correct": false,
+          "errorType": "var-is-discrete"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.var"
+      },
+      "var-is-discrete": {
+        "key": "hint.var-is-discrete"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "var.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.favorite-sport"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.books-read"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.medal"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.favorite-fruit"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.goals"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.pets-count"
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.variable-types/L0/golden/3/multi-select",
+    "generator": "statistics.variable-types",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "variables",
+      "qualitative",
+      "quantitative",
+      "discrete",
+      "continuous"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD"
+    ],
+    "prompt": {
+      "key": "var.select.quantitative.2"
+    },
+    "params": {
+      "kind": "quantitative",
+      "variables": [
+        "satisfaction",
+        "school-grade",
+        "books-read",
+        "distance-home",
+        "transport",
+        "weight"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "satisfaction",
+          "displayMessage": {
+            "key": "var.satisfaction"
+          },
+          "correct": false,
+          "errorType": "var-is-ordinal"
+        },
+        {
+          "display": "school-grade",
+          "displayMessage": {
+            "key": "var.school-grade"
+          },
+          "correct": false,
+          "errorType": "var-is-ordinal"
+        },
+        {
+          "display": "books-read",
+          "displayMessage": {
+            "key": "var.books-read"
+          },
+          "correct": true
+        },
+        {
+          "display": "distance-home",
+          "displayMessage": {
+            "key": "var.distance-home"
+          },
+          "correct": true
+        },
+        {
+          "display": "transport",
+          "displayMessage": {
+            "key": "var.transport"
+          },
+          "correct": false,
+          "errorType": "var-is-nominal"
+        },
+        {
+          "display": "weight",
+          "displayMessage": {
+            "key": "var.weight"
+          },
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.var"
+      },
+      "var-is-ordinal": {
+        "key": "hint.var-is-ordinal"
+      },
+      "var-is-nominal": {
+        "key": "hint.var-is-nominal"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "var.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.satisfaction"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.school-grade"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.books-read"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.distance-home"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.transport"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.weight"
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.variable-types/L1/golden/1/multi-select",
+    "generator": "statistics.variable-types",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "variables",
+      "qualitative",
+      "quantitative",
+      "discrete",
+      "continuous"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD"
+    ],
+    "prompt": {
+      "key": "var.select.continuous.1"
+    },
+    "params": {
+      "kind": "continuous",
+      "variables": [
+        "distance-home",
+        "siblings",
+        "books-read",
+        "temperature",
+        "pets-count",
+        "weight",
+        "favorite-fruit"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "distance-home",
+          "displayMessage": {
+            "key": "var.distance-home"
+          },
+          "correct": true
+        },
+        {
+          "display": "siblings",
+          "displayMessage": {
+            "key": "var.siblings"
+          },
+          "correct": false,
+          "errorType": "var-is-discrete"
+        },
+        {
+          "display": "books-read",
+          "displayMessage": {
+            "key": "var.books-read"
+          },
+          "correct": false,
+          "errorType": "var-is-discrete"
+        },
+        {
+          "display": "temperature",
+          "displayMessage": {
+            "key": "var.temperature"
+          },
+          "correct": true
+        },
+        {
+          "display": "pets-count",
+          "displayMessage": {
+            "key": "var.pets-count"
+          },
+          "correct": false,
+          "errorType": "var-is-discrete"
+        },
+        {
+          "display": "weight",
+          "displayMessage": {
+            "key": "var.weight"
+          },
+          "correct": true
+        },
+        {
+          "display": "favorite-fruit",
+          "displayMessage": {
+            "key": "var.favorite-fruit"
+          },
+          "correct": false,
+          "errorType": "var-is-nominal"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.var"
+      },
+      "var-is-discrete": {
+        "key": "hint.var-is-discrete"
+      },
+      "var-is-nominal": {
+        "key": "hint.var-is-nominal"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "var.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.distance-home"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.siblings"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.books-read"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.temperature"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.pets-count"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.weight"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.favorite-fruit"
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.variable-types/L1/golden/2/multi-select",
+    "generator": "statistics.variable-types",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "variables",
+      "qualitative",
+      "quantitative",
+      "discrete",
+      "continuous"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD"
+    ],
+    "prompt": {
+      "key": "var.select.continuous.2"
+    },
+    "params": {
+      "kind": "continuous",
+      "variables": [
+        "distance-home",
+        "weight",
+        "temperature",
+        "pets-count",
+        "absences",
+        "goals",
+        "siblings"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "distance-home",
+          "displayMessage": {
+            "key": "var.distance-home"
+          },
+          "correct": true
+        },
+        {
+          "display": "weight",
+          "displayMessage": {
+            "key": "var.weight"
+          },
+          "correct": true
+        },
+        {
+          "display": "temperature",
+          "displayMessage": {
+            "key": "var.temperature"
+          },
+          "correct": true
+        },
+        {
+          "display": "pets-count",
+          "displayMessage": {
+            "key": "var.pets-count"
+          },
+          "correct": false,
+          "errorType": "var-is-discrete"
+        },
+        {
+          "display": "absences",
+          "displayMessage": {
+            "key": "var.absences"
+          },
+          "correct": false,
+          "errorType": "var-is-discrete"
+        },
+        {
+          "display": "goals",
+          "displayMessage": {
+            "key": "var.goals"
+          },
+          "correct": false,
+          "errorType": "var-is-discrete"
+        },
+        {
+          "display": "siblings",
+          "displayMessage": {
+            "key": "var.siblings"
+          },
+          "correct": false,
+          "errorType": "var-is-discrete"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.var"
+      },
+      "var-is-discrete": {
+        "key": "hint.var-is-discrete"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "var.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.distance-home"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.weight"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.temperature"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.pets-count"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.absences"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.goals"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.siblings"
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.variable-types/L1/golden/3/multi-select",
+    "generator": "statistics.variable-types",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "variables",
+      "qualitative",
+      "quantitative",
+      "discrete",
+      "continuous"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD"
+    ],
+    "prompt": {
+      "key": "var.select.ordinal.2"
+    },
+    "params": {
+      "kind": "ordinal",
+      "variables": [
+        "favorite-fruit",
+        "medal",
+        "satisfaction",
+        "birthplace",
+        "pet-kind",
+        "absences",
+        "school-grade"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "favorite-fruit",
+          "displayMessage": {
+            "key": "var.favorite-fruit"
+          },
+          "correct": false,
+          "errorType": "var-is-nominal"
+        },
+        {
+          "display": "medal",
+          "displayMessage": {
+            "key": "var.medal"
+          },
+          "correct": true
+        },
+        {
+          "display": "satisfaction",
+          "displayMessage": {
+            "key": "var.satisfaction"
+          },
+          "correct": true
+        },
+        {
+          "display": "birthplace",
+          "displayMessage": {
+            "key": "var.birthplace"
+          },
+          "correct": false,
+          "errorType": "var-is-nominal"
+        },
+        {
+          "display": "pet-kind",
+          "displayMessage": {
+            "key": "var.pet-kind"
+          },
+          "correct": false,
+          "errorType": "var-is-nominal"
+        },
+        {
+          "display": "absences",
+          "displayMessage": {
+            "key": "var.absences"
+          },
+          "correct": false,
+          "errorType": "var-is-discrete"
+        },
+        {
+          "display": "school-grade",
+          "displayMessage": {
+            "key": "var.school-grade"
+          },
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.var"
+      },
+      "var-is-nominal": {
+        "key": "hint.var-is-nominal"
+      },
+      "var-is-discrete": {
+        "key": "hint.var-is-discrete"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "var.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.favorite-fruit"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.medal"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.satisfaction"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.birthplace"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.pet-kind"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.absences"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.school-grade"
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.variable-types/L2/golden/1/multi-select",
+    "generator": "statistics.variable-types",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "variables",
+      "qualitative",
+      "quantitative",
+      "discrete",
+      "continuous"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD"
+    ],
+    "prompt": {
+      "key": "var.select.discrete.2"
+    },
+    "params": {
+      "kind": "discrete",
+      "variables": [
+        "weight",
+        "medal",
+        "stratum",
+        "goals",
+        "rooms",
+        "transport",
+        "siblings"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "weight",
+          "displayMessage": {
+            "key": "var.weight"
+          },
+          "correct": false,
+          "errorType": "var-is-continuous"
+        },
+        {
+          "display": "medal",
+          "displayMessage": {
+            "key": "var.medal"
+          },
+          "correct": false,
+          "errorType": "var-is-ordinal"
+        },
+        {
+          "display": "stratum",
+          "displayMessage": {
+            "key": "var.stratum"
+          },
+          "correct": false,
+          "errorType": "var-is-ordinal"
+        },
+        {
+          "display": "goals",
+          "displayMessage": {
+            "key": "var.goals"
+          },
+          "correct": true
+        },
+        {
+          "display": "rooms",
+          "displayMessage": {
+            "key": "var.rooms"
+          },
+          "correct": true
+        },
+        {
+          "display": "transport",
+          "displayMessage": {
+            "key": "var.transport"
+          },
+          "correct": false,
+          "errorType": "var-is-nominal"
+        },
+        {
+          "display": "siblings",
+          "displayMessage": {
+            "key": "var.siblings"
+          },
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.var"
+      },
+      "var-is-continuous": {
+        "key": "hint.var-is-continuous"
+      },
+      "var-is-ordinal": {
+        "key": "hint.var-is-ordinal"
+      },
+      "var-is-nominal": {
+        "key": "hint.var-is-nominal"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "var.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.weight"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.medal"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.stratum"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.goals"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.rooms"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.transport"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.siblings"
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.variable-types/L2/golden/2/multi-select",
+    "generator": "statistics.variable-types",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "variables",
+      "qualitative",
+      "quantitative",
+      "discrete",
+      "continuous"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD"
+    ],
+    "prompt": {
+      "key": "var.select.nominal.3"
+    },
+    "params": {
+      "kind": "nominal",
+      "variables": [
+        "goals",
+        "birthplace",
+        "blood-type",
+        "race-time",
+        "water-drunk",
+        "phone-brand",
+        "medal"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "goals",
+          "displayMessage": {
+            "key": "var.goals"
+          },
+          "correct": false,
+          "errorType": "var-is-discrete"
+        },
+        {
+          "display": "birthplace",
+          "displayMessage": {
+            "key": "var.birthplace"
+          },
+          "correct": true
+        },
+        {
+          "display": "blood-type",
+          "displayMessage": {
+            "key": "var.blood-type"
+          },
+          "correct": true
+        },
+        {
+          "display": "race-time",
+          "displayMessage": {
+            "key": "var.race-time"
+          },
+          "correct": false,
+          "errorType": "var-is-continuous"
+        },
+        {
+          "display": "water-drunk",
+          "displayMessage": {
+            "key": "var.water-drunk"
+          },
+          "correct": false,
+          "errorType": "var-is-continuous"
+        },
+        {
+          "display": "phone-brand",
+          "displayMessage": {
+            "key": "var.phone-brand"
+          },
+          "correct": true
+        },
+        {
+          "display": "medal",
+          "displayMessage": {
+            "key": "var.medal"
+          },
+          "correct": false,
+          "errorType": "var-is-ordinal"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.var"
+      },
+      "var-is-discrete": {
+        "key": "hint.var-is-discrete"
+      },
+      "var-is-continuous": {
+        "key": "hint.var-is-continuous"
+      },
+      "var-is-ordinal": {
+        "key": "hint.var-is-ordinal"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "var.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.goals"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.birthplace"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.blood-type"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.race-time"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.water-drunk"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.phone-brand"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.medal"
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.variable-types/L2/golden/3/multi-select",
+    "generator": "statistics.variable-types",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "variables",
+      "qualitative",
+      "quantitative",
+      "discrete",
+      "continuous"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD"
+    ],
+    "prompt": {
+      "key": "var.select.ordinal.1"
+    },
+    "params": {
+      "kind": "ordinal",
+      "variables": [
+        "distance-home",
+        "siblings",
+        "weight",
+        "rooms",
+        "school-grade",
+        "books-read",
+        "shirt-size"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "distance-home",
+          "displayMessage": {
+            "key": "var.distance-home"
+          },
+          "correct": false,
+          "errorType": "var-is-continuous"
+        },
+        {
+          "display": "siblings",
+          "displayMessage": {
+            "key": "var.siblings"
+          },
+          "correct": false,
+          "errorType": "var-is-discrete"
+        },
+        {
+          "display": "weight",
+          "displayMessage": {
+            "key": "var.weight"
+          },
+          "correct": false,
+          "errorType": "var-is-continuous"
+        },
+        {
+          "display": "rooms",
+          "displayMessage": {
+            "key": "var.rooms"
+          },
+          "correct": false,
+          "errorType": "var-is-discrete"
+        },
+        {
+          "display": "school-grade",
+          "displayMessage": {
+            "key": "var.school-grade"
+          },
+          "correct": true
+        },
+        {
+          "display": "books-read",
+          "displayMessage": {
+            "key": "var.books-read"
+          },
+          "correct": false,
+          "errorType": "var-is-discrete"
+        },
+        {
+          "display": "shirt-size",
+          "displayMessage": {
+            "key": "var.shirt-size"
+          },
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.var"
+      },
+      "var-is-continuous": {
+        "key": "hint.var-is-continuous"
+      },
+      "var-is-discrete": {
+        "key": "hint.var-is-discrete"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "var.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.distance-home"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.siblings"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.weight"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.rooms"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.school-grade"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.books-read"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.shirt-size"
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.variable-types/L0/golden/1/match",
+    "generator": "statistics.variable-types",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "match",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "variables",
+      "qualitative",
+      "quantitative",
+      "discrete",
+      "continuous"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD"
+    ],
+    "prompt": {
+      "key": "var.match.3"
+    },
+    "params": {
+      "kind": "match",
+      "variables": [
+        "goals",
+        "pet-kind",
+        "distance-home",
+        "school-grade"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "goals",
+          "displayMessage": {
+            "key": "var.goals"
+          }
+        },
+        {
+          "display": "pet-kind",
+          "displayMessage": {
+            "key": "var.pet-kind"
+          }
+        },
+        {
+          "display": "distance-home",
+          "displayMessage": {
+            "key": "var.distance-home"
+          }
+        },
+        {
+          "display": "school-grade",
+          "displayMessage": {
+            "key": "var.school-grade"
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "nominal",
+          "displayMessage": {
+            "key": "var.type.nominal"
+          }
+        },
+        {
+          "display": "ordinal",
+          "displayMessage": {
+            "key": "var.type.ordinal"
+          }
+        },
+        {
+          "display": "discrete",
+          "displayMessage": {
+            "key": "var.type.discrete"
+          }
+        },
+        {
+          "display": "continuous",
+          "displayMessage": {
+            "key": "var.type.continuous"
+          }
+        }
+      ],
+      "pairs": [
+        2,
+        0,
+        3,
+        1
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.var"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "var.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.goals"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.pet-kind"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.distance-home"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.school-grade"
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.variable-types/L1/golden/1/match",
+    "generator": "statistics.variable-types",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "match",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "variables",
+      "qualitative",
+      "quantitative",
+      "discrete",
+      "continuous"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD"
+    ],
+    "prompt": {
+      "key": "var.match.1"
+    },
+    "params": {
+      "kind": "match",
+      "variables": [
+        "pet-kind",
+        "temperature",
+        "goals",
+        "medal"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "pet-kind",
+          "displayMessage": {
+            "key": "var.pet-kind"
+          }
+        },
+        {
+          "display": "temperature",
+          "displayMessage": {
+            "key": "var.temperature"
+          }
+        },
+        {
+          "display": "goals",
+          "displayMessage": {
+            "key": "var.goals"
+          }
+        },
+        {
+          "display": "medal",
+          "displayMessage": {
+            "key": "var.medal"
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "nominal",
+          "displayMessage": {
+            "key": "var.type.nominal"
+          }
+        },
+        {
+          "display": "ordinal",
+          "displayMessage": {
+            "key": "var.type.ordinal"
+          }
+        },
+        {
+          "display": "discrete",
+          "displayMessage": {
+            "key": "var.type.discrete"
+          }
+        },
+        {
+          "display": "continuous",
+          "displayMessage": {
+            "key": "var.type.continuous"
+          }
+        }
+      ],
+      "pairs": [
+        0,
+        3,
+        2,
+        1
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.var"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "var.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.pet-kind"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.temperature"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.goals"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.medal"
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.variable-types/L2/golden/1/match",
+    "generator": "statistics.variable-types",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "match",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "variables",
+      "qualitative",
+      "quantitative",
+      "discrete",
+      "continuous"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD"
+    ],
+    "prompt": {
+      "key": "var.match.1"
+    },
+    "params": {
+      "kind": "match",
+      "variables": [
+        "race-position",
+        "students-in-class",
+        "rainfall",
+        "jersey-number"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "race-position",
+          "displayMessage": {
+            "key": "var.race-position"
+          }
+        },
+        {
+          "display": "students-in-class",
+          "displayMessage": {
+            "key": "var.students-in-class"
+          }
+        },
+        {
+          "display": "rainfall",
+          "displayMessage": {
+            "key": "var.rainfall"
+          }
+        },
+        {
+          "display": "jersey-number",
+          "displayMessage": {
+            "key": "var.jersey-number"
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "nominal",
+          "displayMessage": {
+            "key": "var.type.nominal"
+          }
+        },
+        {
+          "display": "ordinal",
+          "displayMessage": {
+            "key": "var.type.ordinal"
+          }
+        },
+        {
+          "display": "discrete",
+          "displayMessage": {
+            "key": "var.type.discrete"
+          }
+        },
+        {
+          "display": "continuous",
+          "displayMessage": {
+            "key": "var.type.continuous"
+          }
+        }
+      ],
+      "pairs": [
+        1,
+        2,
+        3,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.var"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "var.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.race-position"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.students-in-class"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.rainfall"
+        }
+      },
+      {
+        "message": {
+          "key": "var.why.jersey-number"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,1304 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "measurement.castilla-length/L0/golden/1/open",
+    "generator": "measurement.castilla-length",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "castilian-units",
+      "unit-conversion",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM"
+    ],
+    "prompt": {
+      "key": "castilla.prompt.between.1",
+      "params": {
+        "x": "3",
+        "from": "vara",
+        "to": "pulgada"
+      }
+    },
+    "params": {
+      "kind": "from-vara",
+      "x": "3",
+      "from": "vara",
+      "to": "pulgada"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 108,
+        "den": 1
+      },
+      "display": "108",
+      "math": "108",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "castilla-wrong-part"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "castilla-wrong-part"
+      },
+      {
+        "display": "107.9",
+        "math": "107.9",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.castilla.between"
+      },
+      "castilla-wrong-part": {
+        "key": "hint.castilla-wrong-part"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "castilla.step.vara-to-parts",
+          "params": {
+            "part": "pulgada",
+            "k": 36
+          }
+        },
+        "math": "3\\times 36=108"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.castilla-length/L0/golden/2/open",
+    "generator": "measurement.castilla-length",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "castilian-units",
+      "unit-conversion",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM"
+    ],
+    "prompt": {
+      "key": "castilla.prompt.between.1",
+      "params": {
+        "x": "180",
+        "from": "pulgada",
+        "to": "vara"
+      }
+    },
+    "params": {
+      "kind": "to-vara",
+      "x": "180",
+      "from": "pulgada",
+      "to": "vara"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 1
+      },
+      "display": "5",
+      "math": "5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "60",
+        "math": "60",
+        "errorType": "castilla-wrong-part"
+      },
+      {
+        "display": "6480",
+        "math": "6480",
+        "errorType": "castilla-wrong-direction"
+      },
+      {
+        "display": "45",
+        "math": "45",
+        "errorType": "castilla-wrong-part"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.castilla.between"
+      },
+      "castilla-wrong-part": {
+        "key": "hint.castilla-wrong-part"
+      },
+      "castilla-wrong-direction": {
+        "key": "hint.castilla-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "castilla.step.parts-to-vara",
+          "params": {
+            "part": "pulgada",
+            "k": 36
+          }
+        },
+        "math": "180\\div 36=5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.castilla-length/L0/golden/3/open",
+    "generator": "measurement.castilla-length",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "castilian-units",
+      "unit-conversion",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM"
+    ],
+    "prompt": {
+      "key": "castilla.prompt.between.3",
+      "params": {
+        "x": "5",
+        "from": "vara",
+        "to": "pulgada"
+      }
+    },
+    "params": {
+      "kind": "from-vara",
+      "x": "5",
+      "from": "vara",
+      "to": "pulgada"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 180,
+        "den": 1
+      },
+      "display": "180",
+      "math": "180",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "castilla-wrong-part"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "castilla-wrong-part"
+      },
+      {
+        "display": "180.01",
+        "math": "180.01",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.castilla.between"
+      },
+      "castilla-wrong-part": {
+        "key": "hint.castilla-wrong-part"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "castilla.step.vara-to-parts",
+          "params": {
+            "part": "pulgada",
+            "k": 36
+          }
+        },
+        "math": "5\\times 36=180"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.castilla-length/L1/golden/1/open",
+    "generator": "measurement.castilla-length",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "castilian-units",
+      "unit-conversion",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM"
+    ],
+    "prompt": {
+      "key": "castilla.prompt.to-m.1",
+      "params": {
+        "x": "28",
+        "unit": "vara",
+        "f": "0.8359"
+      }
+    },
+    "params": {
+      "kind": "vara",
+      "x": "28",
+      "factor": "0.8359"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 58513,
+        "den": 2500
+      },
+      "display": "23.4052",
+      "math": "23.4052",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "28.8359",
+        "math": "28.8359",
+        "errorType": "castilla-added"
+      },
+      {
+        "display": "234.052",
+        "math": "234.052",
+        "errorType": "castilla-point-shift"
+      },
+      {
+        "display": "2.34052",
+        "math": "2.34052",
+        "errorType": "castilla-point-shift"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.castilla.multiply"
+      },
+      "castilla-added": {
+        "key": "hint.castilla-added"
+      },
+      "castilla-point-shift": {
+        "key": "hint.castilla-point-shift"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "castilla.step.multiply",
+          "params": {
+            "unit": "vara",
+            "f": "0.8359"
+          }
+        },
+        "math": "28\\times 0.8359=23.4052\\,\\text{m}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.castilla-length/L1/golden/2/open",
+    "generator": "measurement.castilla-length",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "castilian-units",
+      "unit-conversion",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM"
+    ],
+    "prompt": {
+      "key": "castilla.prompt.to-m.3",
+      "params": {
+        "x": "31",
+        "unit": "vara",
+        "f": "0.8359"
+      }
+    },
+    "params": {
+      "kind": "vara",
+      "x": "31",
+      "factor": "0.8359"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 259129,
+        "den": 10000
+      },
+      "display": "25.9129",
+      "math": "25.9129",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "259.129",
+        "math": "259.129",
+        "errorType": "castilla-point-shift"
+      },
+      {
+        "display": "31.8359",
+        "math": "31.8359",
+        "errorType": "castilla-added"
+      },
+      {
+        "display": "2.59129",
+        "math": "2.59129",
+        "errorType": "castilla-point-shift"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.castilla.multiply"
+      },
+      "castilla-point-shift": {
+        "key": "hint.castilla-point-shift"
+      },
+      "castilla-added": {
+        "key": "hint.castilla-added"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "castilla.step.multiply",
+          "params": {
+            "unit": "vara",
+            "f": "0.8359"
+          }
+        },
+        "math": "31\\times 0.8359=25.9129\\,\\text{m}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.castilla-length/L1/golden/3/open",
+    "generator": "measurement.castilla-length",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "castilian-units",
+      "unit-conversion",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM"
+    ],
+    "prompt": {
+      "key": "castilla.prompt.to-m.1",
+      "params": {
+        "x": "29",
+        "unit": "vara",
+        "f": "0.8359"
+      }
+    },
+    "params": {
+      "kind": "vara",
+      "x": "29",
+      "factor": "0.8359"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 242411,
+        "den": 10000
+      },
+      "display": "24.2411",
+      "math": "24.2411",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "29.8359",
+        "math": "29.8359",
+        "errorType": "castilla-added"
+      },
+      {
+        "display": "242.411",
+        "math": "242.411",
+        "errorType": "castilla-point-shift"
+      },
+      {
+        "display": "2.42411",
+        "math": "2.42411",
+        "errorType": "castilla-point-shift"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.castilla.multiply"
+      },
+      "castilla-added": {
+        "key": "hint.castilla-added"
+      },
+      "castilla-point-shift": {
+        "key": "hint.castilla-point-shift"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "castilla.step.multiply",
+          "params": {
+            "unit": "vara",
+            "f": "0.8359"
+          }
+        },
+        "math": "29\\times 0.8359=24.2411\\,\\text{m}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.castilla-length/L2/golden/1/open",
+    "generator": "measurement.castilla-length",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "castilian-units",
+      "unit-conversion",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM"
+    ],
+    "prompt": {
+      "key": "castilla.prompt.to-m.2",
+      "params": {
+        "x": "41",
+        "unit": "pie",
+        "f": "0.2786"
+      }
+    },
+    "params": {
+      "kind": "pie",
+      "x": "41",
+      "factor": "0.2786"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 57113,
+        "den": 5000
+      },
+      "display": "11.4226",
+      "math": "11.4226",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1.14226",
+        "math": "1.14226",
+        "errorType": "castilla-point-shift"
+      },
+      {
+        "display": "114.226",
+        "math": "114.226",
+        "errorType": "castilla-point-shift"
+      },
+      {
+        "display": "34.2719",
+        "math": "34.2719",
+        "errorType": "castilla-used-vara"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.castilla.multiply"
+      },
+      "castilla-point-shift": {
+        "key": "hint.castilla-point-shift"
+      },
+      "castilla-used-vara": {
+        "key": "hint.castilla-used-vara"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "castilla.step.multiply",
+          "params": {
+            "unit": "pie",
+            "f": "0.2786"
+          }
+        },
+        "math": "41\\times 0.2786=11.4226\\,\\text{m}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.castilla-length/L2/golden/2/open",
+    "generator": "measurement.castilla-length",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "castilian-units",
+      "unit-conversion",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM"
+    ],
+    "prompt": {
+      "key": "castilla.prompt.to-m.3",
+      "params": {
+        "x": "54",
+        "unit": "pulgada",
+        "f": "0.0232"
+      }
+    },
+    "params": {
+      "kind": "pulgada",
+      "x": "54",
+      "factor": "0.0232"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 783,
+        "den": 625
+      },
+      "display": "1.2528",
+      "math": "1.2528",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12.528",
+        "math": "12.528",
+        "errorType": "castilla-point-shift"
+      },
+      {
+        "display": "45.1386",
+        "math": "45.1386",
+        "errorType": "castilla-used-vara"
+      },
+      {
+        "display": "0.12528",
+        "math": "0.12528",
+        "errorType": "castilla-point-shift"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.castilla.multiply"
+      },
+      "castilla-point-shift": {
+        "key": "hint.castilla-point-shift"
+      },
+      "castilla-used-vara": {
+        "key": "hint.castilla-used-vara"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "castilla.step.multiply",
+          "params": {
+            "unit": "pulgada",
+            "f": "0.0232"
+          }
+        },
+        "math": "54\\times 0.0232=1.2528\\,\\text{m}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.castilla-length/L2/golden/3/open",
+    "generator": "measurement.castilla-length",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "castilian-units",
+      "unit-conversion",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM"
+    ],
+    "prompt": {
+      "key": "castilla.prompt.to-m.1",
+      "params": {
+        "x": "46",
+        "unit": "pulgada",
+        "f": "0.0232"
+      }
+    },
+    "params": {
+      "kind": "pulgada",
+      "x": "46",
+      "factor": "0.0232"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 667,
+        "den": 625
+      },
+      "display": "1.0672",
+      "math": "1.0672",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "38.4514",
+        "math": "38.4514",
+        "errorType": "castilla-used-vara"
+      },
+      {
+        "display": "0.10672",
+        "math": "0.10672",
+        "errorType": "castilla-point-shift"
+      },
+      {
+        "display": "10.672",
+        "math": "10.672",
+        "errorType": "castilla-point-shift"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.castilla.multiply"
+      },
+      "castilla-used-vara": {
+        "key": "hint.castilla-used-vara"
+      },
+      "castilla-point-shift": {
+        "key": "hint.castilla-point-shift"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "castilla.step.multiply",
+          "params": {
+            "unit": "pulgada",
+            "f": "0.0232"
+          }
+        },
+        "math": "46\\times 0.0232=1.0672\\,\\text{m}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.castilla-length/L3/golden/1/open",
+    "generator": "measurement.castilla-length",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "castilian-units",
+      "unit-conversion",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM"
+    ],
+    "prompt": {
+      "key": "castilla.prompt.from-m.3",
+      "params": {
+        "x": "31.84779",
+        "f": "0.8359"
+      }
+    },
+    "params": {
+      "kind": "m-to-vara",
+      "x": "31.84779",
+      "factor": "0.8359"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 381,
+        "den": 10
+      },
+      "display": "38.1",
+      "math": "38.1",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "381",
+        "math": "381",
+        "errorType": "castilla-point-shift"
+      },
+      {
+        "display": "3.81",
+        "math": "3.81",
+        "errorType": "castilla-point-shift"
+      },
+      {
+        "display": "40.1",
+        "math": "40.1",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.castilla.divide"
+      },
+      "castilla-point-shift": {
+        "key": "hint.castilla-point-shift"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "castilla.step.divide",
+          "params": {
+            "f": "0.8359"
+          }
+        },
+        "math": "31.84779\\div 0.8359=38.1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.castilla-length/L3/golden/2/open",
+    "generator": "measurement.castilla-length",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "castilian-units",
+      "unit-conversion",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM"
+    ],
+    "prompt": {
+      "key": "castilla.prompt.legua.2",
+      "params": {
+        "x": "4.5",
+        "f": "0.8359"
+      }
+    },
+    "params": {
+      "kind": "legua",
+      "x": "4.5",
+      "factor": "0.8359"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 75231,
+        "den": 4000
+      },
+      "display": "18.80775",
+      "math": "18.80775",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1.880775",
+        "math": "1.880775",
+        "errorType": "castilla-point-shift"
+      },
+      {
+        "display": "3.76155",
+        "math": "3.76155",
+        "errorType": "castilla-forgot-5000"
+      },
+      {
+        "display": "22.5",
+        "math": "22.5",
+        "errorType": "castilla-legua-5km"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.castilla.legua"
+      },
+      "castilla-point-shift": {
+        "key": "hint.castilla-point-shift"
+      },
+      "castilla-forgot-5000": {
+        "key": "hint.castilla-forgot-5000"
+      },
+      "castilla-legua-5km": {
+        "key": "hint.castilla-legua-5km"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "castilla.step.legua-varas"
+        },
+        "math": "4.5\\times 5000=22500\\ \\text{varas}"
+      },
+      {
+        "message": {
+          "key": "castilla.step.varas-m",
+          "params": {
+            "f": "0.8359"
+          }
+        },
+        "math": "22500\\times 0.8359=18807.75\\,\\text{m}=18.80775\\,\\text{km}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.castilla-length/L3/golden/3/open",
+    "generator": "measurement.castilla-length",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "castilian-units",
+      "unit-conversion",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM"
+    ],
+    "prompt": {
+      "key": "castilla.prompt.from-m.3",
+      "params": {
+        "x": "10.19798",
+        "f": "0.8359"
+      }
+    },
+    "params": {
+      "kind": "m-to-vara",
+      "x": "10.19798",
+      "factor": "0.8359"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 61,
+        "den": 5
+      },
+      "display": "12.2",
+      "math": "12.2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1.22",
+        "math": "1.22",
+        "errorType": "castilla-point-shift"
+      },
+      {
+        "display": "122",
+        "math": "122",
+        "errorType": "castilla-point-shift"
+      },
+      {
+        "display": "13.2",
+        "math": "13.2",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.castilla.divide"
+      },
+      "castilla-point-shift": {
+        "key": "hint.castilla-point-shift"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "castilla.step.divide",
+          "params": {
+            "f": "0.8359"
+          }
+        },
+        "math": "10.19798\\div 0.8359=12.2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.castilla-length/L4/golden/1/open",
+    "generator": "measurement.castilla-length",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "castilian-units",
+      "unit-conversion",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM"
+    ],
+    "prompt": {
+      "key": "castilla.prompt.mixed.2",
+      "params": {
+        "lg": 7,
+        "vr": "1679",
+        "f": "0.8359"
+      }
+    },
+    "params": {
+      "kind": "legua-vara",
+      "leguas": 7,
+      "varas": 1679,
+      "factor": "0.8359"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 306599761,
+        "den": 10000000
+      },
+      "display": "30.6599761",
+      "math": "30.6599761",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "30659.9761",
+        "math": "30659.9761",
+        "errorType": "castilla-left-in-m"
+      },
+      {
+        "display": "7.2547761",
+        "math": "7.2547761",
+        "errorType": "castilla-legua-1000"
+      },
+      {
+        "display": "29.2565",
+        "math": "29.2565",
+        "errorType": "castilla-dropped-varas"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.castilla.legua"
+      },
+      "castilla-left-in-m": {
+        "key": "hint.castilla-left-in-m"
+      },
+      "castilla-legua-1000": {
+        "key": "hint.castilla-legua-1000"
+      },
+      "castilla-dropped-varas": {
+        "key": "hint.castilla-dropped-varas"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "castilla.step.all-varas",
+          "params": {
+            "lg": 7
+          }
+        },
+        "math": "7\\times 5000+1679=36679\\ \\text{varas}"
+      },
+      {
+        "message": {
+          "key": "castilla.step.varas-m",
+          "params": {
+            "f": "0.8359"
+          }
+        },
+        "math": "36679\\times 0.8359=30659.9761\\,\\text{m}=30.6599761\\,\\text{km}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.castilla-length/L4/golden/2/open",
+    "generator": "measurement.castilla-length",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "castilian-units",
+      "unit-conversion",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM"
+    ],
+    "prompt": {
+      "key": "castilla.prompt.mixed.1",
+      "params": {
+        "lg": 6,
+        "vr": "2348",
+        "f": "0.8359"
+      }
+    },
+    "params": {
+      "kind": "legua-vara",
+      "leguas": 6,
+      "varas": 2348,
+      "factor": "0.8359"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 67599233,
+        "den": 2500000
+      },
+      "display": "27.0396932",
+      "math": "27.0396932",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "25.077",
+        "math": "25.077",
+        "errorType": "castilla-dropped-varas"
+      },
+      {
+        "display": "1.9677086",
+        "math": "1.9677086",
+        "errorType": "castilla-added-units"
+      },
+      {
+        "display": "6.9780932",
+        "math": "6.9780932",
+        "errorType": "castilla-legua-1000"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.castilla.legua"
+      },
+      "castilla-dropped-varas": {
+        "key": "hint.castilla-dropped-varas"
+      },
+      "castilla-added-units": {
+        "key": "hint.castilla-added-units"
+      },
+      "castilla-legua-1000": {
+        "key": "hint.castilla-legua-1000"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "castilla.step.all-varas",
+          "params": {
+            "lg": 6
+          }
+        },
+        "math": "6\\times 5000+2348=32348\\ \\text{varas}"
+      },
+      {
+        "message": {
+          "key": "castilla.step.varas-m",
+          "params": {
+            "f": "0.8359"
+          }
+        },
+        "math": "32348\\times 0.8359=27039.6932\\,\\text{m}=27.0396932\\,\\text{km}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.castilla-length/L4/golden/3/open",
+    "generator": "measurement.castilla-length",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.length",
+    "tags": [
+      "measurement",
+      "length",
+      "castilian-units",
+      "unit-conversion",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM"
+    ],
+    "prompt": {
+      "key": "castilla.prompt.mixed.1",
+      "params": {
+        "lg": 9,
+        "vr": "4093",
+        "f": "0.8359"
+      }
+    },
+    "params": {
+      "kind": "legua-vara",
+      "leguas": 9,
+      "varas": 4093,
+      "factor": "0.8359"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 410368387,
+        "den": 10000000
+      },
+      "display": "41.0368387",
+      "math": "41.0368387",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "10.9444387",
+        "math": "10.9444387",
+        "errorType": "castilla-legua-1000"
+      },
+      {
+        "display": "41036.8387",
+        "math": "41036.8387",
+        "errorType": "castilla-left-in-m"
+      },
+      {
+        "display": "37.6155",
+        "math": "37.6155",
+        "errorType": "castilla-dropped-varas"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.castilla.legua"
+      },
+      "castilla-legua-1000": {
+        "key": "hint.castilla-legua-1000"
+      },
+      "castilla-left-in-m": {
+        "key": "hint.castilla-left-in-m"
+      },
+      "castilla-dropped-varas": {
+        "key": "hint.castilla-dropped-varas"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "castilla.step.all-varas",
+          "params": {
+            "lg": 9
+          }
+        },
+        "math": "9\\times 5000+4093=49093\\ \\text{varas}"
+      },
+      {
+        "message": {
+          "key": "castilla.step.varas-m",
+          "params": {
+            "f": "0.8359"
+          }
+        },
+        "math": "49093\\times 0.8359=41036.8387\\,\\text{m}=41.0368387\\,\\text{km}"
+      }
+    ]
+  }
+]

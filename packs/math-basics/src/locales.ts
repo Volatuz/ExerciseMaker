@@ -25,13 +25,15 @@ import fractionTypesEn from "../locales/parts/fraction-types.en.json";
 import fractionTypesEs from "../locales/parts/fraction-types.es.json";
 import setsEn from "../locales/parts/sets.en.json";
 import setsEs from "../locales/parts/sets.es.json";
+import grade7AppliedEn from "../locales/parts/grade7-applied.en.json";
+import grade7AppliedEs from "../locales/parts/grade7-applied.es.json";
 
 type Messages = Record<string, string>;
 
 /** Every catalog file, by language and part name. */
 export const localeParts: Record<string, Record<string, Messages>> = {
-  en: { base: en, common: commonEn, integers: integersEn, fractions: fractionsEn, decimals: decimalsEn, "proportion-measure": proportionMeasureEn, geometry: geometryEn, numeration: numerationEn, "number-theory": numberTheoryEn, "fraction-types": fractionTypesEn, sets: setsEn },
-  es: { base: es, common: commonEs, integers: integersEs, fractions: fractionsEs, decimals: decimalsEs, "proportion-measure": proportionMeasureEs, geometry: geometryEs, numeration: numerationEs, "number-theory": numberTheoryEs, "fraction-types": fractionTypesEs, sets: setsEs },
+  en: { base: en, common: commonEn, integers: integersEn, fractions: fractionsEn, decimals: decimalsEn, "proportion-measure": proportionMeasureEn, geometry: geometryEn, numeration: numerationEn, "number-theory": numberTheoryEn, "fraction-types": fractionTypesEn, sets: setsEn, "grade7-applied": grade7AppliedEn },
+  es: { base: es, common: commonEs, integers: integersEs, fractions: fractionsEs, decimals: decimalsEs, "proportion-measure": proportionMeasureEs, geometry: geometryEs, numeration: numerationEs, "number-theory": numberTheoryEs, "fraction-types": fractionTypesEs, sets: setsEs, "grade7-applied": grade7AppliedEs },
 };
 
 export const locales: Record<string, Messages> = Object.fromEntries(

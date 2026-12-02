@@ -1,0 +1,1379 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-problems/L0/golden/1/open",
+    "generator": "proportionality.percent-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "discount",
+      "vat",
+      "word-problems",
+      "proportionality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pct.of.town",
+      "params": {
+        "p": 50,
+        "total": 60
+      }
+    },
+    "params": {
+      "kind": "of",
+      "context": "town",
+      "p": 50,
+      "total": 60
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 30,
+        "den": 1
+      },
+      "display": "30",
+      "math": "30",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3000",
+        "math": "3000",
+        "errorType": "pct-not-divided"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "pct-subtracted"
+      },
+      {
+        "display": "28",
+        "math": "28",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pct.of"
+      },
+      "pct-not-divided": {
+        "key": "hint.pct-not-divided"
+      },
+      "pct-subtracted": {
+        "key": "hint.pct-subtracted"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pct.step.of",
+          "params": {
+            "p": 50
+          }
+        },
+        "math": "60\\times\\frac{50}{100}=30"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-problems/L0/golden/2/open",
+    "generator": "proportionality.percent-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "discount",
+      "vat",
+      "word-problems",
+      "proportionality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pct.of.town",
+      "params": {
+        "p": 20,
+        "total": 80
+      }
+    },
+    "params": {
+      "kind": "of",
+      "context": "town",
+      "p": 20,
+      "total": 80
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 16,
+        "den": 1
+      },
+      "display": "16",
+      "math": "16",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "64",
+        "math": "64",
+        "errorType": "pct-complement"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "pct-divided-by-p"
+      },
+      {
+        "display": "60",
+        "math": "60",
+        "errorType": "pct-subtracted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pct.of"
+      },
+      "pct-complement": {
+        "key": "hint.pct-complement"
+      },
+      "pct-divided-by-p": {
+        "key": "hint.pct-divided-by-p"
+      },
+      "pct-subtracted": {
+        "key": "hint.pct-subtracted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pct.step.of",
+          "params": {
+            "p": 20
+          }
+        },
+        "math": "80\\times\\frac{20}{100}=16"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-problems/L0/golden/3/open",
+    "generator": "proportionality.percent-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "discount",
+      "vat",
+      "word-problems",
+      "proportionality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pct.of.survey",
+      "params": {
+        "p": 20,
+        "total": 45
+      }
+    },
+    "params": {
+      "kind": "of",
+      "context": "survey",
+      "p": 20,
+      "total": 45
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 9,
+        "den": 1
+      },
+      "display": "9",
+      "math": "9",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "900",
+        "math": "900",
+        "errorType": "pct-not-divided"
+      },
+      {
+        "display": "25",
+        "math": "25",
+        "errorType": "pct-subtracted"
+      },
+      {
+        "display": "36",
+        "math": "36",
+        "errorType": "pct-complement"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pct.of"
+      },
+      "pct-not-divided": {
+        "key": "hint.pct-not-divided"
+      },
+      "pct-subtracted": {
+        "key": "hint.pct-subtracted"
+      },
+      "pct-complement": {
+        "key": "hint.pct-complement"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pct.step.of",
+          "params": {
+            "p": 20
+          }
+        },
+        "math": "45\\times\\frac{20}{100}=9"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-problems/L1/golden/1/open",
+    "generator": "proportionality.percent-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "discount",
+      "vat",
+      "word-problems",
+      "proportionality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pct.discount-amount.1",
+      "params": {
+        "p": 25,
+        "price": 302000
+      }
+    },
+    "params": {
+      "kind": "discount-amount",
+      "context": "town",
+      "p": 25,
+      "price": 302000
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 75500,
+        "den": 1
+      },
+      "display": "75500",
+      "math": "75500",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "226500",
+        "math": "226500",
+        "errorType": "pct-final-not-discount"
+      },
+      {
+        "display": "301975",
+        "math": "301975",
+        "errorType": "pct-subtracted"
+      },
+      {
+        "display": "7550000",
+        "math": "7550000",
+        "errorType": "pct-not-divided"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pct.discount-amount"
+      },
+      "pct-final-not-discount": {
+        "key": "hint.pct-final-not-discount"
+      },
+      "pct-subtracted": {
+        "key": "hint.pct-subtracted"
+      },
+      "pct-not-divided": {
+        "key": "hint.pct-not-divided"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pct.step.of",
+          "params": {
+            "p": 25
+          }
+        },
+        "math": "302000\\times\\frac{25}{100}=75500"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-problems/L1/golden/2/open",
+    "generator": "proportionality.percent-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "discount",
+      "vat",
+      "word-problems",
+      "proportionality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pct.discount-amount.1",
+      "params": {
+        "p": 10,
+        "price": 217000
+      }
+    },
+    "params": {
+      "kind": "discount-amount",
+      "context": "survey",
+      "p": 10,
+      "price": 217000
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 21700,
+        "den": 1
+      },
+      "display": "21700",
+      "math": "21700",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "216990",
+        "math": "216990",
+        "errorType": "pct-subtracted"
+      },
+      {
+        "display": "195300",
+        "math": "195300",
+        "errorType": "pct-final-not-discount"
+      },
+      {
+        "display": "2170000",
+        "math": "2170000",
+        "errorType": "pct-not-divided"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pct.discount-amount"
+      },
+      "pct-subtracted": {
+        "key": "hint.pct-subtracted"
+      },
+      "pct-final-not-discount": {
+        "key": "hint.pct-final-not-discount"
+      },
+      "pct-not-divided": {
+        "key": "hint.pct-not-divided"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pct.step.of",
+          "params": {
+            "p": 10
+          }
+        },
+        "math": "217000\\times\\frac{10}{100}=21700"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-problems/L1/golden/3/open",
+    "generator": "proportionality.percent-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "discount",
+      "vat",
+      "word-problems",
+      "proportionality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pct.discount.1",
+      "params": {
+        "p": 15,
+        "price": 334000
+      }
+    },
+    "params": {
+      "kind": "discount",
+      "context": "survey",
+      "p": 15,
+      "price": 334000
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 283900,
+        "den": 1
+      },
+      "display": "283900",
+      "math": "283900",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "333985",
+        "math": "333985",
+        "errorType": "pct-subtracted"
+      },
+      {
+        "display": "384100",
+        "math": "384100",
+        "errorType": "pct-added"
+      },
+      {
+        "display": "50100",
+        "math": "50100",
+        "errorType": "pct-discount-not-final"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pct.discount"
+      },
+      "pct-subtracted": {
+        "key": "hint.pct-subtracted"
+      },
+      "pct-added": {
+        "key": "hint.pct-added"
+      },
+      "pct-discount-not-final": {
+        "key": "hint.pct-discount-not-final"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pct.step.of",
+          "params": {
+            "p": 15
+          }
+        },
+        "math": "334000\\times\\frac{15}{100}=50100"
+      },
+      {
+        "message": {
+          "key": "pct.step.subtract"
+        },
+        "math": "334000-50100=283900"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-problems/L2/golden/1/open",
+    "generator": "proportionality.percent-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "discount",
+      "vat",
+      "word-problems",
+      "proportionality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pct.what.school",
+      "params": {
+        "part": 160,
+        "total": 200
+      }
+    },
+    "params": {
+      "kind": "what-percent",
+      "context": "school",
+      "part": 160,
+      "total": 200
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 80,
+        "den": 1
+      },
+      "display": "80",
+      "math": "80",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "160",
+        "math": "160",
+        "errorType": "pct-part-not-percent"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "pct-complement"
+      },
+      {
+        "display": "83",
+        "math": "83",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pct.what-percent"
+      },
+      "pct-part-not-percent": {
+        "key": "hint.pct-part-not-percent"
+      },
+      "pct-complement": {
+        "key": "hint.pct-complement"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pct.step.what"
+        },
+        "math": "\\frac{160}{200}\\times 100=80\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-problems/L2/golden/2/open",
+    "generator": "proportionality.percent-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "discount",
+      "vat",
+      "word-problems",
+      "proportionality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pct.vat.2",
+      "params": {
+        "p": 19,
+        "price": 685500
+      }
+    },
+    "params": {
+      "kind": "vat",
+      "context": "school",
+      "p": 19,
+      "price": 685500
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 815745,
+        "den": 1
+      },
+      "display": "815745",
+      "math": "815745",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "555255",
+        "math": "555255",
+        "errorType": "pct-subtracted-increase"
+      },
+      {
+        "display": "685519",
+        "math": "685519",
+        "errorType": "pct-added-number"
+      },
+      {
+        "display": "130245",
+        "math": "130245",
+        "errorType": "pct-increase-not-total"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pct.vat"
+      },
+      "pct-subtracted-increase": {
+        "key": "hint.pct-subtracted-increase"
+      },
+      "pct-added-number": {
+        "key": "hint.pct-added-number"
+      },
+      "pct-increase-not-total": {
+        "key": "hint.pct-increase-not-total"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pct.step.of",
+          "params": {
+            "p": 19
+          }
+        },
+        "math": "685500\\times\\frac{19}{100}=130245"
+      },
+      {
+        "message": {
+          "key": "pct.step.add"
+        },
+        "math": "685500+130245=815745"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-problems/L2/golden/3/open",
+    "generator": "proportionality.percent-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "discount",
+      "vat",
+      "word-problems",
+      "proportionality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pct.what.town",
+      "params": {
+        "part": 12,
+        "total": 20
+      }
+    },
+    "params": {
+      "kind": "what-percent",
+      "context": "town",
+      "part": 12,
+      "total": 20
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 60,
+        "den": 1
+      },
+      "display": "60",
+      "math": "60",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "40",
+        "math": "40",
+        "errorType": "pct-complement"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "pct-part-not-percent"
+      },
+      {
+        "display": "58",
+        "math": "58",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pct.what-percent"
+      },
+      "pct-complement": {
+        "key": "hint.pct-complement"
+      },
+      "pct-part-not-percent": {
+        "key": "hint.pct-part-not-percent"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pct.step.what"
+        },
+        "math": "\\frac{12}{20}\\times 100=60\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-problems/L3/golden/1/open",
+    "generator": "proportionality.percent-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "discount",
+      "vat",
+      "word-problems",
+      "proportionality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pct.before-discount.1",
+      "params": {
+        "p": 25,
+        "final": 112500
+      }
+    },
+    "params": {
+      "kind": "before-discount",
+      "context": "school",
+      "p": 25,
+      "final": 112500
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 150000,
+        "den": 1
+      },
+      "display": "150000",
+      "math": "150000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "84375",
+        "math": "84375",
+        "errorType": "pct-wrong-direction"
+      },
+      {
+        "display": "140625",
+        "math": "140625",
+        "errorType": "pct-of-final"
+      },
+      {
+        "display": "28125",
+        "math": "28125",
+        "errorType": "pct-only-change"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pct.before-discount"
+      },
+      "pct-wrong-direction": {
+        "key": "hint.pct-wrong-direction"
+      },
+      "pct-of-final": {
+        "key": "hint.pct-of-final"
+      },
+      "pct-only-change": {
+        "key": "hint.pct-only-change"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pct.step.before-discount",
+          "params": {
+            "p": 25,
+            "q": 75
+          }
+        },
+        "math": "112500\\div 0.75=150000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-problems/L3/golden/2/open",
+    "generator": "proportionality.percent-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "discount",
+      "vat",
+      "word-problems",
+      "proportionality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pct.before-vat.3",
+      "params": {
+        "p": 19,
+        "final": 571200
+      }
+    },
+    "params": {
+      "kind": "before-vat",
+      "context": "town",
+      "p": 19,
+      "final": 571200
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 480000,
+        "den": 1
+      },
+      "display": "480000",
+      "math": "480000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "108528",
+        "math": "108528",
+        "errorType": "pct-only-change"
+      },
+      {
+        "display": "462672",
+        "math": "462672",
+        "errorType": "pct-of-final"
+      },
+      {
+        "display": "679728",
+        "math": "679728",
+        "errorType": "pct-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pct.before-vat"
+      },
+      "pct-only-change": {
+        "key": "hint.pct-only-change"
+      },
+      "pct-of-final": {
+        "key": "hint.pct-of-final"
+      },
+      "pct-wrong-direction": {
+        "key": "hint.pct-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pct.step.before-vat",
+          "params": {
+            "p": 19,
+            "q": 119
+          }
+        },
+        "math": "571200\\div 1.19=480000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-problems/L3/golden/3/open",
+    "generator": "proportionality.percent-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "discount",
+      "vat",
+      "word-problems",
+      "proportionality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pct.before-discount.1",
+      "params": {
+        "p": 30,
+        "final": 394100
+      }
+    },
+    "params": {
+      "kind": "before-discount",
+      "context": "town",
+      "p": 30,
+      "final": 394100
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 563000,
+        "den": 1
+      },
+      "display": "563000",
+      "math": "563000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "118230",
+        "math": "118230",
+        "errorType": "pct-only-change"
+      },
+      {
+        "display": "512330",
+        "math": "512330",
+        "errorType": "pct-of-final"
+      },
+      {
+        "display": "275870",
+        "math": "275870",
+        "errorType": "pct-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pct.before-discount"
+      },
+      "pct-only-change": {
+        "key": "hint.pct-only-change"
+      },
+      "pct-of-final": {
+        "key": "hint.pct-of-final"
+      },
+      "pct-wrong-direction": {
+        "key": "hint.pct-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pct.step.before-discount",
+          "params": {
+            "p": 30,
+            "q": 70
+          }
+        },
+        "math": "394100\\div 0.7=563000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-problems/L4/golden/1/open",
+    "generator": "proportionality.percent-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "discount",
+      "vat",
+      "word-problems",
+      "proportionality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pct.two-discounts.1",
+      "params": {
+        "p": 30,
+        "q": 10,
+        "price": 1760000
+      }
+    },
+    "params": {
+      "kind": "two-discounts",
+      "context": "town",
+      "p": 30,
+      "q": 10,
+      "price": 1760000
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1108800,
+        "den": 1
+      },
+      "display": "1108800",
+      "math": "1108800",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1232000",
+        "math": "1232000",
+        "errorType": "pct-stopped-early"
+      },
+      {
+        "display": "1056000",
+        "math": "1056000",
+        "errorType": "pct-second-on-original"
+      },
+      {
+        "display": "1108802",
+        "math": "1108802",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pct.two-discounts"
+      },
+      "pct-stopped-early": {
+        "key": "hint.pct-stopped-early"
+      },
+      "pct-second-on-original": {
+        "key": "hint.pct-second-on-original"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pct.step.first",
+          "params": {
+            "p": 30
+          }
+        },
+        "math": "1760000\\times 0.7=1232000"
+      },
+      {
+        "message": {
+          "key": "pct.step.second-discount",
+          "params": {
+            "q": 10
+          }
+        },
+        "math": "1232000\\times 0.9=1108800"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-problems/L4/golden/2/open",
+    "generator": "proportionality.percent-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "discount",
+      "vat",
+      "word-problems",
+      "proportionality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pct.discount-vat.3",
+      "params": {
+        "p": 40,
+        "q": 19,
+        "price": 1600000
+      }
+    },
+    "params": {
+      "kind": "discount-vat",
+      "context": "town",
+      "p": 40,
+      "q": 19,
+      "price": 1600000
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1142400,
+        "den": 1
+      },
+      "display": "1142400",
+      "math": "1142400",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "960000",
+        "math": "960000",
+        "errorType": "pct-stopped-early"
+      },
+      {
+        "display": "1264000",
+        "math": "1264000",
+        "errorType": "pct-second-on-original"
+      },
+      {
+        "display": "2284800",
+        "math": "2284800",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pct.discount-vat"
+      },
+      "pct-stopped-early": {
+        "key": "hint.pct-stopped-early"
+      },
+      "pct-second-on-original": {
+        "key": "hint.pct-second-on-original"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pct.step.first",
+          "params": {
+            "p": 40
+          }
+        },
+        "math": "1600000\\times 0.6=960000"
+      },
+      {
+        "message": {
+          "key": "pct.step.then-vat",
+          "params": {
+            "q": 19
+          }
+        },
+        "math": "960000\\times 1.19=1142400"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-problems/L4/golden/3/open",
+    "generator": "proportionality.percent-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "discount",
+      "vat",
+      "word-problems",
+      "proportionality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pct.discount-vat.1",
+      "params": {
+        "p": 20,
+        "q": 19,
+        "price": 850000
+      }
+    },
+    "params": {
+      "kind": "discount-vat",
+      "context": "school",
+      "p": 20,
+      "q": 19,
+      "price": 850000
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 809200,
+        "den": 1
+      },
+      "display": "809200",
+      "math": "809200",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "841500",
+        "math": "841500",
+        "errorType": "pct-added-percents"
+      },
+      {
+        "display": "680000",
+        "math": "680000",
+        "errorType": "pct-stopped-early"
+      },
+      {
+        "display": "809190",
+        "math": "809190",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pct.discount-vat"
+      },
+      "pct-added-percents": {
+        "key": "hint.pct-added-percents"
+      },
+      "pct-stopped-early": {
+        "key": "hint.pct-stopped-early"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pct.step.first",
+          "params": {
+            "p": 20
+          }
+        },
+        "math": "850000\\times 0.8=680000"
+      },
+      {
+        "message": {
+          "key": "pct.step.then-vat",
+          "params": {
+            "q": 19
+          }
+        },
+        "math": "680000\\times 1.19=809200"
+      }
+    ]
+  }
+]
