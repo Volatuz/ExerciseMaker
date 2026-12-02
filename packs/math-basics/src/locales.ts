@@ -17,13 +17,17 @@ import proportionMeasureEn from "../locales/parts/proportion-measure.en.json";
 import proportionMeasureEs from "../locales/parts/proportion-measure.es.json";
 import geometryEn from "../locales/parts/geometry.en.json";
 import geometryEs from "../locales/parts/geometry.es.json";
+import numerationEn from "../locales/parts/numeration.en.json";
+import numerationEs from "../locales/parts/numeration.es.json";
+import numberTheoryEn from "../locales/parts/number-theory.en.json";
+import numberTheoryEs from "../locales/parts/number-theory.es.json";
 
 type Messages = Record<string, string>;
 
 /** Every catalog file, by language and part name. */
 export const localeParts: Record<string, Record<string, Messages>> = {
-  en: { base: en, common: commonEn, integers: integersEn, fractions: fractionsEn, decimals: decimalsEn, "proportion-measure": proportionMeasureEn, geometry: geometryEn },
-  es: { base: es, common: commonEs, integers: integersEs, fractions: fractionsEs, decimals: decimalsEs, "proportion-measure": proportionMeasureEs, geometry: geometryEs },
+  en: { base: en, common: commonEn, integers: integersEn, fractions: fractionsEn, decimals: decimalsEn, "proportion-measure": proportionMeasureEn, geometry: geometryEn, numeration: numerationEn, "number-theory": numberTheoryEn },
+  es: { base: es, common: commonEs, integers: integersEs, fractions: fractionsEs, decimals: decimalsEs, "proportion-measure": proportionMeasureEs, geometry: geometryEs, numeration: numerationEs, "number-theory": numberTheoryEs },
 };
 
 export const locales: Record<string, Messages> = Object.fromEntries(

@@ -1,0 +1,1220 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "numeration.roman-to-arabic/L0/golden/1/open",
+    "generator": "numeration.roman-to-arabic",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.read.prompt.4"
+    },
+    "math": "\\mathrm{XXIII}",
+    "params": {
+      "kind": "standard",
+      "roman": "XXIII"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 23,
+        "den": 1
+      },
+      "display": "23",
+      "math": "23",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "26",
+        "math": "26",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "46",
+        "math": "46",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "21",
+        "math": "21",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.read"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.groups"
+        },
+        "math": "\\mathrm{XX}=20,\\quad \\mathrm{III}=3"
+      },
+      {
+        "message": {
+          "key": "roman.step.add"
+        },
+        "math": "20+3=23"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.roman-to-arabic/L0/golden/2/open",
+    "generator": "numeration.roman-to-arabic",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.read.prompt.3"
+    },
+    "math": "\\mathrm{XXI}",
+    "params": {
+      "kind": "standard",
+      "roman": "XXI"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 21,
+        "den": 1
+      },
+      "display": "21",
+      "math": "21",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "23",
+        "math": "23",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "31",
+        "math": "31",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.read"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.groups"
+        },
+        "math": "\\mathrm{XX}=20,\\quad \\mathrm{I}=1"
+      },
+      {
+        "message": {
+          "key": "roman.step.add"
+        },
+        "math": "20+1=21"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.roman-to-arabic/L0/golden/3/open",
+    "generator": "numeration.roman-to-arabic",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.read.prompt.1"
+    },
+    "math": "\\mathrm{XXII}",
+    "params": {
+      "kind": "standard",
+      "roman": "XXII"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 22,
+        "den": 1
+      },
+      "display": "22",
+      "math": "22",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "23",
+        "math": "23",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.read"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.groups"
+        },
+        "math": "\\mathrm{XX}=20,\\quad \\mathrm{II}=2"
+      },
+      {
+        "message": {
+          "key": "roman.step.add"
+        },
+        "math": "20+2=22"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.roman-to-arabic/L1/golden/1/open",
+    "generator": "numeration.roman-to-arabic",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.read.prompt.4"
+    },
+    "math": "\\mathrm{CCCXLII}",
+    "params": {
+      "kind": "standard",
+      "roman": "CCCXLII"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 342,
+        "den": 1
+      },
+      "display": "342",
+      "math": "342",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "362",
+        "math": "362",
+        "errorType": "roman-added-subtractive"
+      },
+      {
+        "display": "792",
+        "math": "792",
+        "errorType": "roman-symbol-value"
+      },
+      {
+        "display": "345",
+        "math": "345",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.read"
+      },
+      "roman-added-subtractive": {
+        "key": "hint.roman-added-subtractive"
+      },
+      "roman-symbol-value": {
+        "key": "hint.roman-symbol-value"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.groups"
+        },
+        "math": "\\mathrm{CCC}=300,\\quad \\mathrm{XL}=40,\\quad \\mathrm{II}=2"
+      },
+      {
+        "message": {
+          "key": "roman.step.add"
+        },
+        "math": "300+40+2=342"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.roman-to-arabic/L1/golden/2/open",
+    "generator": "numeration.roman-to-arabic",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.read.prompt.2"
+    },
+    "math": "\\mathrm{CCCXXVIII}",
+    "params": {
+      "kind": "standard",
+      "roman": "CCCXXVIII"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 328,
+        "den": 1
+      },
+      "display": "328",
+      "math": "328",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "333",
+        "math": "333",
+        "errorType": "roman-symbol-value"
+      },
+      {
+        "display": "329",
+        "math": "329",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "338",
+        "math": "338",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.read"
+      },
+      "roman-symbol-value": {
+        "key": "hint.roman-symbol-value"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.groups"
+        },
+        "math": "\\mathrm{CCC}=300,\\quad \\mathrm{XX}=20,\\quad \\mathrm{VIII}=8"
+      },
+      {
+        "message": {
+          "key": "roman.step.add"
+        },
+        "math": "300+20+8=328"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.roman-to-arabic/L1/golden/3/open",
+    "generator": "numeration.roman-to-arabic",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.read.prompt.1"
+    },
+    "math": "\\mathrm{CCXLVI}",
+    "params": {
+      "kind": "standard",
+      "roman": "CCXLVI"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 246,
+        "den": 1
+      },
+      "display": "246",
+      "math": "246",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "266",
+        "math": "266",
+        "errorType": "roman-added-subtractive"
+      },
+      {
+        "display": "251",
+        "math": "251",
+        "errorType": "roman-symbol-value"
+      },
+      {
+        "display": "696",
+        "math": "696",
+        "errorType": "roman-symbol-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.read"
+      },
+      "roman-added-subtractive": {
+        "key": "hint.roman-added-subtractive"
+      },
+      "roman-symbol-value": {
+        "key": "hint.roman-symbol-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.groups"
+        },
+        "math": "\\mathrm{CC}=200,\\quad \\mathrm{XL}=40,\\quad \\mathrm{VI}=6"
+      },
+      {
+        "message": {
+          "key": "roman.step.add"
+        },
+        "math": "200+40+6=246"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.roman-to-arabic/L2/golden/1/open",
+    "generator": "numeration.roman-to-arabic",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.read.prompt.2"
+    },
+    "math": "\\mathrm{MMDCCXCIII}",
+    "params": {
+      "kind": "standard",
+      "roman": "MMDCCXCIII"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2793,
+        "den": 1
+      },
+      "display": "2793",
+      "math": "2793",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2243",
+        "math": "2243",
+        "errorType": "roman-symbol-value"
+      },
+      {
+        "display": "2813",
+        "math": "2813",
+        "errorType": "roman-added-subtractive"
+      },
+      {
+        "display": "2783",
+        "math": "2783",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.read"
+      },
+      "roman-symbol-value": {
+        "key": "hint.roman-symbol-value"
+      },
+      "roman-added-subtractive": {
+        "key": "hint.roman-added-subtractive"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.groups"
+        },
+        "math": "\\mathrm{MM}=2000,\\quad \\mathrm{DCC}=700,\\quad \\mathrm{XC}=90,\\quad \\mathrm{III}=3"
+      },
+      {
+        "message": {
+          "key": "roman.step.add"
+        },
+        "math": "2000+700+90+3=2793"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.roman-to-arabic/L2/golden/2/open",
+    "generator": "numeration.roman-to-arabic",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.read.prompt.2"
+    },
+    "math": "\\mathrm{MMCXLIII}",
+    "params": {
+      "kind": "standard",
+      "roman": "MMCXLIII"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2143,
+        "den": 1
+      },
+      "display": "2143",
+      "math": "2143",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2163",
+        "math": "2163",
+        "errorType": "roman-added-subtractive"
+      },
+      {
+        "display": "2593",
+        "math": "2593",
+        "errorType": "roman-symbol-value"
+      },
+      {
+        "display": "2146",
+        "math": "2146",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.read"
+      },
+      "roman-added-subtractive": {
+        "key": "hint.roman-added-subtractive"
+      },
+      "roman-symbol-value": {
+        "key": "hint.roman-symbol-value"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.groups"
+        },
+        "math": "\\mathrm{MM}=2000,\\quad \\mathrm{C}=100,\\quad \\mathrm{XL}=40,\\quad \\mathrm{III}=3"
+      },
+      {
+        "message": {
+          "key": "roman.step.add"
+        },
+        "math": "2000+100+40+3=2143"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.roman-to-arabic/L2/golden/3/open",
+    "generator": "numeration.roman-to-arabic",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.read.prompt.2"
+    },
+    "math": "\\mathrm{MMDCCXV}",
+    "params": {
+      "kind": "standard",
+      "roman": "MMDCCXV"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2715,
+        "den": 1
+      },
+      "display": "2715",
+      "math": "2715",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2720",
+        "math": "2720",
+        "errorType": "roman-symbol-value"
+      },
+      {
+        "display": "2165",
+        "math": "2165",
+        "errorType": "roman-symbol-value"
+      },
+      {
+        "display": "5430",
+        "math": "5430",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.read"
+      },
+      "roman-symbol-value": {
+        "key": "hint.roman-symbol-value"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.groups"
+        },
+        "math": "\\mathrm{MM}=2000,\\quad \\mathrm{DCC}=700,\\quad \\mathrm{X}=10,\\quad \\mathrm{V}=5"
+      },
+      {
+        "message": {
+          "key": "roman.step.add"
+        },
+        "math": "2000+700+10+5=2715"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.roman-to-arabic/L3/golden/1/open",
+    "generator": "numeration.roman-to-arabic",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.read.prompt.2"
+    },
+    "math": "\\mathrm{MMDCXLIX}",
+    "params": {
+      "kind": "standard",
+      "roman": "MMDCXLIX"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2649,
+        "den": 1
+      },
+      "display": "2649",
+      "math": "2649",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2671",
+        "math": "2671",
+        "errorType": "roman-added-subtractive"
+      },
+      {
+        "display": "3099",
+        "math": "3099",
+        "errorType": "roman-symbol-value"
+      },
+      {
+        "display": "2099",
+        "math": "2099",
+        "errorType": "roman-symbol-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.read"
+      },
+      "roman-added-subtractive": {
+        "key": "hint.roman-added-subtractive"
+      },
+      "roman-symbol-value": {
+        "key": "hint.roman-symbol-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.groups"
+        },
+        "math": "\\mathrm{MM}=2000,\\quad \\mathrm{DC}=600,\\quad \\mathrm{XL}=40,\\quad \\mathrm{IX}=9"
+      },
+      {
+        "message": {
+          "key": "roman.step.add"
+        },
+        "math": "2000+600+40+9=2649"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.roman-to-arabic/L3/golden/2/open",
+    "generator": "numeration.roman-to-arabic",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.read.prompt.1"
+    },
+    "math": "\\mathrm{MCMXCIX}",
+    "params": {
+      "kind": "standard",
+      "roman": "MCMXCIX"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1999,
+        "den": 1
+      },
+      "display": "1999",
+      "math": "1999",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2221",
+        "math": "2221",
+        "errorType": "roman-added-subtractive"
+      },
+      {
+        "display": "3998",
+        "math": "3998",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "2002",
+        "math": "2002",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.read"
+      },
+      "roman-added-subtractive": {
+        "key": "hint.roman-added-subtractive"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.groups"
+        },
+        "math": "\\mathrm{M}=1000,\\quad \\mathrm{CM}=900,\\quad \\mathrm{XC}=90,\\quad \\mathrm{IX}=9"
+      },
+      {
+        "message": {
+          "key": "roman.step.add"
+        },
+        "math": "1000+900+90+9=1999"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.roman-to-arabic/L3/golden/3/open",
+    "generator": "numeration.roman-to-arabic",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.read.prompt.4"
+    },
+    "math": "\\mathrm{MMMCDXXXIV}",
+    "params": {
+      "kind": "standard",
+      "roman": "MMMCDXXXIV"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3434,
+        "den": 1
+      },
+      "display": "3434",
+      "math": "3434",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3184",
+        "math": "3184",
+        "errorType": "roman-symbol-value"
+      },
+      {
+        "display": "3636",
+        "math": "3636",
+        "errorType": "roman-added-subtractive"
+      },
+      {
+        "display": "3439",
+        "math": "3439",
+        "errorType": "roman-symbol-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.read"
+      },
+      "roman-symbol-value": {
+        "key": "hint.roman-symbol-value"
+      },
+      "roman-added-subtractive": {
+        "key": "hint.roman-added-subtractive"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.groups"
+        },
+        "math": "\\mathrm{MMM}=3000,\\quad \\mathrm{CD}=400,\\quad \\mathrm{XXX}=30,\\quad \\mathrm{IV}=4"
+      },
+      {
+        "message": {
+          "key": "roman.step.add"
+        },
+        "math": "3000+400+30+4=3434"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.roman-to-arabic/L4/golden/1/open",
+    "generator": "numeration.roman-to-arabic",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.read.prompt.3"
+    },
+    "math": "\\overline{\\mathrm{XXXIV}}\\mathrm{DCXXXV}",
+    "params": {
+      "kind": "vinculum",
+      "thousands": "XXXIV",
+      "roman": "DCXXXV"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 34635,
+        "den": 1
+      },
+      "display": "34635",
+      "math": "34635",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "34640",
+        "math": "34640",
+        "errorType": "roman-symbol-value"
+      },
+      {
+        "display": "4035",
+        "math": "4035",
+        "errorType": "roman-vinculum"
+      },
+      {
+        "display": "34085",
+        "math": "34085",
+        "errorType": "roman-symbol-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.vinculum"
+      },
+      "roman-symbol-value": {
+        "key": "hint.roman-symbol-value"
+      },
+      "roman-vinculum": {
+        "key": "hint.roman-vinculum"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.vinculum",
+          "params": {
+            "r": "XXXIV",
+            "v": 34
+          }
+        },
+        "math": "\\overline{\\mathrm{XXXIV}}=34\\times 1000=34000"
+      },
+      {
+        "message": {
+          "key": "roman.step.groups"
+        },
+        "math": "\\mathrm{DC}=600,\\quad \\mathrm{XXX}=30,\\quad \\mathrm{V}=5"
+      },
+      {
+        "message": {
+          "key": "roman.step.add"
+        },
+        "math": "34000+600+30+5=34635"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.roman-to-arabic/L4/golden/2/open",
+    "generator": "numeration.roman-to-arabic",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.read.prompt.1"
+    },
+    "math": "\\overline{\\mathrm{XCI}}\\mathrm{CCXXVI}",
+    "params": {
+      "kind": "vinculum",
+      "thousands": "XCI",
+      "roman": "CCXXVI"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 91226,
+        "den": 1
+      },
+      "display": "91226",
+      "math": "91226",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "317",
+        "math": "317",
+        "errorType": "roman-vinculum"
+      },
+      {
+        "display": "9326",
+        "math": "9326",
+        "errorType": "roman-vinculum"
+      },
+      {
+        "display": "91231",
+        "math": "91231",
+        "errorType": "roman-symbol-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.vinculum"
+      },
+      "roman-vinculum": {
+        "key": "hint.roman-vinculum"
+      },
+      "roman-symbol-value": {
+        "key": "hint.roman-symbol-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.vinculum",
+          "params": {
+            "r": "XCI",
+            "v": 91
+          }
+        },
+        "math": "\\overline{\\mathrm{XCI}}=91\\times 1000=91000"
+      },
+      {
+        "message": {
+          "key": "roman.step.groups"
+        },
+        "math": "\\mathrm{CC}=200,\\quad \\mathrm{XX}=20,\\quad \\mathrm{VI}=6"
+      },
+      {
+        "message": {
+          "key": "roman.step.add"
+        },
+        "math": "91000+200+20+6=91226"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.roman-to-arabic/L4/golden/3/open",
+    "generator": "numeration.roman-to-arabic",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.read.prompt.3"
+    },
+    "math": "\\overline{\\mathrm{LIII}}\\mathrm{CCXXII}",
+    "params": {
+      "kind": "vinculum",
+      "thousands": "LIII",
+      "roman": "CCXXII"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 53222,
+        "den": 1
+      },
+      "display": "53222",
+      "math": "53222",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "275",
+        "math": "275",
+        "errorType": "roman-vinculum"
+      },
+      {
+        "display": "5522",
+        "math": "5522",
+        "errorType": "roman-vinculum"
+      },
+      {
+        "display": "53225",
+        "math": "53225",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.vinculum"
+      },
+      "roman-vinculum": {
+        "key": "hint.roman-vinculum"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.vinculum",
+          "params": {
+            "r": "LIII",
+            "v": 53
+          }
+        },
+        "math": "\\overline{\\mathrm{LIII}}=53\\times 1000=53000"
+      },
+      {
+        "message": {
+          "key": "roman.step.groups"
+        },
+        "math": "\\mathrm{CC}=200,\\quad \\mathrm{XX}=20,\\quad \\mathrm{II}=2"
+      },
+      {
+        "message": {
+          "key": "roman.step.add"
+        },
+        "math": "53000+200+20+2=53222"
+      }
+    ]
+  }
+]

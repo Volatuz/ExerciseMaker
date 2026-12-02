@@ -6,11 +6,19 @@ import type { TaxonomyArea } from "@exammaker/core";
  */
 export const taxonomy: TaxonomyArea[] = [
   {
+    id: "numeration",
+    subtopics: [
+      { id: "roman", generators: ["numeration.roman-to-arabic", "numeration.arabic-to-roman"] },
+      { id: "positional", generators: ["numeration.binary-to-decimal", "numeration.decimal-to-binary", "numeration.base-to-decimal"] },
+    ],
+  },
+  {
     id: "integers",
     subtopics: [
-      { id: "operations", generators: ["integers.add-subtract", "integers.multiply-divide", "integers.order-of-operations"] },
+      { id: "operations", generators: ["integers.add-subtract", "integers.multiply-divide", "integers.order-of-operations", "integers.long-multiplication"] },
       { id: "order-absolute", generators: ["integers.compare", "integers.absolute-value"] },
       { id: "divisibility", generators: ["integers.divisibility", "integers.division-remainder"] },
+      { id: "number-theory", generators: ["integers.multiples", "integers.divisors", "integers.primes", "integers.prime-factorization", "integers.gcd", "integers.lcm"] },
       { id: "powers-roots", generators: ["integers.powers", "integers.roots", "integers.logarithms"] },
     ],
   },

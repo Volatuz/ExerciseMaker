@@ -1,0 +1,1337 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "numeration.decimal-to-binary/L0/golden/1/open",
+    "generator": "numeration.decimal-to-binary",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "binary",
+      "base-2",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "bin.write.prompt.1",
+      "params": {
+        "n": "19"
+      }
+    },
+    "params": {
+      "kind": "binary",
+      "n": 19,
+      "base": 2
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "10011",
+      "display": "10011",
+      "math": "10011_{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "1011",
+        "math": "1011_{2}",
+        "errorType": "base-lost-zero"
+      },
+      {
+        "display": "100110",
+        "math": "100110_{2}",
+        "errorType": "base-extra-place"
+      },
+      {
+        "display": "11001",
+        "math": "11001_{2}",
+        "errorType": "base-remainders-forward"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bin.write"
+      },
+      "base-lost-zero": {
+        "key": "hint.base-lost-zero"
+      },
+      "base-extra-place": {
+        "key": "hint.base-extra-place"
+      },
+      "base-remainders-forward": {
+        "key": "hint.base-remainders-forward"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bin.step.divide"
+        },
+        "math": "19=2\\cdot 9+1,\\quad 9=2\\cdot 4+1,\\quad 4=2\\cdot 2+0,\\quad 2=2\\cdot 1+0,\\quad 1=2\\cdot 0+1"
+      },
+      {
+        "message": {
+          "key": "bin.step.read"
+        },
+        "math": "19=10011_{2}"
+      },
+      {
+        "message": {
+          "key": "base.step.check"
+        },
+        "math": "16+2+1=19"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.decimal-to-binary/L0/golden/2/open",
+    "generator": "numeration.decimal-to-binary",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "binary",
+      "base-2",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "bin.write.prompt.4",
+      "params": {
+        "n": "28"
+      }
+    },
+    "params": {
+      "kind": "binary",
+      "n": 28,
+      "base": 2
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "11100",
+      "display": "11100",
+      "math": "11100_{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "00111",
+        "math": "00111_{2}",
+        "errorType": "base-remainders-forward"
+      },
+      {
+        "display": "1110",
+        "math": "1110_{2}",
+        "errorType": "base-lost-zero"
+      },
+      {
+        "display": "111000",
+        "math": "111000_{2}",
+        "errorType": "base-extra-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bin.write"
+      },
+      "base-remainders-forward": {
+        "key": "hint.base-remainders-forward"
+      },
+      "base-lost-zero": {
+        "key": "hint.base-lost-zero"
+      },
+      "base-extra-place": {
+        "key": "hint.base-extra-place"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bin.step.divide"
+        },
+        "math": "28=2\\cdot 14+0,\\quad 14=2\\cdot 7+0,\\quad 7=2\\cdot 3+1,\\quad 3=2\\cdot 1+1,\\quad 1=2\\cdot 0+1"
+      },
+      {
+        "message": {
+          "key": "bin.step.read"
+        },
+        "math": "28=11100_{2}"
+      },
+      {
+        "message": {
+          "key": "base.step.check"
+        },
+        "math": "16+8+4=28"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.decimal-to-binary/L0/golden/3/open",
+    "generator": "numeration.decimal-to-binary",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "binary",
+      "base-2",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "bin.write.prompt.3",
+      "params": {
+        "n": "22"
+      }
+    },
+    "params": {
+      "kind": "binary",
+      "n": 22,
+      "base": 2
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "10110",
+      "display": "10110",
+      "math": "10110_{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "1011",
+        "math": "1011_{2}",
+        "errorType": "base-lost-zero"
+      },
+      {
+        "display": "10100",
+        "math": "10100_{2}",
+        "errorType": "base-missed-power"
+      },
+      {
+        "display": "01101",
+        "math": "01101_{2}",
+        "errorType": "base-remainders-forward"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bin.write"
+      },
+      "base-lost-zero": {
+        "key": "hint.base-lost-zero"
+      },
+      "base-missed-power": {
+        "key": "hint.base-missed-power"
+      },
+      "base-remainders-forward": {
+        "key": "hint.base-remainders-forward"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bin.step.divide"
+        },
+        "math": "22=2\\cdot 11+0,\\quad 11=2\\cdot 5+1,\\quad 5=2\\cdot 2+1,\\quad 2=2\\cdot 1+0,\\quad 1=2\\cdot 0+1"
+      },
+      {
+        "message": {
+          "key": "bin.step.read"
+        },
+        "math": "22=10110_{2}"
+      },
+      {
+        "message": {
+          "key": "base.step.check"
+        },
+        "math": "16+4+2=22"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.decimal-to-binary/L1/golden/1/open",
+    "generator": "numeration.decimal-to-binary",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "binary",
+      "base-2",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "bin.write.prompt.2",
+      "params": {
+        "n": "76"
+      }
+    },
+    "params": {
+      "kind": "binary",
+      "n": 76,
+      "base": 2
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "1001100",
+      "display": "1001100",
+      "math": "1001100_{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "100110",
+        "math": "100110_{2}",
+        "errorType": "base-lost-zero"
+      },
+      {
+        "display": "0011001",
+        "math": "0011001_{2}",
+        "errorType": "base-remainders-forward"
+      },
+      {
+        "display": "10011000",
+        "math": "10011000_{2}",
+        "errorType": "base-extra-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bin.write"
+      },
+      "base-lost-zero": {
+        "key": "hint.base-lost-zero"
+      },
+      "base-remainders-forward": {
+        "key": "hint.base-remainders-forward"
+      },
+      "base-extra-place": {
+        "key": "hint.base-extra-place"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bin.step.divide"
+        },
+        "math": "76=2\\cdot 38+0,\\quad 38=2\\cdot 19+0,\\quad 19=2\\cdot 9+1,\\quad 9=2\\cdot 4+1,\\quad 4=2\\cdot 2+0,\\quad 2=2\\cdot 1+0,\\quad 1=2\\cdot 0+1"
+      },
+      {
+        "message": {
+          "key": "bin.step.read"
+        },
+        "math": "76=1001100_{2}"
+      },
+      {
+        "message": {
+          "key": "base.step.check"
+        },
+        "math": "64+8+4=76"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.decimal-to-binary/L1/golden/2/open",
+    "generator": "numeration.decimal-to-binary",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "binary",
+      "base-2",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "bin.write.prompt.4",
+      "params": {
+        "n": "105"
+      }
+    },
+    "params": {
+      "kind": "binary",
+      "n": 105,
+      "base": 2
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "1101001",
+      "display": "1101001",
+      "math": "1101001_{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "111001",
+        "math": "111001_{2}",
+        "errorType": "base-lost-zero"
+      },
+      {
+        "display": "1101000",
+        "math": "1101000_{2}",
+        "errorType": "base-missed-power"
+      },
+      {
+        "display": "11010010",
+        "math": "11010010_{2}",
+        "errorType": "base-extra-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bin.write"
+      },
+      "base-lost-zero": {
+        "key": "hint.base-lost-zero"
+      },
+      "base-missed-power": {
+        "key": "hint.base-missed-power"
+      },
+      "base-extra-place": {
+        "key": "hint.base-extra-place"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bin.step.divide"
+        },
+        "math": "105=2\\cdot 52+1,\\quad 52=2\\cdot 26+0,\\quad 26=2\\cdot 13+0,\\quad 13=2\\cdot 6+1,\\quad 6=2\\cdot 3+0,\\quad 3=2\\cdot 1+1,\\quad 1=2\\cdot 0+1"
+      },
+      {
+        "message": {
+          "key": "bin.step.read"
+        },
+        "math": "105=1101001_{2}"
+      },
+      {
+        "message": {
+          "key": "base.step.check"
+        },
+        "math": "64+32+8+1=105"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.decimal-to-binary/L1/golden/3/open",
+    "generator": "numeration.decimal-to-binary",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "binary",
+      "base-2",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "bin.write.prompt.2",
+      "params": {
+        "n": "151"
+      }
+    },
+    "params": {
+      "kind": "binary",
+      "n": 151,
+      "base": 2
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "10010111",
+      "display": "10010111",
+      "math": "10010111_{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "10000111",
+        "math": "10000111_{2}",
+        "errorType": "base-missed-power"
+      },
+      {
+        "display": "1010111",
+        "math": "1010111_{2}",
+        "errorType": "base-lost-zero"
+      },
+      {
+        "display": "100101110",
+        "math": "100101110_{2}",
+        "errorType": "base-extra-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bin.write"
+      },
+      "base-missed-power": {
+        "key": "hint.base-missed-power"
+      },
+      "base-lost-zero": {
+        "key": "hint.base-lost-zero"
+      },
+      "base-extra-place": {
+        "key": "hint.base-extra-place"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bin.step.divide"
+        },
+        "math": "151=2\\cdot 75+1,\\quad 75=2\\cdot 37+1,\\quad 37=2\\cdot 18+1,\\quad 18=2\\cdot 9+0,\\quad 9=2\\cdot 4+1,\\quad 4=2\\cdot 2+0,\\quad 2=2\\cdot 1+0,\\quad 1=2\\cdot 0+1"
+      },
+      {
+        "message": {
+          "key": "bin.step.read"
+        },
+        "math": "151=10010111_{2}"
+      },
+      {
+        "message": {
+          "key": "base.step.check"
+        },
+        "math": "128+16+4+2+1=151"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.decimal-to-binary/L2/golden/1/open",
+    "generator": "numeration.decimal-to-binary",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "binary",
+      "base-2",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "bin.write.prompt.4",
+      "params": {
+        "n": "913"
+      }
+    },
+    "params": {
+      "kind": "binary",
+      "n": 913,
+      "base": 2
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "1110010001",
+      "display": "1110010001",
+      "math": "1110010001_{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "111001001",
+        "math": "111001001_{2}",
+        "errorType": "base-lost-zero"
+      },
+      {
+        "display": "1000100111",
+        "math": "1000100111_{2}",
+        "errorType": "base-remainders-forward"
+      },
+      {
+        "display": "1110000001",
+        "math": "1110000001_{2}",
+        "errorType": "base-missed-power"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bin.write"
+      },
+      "base-lost-zero": {
+        "key": "hint.base-lost-zero"
+      },
+      "base-remainders-forward": {
+        "key": "hint.base-remainders-forward"
+      },
+      "base-missed-power": {
+        "key": "hint.base-missed-power"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bin.step.divide"
+        },
+        "math": "913=2\\cdot 456+1,\\quad 456=2\\cdot 228+0,\\quad 228=2\\cdot 114+0,\\quad 114=2\\cdot 57+0,\\ \\dots,\\ 3=2\\cdot 1+1,\\quad 1=2\\cdot 0+1"
+      },
+      {
+        "message": {
+          "key": "bin.step.read"
+        },
+        "math": "913=1110010001_{2}"
+      },
+      {
+        "message": {
+          "key": "base.step.check"
+        },
+        "math": "512+256+128+16+1=913"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.decimal-to-binary/L2/golden/2/open",
+    "generator": "numeration.decimal-to-binary",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "binary",
+      "base-2",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "bin.write.prompt.4",
+      "params": {
+        "n": "587"
+      }
+    },
+    "params": {
+      "kind": "binary",
+      "n": 587,
+      "base": 2
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "1001001011",
+      "display": "1001001011",
+      "math": "1001001011_{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "10010010110",
+        "math": "10010010110_{2}",
+        "errorType": "base-extra-place"
+      },
+      {
+        "display": "101001011",
+        "math": "101001011_{2}",
+        "errorType": "base-lost-zero"
+      },
+      {
+        "display": "1101001001",
+        "math": "1101001001_{2}",
+        "errorType": "base-remainders-forward"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bin.write"
+      },
+      "base-extra-place": {
+        "key": "hint.base-extra-place"
+      },
+      "base-lost-zero": {
+        "key": "hint.base-lost-zero"
+      },
+      "base-remainders-forward": {
+        "key": "hint.base-remainders-forward"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bin.step.divide"
+        },
+        "math": "587=2\\cdot 293+1,\\quad 293=2\\cdot 146+1,\\quad 146=2\\cdot 73+0,\\quad 73=2\\cdot 36+1,\\ \\dots,\\ 2=2\\cdot 1+0,\\quad 1=2\\cdot 0+1"
+      },
+      {
+        "message": {
+          "key": "bin.step.read"
+        },
+        "math": "587=1001001011_{2}"
+      },
+      {
+        "message": {
+          "key": "base.step.check"
+        },
+        "math": "512+64+8+2+1=587"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.decimal-to-binary/L2/golden/3/open",
+    "generator": "numeration.decimal-to-binary",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "binary",
+      "base-2",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "bin.write.prompt.3",
+      "params": {
+        "n": "510"
+      }
+    },
+    "params": {
+      "kind": "binary",
+      "n": 510,
+      "base": 2
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "111111110",
+      "display": "111111110",
+      "math": "111111110_{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "11111111",
+        "math": "11111111_{2}",
+        "errorType": "base-lost-zero"
+      },
+      {
+        "display": "111011110",
+        "math": "111011110_{2}",
+        "errorType": "base-missed-power"
+      },
+      {
+        "display": "1111111100",
+        "math": "1111111100_{2}",
+        "errorType": "base-extra-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bin.write"
+      },
+      "base-lost-zero": {
+        "key": "hint.base-lost-zero"
+      },
+      "base-missed-power": {
+        "key": "hint.base-missed-power"
+      },
+      "base-extra-place": {
+        "key": "hint.base-extra-place"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bin.step.divide"
+        },
+        "math": "510=2\\cdot 255+0,\\quad 255=2\\cdot 127+1,\\quad 127=2\\cdot 63+1,\\quad 63=2\\cdot 31+1,\\quad 31=2\\cdot 15+1,\\quad 15=2\\cdot 7+1,\\quad 7=2\\cdot 3+1,\\quad 3=2\\cdot 1+1,\\quad 1=2\\cdot 0+1"
+      },
+      {
+        "message": {
+          "key": "bin.step.read"
+        },
+        "math": "510=111111110_{2}"
+      },
+      {
+        "message": {
+          "key": "base.step.check"
+        },
+        "math": "256+128+64+32+16+8+4+2=510"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.decimal-to-binary/L3/golden/1/open",
+    "generator": "numeration.decimal-to-binary",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "binary",
+      "base-2",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "bin.write.prompt.4",
+      "params": {
+        "n": "12596"
+      }
+    },
+    "params": {
+      "kind": "binary",
+      "n": 12596,
+      "base": 2
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "11000100110100",
+      "display": "11000100110100",
+      "math": "11000100110100_{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "11000000110100",
+        "math": "11000000110100_{2}",
+        "errorType": "base-missed-power"
+      },
+      {
+        "display": "00101100100011",
+        "math": "00101100100011_{2}",
+        "errorType": "base-remainders-forward"
+      },
+      {
+        "display": "1100010011010",
+        "math": "1100010011010_{2}",
+        "errorType": "base-lost-zero"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bin.write"
+      },
+      "base-missed-power": {
+        "key": "hint.base-missed-power"
+      },
+      "base-remainders-forward": {
+        "key": "hint.base-remainders-forward"
+      },
+      "base-lost-zero": {
+        "key": "hint.base-lost-zero"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bin.step.divide"
+        },
+        "math": "12596=2\\cdot 6298+0,\\quad 6298=2\\cdot 3149+0,\\quad 3149=2\\cdot 1574+1,\\quad 1574=2\\cdot 787+0,\\ \\dots,\\ 3=2\\cdot 1+1,\\quad 1=2\\cdot 0+1"
+      },
+      {
+        "message": {
+          "key": "bin.step.read"
+        },
+        "math": "12596=11000100110100_{2}"
+      },
+      {
+        "message": {
+          "key": "base.step.check"
+        },
+        "math": "8192+4096+256+32+16+4=12596"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.decimal-to-binary/L3/golden/2/open",
+    "generator": "numeration.decimal-to-binary",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "binary",
+      "base-2",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "bin.write.prompt.3",
+      "params": {
+        "n": "5773"
+      }
+    },
+    "params": {
+      "kind": "binary",
+      "n": 5773,
+      "base": 2
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "1011010001101",
+      "display": "1011010001101",
+      "math": "1011010001101_{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "101110001101",
+        "math": "101110001101_{2}",
+        "errorType": "base-lost-zero"
+      },
+      {
+        "display": "1011000101101",
+        "math": "1011000101101_{2}",
+        "errorType": "base-remainders-forward"
+      },
+      {
+        "display": "1011010001001",
+        "math": "1011010001001_{2}",
+        "errorType": "base-missed-power"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bin.write"
+      },
+      "base-lost-zero": {
+        "key": "hint.base-lost-zero"
+      },
+      "base-remainders-forward": {
+        "key": "hint.base-remainders-forward"
+      },
+      "base-missed-power": {
+        "key": "hint.base-missed-power"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bin.step.divide"
+        },
+        "math": "5773=2\\cdot 2886+1,\\quad 2886=2\\cdot 1443+0,\\quad 1443=2\\cdot 721+1,\\quad 721=2\\cdot 360+1,\\ \\dots,\\ 2=2\\cdot 1+0,\\quad 1=2\\cdot 0+1"
+      },
+      {
+        "message": {
+          "key": "bin.step.read"
+        },
+        "math": "5773=1011010001101_{2}"
+      },
+      {
+        "message": {
+          "key": "base.step.check"
+        },
+        "math": "4096+1024+512+128+8+4+1=5773"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.decimal-to-binary/L3/golden/3/open",
+    "generator": "numeration.decimal-to-binary",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "binary",
+      "base-2",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "bin.write.prompt.3",
+      "params": {
+        "n": "5244"
+      }
+    },
+    "params": {
+      "kind": "binary",
+      "n": 5244,
+      "base": 2
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "1010001111100",
+      "display": "1010001111100",
+      "math": "1010001111100_{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "0011111000101",
+        "math": "0011111000101_{2}",
+        "errorType": "base-remainders-forward"
+      },
+      {
+        "display": "101000111110",
+        "math": "101000111110_{2}",
+        "errorType": "base-lost-zero"
+      },
+      {
+        "display": "10100011111000",
+        "math": "10100011111000_{2}",
+        "errorType": "base-extra-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bin.write"
+      },
+      "base-remainders-forward": {
+        "key": "hint.base-remainders-forward"
+      },
+      "base-lost-zero": {
+        "key": "hint.base-lost-zero"
+      },
+      "base-extra-place": {
+        "key": "hint.base-extra-place"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bin.step.divide"
+        },
+        "math": "5244=2\\cdot 2622+0,\\quad 2622=2\\cdot 1311+0,\\quad 1311=2\\cdot 655+1,\\quad 655=2\\cdot 327+1,\\ \\dots,\\ 2=2\\cdot 1+0,\\quad 1=2\\cdot 0+1"
+      },
+      {
+        "message": {
+          "key": "bin.step.read"
+        },
+        "math": "5244=1010001111100_{2}"
+      },
+      {
+        "message": {
+          "key": "base.step.check"
+        },
+        "math": "4096+1024+64+32+16+8+4=5244"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.decimal-to-binary/L4/golden/1/open",
+    "generator": "numeration.decimal-to-binary",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "binary",
+      "base-2",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "bin.write.prompt.1",
+      "params": {
+        "n": "173093"
+      }
+    },
+    "params": {
+      "kind": "binary",
+      "n": 173093,
+      "base": 2
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "101010010000100101",
+      "display": "101010010000100101",
+      "math": "101010010000100101_{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "1010100100001001010",
+        "math": "1010100100001001010_{2}",
+        "errorType": "base-extra-place"
+      },
+      {
+        "display": "101010010000000101",
+        "math": "101010010000000101_{2}",
+        "errorType": "base-missed-power"
+      },
+      {
+        "display": "101001000010010101",
+        "math": "101001000010010101_{2}",
+        "errorType": "base-remainders-forward"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bin.write"
+      },
+      "base-extra-place": {
+        "key": "hint.base-extra-place"
+      },
+      "base-missed-power": {
+        "key": "hint.base-missed-power"
+      },
+      "base-remainders-forward": {
+        "key": "hint.base-remainders-forward"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bin.step.divide"
+        },
+        "math": "173093=2\\cdot 86546+1,\\quad 86546=2\\cdot 43273+0,\\quad 43273=2\\cdot 21636+1,\\quad 21636=2\\cdot 10818+0,\\ \\dots,\\ 2=2\\cdot 1+0,\\quad 1=2\\cdot 0+1"
+      },
+      {
+        "message": {
+          "key": "bin.step.read"
+        },
+        "math": "173093=101010010000100101_{2}"
+      },
+      {
+        "message": {
+          "key": "base.step.check"
+        },
+        "math": "131072+32768+8192+1024+32+4+1=173093"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.decimal-to-binary/L4/golden/2/open",
+    "generator": "numeration.decimal-to-binary",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "binary",
+      "base-2",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "bin.write.prompt.2",
+      "params": {
+        "n": "218936"
+      }
+    },
+    "params": {
+      "kind": "binary",
+      "n": 218936,
+      "base": 2
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "110101011100111000",
+      "display": "110101011100111000",
+      "math": "110101011100111000_{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "000111001110101011",
+        "math": "000111001110101011_{2}",
+        "errorType": "base-remainders-forward"
+      },
+      {
+        "display": "11010101110011100",
+        "math": "11010101110011100_{2}",
+        "errorType": "base-lost-zero"
+      },
+      {
+        "display": "1101010111001110000",
+        "math": "1101010111001110000_{2}",
+        "errorType": "base-extra-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bin.write"
+      },
+      "base-remainders-forward": {
+        "key": "hint.base-remainders-forward"
+      },
+      "base-lost-zero": {
+        "key": "hint.base-lost-zero"
+      },
+      "base-extra-place": {
+        "key": "hint.base-extra-place"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bin.step.divide"
+        },
+        "math": "218936=2\\cdot 109468+0,\\quad 109468=2\\cdot 54734+0,\\quad 54734=2\\cdot 27367+0,\\quad 27367=2\\cdot 13683+1,\\ \\dots,\\ 3=2\\cdot 1+1,\\quad 1=2\\cdot 0+1"
+      },
+      {
+        "message": {
+          "key": "bin.step.read"
+        },
+        "math": "218936=110101011100111000_{2}"
+      },
+      {
+        "message": {
+          "key": "base.step.check"
+        },
+        "math": "131072+65536+16384+4096+1024+512+256+32+16+8=218936"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.decimal-to-binary/L4/golden/3/open",
+    "generator": "numeration.decimal-to-binary",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "binary",
+      "base-2",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "bin.write.prompt.1",
+      "params": {
+        "n": "202755"
+      }
+    },
+    "params": {
+      "kind": "binary",
+      "n": 202755,
+      "base": 2
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "110001100000000011",
+      "display": "110001100000000011",
+      "math": "110001100000000011_{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "1100011000000000110",
+        "math": "1100011000000000110_{2}",
+        "errorType": "base-extra-place"
+      },
+      {
+        "display": "110001100000000010",
+        "math": "110001100000000010_{2}",
+        "errorType": "base-missed-power"
+      },
+      {
+        "display": "11000110000000011",
+        "math": "11000110000000011_{2}",
+        "errorType": "base-lost-zero"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bin.write"
+      },
+      "base-extra-place": {
+        "key": "hint.base-extra-place"
+      },
+      "base-missed-power": {
+        "key": "hint.base-missed-power"
+      },
+      "base-lost-zero": {
+        "key": "hint.base-lost-zero"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bin.step.divide"
+        },
+        "math": "202755=2\\cdot 101377+1,\\quad 101377=2\\cdot 50688+1,\\quad 50688=2\\cdot 25344+0,\\quad 25344=2\\cdot 12672+0,\\ \\dots,\\ 3=2\\cdot 1+1,\\quad 1=2\\cdot 0+1"
+      },
+      {
+        "message": {
+          "key": "bin.step.read"
+        },
+        "math": "202755=110001100000000011_{2}"
+      },
+      {
+        "message": {
+          "key": "base.step.check"
+        },
+        "math": "131072+65536+4096+2048+2+1=202755"
+      }
+    ]
+  }
+]
