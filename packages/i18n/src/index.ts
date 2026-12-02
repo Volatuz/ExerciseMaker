@@ -61,8 +61,11 @@ export class Catalog {
     }
     // Decimals in params follow the locale: "41.4; 45.8" reads "41,4; 45,8" in es. Integers stay numbers so
     // plural/select keep working. Generators that list decimals must separate them with "; ", not ", ".
-    const local = (v: string | number) => (typeof v === "string" ? localizeDecimals(v, lang) : Number.isInteger(v) ? v : localizeDecimals(String(v), lang));
-    const params = Object.fromEntries(Object.entries(ref.params ?? {}).map(([k, v]) => [k, local(v)]));
+    // A number formatted by ICU itself ({x, number}) stays a number: ICU writes it with the locale's separators, while
+    // a localized string ("12,5") would read as NaN.
+    const local = (k: string, v: string | number) =>
+      typeof v === "string" ? localizeDecimals(v, lang) : Number.isInteger(v) || template.includes(`{${k}, number`) ? v : localizeDecimals(String(v), lang);
+    const params = Object.fromEntries(Object.entries(ref.params ?? {}).map(([k, v]) => [k, local(k, v)]));
     return String(fmt.format(params));
   }
 }

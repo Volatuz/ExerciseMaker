@@ -1,0 +1,3512 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "geometry.prism-surface/L0/golden/1/open",
+    "generator": "geometry.prism-surface",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "surface-area",
+      "prism",
+      "cube",
+      "nets",
+      "solids"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.4",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "psurf.cube.2",
+      "params": {
+        "u": "cm",
+        "a": "16"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.468,
+        "xMax": 29.268,
+        "yMin": -4.468,
+        "yMax": 26.868
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "prism.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 16,
+              "y": 0
+            },
+            {
+              "x": 16,
+              "y": 16
+            },
+            {
+              "x": 0,
+              "y": 16
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 16,
+              "y": 0
+            },
+            {
+              "x": 24.8,
+              "y": 6.4
+            },
+            {
+              "x": 24.8,
+              "y": 22.4
+            },
+            {
+              "x": 16,
+              "y": 16
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 16
+            },
+            {
+              "x": 16,
+              "y": 16
+            },
+            {
+              "x": 24.8,
+              "y": 22.4
+            },
+            {
+              "x": 8.8,
+              "y": 22.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 8.8,
+            "y": 6.4
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 8.8,
+            "y": 6.4
+          },
+          "to": {
+            "x": 24.8,
+            "y": 6.4
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 8.8,
+            "y": 6.4
+          },
+          "to": {
+            "x": 8.8,
+            "y": 22.4
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8,
+            "y": -2.038
+          },
+          "text": "16 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 16,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.568,
+            "y": 8
+          },
+          "text": "16 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 16,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 21.341,
+            "y": 2.73
+          },
+          "text": "16 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 16,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "cube",
+      "a": "16"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1536,
+        "den": 1
+      },
+      "display": "1536",
+      "math": "1536",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "96",
+        "math": "96",
+        "errorType": "psurf-not-squared"
+      },
+      {
+        "display": "4096",
+        "math": "4096",
+        "errorType": "psurf-volume"
+      },
+      {
+        "display": "768",
+        "math": "768",
+        "errorType": "psurf-half"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.psurf.cube"
+      },
+      "psurf-not-squared": {
+        "key": "hint.psurf-not-squared"
+      },
+      "psurf-volume": {
+        "key": "hint.psurf-volume"
+      },
+      "psurf-half": {
+        "key": "hint.psurf-half"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "psurf.step.cube"
+        },
+        "math": "6\\cdot 16^2=6\\cdot 256=1536"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.prism-surface/L0/golden/2/open",
+    "generator": "geometry.prism-surface",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "surface-area",
+      "prism",
+      "cube",
+      "nets",
+      "solids"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.4",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "psurf.cube.3",
+      "params": {
+        "u": "m",
+        "a": "14"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.972,
+        "xMax": 25.672,
+        "yMin": -3.972,
+        "yMax": 23.572
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "prism.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 14,
+              "y": 0
+            },
+            {
+              "x": 14,
+              "y": 14
+            },
+            {
+              "x": 0,
+              "y": 14
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 14,
+              "y": 0
+            },
+            {
+              "x": 21.7,
+              "y": 5.6
+            },
+            {
+              "x": 21.7,
+              "y": 19.6
+            },
+            {
+              "x": 14,
+              "y": 14
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 14
+            },
+            {
+              "x": 14,
+              "y": 14
+            },
+            {
+              "x": 21.7,
+              "y": 19.6
+            },
+            {
+              "x": 7.7,
+              "y": 19.6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 7.7,
+            "y": 5.6
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.7,
+            "y": 5.6
+          },
+          "to": {
+            "x": 21.7,
+            "y": 5.6
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.7,
+            "y": 5.6
+          },
+          "to": {
+            "x": 7.7,
+            "y": 19.6
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7,
+            "y": -1.784
+          },
+          "text": "14 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 14,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.372,
+            "y": 7
+          },
+          "text": "14 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 14,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 18.673,
+            "y": 2.388
+          },
+          "text": "14 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 14,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "cube",
+      "a": "14"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1176,
+        "den": 1
+      },
+      "display": "1176",
+      "math": "1176",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2744",
+        "math": "2744",
+        "errorType": "psurf-volume"
+      },
+      {
+        "display": "588",
+        "math": "588",
+        "errorType": "psurf-half"
+      },
+      {
+        "display": "784",
+        "math": "784",
+        "errorType": "psurf-four-faces"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.psurf.cube"
+      },
+      "psurf-volume": {
+        "key": "hint.psurf-volume"
+      },
+      "psurf-half": {
+        "key": "hint.psurf-half"
+      },
+      "psurf-four-faces": {
+        "key": "hint.psurf-four-faces"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "psurf.step.cube"
+        },
+        "math": "6\\cdot 14^2=6\\cdot 196=1176"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.prism-surface/L0/golden/3/open",
+    "generator": "geometry.prism-surface",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "surface-area",
+      "prism",
+      "cube",
+      "nets",
+      "solids"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.4",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "psurf.cube.1",
+      "params": {
+        "u": "cm",
+        "a": "20"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -5.46,
+        "xMax": 36.46,
+        "yMin": -5.46,
+        "yMax": 33.46
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "prism.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 20,
+              "y": 0
+            },
+            {
+              "x": 20,
+              "y": 20
+            },
+            {
+              "x": 0,
+              "y": 20
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 20,
+              "y": 0
+            },
+            {
+              "x": 31,
+              "y": 8
+            },
+            {
+              "x": 31,
+              "y": 28
+            },
+            {
+              "x": 20,
+              "y": 20
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 20
+            },
+            {
+              "x": 20,
+              "y": 20
+            },
+            {
+              "x": 31,
+              "y": 28
+            },
+            {
+              "x": 11,
+              "y": 28
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 11,
+            "y": 8
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 11,
+            "y": 8
+          },
+          "to": {
+            "x": 31,
+            "y": 8
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 11,
+            "y": 8
+          },
+          "to": {
+            "x": 11,
+            "y": 28
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10,
+            "y": -2.548
+          },
+          "text": "20 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 20,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.96,
+            "y": 10
+          },
+          "text": "20 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 20,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 26.676,
+            "y": 3.412
+          },
+          "text": "20 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 20,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "cube",
+      "a": "20"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2400,
+        "den": 1
+      },
+      "display": "2400",
+      "math": "2400",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1600",
+        "math": "1600",
+        "errorType": "psurf-four-faces"
+      },
+      {
+        "display": "8000",
+        "math": "8000",
+        "errorType": "psurf-volume"
+      },
+      {
+        "display": "1200",
+        "math": "1200",
+        "errorType": "psurf-half"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.psurf.cube"
+      },
+      "psurf-four-faces": {
+        "key": "hint.psurf-four-faces"
+      },
+      "psurf-volume": {
+        "key": "hint.psurf-volume"
+      },
+      "psurf-half": {
+        "key": "hint.psurf-half"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "psurf.step.cube"
+        },
+        "math": "6\\cdot 20^2=6\\cdot 400=2400"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.prism-surface/L1/golden/1/open",
+    "generator": "geometry.prism-surface",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "surface-area",
+      "prism",
+      "cube",
+      "nets",
+      "solids"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.4",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "psurf.box.3",
+      "params": {
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.908,
+        "xMax": 10.508,
+        "yMin": -1.908,
+        "yMax": 10.708
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "prism.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 0,
+              "y": 4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2,
+              "y": 0
+            },
+            {
+              "x": 8.6,
+              "y": 4.8
+            },
+            {
+              "x": 8.6,
+              "y": 8.8
+            },
+            {
+              "x": 2,
+              "y": 4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 8.6,
+              "y": 8.8
+            },
+            {
+              "x": 6.6,
+              "y": 8.8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 6.6,
+            "y": 4.8
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 6.6,
+            "y": 4.8
+          },
+          "to": {
+            "x": 8.6,
+            "y": 4.8
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 6.6,
+            "y": 4.8
+          },
+          "to": {
+            "x": 6.6,
+            "y": 8.8
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1,
+            "y": -0.801
+          },
+          "text": "2 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 2,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.616,
+            "y": 2
+          },
+          "text": "4 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 4,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.67,
+            "y": 2.215
+          },
+          "text": "12 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 12,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "box",
+      "l": "2",
+      "w": "12",
+      "h": "4"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 160,
+        "den": 1
+      },
+      "display": "160",
+      "math": "160",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "80",
+        "math": "80",
+        "errorType": "psurf-half"
+      },
+      {
+        "display": "144",
+        "math": "144",
+        "errorType": "psurf-six-equal"
+      },
+      {
+        "display": "112",
+        "math": "112",
+        "errorType": "psurf-no-bases"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.psurf.box"
+      },
+      "psurf-half": {
+        "key": "hint.psurf-half"
+      },
+      "psurf-six-equal": {
+        "key": "hint.psurf-six-equal"
+      },
+      "psurf-no-bases": {
+        "key": "hint.psurf-no-bases"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "psurf.step.faces"
+        },
+        "math": "2\\cdot 12=24,\\quad 2\\cdot 4=8,\\quad 12\\cdot 4=48"
+      },
+      {
+        "message": {
+          "key": "psurf.step.total"
+        },
+        "math": "2\\cdot(24+8+48)=160"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.prism-surface/L1/golden/2/open",
+    "generator": "geometry.prism-surface",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "surface-area",
+      "prism",
+      "cube",
+      "nets",
+      "solids"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.4",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "psurf.box.1",
+      "params": {
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.252,
+        "xMax": 13.202,
+        "yMin": -2.252,
+        "yMax": 10.852
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "prism.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 0,
+              "y": 5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 10.95,
+              "y": 3.6
+            },
+            {
+              "x": 10.95,
+              "y": 8.6
+            },
+            {
+              "x": 6,
+              "y": 5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 5
+            },
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 10.95,
+              "y": 8.6
+            },
+            {
+              "x": 4.95,
+              "y": 8.6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 4.95,
+            "y": 3.6
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.95,
+            "y": 3.6
+          },
+          "to": {
+            "x": 10.95,
+            "y": 3.6
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.95,
+            "y": 3.6
+          },
+          "to": {
+            "x": 4.95,
+            "y": 8.6
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3,
+            "y": -0.783
+          },
+          "text": "6 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 6,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.602,
+            "y": 2.5
+          },
+          "text": "5 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 5,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8.836,
+            "y": 1.619
+          },
+          "text": "9 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 9,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "box",
+      "l": "6",
+      "w": "9",
+      "h": "5"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 258,
+        "den": 1
+      },
+      "display": "258",
+      "math": "258",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "270",
+        "math": "270",
+        "errorType": "psurf-volume"
+      },
+      {
+        "display": "324",
+        "math": "324",
+        "errorType": "psurf-six-equal"
+      },
+      {
+        "display": "150",
+        "math": "150",
+        "errorType": "psurf-no-bases"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.psurf.box"
+      },
+      "psurf-volume": {
+        "key": "hint.psurf-volume"
+      },
+      "psurf-six-equal": {
+        "key": "hint.psurf-six-equal"
+      },
+      "psurf-no-bases": {
+        "key": "hint.psurf-no-bases"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "psurf.step.faces"
+        },
+        "math": "6\\cdot 9=54,\\quad 6\\cdot 5=30,\\quad 9\\cdot 5=45"
+      },
+      {
+        "message": {
+          "key": "psurf.step.total"
+        },
+        "math": "2\\cdot(54+30+45)=258"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.prism-surface/L1/golden/3/open",
+    "generator": "geometry.prism-surface",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "surface-area",
+      "prism",
+      "cube",
+      "nets",
+      "solids"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.4",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "psurf.box.1",
+      "params": {
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.716,
+        "xMax": 23.816,
+        "yMin": -3.716,
+        "yMax": 17.516
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "prism.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 19,
+              "y": 0
+            },
+            {
+              "x": 19,
+              "y": 13
+            },
+            {
+              "x": 0,
+              "y": 13
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 19,
+              "y": 0
+            },
+            {
+              "x": 20.1,
+              "y": 0.8
+            },
+            {
+              "x": 20.1,
+              "y": 13.8
+            },
+            {
+              "x": 19,
+              "y": 13
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 13
+            },
+            {
+              "x": 19,
+              "y": 13
+            },
+            {
+              "x": 20.1,
+              "y": 13.8
+            },
+            {
+              "x": 1.1,
+              "y": 13.8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 1.1,
+            "y": 0.8
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.1,
+            "y": 0.8
+          },
+          "to": {
+            "x": 20.1,
+            "y": 0.8
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.1,
+            "y": 0.8
+          },
+          "to": {
+            "x": 1.1,
+            "y": 13.8
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 9.5,
+            "y": -1.729
+          },
+          "text": "19 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 19,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.33,
+            "y": 6.5
+          },
+          "text": "13 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 13,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 20.348,
+            "y": 0.001
+          },
+          "text": "2 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 2,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "box",
+      "l": "19",
+      "w": "2",
+      "h": "13"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 622,
+        "den": 1
+      },
+      "display": "622",
+      "math": "622",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "228",
+        "math": "228",
+        "errorType": "psurf-six-equal"
+      },
+      {
+        "display": "494",
+        "math": "494",
+        "errorType": "psurf-volume"
+      },
+      {
+        "display": "546",
+        "math": "546",
+        "errorType": "psurf-no-bases"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.psurf.box"
+      },
+      "psurf-six-equal": {
+        "key": "hint.psurf-six-equal"
+      },
+      "psurf-volume": {
+        "key": "hint.psurf-volume"
+      },
+      "psurf-no-bases": {
+        "key": "hint.psurf-no-bases"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "psurf.step.faces"
+        },
+        "math": "19\\cdot 2=38,\\quad 19\\cdot 13=247,\\quad 2\\cdot 13=26"
+      },
+      {
+        "message": {
+          "key": "psurf.step.total"
+        },
+        "math": "2\\cdot(38+247+26)=622"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.prism-surface/L2/golden/1/open",
+    "generator": "geometry.prism-surface",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "surface-area",
+      "prism",
+      "cube",
+      "nets",
+      "solids"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.4",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "psurf.lateral.2",
+      "params": {
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.412,
+        "xMax": 9.812,
+        "yMin": -3.412,
+        "yMax": 21.612
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "prism.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 15
+            },
+            {
+              "x": 0,
+              "y": 15
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2,
+              "y": 0
+            },
+            {
+              "x": 6.4,
+              "y": 3.2
+            },
+            {
+              "x": 6.4,
+              "y": 18.2
+            },
+            {
+              "x": 2,
+              "y": 15
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 15
+            },
+            {
+              "x": 2,
+              "y": 15
+            },
+            {
+              "x": 6.4,
+              "y": 18.2
+            },
+            {
+              "x": 4.4,
+              "y": 18.2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 4.4,
+            "y": 3.2
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.4,
+            "y": 3.2
+          },
+          "to": {
+            "x": 6.4,
+            "y": 3.2
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.4,
+            "y": 3.2
+          },
+          "to": {
+            "x": 4.4,
+            "y": 18.2
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1,
+            "y": -1.656
+          },
+          "text": "2 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 2,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.274,
+            "y": 7.5
+          },
+          "text": "15 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 15,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.964,
+            "y": 1.218
+          },
+          "text": "8 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 8,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "lateral",
+      "l": "2",
+      "w": "8",
+      "h": "15"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 300,
+        "den": 1
+      },
+      "display": "300",
+      "math": "300",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "240",
+        "math": "240",
+        "errorType": "psurf-volume"
+      },
+      {
+        "display": "332",
+        "math": "332",
+        "errorType": "psurf-lateral-with-bases"
+      },
+      {
+        "display": "150",
+        "math": "150",
+        "errorType": "psurf-half"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.psurf.lateral"
+      },
+      "psurf-volume": {
+        "key": "hint.psurf-volume"
+      },
+      "psurf-lateral-with-bases": {
+        "key": "hint.psurf-lateral-with-bases"
+      },
+      "psurf-half": {
+        "key": "hint.psurf-half"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "psurf.step.faces"
+        },
+        "math": "2\\cdot 8=16,\\quad 2\\cdot 15=30,\\quad 8\\cdot 15=120"
+      },
+      {
+        "message": {
+          "key": "psurf.step.lateral"
+        },
+        "math": "2\\cdot 30+2\\cdot 120=300"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.prism-surface/L2/golden/2/open",
+    "generator": "geometry.prism-surface",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "surface-area",
+      "prism",
+      "cube",
+      "nets",
+      "solids"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.4",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "psurf.box.2",
+      "params": {
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.339,
+        "xMax": 6.584,
+        "yMin": -1.339,
+        "yMax": 5.899
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "prism.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3.1,
+              "y": 0
+            },
+            {
+              "x": 3.1,
+              "y": 3
+            },
+            {
+              "x": 0,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.1,
+              "y": 0
+            },
+            {
+              "x": 5.245,
+              "y": 1.56
+            },
+            {
+              "x": 5.245,
+              "y": 4.56
+            },
+            {
+              "x": 3.1,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 3
+            },
+            {
+              "x": 3.1,
+              "y": 3
+            },
+            {
+              "x": 5.245,
+              "y": 4.56
+            },
+            {
+              "x": 2.145,
+              "y": 4.56
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 2.145,
+            "y": 1.56
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.145,
+            "y": 1.56
+          },
+          "to": {
+            "x": 5.245,
+            "y": 1.56
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.145,
+            "y": 1.56
+          },
+          "to": {
+            "x": 2.145,
+            "y": 4.56
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.55,
+            "y": -0.415
+          },
+          "text": "3.1 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 3.1,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.319,
+            "y": 1.5
+          },
+          "text": "3 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 3,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.364,
+            "y": 0.684
+          },
+          "text": "3.9 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 3.9,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "box-decimal",
+      "l": "3.1",
+      "w": "3.9",
+      "h": "3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3309,
+        "den": 50
+      },
+      "display": "66.18",
+      "math": "66.18",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "72.54",
+        "math": "72.54",
+        "errorType": "psurf-six-equal"
+      },
+      {
+        "display": "42",
+        "math": "42",
+        "errorType": "psurf-no-bases"
+      },
+      {
+        "display": "33.09",
+        "math": "33.09",
+        "errorType": "psurf-half"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.psurf.box"
+      },
+      "psurf-six-equal": {
+        "key": "hint.psurf-six-equal"
+      },
+      "psurf-no-bases": {
+        "key": "hint.psurf-no-bases"
+      },
+      "psurf-half": {
+        "key": "hint.psurf-half"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "psurf.step.faces"
+        },
+        "math": "3.1\\cdot 3.9=12.09,\\quad 3.1\\cdot 3=9.3,\\quad 3.9\\cdot 3=11.7"
+      },
+      {
+        "message": {
+          "key": "psurf.step.total"
+        },
+        "math": "2\\cdot(12.09+9.3+11.7)=66.18"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.prism-surface/L2/golden/3/open",
+    "generator": "geometry.prism-surface",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "surface-area",
+      "prism",
+      "cube",
+      "nets",
+      "solids"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.4",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "psurf.lateral.1",
+      "params": {
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.26,
+        "xMax": 20.51,
+        "yMin": -3.26,
+        "yMax": 12.26
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "prism.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 3
+            },
+            {
+              "x": 0,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 17.25,
+              "y": 6
+            },
+            {
+              "x": 17.25,
+              "y": 9
+            },
+            {
+              "x": 9,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 3
+            },
+            {
+              "x": 17.25,
+              "y": 9
+            },
+            {
+              "x": 8.25,
+              "y": 9
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 8.25,
+            "y": 6
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 8.25,
+            "y": 6
+          },
+          "to": {
+            "x": 17.25,
+            "y": 6
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 8.25,
+            "y": 6
+          },
+          "to": {
+            "x": 8.25,
+            "y": 9
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.5,
+            "y": -0.819
+          },
+          "text": "9 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 9,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.63,
+            "y": 1.5
+          },
+          "text": "3 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 3,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 13.503,
+            "y": 2.811
+          },
+          "text": "15 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 15,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "lateral",
+      "l": "9",
+      "w": "15",
+      "h": "3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 144,
+        "den": 1
+      },
+      "display": "144",
+      "math": "144",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "405",
+        "math": "405",
+        "errorType": "psurf-volume"
+      },
+      {
+        "display": "72",
+        "math": "72",
+        "errorType": "psurf-half"
+      },
+      {
+        "display": "414",
+        "math": "414",
+        "errorType": "psurf-lateral-with-bases"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.psurf.lateral"
+      },
+      "psurf-volume": {
+        "key": "hint.psurf-volume"
+      },
+      "psurf-half": {
+        "key": "hint.psurf-half"
+      },
+      "psurf-lateral-with-bases": {
+        "key": "hint.psurf-lateral-with-bases"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "psurf.step.faces"
+        },
+        "math": "9\\cdot 15=135,\\quad 9\\cdot 3=27,\\quad 15\\cdot 3=45"
+      },
+      {
+        "message": {
+          "key": "psurf.step.lateral"
+        },
+        "math": "2\\cdot 27+2\\cdot 45=144"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.prism-surface/L3/golden/1/open",
+    "generator": "geometry.prism-surface",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "surface-area",
+      "prism",
+      "cube",
+      "nets",
+      "solids"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.4",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "psurf.open-box.3",
+      "params": {
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.268,
+        "xMax": 13.318,
+        "yMin": -2.268,
+        "yMax": 11.668
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "prism.alt-open"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 5
+            },
+            {
+              "x": 0,
+              "y": 5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 11.05,
+              "y": 4.4
+            },
+            {
+              "x": 11.05,
+              "y": 9.4
+            },
+            {
+              "x": 5,
+              "y": 5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 5
+            },
+            {
+              "x": 5,
+              "y": 5
+            },
+            {
+              "x": 11.05,
+              "y": 9.4
+            },
+            {
+              "x": 6.05,
+              "y": 9.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.02
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 6.05,
+            "y": 4.4
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 6.05,
+            "y": 4.4
+          },
+          "to": {
+            "x": 11.05,
+            "y": 4.4
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 6.05,
+            "y": 4.4
+          },
+          "to": {
+            "x": 6.05,
+            "y": 9.4
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.5,
+            "y": -0.855
+          },
+          "text": "5 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 5,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.658,
+            "y": 2.5
+          },
+          "text": "5 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 5,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8.42,
+            "y": 2.003
+          },
+          "text": "11 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 11,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "open-box",
+      "l": "5",
+      "w": "11",
+      "h": "5"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 215,
+        "den": 1
+      },
+      "display": "215",
+      "math": "215",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "270",
+        "math": "270",
+        "errorType": "psurf-counted-lid"
+      },
+      {
+        "display": "135",
+        "math": "135",
+        "errorType": "psurf-half"
+      },
+      {
+        "display": "160",
+        "math": "160",
+        "errorType": "psurf-no-bottom"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.psurf.open-box"
+      },
+      "psurf-counted-lid": {
+        "key": "hint.psurf-counted-lid"
+      },
+      "psurf-half": {
+        "key": "hint.psurf-half"
+      },
+      "psurf-no-bottom": {
+        "key": "hint.psurf-no-bottom"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "psurf.step.faces"
+        },
+        "math": "5\\cdot 11=55,\\quad 5\\cdot 5=25,\\quad 11\\cdot 5=55"
+      },
+      {
+        "message": {
+          "key": "psurf.step.open"
+        },
+        "math": "55+2\\cdot 25+2\\cdot 55=215"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.prism-surface/L3/golden/2/open",
+    "generator": "geometry.prism-surface",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "surface-area",
+      "prism",
+      "cube",
+      "nets",
+      "solids"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.4",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "psurf.open-box.3",
+      "params": {
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.908,
+        "xMax": 25.208,
+        "yMin": -3.908,
+        "yMax": 13.308
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "prism.alt-open"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 18,
+              "y": 0
+            },
+            {
+              "x": 18,
+              "y": 7
+            },
+            {
+              "x": 0,
+              "y": 7
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 18,
+              "y": 0
+            },
+            {
+              "x": 21.3,
+              "y": 2.4
+            },
+            {
+              "x": 21.3,
+              "y": 9.4
+            },
+            {
+              "x": 18,
+              "y": 7
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 7
+            },
+            {
+              "x": 18,
+              "y": 7
+            },
+            {
+              "x": 21.3,
+              "y": 9.4
+            },
+            {
+              "x": 3.3,
+              "y": 9.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.02
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 3.3,
+            "y": 2.4
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3.3,
+            "y": 2.4
+          },
+          "to": {
+            "x": 21.3,
+            "y": 2.4
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3.3,
+            "y": 2.4
+          },
+          "to": {
+            "x": 3.3,
+            "y": 9.4
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 9,
+            "y": -1.638
+          },
+          "text": "18 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 18,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.26,
+            "y": 3.5
+          },
+          "text": "7 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 7,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 20.406,
+            "y": 0.822
+          },
+          "text": "6 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 6,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "open-box",
+      "l": "18",
+      "w": "6",
+      "h": "7"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 444,
+        "den": 1
+      },
+      "display": "444",
+      "math": "444",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "756",
+        "math": "756",
+        "errorType": "psurf-volume"
+      },
+      {
+        "display": "276",
+        "math": "276",
+        "errorType": "psurf-half"
+      },
+      {
+        "display": "336",
+        "math": "336",
+        "errorType": "psurf-no-bottom"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.psurf.open-box"
+      },
+      "psurf-volume": {
+        "key": "hint.psurf-volume"
+      },
+      "psurf-half": {
+        "key": "hint.psurf-half"
+      },
+      "psurf-no-bottom": {
+        "key": "hint.psurf-no-bottom"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "psurf.step.faces"
+        },
+        "math": "18\\cdot 6=108,\\quad 18\\cdot 7=126,\\quad 6\\cdot 7=42"
+      },
+      {
+        "message": {
+          "key": "psurf.step.open"
+        },
+        "math": "108+2\\cdot 126+2\\cdot 42=444"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.prism-surface/L3/golden/3/open",
+    "generator": "geometry.prism-surface",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "surface-area",
+      "prism",
+      "cube",
+      "nets",
+      "solids"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.4",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "psurf.open-box.2",
+      "params": {
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.644,
+        "xMax": 8.944,
+        "yMin": -2.644,
+        "yMax": 16.044
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "prism.alt-open"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 11
+            },
+            {
+              "x": 0,
+              "y": 11
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 6.3,
+              "y": 2.4
+            },
+            {
+              "x": 6.3,
+              "y": 13.4
+            },
+            {
+              "x": 3,
+              "y": 11
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 11
+            },
+            {
+              "x": 3,
+              "y": 11
+            },
+            {
+              "x": 6.3,
+              "y": 13.4
+            },
+            {
+              "x": 3.3,
+              "y": 13.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.02
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 3.3,
+            "y": 2.4
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3.3,
+            "y": 2.4
+          },
+          "to": {
+            "x": 6.3,
+            "y": 2.4
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3.3,
+            "y": 2.4
+          },
+          "to": {
+            "x": 3.3,
+            "y": 13.4
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.5,
+            "y": -1.219
+          },
+          "text": "3 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 3,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.938,
+            "y": 5.5
+          },
+          "text": "11 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 11,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.213,
+            "y": 0.919
+          },
+          "text": "6 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 6,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "open-box",
+      "l": "3",
+      "w": "6",
+      "h": "11"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 216,
+        "den": 1
+      },
+      "display": "216",
+      "math": "216",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "198",
+        "math": "198",
+        "errorType": "psurf-no-bottom"
+      },
+      {
+        "display": "117",
+        "math": "117",
+        "errorType": "psurf-half"
+      },
+      {
+        "display": "234",
+        "math": "234",
+        "errorType": "psurf-counted-lid"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.psurf.open-box"
+      },
+      "psurf-no-bottom": {
+        "key": "hint.psurf-no-bottom"
+      },
+      "psurf-half": {
+        "key": "hint.psurf-half"
+      },
+      "psurf-counted-lid": {
+        "key": "hint.psurf-counted-lid"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "psurf.step.faces"
+        },
+        "math": "3\\cdot 6=18,\\quad 3\\cdot 11=33,\\quad 6\\cdot 11=66"
+      },
+      {
+        "message": {
+          "key": "psurf.step.open"
+        },
+        "math": "18+2\\cdot 33+2\\cdot 66=216"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.prism-surface/L4/golden/1/open",
+    "generator": "geometry.prism-surface",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "surface-area",
+      "prism",
+      "cube",
+      "nets",
+      "solids"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.4",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "psurf.triangular.2",
+      "params": {
+        "u": "m",
+        "a": "15",
+        "b": "20",
+        "c": "25",
+        "L": "13"
+      }
+    },
+    "params": {
+      "kind": "triangular",
+      "a": "15",
+      "b": "20",
+      "c": "25",
+      "L": "13"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1080,
+        "den": 1
+      },
+      "display": "1080",
+      "math": "1080",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1950",
+        "math": "1950",
+        "errorType": "psurf-volume"
+      },
+      {
+        "display": "1380",
+        "math": "1380",
+        "errorType": "psurf-triangle-no-half"
+      },
+      {
+        "display": "780",
+        "math": "780",
+        "errorType": "psurf-no-bases"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.psurf.triangular"
+      },
+      "psurf-volume": {
+        "key": "hint.psurf-volume"
+      },
+      "psurf-triangle-no-half": {
+        "key": "hint.psurf-triangle-no-half"
+      },
+      "psurf-no-bases": {
+        "key": "hint.psurf-no-bases"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "psurf.step.triangles"
+        },
+        "math": "2\\cdot\\frac{15\\cdot 20}{2}=300"
+      },
+      {
+        "message": {
+          "key": "psurf.step.rectangles"
+        },
+        "math": "(15+20+25)\\cdot 13=780"
+      },
+      {
+        "message": {
+          "key": "psurf.step.sum"
+        },
+        "math": "300+780=1080"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.prism-surface/L4/golden/2/open",
+    "generator": "geometry.prism-surface",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "surface-area",
+      "prism",
+      "cube",
+      "nets",
+      "solids"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.4",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "psurf.triangular.1",
+      "params": {
+        "u": "m",
+        "a": "5",
+        "b": "12",
+        "c": "13",
+        "L": "25"
+      }
+    },
+    "params": {
+      "kind": "triangular",
+      "a": "5",
+      "b": "12",
+      "c": "13",
+      "L": "25"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 810,
+        "den": 1
+      },
+      "display": "810",
+      "math": "810",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "750",
+        "math": "750",
+        "errorType": "psurf-no-bases"
+      },
+      {
+        "display": "485",
+        "math": "485",
+        "errorType": "psurf-missing-face"
+      },
+      {
+        "display": "780",
+        "math": "780",
+        "errorType": "psurf-one-base"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.psurf.triangular"
+      },
+      "psurf-no-bases": {
+        "key": "hint.psurf-no-bases"
+      },
+      "psurf-missing-face": {
+        "key": "hint.psurf-missing-face"
+      },
+      "psurf-one-base": {
+        "key": "hint.psurf-one-base"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "psurf.step.triangles"
+        },
+        "math": "2\\cdot\\frac{5\\cdot 12}{2}=60"
+      },
+      {
+        "message": {
+          "key": "psurf.step.rectangles"
+        },
+        "math": "(5+12+13)\\cdot 25=750"
+      },
+      {
+        "message": {
+          "key": "psurf.step.sum"
+        },
+        "math": "60+750=810"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.prism-surface/L4/golden/3/open",
+    "generator": "geometry.prism-surface",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "surface-area",
+      "prism",
+      "cube",
+      "nets",
+      "solids"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.4",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "psurf.triangular.3",
+      "params": {
+        "u": "m",
+        "a": "20",
+        "b": "21",
+        "c": "29",
+        "L": "5"
+      }
+    },
+    "params": {
+      "kind": "triangular",
+      "a": "20",
+      "b": "21",
+      "c": "29",
+      "L": "5"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 770,
+        "den": 1
+      },
+      "display": "770",
+      "math": "770",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "350",
+        "math": "350",
+        "errorType": "psurf-no-bases"
+      },
+      {
+        "display": "1050",
+        "math": "1050",
+        "errorType": "psurf-volume"
+      },
+      {
+        "display": "1190",
+        "math": "1190",
+        "errorType": "psurf-triangle-no-half"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.psurf.triangular"
+      },
+      "psurf-no-bases": {
+        "key": "hint.psurf-no-bases"
+      },
+      "psurf-volume": {
+        "key": "hint.psurf-volume"
+      },
+      "psurf-triangle-no-half": {
+        "key": "hint.psurf-triangle-no-half"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "psurf.step.triangles"
+        },
+        "math": "2\\cdot\\frac{20\\cdot 21}{2}=420"
+      },
+      {
+        "message": {
+          "key": "psurf.step.rectangles"
+        },
+        "math": "(20+21+29)\\cdot 5=350"
+      },
+      {
+        "message": {
+          "key": "psurf.step.sum"
+        },
+        "math": "420+350=770"
+      }
+    ]
+  }
+]

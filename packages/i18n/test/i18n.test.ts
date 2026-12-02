@@ -25,3 +25,12 @@ describe("partial translations", () => {
     expect(translationCoverage(en, en).missing).toEqual([]);
   });
 });
+
+describe("decimals in params", () => {
+  it("writes decimals with the locale's separator, both as plain params and through {x, number}", () => {
+    const c = new Catalog("en").register("en", { "n.plain": "{x} m", "n.icu": "{x, number} m" }).register("es", { "n.plain": "{x} m", "n.icu": "{x, number} m" });
+    expect(c.t({ key: "n.plain", params: { x: 12.5 } }, "es")).toBe("12,5 m");
+    expect(c.t({ key: "n.icu", params: { x: 12.5 } }, "es")).toBe("12,5 m");
+    expect(c.t({ key: "n.icu", params: { x: 0.4 } }, "en")).toBe("0.4 m");
+  });
+});

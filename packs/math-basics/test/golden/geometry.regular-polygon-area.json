@@ -1,0 +1,2942 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "geometry.regular-polygon-area/L0/golden/1/open",
+    "generator": "geometry.regular-polygon-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "regular-polygon",
+      "apothem",
+      "perimeter"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "rpoly.area.1",
+      "params": {
+        "n": 6,
+        "P": "90",
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -20.3,
+        "xMax": 20.3,
+        "yMin": -18.29,
+        "yMax": 18.29
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rpoly.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -7.5,
+              "y": -12.99
+            },
+            {
+              "x": 7.5,
+              "y": -12.99
+            },
+            {
+              "x": 15,
+              "y": 0
+            },
+            {
+              "x": 7.5,
+              "y": 12.99
+            },
+            {
+              "x": -7.5,
+              "y": 12.99
+            },
+            {
+              "x": -15,
+              "y": 0
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": -12.99
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -15.51
+          },
+          "text": "15 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 15,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.9,
+            "y": -6.495
+          },
+          "text": "13 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 13,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "area",
+      "n": 6,
+      "s": "15",
+      "a": "13"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 585,
+        "den": 1
+      },
+      "display": "585",
+      "math": "585",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "487.5",
+        "math": "487.5",
+        "errorType": "rpoly-sides-miscounted"
+      },
+      {
+        "display": "97.5",
+        "math": "97.5",
+        "errorType": "rpoly-side-not-perimeter"
+      },
+      {
+        "display": "103",
+        "math": "103",
+        "errorType": "rpoly-added"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rpoly.area"
+      },
+      "rpoly-sides-miscounted": {
+        "key": "hint.rpoly-sides-miscounted"
+      },
+      "rpoly-side-not-perimeter": {
+        "key": "hint.rpoly-side-not-perimeter"
+      },
+      "rpoly-added": {
+        "key": "hint.rpoly-added"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rpoly.step.perimeter",
+          "params": {
+            "n": 6
+          }
+        },
+        "math": "P=6\\cdot 15=90"
+      },
+      {
+        "message": {
+          "key": "rpoly.step.area"
+        },
+        "math": "A=\\frac{90\\cdot 13}{2}=585"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.regular-polygon-area/L0/golden/2/open",
+    "generator": "geometry.regular-polygon-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "regular-polygon",
+      "apothem",
+      "perimeter"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "rpoly.area.1",
+      "params": {
+        "n": 6,
+        "P": "186",
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -41.42,
+        "xMax": 41.42,
+        "yMin": -37.267,
+        "yMax": 37.267
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rpoly.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -15.5,
+              "y": -26.847
+            },
+            {
+              "x": 15.5,
+              "y": -26.847
+            },
+            {
+              "x": 31,
+              "y": 0
+            },
+            {
+              "x": 15.5,
+              "y": 26.847
+            },
+            {
+              "x": -15.5,
+              "y": 26.847
+            },
+            {
+              "x": -31,
+              "y": 0
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": -26.847
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -32.055
+          },
+          "text": "31 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 31,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.86,
+            "y": -13.423
+          },
+          "text": "26.8 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 26.8,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "area",
+      "n": 6,
+      "s": "31",
+      "a": "26.8"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 12462,
+        "den": 5
+      },
+      "display": "2492.4",
+      "math": "2492.4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "212.8",
+        "math": "212.8",
+        "errorType": "rpoly-added"
+      },
+      {
+        "display": "415.4",
+        "math": "415.4",
+        "errorType": "rpoly-side-not-perimeter"
+      },
+      {
+        "display": "4984.8",
+        "math": "4984.8",
+        "errorType": "rpoly-no-half"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rpoly.area"
+      },
+      "rpoly-added": {
+        "key": "hint.rpoly-added"
+      },
+      "rpoly-side-not-perimeter": {
+        "key": "hint.rpoly-side-not-perimeter"
+      },
+      "rpoly-no-half": {
+        "key": "hint.rpoly-no-half"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rpoly.step.perimeter",
+          "params": {
+            "n": 6
+          }
+        },
+        "math": "P=6\\cdot 31=186"
+      },
+      {
+        "message": {
+          "key": "rpoly.step.area"
+        },
+        "math": "A=\\frac{186\\cdot 26.8}{2}=2492.4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.regular-polygon-area/L0/golden/3/open",
+    "generator": "geometry.regular-polygon-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "regular-polygon",
+      "apothem",
+      "perimeter"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "rpoly.area.1",
+      "params": {
+        "n": 6,
+        "P": "78",
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -17.66,
+        "xMax": 17.66,
+        "yMin": -15.918,
+        "yMax": 15.918
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rpoly.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -6.5,
+              "y": -11.258
+            },
+            {
+              "x": 6.5,
+              "y": -11.258
+            },
+            {
+              "x": 13,
+              "y": 0
+            },
+            {
+              "x": 6.5,
+              "y": 11.258
+            },
+            {
+              "x": -6.5,
+              "y": 11.258
+            },
+            {
+              "x": -13,
+              "y": 0
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": -11.258
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -13.442
+          },
+          "text": "13 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 13,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.78,
+            "y": -5.629
+          },
+          "text": "11.3 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 11.3,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "area",
+      "n": 6,
+      "s": "13",
+      "a": "11.3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4407,
+        "den": 10
+      },
+      "display": "440.7",
+      "math": "440.7",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "367.25",
+        "math": "367.25",
+        "errorType": "rpoly-sides-miscounted"
+      },
+      {
+        "display": "89.3",
+        "math": "89.3",
+        "errorType": "rpoly-added"
+      },
+      {
+        "display": "73.45",
+        "math": "73.45",
+        "errorType": "rpoly-side-not-perimeter"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rpoly.area"
+      },
+      "rpoly-sides-miscounted": {
+        "key": "hint.rpoly-sides-miscounted"
+      },
+      "rpoly-added": {
+        "key": "hint.rpoly-added"
+      },
+      "rpoly-side-not-perimeter": {
+        "key": "hint.rpoly-side-not-perimeter"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rpoly.step.perimeter",
+          "params": {
+            "n": 6
+          }
+        },
+        "math": "P=6\\cdot 13=78"
+      },
+      {
+        "message": {
+          "key": "rpoly.step.area"
+        },
+        "math": "A=\\frac{78\\cdot 11.3}{2}=440.7"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.regular-polygon-area/L1/golden/1/open",
+    "generator": "geometry.regular-polygon-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "regular-polygon",
+      "apothem",
+      "perimeter"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "rpoly.area.3",
+      "params": {
+        "n": 5,
+        "P": "18",
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.344,
+        "xMax": 4.344,
+        "yMin": -3.909,
+        "yMax": 4.494
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rpoly.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -1.8,
+              "y": -2.477
+            },
+            {
+              "x": 1.8,
+              "y": -2.477
+            },
+            {
+              "x": 2.912,
+              "y": 0.946
+            },
+            {
+              "x": 0,
+              "y": 3.062
+            },
+            {
+              "x": -2.912,
+              "y": 0.946
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": -2.477
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -2.992
+          },
+          "text": "3.6 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 3.6,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.184,
+            "y": -1.239
+          },
+          "text": "2.48 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 2.48,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "area-decimal",
+      "n": 5,
+      "s": "3.6",
+      "a": "2.48"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 558,
+        "den": 25
+      },
+      "display": "22.32",
+      "math": "22.32",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "20.48",
+        "math": "20.48",
+        "errorType": "rpoly-added"
+      },
+      {
+        "display": "44.64",
+        "math": "44.64",
+        "errorType": "rpoly-no-half"
+      },
+      {
+        "display": "17.856",
+        "math": "17.856",
+        "errorType": "rpoly-sides-miscounted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rpoly.area"
+      },
+      "rpoly-added": {
+        "key": "hint.rpoly-added"
+      },
+      "rpoly-no-half": {
+        "key": "hint.rpoly-no-half"
+      },
+      "rpoly-sides-miscounted": {
+        "key": "hint.rpoly-sides-miscounted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rpoly.step.perimeter",
+          "params": {
+            "n": 5
+          }
+        },
+        "math": "P=5\\cdot 3.6=18"
+      },
+      {
+        "message": {
+          "key": "rpoly.step.area"
+        },
+        "math": "A=\\frac{18\\cdot 2.48}{2}=22.32"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.regular-polygon-area/L1/golden/2/open",
+    "generator": "geometry.regular-polygon-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "regular-polygon",
+      "apothem",
+      "perimeter"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "rpoly.area.2",
+      "params": {
+        "n": 10,
+        "P": "86",
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -18.868,
+        "xMax": 18.868,
+        "yMin": -18.187,
+        "yMax": 18.187
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rpoly.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -4.3,
+              "y": -13.234
+            },
+            {
+              "x": 4.3,
+              "y": -13.234
+            },
+            {
+              "x": 11.258,
+              "y": -8.179
+            },
+            {
+              "x": 13.915,
+              "y": 0
+            },
+            {
+              "x": 11.258,
+              "y": 8.179
+            },
+            {
+              "x": 4.3,
+              "y": 13.234
+            },
+            {
+              "x": -4.3,
+              "y": 13.234
+            },
+            {
+              "x": -11.258,
+              "y": 8.179
+            },
+            {
+              "x": -13.915,
+              "y": 0
+            },
+            {
+              "x": -11.258,
+              "y": -8.179
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": -13.234
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -15.572
+          },
+          "text": "8.6 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 8.6,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.835,
+            "y": -6.617
+          },
+          "text": "13.2 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 13.2,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "area-decimal",
+      "n": 10,
+      "s": "8.6",
+      "a": "13.2"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2838,
+        "den": 5
+      },
+      "display": "567.6",
+      "math": "567.6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "56.76",
+        "math": "56.76",
+        "errorType": "rpoly-side-not-perimeter"
+      },
+      {
+        "display": "510.84",
+        "math": "510.84",
+        "errorType": "rpoly-sides-miscounted"
+      },
+      {
+        "display": "99.2",
+        "math": "99.2",
+        "errorType": "rpoly-added"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rpoly.area"
+      },
+      "rpoly-side-not-perimeter": {
+        "key": "hint.rpoly-side-not-perimeter"
+      },
+      "rpoly-sides-miscounted": {
+        "key": "hint.rpoly-sides-miscounted"
+      },
+      "rpoly-added": {
+        "key": "hint.rpoly-added"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rpoly.step.perimeter",
+          "params": {
+            "n": 10
+          }
+        },
+        "math": "P=10\\cdot 8.6=86"
+      },
+      {
+        "message": {
+          "key": "rpoly.step.area"
+        },
+        "math": "A=\\frac{86\\cdot 13.2}{2}=567.6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.regular-polygon-area/L1/golden/3/open",
+    "generator": "geometry.regular-polygon-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "regular-polygon",
+      "apothem",
+      "perimeter"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "rpoly.area.1",
+      "params": {
+        "n": 6,
+        "P": "41.4",
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -9.608,
+        "xMax": 9.608,
+        "yMin": -8.684,
+        "yMax": 8.684
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rpoly.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -3.45,
+              "y": -5.976
+            },
+            {
+              "x": 3.45,
+              "y": -5.976
+            },
+            {
+              "x": 6.9,
+              "y": 0
+            },
+            {
+              "x": 3.45,
+              "y": 5.976
+            },
+            {
+              "x": -3.45,
+              "y": 5.976
+            },
+            {
+              "x": -6.9,
+              "y": 0
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": -5.976
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -7.135
+          },
+          "text": "6.9 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 6.9,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.414,
+            "y": -2.988
+          },
+          "text": "6 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 6,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "area-decimal",
+      "n": 6,
+      "s": "6.9",
+      "a": "6"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 621,
+        "den": 5
+      },
+      "display": "124.2",
+      "math": "124.2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "20.7",
+        "math": "20.7",
+        "errorType": "rpoly-side-not-perimeter"
+      },
+      {
+        "display": "103.5",
+        "math": "103.5",
+        "errorType": "rpoly-sides-miscounted"
+      },
+      {
+        "display": "248.4",
+        "math": "248.4",
+        "errorType": "rpoly-no-half"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rpoly.area"
+      },
+      "rpoly-side-not-perimeter": {
+        "key": "hint.rpoly-side-not-perimeter"
+      },
+      "rpoly-sides-miscounted": {
+        "key": "hint.rpoly-sides-miscounted"
+      },
+      "rpoly-no-half": {
+        "key": "hint.rpoly-no-half"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rpoly.step.perimeter",
+          "params": {
+            "n": 6
+          }
+        },
+        "math": "P=6\\cdot 6.9=41.4"
+      },
+      {
+        "message": {
+          "key": "rpoly.step.area"
+        },
+        "math": "A=\\frac{41.4\\cdot 6}{2}=124.2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.regular-polygon-area/L2/golden/1/open",
+    "generator": "geometry.regular-polygon-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "regular-polygon",
+      "apothem",
+      "perimeter"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "rpoly.from-perimeter.2",
+      "params": {
+        "n": 10,
+        "P": "150",
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -32.538,
+        "xMax": 32.538,
+        "yMin": -31.35,
+        "yMax": 31.35
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rpoly.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -7.5,
+              "y": -23.083
+            },
+            {
+              "x": 7.5,
+              "y": -23.083
+            },
+            {
+              "x": 19.635,
+              "y": -14.266
+            },
+            {
+              "x": 24.271,
+              "y": 0
+            },
+            {
+              "x": 19.635,
+              "y": 14.266
+            },
+            {
+              "x": 7.5,
+              "y": 23.083
+            },
+            {
+              "x": -7.5,
+              "y": 23.083
+            },
+            {
+              "x": -19.635,
+              "y": 14.266
+            },
+            {
+              "x": -24.271,
+              "y": 0
+            },
+            {
+              "x": -19.635,
+              "y": -14.266
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": -23.083
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -27.16
+          },
+          "text": "s",
+          "role": "a",
+          "size": 13
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.456,
+            "y": -11.541
+          },
+          "text": "23.1 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 23.1,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "from-perimeter",
+      "n": 10,
+      "s": "15",
+      "a": "23.1",
+      "P": "150"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3465,
+        "den": 2
+      },
+      "display": "1732.5",
+      "math": "1732.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1559.25",
+        "math": "1559.25",
+        "errorType": "rpoly-sides-miscounted"
+      },
+      {
+        "display": "173.25",
+        "math": "173.25",
+        "errorType": "rpoly-side-not-perimeter"
+      },
+      {
+        "display": "173.1",
+        "math": "173.1",
+        "errorType": "rpoly-added"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rpoly.area"
+      },
+      "rpoly-sides-miscounted": {
+        "key": "hint.rpoly-sides-miscounted"
+      },
+      "rpoly-side-not-perimeter": {
+        "key": "hint.rpoly-side-not-perimeter"
+      },
+      "rpoly-added": {
+        "key": "hint.rpoly-added"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rpoly.step.perimeter",
+          "params": {
+            "n": 10
+          }
+        },
+        "math": "P=10\\cdot 15=150"
+      },
+      {
+        "message": {
+          "key": "rpoly.step.area"
+        },
+        "math": "A=\\frac{150\\cdot 23.1}{2}=1732.5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.regular-polygon-area/L2/golden/2/open",
+    "generator": "geometry.regular-polygon-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "regular-polygon",
+      "apothem",
+      "perimeter"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "rpoly.from-perimeter.2",
+      "params": {
+        "n": 6,
+        "P": "42",
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -9.74,
+        "xMax": 9.74,
+        "yMin": -8.802,
+        "yMax": 8.802
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rpoly.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -3.5,
+              "y": -6.062
+            },
+            {
+              "x": 3.5,
+              "y": -6.062
+            },
+            {
+              "x": 7,
+              "y": 0
+            },
+            {
+              "x": 3.5,
+              "y": 6.062
+            },
+            {
+              "x": -3.5,
+              "y": 6.062
+            },
+            {
+              "x": -7,
+              "y": 0
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": -6.062
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -7.238
+          },
+          "text": "s",
+          "role": "a",
+          "size": 13
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.42,
+            "y": -3.031
+          },
+          "text": "6.1 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 6.1,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "from-perimeter",
+      "n": 6,
+      "s": "7",
+      "a": "6.1",
+      "P": "42"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1281,
+        "den": 10
+      },
+      "display": "128.1",
+      "math": "128.1",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "106.75",
+        "math": "106.75",
+        "errorType": "rpoly-sides-miscounted"
+      },
+      {
+        "display": "256.2",
+        "math": "256.2",
+        "errorType": "rpoly-no-half"
+      },
+      {
+        "display": "21.35",
+        "math": "21.35",
+        "errorType": "rpoly-side-not-perimeter"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rpoly.area"
+      },
+      "rpoly-sides-miscounted": {
+        "key": "hint.rpoly-sides-miscounted"
+      },
+      "rpoly-no-half": {
+        "key": "hint.rpoly-no-half"
+      },
+      "rpoly-side-not-perimeter": {
+        "key": "hint.rpoly-side-not-perimeter"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rpoly.step.perimeter",
+          "params": {
+            "n": 6
+          }
+        },
+        "math": "P=6\\cdot 7=42"
+      },
+      {
+        "message": {
+          "key": "rpoly.step.area"
+        },
+        "math": "A=\\frac{42\\cdot 6.1}{2}=128.1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.regular-polygon-area/L2/golden/3/open",
+    "generator": "geometry.regular-polygon-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "regular-polygon",
+      "apothem",
+      "perimeter"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "rpoly.from-perimeter.2",
+      "params": {
+        "n": 7,
+        "P": "231",
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -49.439,
+        "xMax": 49.439,
+        "yMin": -46.627,
+        "yMax": 50.393
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rpoly.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -16.5,
+              "y": -34.263
+            },
+            {
+              "x": 16.5,
+              "y": -34.263
+            },
+            {
+              "x": 37.075,
+              "y": -8.462
+            },
+            {
+              "x": 29.732,
+              "y": 23.71
+            },
+            {
+              "x": 0,
+              "y": 38.029
+            },
+            {
+              "x": -29.732,
+              "y": 23.71
+            },
+            {
+              "x": -37.075,
+              "y": -8.462
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": -34.263
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -40.651
+          },
+          "text": "s",
+          "role": "a",
+          "size": 13
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.282,
+            "y": -17.131
+          },
+          "text": "34.3 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 34.3,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "from-perimeter",
+      "n": 7,
+      "s": "33",
+      "a": "34.3",
+      "P": "231"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 79233,
+        "den": 20
+      },
+      "display": "3961.65",
+      "math": "3961.65",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3395.7",
+        "math": "3395.7",
+        "errorType": "rpoly-sides-miscounted"
+      },
+      {
+        "display": "265.3",
+        "math": "265.3",
+        "errorType": "rpoly-added"
+      },
+      {
+        "display": "7923.3",
+        "math": "7923.3",
+        "errorType": "rpoly-no-half"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rpoly.area"
+      },
+      "rpoly-sides-miscounted": {
+        "key": "hint.rpoly-sides-miscounted"
+      },
+      "rpoly-added": {
+        "key": "hint.rpoly-added"
+      },
+      "rpoly-no-half": {
+        "key": "hint.rpoly-no-half"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rpoly.step.perimeter",
+          "params": {
+            "n": 7
+          }
+        },
+        "math": "P=7\\cdot 33=231"
+      },
+      {
+        "message": {
+          "key": "rpoly.step.area"
+        },
+        "math": "A=\\frac{231\\cdot 34.3}{2}=3961.65"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.regular-polygon-area/L3/golden/1/open",
+    "generator": "geometry.regular-polygon-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "regular-polygon",
+      "apothem",
+      "perimeter"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "rpoly.find-apothem.1",
+      "params": {
+        "n": 5,
+        "A": "336",
+        "s": "14",
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -15.45,
+        "xMax": 15.45,
+        "yMin": -13.759,
+        "yMax": 16.033
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rpoly.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -7,
+              "y": -9.635
+            },
+            {
+              "x": 7,
+              "y": -9.635
+            },
+            {
+              "x": 11.326,
+              "y": 3.68
+            },
+            {
+              "x": 0,
+              "y": 11.909
+            },
+            {
+              "x": -11.326,
+              "y": 3.68
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": -9.635
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -11.635
+          },
+          "text": "14 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 14,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.715,
+            "y": -4.817
+          },
+          "text": "a",
+          "role": "a",
+          "size": 13,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-apothem",
+      "n": 5,
+      "s": "14",
+      "A": "336"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 48,
+        "den": 5
+      },
+      "display": "9.6",
+      "math": "9.6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "rpoly-sides-miscounted"
+      },
+      {
+        "display": "4.8",
+        "math": "4.8",
+        "errorType": "rpoly-no-half"
+      },
+      {
+        "display": "48",
+        "math": "48",
+        "errorType": "rpoly-side-not-perimeter"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rpoly.find-apothem"
+      },
+      "rpoly-sides-miscounted": {
+        "key": "hint.rpoly-sides-miscounted"
+      },
+      "rpoly-no-half": {
+        "key": "hint.rpoly-no-half"
+      },
+      "rpoly-side-not-perimeter": {
+        "key": "hint.rpoly-side-not-perimeter"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rpoly.step.perimeter",
+          "params": {
+            "n": 5
+          }
+        },
+        "math": "P=5\\cdot 14=70"
+      },
+      {
+        "message": {
+          "key": "rpoly.step.solve-apothem"
+        },
+        "math": "a=\\frac{2\\cdot 336}{70}=9.6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.regular-polygon-area/L3/golden/2/open",
+    "generator": "geometry.regular-polygon-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "regular-polygon",
+      "apothem",
+      "perimeter"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "rpoly.find-apothem.1",
+      "params": {
+        "n": 7,
+        "A": "3718.4",
+        "s": "32",
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -47.957,
+        "xMax": 47.957,
+        "yMin": -45.229,
+        "yMax": 48.881
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rpoly.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -16,
+              "y": -33.224
+            },
+            {
+              "x": 16,
+              "y": -33.224
+            },
+            {
+              "x": 35.952,
+              "y": -8.206
+            },
+            {
+              "x": 28.831,
+              "y": 22.992
+            },
+            {
+              "x": 0,
+              "y": 36.876
+            },
+            {
+              "x": -28.831,
+              "y": 22.992
+            },
+            {
+              "x": -35.952,
+              "y": -8.206
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": -33.224
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -39.42
+          },
+          "text": "32 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 32,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.213,
+            "y": -16.612
+          },
+          "text": "a",
+          "role": "a",
+          "size": 13,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-apothem",
+      "n": 7,
+      "s": "32",
+      "A": "3718.4"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 166,
+        "den": 5
+      },
+      "display": "33.2",
+      "math": "33.2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "232.4",
+        "math": "232.4",
+        "errorType": "rpoly-side-not-perimeter"
+      },
+      {
+        "display": "16.6",
+        "math": "16.6",
+        "errorType": "rpoly-no-half"
+      },
+      {
+        "display": "32.2",
+        "math": "32.2",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rpoly.find-apothem"
+      },
+      "rpoly-side-not-perimeter": {
+        "key": "hint.rpoly-side-not-perimeter"
+      },
+      "rpoly-no-half": {
+        "key": "hint.rpoly-no-half"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rpoly.step.perimeter",
+          "params": {
+            "n": 7
+          }
+        },
+        "math": "P=7\\cdot 32=224"
+      },
+      {
+        "message": {
+          "key": "rpoly.step.solve-apothem"
+        },
+        "math": "a=\\frac{2\\cdot 3718.4}{224}=33.2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.regular-polygon-area/L3/golden/3/open",
+    "generator": "geometry.regular-polygon-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "regular-polygon",
+      "apothem",
+      "perimeter"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "rpoly.find-apothem.1",
+      "params": {
+        "n": 6,
+        "A": "3369.6",
+        "s": "36",
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -48.02,
+        "xMax": 48.02,
+        "yMin": -43.197,
+        "yMax": 43.197
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rpoly.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -18,
+              "y": -31.177
+            },
+            {
+              "x": 18,
+              "y": -31.177
+            },
+            {
+              "x": 36,
+              "y": 0
+            },
+            {
+              "x": 18,
+              "y": 31.177
+            },
+            {
+              "x": -18,
+              "y": 31.177
+            },
+            {
+              "x": -36,
+              "y": 0
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": -31.177
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -37.225
+          },
+          "text": "36 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 36,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.16,
+            "y": -15.588
+          },
+          "text": "a",
+          "role": "a",
+          "size": 13,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-apothem",
+      "n": 6,
+      "s": "36",
+      "A": "3369.6"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 156,
+        "den": 5
+      },
+      "display": "31.2",
+      "math": "31.2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "15.6",
+        "math": "15.6",
+        "errorType": "rpoly-no-half"
+      },
+      {
+        "display": "187.2",
+        "math": "187.2",
+        "errorType": "rpoly-side-not-perimeter"
+      },
+      {
+        "display": "37.44",
+        "math": "37.44",
+        "errorType": "rpoly-sides-miscounted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rpoly.find-apothem"
+      },
+      "rpoly-no-half": {
+        "key": "hint.rpoly-no-half"
+      },
+      "rpoly-side-not-perimeter": {
+        "key": "hint.rpoly-side-not-perimeter"
+      },
+      "rpoly-sides-miscounted": {
+        "key": "hint.rpoly-sides-miscounted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rpoly.step.perimeter",
+          "params": {
+            "n": 6
+          }
+        },
+        "math": "P=6\\cdot 36=216"
+      },
+      {
+        "message": {
+          "key": "rpoly.step.solve-apothem"
+        },
+        "math": "a=\\frac{2\\cdot 3369.6}{216}=31.2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.regular-polygon-area/L4/golden/1/open",
+    "generator": "geometry.regular-polygon-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "regular-polygon",
+      "apothem",
+      "perimeter"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "rpoly.find-side.2",
+      "params": {
+        "n": 6,
+        "A": "23.4",
+        "a": "2.6",
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.46,
+        "xMax": 4.46,
+        "yMin": -4.058,
+        "yMax": 4.058
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rpoly.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -1.5,
+              "y": -2.598
+            },
+            {
+              "x": 1.5,
+              "y": -2.598
+            },
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 1.5,
+              "y": 2.598
+            },
+            {
+              "x": -1.5,
+              "y": 2.598
+            },
+            {
+              "x": -3,
+              "y": 0
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": -2.598
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -3.102
+          },
+          "text": "s",
+          "role": "a",
+          "size": 13
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.18,
+            "y": -1.299
+          },
+          "text": "2.6 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 2.6,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-side",
+      "n": 6,
+      "a": "2.6",
+      "A": "23.4"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 1
+      },
+      "display": "3",
+      "math": "3",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3.6",
+        "math": "3.6",
+        "errorType": "rpoly-sides-miscounted"
+      },
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "rpoly-perimeter-not-side"
+      },
+      {
+        "display": "1.5",
+        "math": "1.5",
+        "errorType": "rpoly-no-half"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rpoly.find-side"
+      },
+      "rpoly-sides-miscounted": {
+        "key": "hint.rpoly-sides-miscounted"
+      },
+      "rpoly-perimeter-not-side": {
+        "key": "hint.rpoly-perimeter-not-side"
+      },
+      "rpoly-no-half": {
+        "key": "hint.rpoly-no-half"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rpoly.step.solve-perimeter"
+        },
+        "math": "P=\\frac{2\\cdot 23.4}{2.6}=18"
+      },
+      {
+        "message": {
+          "key": "rpoly.step.side",
+          "params": {
+            "n": 6
+          }
+        },
+        "math": "s=\\frac{18}{6}=3"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.regular-polygon-area/L4/golden/2/open",
+    "generator": "geometry.regular-polygon-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "regular-polygon",
+      "apothem",
+      "perimeter"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "rpoly.find-side.2",
+      "params": {
+        "n": 6,
+        "A": "667.2",
+        "a": "13.9",
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -21.62,
+        "xMax": 21.62,
+        "yMin": -19.476,
+        "yMax": 19.476
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rpoly.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -8,
+              "y": -13.856
+            },
+            {
+              "x": 8,
+              "y": -13.856
+            },
+            {
+              "x": 16,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 13.856
+            },
+            {
+              "x": -8,
+              "y": 13.856
+            },
+            {
+              "x": -16,
+              "y": 0
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": -13.856
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -16.544
+          },
+          "text": "s",
+          "role": "a",
+          "size": 13
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.96,
+            "y": -6.928
+          },
+          "text": "13.9 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 13.9,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-side",
+      "n": 6,
+      "a": "13.9",
+      "A": "667.2"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 16,
+        "den": 1
+      },
+      "display": "16",
+      "math": "16",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "19.2",
+        "math": "19.2",
+        "errorType": "rpoly-sides-miscounted"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "rpoly-no-half"
+      },
+      {
+        "display": "96",
+        "math": "96",
+        "errorType": "rpoly-perimeter-not-side"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rpoly.find-side"
+      },
+      "rpoly-sides-miscounted": {
+        "key": "hint.rpoly-sides-miscounted"
+      },
+      "rpoly-no-half": {
+        "key": "hint.rpoly-no-half"
+      },
+      "rpoly-perimeter-not-side": {
+        "key": "hint.rpoly-perimeter-not-side"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rpoly.step.solve-perimeter"
+        },
+        "math": "P=\\frac{2\\cdot 667.2}{13.9}=96"
+      },
+      {
+        "message": {
+          "key": "rpoly.step.side",
+          "params": {
+            "n": 6
+          }
+        },
+        "math": "s=\\frac{96}{6}=16"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.regular-polygon-area/L4/golden/3/open",
+    "generator": "geometry.regular-polygon-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "regular-polygon",
+      "apothem",
+      "perimeter"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "rpoly.find-side.2",
+      "params": {
+        "n": 10,
+        "A": "929.5",
+        "a": "16.9",
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -23.993,
+        "xMax": 23.993,
+        "yMin": -23.122,
+        "yMax": 23.122
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rpoly.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -5.5,
+              "y": -16.927
+            },
+            {
+              "x": 5.5,
+              "y": -16.927
+            },
+            {
+              "x": 14.399,
+              "y": -10.462
+            },
+            {
+              "x": 17.798,
+              "y": 0
+            },
+            {
+              "x": 14.399,
+              "y": 10.462
+            },
+            {
+              "x": 5.5,
+              "y": 16.927
+            },
+            {
+              "x": -5.5,
+              "y": 16.927
+            },
+            {
+              "x": -14.399,
+              "y": 10.462
+            },
+            {
+              "x": -17.798,
+              "y": 0
+            },
+            {
+              "x": -14.399,
+              "y": -10.462
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": -16.927
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -19.917
+          },
+          "text": "s",
+          "role": "a",
+          "size": 13
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.068,
+            "y": -8.464
+          },
+          "text": "16.9 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 16.9,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-side",
+      "n": 10,
+      "a": "16.9",
+      "A": "929.5"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 11,
+        "den": 1
+      },
+      "display": "11",
+      "math": "11",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "110",
+        "math": "110",
+        "errorType": "rpoly-perimeter-not-side"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "rpoly-sides-miscounted"
+      },
+      {
+        "display": "5.5",
+        "math": "5.5",
+        "errorType": "rpoly-no-half"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rpoly.find-side"
+      },
+      "rpoly-perimeter-not-side": {
+        "key": "hint.rpoly-perimeter-not-side"
+      },
+      "rpoly-sides-miscounted": {
+        "key": "hint.rpoly-sides-miscounted"
+      },
+      "rpoly-no-half": {
+        "key": "hint.rpoly-no-half"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rpoly.step.solve-perimeter"
+        },
+        "math": "P=\\frac{2\\cdot 929.5}{16.9}=110"
+      },
+      {
+        "message": {
+          "key": "rpoly.step.side",
+          "params": {
+            "n": 10
+          }
+        },
+        "math": "s=\\frac{110}{10}=11"
+      }
+    ]
+  }
+]
