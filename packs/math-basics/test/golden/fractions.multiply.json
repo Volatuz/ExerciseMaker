@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -87,7 +87,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -162,7 +162,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -237,7 +237,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -312,7 +312,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -393,7 +393,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -468,7 +468,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -549,7 +549,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -624,7 +624,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -689,6 +689,504 @@
           "key": "frac.mul.step.multiply"
         },
         "math": "\\frac{(-1)\\times 4\\times 1}{7\\times 9\\times 7}=-\\frac{4}{441}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.multiply/L3/golden/1/open",
+    "generator": "fractions.multiply",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.4"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "\\frac{23}{40}\\times \\frac{43}{23}",
+    "params": {
+      "kind": "cancel",
+      "expr": "(23/40)*(43/23)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 43,
+        "den": 40
+      },
+      "display": "43/40",
+      "math": "\\frac{43}{40}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "529/1720",
+        "math": "\\frac{529}{1720}",
+        "errorType": "frac-cross-multiplied"
+      },
+      {
+        "display": "22/21",
+        "math": "\\frac{22}{21}",
+        "errorType": "frac-added-across"
+      },
+      {
+        "display": "−43/40",
+        "math": "-\\frac{43}{40}",
+        "errorType": "frac-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mul"
+      },
+      "frac-cross-multiplied": {
+        "key": "hint.frac-cross-multiplied"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mul.step.cancel",
+          "params": {
+            "g": 23
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "\\frac{23\\times 43}{40\\times 23}=\\frac{43}{40}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.multiply/L3/golden/2/open",
+    "generator": "fractions.multiply",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.4"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "\\frac{21}{20}\\times \\frac{40}{43}",
+    "params": {
+      "kind": "cancel",
+      "expr": "(21/20)*(40/43)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 42,
+        "den": 43
+      },
+      "display": "42/43",
+      "math": "\\frac{42}{43}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−42/43",
+        "math": "-\\frac{42}{43}",
+        "errorType": "frac-sign"
+      },
+      {
+        "display": "903/800",
+        "math": "\\frac{903}{800}",
+        "errorType": "frac-cross-multiplied"
+      },
+      {
+        "display": "61/63",
+        "math": "\\frac{61}{63}",
+        "errorType": "frac-added-across"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mul"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      },
+      "frac-cross-multiplied": {
+        "key": "hint.frac-cross-multiplied"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mul.step.cancel",
+          "params": {
+            "g": 20
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "\\frac{21\\times 40}{20\\times 43}=\\frac{42}{43}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.multiply/L3/golden/3/open",
+    "generator": "fractions.multiply",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.4"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "\\frac{4}{15}\\times \\frac{39}{20}",
+    "params": {
+      "kind": "cancel",
+      "expr": "(4/15)*(39/20)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 13,
+        "den": 25
+      },
+      "display": "13/25",
+      "math": "\\frac{13}{25}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "43/35",
+        "math": "\\frac{43}{35}",
+        "errorType": "frac-added-across"
+      },
+      {
+        "display": "−13/25",
+        "math": "-\\frac{13}{25}",
+        "errorType": "frac-sign"
+      },
+      {
+        "display": "16/117",
+        "math": "\\frac{16}{117}",
+        "errorType": "frac-divided-instead"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mul"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      },
+      "frac-divided-instead": {
+        "key": "hint.frac-divided-instead"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mul.step.cancel",
+          "params": {
+            "g": 12
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "\\frac{4\\times 39}{15\\times 20}=\\frac{13}{25}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.multiply/L4/golden/1/open",
+    "generator": "fractions.multiply",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.4"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "-\\frac{31}{11}\\times \\frac{21}{58}\\times \\frac{33}{7}",
+    "params": {
+      "kind": "cancel",
+      "expr": "(-31/11)*(21/58)*(33/7)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -279,
+        "den": 58
+      },
+      "display": "−279/58",
+      "math": "-\\frac{279}{58}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−1798/231",
+        "math": "-\\frac{1798}{231}",
+        "errorType": "frac-divided-instead"
+      },
+      {
+        "display": "279/58",
+        "math": "\\frac{279}{58}",
+        "errorType": "frac-sign"
+      },
+      {
+        "display": "23/76",
+        "math": "\\frac{23}{76}",
+        "errorType": "frac-added-across"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mul"
+      },
+      "frac-divided-instead": {
+        "key": "hint.frac-divided-instead"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mul.step.cancel",
+          "params": {
+            "g": 77
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "\\frac{(-31)\\times 21\\times 33}{11\\times 58\\times 7}=-\\frac{279}{58}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.multiply/L4/golden/2/open",
+    "generator": "fractions.multiply",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.4"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "-\\frac{23}{6}\\times \\left(-\\frac{23}{30}\\right)\\times \\frac{33}{23}",
+    "params": {
+      "kind": "cancel",
+      "expr": "(-23/6)*(-23/30)*(33/23)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 253,
+        "den": 60
+      },
+      "display": "253/60",
+      "math": "\\frac{253}{60}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−253/60",
+        "math": "-\\frac{253}{60}",
+        "errorType": "frac-sign"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "frac-divided-instead"
+      },
+      {
+        "display": "−13/59",
+        "math": "-\\frac{13}{59}",
+        "errorType": "frac-added-across"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mul"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      },
+      "frac-divided-instead": {
+        "key": "hint.frac-divided-instead"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mul.step.cancel",
+          "params": {
+            "g": 69
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "\\frac{(-23)\\times (-23)\\times 33}{6\\times 30\\times 23}=\\frac{253}{60}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.multiply/L4/golden/3/open",
+    "generator": "fractions.multiply",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.B.4"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "-\\frac{55}{14}\\times \\left(-\\frac{42}{5}\\right)\\times \\left(-\\frac{35}{22}\\right)",
+    "params": {
+      "kind": "cancel",
+      "expr": "(-55/14)*(-42/5)*(-35/22)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -105,
+        "den": 2
+      },
+      "display": "−105/2",
+      "math": "-\\frac{105}{2}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "275/588",
+        "math": "\\frac{275}{588}",
+        "errorType": "frac-divided-instead"
+      },
+      {
+        "display": "−132/41",
+        "math": "-\\frac{132}{41}",
+        "errorType": "frac-added-across"
+      },
+      {
+        "display": "105/2",
+        "math": "\\frac{105}{2}",
+        "errorType": "frac-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.mul"
+      },
+      "frac-divided-instead": {
+        "key": "hint.frac-divided-instead"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      },
+      "frac-sign": {
+        "key": "hint.frac-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.mul.step.cancel",
+          "params": {
+            "g": 770
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.mul.step.multiply"
+        },
+        "math": "\\frac{(-55)\\times (-42)\\times (-35)}{14\\times 5\\times 22}=-\\frac{105}{2}"
       }
     ]
   }

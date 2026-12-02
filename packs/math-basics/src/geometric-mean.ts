@@ -1,6 +1,6 @@
 import { defineExercise, OPEN_FIRST } from "@exammaker/core";
 import type { Level, Rng } from "@exammaker/core";
-import { allEqual, arithmeticMean, drawValues, meanBody } from "./means-common.js";
+import { allEqual, arithmeticMean, drawFineValues, drawValues, meanBody } from "./means-common.js";
 import type { MeanCandidate } from "./means-common.js";
 
 const PROMPT_VARIANTS = 4;
@@ -32,6 +32,8 @@ function generate({ rng, level }: { rng: Rng; level: Level }) {
     if (!drawn) return null;
     values = drawn.values;
     exactInteger = drawn.g;
+  } else if (level >= 3) {
+    values = drawFineValues(rng, level, level === 3 ? rng.int(5, 6) : rng.int(6, 8), 2, 50);
   } else {
     const count = level === 1 ? rng.int(3, 4) : rng.int(5, 6);
     values = drawValues(rng, level, count, 2, level === 1 ? 30 : 50);
@@ -55,7 +57,7 @@ function generate({ rng, level }: { rng: Rng; level: Level }) {
     rng, level, name: "geometric", promptVariants: PROMPT_VARIANTS, values, exact, exactInteger, mistakes,
     steps: [
       { message: { key: "means.geometric.step.formula" }, math: "G=\\sqrt[n]{x_1\\cdot x_2\\cdots x_n}" },
-      { message: { key: "means.step.substitute", params: { count: n } }, math: `G=\\sqrt[${n}]{${values.map(String).join("\\cdot ")}}=\\sqrt[${n}]{${+product.toPrecision(12)}}` },
+      { message: { key: "means.step.substitute", params: { count: n } }, math: `G=\\sqrt[${n}]{${values.map(String).join("\\cdot ")}}${level >= 3 ? `\\approx\\sqrt[${n}]{${+product.toPrecision(10)}}` : `=\\sqrt[${n}]{${+product.toPrecision(12)}}`}` },
     ],
   });
 }
@@ -66,8 +68,8 @@ export const geometricMean = defineExercise({
   tags: ["mean", "geometric-mean", "descriptive-statistics"],
   curriculum: [],
   description:
-    "Geometric mean of a data set. Level 0: two or three whole numbers built so the mean is an exact integer; level 1: three or four values, rounded to two decimals; level 2: five or six values, some with one decimal place, rounded to two decimals.",
-  levels: 3,
+    "Geometric mean of a data set. Level 0: two or three whole numbers built so the mean is an exact integer; level 1: three or four values, rounded to two decimals; level 2: five or six values, some with one decimal place, rounded to two decimals; level 3: five or six values with tenths and hundredths, rounded to thousandths; level 4: six to eight values with hundredths, rounded to ten-thousandths.",
+  levels: 5,
   formats: OPEN_FIRST,
   generate,
 });

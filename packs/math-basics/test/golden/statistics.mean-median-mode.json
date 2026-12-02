@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 2,
+    "levels": 4,
     "format": "open",
     "topic": "statistics.descriptive",
     "tags": [
@@ -133,7 +133,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 2,
+    "levels": 4,
     "format": "open",
     "topic": "statistics.descriptive",
     "tags": [
@@ -260,7 +260,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 2,
+    "levels": 4,
     "format": "open",
     "topic": "statistics.descriptive",
     "tags": [
@@ -387,7 +387,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 2,
+    "levels": 4,
     "format": "open",
     "topic": "statistics.descriptive",
     "tags": [
@@ -516,7 +516,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 2,
+    "levels": 4,
     "format": "open",
     "topic": "statistics.descriptive",
     "tags": [
@@ -647,7 +647,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 2,
+    "levels": 4,
     "format": "open",
     "topic": "statistics.descriptive",
     "tags": [
@@ -765,6 +765,804 @@
           "key": "central.step.mode",
           "params": {
             "value": 30,
+            "count": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.mean-median-mode/L2/golden/1/open",
+    "generator": "statistics.mean-median-mode",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 4,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "mmm.prompt.3",
+      "params": {
+        "data": "56; 3.3; 90.7; 4.5; 69.3; 18.9; 56; 28; 6.2; 27.6"
+      }
+    },
+    "params": {
+      "kind": "even",
+      "data": [
+        56,
+        3.3,
+        90.7,
+        4.5,
+        69.3,
+        18.9,
+        56,
+        28,
+        6.2,
+        27.6
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 721,
+              "den": 20
+            },
+            "display": "36.05",
+            "math": "36.05",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 139,
+              "den": 5
+            },
+            "display": "27.8",
+            "math": "27.8",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 56,
+              "den": 1
+            },
+            "display": "56",
+            "math": "56",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.mmm"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 10
+          }
+        },
+        "math": "\\bar{x}=\\frac{56+3.3+90.7+4.5+69.3+18.9+56+28+6.2+27.6}{10}=\\frac{360.5}{10}=36.05"
+      },
+      {
+        "message": {
+          "key": "central.step.sort"
+        },
+        "math": "3.3;\\ 4.5;\\ 6.2;\\ 18.9;\\ 27.6;\\ 28;\\ 56;\\ 56;\\ 69.3;\\ 90.7"
+      },
+      {
+        "message": {
+          "key": "central.step.median.even",
+          "params": {
+            "a": 5,
+            "b": 6
+          }
+        },
+        "math": "\\tilde{x}=\\frac{27.6+28}{2}=27.8"
+      },
+      {
+        "message": {
+          "key": "central.step.mode",
+          "params": {
+            "value": "56",
+            "count": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.mean-median-mode/L2/golden/2/open",
+    "generator": "statistics.mean-median-mode",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 4,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "mmm.prompt.3",
+      "params": {
+        "data": "12.7; 52.4; 80.4; 34.1; 6.2; 29.6; 71.8; 82.9; 6.2; 6.2"
+      }
+    },
+    "params": {
+      "kind": "even",
+      "data": [
+        12.7,
+        52.4,
+        80.4,
+        34.1,
+        6.2,
+        29.6,
+        71.8,
+        82.9,
+        6.2,
+        6.2
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 153,
+              "den": 4
+            },
+            "display": "38.25",
+            "math": "38.25",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 637,
+              "den": 20
+            },
+            "display": "31.85",
+            "math": "31.85",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 31,
+              "den": 5
+            },
+            "display": "6.2",
+            "math": "6.2",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.mmm"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 10
+          }
+        },
+        "math": "\\bar{x}=\\frac{12.7+52.4+80.4+34.1+6.2+29.6+71.8+82.9+6.2+6.2}{10}=\\frac{382.5}{10}=38.25"
+      },
+      {
+        "message": {
+          "key": "central.step.sort"
+        },
+        "math": "6.2;\\ 6.2;\\ 6.2;\\ 12.7;\\ 29.6;\\ 34.1;\\ 52.4;\\ 71.8;\\ 80.4;\\ 82.9"
+      },
+      {
+        "message": {
+          "key": "central.step.median.even",
+          "params": {
+            "a": 5,
+            "b": 6
+          }
+        },
+        "math": "\\tilde{x}=\\frac{29.6+34.1}{2}=31.85"
+      },
+      {
+        "message": {
+          "key": "central.step.mode",
+          "params": {
+            "value": "6.2",
+            "count": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.mean-median-mode/L2/golden/3/open",
+    "generator": "statistics.mean-median-mode",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 4,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "mmm.prompt.3",
+      "params": {
+        "data": "91.2; 29.4; 27.7; 71.3; 69.9; 75.4; 73.5; 48; 48; 10.6"
+      }
+    },
+    "params": {
+      "kind": "even",
+      "data": [
+        91.2,
+        29.4,
+        27.7,
+        71.3,
+        69.9,
+        75.4,
+        73.5,
+        48,
+        48,
+        10.6
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 109,
+              "den": 2
+            },
+            "display": "54.5",
+            "math": "54.5",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1179,
+              "den": 20
+            },
+            "display": "58.95",
+            "math": "58.95",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 48,
+              "den": 1
+            },
+            "display": "48",
+            "math": "48",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.mmm"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 10
+          }
+        },
+        "math": "\\bar{x}=\\frac{91.2+29.4+27.7+71.3+69.9+75.4+73.5+48+48+10.6}{10}=\\frac{545}{10}=54.5"
+      },
+      {
+        "message": {
+          "key": "central.step.sort"
+        },
+        "math": "10.6;\\ 27.7;\\ 29.4;\\ 48;\\ 48;\\ 69.9;\\ 71.3;\\ 73.5;\\ 75.4;\\ 91.2"
+      },
+      {
+        "message": {
+          "key": "central.step.median.even",
+          "params": {
+            "a": 5,
+            "b": 6
+          }
+        },
+        "math": "\\tilde{x}=\\frac{48+69.9}{2}=58.95"
+      },
+      {
+        "message": {
+          "key": "central.step.mode",
+          "params": {
+            "value": "48",
+            "count": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.mean-median-mode/L3/golden/1/open",
+    "generator": "statistics.mean-median-mode",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 4,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "mmm.prompt.1",
+      "params": {
+        "data": "52.71; 71.68; 20.2; 52.71; 52.71; 86.86; 87.18; 27.17; 5.93; 14.61"
+      }
+    },
+    "params": {
+      "kind": "even",
+      "data": [
+        52.71,
+        71.68,
+        20.2,
+        52.71,
+        52.71,
+        86.86,
+        87.18,
+        27.17,
+        5.93,
+        14.61
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5897,
+              "den": 125
+            },
+            "display": "47.176",
+            "math": "47.176",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5271,
+              "den": 100
+            },
+            "display": "52.71",
+            "math": "52.71",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5271,
+              "den": 100
+            },
+            "display": "52.71",
+            "math": "52.71",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.mmm"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 10
+          }
+        },
+        "math": "\\bar{x}=\\frac{52.71+71.68+20.2+52.71+52.71+86.86+87.18+27.17+5.93+14.61}{10}=\\frac{471.76}{10}=47.176"
+      },
+      {
+        "message": {
+          "key": "central.step.sort"
+        },
+        "math": "5.93;\\ 14.61;\\ 20.2;\\ 27.17;\\ 52.71;\\ 52.71;\\ 52.71;\\ 71.68;\\ 86.86;\\ 87.18"
+      },
+      {
+        "message": {
+          "key": "central.step.median.even",
+          "params": {
+            "a": 5,
+            "b": 6
+          }
+        },
+        "math": "\\tilde{x}=\\frac{52.71+52.71}{2}=52.71"
+      },
+      {
+        "message": {
+          "key": "central.step.mode",
+          "params": {
+            "value": "52.71",
+            "count": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.mean-median-mode/L3/golden/2/open",
+    "generator": "statistics.mean-median-mode",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 4,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "mmm.prompt.4",
+      "params": {
+        "data": "18.75; 28.03; 8.45; 24.89; 28.03; 86.81; 28.03; 1.64; 75.87; 75.2"
+      }
+    },
+    "params": {
+      "kind": "even",
+      "data": [
+        18.75,
+        28.03,
+        8.45,
+        24.89,
+        28.03,
+        86.81,
+        28.03,
+        1.64,
+        75.87,
+        75.2
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3757,
+              "den": 100
+            },
+            "display": "37.57",
+            "math": "37.57",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2803,
+              "den": 100
+            },
+            "display": "28.03",
+            "math": "28.03",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2803,
+              "den": 100
+            },
+            "display": "28.03",
+            "math": "28.03",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.mmm"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 10
+          }
+        },
+        "math": "\\bar{x}=\\frac{18.75+28.03+8.45+24.89+28.03+86.81+28.03+1.64+75.87+75.2}{10}=\\frac{375.7}{10}=37.57"
+      },
+      {
+        "message": {
+          "key": "central.step.sort"
+        },
+        "math": "1.64;\\ 8.45;\\ 18.75;\\ 24.89;\\ 28.03;\\ 28.03;\\ 28.03;\\ 75.2;\\ 75.87;\\ 86.81"
+      },
+      {
+        "message": {
+          "key": "central.step.median.even",
+          "params": {
+            "a": 5,
+            "b": 6
+          }
+        },
+        "math": "\\tilde{x}=\\frac{28.03+28.03}{2}=28.03"
+      },
+      {
+        "message": {
+          "key": "central.step.mode",
+          "params": {
+            "value": "28.03",
+            "count": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.mean-median-mode/L3/golden/3/open",
+    "generator": "statistics.mean-median-mode",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 4,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "mmm.prompt.4",
+      "params": {
+        "data": "71.44; 31.35; 78.17; 54.1; 35.15; 18.19; 85.51; 18.19; 6.24; 86.06"
+      }
+    },
+    "params": {
+      "kind": "even",
+      "data": [
+        71.44,
+        31.35,
+        78.17,
+        54.1,
+        35.15,
+        18.19,
+        85.51,
+        18.19,
+        6.24,
+        86.06
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1211,
+              "den": 25
+            },
+            "display": "48.44",
+            "math": "48.44",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 357,
+              "den": 8
+            },
+            "display": "44.625",
+            "math": "44.625",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1819,
+              "den": 100
+            },
+            "display": "18.19",
+            "math": "18.19",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.mmm"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 10
+          }
+        },
+        "math": "\\bar{x}=\\frac{71.44+31.35+78.17+54.1+35.15+18.19+85.51+18.19+6.24+86.06}{10}=\\frac{484.4}{10}=48.44"
+      },
+      {
+        "message": {
+          "key": "central.step.sort"
+        },
+        "math": "6.24;\\ 18.19;\\ 18.19;\\ 31.35;\\ 35.15;\\ 54.1;\\ 71.44;\\ 78.17;\\ 85.51;\\ 86.06"
+      },
+      {
+        "message": {
+          "key": "central.step.median.even",
+          "params": {
+            "a": 5,
+            "b": 6
+          }
+        },
+        "math": "\\tilde{x}=\\frac{35.15+54.1}{2}=44.625"
+      },
+      {
+        "message": {
+          "key": "central.step.mode",
+          "params": {
+            "value": "18.19",
             "count": 2
           }
         }

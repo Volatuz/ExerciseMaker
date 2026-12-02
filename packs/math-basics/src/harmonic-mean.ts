@@ -1,6 +1,6 @@
 import { defineExercise, OPEN_FIRST } from "@exammaker/core";
 import type { Level, Rng } from "@exammaker/core";
-import { allEqual, arithmeticMean, drawValues, meanBody } from "./means-common.js";
+import { allEqual, arithmeticMean, drawFineValues, drawValues, meanBody } from "./means-common.js";
 import type { MeanCandidate } from "./means-common.js";
 
 const PROMPT_VARIANTS = 4;
@@ -29,6 +29,8 @@ function generate({ rng, level }: { rng: Rng; level: Level }) {
     const e = rng.pick(EXACT);
     values = rng.shuffle(e.values);
     exactInteger = e.h;
+  } else if (level >= 3) {
+    values = drawFineValues(rng, level, level === 3 ? rng.int(5, 6) : rng.int(6, 8), 2, 60);
   } else {
     const count = level === 1 ? rng.int(3, 4) : rng.int(5, 6);
     values = drawValues(rng, level, count, 2, level === 1 ? 30 : 60);
@@ -61,8 +63,8 @@ export const harmonicMean = defineExercise({
   tags: ["mean", "harmonic-mean", "descriptive-statistics"],
   curriculum: [],
   description:
-    "Harmonic mean of a data set (for example average speed over equal distances). Level 0: two or three whole numbers whose harmonic mean is an exact integer; level 1: three or four values, rounded to two decimals; level 2: five or six values, some with one decimal place, rounded to two decimals.",
-  levels: 3,
+    "Harmonic mean of a data set (for example average speed over equal distances). Level 0: two or three whole numbers whose harmonic mean is an exact integer; level 1: three or four values, rounded to two decimals; level 2: five or six values, some with one decimal place, rounded to two decimals; level 3: five or six values with tenths and hundredths, rounded to thousandths; level 4: six to eight values with hundredths, rounded to ten-thousandths.",
+  levels: 5,
   formats: OPEN_FIRST,
   generate,
 });

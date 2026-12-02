@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.right-triangles",
     "tags": [
@@ -93,7 +93,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.right-triangles",
     "tags": [
@@ -180,7 +180,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.right-triangles",
     "tags": [
@@ -267,7 +267,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.right-triangles",
     "tags": [
@@ -354,7 +354,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.right-triangles",
     "tags": [
@@ -441,7 +441,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.right-triangles",
     "tags": [
@@ -528,7 +528,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.right-triangles",
     "tags": [
@@ -616,7 +616,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.right-triangles",
     "tags": [
@@ -704,7 +704,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.right-triangles",
     "tags": [
@@ -782,6 +782,570 @@
           "key": "pyth.step.root"
         },
         "math": "c=\\sqrt{3364}=58"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.pythagorean/L3/golden/1/open",
+    "generator": "geometry.pythagorean",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.right-triangles",
+    "tags": [
+      "pythagorean-theorem",
+      "right-triangle",
+      "square-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.7"
+    ],
+    "prompt": {
+      "key": "pyth.prompt.leg.round.1",
+      "params": {
+        "a": "2",
+        "c": "6",
+        "unit": "m",
+        "place": "hundredths"
+      }
+    },
+    "params": {
+      "kind": "leg",
+      "a": "2",
+      "c": "6",
+      "places": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 283,
+        "den": 50
+      },
+      "display": "5.66",
+      "math": "5.66",
+      "equivalence": "decimal",
+      "tolerance": 0.01
+    },
+    "distractors": [
+      {
+        "display": "8.00",
+        "math": "8.00",
+        "errorType": "pyth-added-sides"
+      },
+      {
+        "display": "4.00",
+        "math": "4.00",
+        "errorType": "pyth-subtracted-sides"
+      },
+      {
+        "display": "32.00",
+        "math": "32.00",
+        "errorType": "pyth-no-root"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pyth"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      },
+      "pyth-subtracted-sides": {
+        "key": "hint.pyth-subtracted-sides"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pyth.step.leg"
+        },
+        "math": "b^{2}=c^{2}-a^{2}=6^{2}-2^{2}=36-4=32"
+      },
+      {
+        "message": {
+          "key": "geo.step.round",
+          "params": {
+            "place": "hundredths",
+            "value": "5.66"
+          }
+        },
+        "math": "b=\\sqrt{32}\\approx 5.66"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.pythagorean/L3/golden/2/open",
+    "generator": "geometry.pythagorean",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.right-triangles",
+    "tags": [
+      "pythagorean-theorem",
+      "right-triangle",
+      "square-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.7"
+    ],
+    "prompt": {
+      "key": "pyth.prompt.hypotenuse.round.1",
+      "params": {
+        "a": "28",
+        "b": "4",
+        "unit": "cm",
+        "place": "hundredths"
+      }
+    },
+    "params": {
+      "kind": "hypotenuse",
+      "a": "28",
+      "b": "4",
+      "places": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 707,
+        "den": 25
+      },
+      "display": "28.28",
+      "math": "28.28",
+      "equivalence": "decimal",
+      "tolerance": 0.01
+    },
+    "distractors": [
+      {
+        "display": "32.00",
+        "math": "32.00",
+        "errorType": "pyth-added-sides"
+      },
+      {
+        "display": "800.00",
+        "math": "800.00",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "400.00",
+        "math": "400.00",
+        "errorType": "pyth-halved"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pyth"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "pyth-halved": {
+        "key": "hint.pyth-halved"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pyth.step.hyp"
+        },
+        "math": "c^{2}=a^{2}+b^{2}=28^{2}+4^{2}=784+16=800"
+      },
+      {
+        "message": {
+          "key": "geo.step.round",
+          "params": {
+            "place": "hundredths",
+            "value": "28.28"
+          }
+        },
+        "math": "c=\\sqrt{800}\\approx 28.28"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.pythagorean/L3/golden/3/open",
+    "generator": "geometry.pythagorean",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.right-triangles",
+    "tags": [
+      "pythagorean-theorem",
+      "right-triangle",
+      "square-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.7"
+    ],
+    "prompt": {
+      "key": "pyth.prompt.hypotenuse.round.3",
+      "params": {
+        "a": "7",
+        "b": "3",
+        "unit": "m",
+        "place": "hundredths"
+      }
+    },
+    "params": {
+      "kind": "hypotenuse",
+      "a": "7",
+      "b": "3",
+      "places": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 381,
+        "den": 50
+      },
+      "display": "7.62",
+      "math": "7.62",
+      "equivalence": "decimal",
+      "tolerance": 0.01
+    },
+    "distractors": [
+      {
+        "display": "58.00",
+        "math": "58.00",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "29.00",
+        "math": "29.00",
+        "errorType": "pyth-halved"
+      },
+      {
+        "display": "10.00",
+        "math": "10.00",
+        "errorType": "pyth-added-sides"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pyth"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "pyth-halved": {
+        "key": "hint.pyth-halved"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pyth.step.hyp"
+        },
+        "math": "c^{2}=a^{2}+b^{2}=7^{2}+3^{2}=49+9=58"
+      },
+      {
+        "message": {
+          "key": "geo.step.round",
+          "params": {
+            "place": "hundredths",
+            "value": "7.62"
+          }
+        },
+        "math": "c=\\sqrt{58}\\approx 7.62"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.pythagorean/L4/golden/1/open",
+    "generator": "geometry.pythagorean",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.right-triangles",
+    "tags": [
+      "pythagorean-theorem",
+      "right-triangle",
+      "square-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.7"
+    ],
+    "prompt": {
+      "key": "pyth.prompt.hypotenuse.round.3",
+      "params": {
+        "a": "19.3",
+        "b": "26.7",
+        "unit": "cm",
+        "place": "thousandths"
+      }
+    },
+    "params": {
+      "kind": "hypotenuse",
+      "a": "19.3",
+      "b": "26.7",
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6589,
+        "den": 200
+      },
+      "display": "32.945",
+      "math": "32.945",
+      "equivalence": "decimal",
+      "tolerance": 0.001
+    },
+    "distractors": [
+      {
+        "display": "1085.380",
+        "math": "1085.380",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "46.000",
+        "math": "46.000",
+        "errorType": "pyth-added-sides"
+      },
+      {
+        "display": "542.690",
+        "math": "542.690",
+        "errorType": "pyth-halved"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pyth"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      },
+      "pyth-halved": {
+        "key": "hint.pyth-halved"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pyth.step.hyp"
+        },
+        "math": "c^{2}=a^{2}+b^{2}=19.3^{2}+26.7^{2}=372.49+712.89=1085.38"
+      },
+      {
+        "message": {
+          "key": "geo.step.round",
+          "params": {
+            "place": "thousandths",
+            "value": "32.945"
+          }
+        },
+        "math": "c=\\sqrt{1085.38}\\approx 32.945"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.pythagorean/L4/golden/2/open",
+    "generator": "geometry.pythagorean",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.right-triangles",
+    "tags": [
+      "pythagorean-theorem",
+      "right-triangle",
+      "square-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.7"
+    ],
+    "prompt": {
+      "key": "pyth.prompt.leg.round.1",
+      "params": {
+        "a": "11.8",
+        "c": "17.1",
+        "unit": "m",
+        "place": "thousandths"
+      }
+    },
+    "params": {
+      "kind": "leg",
+      "a": "11.8",
+      "c": "17.1",
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1547,
+        "den": 125
+      },
+      "display": "12.376",
+      "math": "12.376",
+      "equivalence": "decimal",
+      "tolerance": 0.001
+    },
+    "distractors": [
+      {
+        "display": "5.300",
+        "math": "5.300",
+        "errorType": "pyth-subtracted-sides"
+      },
+      {
+        "display": "28.900",
+        "math": "28.900",
+        "errorType": "pyth-added-sides"
+      },
+      {
+        "display": "153.170",
+        "math": "153.170",
+        "errorType": "pyth-no-root"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pyth"
+      },
+      "pyth-subtracted-sides": {
+        "key": "hint.pyth-subtracted-sides"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pyth.step.leg"
+        },
+        "math": "b^{2}=c^{2}-a^{2}=17.1^{2}-11.8^{2}=292.41-139.24=153.17"
+      },
+      {
+        "message": {
+          "key": "geo.step.round",
+          "params": {
+            "place": "thousandths",
+            "value": "12.376"
+          }
+        },
+        "math": "b=\\sqrt{153.17}\\approx 12.376"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.pythagorean/L4/golden/3/open",
+    "generator": "geometry.pythagorean",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.right-triangles",
+    "tags": [
+      "pythagorean-theorem",
+      "right-triangle",
+      "square-root"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.7"
+    ],
+    "prompt": {
+      "key": "pyth.prompt.hypotenuse.round.1",
+      "params": {
+        "a": "3.9",
+        "b": "29.1",
+        "unit": "m",
+        "place": "thousandths"
+      }
+    },
+    "params": {
+      "kind": "hypotenuse",
+      "a": "3.9",
+      "b": "29.1",
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 734,
+        "den": 25
+      },
+      "display": "29.360",
+      "math": "29.360",
+      "equivalence": "decimal",
+      "tolerance": 0.001
+    },
+    "distractors": [
+      {
+        "display": "431.010",
+        "math": "431.010",
+        "errorType": "pyth-halved"
+      },
+      {
+        "display": "862.020",
+        "math": "862.020",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "33.000",
+        "math": "33.000",
+        "errorType": "pyth-added-sides"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pyth"
+      },
+      "pyth-halved": {
+        "key": "hint.pyth-halved"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pyth.step.hyp"
+        },
+        "math": "c^{2}=a^{2}+b^{2}=3.9^{2}+29.1^{2}=15.21+846.81=862.02"
+      },
+      {
+        "message": {
+          "key": "geo.step.round",
+          "params": {
+            "place": "thousandths",
+            "value": "29.36"
+          }
+        },
+        "math": "c=\\sqrt{862.02}\\approx 29.360"
       }
     ]
   }

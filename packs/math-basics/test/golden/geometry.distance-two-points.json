@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "analytic-geometry.distance",
     "tags": [
@@ -147,7 +147,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "analytic-geometry.distance",
     "tags": [
@@ -285,7 +285,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "analytic-geometry.distance",
     "tags": [
@@ -423,7 +423,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "analytic-geometry.distance",
     "tags": [
@@ -564,7 +564,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "analytic-geometry.distance",
     "tags": [
@@ -705,7 +705,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "analytic-geometry.distance",
     "tags": [
@@ -846,7 +846,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "analytic-geometry.distance",
     "tags": [
@@ -987,7 +987,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "analytic-geometry.distance",
     "tags": [
@@ -1128,7 +1128,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "analytic-geometry.distance",
     "tags": [
@@ -1259,6 +1259,930 @@
           "key": "dist.step.formula"
         },
         "math": "d=\\sqrt{9^{2}+12^{2}}=\\sqrt{225}=15"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.distance-two-points/L3/golden/1/open",
+    "generator": "geometry.distance-two-points",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "analytic-geometry.distance",
+    "tags": [
+      "distance",
+      "coordinate-plane",
+      "pythagorean-theorem",
+      "figure"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.8"
+    ],
+    "prompt": {
+      "key": "dist.prompt.round.1",
+      "params": {
+        "a": "A(6, 0)",
+        "b": "B(−1, 9)",
+        "place": "hundredths"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "dist.figure.alt",
+        "params": {
+          "a": "A(6, 0)",
+          "b": "B(−1, 9)"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 6,
+            "y": 0
+          },
+          "to": {
+            "x": -1,
+            "y": 9
+          },
+          "role": "segment"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 0
+          },
+          "label": "A",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -1,
+            "y": 9
+          },
+          "label": "B",
+          "role": "b"
+        }
+      ]
+    },
+    "params": {
+      "a": [
+        6,
+        0
+      ],
+      "b": [
+        -1,
+        9
+      ],
+      "places": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 57,
+        "den": 5
+      },
+      "display": "11.40",
+      "math": "11.40",
+      "equivalence": "decimal",
+      "tolerance": 0.01
+    },
+    "distractors": [
+      {
+        "display": "10.30",
+        "math": "10.30",
+        "errorType": "dist-added-coordinates"
+      },
+      {
+        "display": "130.00",
+        "math": "130.00",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "16.00",
+        "math": "16.00",
+        "errorType": "pyth-added-sides"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dist"
+      },
+      "dist-added-coordinates": {
+        "key": "hint.dist-added-coordinates"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dist.step.differences"
+        },
+        "math": "\\Delta x=-1-6=-7,\\quad \\Delta y=9-0=9"
+      },
+      {
+        "message": {
+          "key": "dist.step.formula"
+        },
+        "math": "d=\\sqrt{(-7)^{2}+9^{2}}=\\sqrt{130}"
+      },
+      {
+        "message": {
+          "key": "geo.step.round",
+          "params": {
+            "place": "hundredths",
+            "value": "11.4"
+          }
+        },
+        "math": "d\\approx 11.40"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.distance-two-points/L3/golden/2/open",
+    "generator": "geometry.distance-two-points",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "analytic-geometry.distance",
+    "tags": [
+      "distance",
+      "coordinate-plane",
+      "pythagorean-theorem",
+      "figure"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.8"
+    ],
+    "prompt": {
+      "key": "dist.prompt.round.3",
+      "params": {
+        "a": "A(5, −6)",
+        "b": "B(−4, −9)",
+        "place": "hundredths"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "dist.figure.alt",
+        "params": {
+          "a": "A(5, −6)",
+          "b": "B(−4, −9)"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 5,
+            "y": -6
+          },
+          "to": {
+            "x": -4,
+            "y": -9
+          },
+          "role": "segment"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": -6
+          },
+          "label": "A",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": -9
+          },
+          "label": "B",
+          "role": "b"
+        }
+      ]
+    },
+    "params": {
+      "a": [
+        5,
+        -6
+      ],
+      "b": [
+        -4,
+        -9
+      ],
+      "places": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 949,
+        "den": 100
+      },
+      "display": "9.49",
+      "math": "9.49",
+      "equivalence": "decimal",
+      "tolerance": 0.01
+    },
+    "distractors": [
+      {
+        "display": "12.00",
+        "math": "12.00",
+        "errorType": "pyth-added-sides"
+      },
+      {
+        "display": "90.00",
+        "math": "90.00",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "15.03",
+        "math": "15.03",
+        "errorType": "dist-added-coordinates"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dist"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "dist-added-coordinates": {
+        "key": "hint.dist-added-coordinates"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dist.step.differences"
+        },
+        "math": "\\Delta x=-4-5=-9,\\quad \\Delta y=-9-(-6)=-3"
+      },
+      {
+        "message": {
+          "key": "dist.step.formula"
+        },
+        "math": "d=\\sqrt{(-9)^{2}+(-3)^{2}}=\\sqrt{90}"
+      },
+      {
+        "message": {
+          "key": "geo.step.round",
+          "params": {
+            "place": "hundredths",
+            "value": "9.49"
+          }
+        },
+        "math": "d\\approx 9.49"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.distance-two-points/L3/golden/3/open",
+    "generator": "geometry.distance-two-points",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "analytic-geometry.distance",
+    "tags": [
+      "distance",
+      "coordinate-plane",
+      "pythagorean-theorem",
+      "figure"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.8"
+    ],
+    "prompt": {
+      "key": "dist.prompt.round.2",
+      "params": {
+        "a": "A(0, −4)",
+        "b": "B(4, 8)",
+        "place": "hundredths"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -9,
+        "xMax": 9,
+        "yMin": -9,
+        "yMax": 9
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "dist.figure.alt",
+        "params": {
+          "a": "A(0, −4)",
+          "b": "B(4, 8)"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": -4
+          },
+          "to": {
+            "x": 4,
+            "y": 8
+          },
+          "role": "segment"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": -4
+          },
+          "label": "A",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": 8
+          },
+          "label": "B",
+          "role": "b"
+        }
+      ]
+    },
+    "params": {
+      "a": [
+        0,
+        -4
+      ],
+      "b": [
+        4,
+        8
+      ],
+      "places": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 253,
+        "den": 20
+      },
+      "display": "12.65",
+      "math": "12.65",
+      "equivalence": "decimal",
+      "tolerance": 0.01
+    },
+    "distractors": [
+      {
+        "display": "5.66",
+        "math": "5.66",
+        "errorType": "dist-added-coordinates"
+      },
+      {
+        "display": "160.00",
+        "math": "160.00",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "16.00",
+        "math": "16.00",
+        "errorType": "pyth-added-sides"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dist"
+      },
+      "dist-added-coordinates": {
+        "key": "hint.dist-added-coordinates"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dist.step.differences"
+        },
+        "math": "\\Delta x=4-0=4,\\quad \\Delta y=8-(-4)=12"
+      },
+      {
+        "message": {
+          "key": "dist.step.formula"
+        },
+        "math": "d=\\sqrt{4^{2}+12^{2}}=\\sqrt{160}"
+      },
+      {
+        "message": {
+          "key": "geo.step.round",
+          "params": {
+            "place": "hundredths",
+            "value": "12.65"
+          }
+        },
+        "math": "d\\approx 12.65"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.distance-two-points/L4/golden/1/open",
+    "generator": "geometry.distance-two-points",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "analytic-geometry.distance",
+    "tags": [
+      "distance",
+      "coordinate-plane",
+      "pythagorean-theorem",
+      "figure"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.8"
+    ],
+    "prompt": {
+      "key": "dist.prompt.round.1",
+      "params": {
+        "a": "A(7, 1)",
+        "b": "B(13, −10)",
+        "place": "thousandths"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -14,
+        "xMax": 14,
+        "yMin": -14,
+        "yMax": 14
+      },
+      "gridStep": 2,
+      "alt": {
+        "key": "dist.figure.alt",
+        "params": {
+          "a": "A(7, 1)",
+          "b": "B(13, −10)"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 7,
+            "y": 1
+          },
+          "to": {
+            "x": 13,
+            "y": -10
+          },
+          "role": "segment"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 7,
+            "y": 1
+          },
+          "label": "A",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 13,
+            "y": -10
+          },
+          "label": "B",
+          "role": "b"
+        }
+      ]
+    },
+    "params": {
+      "a": [
+        7,
+        1
+      ],
+      "b": [
+        13,
+        -10
+      ],
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1253,
+        "den": 100
+      },
+      "display": "12.530",
+      "math": "12.530",
+      "equivalence": "decimal",
+      "tolerance": 0.001
+    },
+    "distractors": [
+      {
+        "display": "157.000",
+        "math": "157.000",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "21.932",
+        "math": "21.932",
+        "errorType": "dist-added-coordinates"
+      },
+      {
+        "display": "17.000",
+        "math": "17.000",
+        "errorType": "pyth-added-sides"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dist"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "dist-added-coordinates": {
+        "key": "hint.dist-added-coordinates"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dist.step.differences"
+        },
+        "math": "\\Delta x=13-7=6,\\quad \\Delta y=-10-1=-11"
+      },
+      {
+        "message": {
+          "key": "dist.step.formula"
+        },
+        "math": "d=\\sqrt{6^{2}+(-11)^{2}}=\\sqrt{157}"
+      },
+      {
+        "message": {
+          "key": "geo.step.round",
+          "params": {
+            "place": "thousandths",
+            "value": "12.53"
+          }
+        },
+        "math": "d\\approx 12.530"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.distance-two-points/L4/golden/2/open",
+    "generator": "geometry.distance-two-points",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "analytic-geometry.distance",
+    "tags": [
+      "distance",
+      "coordinate-plane",
+      "pythagorean-theorem",
+      "figure"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.8"
+    ],
+    "prompt": {
+      "key": "dist.prompt.round.3",
+      "params": {
+        "a": "A(−9, 14)",
+        "b": "B(1, 7)",
+        "place": "thousandths"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -15,
+        "xMax": 15,
+        "yMin": -15,
+        "yMax": 15
+      },
+      "gridStep": 2,
+      "alt": {
+        "key": "dist.figure.alt",
+        "params": {
+          "a": "A(−9, 14)",
+          "b": "B(1, 7)"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -9,
+            "y": 14
+          },
+          "to": {
+            "x": 1,
+            "y": 7
+          },
+          "role": "segment"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -9,
+            "y": 14
+          },
+          "label": "A",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 1,
+            "y": 7
+          },
+          "label": "B",
+          "role": "b"
+        }
+      ]
+    },
+    "params": {
+      "a": [
+        -9,
+        14
+      ],
+      "b": [
+        1,
+        7
+      ],
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 12207,
+        "den": 1000
+      },
+      "display": "12.207",
+      "math": "12.207",
+      "equivalence": "decimal",
+      "tolerance": 0.001
+    },
+    "distractors": [
+      {
+        "display": "149.000",
+        "math": "149.000",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "17.000",
+        "math": "17.000",
+        "errorType": "pyth-added-sides"
+      },
+      {
+        "display": "22.472",
+        "math": "22.472",
+        "errorType": "dist-added-coordinates"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dist"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      },
+      "dist-added-coordinates": {
+        "key": "hint.dist-added-coordinates"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dist.step.differences"
+        },
+        "math": "\\Delta x=1-(-9)=10,\\quad \\Delta y=7-14=-7"
+      },
+      {
+        "message": {
+          "key": "dist.step.formula"
+        },
+        "math": "d=\\sqrt{10^{2}+(-7)^{2}}=\\sqrt{149}"
+      },
+      {
+        "message": {
+          "key": "geo.step.round",
+          "params": {
+            "place": "thousandths",
+            "value": "12.207"
+          }
+        },
+        "math": "d\\approx 12.207"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.distance-two-points/L4/golden/3/open",
+    "generator": "geometry.distance-two-points",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "analytic-geometry.distance",
+    "tags": [
+      "distance",
+      "coordinate-plane",
+      "pythagorean-theorem",
+      "figure"
+    ],
+    "curriculum": [
+      "US.CCSS.8.G.B.8"
+    ],
+    "prompt": {
+      "key": "dist.prompt.round.2",
+      "params": {
+        "a": "A(10, −13)",
+        "b": "B(−3, −1)",
+        "place": "thousandths"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -14,
+        "xMax": 14,
+        "yMin": -14,
+        "yMax": 14
+      },
+      "gridStep": 2,
+      "alt": {
+        "key": "dist.figure.alt",
+        "params": {
+          "a": "A(10, −13)",
+          "b": "B(−3, −1)"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 10,
+            "y": -13
+          },
+          "to": {
+            "x": -3,
+            "y": -1
+          },
+          "role": "segment"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 10,
+            "y": -13
+          },
+          "label": "A",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -3,
+            "y": -1
+          },
+          "label": "B",
+          "role": "b"
+        }
+      ]
+    },
+    "params": {
+      "a": [
+        10,
+        -13
+      ],
+      "b": [
+        -3,
+        -1
+      ],
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4423,
+        "den": 250
+      },
+      "display": "17.692",
+      "math": "17.692",
+      "equivalence": "decimal",
+      "tolerance": 0.001
+    },
+    "distractors": [
+      {
+        "display": "313.000",
+        "math": "313.000",
+        "errorType": "pyth-no-root"
+      },
+      {
+        "display": "15.652",
+        "math": "15.652",
+        "errorType": "dist-added-coordinates"
+      },
+      {
+        "display": "25.000",
+        "math": "25.000",
+        "errorType": "pyth-added-sides"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dist"
+      },
+      "pyth-no-root": {
+        "key": "hint.pyth-no-root"
+      },
+      "dist-added-coordinates": {
+        "key": "hint.dist-added-coordinates"
+      },
+      "pyth-added-sides": {
+        "key": "hint.pyth-added-sides"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dist.step.differences"
+        },
+        "math": "\\Delta x=-3-10=-13,\\quad \\Delta y=-1-(-13)=12"
+      },
+      {
+        "message": {
+          "key": "dist.step.formula"
+        },
+        "math": "d=\\sqrt{(-13)^{2}+12^{2}}=\\sqrt{313}"
+      },
+      {
+        "message": {
+          "key": "geo.step.round",
+          "params": {
+            "place": "thousandths",
+            "value": "17.692"
+          }
+        },
+        "math": "d\\approx 17.692"
       }
     ]
   }

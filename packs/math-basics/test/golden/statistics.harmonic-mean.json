@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.means",
     "tags": [
@@ -98,7 +98,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.means",
     "tags": [
@@ -189,7 +189,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.means",
     "tags": [
@@ -281,7 +281,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.means",
     "tags": [
@@ -384,7 +384,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.means",
     "tags": [
@@ -487,7 +487,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.means",
     "tags": [
@@ -589,7 +589,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.means",
     "tags": [
@@ -693,7 +693,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.means",
     "tags": [
@@ -797,7 +797,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.means",
     "tags": [
@@ -891,6 +891,649 @@
           }
         },
         "math": "\\approx 21.59"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.harmonic-mean/L3/golden/1/open",
+    "generator": "statistics.harmonic-mean",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "harmonic-mean",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.harmonic.prompt.4",
+      "params": {
+        "data": "40.29; 23.6; 26.1; 58.51; 34.71; 12.35",
+        "count": 6,
+        "rounding": "round3"
+      }
+    },
+    "math": "40.29;\\ 23.6;\\ 26.1;\\ 58.51;\\ 34.71;\\ 12.35",
+    "params": {
+      "values": [
+        40.29,
+        23.6,
+        26.1,
+        58.51,
+        34.71,
+        12.35
+      ],
+      "rounded": true,
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1291,
+        "den": 50
+      },
+      "display": "25.820",
+      "math": "25.820",
+      "equivalence": "decimal",
+      "tolerance": 0.001
+    },
+    "distractors": [
+      {
+        "display": "0.039",
+        "math": "0.039",
+        "errorType": "forgot-reciprocal"
+      },
+      {
+        "display": "4.303",
+        "math": "4.303",
+        "errorType": "forgot-to-multiply-by-n"
+      },
+      {
+        "display": "32.593",
+        "math": "32.593",
+        "errorType": "used-arithmetic-mean"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.harmonic"
+      },
+      "forgot-reciprocal": {
+        "key": "hint.forgot-reciprocal"
+      },
+      "forgot-to-multiply-by-n": {
+        "key": "hint.forgot-to-multiply-by-n"
+      },
+      "used-arithmetic-mean": {
+        "key": "hint.used-arithmetic-mean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.harmonic.step.formula"
+        },
+        "math": "H=\\frac{n}{\\frac{1}{x_1}+\\frac{1}{x_2}+\\cdots+\\frac{1}{x_n}}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 6
+          }
+        },
+        "math": "H=\\frac{6}{\\frac{1}{40.29}+\\frac{1}{23.6}+\\frac{1}{26.1}+\\frac{1}{58.51}+\\frac{1}{34.71}+\\frac{1}{12.35}}"
+      },
+      {
+        "message": {
+          "key": "means.step.round-to",
+          "params": {
+            "places": 3,
+            "value": "25.820"
+          }
+        },
+        "math": "\\approx 25.820"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.harmonic-mean/L3/golden/2/open",
+    "generator": "statistics.harmonic-mean",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "harmonic-mean",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.harmonic.prompt.3",
+      "params": {
+        "data": "23.81; 13.4; 17.37; 36.63; 51.2; 56.5",
+        "count": 6,
+        "rounding": "round3"
+      }
+    },
+    "math": "23.81;\\ 13.4;\\ 17.37;\\ 36.63;\\ 51.2;\\ 56.5",
+    "params": {
+      "values": [
+        23.81,
+        13.4,
+        17.37,
+        36.63,
+        51.2,
+        56.5
+      ],
+      "rounded": true,
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 25133,
+        "den": 1000
+      },
+      "display": "25.133",
+      "math": "25.133",
+      "equivalence": "decimal",
+      "tolerance": 0.001
+    },
+    "distractors": [
+      {
+        "display": "0.030",
+        "math": "0.030",
+        "errorType": "reciprocal-of-sum"
+      },
+      {
+        "display": "33.152",
+        "math": "33.152",
+        "errorType": "used-arithmetic-mean"
+      },
+      {
+        "display": "4.189",
+        "math": "4.189",
+        "errorType": "forgot-to-multiply-by-n"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.harmonic"
+      },
+      "reciprocal-of-sum": {
+        "key": "hint.reciprocal-of-sum"
+      },
+      "used-arithmetic-mean": {
+        "key": "hint.used-arithmetic-mean"
+      },
+      "forgot-to-multiply-by-n": {
+        "key": "hint.forgot-to-multiply-by-n"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.harmonic.step.formula"
+        },
+        "math": "H=\\frac{n}{\\frac{1}{x_1}+\\frac{1}{x_2}+\\cdots+\\frac{1}{x_n}}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 6
+          }
+        },
+        "math": "H=\\frac{6}{\\frac{1}{23.81}+\\frac{1}{13.4}+\\frac{1}{17.37}+\\frac{1}{36.63}+\\frac{1}{51.2}+\\frac{1}{56.5}}"
+      },
+      {
+        "message": {
+          "key": "means.step.round-to",
+          "params": {
+            "places": 3,
+            "value": "25.133"
+          }
+        },
+        "math": "\\approx 25.133"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.harmonic-mean/L3/golden/3/open",
+    "generator": "statistics.harmonic-mean",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "harmonic-mean",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.harmonic.prompt.2",
+      "params": {
+        "data": "31.7; 7.11; 16.24; 25.6; 2.49",
+        "count": 5,
+        "rounding": "round3"
+      }
+    },
+    "math": "31.7;\\ 7.11;\\ 16.24;\\ 25.6;\\ 2.49",
+    "params": {
+      "values": [
+        31.7,
+        7.11,
+        16.24,
+        25.6,
+        2.49
+      ],
+      "rounded": true,
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3707,
+        "den": 500
+      },
+      "display": "7.414",
+      "math": "7.414",
+      "equivalence": "decimal",
+      "tolerance": 0.001
+    },
+    "distractors": [
+      {
+        "display": "1.483",
+        "math": "1.483",
+        "errorType": "forgot-to-multiply-by-n"
+      },
+      {
+        "display": "0.135",
+        "math": "0.135",
+        "errorType": "forgot-reciprocal"
+      },
+      {
+        "display": "16.628",
+        "math": "16.628",
+        "errorType": "used-arithmetic-mean"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.harmonic"
+      },
+      "forgot-to-multiply-by-n": {
+        "key": "hint.forgot-to-multiply-by-n"
+      },
+      "forgot-reciprocal": {
+        "key": "hint.forgot-reciprocal"
+      },
+      "used-arithmetic-mean": {
+        "key": "hint.used-arithmetic-mean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.harmonic.step.formula"
+        },
+        "math": "H=\\frac{n}{\\frac{1}{x_1}+\\frac{1}{x_2}+\\cdots+\\frac{1}{x_n}}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 5
+          }
+        },
+        "math": "H=\\frac{5}{\\frac{1}{31.7}+\\frac{1}{7.11}+\\frac{1}{16.24}+\\frac{1}{25.6}+\\frac{1}{2.49}}"
+      },
+      {
+        "message": {
+          "key": "means.step.round-to",
+          "params": {
+            "places": 3,
+            "value": "7.414"
+          }
+        },
+        "math": "\\approx 7.414"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.harmonic-mean/L4/golden/1/open",
+    "generator": "statistics.harmonic-mean",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "harmonic-mean",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.harmonic.prompt.1",
+      "params": {
+        "data": "51.17; 10.13; 4.29; 47.66; 22.13; 8.69; 46.86; 7.04",
+        "count": 8,
+        "rounding": "round4"
+      }
+    },
+    "math": "51.17;\\ 10.13;\\ 4.29;\\ 47.66;\\ 22.13;\\ 8.69;\\ 46.86;\\ 7.04",
+    "params": {
+      "values": [
+        51.17,
+        10.13,
+        4.29,
+        47.66,
+        22.13,
+        8.69,
+        46.86,
+        7.04
+      ],
+      "rounded": true,
+      "places": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7184,
+        "den": 625
+      },
+      "display": "11.4944",
+      "math": "11.4944",
+      "equivalence": "decimal",
+      "tolerance": 0.00009999999999999999
+    },
+    "distractors": [
+      {
+        "display": "1.4368",
+        "math": "1.4368",
+        "errorType": "forgot-to-multiply-by-n"
+      },
+      {
+        "display": "0.0404",
+        "math": "0.0404",
+        "errorType": "reciprocal-of-sum"
+      },
+      {
+        "display": "13.4944",
+        "math": "13.4944",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.harmonic"
+      },
+      "forgot-to-multiply-by-n": {
+        "key": "hint.forgot-to-multiply-by-n"
+      },
+      "reciprocal-of-sum": {
+        "key": "hint.reciprocal-of-sum"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.harmonic.step.formula"
+        },
+        "math": "H=\\frac{n}{\\frac{1}{x_1}+\\frac{1}{x_2}+\\cdots+\\frac{1}{x_n}}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 8
+          }
+        },
+        "math": "H=\\frac{8}{\\frac{1}{51.17}+\\frac{1}{10.13}+\\frac{1}{4.29}+\\frac{1}{47.66}+\\frac{1}{22.13}+\\frac{1}{8.69}+\\frac{1}{46.86}+\\frac{1}{7.04}}"
+      },
+      {
+        "message": {
+          "key": "means.step.round-to",
+          "params": {
+            "places": 4,
+            "value": "11.4944"
+          }
+        },
+        "math": "\\approx 11.4944"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.harmonic-mean/L4/golden/2/open",
+    "generator": "statistics.harmonic-mean",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "harmonic-mean",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.harmonic.prompt.4",
+      "params": {
+        "data": "28.26; 21.69; 5.89; 11.61; 54.89; 19.36",
+        "count": 6,
+        "rounding": "round4"
+      }
+    },
+    "math": "28.26;\\ 21.69;\\ 5.89;\\ 11.61;\\ 54.89;\\ 19.36",
+    "params": {
+      "values": [
+        28.26,
+        21.69,
+        5.89,
+        11.61,
+        54.89,
+        19.36
+      ],
+      "rounded": true,
+      "places": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 147321,
+        "den": 10000
+      },
+      "display": "14.7321",
+      "math": "14.7321",
+      "equivalence": "decimal",
+      "tolerance": 0.00009999999999999999
+    },
+    "distractors": [
+      {
+        "display": "0.0679",
+        "math": "0.0679",
+        "errorType": "forgot-reciprocal"
+      },
+      {
+        "display": "23.6167",
+        "math": "23.6167",
+        "errorType": "used-arithmetic-mean"
+      },
+      {
+        "display": "2.4554",
+        "math": "2.4554",
+        "errorType": "forgot-to-multiply-by-n"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.harmonic"
+      },
+      "forgot-reciprocal": {
+        "key": "hint.forgot-reciprocal"
+      },
+      "used-arithmetic-mean": {
+        "key": "hint.used-arithmetic-mean"
+      },
+      "forgot-to-multiply-by-n": {
+        "key": "hint.forgot-to-multiply-by-n"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.harmonic.step.formula"
+        },
+        "math": "H=\\frac{n}{\\frac{1}{x_1}+\\frac{1}{x_2}+\\cdots+\\frac{1}{x_n}}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 6
+          }
+        },
+        "math": "H=\\frac{6}{\\frac{1}{28.26}+\\frac{1}{21.69}+\\frac{1}{5.89}+\\frac{1}{11.61}+\\frac{1}{54.89}+\\frac{1}{19.36}}"
+      },
+      {
+        "message": {
+          "key": "means.step.round-to",
+          "params": {
+            "places": 4,
+            "value": "14.7321"
+          }
+        },
+        "math": "\\approx 14.7321"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.harmonic-mean/L4/golden/3/open",
+    "generator": "statistics.harmonic-mean",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "harmonic-mean",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.harmonic.prompt.4",
+      "params": {
+        "data": "47.57; 13.21; 50.06; 50.89; 12.91; 25.72",
+        "count": 6,
+        "rounding": "round4"
+      }
+    },
+    "math": "47.57;\\ 13.21;\\ 50.06;\\ 50.89;\\ 12.91;\\ 25.72",
+    "params": {
+      "values": [
+        47.57,
+        13.21,
+        50.06,
+        50.89,
+        12.91,
+        25.72
+      ],
+      "rounded": true,
+      "places": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 237447,
+        "den": 10000
+      },
+      "display": "23.7447",
+      "math": "23.7447",
+      "equivalence": "decimal",
+      "tolerance": 0.00009999999999999999
+    },
+    "distractors": [
+      {
+        "display": "0.0421",
+        "math": "0.0421",
+        "errorType": "forgot-reciprocal"
+      },
+      {
+        "display": "33.3933",
+        "math": "33.3933",
+        "errorType": "used-arithmetic-mean"
+      },
+      {
+        "display": "3.9575",
+        "math": "3.9575",
+        "errorType": "forgot-to-multiply-by-n"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.harmonic"
+      },
+      "forgot-reciprocal": {
+        "key": "hint.forgot-reciprocal"
+      },
+      "used-arithmetic-mean": {
+        "key": "hint.used-arithmetic-mean"
+      },
+      "forgot-to-multiply-by-n": {
+        "key": "hint.forgot-to-multiply-by-n"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.harmonic.step.formula"
+        },
+        "math": "H=\\frac{n}{\\frac{1}{x_1}+\\frac{1}{x_2}+\\cdots+\\frac{1}{x_n}}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 6
+          }
+        },
+        "math": "H=\\frac{6}{\\frac{1}{47.57}+\\frac{1}{13.21}+\\frac{1}{50.06}+\\frac{1}{50.89}+\\frac{1}{12.91}+\\frac{1}{25.72}}"
+      },
+      {
+        "message": {
+          "key": "means.step.round-to",
+          "params": {
+            "places": 4,
+            "value": "23.7447"
+          }
+        },
+        "math": "\\approx 23.7447"
       }
     ]
   }
