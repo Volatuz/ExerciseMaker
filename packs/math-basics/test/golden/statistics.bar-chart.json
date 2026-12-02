@@ -1,0 +1,9620 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "statistics.bar-chart/L0/golden/1/open",
+    "generator": "statistics.bar-chart",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "bar-chart",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.3.MD.B.3"
+    ],
+    "prompt": {
+      "key": "bar.read.3",
+      "params": {
+        "ctx": "pet",
+        "c": 1,
+        "c1": 0,
+        "c2": 1
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "bar.alt",
+        "params": {
+          "ctx": "pet"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "1",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "3",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 5
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "7",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 7
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "9",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 9
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0.6,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 9
+            },
+            {
+              "x": 0.6,
+              "y": 9
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.5,
+            "y": -0.75
+          },
+          "text": "Dog",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "pet",
+              "i": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.6,
+              "y": 0
+            },
+            {
+              "x": 5.4,
+              "y": 0
+            },
+            {
+              "x": 5.4,
+              "y": 4
+            },
+            {
+              "x": 3.6,
+              "y": 4
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.5,
+            "y": -0.75
+          },
+          "text": "Cat",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "pet",
+              "i": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.6,
+              "y": 0
+            },
+            {
+              "x": 8.4,
+              "y": 0
+            },
+            {
+              "x": 8.4,
+              "y": 8
+            },
+            {
+              "x": 6.6,
+              "y": 8
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.5,
+            "y": -0.75
+          },
+          "text": "Fish",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "pet",
+              "i": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 11.4,
+              "y": 0
+            },
+            {
+              "x": 11.4,
+              "y": 6
+            },
+            {
+              "x": 9.6,
+              "y": 6
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.5,
+            "y": -0.75
+          },
+          "text": "Bird",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "pet",
+              "i": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "context": "pet",
+      "values": [
+        9,
+        4,
+        8,
+        6
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4,
+        "den": 1
+      },
+      "display": "4",
+      "math": "4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "chart-misread-scale"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "chart-misread-scale"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "chart-wrong-bar"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bar.read"
+      },
+      "chart-misread-scale": {
+        "key": "hint.chart-misread-scale"
+      },
+      "chart-wrong-bar": {
+        "key": "hint.chart-wrong-bar"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bar.step.read",
+          "params": {
+            "ctx": "pet",
+            "c": 1,
+            "step": 1
+          }
+        },
+        "math": "4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.bar-chart/L0/golden/2/open",
+    "generator": "statistics.bar-chart",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "bar-chart",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.3.MD.B.3"
+    ],
+    "prompt": {
+      "key": "bar.read.2",
+      "params": {
+        "ctx": "fruit",
+        "c": 1,
+        "c1": 1,
+        "c2": 0
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "bar.alt",
+        "params": {
+          "ctx": "fruit"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "1",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "3",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 5
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "7",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 7
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "9",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 9
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0.6,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 5
+            },
+            {
+              "x": 0.6,
+              "y": 5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.5,
+            "y": -0.75
+          },
+          "text": "Apple",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.6,
+              "y": 0
+            },
+            {
+              "x": 5.4,
+              "y": 0
+            },
+            {
+              "x": 5.4,
+              "y": 9
+            },
+            {
+              "x": 3.6,
+              "y": 9
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.5,
+            "y": -0.75
+          },
+          "text": "Banana",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.6,
+              "y": 0
+            },
+            {
+              "x": 8.4,
+              "y": 0
+            },
+            {
+              "x": 8.4,
+              "y": 10
+            },
+            {
+              "x": 6.6,
+              "y": 10
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.5,
+            "y": -0.75
+          },
+          "text": "Mango",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 11.4,
+              "y": 0
+            },
+            {
+              "x": 11.4,
+              "y": 2
+            },
+            {
+              "x": 9.6,
+              "y": 2
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.5,
+            "y": -0.75
+          },
+          "text": "Orange",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "context": "fruit",
+      "values": [
+        5,
+        9,
+        10,
+        2
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 9,
+        "den": 1
+      },
+      "display": "9",
+      "math": "9",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "chart-misread-scale"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "chart-wrong-bar"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bar.read"
+      },
+      "chart-misread-scale": {
+        "key": "hint.chart-misread-scale"
+      },
+      "chart-wrong-bar": {
+        "key": "hint.chart-wrong-bar"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bar.step.read",
+          "params": {
+            "ctx": "fruit",
+            "c": 1,
+            "step": 1
+          }
+        },
+        "math": "9"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.bar-chart/L0/golden/3/open",
+    "generator": "statistics.bar-chart",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "bar-chart",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.3.MD.B.3"
+    ],
+    "prompt": {
+      "key": "bar.read.3",
+      "params": {
+        "ctx": "sport",
+        "c": 1,
+        "c1": 2,
+        "c2": 1
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "bar.alt",
+        "params": {
+          "ctx": "sport"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "1",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "3",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 5
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "7",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 7
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "9",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 9
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0.6,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 5
+            },
+            {
+              "x": 0.6,
+              "y": 5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.5,
+            "y": -0.75
+          },
+          "text": "Soccer",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.6,
+              "y": 0
+            },
+            {
+              "x": 5.4,
+              "y": 0
+            },
+            {
+              "x": 5.4,
+              "y": 4
+            },
+            {
+              "x": 3.6,
+              "y": 4
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.5,
+            "y": -0.75
+          },
+          "text": "Basketball",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.6,
+              "y": 0
+            },
+            {
+              "x": 8.4,
+              "y": 0
+            },
+            {
+              "x": 8.4,
+              "y": 7
+            },
+            {
+              "x": 6.6,
+              "y": 7
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.5,
+            "y": -0.75
+          },
+          "text": "Volleyball",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 11.4,
+              "y": 0
+            },
+            {
+              "x": 11.4,
+              "y": 10
+            },
+            {
+              "x": 9.6,
+              "y": 10
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.5,
+            "y": -0.75
+          },
+          "text": "Swimming",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "context": "sport",
+      "values": [
+        5,
+        4,
+        7,
+        10
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4,
+        "den": 1
+      },
+      "display": "4",
+      "math": "4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "chart-misread-scale"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "chart-misread-scale"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "chart-wrong-bar"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bar.read"
+      },
+      "chart-misread-scale": {
+        "key": "hint.chart-misread-scale"
+      },
+      "chart-wrong-bar": {
+        "key": "hint.chart-wrong-bar"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bar.step.read",
+          "params": {
+            "ctx": "sport",
+            "c": 1,
+            "step": 1
+          }
+        },
+        "math": "4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.bar-chart/L1/golden/1/open",
+    "generator": "statistics.bar-chart",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "bar-chart",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.3.MD.B.3"
+    ],
+    "prompt": {
+      "key": "bar.read.1",
+      "params": {
+        "ctx": "sport",
+        "c": 1,
+        "c1": 1,
+        "c2": 2
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "bar.alt",
+        "params": {
+          "ctx": "sport"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "12",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 12
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "14",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 14
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "16",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 16
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "18",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 18
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0
+            },
+            {
+              "x": 1.92,
+              "y": 0
+            },
+            {
+              "x": 1.92,
+              "y": 6
+            },
+            {
+              "x": 0.48,
+              "y": 6
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.2,
+            "y": -0.75
+          },
+          "text": "Soccer",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2.88,
+              "y": 0
+            },
+            {
+              "x": 4.32,
+              "y": 0
+            },
+            {
+              "x": 4.32,
+              "y": 8
+            },
+            {
+              "x": 2.88,
+              "y": 8
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.6,
+            "y": -0.75
+          },
+          "text": "Basketball",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5.28,
+              "y": 0
+            },
+            {
+              "x": 6.72,
+              "y": 0
+            },
+            {
+              "x": 6.72,
+              "y": 2
+            },
+            {
+              "x": 5.28,
+              "y": 2
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6,
+            "y": -0.75
+          },
+          "text": "Volleyball",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.68,
+              "y": 0
+            },
+            {
+              "x": 9.12,
+              "y": 0
+            },
+            {
+              "x": 9.12,
+              "y": 5.5
+            },
+            {
+              "x": 7.68,
+              "y": 5.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8.4,
+            "y": -0.75
+          },
+          "text": "Swimming",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 10.08,
+              "y": 0
+            },
+            {
+              "x": 11.52,
+              "y": 0
+            },
+            {
+              "x": 11.52,
+              "y": 2.5
+            },
+            {
+              "x": 10.08,
+              "y": 2.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.8,
+            "y": -0.75
+          },
+          "text": "Cycling",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "context": "sport",
+      "values": [
+        12,
+        16,
+        4,
+        11,
+        5
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 16,
+        "den": 1
+      },
+      "display": "16",
+      "math": "16",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "chart-misread-scale"
+      },
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "chart-misread-scale"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "chart-wrong-bar"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bar.read"
+      },
+      "chart-misread-scale": {
+        "key": "hint.chart-misread-scale"
+      },
+      "chart-wrong-bar": {
+        "key": "hint.chart-wrong-bar"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bar.step.read",
+          "params": {
+            "ctx": "sport",
+            "c": 1,
+            "step": 2
+          }
+        },
+        "math": "16"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.bar-chart/L1/golden/2/open",
+    "generator": "statistics.bar-chart",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "bar-chart",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.3.MD.B.3"
+    ],
+    "prompt": {
+      "key": "bar.more.1",
+      "params": {
+        "ctx": "sport",
+        "c": 3,
+        "c1": 1,
+        "c2": 3
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "bar.alt",
+        "params": {
+          "ctx": "sport"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "12",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 12
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "14",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 14
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "16",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 16
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "18",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 18
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0.6,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 2
+            },
+            {
+              "x": 0.6,
+              "y": 2
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.5,
+            "y": -0.75
+          },
+          "text": "Soccer",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.6,
+              "y": 0
+            },
+            {
+              "x": 5.4,
+              "y": 0
+            },
+            {
+              "x": 5.4,
+              "y": 8
+            },
+            {
+              "x": 3.6,
+              "y": 8
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.5,
+            "y": -0.75
+          },
+          "text": "Basketball",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.6,
+              "y": 0
+            },
+            {
+              "x": 8.4,
+              "y": 0
+            },
+            {
+              "x": 8.4,
+              "y": 7.5
+            },
+            {
+              "x": 6.6,
+              "y": 7.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.5,
+            "y": -0.75
+          },
+          "text": "Volleyball",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 11.4,
+              "y": 0
+            },
+            {
+              "x": 11.4,
+              "y": 6.5
+            },
+            {
+              "x": 9.6,
+              "y": 6.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.5,
+            "y": -0.75
+          },
+          "text": "Swimming",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "more",
+      "context": "sport",
+      "values": [
+        4,
+        16,
+        15,
+        13
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 1
+      },
+      "display": "3",
+      "math": "3",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "chart-one-value"
+      },
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "chart-one-value"
+      },
+      {
+        "display": "29",
+        "math": "29",
+        "errorType": "chart-added"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bar.more"
+      },
+      "chart-one-value": {
+        "key": "hint.chart-one-value"
+      },
+      "chart-added": {
+        "key": "hint.chart-added"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bar.step.two",
+          "params": {
+            "ctx": "sport",
+            "c1": 1,
+            "c2": 3
+          }
+        },
+        "math": "16,\\ 13"
+      },
+      {
+        "message": {
+          "key": "bar.step.subtract"
+        },
+        "math": "16-13=3"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.bar-chart/L1/golden/3/open",
+    "generator": "statistics.bar-chart",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "bar-chart",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.3.MD.B.3"
+    ],
+    "prompt": {
+      "key": "bar.read.2",
+      "params": {
+        "ctx": "transport",
+        "c": 2,
+        "c1": 1,
+        "c2": 2
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "bar.alt",
+        "params": {
+          "ctx": "transport"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "12",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 12
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "14",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 14
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "16",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 16
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "18",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 18
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0
+            },
+            {
+              "x": 1.92,
+              "y": 0
+            },
+            {
+              "x": 1.92,
+              "y": 9.5
+            },
+            {
+              "x": 0.48,
+              "y": 9.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.2,
+            "y": -0.75
+          },
+          "text": "Bus",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "transport",
+              "i": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2.88,
+              "y": 0
+            },
+            {
+              "x": 4.32,
+              "y": 0
+            },
+            {
+              "x": 4.32,
+              "y": 5
+            },
+            {
+              "x": 2.88,
+              "y": 5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.6,
+            "y": -0.75
+          },
+          "text": "Bike",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "transport",
+              "i": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5.28,
+              "y": 0
+            },
+            {
+              "x": 6.72,
+              "y": 0
+            },
+            {
+              "x": 6.72,
+              "y": 3.5
+            },
+            {
+              "x": 5.28,
+              "y": 3.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6,
+            "y": -0.75
+          },
+          "text": "Car",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "transport",
+              "i": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.68,
+              "y": 0
+            },
+            {
+              "x": 9.12,
+              "y": 0
+            },
+            {
+              "x": 9.12,
+              "y": 6
+            },
+            {
+              "x": 7.68,
+              "y": 6
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8.4,
+            "y": -0.75
+          },
+          "text": "Walking",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "transport",
+              "i": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 10.08,
+              "y": 0
+            },
+            {
+              "x": 11.52,
+              "y": 0
+            },
+            {
+              "x": 11.52,
+              "y": 9
+            },
+            {
+              "x": 10.08,
+              "y": 9
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.8,
+            "y": -0.75
+          },
+          "text": "Metro",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "transport",
+              "i": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "context": "transport",
+      "values": [
+        19,
+        10,
+        7,
+        12,
+        18
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7,
+        "den": 1
+      },
+      "display": "7",
+      "math": "7",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "chart-misread-scale"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "chart-misread-scale"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "chart-wrong-bar"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bar.read"
+      },
+      "chart-misread-scale": {
+        "key": "hint.chart-misread-scale"
+      },
+      "chart-wrong-bar": {
+        "key": "hint.chart-wrong-bar"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bar.step.read",
+          "params": {
+            "ctx": "transport",
+            "c": 2,
+            "step": 2
+          }
+        },
+        "math": "7"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.bar-chart/L2/golden/1/open",
+    "generator": "statistics.bar-chart",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "bar-chart",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.3.MD.B.3"
+    ],
+    "prompt": {
+      "key": "bar.both.1",
+      "params": {
+        "ctx": "sport",
+        "c": 3,
+        "c1": 3,
+        "c2": 2
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "bar.alt",
+        "params": {
+          "ctx": "sport"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 5
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "15",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 15
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "25",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 25
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "30",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 30
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "35",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 35
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "45",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 45
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "50",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 50
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0.6,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 10
+            },
+            {
+              "x": 0.6,
+              "y": 10
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.5,
+            "y": -0.75
+          },
+          "text": "Soccer",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.6,
+              "y": 0
+            },
+            {
+              "x": 5.4,
+              "y": 0
+            },
+            {
+              "x": 5.4,
+              "y": 7
+            },
+            {
+              "x": 3.6,
+              "y": 7
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.5,
+            "y": -0.75
+          },
+          "text": "Basketball",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.6,
+              "y": 0
+            },
+            {
+              "x": 8.4,
+              "y": 0
+            },
+            {
+              "x": 8.4,
+              "y": 6
+            },
+            {
+              "x": 6.6,
+              "y": 6
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.5,
+            "y": -0.75
+          },
+          "text": "Volleyball",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 11.4,
+              "y": 0
+            },
+            {
+              "x": 11.4,
+              "y": 3
+            },
+            {
+              "x": 9.6,
+              "y": 3
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.5,
+            "y": -0.75
+          },
+          "text": "Swimming",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "both",
+      "context": "sport",
+      "values": [
+        50,
+        35,
+        30,
+        15
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 45,
+        "den": 1
+      },
+      "display": "45",
+      "math": "45",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "chart-one-value"
+      },
+      {
+        "display": "130",
+        "math": "130",
+        "errorType": "chart-all-bars"
+      },
+      {
+        "display": "48",
+        "math": "48",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bar.both"
+      },
+      "chart-one-value": {
+        "key": "hint.chart-one-value"
+      },
+      "chart-all-bars": {
+        "key": "hint.chart-all-bars"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bar.step.two",
+          "params": {
+            "ctx": "sport",
+            "c1": 3,
+            "c2": 2
+          }
+        },
+        "math": "15,\\ 30"
+      },
+      {
+        "message": {
+          "key": "bar.step.add"
+        },
+        "math": "15+30=45"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.bar-chart/L2/golden/2/open",
+    "generator": "statistics.bar-chart",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "bar-chart",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.3.MD.B.3"
+    ],
+    "prompt": {
+      "key": "bar.both.1",
+      "params": {
+        "ctx": "pet",
+        "c": 0,
+        "c1": 0,
+        "c2": 2
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "bar.alt",
+        "params": {
+          "ctx": "pet"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 5
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "15",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 15
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "25",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 25
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "30",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 30
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "35",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 35
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "45",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 45
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "50",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 50
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0.6,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 9
+            },
+            {
+              "x": 0.6,
+              "y": 9
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.5,
+            "y": -0.75
+          },
+          "text": "Dog",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "pet",
+              "i": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.6,
+              "y": 0
+            },
+            {
+              "x": 5.4,
+              "y": 0
+            },
+            {
+              "x": 5.4,
+              "y": 6
+            },
+            {
+              "x": 3.6,
+              "y": 6
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.5,
+            "y": -0.75
+          },
+          "text": "Cat",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "pet",
+              "i": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.6,
+              "y": 0
+            },
+            {
+              "x": 8.4,
+              "y": 0
+            },
+            {
+              "x": 8.4,
+              "y": 4
+            },
+            {
+              "x": 6.6,
+              "y": 4
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.5,
+            "y": -0.75
+          },
+          "text": "Fish",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "pet",
+              "i": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 11.4,
+              "y": 0
+            },
+            {
+              "x": 11.4,
+              "y": 2
+            },
+            {
+              "x": 9.6,
+              "y": 2
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.5,
+            "y": -0.75
+          },
+          "text": "Bird",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "pet",
+              "i": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "both",
+      "context": "pet",
+      "values": [
+        45,
+        30,
+        20,
+        10
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 65,
+        "den": 1
+      },
+      "display": "65",
+      "math": "65",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "25",
+        "math": "25",
+        "errorType": "chart-subtracted"
+      },
+      {
+        "display": "105",
+        "math": "105",
+        "errorType": "chart-all-bars"
+      },
+      {
+        "display": "45",
+        "math": "45",
+        "errorType": "chart-one-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bar.both"
+      },
+      "chart-subtracted": {
+        "key": "hint.chart-subtracted"
+      },
+      "chart-all-bars": {
+        "key": "hint.chart-all-bars"
+      },
+      "chart-one-value": {
+        "key": "hint.chart-one-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bar.step.two",
+          "params": {
+            "ctx": "pet",
+            "c1": 0,
+            "c2": 2
+          }
+        },
+        "math": "45,\\ 20"
+      },
+      {
+        "message": {
+          "key": "bar.step.add"
+        },
+        "math": "45+20=65"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.bar-chart/L2/golden/3/open",
+    "generator": "statistics.bar-chart",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "bar-chart",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.3.MD.B.3"
+    ],
+    "prompt": {
+      "key": "bar.both.2",
+      "params": {
+        "ctx": "fruit",
+        "c": 1,
+        "c1": 1,
+        "c2": 3
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "bar.alt",
+        "params": {
+          "ctx": "fruit"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 5
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "15",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 15
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "25",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 25
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "30",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 30
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "35",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 35
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "45",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 45
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "50",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 50
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0
+            },
+            {
+              "x": 1.92,
+              "y": 0
+            },
+            {
+              "x": 1.92,
+              "y": 4
+            },
+            {
+              "x": 0.48,
+              "y": 4
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.2,
+            "y": -0.75
+          },
+          "text": "Apple",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2.88,
+              "y": 0
+            },
+            {
+              "x": 4.32,
+              "y": 0
+            },
+            {
+              "x": 4.32,
+              "y": 3
+            },
+            {
+              "x": 2.88,
+              "y": 3
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.6,
+            "y": -0.75
+          },
+          "text": "Banana",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5.28,
+              "y": 0
+            },
+            {
+              "x": 6.72,
+              "y": 0
+            },
+            {
+              "x": 6.72,
+              "y": 6
+            },
+            {
+              "x": 5.28,
+              "y": 6
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6,
+            "y": -0.75
+          },
+          "text": "Mango",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.68,
+              "y": 0
+            },
+            {
+              "x": 9.12,
+              "y": 0
+            },
+            {
+              "x": 9.12,
+              "y": 2
+            },
+            {
+              "x": 7.68,
+              "y": 2
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8.4,
+            "y": -0.75
+          },
+          "text": "Orange",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 10.08,
+              "y": 0
+            },
+            {
+              "x": 11.52,
+              "y": 0
+            },
+            {
+              "x": 11.52,
+              "y": 5
+            },
+            {
+              "x": 10.08,
+              "y": 5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.8,
+            "y": -0.75
+          },
+          "text": "Grape",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "both",
+      "context": "fruit",
+      "values": [
+        20,
+        15,
+        30,
+        10,
+        25
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 25,
+        "den": 1
+      },
+      "display": "25",
+      "math": "25",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "chart-subtracted"
+      },
+      {
+        "display": "100",
+        "math": "100",
+        "errorType": "chart-all-bars"
+      },
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "chart-one-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bar.both"
+      },
+      "chart-subtracted": {
+        "key": "hint.chart-subtracted"
+      },
+      "chart-all-bars": {
+        "key": "hint.chart-all-bars"
+      },
+      "chart-one-value": {
+        "key": "hint.chart-one-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bar.step.two",
+          "params": {
+            "ctx": "fruit",
+            "c1": 1,
+            "c2": 3
+          }
+        },
+        "math": "15,\\ 10"
+      },
+      {
+        "message": {
+          "key": "bar.step.add"
+        },
+        "math": "15+10=25"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.bar-chart/L3/golden/1/open",
+    "generator": "statistics.bar-chart",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "bar-chart",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.3.MD.B.3"
+    ],
+    "prompt": {
+      "key": "bar.total.2",
+      "params": {
+        "ctx": "transport",
+        "c": 1,
+        "c1": 1,
+        "c2": 2
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "bar.alt",
+        "params": {
+          "ctx": "transport"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "30",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 30
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "50",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 50
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "60",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 60
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "70",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 70
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "80",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 80
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "90",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 90
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "100",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 100
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0.6,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 7.5
+            },
+            {
+              "x": 0.6,
+              "y": 7.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.5,
+            "y": -0.75
+          },
+          "text": "Bus",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "transport",
+              "i": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.6,
+              "y": 0
+            },
+            {
+              "x": 5.4,
+              "y": 0
+            },
+            {
+              "x": 5.4,
+              "y": 9.5
+            },
+            {
+              "x": 3.6,
+              "y": 9.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.5,
+            "y": -0.75
+          },
+          "text": "Bike",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "transport",
+              "i": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.6,
+              "y": 0
+            },
+            {
+              "x": 8.4,
+              "y": 0
+            },
+            {
+              "x": 8.4,
+              "y": 2.5
+            },
+            {
+              "x": 6.6,
+              "y": 2.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.5,
+            "y": -0.75
+          },
+          "text": "Car",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "transport",
+              "i": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 11.4,
+              "y": 0
+            },
+            {
+              "x": 11.4,
+              "y": 1.5
+            },
+            {
+              "x": 9.6,
+              "y": 1.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.5,
+            "y": -0.75
+          },
+          "text": "Walking",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "transport",
+              "i": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "total",
+      "context": "transport",
+      "values": [
+        75,
+        95,
+        25,
+        15
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 210,
+        "den": 1
+      },
+      "display": "210",
+      "math": "210",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "95",
+        "math": "95",
+        "errorType": "chart-one-value"
+      },
+      {
+        "display": "115",
+        "math": "115",
+        "errorType": "chart-missed-bar"
+      },
+      {
+        "display": "185",
+        "math": "185",
+        "errorType": "chart-missed-bar"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bar.total"
+      },
+      "chart-one-value": {
+        "key": "hint.chart-one-value"
+      },
+      "chart-missed-bar": {
+        "key": "hint.chart-missed-bar"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bar.step.all"
+        },
+        "math": "75+95+25+15=210"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.bar-chart/L3/golden/2/open",
+    "generator": "statistics.bar-chart",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "bar-chart",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.3.MD.B.3"
+    ],
+    "prompt": {
+      "key": "bar.total.3",
+      "params": {
+        "ctx": "pet",
+        "c": 3,
+        "c1": 3,
+        "c2": 1
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "bar.alt",
+        "params": {
+          "ctx": "pet"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "30",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 30
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "50",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 50
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "60",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 60
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "70",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 70
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "80",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 80
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "90",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 90
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "100",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 100
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0
+            },
+            {
+              "x": 1.92,
+              "y": 0
+            },
+            {
+              "x": 1.92,
+              "y": 9
+            },
+            {
+              "x": 0.48,
+              "y": 9
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.2,
+            "y": -0.75
+          },
+          "text": "Dog",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "pet",
+              "i": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2.88,
+              "y": 0
+            },
+            {
+              "x": 4.32,
+              "y": 0
+            },
+            {
+              "x": 4.32,
+              "y": 1.5
+            },
+            {
+              "x": 2.88,
+              "y": 1.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.6,
+            "y": -0.75
+          },
+          "text": "Cat",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "pet",
+              "i": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5.28,
+              "y": 0
+            },
+            {
+              "x": 6.72,
+              "y": 0
+            },
+            {
+              "x": 6.72,
+              "y": 8
+            },
+            {
+              "x": 5.28,
+              "y": 8
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6,
+            "y": -0.75
+          },
+          "text": "Fish",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "pet",
+              "i": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.68,
+              "y": 0
+            },
+            {
+              "x": 9.12,
+              "y": 0
+            },
+            {
+              "x": 9.12,
+              "y": 8.5
+            },
+            {
+              "x": 7.68,
+              "y": 8.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8.4,
+            "y": -0.75
+          },
+          "text": "Bird",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "pet",
+              "i": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 10.08,
+              "y": 0
+            },
+            {
+              "x": 11.52,
+              "y": 0
+            },
+            {
+              "x": 11.52,
+              "y": 3
+            },
+            {
+              "x": 10.08,
+              "y": 3
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.8,
+            "y": -0.75
+          },
+          "text": "Rabbit",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "pet",
+              "i": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "total",
+      "context": "pet",
+      "values": [
+        90,
+        15,
+        80,
+        85,
+        30
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 300,
+        "den": 1
+      },
+      "display": "300",
+      "math": "300",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "285",
+        "math": "285",
+        "errorType": "chart-missed-bar"
+      },
+      {
+        "display": "215",
+        "math": "215",
+        "errorType": "chart-missed-bar"
+      },
+      {
+        "display": "90",
+        "math": "90",
+        "errorType": "chart-one-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bar.total"
+      },
+      "chart-missed-bar": {
+        "key": "hint.chart-missed-bar"
+      },
+      "chart-one-value": {
+        "key": "hint.chart-one-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bar.step.all"
+        },
+        "math": "90+15+80+85+30=300"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.bar-chart/L3/golden/3/open",
+    "generator": "statistics.bar-chart",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "bar-chart",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.3.MD.B.3"
+    ],
+    "prompt": {
+      "key": "bar.total.2",
+      "params": {
+        "ctx": "fruit",
+        "c": 4,
+        "c1": 1,
+        "c2": 4
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "bar.alt",
+        "params": {
+          "ctx": "fruit"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "30",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 30
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "50",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 50
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "60",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 60
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "70",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 70
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "80",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 80
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "90",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 90
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "100",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 100
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0
+            },
+            {
+              "x": 1.92,
+              "y": 0
+            },
+            {
+              "x": 1.92,
+              "y": 9
+            },
+            {
+              "x": 0.48,
+              "y": 9
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.2,
+            "y": -0.75
+          },
+          "text": "Apple",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2.88,
+              "y": 0
+            },
+            {
+              "x": 4.32,
+              "y": 0
+            },
+            {
+              "x": 4.32,
+              "y": 10
+            },
+            {
+              "x": 2.88,
+              "y": 10
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.6,
+            "y": -0.75
+          },
+          "text": "Banana",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5.28,
+              "y": 0
+            },
+            {
+              "x": 6.72,
+              "y": 0
+            },
+            {
+              "x": 6.72,
+              "y": 7.5
+            },
+            {
+              "x": 5.28,
+              "y": 7.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6,
+            "y": -0.75
+          },
+          "text": "Mango",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.68,
+              "y": 0
+            },
+            {
+              "x": 9.12,
+              "y": 0
+            },
+            {
+              "x": 9.12,
+              "y": 5.5
+            },
+            {
+              "x": 7.68,
+              "y": 5.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8.4,
+            "y": -0.75
+          },
+          "text": "Orange",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 10.08,
+              "y": 0
+            },
+            {
+              "x": 11.52,
+              "y": 0
+            },
+            {
+              "x": 11.52,
+              "y": 9.5
+            },
+            {
+              "x": 10.08,
+              "y": 9.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.8,
+            "y": -0.75
+          },
+          "text": "Grape",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "total",
+      "context": "fruit",
+      "values": [
+        90,
+        100,
+        75,
+        55,
+        95
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 415,
+        "den": 1
+      },
+      "display": "415",
+      "math": "415",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "315",
+        "math": "315",
+        "errorType": "chart-missed-bar"
+      },
+      {
+        "display": "100",
+        "math": "100",
+        "errorType": "chart-one-value"
+      },
+      {
+        "display": "320",
+        "math": "320",
+        "errorType": "chart-missed-bar"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bar.total"
+      },
+      "chart-missed-bar": {
+        "key": "hint.chart-missed-bar"
+      },
+      "chart-one-value": {
+        "key": "hint.chart-one-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bar.step.all"
+        },
+        "math": "90+100+75+55+95=415"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.bar-chart/L4/golden/1/open",
+    "generator": "statistics.bar-chart",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "bar-chart",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.3.MD.B.3"
+    ],
+    "prompt": {
+      "key": "bar.mean.2",
+      "params": {
+        "ctx": "fruit",
+        "c": 0,
+        "c1": 3,
+        "c2": 0
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "bar.alt",
+        "params": {
+          "ctx": "fruit"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "30",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 30
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "50",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 50
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "60",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 60
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "70",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 70
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "80",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 80
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "90",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 90
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "100",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 100
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0
+            },
+            {
+              "x": 1.92,
+              "y": 0
+            },
+            {
+              "x": 1.92,
+              "y": 4
+            },
+            {
+              "x": 0.48,
+              "y": 4
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.2,
+            "y": -0.75
+          },
+          "text": "Apple",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2.88,
+              "y": 0
+            },
+            {
+              "x": 4.32,
+              "y": 0
+            },
+            {
+              "x": 4.32,
+              "y": 3
+            },
+            {
+              "x": 2.88,
+              "y": 3
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.6,
+            "y": -0.75
+          },
+          "text": "Banana",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5.28,
+              "y": 0
+            },
+            {
+              "x": 6.72,
+              "y": 0
+            },
+            {
+              "x": 6.72,
+              "y": 0.5
+            },
+            {
+              "x": 5.28,
+              "y": 0.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6,
+            "y": -0.75
+          },
+          "text": "Mango",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.68,
+              "y": 0
+            },
+            {
+              "x": 9.12,
+              "y": 0
+            },
+            {
+              "x": 9.12,
+              "y": 5
+            },
+            {
+              "x": 7.68,
+              "y": 5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8.4,
+            "y": -0.75
+          },
+          "text": "Orange",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 10.08,
+              "y": 0
+            },
+            {
+              "x": 11.52,
+              "y": 0
+            },
+            {
+              "x": 11.52,
+              "y": 1.5
+            },
+            {
+              "x": 10.08,
+              "y": 1.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.8,
+            "y": -0.75
+          },
+          "text": "Grape",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "mean",
+      "context": "fruit",
+      "values": [
+        40,
+        30,
+        5,
+        50,
+        15
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 28,
+        "den": 1
+      },
+      "display": "28",
+      "math": "28",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "23",
+        "math": "23",
+        "errorType": "chart-mean-wrong-count"
+      },
+      {
+        "display": "140",
+        "math": "140",
+        "errorType": "chart-total-not-mean"
+      },
+      {
+        "display": "30",
+        "math": "30",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bar.mean"
+      },
+      "chart-mean-wrong-count": {
+        "key": "hint.chart-mean-wrong-count"
+      },
+      "chart-total-not-mean": {
+        "key": "hint.chart-total-not-mean"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bar.step.all"
+        },
+        "math": "40+30+5+50+15=140"
+      },
+      {
+        "message": {
+          "key": "bar.step.mean",
+          "params": {
+            "n": 5
+          }
+        },
+        "math": "\\frac{140}{5}=28"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.bar-chart/L4/golden/2/open",
+    "generator": "statistics.bar-chart",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "bar-chart",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.3.MD.B.3"
+    ],
+    "prompt": {
+      "key": "bar.mean.1",
+      "params": {
+        "ctx": "sport",
+        "c": 3,
+        "c1": 3,
+        "c2": 0
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "bar.alt",
+        "params": {
+          "ctx": "sport"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "30",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 30
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "50",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 50
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "60",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 60
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "70",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 70
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "80",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 80
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "90",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 90
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "100",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 100
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0
+            },
+            {
+              "x": 1.92,
+              "y": 0
+            },
+            {
+              "x": 1.92,
+              "y": 1.5
+            },
+            {
+              "x": 0.48,
+              "y": 1.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.2,
+            "y": -0.75
+          },
+          "text": "Soccer",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2.88,
+              "y": 0
+            },
+            {
+              "x": 4.32,
+              "y": 0
+            },
+            {
+              "x": 4.32,
+              "y": 2
+            },
+            {
+              "x": 2.88,
+              "y": 2
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.6,
+            "y": -0.75
+          },
+          "text": "Basketball",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5.28,
+              "y": 0
+            },
+            {
+              "x": 6.72,
+              "y": 0
+            },
+            {
+              "x": 6.72,
+              "y": 0.5
+            },
+            {
+              "x": 5.28,
+              "y": 0.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6,
+            "y": -0.75
+          },
+          "text": "Volleyball",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.68,
+              "y": 0
+            },
+            {
+              "x": 9.12,
+              "y": 0
+            },
+            {
+              "x": 9.12,
+              "y": 8
+            },
+            {
+              "x": 7.68,
+              "y": 8
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8.4,
+            "y": -0.75
+          },
+          "text": "Swimming",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 10.08,
+              "y": 0
+            },
+            {
+              "x": 11.52,
+              "y": 0
+            },
+            {
+              "x": 11.52,
+              "y": 10
+            },
+            {
+              "x": 10.08,
+              "y": 10
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.8,
+            "y": -0.75
+          },
+          "text": "Cycling",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "sport",
+              "i": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "mean",
+      "context": "sport",
+      "values": [
+        15,
+        20,
+        5,
+        80,
+        100
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 44,
+        "den": 1
+      },
+      "display": "44",
+      "math": "44",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "220",
+        "math": "220",
+        "errorType": "chart-total-not-mean"
+      },
+      {
+        "display": "37",
+        "math": "37",
+        "errorType": "chart-mean-wrong-count"
+      },
+      {
+        "display": "42",
+        "math": "42",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bar.mean"
+      },
+      "chart-total-not-mean": {
+        "key": "hint.chart-total-not-mean"
+      },
+      "chart-mean-wrong-count": {
+        "key": "hint.chart-mean-wrong-count"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bar.step.all"
+        },
+        "math": "15+20+5+80+100=220"
+      },
+      {
+        "message": {
+          "key": "bar.step.mean",
+          "params": {
+            "n": 5
+          }
+        },
+        "math": "\\frac{220}{5}=44"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.bar-chart/L4/golden/3/open",
+    "generator": "statistics.bar-chart",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "bar-chart",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.3.MD.B.3"
+    ],
+    "prompt": {
+      "key": "bar.mean.1",
+      "params": {
+        "ctx": "fruit",
+        "c": 3,
+        "c1": 0,
+        "c2": 3
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "bar.alt",
+        "params": {
+          "ctx": "fruit"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "30",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 30
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "50",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 50
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "60",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 60
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "70",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 70
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "80",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 80
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "90",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 90
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "100",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 100
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0
+            },
+            {
+              "x": 1.92,
+              "y": 0
+            },
+            {
+              "x": 1.92,
+              "y": 7.5
+            },
+            {
+              "x": 0.48,
+              "y": 7.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.2,
+            "y": -0.75
+          },
+          "text": "Apple",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2.88,
+              "y": 0
+            },
+            {
+              "x": 4.32,
+              "y": 0
+            },
+            {
+              "x": 4.32,
+              "y": 0.5
+            },
+            {
+              "x": 2.88,
+              "y": 0.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.6,
+            "y": -0.75
+          },
+          "text": "Banana",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5.28,
+              "y": 0
+            },
+            {
+              "x": 6.72,
+              "y": 0
+            },
+            {
+              "x": 6.72,
+              "y": 6
+            },
+            {
+              "x": 5.28,
+              "y": 6
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6,
+            "y": -0.75
+          },
+          "text": "Mango",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.68,
+              "y": 0
+            },
+            {
+              "x": 9.12,
+              "y": 0
+            },
+            {
+              "x": 9.12,
+              "y": 2.5
+            },
+            {
+              "x": 7.68,
+              "y": 2.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8.4,
+            "y": -0.75
+          },
+          "text": "Orange",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 10.08,
+              "y": 0
+            },
+            {
+              "x": 11.52,
+              "y": 0
+            },
+            {
+              "x": 11.52,
+              "y": 7
+            },
+            {
+              "x": 10.08,
+              "y": 7
+            }
+          ],
+          "role": "c1",
+          "fill": 0.7
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.8,
+            "y": -0.75
+          },
+          "text": "Grape",
+          "message": {
+            "key": "chart.cat",
+            "params": {
+              "ctx": "fruit",
+              "i": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "mean",
+      "context": "fruit",
+      "values": [
+        75,
+        5,
+        60,
+        25,
+        70
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 47,
+        "den": 1
+      },
+      "display": "47",
+      "math": "47",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "235",
+        "math": "235",
+        "errorType": "chart-total-not-mean"
+      },
+      {
+        "display": "40",
+        "math": "40",
+        "errorType": "chart-midrange"
+      },
+      {
+        "display": "39",
+        "math": "39",
+        "errorType": "chart-mean-wrong-count"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.bar.mean"
+      },
+      "chart-total-not-mean": {
+        "key": "hint.chart-total-not-mean"
+      },
+      "chart-midrange": {
+        "key": "hint.chart-midrange"
+      },
+      "chart-mean-wrong-count": {
+        "key": "hint.chart-mean-wrong-count"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "bar.step.all"
+        },
+        "math": "75+5+60+25+70=235"
+      },
+      {
+        "message": {
+          "key": "bar.step.mean",
+          "params": {
+            "n": 5
+          }
+        },
+        "math": "\\frac{235}{5}=47"
+      }
+    ]
+  }
+]

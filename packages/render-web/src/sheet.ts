@@ -91,7 +91,7 @@ export function examSheetHtml(items: readonly ExerciseInstance[], o: ExamOptions
 
   const questions = items
     .map((it, i) => {
-      const fig = it.figure ? `<div class="figure">${renderSvg(it.figure, { title: o.catalog.t(it.figure.alt, o.locale), id: `q${i + 1}` })}</div>` : "";
+      const fig = it.figure ? `<div class="figure">${renderSvg(it.figure, { title: o.catalog.t(it.figure.alt, o.locale), id: `q${i + 1}`, t: (m) => o.catalog.t(m, o.locale) })}</div>` : "";
       // In an exam of only multiple-choice questions the general instructions say it all; otherwise each
       // question says how to answer it.
       const directive = allChoice ? "" : `<p class="directive">${t(`exam.directive.${it.format}`)}</p>`;

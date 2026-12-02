@@ -1,0 +1,7396 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "fractions.from-picture/L0/golden/1/open",
+    "generator": "fractions.from-picture",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "fractions.concepts",
+    "tags": [
+      "fractions",
+      "part-whole",
+      "picture",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.3.NF.A.1"
+    ],
+    "prompt": {
+      "key": "pic.part.2",
+      "params": {
+        "shape": "bar"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.4,
+        "xMax": 10.4,
+        "yMin": -0.4,
+        "yMax": 2.4
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "pic.alt.bar",
+        "params": {
+          "n": 4
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2.5,
+              "y": 0
+            },
+            {
+              "x": 2.5,
+              "y": 2
+            },
+            {
+              "x": 0,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2.5,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 2
+            },
+            {
+              "x": 2.5,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 7.5,
+              "y": 0
+            },
+            {
+              "x": 7.5,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.5,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 2
+            },
+            {
+              "x": 7.5,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        }
+      ]
+    },
+    "params": {
+      "kind": "bar",
+      "parts": 4,
+      "shaded": 3,
+      "wholes": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 4
+      },
+      "display": "3/4",
+      "math": "\\frac{3}{4}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4/3",
+        "math": "\\frac{4}{3}",
+        "errorType": "pic-inverted"
+      },
+      {
+        "display": "1/4",
+        "math": "\\frac{1}{4}",
+        "errorType": "pic-unshaded"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "pic-part-to-part"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pic"
+      },
+      "pic-inverted": {
+        "key": "hint.pic-inverted"
+      },
+      "pic-unshaded": {
+        "key": "hint.pic-unshaded"
+      },
+      "pic-part-to-part": {
+        "key": "hint.pic-part-to-part"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pic.step.parts",
+          "params": {
+            "n": 4,
+            "k": 3,
+            "wholes": 1
+          }
+        },
+        "math": "\\frac{3}{4}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.from-picture/L0/golden/2/open",
+    "generator": "fractions.from-picture",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "fractions.concepts",
+    "tags": [
+      "fractions",
+      "part-whole",
+      "picture",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.3.NF.A.1"
+    ],
+    "prompt": {
+      "key": "pic.part.2",
+      "params": {
+        "shape": "bar"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.4,
+        "xMax": 10.4,
+        "yMin": -0.4,
+        "yMax": 2.4
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "pic.alt.bar",
+        "params": {
+          "n": 8
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1.25,
+              "y": 0
+            },
+            {
+              "x": 1.25,
+              "y": 2
+            },
+            {
+              "x": 0,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.25,
+              "y": 0
+            },
+            {
+              "x": 2.5,
+              "y": 0
+            },
+            {
+              "x": 2.5,
+              "y": 2
+            },
+            {
+              "x": 1.25,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2.5,
+              "y": 0
+            },
+            {
+              "x": 3.75,
+              "y": 0
+            },
+            {
+              "x": 3.75,
+              "y": 2
+            },
+            {
+              "x": 2.5,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.75,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 2
+            },
+            {
+              "x": 3.75,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 6.25,
+              "y": 0
+            },
+            {
+              "x": 6.25,
+              "y": 2
+            },
+            {
+              "x": 5,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.25,
+              "y": 0
+            },
+            {
+              "x": 7.5,
+              "y": 0
+            },
+            {
+              "x": 7.5,
+              "y": 2
+            },
+            {
+              "x": 6.25,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.5,
+              "y": 0
+            },
+            {
+              "x": 8.75,
+              "y": 0
+            },
+            {
+              "x": 8.75,
+              "y": 2
+            },
+            {
+              "x": 7.5,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 8.75,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 2
+            },
+            {
+              "x": 8.75,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        }
+      ]
+    },
+    "params": {
+      "kind": "bar",
+      "parts": 8,
+      "shaded": 3,
+      "wholes": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 8
+      },
+      "display": "3/8",
+      "math": "\\frac{3}{8}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3/5",
+        "math": "\\frac{3}{5}",
+        "errorType": "pic-part-to-part"
+      },
+      {
+        "display": "8/3",
+        "math": "\\frac{8}{3}",
+        "errorType": "pic-inverted"
+      },
+      {
+        "display": "5/8",
+        "math": "\\frac{5}{8}",
+        "errorType": "pic-unshaded"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pic"
+      },
+      "pic-part-to-part": {
+        "key": "hint.pic-part-to-part"
+      },
+      "pic-inverted": {
+        "key": "hint.pic-inverted"
+      },
+      "pic-unshaded": {
+        "key": "hint.pic-unshaded"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pic.step.parts",
+          "params": {
+            "n": 8,
+            "k": 3,
+            "wholes": 1
+          }
+        },
+        "math": "\\frac{3}{8}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.from-picture/L0/golden/3/open",
+    "generator": "fractions.from-picture",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "fractions.concepts",
+    "tags": [
+      "fractions",
+      "part-whole",
+      "picture",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.3.NF.A.1"
+    ],
+    "prompt": {
+      "key": "pic.part.3",
+      "params": {
+        "shape": "bar"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.4,
+        "xMax": 10.4,
+        "yMin": -0.4,
+        "yMax": 2.4
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "pic.alt.bar",
+        "params": {
+          "n": 5
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 2
+            },
+            {
+              "x": 0,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2,
+              "y": 0
+            },
+            {
+              "x": 4,
+              "y": 0
+            },
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 2,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 2
+            },
+            {
+              "x": 4,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 2
+            },
+            {
+              "x": 6,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 2
+            },
+            {
+              "x": 8,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        }
+      ]
+    },
+    "params": {
+      "kind": "bar",
+      "parts": 5,
+      "shaded": 2,
+      "wholes": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2,
+        "den": 5
+      },
+      "display": "2/5",
+      "math": "\\frac{2}{5}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5/2",
+        "math": "\\frac{5}{2}",
+        "errorType": "pic-inverted"
+      },
+      {
+        "display": "3/5",
+        "math": "\\frac{3}{5}",
+        "errorType": "pic-unshaded"
+      },
+      {
+        "display": "2/3",
+        "math": "\\frac{2}{3}",
+        "errorType": "pic-part-to-part"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pic"
+      },
+      "pic-inverted": {
+        "key": "hint.pic-inverted"
+      },
+      "pic-unshaded": {
+        "key": "hint.pic-unshaded"
+      },
+      "pic-part-to-part": {
+        "key": "hint.pic-part-to-part"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pic.step.parts",
+          "params": {
+            "n": 5,
+            "k": 2,
+            "wholes": 1
+          }
+        },
+        "math": "\\frac{2}{5}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.from-picture/L1/golden/1/open",
+    "generator": "fractions.from-picture",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "fractions.concepts",
+    "tags": [
+      "fractions",
+      "part-whole",
+      "picture",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.3.NF.A.1"
+    ],
+    "prompt": {
+      "key": "pic.part.3",
+      "params": {
+        "shape": "circle"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.6,
+        "xMax": 3.6,
+        "yMin": -3.6,
+        "yMax": 3.6
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "pic.alt.circle",
+        "params": {
+          "n": 11
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 3.2
+            },
+            {
+              "x": -0.17,
+              "y": 3.2
+            },
+            {
+              "x": -0.33,
+              "y": 3.18
+            },
+            {
+              "x": -0.5,
+              "y": 3.16
+            },
+            {
+              "x": -0.66,
+              "y": 3.13
+            },
+            {
+              "x": -0.82,
+              "y": 3.09
+            },
+            {
+              "x": -0.98,
+              "y": 3.05
+            },
+            {
+              "x": -1.14,
+              "y": 2.99
+            },
+            {
+              "x": -1.29,
+              "y": 2.93
+            },
+            {
+              "x": -1.44,
+              "y": 2.86
+            },
+            {
+              "x": -1.59,
+              "y": 2.78
+            },
+            {
+              "x": -1.73,
+              "y": 2.69
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -1.73,
+              "y": 2.69
+            },
+            {
+              "x": -1.87,
+              "y": 2.6
+            },
+            {
+              "x": -2,
+              "y": 2.5
+            },
+            {
+              "x": -2.13,
+              "y": 2.39
+            },
+            {
+              "x": -2.25,
+              "y": 2.28
+            },
+            {
+              "x": -2.36,
+              "y": 2.16
+            },
+            {
+              "x": -2.47,
+              "y": 2.03
+            },
+            {
+              "x": -2.57,
+              "y": 1.9
+            },
+            {
+              "x": -2.67,
+              "y": 1.76
+            },
+            {
+              "x": -2.76,
+              "y": 1.62
+            },
+            {
+              "x": -2.84,
+              "y": 1.48
+            },
+            {
+              "x": -2.91,
+              "y": 1.33
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -2.91,
+              "y": 1.33
+            },
+            {
+              "x": -2.98,
+              "y": 1.18
+            },
+            {
+              "x": -3.03,
+              "y": 1.02
+            },
+            {
+              "x": -3.08,
+              "y": 0.86
+            },
+            {
+              "x": -3.12,
+              "y": 0.7
+            },
+            {
+              "x": -3.15,
+              "y": 0.54
+            },
+            {
+              "x": -3.18,
+              "y": 0.37
+            },
+            {
+              "x": -3.19,
+              "y": 0.21
+            },
+            {
+              "x": -3.2,
+              "y": 0.04
+            },
+            {
+              "x": -3.2,
+              "y": -0.12
+            },
+            {
+              "x": -3.19,
+              "y": -0.29
+            },
+            {
+              "x": -3.17,
+              "y": -0.46
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -3.17,
+              "y": -0.46
+            },
+            {
+              "x": -3.14,
+              "y": -0.62
+            },
+            {
+              "x": -3.1,
+              "y": -0.78
+            },
+            {
+              "x": -3.06,
+              "y": -0.94
+            },
+            {
+              "x": -3.01,
+              "y": -1.1
+            },
+            {
+              "x": -2.94,
+              "y": -1.25
+            },
+            {
+              "x": -2.88,
+              "y": -1.4
+            },
+            {
+              "x": -2.8,
+              "y": -1.55
+            },
+            {
+              "x": -2.71,
+              "y": -1.69
+            },
+            {
+              "x": -2.62,
+              "y": -1.83
+            },
+            {
+              "x": -2.52,
+              "y": -1.97
+            },
+            {
+              "x": -2.42,
+              "y": -2.1
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -2.42,
+              "y": -2.1
+            },
+            {
+              "x": -2.31,
+              "y": -2.22
+            },
+            {
+              "x": -2.19,
+              "y": -2.33
+            },
+            {
+              "x": -2.06,
+              "y": -2.45
+            },
+            {
+              "x": -1.93,
+              "y": -2.55
+            },
+            {
+              "x": -1.8,
+              "y": -2.65
+            },
+            {
+              "x": -1.66,
+              "y": -2.74
+            },
+            {
+              "x": -1.52,
+              "y": -2.82
+            },
+            {
+              "x": -1.37,
+              "y": -2.89
+            },
+            {
+              "x": -1.21,
+              "y": -2.96
+            },
+            {
+              "x": -1.06,
+              "y": -3.02
+            },
+            {
+              "x": -0.9,
+              "y": -3.07
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -0.9,
+              "y": -3.07
+            },
+            {
+              "x": -0.74,
+              "y": -3.11
+            },
+            {
+              "x": -0.58,
+              "y": -3.15
+            },
+            {
+              "x": -0.41,
+              "y": -3.17
+            },
+            {
+              "x": -0.25,
+              "y": -3.19
+            },
+            {
+              "x": -0.08,
+              "y": -3.2
+            },
+            {
+              "x": 0.08,
+              "y": -3.2
+            },
+            {
+              "x": 0.25,
+              "y": -3.19
+            },
+            {
+              "x": 0.41,
+              "y": -3.17
+            },
+            {
+              "x": 0.58,
+              "y": -3.15
+            },
+            {
+              "x": 0.74,
+              "y": -3.11
+            },
+            {
+              "x": 0.9,
+              "y": -3.07
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0.9,
+              "y": -3.07
+            },
+            {
+              "x": 1.06,
+              "y": -3.02
+            },
+            {
+              "x": 1.21,
+              "y": -2.96
+            },
+            {
+              "x": 1.37,
+              "y": -2.89
+            },
+            {
+              "x": 1.52,
+              "y": -2.82
+            },
+            {
+              "x": 1.66,
+              "y": -2.74
+            },
+            {
+              "x": 1.8,
+              "y": -2.65
+            },
+            {
+              "x": 1.93,
+              "y": -2.55
+            },
+            {
+              "x": 2.06,
+              "y": -2.45
+            },
+            {
+              "x": 2.19,
+              "y": -2.33
+            },
+            {
+              "x": 2.31,
+              "y": -2.22
+            },
+            {
+              "x": 2.42,
+              "y": -2.1
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2.42,
+              "y": -2.1
+            },
+            {
+              "x": 2.52,
+              "y": -1.97
+            },
+            {
+              "x": 2.62,
+              "y": -1.83
+            },
+            {
+              "x": 2.71,
+              "y": -1.69
+            },
+            {
+              "x": 2.8,
+              "y": -1.55
+            },
+            {
+              "x": 2.88,
+              "y": -1.4
+            },
+            {
+              "x": 2.94,
+              "y": -1.25
+            },
+            {
+              "x": 3.01,
+              "y": -1.1
+            },
+            {
+              "x": 3.06,
+              "y": -0.94
+            },
+            {
+              "x": 3.1,
+              "y": -0.78
+            },
+            {
+              "x": 3.14,
+              "y": -0.62
+            },
+            {
+              "x": 3.17,
+              "y": -0.46
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3.17,
+              "y": -0.46
+            },
+            {
+              "x": 3.19,
+              "y": -0.29
+            },
+            {
+              "x": 3.2,
+              "y": -0.12
+            },
+            {
+              "x": 3.2,
+              "y": 0.04
+            },
+            {
+              "x": 3.19,
+              "y": 0.21
+            },
+            {
+              "x": 3.18,
+              "y": 0.37
+            },
+            {
+              "x": 3.15,
+              "y": 0.54
+            },
+            {
+              "x": 3.12,
+              "y": 0.7
+            },
+            {
+              "x": 3.08,
+              "y": 0.86
+            },
+            {
+              "x": 3.03,
+              "y": 1.02
+            },
+            {
+              "x": 2.98,
+              "y": 1.18
+            },
+            {
+              "x": 2.91,
+              "y": 1.33
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2.91,
+              "y": 1.33
+            },
+            {
+              "x": 2.84,
+              "y": 1.48
+            },
+            {
+              "x": 2.76,
+              "y": 1.62
+            },
+            {
+              "x": 2.67,
+              "y": 1.76
+            },
+            {
+              "x": 2.57,
+              "y": 1.9
+            },
+            {
+              "x": 2.47,
+              "y": 2.03
+            },
+            {
+              "x": 2.36,
+              "y": 2.16
+            },
+            {
+              "x": 2.25,
+              "y": 2.28
+            },
+            {
+              "x": 2.13,
+              "y": 2.39
+            },
+            {
+              "x": 2,
+              "y": 2.5
+            },
+            {
+              "x": 1.87,
+              "y": 2.6
+            },
+            {
+              "x": 1.73,
+              "y": 2.69
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1.73,
+              "y": 2.69
+            },
+            {
+              "x": 1.59,
+              "y": 2.78
+            },
+            {
+              "x": 1.44,
+              "y": 2.86
+            },
+            {
+              "x": 1.29,
+              "y": 2.93
+            },
+            {
+              "x": 1.14,
+              "y": 2.99
+            },
+            {
+              "x": 0.98,
+              "y": 3.05
+            },
+            {
+              "x": 0.82,
+              "y": 3.09
+            },
+            {
+              "x": 0.66,
+              "y": 3.13
+            },
+            {
+              "x": 0.5,
+              "y": 3.16
+            },
+            {
+              "x": 0.33,
+              "y": 3.18
+            },
+            {
+              "x": 0.17,
+              "y": 3.2
+            },
+            {
+              "x": 0,
+              "y": 3.2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        }
+      ]
+    },
+    "params": {
+      "kind": "circle",
+      "parts": 11,
+      "shaded": 2,
+      "wholes": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2,
+        "den": 11
+      },
+      "display": "2/11",
+      "math": "\\frac{2}{11}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "11/2",
+        "math": "\\frac{11}{2}",
+        "errorType": "pic-inverted"
+      },
+      {
+        "display": "2/9",
+        "math": "\\frac{2}{9}",
+        "errorType": "pic-part-to-part"
+      },
+      {
+        "display": "9/11",
+        "math": "\\frac{9}{11}",
+        "errorType": "pic-unshaded"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pic"
+      },
+      "pic-inverted": {
+        "key": "hint.pic-inverted"
+      },
+      "pic-part-to-part": {
+        "key": "hint.pic-part-to-part"
+      },
+      "pic-unshaded": {
+        "key": "hint.pic-unshaded"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pic.step.parts",
+          "params": {
+            "n": 11,
+            "k": 2,
+            "wholes": 1
+          }
+        },
+        "math": "\\frac{2}{11}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.from-picture/L1/golden/2/open",
+    "generator": "fractions.from-picture",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "fractions.concepts",
+    "tags": [
+      "fractions",
+      "part-whole",
+      "picture",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.3.NF.A.1"
+    ],
+    "prompt": {
+      "key": "pic.part.1",
+      "params": {
+        "shape": "circle"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.6,
+        "xMax": 3.6,
+        "yMin": -3.6,
+        "yMax": 3.6
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "pic.alt.circle",
+        "params": {
+          "n": 6
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 3.2
+            },
+            {
+              "x": -0.17,
+              "y": 3.2
+            },
+            {
+              "x": -0.33,
+              "y": 3.18
+            },
+            {
+              "x": -0.5,
+              "y": 3.16
+            },
+            {
+              "x": -0.67,
+              "y": 3.13
+            },
+            {
+              "x": -0.83,
+              "y": 3.09
+            },
+            {
+              "x": -0.99,
+              "y": 3.04
+            },
+            {
+              "x": -1.15,
+              "y": 2.99
+            },
+            {
+              "x": -1.3,
+              "y": 2.92
+            },
+            {
+              "x": -1.45,
+              "y": 2.85
+            },
+            {
+              "x": -1.6,
+              "y": 2.77
+            },
+            {
+              "x": -1.74,
+              "y": 2.68
+            },
+            {
+              "x": -1.88,
+              "y": 2.59
+            },
+            {
+              "x": -2.01,
+              "y": 2.49
+            },
+            {
+              "x": -2.14,
+              "y": 2.38
+            },
+            {
+              "x": -2.26,
+              "y": 2.26
+            },
+            {
+              "x": -2.38,
+              "y": 2.14
+            },
+            {
+              "x": -2.49,
+              "y": 2.01
+            },
+            {
+              "x": -2.59,
+              "y": 1.88
+            },
+            {
+              "x": -2.68,
+              "y": 1.74
+            },
+            {
+              "x": -2.77,
+              "y": 1.6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -2.77,
+              "y": 1.6
+            },
+            {
+              "x": -2.85,
+              "y": 1.45
+            },
+            {
+              "x": -2.92,
+              "y": 1.3
+            },
+            {
+              "x": -2.99,
+              "y": 1.15
+            },
+            {
+              "x": -3.04,
+              "y": 0.99
+            },
+            {
+              "x": -3.09,
+              "y": 0.83
+            },
+            {
+              "x": -3.13,
+              "y": 0.67
+            },
+            {
+              "x": -3.16,
+              "y": 0.5
+            },
+            {
+              "x": -3.18,
+              "y": 0.33
+            },
+            {
+              "x": -3.2,
+              "y": 0.17
+            },
+            {
+              "x": -3.2,
+              "y": 0
+            },
+            {
+              "x": -3.2,
+              "y": -0.17
+            },
+            {
+              "x": -3.18,
+              "y": -0.33
+            },
+            {
+              "x": -3.16,
+              "y": -0.5
+            },
+            {
+              "x": -3.13,
+              "y": -0.67
+            },
+            {
+              "x": -3.09,
+              "y": -0.83
+            },
+            {
+              "x": -3.04,
+              "y": -0.99
+            },
+            {
+              "x": -2.99,
+              "y": -1.15
+            },
+            {
+              "x": -2.92,
+              "y": -1.3
+            },
+            {
+              "x": -2.85,
+              "y": -1.45
+            },
+            {
+              "x": -2.77,
+              "y": -1.6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -2.77,
+              "y": -1.6
+            },
+            {
+              "x": -2.68,
+              "y": -1.74
+            },
+            {
+              "x": -2.59,
+              "y": -1.88
+            },
+            {
+              "x": -2.49,
+              "y": -2.01
+            },
+            {
+              "x": -2.38,
+              "y": -2.14
+            },
+            {
+              "x": -2.26,
+              "y": -2.26
+            },
+            {
+              "x": -2.14,
+              "y": -2.38
+            },
+            {
+              "x": -2.01,
+              "y": -2.49
+            },
+            {
+              "x": -1.88,
+              "y": -2.59
+            },
+            {
+              "x": -1.74,
+              "y": -2.68
+            },
+            {
+              "x": -1.6,
+              "y": -2.77
+            },
+            {
+              "x": -1.45,
+              "y": -2.85
+            },
+            {
+              "x": -1.3,
+              "y": -2.92
+            },
+            {
+              "x": -1.15,
+              "y": -2.99
+            },
+            {
+              "x": -0.99,
+              "y": -3.04
+            },
+            {
+              "x": -0.83,
+              "y": -3.09
+            },
+            {
+              "x": -0.67,
+              "y": -3.13
+            },
+            {
+              "x": -0.5,
+              "y": -3.16
+            },
+            {
+              "x": -0.33,
+              "y": -3.18
+            },
+            {
+              "x": -0.17,
+              "y": -3.2
+            },
+            {
+              "x": 0,
+              "y": -3.2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": -3.2
+            },
+            {
+              "x": 0.17,
+              "y": -3.2
+            },
+            {
+              "x": 0.33,
+              "y": -3.18
+            },
+            {
+              "x": 0.5,
+              "y": -3.16
+            },
+            {
+              "x": 0.67,
+              "y": -3.13
+            },
+            {
+              "x": 0.83,
+              "y": -3.09
+            },
+            {
+              "x": 0.99,
+              "y": -3.04
+            },
+            {
+              "x": 1.15,
+              "y": -2.99
+            },
+            {
+              "x": 1.3,
+              "y": -2.92
+            },
+            {
+              "x": 1.45,
+              "y": -2.85
+            },
+            {
+              "x": 1.6,
+              "y": -2.77
+            },
+            {
+              "x": 1.74,
+              "y": -2.68
+            },
+            {
+              "x": 1.88,
+              "y": -2.59
+            },
+            {
+              "x": 2.01,
+              "y": -2.49
+            },
+            {
+              "x": 2.14,
+              "y": -2.38
+            },
+            {
+              "x": 2.26,
+              "y": -2.26
+            },
+            {
+              "x": 2.38,
+              "y": -2.14
+            },
+            {
+              "x": 2.49,
+              "y": -2.01
+            },
+            {
+              "x": 2.59,
+              "y": -1.88
+            },
+            {
+              "x": 2.68,
+              "y": -1.74
+            },
+            {
+              "x": 2.77,
+              "y": -1.6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2.77,
+              "y": -1.6
+            },
+            {
+              "x": 2.85,
+              "y": -1.45
+            },
+            {
+              "x": 2.92,
+              "y": -1.3
+            },
+            {
+              "x": 2.99,
+              "y": -1.15
+            },
+            {
+              "x": 3.04,
+              "y": -0.99
+            },
+            {
+              "x": 3.09,
+              "y": -0.83
+            },
+            {
+              "x": 3.13,
+              "y": -0.67
+            },
+            {
+              "x": 3.16,
+              "y": -0.5
+            },
+            {
+              "x": 3.18,
+              "y": -0.33
+            },
+            {
+              "x": 3.2,
+              "y": -0.17
+            },
+            {
+              "x": 3.2,
+              "y": 0
+            },
+            {
+              "x": 3.2,
+              "y": 0.17
+            },
+            {
+              "x": 3.18,
+              "y": 0.33
+            },
+            {
+              "x": 3.16,
+              "y": 0.5
+            },
+            {
+              "x": 3.13,
+              "y": 0.67
+            },
+            {
+              "x": 3.09,
+              "y": 0.83
+            },
+            {
+              "x": 3.04,
+              "y": 0.99
+            },
+            {
+              "x": 2.99,
+              "y": 1.15
+            },
+            {
+              "x": 2.92,
+              "y": 1.3
+            },
+            {
+              "x": 2.85,
+              "y": 1.45
+            },
+            {
+              "x": 2.77,
+              "y": 1.6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2.77,
+              "y": 1.6
+            },
+            {
+              "x": 2.68,
+              "y": 1.74
+            },
+            {
+              "x": 2.59,
+              "y": 1.88
+            },
+            {
+              "x": 2.49,
+              "y": 2.01
+            },
+            {
+              "x": 2.38,
+              "y": 2.14
+            },
+            {
+              "x": 2.26,
+              "y": 2.26
+            },
+            {
+              "x": 2.14,
+              "y": 2.38
+            },
+            {
+              "x": 2.01,
+              "y": 2.49
+            },
+            {
+              "x": 1.88,
+              "y": 2.59
+            },
+            {
+              "x": 1.74,
+              "y": 2.68
+            },
+            {
+              "x": 1.6,
+              "y": 2.77
+            },
+            {
+              "x": 1.45,
+              "y": 2.85
+            },
+            {
+              "x": 1.3,
+              "y": 2.92
+            },
+            {
+              "x": 1.15,
+              "y": 2.99
+            },
+            {
+              "x": 0.99,
+              "y": 3.04
+            },
+            {
+              "x": 0.83,
+              "y": 3.09
+            },
+            {
+              "x": 0.67,
+              "y": 3.13
+            },
+            {
+              "x": 0.5,
+              "y": 3.16
+            },
+            {
+              "x": 0.33,
+              "y": 3.18
+            },
+            {
+              "x": 0.17,
+              "y": 3.2
+            },
+            {
+              "x": 0,
+              "y": 3.2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        }
+      ]
+    },
+    "params": {
+      "kind": "circle",
+      "parts": 6,
+      "shaded": 2,
+      "wholes": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 3
+      },
+      "display": "1/3",
+      "math": "\\frac{1}{3}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "pic-inverted"
+      },
+      {
+        "display": "1/2",
+        "math": "\\frac{1}{2}",
+        "errorType": "pic-part-to-part"
+      },
+      {
+        "display": "2/3",
+        "math": "\\frac{2}{3}",
+        "errorType": "pic-unshaded"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pic"
+      },
+      "pic-inverted": {
+        "key": "hint.pic-inverted"
+      },
+      "pic-part-to-part": {
+        "key": "hint.pic-part-to-part"
+      },
+      "pic-unshaded": {
+        "key": "hint.pic-unshaded"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pic.step.parts",
+          "params": {
+            "n": 6,
+            "k": 2,
+            "wholes": 1
+          }
+        },
+        "math": "\\frac{2}{6}"
+      },
+      {
+        "message": {
+          "key": "pic.step.simplify",
+          "params": {
+            "g": 2
+          }
+        },
+        "math": "\\frac{2}{6}=\\frac{1}{3}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.from-picture/L1/golden/3/open",
+    "generator": "fractions.from-picture",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "fractions.concepts",
+    "tags": [
+      "fractions",
+      "part-whole",
+      "picture",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.3.NF.A.1"
+    ],
+    "prompt": {
+      "key": "pic.part.3",
+      "params": {
+        "shape": "circle"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.6,
+        "xMax": 3.6,
+        "yMin": -3.6,
+        "yMax": 3.6
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "pic.alt.circle",
+        "params": {
+          "n": 10
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -0.99,
+              "y": 3.04
+            },
+            {
+              "x": -1.15,
+              "y": 2.99
+            },
+            {
+              "x": -1.3,
+              "y": 2.92
+            },
+            {
+              "x": -1.45,
+              "y": 2.85
+            },
+            {
+              "x": -1.6,
+              "y": 2.77
+            },
+            {
+              "x": -1.74,
+              "y": 2.68
+            },
+            {
+              "x": -1.88,
+              "y": 2.59
+            },
+            {
+              "x": -2.01,
+              "y": 2.49
+            },
+            {
+              "x": -2.14,
+              "y": 2.38
+            },
+            {
+              "x": -2.26,
+              "y": 2.26
+            },
+            {
+              "x": -2.38,
+              "y": 2.14
+            },
+            {
+              "x": -2.49,
+              "y": 2.01
+            },
+            {
+              "x": -2.59,
+              "y": 1.88
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -2.59,
+              "y": 1.88
+            },
+            {
+              "x": -2.68,
+              "y": 1.74
+            },
+            {
+              "x": -2.77,
+              "y": 1.6
+            },
+            {
+              "x": -2.85,
+              "y": 1.45
+            },
+            {
+              "x": -2.92,
+              "y": 1.3
+            },
+            {
+              "x": -2.99,
+              "y": 1.15
+            },
+            {
+              "x": -3.04,
+              "y": 0.99
+            },
+            {
+              "x": -3.09,
+              "y": 0.83
+            },
+            {
+              "x": -3.13,
+              "y": 0.67
+            },
+            {
+              "x": -3.16,
+              "y": 0.5
+            },
+            {
+              "x": -3.18,
+              "y": 0.33
+            },
+            {
+              "x": -3.2,
+              "y": 0.17
+            },
+            {
+              "x": -3.2,
+              "y": 0
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -3.2,
+              "y": 0
+            },
+            {
+              "x": -3.2,
+              "y": -0.17
+            },
+            {
+              "x": -3.18,
+              "y": -0.33
+            },
+            {
+              "x": -3.16,
+              "y": -0.5
+            },
+            {
+              "x": -3.13,
+              "y": -0.67
+            },
+            {
+              "x": -3.09,
+              "y": -0.83
+            },
+            {
+              "x": -3.04,
+              "y": -0.99
+            },
+            {
+              "x": -2.99,
+              "y": -1.15
+            },
+            {
+              "x": -2.92,
+              "y": -1.3
+            },
+            {
+              "x": -2.85,
+              "y": -1.45
+            },
+            {
+              "x": -2.77,
+              "y": -1.6
+            },
+            {
+              "x": -2.68,
+              "y": -1.74
+            },
+            {
+              "x": -2.59,
+              "y": -1.88
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -2.59,
+              "y": -1.88
+            },
+            {
+              "x": -2.49,
+              "y": -2.01
+            },
+            {
+              "x": -2.38,
+              "y": -2.14
+            },
+            {
+              "x": -2.26,
+              "y": -2.26
+            },
+            {
+              "x": -2.14,
+              "y": -2.38
+            },
+            {
+              "x": -2.01,
+              "y": -2.49
+            },
+            {
+              "x": -1.88,
+              "y": -2.59
+            },
+            {
+              "x": -1.74,
+              "y": -2.68
+            },
+            {
+              "x": -1.6,
+              "y": -2.77
+            },
+            {
+              "x": -1.45,
+              "y": -2.85
+            },
+            {
+              "x": -1.3,
+              "y": -2.92
+            },
+            {
+              "x": -1.15,
+              "y": -2.99
+            },
+            {
+              "x": -0.99,
+              "y": -3.04
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -0.99,
+              "y": -3.04
+            },
+            {
+              "x": -0.83,
+              "y": -3.09
+            },
+            {
+              "x": -0.67,
+              "y": -3.13
+            },
+            {
+              "x": -0.5,
+              "y": -3.16
+            },
+            {
+              "x": -0.33,
+              "y": -3.18
+            },
+            {
+              "x": -0.17,
+              "y": -3.2
+            },
+            {
+              "x": 0,
+              "y": -3.2
+            },
+            {
+              "x": 0.17,
+              "y": -3.2
+            },
+            {
+              "x": 0.33,
+              "y": -3.18
+            },
+            {
+              "x": 0.5,
+              "y": -3.16
+            },
+            {
+              "x": 0.67,
+              "y": -3.13
+            },
+            {
+              "x": 0.83,
+              "y": -3.09
+            },
+            {
+              "x": 0.99,
+              "y": -3.04
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0.99,
+              "y": -3.04
+            },
+            {
+              "x": 1.15,
+              "y": -2.99
+            },
+            {
+              "x": 1.3,
+              "y": -2.92
+            },
+            {
+              "x": 1.45,
+              "y": -2.85
+            },
+            {
+              "x": 1.6,
+              "y": -2.77
+            },
+            {
+              "x": 1.74,
+              "y": -2.68
+            },
+            {
+              "x": 1.88,
+              "y": -2.59
+            },
+            {
+              "x": 2.01,
+              "y": -2.49
+            },
+            {
+              "x": 2.14,
+              "y": -2.38
+            },
+            {
+              "x": 2.26,
+              "y": -2.26
+            },
+            {
+              "x": 2.38,
+              "y": -2.14
+            },
+            {
+              "x": 2.49,
+              "y": -2.01
+            },
+            {
+              "x": 2.59,
+              "y": -1.88
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2.59,
+              "y": -1.88
+            },
+            {
+              "x": 2.68,
+              "y": -1.74
+            },
+            {
+              "x": 2.77,
+              "y": -1.6
+            },
+            {
+              "x": 2.85,
+              "y": -1.45
+            },
+            {
+              "x": 2.92,
+              "y": -1.3
+            },
+            {
+              "x": 2.99,
+              "y": -1.15
+            },
+            {
+              "x": 3.04,
+              "y": -0.99
+            },
+            {
+              "x": 3.09,
+              "y": -0.83
+            },
+            {
+              "x": 3.13,
+              "y": -0.67
+            },
+            {
+              "x": 3.16,
+              "y": -0.5
+            },
+            {
+              "x": 3.18,
+              "y": -0.33
+            },
+            {
+              "x": 3.2,
+              "y": -0.17
+            },
+            {
+              "x": 3.2,
+              "y": 0
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3.2,
+              "y": 0
+            },
+            {
+              "x": 3.2,
+              "y": 0.17
+            },
+            {
+              "x": 3.18,
+              "y": 0.33
+            },
+            {
+              "x": 3.16,
+              "y": 0.5
+            },
+            {
+              "x": 3.13,
+              "y": 0.67
+            },
+            {
+              "x": 3.09,
+              "y": 0.83
+            },
+            {
+              "x": 3.04,
+              "y": 0.99
+            },
+            {
+              "x": 2.99,
+              "y": 1.15
+            },
+            {
+              "x": 2.92,
+              "y": 1.3
+            },
+            {
+              "x": 2.85,
+              "y": 1.45
+            },
+            {
+              "x": 2.77,
+              "y": 1.6
+            },
+            {
+              "x": 2.68,
+              "y": 1.74
+            },
+            {
+              "x": 2.59,
+              "y": 1.88
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2.59,
+              "y": 1.88
+            },
+            {
+              "x": 2.49,
+              "y": 2.01
+            },
+            {
+              "x": 2.38,
+              "y": 2.14
+            },
+            {
+              "x": 2.26,
+              "y": 2.26
+            },
+            {
+              "x": 2.14,
+              "y": 2.38
+            },
+            {
+              "x": 2.01,
+              "y": 2.49
+            },
+            {
+              "x": 1.88,
+              "y": 2.59
+            },
+            {
+              "x": 1.74,
+              "y": 2.68
+            },
+            {
+              "x": 1.6,
+              "y": 2.77
+            },
+            {
+              "x": 1.45,
+              "y": 2.85
+            },
+            {
+              "x": 1.3,
+              "y": 2.92
+            },
+            {
+              "x": 1.15,
+              "y": 2.99
+            },
+            {
+              "x": 0.99,
+              "y": 3.04
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0.99,
+              "y": 3.04
+            },
+            {
+              "x": 0.83,
+              "y": 3.09
+            },
+            {
+              "x": 0.67,
+              "y": 3.13
+            },
+            {
+              "x": 0.5,
+              "y": 3.16
+            },
+            {
+              "x": 0.33,
+              "y": 3.18
+            },
+            {
+              "x": 0.17,
+              "y": 3.2
+            },
+            {
+              "x": 0,
+              "y": 3.2
+            },
+            {
+              "x": -0.17,
+              "y": 3.2
+            },
+            {
+              "x": -0.33,
+              "y": 3.18
+            },
+            {
+              "x": -0.5,
+              "y": 3.16
+            },
+            {
+              "x": -0.67,
+              "y": 3.13
+            },
+            {
+              "x": -0.83,
+              "y": 3.09
+            },
+            {
+              "x": -0.99,
+              "y": 3.04
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        }
+      ]
+    },
+    "params": {
+      "kind": "circle",
+      "parts": 10,
+      "shaded": 4,
+      "wholes": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2,
+        "den": 5
+      },
+      "display": "2/5",
+      "math": "\\frac{2}{5}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5/2",
+        "math": "\\frac{5}{2}",
+        "errorType": "pic-inverted"
+      },
+      {
+        "display": "2/3",
+        "math": "\\frac{2}{3}",
+        "errorType": "pic-part-to-part"
+      },
+      {
+        "display": "3/5",
+        "math": "\\frac{3}{5}",
+        "errorType": "pic-unshaded"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pic"
+      },
+      "pic-inverted": {
+        "key": "hint.pic-inverted"
+      },
+      "pic-part-to-part": {
+        "key": "hint.pic-part-to-part"
+      },
+      "pic-unshaded": {
+        "key": "hint.pic-unshaded"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pic.step.parts",
+          "params": {
+            "n": 10,
+            "k": 4,
+            "wholes": 1
+          }
+        },
+        "math": "\\frac{4}{10}"
+      },
+      {
+        "message": {
+          "key": "pic.step.simplify",
+          "params": {
+            "g": 2
+          }
+        },
+        "math": "\\frac{4}{10}=\\frac{2}{5}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.from-picture/L2/golden/1/open",
+    "generator": "fractions.from-picture",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "fractions.concepts",
+    "tags": [
+      "fractions",
+      "part-whole",
+      "picture",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.3.NF.A.1"
+    ],
+    "prompt": {
+      "key": "pic.part.1",
+      "params": {
+        "shape": "grid"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.3,
+        "xMax": 6.3,
+        "yMin": -0.3,
+        "yMax": 3.3
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "pic.alt.grid",
+        "params": {
+          "rows": 2,
+          "cols": 4
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 1.5
+            },
+            {
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "x": 1.5,
+              "y": 3
+            },
+            {
+              "x": 0,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "x": 3,
+              "y": 1.5
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 1.5,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 1.5
+            },
+            {
+              "x": 4.5,
+              "y": 1.5
+            },
+            {
+              "x": 4.5,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.5,
+              "y": 1.5
+            },
+            {
+              "x": 6,
+              "y": 1.5
+            },
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 4.5,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1.5,
+              "y": 0
+            },
+            {
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "x": 0,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.5,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 1.5
+            },
+            {
+              "x": 1.5,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 4.5,
+              "y": 0
+            },
+            {
+              "x": 4.5,
+              "y": 1.5
+            },
+            {
+              "x": 3,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.5,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 1.5
+            },
+            {
+              "x": 4.5,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        }
+      ]
+    },
+    "params": {
+      "kind": "grid",
+      "parts": 8,
+      "shaded": 6,
+      "wholes": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 4
+      },
+      "display": "3/4",
+      "math": "\\frac{3}{4}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4/3",
+        "math": "\\frac{4}{3}",
+        "errorType": "pic-inverted"
+      },
+      {
+        "display": "1/4",
+        "math": "\\frac{1}{4}",
+        "errorType": "pic-unshaded"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "pic-part-to-part"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pic"
+      },
+      "pic-inverted": {
+        "key": "hint.pic-inverted"
+      },
+      "pic-unshaded": {
+        "key": "hint.pic-unshaded"
+      },
+      "pic-part-to-part": {
+        "key": "hint.pic-part-to-part"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pic.step.parts",
+          "params": {
+            "n": 8,
+            "k": 6,
+            "wholes": 1
+          }
+        },
+        "math": "\\frac{6}{8}"
+      },
+      {
+        "message": {
+          "key": "pic.step.simplify",
+          "params": {
+            "g": 2
+          }
+        },
+        "math": "\\frac{6}{8}=\\frac{3}{4}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.from-picture/L2/golden/2/open",
+    "generator": "fractions.from-picture",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "fractions.concepts",
+    "tags": [
+      "fractions",
+      "part-whole",
+      "picture",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.3.NF.A.1"
+    ],
+    "prompt": {
+      "key": "pic.part.1",
+      "params": {
+        "shape": "grid"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.3,
+        "xMax": 6.3,
+        "yMin": -0.3,
+        "yMax": 6.3
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "pic.alt.grid",
+        "params": {
+          "rows": 4,
+          "cols": 4
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 4.5
+            },
+            {
+              "x": 1.5,
+              "y": 4.5
+            },
+            {
+              "x": 1.5,
+              "y": 6
+            },
+            {
+              "x": 0,
+              "y": 6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.5,
+              "y": 4.5
+            },
+            {
+              "x": 3,
+              "y": 4.5
+            },
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 1.5,
+              "y": 6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 4.5
+            },
+            {
+              "x": 4.5,
+              "y": 4.5
+            },
+            {
+              "x": 4.5,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.5,
+              "y": 4.5
+            },
+            {
+              "x": 6,
+              "y": 4.5
+            },
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 4.5,
+              "y": 6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 3
+            },
+            {
+              "x": 1.5,
+              "y": 3
+            },
+            {
+              "x": 1.5,
+              "y": 4.5
+            },
+            {
+              "x": 0,
+              "y": 4.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.5,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 4.5
+            },
+            {
+              "x": 1.5,
+              "y": 4.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 4.5,
+              "y": 3
+            },
+            {
+              "x": 4.5,
+              "y": 4.5
+            },
+            {
+              "x": 3,
+              "y": 4.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.5,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 4.5
+            },
+            {
+              "x": 4.5,
+              "y": 4.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 1.5
+            },
+            {
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "x": 1.5,
+              "y": 3
+            },
+            {
+              "x": 0,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "x": 3,
+              "y": 1.5
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 1.5,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 1.5
+            },
+            {
+              "x": 4.5,
+              "y": 1.5
+            },
+            {
+              "x": 4.5,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.5,
+              "y": 1.5
+            },
+            {
+              "x": 6,
+              "y": 1.5
+            },
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 4.5,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1.5,
+              "y": 0
+            },
+            {
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "x": 0,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.5,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 1.5
+            },
+            {
+              "x": 1.5,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 4.5,
+              "y": 0
+            },
+            {
+              "x": 4.5,
+              "y": 1.5
+            },
+            {
+              "x": 3,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.5,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 1.5
+            },
+            {
+              "x": 4.5,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        }
+      ]
+    },
+    "params": {
+      "kind": "grid",
+      "parts": 16,
+      "shaded": 5,
+      "wholes": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 16
+      },
+      "display": "5/16",
+      "math": "\\frac{5}{16}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5/11",
+        "math": "\\frac{5}{11}",
+        "errorType": "pic-part-to-part"
+      },
+      {
+        "display": "11/16",
+        "math": "\\frac{11}{16}",
+        "errorType": "pic-unshaded"
+      },
+      {
+        "display": "16/5",
+        "math": "\\frac{16}{5}",
+        "errorType": "pic-inverted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pic"
+      },
+      "pic-part-to-part": {
+        "key": "hint.pic-part-to-part"
+      },
+      "pic-unshaded": {
+        "key": "hint.pic-unshaded"
+      },
+      "pic-inverted": {
+        "key": "hint.pic-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pic.step.parts",
+          "params": {
+            "n": 16,
+            "k": 5,
+            "wholes": 1
+          }
+        },
+        "math": "\\frac{5}{16}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.from-picture/L2/golden/3/open",
+    "generator": "fractions.from-picture",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "fractions.concepts",
+    "tags": [
+      "fractions",
+      "part-whole",
+      "picture",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.3.NF.A.1"
+    ],
+    "prompt": {
+      "key": "pic.part.2",
+      "params": {
+        "shape": "grid"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.3,
+        "xMax": 7.8,
+        "yMin": -0.3,
+        "yMax": 3.3
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "pic.alt.grid",
+        "params": {
+          "rows": 2,
+          "cols": 5
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 1.5
+            },
+            {
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "x": 1.5,
+              "y": 3
+            },
+            {
+              "x": 0,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "x": 3,
+              "y": 1.5
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 1.5,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 1.5
+            },
+            {
+              "x": 4.5,
+              "y": 1.5
+            },
+            {
+              "x": 4.5,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.5,
+              "y": 1.5
+            },
+            {
+              "x": 6,
+              "y": 1.5
+            },
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 4.5,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6,
+              "y": 1.5
+            },
+            {
+              "x": 7.5,
+              "y": 1.5
+            },
+            {
+              "x": 7.5,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1.5,
+              "y": 0
+            },
+            {
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "x": 0,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.5,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 1.5
+            },
+            {
+              "x": 1.5,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 4.5,
+              "y": 0
+            },
+            {
+              "x": 4.5,
+              "y": 1.5
+            },
+            {
+              "x": 3,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.5,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 1.5
+            },
+            {
+              "x": 4.5,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 7.5,
+              "y": 0
+            },
+            {
+              "x": 7.5,
+              "y": 1.5
+            },
+            {
+              "x": 6,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        }
+      ]
+    },
+    "params": {
+      "kind": "grid",
+      "parts": 10,
+      "shaded": 3,
+      "wholes": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 10
+      },
+      "display": "3/10",
+      "math": "\\frac{3}{10}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "10/3",
+        "math": "\\frac{10}{3}",
+        "errorType": "pic-inverted"
+      },
+      {
+        "display": "7/10",
+        "math": "\\frac{7}{10}",
+        "errorType": "pic-unshaded"
+      },
+      {
+        "display": "3/7",
+        "math": "\\frac{3}{7}",
+        "errorType": "pic-part-to-part"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pic"
+      },
+      "pic-inverted": {
+        "key": "hint.pic-inverted"
+      },
+      "pic-unshaded": {
+        "key": "hint.pic-unshaded"
+      },
+      "pic-part-to-part": {
+        "key": "hint.pic-part-to-part"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pic.step.parts",
+          "params": {
+            "n": 10,
+            "k": 3,
+            "wholes": 1
+          }
+        },
+        "math": "\\frac{3}{10}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.from-picture/L3/golden/1/open",
+    "generator": "fractions.from-picture",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "fractions.concepts",
+    "tags": [
+      "fractions",
+      "part-whole",
+      "picture",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.3.NF.A.1"
+    ],
+    "prompt": {
+      "key": "pic.wholes.3",
+      "params": {
+        "shape": "bars"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.4,
+        "xMax": 10.4,
+        "yMin": -0.4,
+        "yMax": 7.4
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "pic.alt.bars",
+        "params": {
+          "wholes": 3,
+          "n": 6
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 5.2
+            },
+            {
+              "x": 1.67,
+              "y": 5.2
+            },
+            {
+              "x": 1.67,
+              "y": 7
+            },
+            {
+              "x": 0,
+              "y": 7
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.67,
+              "y": 5.2
+            },
+            {
+              "x": 3.33,
+              "y": 5.2
+            },
+            {
+              "x": 3.33,
+              "y": 7
+            },
+            {
+              "x": 1.67,
+              "y": 7
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.33,
+              "y": 5.2
+            },
+            {
+              "x": 5,
+              "y": 5.2
+            },
+            {
+              "x": 5,
+              "y": 7
+            },
+            {
+              "x": 3.33,
+              "y": 7
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5,
+              "y": 5.2
+            },
+            {
+              "x": 6.67,
+              "y": 5.2
+            },
+            {
+              "x": 6.67,
+              "y": 7
+            },
+            {
+              "x": 5,
+              "y": 7
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.67,
+              "y": 5.2
+            },
+            {
+              "x": 8.33,
+              "y": 5.2
+            },
+            {
+              "x": 8.33,
+              "y": 7
+            },
+            {
+              "x": 6.67,
+              "y": 7
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 8.33,
+              "y": 5.2
+            },
+            {
+              "x": 10,
+              "y": 5.2
+            },
+            {
+              "x": 10,
+              "y": 7
+            },
+            {
+              "x": 8.33,
+              "y": 7
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 2.6
+            },
+            {
+              "x": 1.67,
+              "y": 2.6
+            },
+            {
+              "x": 1.67,
+              "y": 4.4
+            },
+            {
+              "x": 0,
+              "y": 4.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.67,
+              "y": 2.6
+            },
+            {
+              "x": 3.33,
+              "y": 2.6
+            },
+            {
+              "x": 3.33,
+              "y": 4.4
+            },
+            {
+              "x": 1.67,
+              "y": 4.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.33,
+              "y": 2.6
+            },
+            {
+              "x": 5,
+              "y": 2.6
+            },
+            {
+              "x": 5,
+              "y": 4.4
+            },
+            {
+              "x": 3.33,
+              "y": 4.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5,
+              "y": 2.6
+            },
+            {
+              "x": 6.67,
+              "y": 2.6
+            },
+            {
+              "x": 6.67,
+              "y": 4.4
+            },
+            {
+              "x": 5,
+              "y": 4.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.67,
+              "y": 2.6
+            },
+            {
+              "x": 8.33,
+              "y": 2.6
+            },
+            {
+              "x": 8.33,
+              "y": 4.4
+            },
+            {
+              "x": 6.67,
+              "y": 4.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 8.33,
+              "y": 2.6
+            },
+            {
+              "x": 10,
+              "y": 2.6
+            },
+            {
+              "x": 10,
+              "y": 4.4
+            },
+            {
+              "x": 8.33,
+              "y": 4.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1.67,
+              "y": 0
+            },
+            {
+              "x": 1.67,
+              "y": 1.8
+            },
+            {
+              "x": 0,
+              "y": 1.8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.67,
+              "y": 0
+            },
+            {
+              "x": 3.33,
+              "y": 0
+            },
+            {
+              "x": 3.33,
+              "y": 1.8
+            },
+            {
+              "x": 1.67,
+              "y": 1.8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.33,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 1.8
+            },
+            {
+              "x": 3.33,
+              "y": 1.8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 6.67,
+              "y": 0
+            },
+            {
+              "x": 6.67,
+              "y": 1.8
+            },
+            {
+              "x": 5,
+              "y": 1.8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.67,
+              "y": 0
+            },
+            {
+              "x": 8.33,
+              "y": 0
+            },
+            {
+              "x": 8.33,
+              "y": 1.8
+            },
+            {
+              "x": 6.67,
+              "y": 1.8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 8.33,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 1.8
+            },
+            {
+              "x": 8.33,
+              "y": 1.8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        }
+      ]
+    },
+    "params": {
+      "kind": "bars",
+      "parts": 6,
+      "shaded": 17,
+      "wholes": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 17,
+        "den": 6
+      },
+      "display": "17/6",
+      "math": "\\frac{17}{6}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1/6",
+        "math": "\\frac{1}{6}",
+        "errorType": "pic-unshaded"
+      },
+      {
+        "display": "6/17",
+        "math": "\\frac{6}{17}",
+        "errorType": "pic-inverted"
+      },
+      {
+        "display": "17/18",
+        "math": "\\frac{17}{18}",
+        "errorType": "pic-all-parts-denominator"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pic"
+      },
+      "pic-unshaded": {
+        "key": "hint.pic-unshaded"
+      },
+      "pic-inverted": {
+        "key": "hint.pic-inverted"
+      },
+      "pic-all-parts-denominator": {
+        "key": "hint.pic-all-parts-denominator"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pic.step.wholes",
+          "params": {
+            "n": 6,
+            "k": 17,
+            "wholes": 3
+          }
+        },
+        "math": "\\frac{17}{6}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.from-picture/L3/golden/2/open",
+    "generator": "fractions.from-picture",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "fractions.concepts",
+    "tags": [
+      "fractions",
+      "part-whole",
+      "picture",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.3.NF.A.1"
+    ],
+    "prompt": {
+      "key": "pic.wholes.3",
+      "params": {
+        "shape": "bars"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.4,
+        "xMax": 10.4,
+        "yMin": -0.4,
+        "yMax": 7.4
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "pic.alt.bars",
+        "params": {
+          "wholes": 3,
+          "n": 6
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 5.2
+            },
+            {
+              "x": 1.67,
+              "y": 5.2
+            },
+            {
+              "x": 1.67,
+              "y": 7
+            },
+            {
+              "x": 0,
+              "y": 7
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.67,
+              "y": 5.2
+            },
+            {
+              "x": 3.33,
+              "y": 5.2
+            },
+            {
+              "x": 3.33,
+              "y": 7
+            },
+            {
+              "x": 1.67,
+              "y": 7
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.33,
+              "y": 5.2
+            },
+            {
+              "x": 5,
+              "y": 5.2
+            },
+            {
+              "x": 5,
+              "y": 7
+            },
+            {
+              "x": 3.33,
+              "y": 7
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5,
+              "y": 5.2
+            },
+            {
+              "x": 6.67,
+              "y": 5.2
+            },
+            {
+              "x": 6.67,
+              "y": 7
+            },
+            {
+              "x": 5,
+              "y": 7
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.67,
+              "y": 5.2
+            },
+            {
+              "x": 8.33,
+              "y": 5.2
+            },
+            {
+              "x": 8.33,
+              "y": 7
+            },
+            {
+              "x": 6.67,
+              "y": 7
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 8.33,
+              "y": 5.2
+            },
+            {
+              "x": 10,
+              "y": 5.2
+            },
+            {
+              "x": 10,
+              "y": 7
+            },
+            {
+              "x": 8.33,
+              "y": 7
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 2.6
+            },
+            {
+              "x": 1.67,
+              "y": 2.6
+            },
+            {
+              "x": 1.67,
+              "y": 4.4
+            },
+            {
+              "x": 0,
+              "y": 4.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.67,
+              "y": 2.6
+            },
+            {
+              "x": 3.33,
+              "y": 2.6
+            },
+            {
+              "x": 3.33,
+              "y": 4.4
+            },
+            {
+              "x": 1.67,
+              "y": 4.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.33,
+              "y": 2.6
+            },
+            {
+              "x": 5,
+              "y": 2.6
+            },
+            {
+              "x": 5,
+              "y": 4.4
+            },
+            {
+              "x": 3.33,
+              "y": 4.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5,
+              "y": 2.6
+            },
+            {
+              "x": 6.67,
+              "y": 2.6
+            },
+            {
+              "x": 6.67,
+              "y": 4.4
+            },
+            {
+              "x": 5,
+              "y": 4.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.67,
+              "y": 2.6
+            },
+            {
+              "x": 8.33,
+              "y": 2.6
+            },
+            {
+              "x": 8.33,
+              "y": 4.4
+            },
+            {
+              "x": 6.67,
+              "y": 4.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 8.33,
+              "y": 2.6
+            },
+            {
+              "x": 10,
+              "y": 2.6
+            },
+            {
+              "x": 10,
+              "y": 4.4
+            },
+            {
+              "x": 8.33,
+              "y": 4.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1.67,
+              "y": 0
+            },
+            {
+              "x": 1.67,
+              "y": 1.8
+            },
+            {
+              "x": 0,
+              "y": 1.8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.67,
+              "y": 0
+            },
+            {
+              "x": 3.33,
+              "y": 0
+            },
+            {
+              "x": 3.33,
+              "y": 1.8
+            },
+            {
+              "x": 1.67,
+              "y": 1.8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.33,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 1.8
+            },
+            {
+              "x": 3.33,
+              "y": 1.8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 6.67,
+              "y": 0
+            },
+            {
+              "x": 6.67,
+              "y": 1.8
+            },
+            {
+              "x": 5,
+              "y": 1.8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.67,
+              "y": 0
+            },
+            {
+              "x": 8.33,
+              "y": 0
+            },
+            {
+              "x": 8.33,
+              "y": 1.8
+            },
+            {
+              "x": 6.67,
+              "y": 1.8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 8.33,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 1.8
+            },
+            {
+              "x": 8.33,
+              "y": 1.8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        }
+      ]
+    },
+    "params": {
+      "kind": "bars",
+      "parts": 6,
+      "shaded": 16,
+      "wholes": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 3
+      },
+      "display": "8/3",
+      "math": "\\frac{8}{3}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2/3",
+        "math": "\\frac{2}{3}",
+        "errorType": "pic-ignored-wholes"
+      },
+      {
+        "display": "3/8",
+        "math": "\\frac{3}{8}",
+        "errorType": "pic-inverted"
+      },
+      {
+        "display": "1/3",
+        "math": "\\frac{1}{3}",
+        "errorType": "pic-unshaded"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pic"
+      },
+      "pic-ignored-wholes": {
+        "key": "hint.pic-ignored-wholes"
+      },
+      "pic-inverted": {
+        "key": "hint.pic-inverted"
+      },
+      "pic-unshaded": {
+        "key": "hint.pic-unshaded"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pic.step.wholes",
+          "params": {
+            "n": 6,
+            "k": 16,
+            "wholes": 3
+          }
+        },
+        "math": "\\frac{16}{6}"
+      },
+      {
+        "message": {
+          "key": "pic.step.simplify",
+          "params": {
+            "g": 2
+          }
+        },
+        "math": "\\frac{16}{6}=\\frac{8}{3}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.from-picture/L3/golden/3/open",
+    "generator": "fractions.from-picture",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "fractions.concepts",
+    "tags": [
+      "fractions",
+      "part-whole",
+      "picture",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.3.NF.A.1"
+    ],
+    "prompt": {
+      "key": "pic.wholes.3",
+      "params": {
+        "shape": "bars"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.4,
+        "xMax": 10.4,
+        "yMin": -0.4,
+        "yMax": 7.4
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "pic.alt.bars",
+        "params": {
+          "wholes": 3,
+          "n": 3
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 5.2
+            },
+            {
+              "x": 3.33,
+              "y": 5.2
+            },
+            {
+              "x": 3.33,
+              "y": 7
+            },
+            {
+              "x": 0,
+              "y": 7
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.33,
+              "y": 5.2
+            },
+            {
+              "x": 6.67,
+              "y": 5.2
+            },
+            {
+              "x": 6.67,
+              "y": 7
+            },
+            {
+              "x": 3.33,
+              "y": 7
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.67,
+              "y": 5.2
+            },
+            {
+              "x": 10,
+              "y": 5.2
+            },
+            {
+              "x": 10,
+              "y": 7
+            },
+            {
+              "x": 6.67,
+              "y": 7
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 2.6
+            },
+            {
+              "x": 3.33,
+              "y": 2.6
+            },
+            {
+              "x": 3.33,
+              "y": 4.4
+            },
+            {
+              "x": 0,
+              "y": 4.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.33,
+              "y": 2.6
+            },
+            {
+              "x": 6.67,
+              "y": 2.6
+            },
+            {
+              "x": 6.67,
+              "y": 4.4
+            },
+            {
+              "x": 3.33,
+              "y": 4.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.67,
+              "y": 2.6
+            },
+            {
+              "x": 10,
+              "y": 2.6
+            },
+            {
+              "x": 10,
+              "y": 4.4
+            },
+            {
+              "x": 6.67,
+              "y": 4.4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3.33,
+              "y": 0
+            },
+            {
+              "x": 3.33,
+              "y": 1.8
+            },
+            {
+              "x": 0,
+              "y": 1.8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.33,
+              "y": 0
+            },
+            {
+              "x": 6.67,
+              "y": 0
+            },
+            {
+              "x": 6.67,
+              "y": 1.8
+            },
+            {
+              "x": 3.33,
+              "y": 1.8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.67,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 1.8
+            },
+            {
+              "x": 6.67,
+              "y": 1.8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        }
+      ]
+    },
+    "params": {
+      "kind": "bars",
+      "parts": 3,
+      "shaded": 7,
+      "wholes": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7,
+        "den": 3
+      },
+      "display": "7/3",
+      "math": "\\frac{7}{3}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2/3",
+        "math": "\\frac{2}{3}",
+        "errorType": "pic-unshaded"
+      },
+      {
+        "display": "3/7",
+        "math": "\\frac{3}{7}",
+        "errorType": "pic-inverted"
+      },
+      {
+        "display": "7/9",
+        "math": "\\frac{7}{9}",
+        "errorType": "pic-all-parts-denominator"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pic"
+      },
+      "pic-unshaded": {
+        "key": "hint.pic-unshaded"
+      },
+      "pic-inverted": {
+        "key": "hint.pic-inverted"
+      },
+      "pic-all-parts-denominator": {
+        "key": "hint.pic-all-parts-denominator"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pic.step.wholes",
+          "params": {
+            "n": 3,
+            "k": 7,
+            "wholes": 3
+          }
+        },
+        "math": "\\frac{7}{3}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.from-picture/L4/golden/1/open",
+    "generator": "fractions.from-picture",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "fractions.concepts",
+    "tags": [
+      "fractions",
+      "part-whole",
+      "picture",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.3.NF.A.1"
+    ],
+    "prompt": {
+      "key": "pic.lowest.3",
+      "params": {
+        "shape": "circle"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.6,
+        "xMax": 3.6,
+        "yMin": -3.6,
+        "yMax": 3.6
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "pic.alt.circle",
+        "params": {
+          "n": 6
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 3.2
+            },
+            {
+              "x": -0.17,
+              "y": 3.2
+            },
+            {
+              "x": -0.33,
+              "y": 3.18
+            },
+            {
+              "x": -0.5,
+              "y": 3.16
+            },
+            {
+              "x": -0.67,
+              "y": 3.13
+            },
+            {
+              "x": -0.83,
+              "y": 3.09
+            },
+            {
+              "x": -0.99,
+              "y": 3.04
+            },
+            {
+              "x": -1.15,
+              "y": 2.99
+            },
+            {
+              "x": -1.3,
+              "y": 2.92
+            },
+            {
+              "x": -1.45,
+              "y": 2.85
+            },
+            {
+              "x": -1.6,
+              "y": 2.77
+            },
+            {
+              "x": -1.74,
+              "y": 2.68
+            },
+            {
+              "x": -1.88,
+              "y": 2.59
+            },
+            {
+              "x": -2.01,
+              "y": 2.49
+            },
+            {
+              "x": -2.14,
+              "y": 2.38
+            },
+            {
+              "x": -2.26,
+              "y": 2.26
+            },
+            {
+              "x": -2.38,
+              "y": 2.14
+            },
+            {
+              "x": -2.49,
+              "y": 2.01
+            },
+            {
+              "x": -2.59,
+              "y": 1.88
+            },
+            {
+              "x": -2.68,
+              "y": 1.74
+            },
+            {
+              "x": -2.77,
+              "y": 1.6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -2.77,
+              "y": 1.6
+            },
+            {
+              "x": -2.85,
+              "y": 1.45
+            },
+            {
+              "x": -2.92,
+              "y": 1.3
+            },
+            {
+              "x": -2.99,
+              "y": 1.15
+            },
+            {
+              "x": -3.04,
+              "y": 0.99
+            },
+            {
+              "x": -3.09,
+              "y": 0.83
+            },
+            {
+              "x": -3.13,
+              "y": 0.67
+            },
+            {
+              "x": -3.16,
+              "y": 0.5
+            },
+            {
+              "x": -3.18,
+              "y": 0.33
+            },
+            {
+              "x": -3.2,
+              "y": 0.17
+            },
+            {
+              "x": -3.2,
+              "y": 0
+            },
+            {
+              "x": -3.2,
+              "y": -0.17
+            },
+            {
+              "x": -3.18,
+              "y": -0.33
+            },
+            {
+              "x": -3.16,
+              "y": -0.5
+            },
+            {
+              "x": -3.13,
+              "y": -0.67
+            },
+            {
+              "x": -3.09,
+              "y": -0.83
+            },
+            {
+              "x": -3.04,
+              "y": -0.99
+            },
+            {
+              "x": -2.99,
+              "y": -1.15
+            },
+            {
+              "x": -2.92,
+              "y": -1.3
+            },
+            {
+              "x": -2.85,
+              "y": -1.45
+            },
+            {
+              "x": -2.77,
+              "y": -1.6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -2.77,
+              "y": -1.6
+            },
+            {
+              "x": -2.68,
+              "y": -1.74
+            },
+            {
+              "x": -2.59,
+              "y": -1.88
+            },
+            {
+              "x": -2.49,
+              "y": -2.01
+            },
+            {
+              "x": -2.38,
+              "y": -2.14
+            },
+            {
+              "x": -2.26,
+              "y": -2.26
+            },
+            {
+              "x": -2.14,
+              "y": -2.38
+            },
+            {
+              "x": -2.01,
+              "y": -2.49
+            },
+            {
+              "x": -1.88,
+              "y": -2.59
+            },
+            {
+              "x": -1.74,
+              "y": -2.68
+            },
+            {
+              "x": -1.6,
+              "y": -2.77
+            },
+            {
+              "x": -1.45,
+              "y": -2.85
+            },
+            {
+              "x": -1.3,
+              "y": -2.92
+            },
+            {
+              "x": -1.15,
+              "y": -2.99
+            },
+            {
+              "x": -0.99,
+              "y": -3.04
+            },
+            {
+              "x": -0.83,
+              "y": -3.09
+            },
+            {
+              "x": -0.67,
+              "y": -3.13
+            },
+            {
+              "x": -0.5,
+              "y": -3.16
+            },
+            {
+              "x": -0.33,
+              "y": -3.18
+            },
+            {
+              "x": -0.17,
+              "y": -3.2
+            },
+            {
+              "x": 0,
+              "y": -3.2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": -3.2
+            },
+            {
+              "x": 0.17,
+              "y": -3.2
+            },
+            {
+              "x": 0.33,
+              "y": -3.18
+            },
+            {
+              "x": 0.5,
+              "y": -3.16
+            },
+            {
+              "x": 0.67,
+              "y": -3.13
+            },
+            {
+              "x": 0.83,
+              "y": -3.09
+            },
+            {
+              "x": 0.99,
+              "y": -3.04
+            },
+            {
+              "x": 1.15,
+              "y": -2.99
+            },
+            {
+              "x": 1.3,
+              "y": -2.92
+            },
+            {
+              "x": 1.45,
+              "y": -2.85
+            },
+            {
+              "x": 1.6,
+              "y": -2.77
+            },
+            {
+              "x": 1.74,
+              "y": -2.68
+            },
+            {
+              "x": 1.88,
+              "y": -2.59
+            },
+            {
+              "x": 2.01,
+              "y": -2.49
+            },
+            {
+              "x": 2.14,
+              "y": -2.38
+            },
+            {
+              "x": 2.26,
+              "y": -2.26
+            },
+            {
+              "x": 2.38,
+              "y": -2.14
+            },
+            {
+              "x": 2.49,
+              "y": -2.01
+            },
+            {
+              "x": 2.59,
+              "y": -1.88
+            },
+            {
+              "x": 2.68,
+              "y": -1.74
+            },
+            {
+              "x": 2.77,
+              "y": -1.6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2.77,
+              "y": -1.6
+            },
+            {
+              "x": 2.85,
+              "y": -1.45
+            },
+            {
+              "x": 2.92,
+              "y": -1.3
+            },
+            {
+              "x": 2.99,
+              "y": -1.15
+            },
+            {
+              "x": 3.04,
+              "y": -0.99
+            },
+            {
+              "x": 3.09,
+              "y": -0.83
+            },
+            {
+              "x": 3.13,
+              "y": -0.67
+            },
+            {
+              "x": 3.16,
+              "y": -0.5
+            },
+            {
+              "x": 3.18,
+              "y": -0.33
+            },
+            {
+              "x": 3.2,
+              "y": -0.17
+            },
+            {
+              "x": 3.2,
+              "y": 0
+            },
+            {
+              "x": 3.2,
+              "y": 0.17
+            },
+            {
+              "x": 3.18,
+              "y": 0.33
+            },
+            {
+              "x": 3.16,
+              "y": 0.5
+            },
+            {
+              "x": 3.13,
+              "y": 0.67
+            },
+            {
+              "x": 3.09,
+              "y": 0.83
+            },
+            {
+              "x": 3.04,
+              "y": 0.99
+            },
+            {
+              "x": 2.99,
+              "y": 1.15
+            },
+            {
+              "x": 2.92,
+              "y": 1.3
+            },
+            {
+              "x": 2.85,
+              "y": 1.45
+            },
+            {
+              "x": 2.77,
+              "y": 1.6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2.77,
+              "y": 1.6
+            },
+            {
+              "x": 2.68,
+              "y": 1.74
+            },
+            {
+              "x": 2.59,
+              "y": 1.88
+            },
+            {
+              "x": 2.49,
+              "y": 2.01
+            },
+            {
+              "x": 2.38,
+              "y": 2.14
+            },
+            {
+              "x": 2.26,
+              "y": 2.26
+            },
+            {
+              "x": 2.14,
+              "y": 2.38
+            },
+            {
+              "x": 2.01,
+              "y": 2.49
+            },
+            {
+              "x": 1.88,
+              "y": 2.59
+            },
+            {
+              "x": 1.74,
+              "y": 2.68
+            },
+            {
+              "x": 1.6,
+              "y": 2.77
+            },
+            {
+              "x": 1.45,
+              "y": 2.85
+            },
+            {
+              "x": 1.3,
+              "y": 2.92
+            },
+            {
+              "x": 1.15,
+              "y": 2.99
+            },
+            {
+              "x": 0.99,
+              "y": 3.04
+            },
+            {
+              "x": 0.83,
+              "y": 3.09
+            },
+            {
+              "x": 0.67,
+              "y": 3.13
+            },
+            {
+              "x": 0.5,
+              "y": 3.16
+            },
+            {
+              "x": 0.33,
+              "y": 3.18
+            },
+            {
+              "x": 0.17,
+              "y": 3.2
+            },
+            {
+              "x": 0,
+              "y": 3.2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        }
+      ]
+    },
+    "params": {
+      "kind": "circle",
+      "parts": 6,
+      "shaded": 3,
+      "wholes": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 2
+      },
+      "display": "1/2",
+      "math": "\\frac{1}{2}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "pic-inverted"
+      },
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "pic-part-to-part"
+      },
+      {
+        "display": "3/6",
+        "math": "\\frac{3}{6}",
+        "errorType": "pic-not-simplified"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pic"
+      },
+      "pic-inverted": {
+        "key": "hint.pic-inverted"
+      },
+      "pic-part-to-part": {
+        "key": "hint.pic-part-to-part"
+      },
+      "pic-not-simplified": {
+        "key": "hint.pic-not-simplified"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pic.step.parts",
+          "params": {
+            "n": 6,
+            "k": 3,
+            "wholes": 1
+          }
+        },
+        "math": "\\frac{3}{6}"
+      },
+      {
+        "message": {
+          "key": "pic.step.simplify",
+          "params": {
+            "g": 3
+          }
+        },
+        "math": "\\frac{3}{6}=\\frac{1}{2}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.from-picture/L4/golden/2/open",
+    "generator": "fractions.from-picture",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "fractions.concepts",
+    "tags": [
+      "fractions",
+      "part-whole",
+      "picture",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.3.NF.A.1"
+    ],
+    "prompt": {
+      "key": "pic.lowest.3",
+      "params": {
+        "shape": "grid"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.3,
+        "xMax": 9.3,
+        "yMin": -0.3,
+        "yMax": 6.3
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "pic.alt.grid",
+        "params": {
+          "rows": 4,
+          "cols": 6
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 4.5
+            },
+            {
+              "x": 1.5,
+              "y": 4.5
+            },
+            {
+              "x": 1.5,
+              "y": 6
+            },
+            {
+              "x": 0,
+              "y": 6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.5,
+              "y": 4.5
+            },
+            {
+              "x": 3,
+              "y": 4.5
+            },
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 1.5,
+              "y": 6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 4.5
+            },
+            {
+              "x": 4.5,
+              "y": 4.5
+            },
+            {
+              "x": 4.5,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.5,
+              "y": 4.5
+            },
+            {
+              "x": 6,
+              "y": 4.5
+            },
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 4.5,
+              "y": 6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6,
+              "y": 4.5
+            },
+            {
+              "x": 7.5,
+              "y": 4.5
+            },
+            {
+              "x": 7.5,
+              "y": 6
+            },
+            {
+              "x": 6,
+              "y": 6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.5,
+              "y": 4.5
+            },
+            {
+              "x": 9,
+              "y": 4.5
+            },
+            {
+              "x": 9,
+              "y": 6
+            },
+            {
+              "x": 7.5,
+              "y": 6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 3
+            },
+            {
+              "x": 1.5,
+              "y": 3
+            },
+            {
+              "x": 1.5,
+              "y": 4.5
+            },
+            {
+              "x": 0,
+              "y": 4.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.5,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 4.5
+            },
+            {
+              "x": 1.5,
+              "y": 4.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 4.5,
+              "y": 3
+            },
+            {
+              "x": 4.5,
+              "y": 4.5
+            },
+            {
+              "x": 3,
+              "y": 4.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.5,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 4.5
+            },
+            {
+              "x": 4.5,
+              "y": 4.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 7.5,
+              "y": 3
+            },
+            {
+              "x": 7.5,
+              "y": 4.5
+            },
+            {
+              "x": 6,
+              "y": 4.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.5,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 3
+            },
+            {
+              "x": 9,
+              "y": 4.5
+            },
+            {
+              "x": 7.5,
+              "y": 4.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 1.5
+            },
+            {
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "x": 1.5,
+              "y": 3
+            },
+            {
+              "x": 0,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "x": 3,
+              "y": 1.5
+            },
+            {
+              "x": 3,
+              "y": 3
+            },
+            {
+              "x": 1.5,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 1.5
+            },
+            {
+              "x": 4.5,
+              "y": 1.5
+            },
+            {
+              "x": 4.5,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.5,
+              "y": 1.5
+            },
+            {
+              "x": 6,
+              "y": 1.5
+            },
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 4.5,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6,
+              "y": 1.5
+            },
+            {
+              "x": 7.5,
+              "y": 1.5
+            },
+            {
+              "x": 7.5,
+              "y": 3
+            },
+            {
+              "x": 6,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.5,
+              "y": 1.5
+            },
+            {
+              "x": 9,
+              "y": 1.5
+            },
+            {
+              "x": 9,
+              "y": 3
+            },
+            {
+              "x": 7.5,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1.5,
+              "y": 0
+            },
+            {
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "x": 0,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.5,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 1.5
+            },
+            {
+              "x": 1.5,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 4.5,
+              "y": 0
+            },
+            {
+              "x": 4.5,
+              "y": 1.5
+            },
+            {
+              "x": 3,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.5,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 1.5
+            },
+            {
+              "x": 4.5,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 7.5,
+              "y": 0
+            },
+            {
+              "x": 7.5,
+              "y": 1.5
+            },
+            {
+              "x": 6,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.5,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 1.5
+            },
+            {
+              "x": 7.5,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        }
+      ]
+    },
+    "params": {
+      "kind": "grid",
+      "parts": 24,
+      "shaded": 10,
+      "wholes": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 12
+      },
+      "display": "5/12",
+      "math": "\\frac{5}{12}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "7/12",
+        "math": "\\frac{7}{12}",
+        "errorType": "pic-unshaded"
+      },
+      {
+        "display": "12/5",
+        "math": "\\frac{12}{5}",
+        "errorType": "pic-inverted"
+      },
+      {
+        "display": "10/24",
+        "math": "\\frac{10}{24}",
+        "errorType": "pic-not-simplified"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pic"
+      },
+      "pic-unshaded": {
+        "key": "hint.pic-unshaded"
+      },
+      "pic-inverted": {
+        "key": "hint.pic-inverted"
+      },
+      "pic-not-simplified": {
+        "key": "hint.pic-not-simplified"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pic.step.parts",
+          "params": {
+            "n": 24,
+            "k": 10,
+            "wholes": 1
+          }
+        },
+        "math": "\\frac{10}{24}"
+      },
+      {
+        "message": {
+          "key": "pic.step.simplify",
+          "params": {
+            "g": 2
+          }
+        },
+        "math": "\\frac{10}{24}=\\frac{5}{12}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.from-picture/L4/golden/3/open",
+    "generator": "fractions.from-picture",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "fractions.concepts",
+    "tags": [
+      "fractions",
+      "part-whole",
+      "picture",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.3.NF.A.1"
+    ],
+    "prompt": {
+      "key": "pic.lowest.3",
+      "params": {
+        "shape": "circle"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.6,
+        "xMax": 3.6,
+        "yMin": -3.6,
+        "yMax": 3.6
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "pic.alt.circle",
+        "params": {
+          "n": 6
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3.2,
+              "y": 0
+            },
+            {
+              "x": 3.2,
+              "y": 0.17
+            },
+            {
+              "x": 3.18,
+              "y": 0.33
+            },
+            {
+              "x": 3.16,
+              "y": 0.5
+            },
+            {
+              "x": 3.13,
+              "y": 0.67
+            },
+            {
+              "x": 3.09,
+              "y": 0.83
+            },
+            {
+              "x": 3.04,
+              "y": 0.99
+            },
+            {
+              "x": 2.99,
+              "y": 1.15
+            },
+            {
+              "x": 2.92,
+              "y": 1.3
+            },
+            {
+              "x": 2.85,
+              "y": 1.45
+            },
+            {
+              "x": 2.77,
+              "y": 1.6
+            },
+            {
+              "x": 2.68,
+              "y": 1.74
+            },
+            {
+              "x": 2.59,
+              "y": 1.88
+            },
+            {
+              "x": 2.49,
+              "y": 2.01
+            },
+            {
+              "x": 2.38,
+              "y": 2.14
+            },
+            {
+              "x": 2.26,
+              "y": 2.26
+            },
+            {
+              "x": 2.14,
+              "y": 2.38
+            },
+            {
+              "x": 2.01,
+              "y": 2.49
+            },
+            {
+              "x": 1.88,
+              "y": 2.59
+            },
+            {
+              "x": 1.74,
+              "y": 2.68
+            },
+            {
+              "x": 1.6,
+              "y": 2.77
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1.6,
+              "y": 2.77
+            },
+            {
+              "x": 1.45,
+              "y": 2.85
+            },
+            {
+              "x": 1.3,
+              "y": 2.92
+            },
+            {
+              "x": 1.15,
+              "y": 2.99
+            },
+            {
+              "x": 0.99,
+              "y": 3.04
+            },
+            {
+              "x": 0.83,
+              "y": 3.09
+            },
+            {
+              "x": 0.67,
+              "y": 3.13
+            },
+            {
+              "x": 0.5,
+              "y": 3.16
+            },
+            {
+              "x": 0.33,
+              "y": 3.18
+            },
+            {
+              "x": 0.17,
+              "y": 3.2
+            },
+            {
+              "x": 0,
+              "y": 3.2
+            },
+            {
+              "x": -0.17,
+              "y": 3.2
+            },
+            {
+              "x": -0.33,
+              "y": 3.18
+            },
+            {
+              "x": -0.5,
+              "y": 3.16
+            },
+            {
+              "x": -0.67,
+              "y": 3.13
+            },
+            {
+              "x": -0.83,
+              "y": 3.09
+            },
+            {
+              "x": -0.99,
+              "y": 3.04
+            },
+            {
+              "x": -1.15,
+              "y": 2.99
+            },
+            {
+              "x": -1.3,
+              "y": 2.92
+            },
+            {
+              "x": -1.45,
+              "y": 2.85
+            },
+            {
+              "x": -1.6,
+              "y": 2.77
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -1.6,
+              "y": 2.77
+            },
+            {
+              "x": -1.74,
+              "y": 2.68
+            },
+            {
+              "x": -1.88,
+              "y": 2.59
+            },
+            {
+              "x": -2.01,
+              "y": 2.49
+            },
+            {
+              "x": -2.14,
+              "y": 2.38
+            },
+            {
+              "x": -2.26,
+              "y": 2.26
+            },
+            {
+              "x": -2.38,
+              "y": 2.14
+            },
+            {
+              "x": -2.49,
+              "y": 2.01
+            },
+            {
+              "x": -2.59,
+              "y": 1.88
+            },
+            {
+              "x": -2.68,
+              "y": 1.74
+            },
+            {
+              "x": -2.77,
+              "y": 1.6
+            },
+            {
+              "x": -2.85,
+              "y": 1.45
+            },
+            {
+              "x": -2.92,
+              "y": 1.3
+            },
+            {
+              "x": -2.99,
+              "y": 1.15
+            },
+            {
+              "x": -3.04,
+              "y": 0.99
+            },
+            {
+              "x": -3.09,
+              "y": 0.83
+            },
+            {
+              "x": -3.13,
+              "y": 0.67
+            },
+            {
+              "x": -3.16,
+              "y": 0.5
+            },
+            {
+              "x": -3.18,
+              "y": 0.33
+            },
+            {
+              "x": -3.2,
+              "y": 0.17
+            },
+            {
+              "x": -3.2,
+              "y": 0
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -3.2,
+              "y": 0
+            },
+            {
+              "x": -3.2,
+              "y": -0.17
+            },
+            {
+              "x": -3.18,
+              "y": -0.33
+            },
+            {
+              "x": -3.16,
+              "y": -0.5
+            },
+            {
+              "x": -3.13,
+              "y": -0.67
+            },
+            {
+              "x": -3.09,
+              "y": -0.83
+            },
+            {
+              "x": -3.04,
+              "y": -0.99
+            },
+            {
+              "x": -2.99,
+              "y": -1.15
+            },
+            {
+              "x": -2.92,
+              "y": -1.3
+            },
+            {
+              "x": -2.85,
+              "y": -1.45
+            },
+            {
+              "x": -2.77,
+              "y": -1.6
+            },
+            {
+              "x": -2.68,
+              "y": -1.74
+            },
+            {
+              "x": -2.59,
+              "y": -1.88
+            },
+            {
+              "x": -2.49,
+              "y": -2.01
+            },
+            {
+              "x": -2.38,
+              "y": -2.14
+            },
+            {
+              "x": -2.26,
+              "y": -2.26
+            },
+            {
+              "x": -2.14,
+              "y": -2.38
+            },
+            {
+              "x": -2.01,
+              "y": -2.49
+            },
+            {
+              "x": -1.88,
+              "y": -2.59
+            },
+            {
+              "x": -1.74,
+              "y": -2.68
+            },
+            {
+              "x": -1.6,
+              "y": -2.77
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -1.6,
+              "y": -2.77
+            },
+            {
+              "x": -1.45,
+              "y": -2.85
+            },
+            {
+              "x": -1.3,
+              "y": -2.92
+            },
+            {
+              "x": -1.15,
+              "y": -2.99
+            },
+            {
+              "x": -0.99,
+              "y": -3.04
+            },
+            {
+              "x": -0.83,
+              "y": -3.09
+            },
+            {
+              "x": -0.67,
+              "y": -3.13
+            },
+            {
+              "x": -0.5,
+              "y": -3.16
+            },
+            {
+              "x": -0.33,
+              "y": -3.18
+            },
+            {
+              "x": -0.17,
+              "y": -3.2
+            },
+            {
+              "x": 0,
+              "y": -3.2
+            },
+            {
+              "x": 0.17,
+              "y": -3.2
+            },
+            {
+              "x": 0.33,
+              "y": -3.18
+            },
+            {
+              "x": 0.5,
+              "y": -3.16
+            },
+            {
+              "x": 0.67,
+              "y": -3.13
+            },
+            {
+              "x": 0.83,
+              "y": -3.09
+            },
+            {
+              "x": 0.99,
+              "y": -3.04
+            },
+            {
+              "x": 1.15,
+              "y": -2.99
+            },
+            {
+              "x": 1.3,
+              "y": -2.92
+            },
+            {
+              "x": 1.45,
+              "y": -2.85
+            },
+            {
+              "x": 1.6,
+              "y": -2.77
+            }
+          ],
+          "role": "shape",
+          "fill": 0.6
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1.6,
+              "y": -2.77
+            },
+            {
+              "x": 1.74,
+              "y": -2.68
+            },
+            {
+              "x": 1.88,
+              "y": -2.59
+            },
+            {
+              "x": 2.01,
+              "y": -2.49
+            },
+            {
+              "x": 2.14,
+              "y": -2.38
+            },
+            {
+              "x": 2.26,
+              "y": -2.26
+            },
+            {
+              "x": 2.38,
+              "y": -2.14
+            },
+            {
+              "x": 2.49,
+              "y": -2.01
+            },
+            {
+              "x": 2.59,
+              "y": -1.88
+            },
+            {
+              "x": 2.68,
+              "y": -1.74
+            },
+            {
+              "x": 2.77,
+              "y": -1.6
+            },
+            {
+              "x": 2.85,
+              "y": -1.45
+            },
+            {
+              "x": 2.92,
+              "y": -1.3
+            },
+            {
+              "x": 2.99,
+              "y": -1.15
+            },
+            {
+              "x": 3.04,
+              "y": -0.99
+            },
+            {
+              "x": 3.09,
+              "y": -0.83
+            },
+            {
+              "x": 3.13,
+              "y": -0.67
+            },
+            {
+              "x": 3.16,
+              "y": -0.5
+            },
+            {
+              "x": 3.18,
+              "y": -0.33
+            },
+            {
+              "x": 3.2,
+              "y": -0.17
+            },
+            {
+              "x": 3.2,
+              "y": 0
+            }
+          ],
+          "role": "shape",
+          "fill": 0.04
+        }
+      ]
+    },
+    "params": {
+      "kind": "circle",
+      "parts": 6,
+      "shaded": 3,
+      "wholes": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 2
+      },
+      "display": "1/2",
+      "math": "\\frac{1}{2}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "3/6",
+        "math": "\\frac{3}{6}",
+        "errorType": "pic-not-simplified"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "pic-inverted"
+      },
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "pic-part-to-part"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pic"
+      },
+      "pic-not-simplified": {
+        "key": "hint.pic-not-simplified"
+      },
+      "pic-inverted": {
+        "key": "hint.pic-inverted"
+      },
+      "pic-part-to-part": {
+        "key": "hint.pic-part-to-part"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pic.step.parts",
+          "params": {
+            "n": 6,
+            "k": 3,
+            "wholes": 1
+          }
+        },
+        "math": "\\frac{3}{6}"
+      },
+      {
+        "message": {
+          "key": "pic.step.simplify",
+          "params": {
+            "g": 3
+          }
+        },
+        "math": "\\frac{3}{6}=\\frac{1}{2}"
+      }
+    ]
+  }
+]

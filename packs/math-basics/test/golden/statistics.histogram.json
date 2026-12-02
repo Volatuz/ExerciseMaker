@@ -1,0 +1,7898 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "statistics.histogram/L0/golden/1/open",
+    "generator": "statistics.histogram",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 4,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "histogram",
+      "frequency",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.4"
+    ],
+    "prompt": {
+      "key": "hist.class.1",
+      "params": {
+        "ctx": "minutes",
+        "lo": 10,
+        "hi": 20
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "hist.alt",
+        "params": {
+          "ctx": "minutes"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "1",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "3",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 5
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "7",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 7
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "9",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 9
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 7
+            },
+            {
+              "x": 0,
+              "y": 7
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 2
+            },
+            {
+              "x": 3,
+              "y": 2
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 6
+            },
+            {
+              "x": 6,
+              "y": 6
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 6
+            },
+            {
+              "x": 9,
+              "y": 6
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3,
+            "y": -0.75
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6,
+            "y": -0.75
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 9,
+            "y": -0.75
+          },
+          "text": "30",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 30
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.75
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "class",
+      "context": "minutes",
+      "bounds": [
+        0,
+        10,
+        20,
+        30,
+        40
+      ],
+      "freqs": [
+        7,
+        2,
+        6,
+        6
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2,
+        "den": 1
+      },
+      "display": "2",
+      "math": "2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "hist-wrong-class"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "hist-wrong-class"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "chart-misread-scale"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.hist.class"
+      },
+      "hist-wrong-class": {
+        "key": "hint.hist-wrong-class"
+      },
+      "chart-misread-scale": {
+        "key": "hint.chart-misread-scale"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "hist.step.class",
+          "params": {
+            "lo": 10,
+            "hi": 20
+          }
+        },
+        "math": "2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.histogram/L0/golden/2/open",
+    "generator": "statistics.histogram",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 4,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "histogram",
+      "frequency",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.4"
+    ],
+    "prompt": {
+      "key": "hist.class.2",
+      "params": {
+        "ctx": "minutes",
+        "lo": 20,
+        "hi": 30
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "hist.alt",
+        "params": {
+          "ctx": "minutes"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "1",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "3",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 5
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "7",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 7
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "9",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 9
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 5
+            },
+            {
+              "x": 0,
+              "y": 5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 4.8,
+              "y": 0
+            },
+            {
+              "x": 4.8,
+              "y": 4
+            },
+            {
+              "x": 2.4,
+              "y": 4
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.8,
+              "y": 0
+            },
+            {
+              "x": 7.2,
+              "y": 0
+            },
+            {
+              "x": 7.2,
+              "y": 2
+            },
+            {
+              "x": 4.8,
+              "y": 2
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.2,
+              "y": 0
+            },
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 9.6,
+              "y": 6
+            },
+            {
+              "x": 7.2,
+              "y": 6
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 4
+            },
+            {
+              "x": 9.6,
+              "y": 4
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.4,
+            "y": -0.75
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.8,
+            "y": -0.75
+          },
+          "text": "30",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 30
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.2,
+            "y": -0.75
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 9.6,
+            "y": -0.75
+          },
+          "text": "50",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 50
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.75
+          },
+          "text": "60",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 60
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "class",
+      "context": "minutes",
+      "bounds": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "freqs": [
+        5,
+        4,
+        2,
+        6,
+        4
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4,
+        "den": 1
+      },
+      "display": "4",
+      "math": "4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "hist-wrong-class"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "hist-wrong-class"
+      },
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.hist.class"
+      },
+      "hist-wrong-class": {
+        "key": "hint.hist-wrong-class"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "hist.step.class",
+          "params": {
+            "lo": 20,
+            "hi": 30
+          }
+        },
+        "math": "4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.histogram/L0/golden/3/open",
+    "generator": "statistics.histogram",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 4,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "histogram",
+      "frequency",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.4"
+    ],
+    "prompt": {
+      "key": "hist.class.1",
+      "params": {
+        "ctx": "score",
+        "lo": 30,
+        "hi": 40
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "hist.alt",
+        "params": {
+          "ctx": "score"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "1",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "3",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 5
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "7",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 7
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "9",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 9
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 2
+            },
+            {
+              "x": 6,
+              "y": 2
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 5
+            },
+            {
+              "x": 9,
+              "y": 5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3,
+            "y": -0.75
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6,
+            "y": -0.75
+          },
+          "text": "30",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 30
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 9,
+            "y": -0.75
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.75
+          },
+          "text": "50",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 50
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "class",
+      "context": "score",
+      "bounds": [
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "freqs": [
+        8,
+        5,
+        2,
+        5
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2,
+        "den": 1
+      },
+      "display": "2",
+      "math": "2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "chart-misread-scale"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "hist-wrong-class"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.hist.class"
+      },
+      "chart-misread-scale": {
+        "key": "hint.chart-misread-scale"
+      },
+      "hist-wrong-class": {
+        "key": "hint.hist-wrong-class"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "hist.step.class",
+          "params": {
+            "lo": 30,
+            "hi": 40
+          }
+        },
+        "math": "2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.histogram/L1/golden/1/open",
+    "generator": "statistics.histogram",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 4,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "histogram",
+      "frequency",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.4"
+    ],
+    "prompt": {
+      "key": "hist.from.3",
+      "params": {
+        "ctx": "minutes",
+        "x": 30
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "hist.alt",
+        "params": {
+          "ctx": "minutes"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "1",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "3",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 5
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "7",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 7
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "9",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 9
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 5
+            },
+            {
+              "x": 0,
+              "y": 5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2,
+              "y": 0
+            },
+            {
+              "x": 4,
+              "y": 0
+            },
+            {
+              "x": 4,
+              "y": 2
+            },
+            {
+              "x": 2,
+              "y": 2
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 4
+            },
+            {
+              "x": 4,
+              "y": 4
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 8
+            },
+            {
+              "x": 6,
+              "y": 8
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 5
+            },
+            {
+              "x": 8,
+              "y": 5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 10,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 8
+            },
+            {
+              "x": 10,
+              "y": 8
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2,
+            "y": -0.75
+          },
+          "text": "30",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 30
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4,
+            "y": -0.75
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6,
+            "y": -0.75
+          },
+          "text": "50",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 50
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8,
+            "y": -0.75
+          },
+          "text": "60",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 60
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10,
+            "y": -0.75
+          },
+          "text": "70",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 70
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.75
+          },
+          "text": "80",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 80
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "from",
+      "context": "minutes",
+      "bounds": [
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80
+      ],
+      "freqs": [
+        5,
+        2,
+        4,
+        8,
+        5,
+        8
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 27,
+        "den": 1
+      },
+      "display": "27",
+      "math": "27",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "hist-complement"
+      },
+      {
+        "display": "25",
+        "math": "25",
+        "errorType": "hist-missed-class"
+      },
+      {
+        "display": "32",
+        "math": "32",
+        "errorType": "hist-extra-class"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.hist.cumulative"
+      },
+      "hist-complement": {
+        "key": "hint.hist-complement"
+      },
+      "hist-missed-class": {
+        "key": "hint.hist-missed-class"
+      },
+      "hist-extra-class": {
+        "key": "hint.hist-extra-class"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "hist.step.classes",
+          "params": {
+            "lo": 30,
+            "hi": 80
+          }
+        },
+        "math": "2+4+8+5+8=27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.histogram/L1/golden/2/open",
+    "generator": "statistics.histogram",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 4,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "histogram",
+      "frequency",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.4"
+    ],
+    "prompt": {
+      "key": "hist.from.2",
+      "params": {
+        "ctx": "minutes",
+        "x": 30
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "hist.alt",
+        "params": {
+          "ctx": "minutes"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "1",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "3",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 5
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "7",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 7
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "9",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 9
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 4.8,
+              "y": 0
+            },
+            {
+              "x": 4.8,
+              "y": 5
+            },
+            {
+              "x": 2.4,
+              "y": 5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.8,
+              "y": 0
+            },
+            {
+              "x": 7.2,
+              "y": 0
+            },
+            {
+              "x": 7.2,
+              "y": 4
+            },
+            {
+              "x": 4.8,
+              "y": 4
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.2,
+              "y": 0
+            },
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 9.6,
+              "y": 5
+            },
+            {
+              "x": 7.2,
+              "y": 5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 2
+            },
+            {
+              "x": 9.6,
+              "y": 2
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.4,
+            "y": -0.75
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.8,
+            "y": -0.75
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.2,
+            "y": -0.75
+          },
+          "text": "30",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 30
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 9.6,
+            "y": -0.75
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.75
+          },
+          "text": "50",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 50
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "from",
+      "context": "minutes",
+      "bounds": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "freqs": [
+        8,
+        5,
+        4,
+        5,
+        2
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7,
+        "den": 1
+      },
+      "display": "7",
+      "math": "7",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "hist-missed-class"
+      },
+      {
+        "display": "17",
+        "math": "17",
+        "errorType": "hist-complement"
+      },
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "hist-extra-class"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.hist.cumulative"
+      },
+      "hist-missed-class": {
+        "key": "hint.hist-missed-class"
+      },
+      "hist-complement": {
+        "key": "hint.hist-complement"
+      },
+      "hist-extra-class": {
+        "key": "hint.hist-extra-class"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "hist.step.classes",
+          "params": {
+            "lo": 30,
+            "hi": 50
+          }
+        },
+        "math": "5+2=7"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.histogram/L1/golden/3/open",
+    "generator": "statistics.histogram",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 4,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "histogram",
+      "frequency",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.4"
+    ],
+    "prompt": {
+      "key": "hist.from.1",
+      "params": {
+        "ctx": "minutes",
+        "x": 50
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "hist.alt",
+        "params": {
+          "ctx": "minutes"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "1",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "3",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 5
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "7",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 7
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "9",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 9
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 4
+            },
+            {
+              "x": 0,
+              "y": 4
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 4.8,
+              "y": 0
+            },
+            {
+              "x": 4.8,
+              "y": 2
+            },
+            {
+              "x": 2.4,
+              "y": 2
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.8,
+              "y": 0
+            },
+            {
+              "x": 7.2,
+              "y": 0
+            },
+            {
+              "x": 7.2,
+              "y": 5
+            },
+            {
+              "x": 4.8,
+              "y": 5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.2,
+              "y": 0
+            },
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 9.6,
+              "y": 1
+            },
+            {
+              "x": 7.2,
+              "y": 1
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 1
+            },
+            {
+              "x": 9.6,
+              "y": 1
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "30",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 30
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.4,
+            "y": -0.75
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.8,
+            "y": -0.75
+          },
+          "text": "50",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 50
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.2,
+            "y": -0.75
+          },
+          "text": "60",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 60
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 9.6,
+            "y": -0.75
+          },
+          "text": "70",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 70
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.75
+          },
+          "text": "80",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 80
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "from",
+      "context": "minutes",
+      "bounds": [
+        30,
+        40,
+        50,
+        60,
+        70,
+        80
+      ],
+      "freqs": [
+        4,
+        2,
+        5,
+        1,
+        1
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7,
+        "den": 1
+      },
+      "display": "7",
+      "math": "7",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "hist-extra-class"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "hist-missed-class"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "hist-complement"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.hist.cumulative"
+      },
+      "hist-extra-class": {
+        "key": "hint.hist-extra-class"
+      },
+      "hist-missed-class": {
+        "key": "hint.hist-missed-class"
+      },
+      "hist-complement": {
+        "key": "hint.hist-complement"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "hist.step.classes",
+          "params": {
+            "lo": 50,
+            "hi": 80
+          }
+        },
+        "math": "5+1+1=7"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.histogram/L2/golden/1/open",
+    "generator": "statistics.histogram",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 4,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "histogram",
+      "frequency",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.4"
+    ],
+    "prompt": {
+      "key": "hist.total.1",
+      "params": {
+        "ctx": "score"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "hist.alt",
+        "params": {
+          "ctx": "score"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "1",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "3",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 5
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "7",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 7
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "9",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 9
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 2
+            },
+            {
+              "x": 0,
+              "y": 2
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 4.8,
+              "y": 0
+            },
+            {
+              "x": 4.8,
+              "y": 4
+            },
+            {
+              "x": 2.4,
+              "y": 4
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.8,
+              "y": 0
+            },
+            {
+              "x": 7.2,
+              "y": 0
+            },
+            {
+              "x": 7.2,
+              "y": 1
+            },
+            {
+              "x": 4.8,
+              "y": 1
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.2,
+              "y": 0
+            },
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 9.6,
+              "y": 1
+            },
+            {
+              "x": 7.2,
+              "y": 1
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 2
+            },
+            {
+              "x": 9.6,
+              "y": 2
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.4,
+            "y": -0.75
+          },
+          "text": "30",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 30
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.8,
+            "y": -0.75
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.2,
+            "y": -0.75
+          },
+          "text": "50",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 50
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 9.6,
+            "y": -0.75
+          },
+          "text": "60",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 60
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.75
+          },
+          "text": "70",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 70
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "total",
+      "context": "score",
+      "bounds": [
+        20,
+        30,
+        40,
+        50,
+        60,
+        70
+      ],
+      "freqs": [
+        2,
+        4,
+        1,
+        1,
+        2
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 10,
+        "den": 1
+      },
+      "display": "10",
+      "math": "10",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "hist-classes-not-data"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "chart-missed-bar"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "line-max-times-days"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.hist.total"
+      },
+      "hist-classes-not-data": {
+        "key": "hint.hist-classes-not-data"
+      },
+      "chart-missed-bar": {
+        "key": "hint.chart-missed-bar"
+      },
+      "line-max-times-days": {
+        "key": "hint.line-max-times-days"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "hist.step.total"
+        },
+        "math": "2+4+1+1+2=10"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.histogram/L2/golden/2/open",
+    "generator": "statistics.histogram",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 4,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "histogram",
+      "frequency",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.4"
+    ],
+    "prompt": {
+      "key": "hist.between.2",
+      "params": {
+        "ctx": "height",
+        "lo": 155,
+        "hi": 165
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "hist.alt",
+        "params": {
+          "ctx": "height"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "1",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "3",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 5
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "7",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 7
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "9",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 9
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 5
+            },
+            {
+              "x": 0,
+              "y": 5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 4.8,
+              "y": 0
+            },
+            {
+              "x": 4.8,
+              "y": 1
+            },
+            {
+              "x": 2.4,
+              "y": 1
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.8,
+              "y": 0
+            },
+            {
+              "x": 7.2,
+              "y": 0
+            },
+            {
+              "x": 7.2,
+              "y": 3
+            },
+            {
+              "x": 4.8,
+              "y": 3
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.2,
+              "y": 0
+            },
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 9.6,
+              "y": 2
+            },
+            {
+              "x": 7.2,
+              "y": 2
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 8
+            },
+            {
+              "x": 9.6,
+              "y": 8
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "150",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 150
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.4,
+            "y": -0.75
+          },
+          "text": "155",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 155
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.8,
+            "y": -0.75
+          },
+          "text": "160",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 160
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.2,
+            "y": -0.75
+          },
+          "text": "165",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 165
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 9.6,
+            "y": -0.75
+          },
+          "text": "170",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 170
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.75
+          },
+          "text": "175",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 175
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "between",
+      "context": "height",
+      "bounds": [
+        150,
+        155,
+        160,
+        165,
+        170,
+        175
+      ],
+      "freqs": [
+        5,
+        1,
+        3,
+        2,
+        8
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4,
+        "den": 1
+      },
+      "display": "4",
+      "math": "4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "hist-missed-class"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "hist-extra-class"
+      },
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "hist-extra-class"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.hist.between"
+      },
+      "hist-missed-class": {
+        "key": "hint.hist-missed-class"
+      },
+      "hist-extra-class": {
+        "key": "hint.hist-extra-class"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "hist.step.classes",
+          "params": {
+            "lo": 155,
+            "hi": 165
+          }
+        },
+        "math": "1+3=4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.histogram/L2/golden/3/open",
+    "generator": "statistics.histogram",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 4,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "histogram",
+      "frequency",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.4"
+    ],
+    "prompt": {
+      "key": "hist.between.2",
+      "params": {
+        "ctx": "score",
+        "lo": 60,
+        "hi": 80
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "hist.alt",
+        "params": {
+          "ctx": "score"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1
+          },
+          "to": {
+            "x": 12,
+            "y": 1
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2
+          },
+          "to": {
+            "x": 12,
+            "y": 2
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3
+          },
+          "to": {
+            "x": 12,
+            "y": 3
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 4
+          },
+          "to": {
+            "x": 12,
+            "y": 4
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 12,
+            "y": 6
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 12,
+            "y": 7
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 12,
+            "y": 8
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 9
+          },
+          "to": {
+            "x": 12,
+            "y": 9
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1
+          },
+          "text": "1",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 1
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3
+          },
+          "text": "3",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 3
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 4
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 5
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7
+          },
+          "text": "7",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 7
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 9
+          },
+          "text": "9",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 9
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 9
+            },
+            {
+              "x": 0,
+              "y": 9
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 3
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 9
+            },
+            {
+              "x": 6,
+              "y": 9
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 1
+            },
+            {
+              "x": 9,
+              "y": 1
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3,
+            "y": -0.75
+          },
+          "text": "50",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 50
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6,
+            "y": -0.75
+          },
+          "text": "60",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 60
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 9,
+            "y": -0.75
+          },
+          "text": "70",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 70
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.75
+          },
+          "text": "80",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 80
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "between",
+      "context": "score",
+      "bounds": [
+        40,
+        50,
+        60,
+        70,
+        80
+      ],
+      "freqs": [
+        9,
+        3,
+        9,
+        1
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 10,
+        "den": 1
+      },
+      "display": "10",
+      "math": "10",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "hist-extra-class"
+      },
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "hist-missed-class"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.hist.between"
+      },
+      "hist-extra-class": {
+        "key": "hint.hist-extra-class"
+      },
+      "hist-missed-class": {
+        "key": "hint.hist-missed-class"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "hist.step.classes",
+          "params": {
+            "lo": 60,
+            "hi": 80
+          }
+        },
+        "math": "9+1=10"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.histogram/L3/golden/1/open",
+    "generator": "statistics.histogram",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 4,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "histogram",
+      "frequency",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.4"
+    ],
+    "prompt": {
+      "key": "hist.percent.3",
+      "params": {
+        "ctx": "minutes",
+        "x": 30,
+        "dir": "from",
+        "total": 25
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "hist.alt",
+        "params": {
+          "ctx": "minutes"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1.25
+          },
+          "to": {
+            "x": 12,
+            "y": 1.25
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2.5
+          },
+          "to": {
+            "x": 12,
+            "y": 2.5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3.75
+          },
+          "to": {
+            "x": 12,
+            "y": 3.75
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6.25
+          },
+          "to": {
+            "x": 12,
+            "y": 6.25
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7.5
+          },
+          "to": {
+            "x": 12,
+            "y": 7.5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8.75
+          },
+          "to": {
+            "x": 12,
+            "y": 8.75
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1.25
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2.5
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3.75
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6.25
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7.5
+          },
+          "text": "12",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 12
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8.75
+          },
+          "text": "14",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 14
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "16",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 16
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 3.13
+            },
+            {
+              "x": 0,
+              "y": 3.13
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 3.75
+            },
+            {
+              "x": 3,
+              "y": 3.75
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 3.13
+            },
+            {
+              "x": 6,
+              "y": 3.13
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 5.63
+            },
+            {
+              "x": 9,
+              "y": 5.63
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3,
+            "y": -0.75
+          },
+          "text": "30",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 30
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6,
+            "y": -0.75
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 9,
+            "y": -0.75
+          },
+          "text": "50",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 50
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.75
+          },
+          "text": "60",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 60
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "percent",
+      "context": "minutes",
+      "bounds": [
+        20,
+        30,
+        40,
+        50,
+        60
+      ],
+      "freqs": [
+        5,
+        6,
+        5,
+        9
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 80,
+        "den": 1
+      },
+      "display": "80",
+      "math": "80",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "chart-complement"
+      },
+      {
+        "display": "56",
+        "math": "56",
+        "errorType": "hist-missed-class"
+      },
+      {
+        "display": "81",
+        "math": "81",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.hist.percent"
+      },
+      "chart-complement": {
+        "key": "hint.chart-complement"
+      },
+      "hist-missed-class": {
+        "key": "hint.hist-missed-class"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "hist.step.classes",
+          "params": {
+            "lo": 30,
+            "hi": 60
+          }
+        },
+        "math": "6+5+9=20"
+      },
+      {
+        "message": {
+          "key": "hist.step.percent",
+          "params": {
+            "total": 25
+          }
+        },
+        "math": "\\frac{20}{25}\\times 100=80\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.histogram/L3/golden/2/open",
+    "generator": "statistics.histogram",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 4,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "histogram",
+      "frequency",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.4"
+    ],
+    "prompt": {
+      "key": "hist.percent.3",
+      "params": {
+        "ctx": "score",
+        "x": 30,
+        "dir": "below",
+        "total": 50
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "hist.alt",
+        "params": {
+          "ctx": "score"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1.25
+          },
+          "to": {
+            "x": 12,
+            "y": 1.25
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2.5
+          },
+          "to": {
+            "x": 12,
+            "y": 2.5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3.75
+          },
+          "to": {
+            "x": 12,
+            "y": 3.75
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6.25
+          },
+          "to": {
+            "x": 12,
+            "y": 6.25
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7.5
+          },
+          "to": {
+            "x": 12,
+            "y": 7.5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8.75
+          },
+          "to": {
+            "x": 12,
+            "y": 8.75
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1.25
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2.5
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3.75
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6.25
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7.5
+          },
+          "text": "12",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 12
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8.75
+          },
+          "text": "14",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 14
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "16",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 16
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 3.75
+            },
+            {
+              "x": 0,
+              "y": 3.75
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2,
+              "y": 0
+            },
+            {
+              "x": 4,
+              "y": 0
+            },
+            {
+              "x": 4,
+              "y": 6.25
+            },
+            {
+              "x": 2,
+              "y": 6.25
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 6,
+              "y": 3.75
+            },
+            {
+              "x": 4,
+              "y": 3.75
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 6.88
+            },
+            {
+              "x": 6,
+              "y": 6.88
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 0
+            },
+            {
+              "x": 10,
+              "y": 6.25
+            },
+            {
+              "x": 8,
+              "y": 6.25
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 10,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 4.38
+            },
+            {
+              "x": 10,
+              "y": 4.38
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2,
+            "y": -0.75
+          },
+          "text": "20",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 20
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4,
+            "y": -0.75
+          },
+          "text": "30",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 30
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6,
+            "y": -0.75
+          },
+          "text": "40",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 40
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8,
+            "y": -0.75
+          },
+          "text": "50",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 50
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10,
+            "y": -0.75
+          },
+          "text": "60",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 60
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.75
+          },
+          "text": "70",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 70
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "percent",
+      "context": "score",
+      "bounds": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70
+      ],
+      "freqs": [
+        6,
+        10,
+        6,
+        11,
+        10,
+        7
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 32,
+        "den": 1
+      },
+      "display": "32",
+      "math": "32",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "chart-count-not-percent"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "hist-missed-class"
+      },
+      {
+        "display": "68",
+        "math": "68",
+        "errorType": "chart-complement"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.hist.percent"
+      },
+      "chart-count-not-percent": {
+        "key": "hint.chart-count-not-percent"
+      },
+      "hist-missed-class": {
+        "key": "hint.hist-missed-class"
+      },
+      "chart-complement": {
+        "key": "hint.chart-complement"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "hist.step.classes",
+          "params": {
+            "lo": 10,
+            "hi": 30
+          }
+        },
+        "math": "6+10=16"
+      },
+      {
+        "message": {
+          "key": "hist.step.percent",
+          "params": {
+            "total": 50
+          }
+        },
+        "math": "\\frac{16}{50}\\times 100=32\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.histogram/L3/golden/3/open",
+    "generator": "statistics.histogram",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 4,
+    "format": "open",
+    "topic": "statistics.graphs",
+    "tags": [
+      "histogram",
+      "frequency",
+      "data",
+      "statistics",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.4"
+    ],
+    "prompt": {
+      "key": "hist.percent.3",
+      "params": {
+        "ctx": "height",
+        "x": 150,
+        "dir": "from",
+        "total": 25
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.6,
+        "xMax": 12.6,
+        "yMin": -1.4,
+        "yMax": 10.8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "hist.alt",
+        "params": {
+          "ctx": "height"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 1.25
+          },
+          "to": {
+            "x": 12,
+            "y": 1.25
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 2.5
+          },
+          "to": {
+            "x": 12,
+            "y": 2.5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3.75
+          },
+          "to": {
+            "x": 12,
+            "y": 3.75
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 5
+          },
+          "to": {
+            "x": 12,
+            "y": 5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6.25
+          },
+          "to": {
+            "x": 12,
+            "y": 6.25
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 7.5
+          },
+          "to": {
+            "x": 12,
+            "y": 7.5
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8.75
+          },
+          "to": {
+            "x": 12,
+            "y": 8.75
+          },
+          "role": "grid"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 10
+          },
+          "to": {
+            "x": 12,
+            "y": 10
+          },
+          "role": "grid"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 0
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 1.25
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 2.5
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 3.75
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 5
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 6.25
+          },
+          "text": "10",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 10
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 7.5
+          },
+          "text": "12",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 12
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 8.75
+          },
+          "text": "14",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 14
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.3,
+            "y": 10
+          },
+          "text": "16",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 16
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 12.3,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": 10.4
+          },
+          "role": "axis"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 2.4,
+              "y": 3.13
+            },
+            {
+              "x": 0,
+              "y": 3.13
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2.4,
+              "y": 0
+            },
+            {
+              "x": 4.8,
+              "y": 0
+            },
+            {
+              "x": 4.8,
+              "y": 2.5
+            },
+            {
+              "x": 2.4,
+              "y": 2.5
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.8,
+              "y": 0
+            },
+            {
+              "x": 7.2,
+              "y": 0
+            },
+            {
+              "x": 7.2,
+              "y": 3.13
+            },
+            {
+              "x": 4.8,
+              "y": 3.13
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.2,
+              "y": 0
+            },
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 9.6,
+              "y": 3.13
+            },
+            {
+              "x": 7.2,
+              "y": 3.13
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 9.6,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 0
+            },
+            {
+              "x": 12,
+              "y": 3.75
+            },
+            {
+              "x": 9.6,
+              "y": 3.75
+            }
+          ],
+          "role": "c1",
+          "fill": 0.55
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "145",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 145
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.4,
+            "y": -0.75
+          },
+          "text": "150",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 150
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.8,
+            "y": -0.75
+          },
+          "text": "155",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 155
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.2,
+            "y": -0.75
+          },
+          "text": "160",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 160
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 9.6,
+            "y": -0.75
+          },
+          "text": "165",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 165
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.75
+          },
+          "text": "170",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 170
+            }
+          },
+          "role": "label",
+          "size": 10,
+          "bold": false
+        }
+      ]
+    },
+    "params": {
+      "kind": "percent",
+      "context": "height",
+      "bounds": [
+        145,
+        150,
+        155,
+        160,
+        165,
+        170
+      ],
+      "freqs": [
+        5,
+        4,
+        5,
+        5,
+        6
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 80,
+        "den": 1
+      },
+      "display": "80",
+      "math": "80",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "chart-count-not-percent"
+      },
+      {
+        "display": "64",
+        "math": "64",
+        "errorType": "hist-missed-class"
+      },
+      {
+        "display": "83",
+        "math": "83",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.hist.percent"
+      },
+      "chart-count-not-percent": {
+        "key": "hint.chart-count-not-percent"
+      },
+      "hist-missed-class": {
+        "key": "hint.hist-missed-class"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "hist.step.classes",
+          "params": {
+            "lo": 150,
+            "hi": 170
+          }
+        },
+        "math": "4+5+5+6=20"
+      },
+      {
+        "message": {
+          "key": "hist.step.percent",
+          "params": {
+            "total": 25
+          }
+        },
+        "math": "\\frac{20}{25}\\times 100=80\\,\\%"
+      }
+    ]
+  }
+]

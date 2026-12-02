@@ -139,8 +139,8 @@ export type FigureElement =
   | { type: "line"; through: [Point, Point]; role?: string; dashed?: boolean }
   | { type: "segment"; from: Point; to: Point; role?: string; dashed?: boolean }
   | { type: "point"; at: Point; label?: string; role?: string }
-  /** A closed polygon, lightly filled. */
-  | { type: "polygon"; points: Point[]; role?: string; dashed?: boolean }
+  /** A closed polygon, lightly filled; `fill` sets the fill opacity (default 0.12), e.g. for shaded parts and bars. */
+  | { type: "polygon"; points: Point[]; role?: string; dashed?: boolean; fill?: number }
   /** An arrow from `from` to `to` (a translation vector). */
   | { type: "arrow"; from: Point; to: Point; role?: string }
   /**
@@ -150,8 +150,12 @@ export type FigureElement =
   | { type: "arc"; center: Point; radius: number; from: number; to: number; role?: string }
   /** A protractor (half circle above `center`) with a degree scale both ways: 0 on the right inside, 0 on the left outside. */
   | { type: "protractor"; center: Point; radius: number }
-  /** A short language-neutral text (a letter) placed at a point. */
-  | { type: "text"; at: Point; text: string; role?: string };
+  /**
+   * A short text placed at a point: a letter, a number, or a translatable label. `text` is the language-neutral
+   * fallback; with `message` the renderer shows that message in the reader's language instead (axis labels,
+   * category names, numbers with a decimal comma). Default: 14px bold, centered.
+   */
+  | { type: "text"; at: Point; text: string; message?: MessageRef; role?: string; size?: number; anchor?: "start" | "middle" | "end"; bold?: boolean };
 
 export interface FigureSpec {
   /** cartesian: grid, axes and tick labels. plain: only the elements, at the same scale on both axes. */

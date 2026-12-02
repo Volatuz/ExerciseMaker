@@ -230,7 +230,7 @@ describe("Area > Topic > Exercise picker", () => {
     expect(sel("area").value).toBe("statistics");
     expect(sel("subtopic").value).toBe("central-tendency");
     expect(sel("gen").value).toBe("statistics.harmonic-mean");
-    expect(options("subtopic")).toEqual(["central-tendency", "dispersion", "data"]);
+    expect(options("subtopic")).toEqual(["central-tendency", "dispersion", "data", "graphs"]);
     expect(options("gen")).toEqual(["statistics.central-tendency", "statistics.mean-median-mode", "statistics.geometric-mean", "statistics.harmonic-mean", "statistics.quadratic-mean"]);
     expect(options("area")).toEqual(taxonomy.map((a) => a.id));
   });

@@ -1,0 +1,4627 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "decimals.number-line/L0/golden/1/open",
+    "generator": "decimals.number-line",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "decimals.concepts",
+    "tags": [
+      "decimals",
+      "number-line",
+      "place-value",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.6"
+    ],
+    "prompt": {
+      "key": "nl.prompt.2",
+      "params": {
+        "name": "P"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.8,
+        "xMax": 12.8,
+        "yMin": -1.5,
+        "yMax": 1.5
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "nl.alt",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -0.4,
+            "y": 0
+          },
+          "to": {
+            "x": 12.4,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": -0.35
+          },
+          "to": {
+            "x": 0,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 1.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 2.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 3.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 4.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 7.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 8.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 8.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 9.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 9.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 10.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 10.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 12,
+            "y": -0.35
+          },
+          "to": {
+            "x": 12,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.85
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.85
+          },
+          "text": "1",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 1
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 2.4,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.4,
+            "y": 0.85
+          },
+          "text": "P",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "tenths",
+      "from": 0,
+      "to": 1,
+      "intervals": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 5
+      },
+      "display": "0.2",
+      "math": "0.2",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "0.1",
+        "math": "0.1",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "0.3",
+        "math": "0.3",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "0.8",
+        "math": "0.8",
+        "errorType": "nl-from-right"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.nl"
+      },
+      "nl-miscount": {
+        "key": "hint.nl-miscount"
+      },
+      "nl-from-right": {
+        "key": "hint.nl-from-right"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "nl.step.size",
+          "params": {
+            "from": "0",
+            "to": "1",
+            "intervals": 10,
+            "step": "0.1"
+          }
+        },
+        "math": "\\frac{1-0}{10}=0.1"
+      },
+      {
+        "message": {
+          "key": "nl.step.count",
+          "params": {
+            "name": "P",
+            "i": 2,
+            "from": "0"
+          }
+        },
+        "math": "0+2\\cdot 0.1=0.2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.number-line/L0/golden/2/open",
+    "generator": "decimals.number-line",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "decimals.concepts",
+    "tags": [
+      "decimals",
+      "number-line",
+      "place-value",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.6"
+    ],
+    "prompt": {
+      "key": "nl.prompt.2",
+      "params": {
+        "name": "A"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.8,
+        "xMax": 12.8,
+        "yMin": -1.5,
+        "yMax": 1.5
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "nl.alt",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -0.4,
+            "y": 0
+          },
+          "to": {
+            "x": 12.4,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": -0.35
+          },
+          "to": {
+            "x": 0,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 1.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 2.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 3.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 4.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 7.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 8.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 8.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 9.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 9.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 10.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 10.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 12,
+            "y": -0.35
+          },
+          "to": {
+            "x": 12,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.85
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.85
+          },
+          "text": "1",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 1
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4.8,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.8,
+            "y": 0.85
+          },
+          "text": "A",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "tenths",
+      "from": 0,
+      "to": 1,
+      "intervals": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2,
+        "den": 5
+      },
+      "display": "0.4",
+      "math": "0.4",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "0.5",
+        "math": "0.5",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "0.6",
+        "math": "0.6",
+        "errorType": "nl-from-right"
+      },
+      {
+        "display": "0.3",
+        "math": "0.3",
+        "errorType": "nl-miscount"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.nl"
+      },
+      "nl-miscount": {
+        "key": "hint.nl-miscount"
+      },
+      "nl-from-right": {
+        "key": "hint.nl-from-right"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "nl.step.size",
+          "params": {
+            "from": "0",
+            "to": "1",
+            "intervals": 10,
+            "step": "0.1"
+          }
+        },
+        "math": "\\frac{1-0}{10}=0.1"
+      },
+      {
+        "message": {
+          "key": "nl.step.count",
+          "params": {
+            "name": "A",
+            "i": 4,
+            "from": "0"
+          }
+        },
+        "math": "0+4\\cdot 0.1=0.4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.number-line/L0/golden/3/open",
+    "generator": "decimals.number-line",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "decimals.concepts",
+    "tags": [
+      "decimals",
+      "number-line",
+      "place-value",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.6"
+    ],
+    "prompt": {
+      "key": "nl.prompt.3",
+      "params": {
+        "name": "A"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.8,
+        "xMax": 12.8,
+        "yMin": -1.5,
+        "yMax": 1.5
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "nl.alt",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -0.4,
+            "y": 0
+          },
+          "to": {
+            "x": 12.4,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": -0.35
+          },
+          "to": {
+            "x": 0,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 1.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 2.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 3.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 4.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 7.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 8.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 8.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 9.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 9.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 10.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 10.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 12,
+            "y": -0.35
+          },
+          "to": {
+            "x": 12,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.85
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.85
+          },
+          "text": "1",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 1
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 1.2,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.2,
+            "y": 0.85
+          },
+          "text": "A",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "tenths",
+      "from": 0,
+      "to": 1,
+      "intervals": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 10
+      },
+      "display": "0.1",
+      "math": "0.1",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "0.2",
+        "math": "0.2",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "0.9",
+        "math": "0.9",
+        "errorType": "nl-from-right"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.nl"
+      },
+      "nl-miscount": {
+        "key": "hint.nl-miscount"
+      },
+      "nl-from-right": {
+        "key": "hint.nl-from-right"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "nl.step.size",
+          "params": {
+            "from": "0",
+            "to": "1",
+            "intervals": 10,
+            "step": "0.1"
+          }
+        },
+        "math": "\\frac{1-0}{10}=0.1"
+      },
+      {
+        "message": {
+          "key": "nl.step.count",
+          "params": {
+            "name": "A",
+            "i": 1,
+            "from": "0"
+          }
+        },
+        "math": "0+1\\cdot 0.1=0.1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.number-line/L1/golden/1/open",
+    "generator": "decimals.number-line",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "decimals.concepts",
+    "tags": [
+      "decimals",
+      "number-line",
+      "place-value",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.6"
+    ],
+    "prompt": {
+      "key": "nl.prompt.2",
+      "params": {
+        "name": "P"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.8,
+        "xMax": 12.8,
+        "yMin": -1.5,
+        "yMax": 1.5
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "nl.alt",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -0.4,
+            "y": 0
+          },
+          "to": {
+            "x": 12.4,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": -0.35
+          },
+          "to": {
+            "x": 0,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 1.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 2.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 3.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 4.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 7.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 8.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 8.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 9.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 9.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 10.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 10.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 12,
+            "y": -0.35
+          },
+          "to": {
+            "x": 12,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.85
+          },
+          "text": "5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 5
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.85
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 9.6,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 9.6,
+            "y": 0.85
+          },
+          "text": "P",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "tenths",
+      "from": 5,
+      "to": 6,
+      "intervals": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 29,
+        "den": 5
+      },
+      "display": "5.8",
+      "math": "5.8",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "5.2",
+        "math": "5.2",
+        "errorType": "nl-from-right"
+      },
+      {
+        "display": "5.7",
+        "math": "5.7",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "5.9",
+        "math": "5.9",
+        "errorType": "nl-miscount"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.nl"
+      },
+      "nl-from-right": {
+        "key": "hint.nl-from-right"
+      },
+      "nl-miscount": {
+        "key": "hint.nl-miscount"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "nl.step.size",
+          "params": {
+            "from": "5",
+            "to": "6",
+            "intervals": 10,
+            "step": "0.1"
+          }
+        },
+        "math": "\\frac{6-5}{10}=0.1"
+      },
+      {
+        "message": {
+          "key": "nl.step.count",
+          "params": {
+            "name": "P",
+            "i": 8,
+            "from": "5"
+          }
+        },
+        "math": "5+8\\cdot 0.1=5.8"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.number-line/L1/golden/2/open",
+    "generator": "decimals.number-line",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "decimals.concepts",
+    "tags": [
+      "decimals",
+      "number-line",
+      "place-value",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.6"
+    ],
+    "prompt": {
+      "key": "nl.prompt.1",
+      "params": {
+        "name": "M"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.8,
+        "xMax": 12.8,
+        "yMin": -1.5,
+        "yMax": 1.5
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "nl.alt",
+        "params": {
+          "name": "M"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -0.4,
+            "y": 0
+          },
+          "to": {
+            "x": 12.4,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": -0.35
+          },
+          "to": {
+            "x": 0,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 1.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 2.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 3.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 4.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 7.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 8.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 8.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 9.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 9.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 10.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 10.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 12,
+            "y": -0.35
+          },
+          "to": {
+            "x": 12,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.85
+          },
+          "text": "2",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 2
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.85
+          },
+          "text": "3",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 3
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 2.4,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.4,
+            "y": 0.85
+          },
+          "text": "M",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "tenths",
+      "from": 2,
+      "to": 3,
+      "intervals": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 11,
+        "den": 5
+      },
+      "display": "2.2",
+      "math": "2.2",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "2.1",
+        "math": "2.1",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "2.3",
+        "math": "2.3",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "2.8",
+        "math": "2.8",
+        "errorType": "nl-from-right"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.nl"
+      },
+      "nl-miscount": {
+        "key": "hint.nl-miscount"
+      },
+      "nl-from-right": {
+        "key": "hint.nl-from-right"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "nl.step.size",
+          "params": {
+            "from": "2",
+            "to": "3",
+            "intervals": 10,
+            "step": "0.1"
+          }
+        },
+        "math": "\\frac{3-2}{10}=0.1"
+      },
+      {
+        "message": {
+          "key": "nl.step.count",
+          "params": {
+            "name": "M",
+            "i": 2,
+            "from": "2"
+          }
+        },
+        "math": "2+2\\cdot 0.1=2.2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.number-line/L1/golden/3/open",
+    "generator": "decimals.number-line",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "decimals.concepts",
+    "tags": [
+      "decimals",
+      "number-line",
+      "place-value",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.6"
+    ],
+    "prompt": {
+      "key": "nl.prompt.1",
+      "params": {
+        "name": "A"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.8,
+        "xMax": 12.8,
+        "yMin": -1.5,
+        "yMax": 1.5
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "nl.alt",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -0.4,
+            "y": 0
+          },
+          "to": {
+            "x": 12.4,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": -0.35
+          },
+          "to": {
+            "x": 0,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 1.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 2.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 3.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 4.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 7.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 8.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 8.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 9.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 9.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 10.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 10.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 12,
+            "y": -0.35
+          },
+          "to": {
+            "x": 12,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.85
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.85
+          },
+          "text": "5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 5
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4.8,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.8,
+            "y": 0.85
+          },
+          "text": "A",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "tenths",
+      "from": 4,
+      "to": 5,
+      "intervals": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 22,
+        "den": 5
+      },
+      "display": "4.4",
+      "math": "4.4",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "4.5",
+        "math": "4.5",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "4.6",
+        "math": "4.6",
+        "errorType": "nl-from-right"
+      },
+      {
+        "display": "4.3",
+        "math": "4.3",
+        "errorType": "nl-miscount"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.nl"
+      },
+      "nl-miscount": {
+        "key": "hint.nl-miscount"
+      },
+      "nl-from-right": {
+        "key": "hint.nl-from-right"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "nl.step.size",
+          "params": {
+            "from": "4",
+            "to": "5",
+            "intervals": 10,
+            "step": "0.1"
+          }
+        },
+        "math": "\\frac{5-4}{10}=0.1"
+      },
+      {
+        "message": {
+          "key": "nl.step.count",
+          "params": {
+            "name": "A",
+            "i": 4,
+            "from": "4"
+          }
+        },
+        "math": "4+4\\cdot 0.1=4.4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.number-line/L2/golden/1/open",
+    "generator": "decimals.number-line",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "decimals.concepts",
+    "tags": [
+      "decimals",
+      "number-line",
+      "place-value",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.6"
+    ],
+    "prompt": {
+      "key": "nl.prompt.2",
+      "params": {
+        "name": "M"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.8,
+        "xMax": 12.8,
+        "yMin": -1.5,
+        "yMax": 1.5
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "nl.alt",
+        "params": {
+          "name": "M"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -0.4,
+            "y": 0
+          },
+          "to": {
+            "x": 12.4,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": -0.35
+          },
+          "to": {
+            "x": 0,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 1.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 2.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 3.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 4.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 7.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 8.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 8.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 9.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 9.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 10.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 10.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 12,
+            "y": -0.35
+          },
+          "to": {
+            "x": 12,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.85
+          },
+          "text": "8.6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8.6
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.85
+          },
+          "text": "8.7",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8.7
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 8.4,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8.4,
+            "y": 0.85
+          },
+          "text": "M",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "hundredths",
+      "from": 8.6,
+      "to": 8.7,
+      "intervals": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 867,
+        "den": 100
+      },
+      "display": "8.67",
+      "math": "8.67",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "9.3",
+        "math": "9.3",
+        "errorType": "nl-wrong-scale"
+      },
+      {
+        "display": "8.68",
+        "math": "8.68",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "8.63",
+        "math": "8.63",
+        "errorType": "nl-from-right"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.nl"
+      },
+      "nl-wrong-scale": {
+        "key": "hint.nl-wrong-scale"
+      },
+      "nl-miscount": {
+        "key": "hint.nl-miscount"
+      },
+      "nl-from-right": {
+        "key": "hint.nl-from-right"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "nl.step.size",
+          "params": {
+            "from": "8.6",
+            "to": "8.7",
+            "intervals": 10,
+            "step": "0.01"
+          }
+        },
+        "math": "\\frac{8.7-8.6}{10}=0.01"
+      },
+      {
+        "message": {
+          "key": "nl.step.count",
+          "params": {
+            "name": "M",
+            "i": 7,
+            "from": "8.6"
+          }
+        },
+        "math": "8.6+7\\cdot 0.01=8.67"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.number-line/L2/golden/2/open",
+    "generator": "decimals.number-line",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "decimals.concepts",
+    "tags": [
+      "decimals",
+      "number-line",
+      "place-value",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.6"
+    ],
+    "prompt": {
+      "key": "nl.prompt.3",
+      "params": {
+        "name": "P"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.8,
+        "xMax": 12.8,
+        "yMin": -1.5,
+        "yMax": 1.5
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "nl.alt",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -0.4,
+            "y": 0
+          },
+          "to": {
+            "x": 12.4,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": -0.35
+          },
+          "to": {
+            "x": 0,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 1.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 2.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 3.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 4.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 7.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 8.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 8.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 9.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 9.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 10.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 10.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 12,
+            "y": -0.35
+          },
+          "to": {
+            "x": 12,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.85
+          },
+          "text": "7.9",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 7.9
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.85
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 10.8,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.8,
+            "y": 0.85
+          },
+          "text": "P",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "hundredths",
+      "from": 7.9,
+      "to": 8,
+      "intervals": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 799,
+        "den": 100
+      },
+      "display": "7.99",
+      "math": "7.99",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "7.98",
+        "math": "7.98",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "7.91",
+        "math": "7.91",
+        "errorType": "nl-from-right"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.nl"
+      },
+      "nl-miscount": {
+        "key": "hint.nl-miscount"
+      },
+      "nl-from-right": {
+        "key": "hint.nl-from-right"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "nl.step.size",
+          "params": {
+            "from": "7.9",
+            "to": "8",
+            "intervals": 10,
+            "step": "0.01"
+          }
+        },
+        "math": "\\frac{8-7.9}{10}=0.01"
+      },
+      {
+        "message": {
+          "key": "nl.step.count",
+          "params": {
+            "name": "P",
+            "i": 9,
+            "from": "7.9"
+          }
+        },
+        "math": "7.9+9\\cdot 0.01=7.99"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.number-line/L2/golden/3/open",
+    "generator": "decimals.number-line",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "decimals.concepts",
+    "tags": [
+      "decimals",
+      "number-line",
+      "place-value",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.6"
+    ],
+    "prompt": {
+      "key": "nl.prompt.3",
+      "params": {
+        "name": "A"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.8,
+        "xMax": 12.8,
+        "yMin": -1.5,
+        "yMax": 1.5
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "nl.alt",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -0.4,
+            "y": 0
+          },
+          "to": {
+            "x": 12.4,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": -0.35
+          },
+          "to": {
+            "x": 0,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 1.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 2.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 3.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 4.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 7.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 8.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 8.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 9.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 9.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 10.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 10.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 12,
+            "y": -0.35
+          },
+          "to": {
+            "x": 12,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.85
+          },
+          "text": "1.8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 1.8
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.85
+          },
+          "text": "1.9",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 1.9
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 7.2,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.2,
+            "y": 0.85
+          },
+          "text": "A",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "hundredths",
+      "from": 1.8,
+      "to": 1.9,
+      "intervals": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 93,
+        "den": 50
+      },
+      "display": "1.86",
+      "math": "1.86",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "1.87",
+        "math": "1.87",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "2.4",
+        "math": "2.4",
+        "errorType": "nl-wrong-scale"
+      },
+      {
+        "display": "1.84",
+        "math": "1.84",
+        "errorType": "nl-from-right"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.nl"
+      },
+      "nl-miscount": {
+        "key": "hint.nl-miscount"
+      },
+      "nl-wrong-scale": {
+        "key": "hint.nl-wrong-scale"
+      },
+      "nl-from-right": {
+        "key": "hint.nl-from-right"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "nl.step.size",
+          "params": {
+            "from": "1.8",
+            "to": "1.9",
+            "intervals": 10,
+            "step": "0.01"
+          }
+        },
+        "math": "\\frac{1.9-1.8}{10}=0.01"
+      },
+      {
+        "message": {
+          "key": "nl.step.count",
+          "params": {
+            "name": "A",
+            "i": 6,
+            "from": "1.8"
+          }
+        },
+        "math": "1.8+6\\cdot 0.01=1.86"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.number-line/L3/golden/1/open",
+    "generator": "decimals.number-line",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "decimals.concepts",
+    "tags": [
+      "decimals",
+      "number-line",
+      "place-value",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.6"
+    ],
+    "prompt": {
+      "key": "nl.prompt.2",
+      "params": {
+        "name": "P"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.8,
+        "xMax": 12.8,
+        "yMin": -1.5,
+        "yMax": 1.5
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "nl.alt",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -0.4,
+            "y": 0
+          },
+          "to": {
+            "x": 12.4,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": -0.35
+          },
+          "to": {
+            "x": 0,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 2.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 4.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 7.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 9.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 9.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 12,
+            "y": -0.35
+          },
+          "to": {
+            "x": 12,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.85
+          },
+          "text": "8",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 8
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.85
+          },
+          "text": "9",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 9
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4.8,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.8,
+            "y": 0.85
+          },
+          "text": "P",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "fifths",
+      "from": 8,
+      "to": 9,
+      "intervals": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 42,
+        "den": 5
+      },
+      "display": "8.4",
+      "math": "8.4",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "8.2",
+        "math": "8.2",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "8.6",
+        "math": "8.6",
+        "errorType": "nl-from-right"
+      },
+      {
+        "display": "7.4",
+        "math": "7.4",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.nl"
+      },
+      "nl-miscount": {
+        "key": "hint.nl-miscount"
+      },
+      "nl-from-right": {
+        "key": "hint.nl-from-right"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "nl.step.size",
+          "params": {
+            "from": "8",
+            "to": "9",
+            "intervals": 5,
+            "step": "0.2"
+          }
+        },
+        "math": "\\frac{9-8}{5}=0.2"
+      },
+      {
+        "message": {
+          "key": "nl.step.count",
+          "params": {
+            "name": "P",
+            "i": 2,
+            "from": "8"
+          }
+        },
+        "math": "8+2\\cdot 0.2=8.4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.number-line/L3/golden/2/open",
+    "generator": "decimals.number-line",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "decimals.concepts",
+    "tags": [
+      "decimals",
+      "number-line",
+      "place-value",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.6"
+    ],
+    "prompt": {
+      "key": "nl.prompt.1",
+      "params": {
+        "name": "M"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.8,
+        "xMax": 12.8,
+        "yMin": -1.5,
+        "yMax": 1.5
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "nl.alt",
+        "params": {
+          "name": "M"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -0.4,
+            "y": 0
+          },
+          "to": {
+            "x": 12.4,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": -0.35
+          },
+          "to": {
+            "x": 0,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3,
+            "y": -0.2
+          },
+          "to": {
+            "x": 3,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 9,
+            "y": -0.2
+          },
+          "to": {
+            "x": 9,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 12,
+            "y": -0.35
+          },
+          "to": {
+            "x": 12,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.85
+          },
+          "text": "5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 5
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.85
+          },
+          "text": "6",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 6
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6,
+            "y": 0.85
+          },
+          "text": "M",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "quarters",
+      "from": 5,
+      "to": 6,
+      "intervals": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 11,
+        "den": 2
+      },
+      "display": "5.5",
+      "math": "5.5",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "5.25",
+        "math": "5.25",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "5.75",
+        "math": "5.75",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "5.2",
+        "math": "5.2",
+        "errorType": "nl-wrong-scale"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.nl"
+      },
+      "nl-miscount": {
+        "key": "hint.nl-miscount"
+      },
+      "nl-wrong-scale": {
+        "key": "hint.nl-wrong-scale"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "nl.step.size",
+          "params": {
+            "from": "5",
+            "to": "6",
+            "intervals": 4,
+            "step": "0.25"
+          }
+        },
+        "math": "\\frac{6-5}{4}=0.25"
+      },
+      {
+        "message": {
+          "key": "nl.step.count",
+          "params": {
+            "name": "M",
+            "i": 2,
+            "from": "5"
+          }
+        },
+        "math": "5+2\\cdot 0.25=5.5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.number-line/L3/golden/3/open",
+    "generator": "decimals.number-line",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "decimals.concepts",
+    "tags": [
+      "decimals",
+      "number-line",
+      "place-value",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.6"
+    ],
+    "prompt": {
+      "key": "nl.prompt.1",
+      "params": {
+        "name": "M"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.8,
+        "xMax": 12.8,
+        "yMin": -1.5,
+        "yMax": 1.5
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "nl.alt",
+        "params": {
+          "name": "M"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -0.4,
+            "y": 0
+          },
+          "to": {
+            "x": 12.4,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": -0.35
+          },
+          "to": {
+            "x": 0,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 2.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 4.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 7.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 9.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 9.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 12,
+            "y": -0.35
+          },
+          "to": {
+            "x": 12,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.85
+          },
+          "text": "3",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 3
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.85
+          },
+          "text": "4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 4
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 7.2,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.2,
+            "y": 0.85
+          },
+          "text": "M",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "fifths",
+      "from": 3,
+      "to": 4,
+      "intervals": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 18,
+        "den": 5
+      },
+      "display": "3.6",
+      "math": "3.6",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "3.3",
+        "math": "3.3",
+        "errorType": "nl-wrong-scale"
+      },
+      {
+        "display": "3.8",
+        "math": "3.8",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "3.4",
+        "math": "3.4",
+        "errorType": "nl-from-right"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.nl"
+      },
+      "nl-wrong-scale": {
+        "key": "hint.nl-wrong-scale"
+      },
+      "nl-miscount": {
+        "key": "hint.nl-miscount"
+      },
+      "nl-from-right": {
+        "key": "hint.nl-from-right"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "nl.step.size",
+          "params": {
+            "from": "3",
+            "to": "4",
+            "intervals": 5,
+            "step": "0.2"
+          }
+        },
+        "math": "\\frac{4-3}{5}=0.2"
+      },
+      {
+        "message": {
+          "key": "nl.step.count",
+          "params": {
+            "name": "M",
+            "i": 3,
+            "from": "3"
+          }
+        },
+        "math": "3+3\\cdot 0.2=3.6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.number-line/L4/golden/1/open",
+    "generator": "decimals.number-line",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "decimals.concepts",
+    "tags": [
+      "decimals",
+      "number-line",
+      "place-value",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.6"
+    ],
+    "prompt": {
+      "key": "nl.prompt.3",
+      "params": {
+        "name": "P"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.8,
+        "xMax": 12.8,
+        "yMin": -1.5,
+        "yMax": 1.5
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "nl.alt",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -0.4,
+            "y": 0
+          },
+          "to": {
+            "x": 12.4,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": -0.35
+          },
+          "to": {
+            "x": 0,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 1.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 2.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 3.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 4.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 7.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 8.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 8.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 9.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 9.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 10.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 10.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 12,
+            "y": -0.35
+          },
+          "to": {
+            "x": 12,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.85
+          },
+          "text": "−1.5",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": -1.5
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.85
+          },
+          "text": "−1.4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": -1.4
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 7.2,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.2,
+            "y": 0.85
+          },
+          "text": "P",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "negative-hundredths",
+      "from": -1.5,
+      "to": -1.4,
+      "intervals": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -36,
+        "den": 25
+      },
+      "display": "−1.44",
+      "math": "-1.44",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "−1.43",
+        "math": "-1.43",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "1.44",
+        "math": "1.44",
+        "errorType": "nl-sign"
+      },
+      {
+        "display": "−1.46",
+        "math": "-1.46",
+        "errorType": "nl-from-right"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.nl"
+      },
+      "nl-miscount": {
+        "key": "hint.nl-miscount"
+      },
+      "nl-sign": {
+        "key": "hint.nl-sign"
+      },
+      "nl-from-right": {
+        "key": "hint.nl-from-right"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "nl.step.size",
+          "params": {
+            "from": "−1.5",
+            "to": "−1.4",
+            "intervals": 10,
+            "step": "0.01"
+          }
+        },
+        "math": "\\frac{-1.4-(-1.5)}{10}=0.01"
+      },
+      {
+        "message": {
+          "key": "nl.step.count",
+          "params": {
+            "name": "P",
+            "i": 6,
+            "from": "−1.5"
+          }
+        },
+        "math": "-1.5+6\\cdot 0.01=-1.44"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.number-line/L4/golden/2/open",
+    "generator": "decimals.number-line",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "decimals.concepts",
+    "tags": [
+      "decimals",
+      "number-line",
+      "place-value",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.6"
+    ],
+    "prompt": {
+      "key": "nl.prompt.3",
+      "params": {
+        "name": "P"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.8,
+        "xMax": 12.8,
+        "yMin": -1.5,
+        "yMax": 1.5
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "nl.alt",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -0.4,
+            "y": 0
+          },
+          "to": {
+            "x": 12.4,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": -0.35
+          },
+          "to": {
+            "x": 0,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 0.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 1.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 1.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 2.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3,
+            "y": -0.2
+          },
+          "to": {
+            "x": 3,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 3.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 4.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 4.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 5.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 5.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 6,
+            "y": -0.35
+          },
+          "to": {
+            "x": 6,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 6.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 6.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 7.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 7.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 8.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 8.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 9,
+            "y": -0.2
+          },
+          "to": {
+            "x": 9,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 9.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 9.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 10.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 10.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 10.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 10.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 11.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 11.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 12,
+            "y": -0.35
+          },
+          "to": {
+            "x": 12,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.85
+          },
+          "text": "−1",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": -1
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6,
+            "y": -0.85
+          },
+          "text": "0",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 0
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.85
+          },
+          "text": "1",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": 1
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5.4,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.4,
+            "y": 0.85
+          },
+          "text": "P",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "negative-tenths",
+      "from": -1,
+      "to": 1,
+      "intervals": 20
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -1,
+        "den": 10
+      },
+      "display": "−0.1",
+      "math": "-0.1",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "0.1",
+        "math": "0.1",
+        "errorType": "nl-from-right"
+      },
+      {
+        "display": "−0.2",
+        "math": "-0.2",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "nl-miscount"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.nl"
+      },
+      "nl-from-right": {
+        "key": "hint.nl-from-right"
+      },
+      "nl-miscount": {
+        "key": "hint.nl-miscount"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "nl.step.size",
+          "params": {
+            "from": "−1",
+            "to": "1",
+            "intervals": 20,
+            "step": "0.1"
+          }
+        },
+        "math": "\\frac{1-(-1)}{20}=0.1"
+      },
+      {
+        "message": {
+          "key": "nl.step.count",
+          "params": {
+            "name": "P",
+            "i": 9,
+            "from": "−1"
+          }
+        },
+        "math": "-1+9\\cdot 0.1=-0.1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.number-line/L4/golden/3/open",
+    "generator": "decimals.number-line",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "decimals.concepts",
+    "tags": [
+      "decimals",
+      "number-line",
+      "place-value",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.6"
+    ],
+    "prompt": {
+      "key": "nl.prompt.2",
+      "params": {
+        "name": "M"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -0.8,
+        "xMax": 12.8,
+        "yMin": -1.5,
+        "yMax": 1.5
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "nl.alt",
+        "params": {
+          "name": "M"
+        }
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -0.4,
+            "y": 0
+          },
+          "to": {
+            "x": 12.4,
+            "y": 0
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": -0.35
+          },
+          "to": {
+            "x": 0,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 1.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 2.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 3.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 4.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.2,
+            "y": -0.2
+          },
+          "to": {
+            "x": 7.2,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 8.4,
+            "y": -0.2
+          },
+          "to": {
+            "x": 8.4,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 9.6,
+            "y": -0.2
+          },
+          "to": {
+            "x": 9.6,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 10.8,
+            "y": -0.2
+          },
+          "to": {
+            "x": 10.8,
+            "y": 0.2
+          },
+          "role": "axis"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 12,
+            "y": -0.35
+          },
+          "to": {
+            "x": 12,
+            "y": 0.35
+          },
+          "role": "axis"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.85
+          },
+          "text": "−5.4",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": -5.4
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 12,
+            "y": -0.85
+          },
+          "text": "−5.3",
+          "message": {
+            "key": "fig.num",
+            "params": {
+              "x": -5.3
+            }
+          },
+          "role": "label",
+          "size": 11,
+          "bold": false
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 10.8,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.8,
+            "y": 0.85
+          },
+          "text": "M",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "negative-hundredths",
+      "from": -5.4,
+      "to": -5.3,
+      "intervals": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -531,
+        "den": 100
+      },
+      "display": "−5.31",
+      "math": "-5.31",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "−5.49",
+        "math": "-5.49",
+        "errorType": "nl-negative-direction"
+      },
+      {
+        "display": "−5.3",
+        "math": "-5.3",
+        "errorType": "nl-miscount"
+      },
+      {
+        "display": "−5.32",
+        "math": "-5.32",
+        "errorType": "nl-miscount"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.nl"
+      },
+      "nl-negative-direction": {
+        "key": "hint.nl-negative-direction"
+      },
+      "nl-miscount": {
+        "key": "hint.nl-miscount"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "nl.step.size",
+          "params": {
+            "from": "−5.4",
+            "to": "−5.3",
+            "intervals": 10,
+            "step": "0.01"
+          }
+        },
+        "math": "\\frac{-5.3-(-5.4)}{10}=0.01"
+      },
+      {
+        "message": {
+          "key": "nl.step.count",
+          "params": {
+            "name": "M",
+            "i": 9,
+            "from": "−5.4"
+          }
+        },
+        "math": "-5.4+9\\cdot 0.01=-5.31"
+      }
+    ]
+  }
+]
