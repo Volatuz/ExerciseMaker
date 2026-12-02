@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -77,7 +77,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -148,7 +148,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -219,7 +219,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -302,7 +302,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -382,7 +382,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -462,7 +462,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -542,7 +542,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -622,7 +622,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -692,6 +692,486 @@
           "key": "dec.div.step.divide"
         },
         "math": "=-13.88"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.divide/L3/golden/1",
+    "generator": "decimals.divide",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "division"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "-174.75585\\div 9.15",
+    "params": {
+      "expr": "(-174.75585)/(9.15)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -19099,
+        "den": 1000
+      },
+      "display": "−19.099",
+      "math": "-19.099",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−190.99",
+        "math": "-190.99",
+        "errorType": "dec-quotient-places"
+      },
+      {
+        "display": "19.099",
+        "math": "19.099",
+        "errorType": "int-sign-rule"
+      },
+      {
+        "display": "−1.9099",
+        "math": "-1.9099",
+        "errorType": "dec-quotient-places"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.div"
+      },
+      "dec-quotient-places": {
+        "key": "hint.dec-quotient-places"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.div.step.shift",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "-174.75585\\div 9.15=-17475.585\\div 915"
+      },
+      {
+        "message": {
+          "key": "dec.div.step.divide"
+        },
+        "math": "=-19.099"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.divide/L3/golden/2",
+    "generator": "decimals.divide",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "division"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "-278.654844\\div 6.297",
+    "params": {
+      "expr": "(-278.654844)/(6.297)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -11063,
+        "den": 250
+      },
+      "display": "−44.252",
+      "math": "-44.252",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "44.252",
+        "math": "44.252",
+        "errorType": "int-sign-rule"
+      },
+      {
+        "display": "−442.52",
+        "math": "-442.52",
+        "errorType": "dec-quotient-places"
+      },
+      {
+        "display": "−4.4252",
+        "math": "-4.4252",
+        "errorType": "dec-quotient-places"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.div"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      },
+      "dec-quotient-places": {
+        "key": "hint.dec-quotient-places"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.div.step.shift",
+          "params": {
+            "k": 3
+          }
+        },
+        "math": "-278.654844\\div 6.297=-278654.844\\div 6297"
+      },
+      {
+        "message": {
+          "key": "dec.div.step.divide"
+        },
+        "math": "=-44.252"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.divide/L3/golden/3",
+    "generator": "decimals.divide",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "division"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "179.237776\\div 5.84",
+    "params": {
+      "expr": "(179.237776)/(5.84)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 153457,
+        "den": 5000
+      },
+      "display": "30.6914",
+      "math": "30.6914",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "306.914",
+        "math": "306.914",
+        "errorType": "dec-quotient-places"
+      },
+      {
+        "display": "−30.6914",
+        "math": "-30.6914",
+        "errorType": "int-sign-rule"
+      },
+      {
+        "display": "3.06914",
+        "math": "3.06914",
+        "errorType": "dec-quotient-places"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.div"
+      },
+      "dec-quotient-places": {
+        "key": "hint.dec-quotient-places"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.div.step.shift",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "179.237776\\div 5.84=17923.7776\\div 584"
+      },
+      {
+        "message": {
+          "key": "dec.div.step.divide"
+        },
+        "math": "=30.6914"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.divide/L4/golden/1",
+    "generator": "decimals.divide",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "division"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "-10.6146436\\div 0.748",
+    "params": {
+      "expr": "(-10.6146436)/(0.748)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -141907,
+        "den": 10000
+      },
+      "display": "−14.1907",
+      "math": "-14.1907",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−1.41907",
+        "math": "-1.41907",
+        "errorType": "dec-quotient-places"
+      },
+      {
+        "display": "14.1907",
+        "math": "14.1907",
+        "errorType": "int-sign-rule"
+      },
+      {
+        "display": "−141.907",
+        "math": "-141.907",
+        "errorType": "dec-quotient-places"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.div"
+      },
+      "dec-quotient-places": {
+        "key": "hint.dec-quotient-places"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.div.step.shift",
+          "params": {
+            "k": 3
+          }
+        },
+        "math": "-10.6146436\\div 0.748=-10614.6436\\div 748"
+      },
+      {
+        "message": {
+          "key": "dec.div.step.divide"
+        },
+        "math": "=-14.1907"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.divide/L4/golden/2",
+    "generator": "decimals.divide",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "division"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "149.3350271\\div (-6.53)",
+    "params": {
+      "expr": "(149.3350271)/(-6.53)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -2286907,
+        "den": 100000
+      },
+      "display": "−22.86907",
+      "math": "-22.86907",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "22.86907",
+        "math": "22.86907",
+        "errorType": "int-sign-rule"
+      },
+      {
+        "display": "−228.6907",
+        "math": "-228.6907",
+        "errorType": "dec-quotient-places"
+      },
+      {
+        "display": "−2.286907",
+        "math": "-2.286907",
+        "errorType": "dec-quotient-places"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.div"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      },
+      "dec-quotient-places": {
+        "key": "hint.dec-quotient-places"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.div.step.shift",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "149.3350271\\div (-6.53)=14933.50271\\div (-653)"
+      },
+      {
+        "message": {
+          "key": "dec.div.step.divide"
+        },
+        "math": "=-22.86907"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.divide/L4/golden/3",
+    "generator": "decimals.divide",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "division"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "571.3921609\\div (-11.251)",
+    "params": {
+      "expr": "(571.3921609)/(-11.251)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -507859,
+        "den": 10000
+      },
+      "display": "−50.7859",
+      "math": "-50.7859",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−507.859",
+        "math": "-507.859",
+        "errorType": "dec-quotient-places"
+      },
+      {
+        "display": "50.7859",
+        "math": "50.7859",
+        "errorType": "int-sign-rule"
+      },
+      {
+        "display": "−5.07859",
+        "math": "-5.07859",
+        "errorType": "dec-quotient-places"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.div"
+      },
+      "dec-quotient-places": {
+        "key": "hint.dec-quotient-places"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.div.step.shift",
+          "params": {
+            "k": 3
+          }
+        },
+        "math": "571.3921609\\div (-11.251)=571392.1609\\div (-11251)"
+      },
+      {
+        "message": {
+          "key": "dec.div.step.divide"
+        },
+        "math": "=-50.7859"
       }
     ]
   }

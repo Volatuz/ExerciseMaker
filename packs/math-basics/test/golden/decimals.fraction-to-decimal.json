@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -94,7 +94,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -182,7 +182,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -270,7 +270,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -358,7 +358,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -446,7 +446,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -534,7 +534,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -622,7 +622,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -710,7 +710,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -793,12 +793,540 @@
   },
   {
     "schemaVersion": 2,
+    "id": "decimals.fraction-to-decimal/L3/golden/1",
+    "generator": "decimals.fraction-to-decimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "dec.f2d.prompt.3"
+    },
+    "math": "\\frac{606}{625}",
+    "params": {
+      "n": 606,
+      "d": 625
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 606,
+        "den": 625
+      },
+      "display": "0.9696",
+      "math": "0.9696",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "606.625",
+        "math": "606.625",
+        "errorType": "dec-concatenated"
+      },
+      {
+        "display": "0.09696",
+        "math": "0.09696",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "9.696",
+        "math": "9.696",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.f2d"
+      },
+      "dec-concatenated": {
+        "key": "hint.dec-concatenated"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.f2d.step.scale",
+          "params": {
+            "m": 16,
+            "p": 10000
+          }
+        },
+        "math": "\\frac{606}{625}=\\frac{606\\times 16}{625\\times 16}=\\frac{9696}{10000}"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.step.write",
+          "params": {
+            "k": 4
+          }
+        },
+        "math": "=0.9696"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.fraction-to-decimal/L3/golden/2",
+    "generator": "decimals.fraction-to-decimal",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "dec.f2d.prompt.2"
+    },
+    "math": "-\\frac{1156}{625}",
+    "params": {
+      "n": -1156,
+      "d": 625
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -1156,
+        "den": 625
+      },
+      "display": "−1.8496",
+      "math": "-1.8496",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "−18.496",
+        "math": "-18.496",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "−0.18496",
+        "math": "-0.18496",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "−1156.625",
+        "math": "-1156.625",
+        "errorType": "dec-concatenated"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.f2d"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "dec-concatenated": {
+        "key": "hint.dec-concatenated"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.f2d.step.scale",
+          "params": {
+            "m": 16,
+            "p": 10000
+          }
+        },
+        "math": "-\\frac{1156}{625}=-\\frac{1156\\times 16}{625\\times 16}=-\\frac{18496}{10000}"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.step.write",
+          "params": {
+            "k": 4
+          }
+        },
+        "math": "=-1.8496"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.fraction-to-decimal/L3/golden/3",
+    "generator": "decimals.fraction-to-decimal",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "dec.f2d.prompt.1"
+    },
+    "math": "\\frac{101}{64}",
+    "params": {
+      "n": 101,
+      "d": 64
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 101,
+        "den": 64
+      },
+      "display": "1.578125",
+      "math": "1.578125",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "101.64",
+        "math": "101.64",
+        "errorType": "dec-concatenated"
+      },
+      {
+        "display": "15.78125",
+        "math": "15.78125",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "0.1578125",
+        "math": "0.1578125",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.f2d"
+      },
+      "dec-concatenated": {
+        "key": "hint.dec-concatenated"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.f2d.step.scale",
+          "params": {
+            "m": 15625,
+            "p": 1000000
+          }
+        },
+        "math": "\\frac{101}{64}=\\frac{101\\times 15625}{64\\times 15625}=\\frac{1578125}{1000000}"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.step.write",
+          "params": {
+            "k": 6
+          }
+        },
+        "math": "=1.578125"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.fraction-to-decimal/L4/golden/1",
+    "generator": "decimals.fraction-to-decimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "dec.f2d.prompt.3"
+    },
+    "math": "\\frac{731}{640}",
+    "params": {
+      "n": 731,
+      "d": 640
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 731,
+        "den": 640
+      },
+      "display": "1.1421875",
+      "math": "1.1421875",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "0.11421875",
+        "math": "0.11421875",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "731.64",
+        "math": "731.64",
+        "errorType": "dec-concatenated"
+      },
+      {
+        "display": "11.421875",
+        "math": "11.421875",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.f2d"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "dec-concatenated": {
+        "key": "hint.dec-concatenated"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.f2d.step.scale",
+          "params": {
+            "m": 15625,
+            "p": 10000000
+          }
+        },
+        "math": "\\frac{731}{640}=\\frac{731\\times 15625}{640\\times 15625}=\\frac{11421875}{10000000}"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.step.write",
+          "params": {
+            "k": 7
+          }
+        },
+        "math": "=1.1421875"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.fraction-to-decimal/L4/golden/2",
+    "generator": "decimals.fraction-to-decimal",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "dec.f2d.prompt.2"
+    },
+    "math": "-\\frac{217}{128}",
+    "params": {
+      "n": -217,
+      "d": 128
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -217,
+        "den": 128
+      },
+      "display": "−1.6953125",
+      "math": "-1.6953125",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "−16.953125",
+        "math": "-16.953125",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "−0.16953125",
+        "math": "-0.16953125",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "−217.128",
+        "math": "-217.128",
+        "errorType": "dec-concatenated"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.f2d"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "dec-concatenated": {
+        "key": "hint.dec-concatenated"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.f2d.step.scale",
+          "params": {
+            "m": 78125,
+            "p": 10000000
+          }
+        },
+        "math": "-\\frac{217}{128}=-\\frac{217\\times 78125}{128\\times 78125}=-\\frac{16953125}{10000000}"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.step.write",
+          "params": {
+            "k": 7
+          }
+        },
+        "math": "=-1.6953125"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.fraction-to-decimal/L4/golden/3",
+    "generator": "decimals.fraction-to-decimal",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "dec.f2d.prompt.3"
+    },
+    "math": "\\frac{2563}{3200}",
+    "params": {
+      "n": 2563,
+      "d": 3200
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2563,
+        "den": 3200
+      },
+      "display": "0.8009375",
+      "math": "0.8009375",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "8.009375",
+        "math": "8.009375",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "0.08009375",
+        "math": "0.08009375",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "2563.32",
+        "math": "2563.32",
+        "errorType": "dec-concatenated"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.f2d"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "dec-concatenated": {
+        "key": "hint.dec-concatenated"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.f2d.step.scale",
+          "params": {
+            "m": 3125,
+            "p": 10000000
+          }
+        },
+        "math": "\\frac{2563}{3200}=\\frac{2563\\times 3125}{3200\\times 3125}=\\frac{8009375}{10000000}"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.step.write",
+          "params": {
+            "k": 7
+          }
+        },
+        "math": "=0.8009375"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
     "id": "decimals.fraction-to-decimal/L0/golden/1/match",
     "generator": "decimals.fraction-to-decimal",
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "match",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -929,7 +1457,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "match",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -1060,7 +1588,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "match",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -1181,6 +1709,268 @@
           "key": "dec.f2d.match.step.decoy"
         },
         "math": "-93.2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.fraction-to-decimal/L3/golden/1/match",
+    "generator": "decimals.fraction-to-decimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "match",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "dec.f2d.match.prompt.2"
+    },
+    "params": {
+      "kind": "match",
+      "fractions": [
+        "606/625",
+        "903/800",
+        "-1371/800",
+        "97/64"
+      ],
+      "decimals": [
+        "-1.71375",
+        "0.9696",
+        "1.12875",
+        "1.515625",
+        "903.8"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "606/625",
+          "math": "\\frac{606}{625}"
+        },
+        {
+          "display": "903/800",
+          "math": "\\frac{903}{800}"
+        },
+        {
+          "display": "−1371/800",
+          "math": "-\\frac{1371}{800}"
+        },
+        {
+          "display": "97/64",
+          "math": "\\frac{97}{64}"
+        }
+      ],
+      "right": [
+        {
+          "display": "−1.71375",
+          "math": "-1.71375"
+        },
+        {
+          "display": "0.9696",
+          "math": "0.9696"
+        },
+        {
+          "display": "1.12875",
+          "math": "1.12875"
+        },
+        {
+          "display": "1.515625",
+          "math": "1.515625"
+        },
+        {
+          "display": "903.8",
+          "math": "903.8"
+        }
+      ],
+      "pairs": [
+        1,
+        2,
+        0,
+        3
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.dec.f2d"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.f2d.match.step.divide"
+        }
+      },
+      {
+        "message": {
+          "key": "dec.f2d.match.step.pair"
+        },
+        "math": "\\frac{606}{625}=0.9696"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.match.step.pair"
+        },
+        "math": "\\frac{903}{800}=1.12875"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.match.step.pair"
+        },
+        "math": "-\\frac{1371}{800}=-1.71375"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.match.step.pair"
+        },
+        "math": "\\frac{97}{64}=1.515625"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.match.step.decoy"
+        },
+        "math": "903.8"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.fraction-to-decimal/L4/golden/1/match",
+    "generator": "decimals.fraction-to-decimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "match",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "dec.f2d.match.prompt.3"
+    },
+    "params": {
+      "kind": "match",
+      "fractions": [
+        "731/640",
+        "-12094/15625",
+        "1/128",
+        "19214/15625"
+      ],
+      "decimals": [
+        "1.1421875",
+        "0.0078125",
+        "1.128",
+        "-0.774016",
+        "1.229696"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "731/640",
+          "math": "\\frac{731}{640}"
+        },
+        {
+          "display": "−12094/15625",
+          "math": "-\\frac{12094}{15625}"
+        },
+        {
+          "display": "1/128",
+          "math": "\\frac{1}{128}"
+        },
+        {
+          "display": "19214/15625",
+          "math": "\\frac{19214}{15625}"
+        }
+      ],
+      "right": [
+        {
+          "display": "1.1421875",
+          "math": "1.1421875"
+        },
+        {
+          "display": "0.0078125",
+          "math": "0.0078125"
+        },
+        {
+          "display": "1.128",
+          "math": "1.128"
+        },
+        {
+          "display": "−0.774016",
+          "math": "-0.774016"
+        },
+        {
+          "display": "1.229696",
+          "math": "1.229696"
+        }
+      ],
+      "pairs": [
+        0,
+        3,
+        1,
+        4
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.dec.f2d"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.f2d.match.step.divide"
+        }
+      },
+      {
+        "message": {
+          "key": "dec.f2d.match.step.pair"
+        },
+        "math": "\\frac{731}{640}=1.1421875"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.match.step.pair"
+        },
+        "math": "-\\frac{12094}{15625}=-0.774016"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.match.step.pair"
+        },
+        "math": "\\frac{1}{128}=0.0078125"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.match.step.pair"
+        },
+        "math": "\\frac{19214}{15625}=1.229696"
+      },
+      {
+        "message": {
+          "key": "dec.f2d.match.step.decoy"
+        },
+        "math": "1.128"
       }
     ]
   }

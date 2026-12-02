@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -90,7 +90,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -171,7 +171,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -255,7 +255,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -339,7 +339,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -420,7 +420,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -501,7 +501,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -582,7 +582,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -666,7 +666,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -740,6 +740,501 @@
           }
         },
         "math": "-1.9\\times 6.97\\times (-5)=66.215"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.multiply/L3/golden/1",
+    "generator": "decimals.multiply",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.7",
+      "US.CCSS.6.NS.B.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "25.153\\times (-0.858)",
+    "params": {
+      "expr": "(25.153)*(-0.858)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -10790637,
+        "den": 500000
+      },
+      "display": "−21.581274",
+      "math": "-21.581274",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "21.581274",
+        "math": "21.581274",
+        "errorType": "int-sign-rule"
+      },
+      {
+        "display": "−215.81274",
+        "math": "-215.81274",
+        "errorType": "dec-product-places"
+      },
+      {
+        "display": "24.295",
+        "math": "24.295",
+        "errorType": "int-wrong-operation"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.mul"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      },
+      "dec-product-places": {
+        "key": "hint.dec-product-places"
+      },
+      "int-wrong-operation": {
+        "key": "hint.int-wrong-operation"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.mul.step.ignore"
+        },
+        "math": "25153\\times 858=21581274"
+      },
+      {
+        "message": {
+          "key": "dec.mul.step.places",
+          "params": {
+            "k": 6
+          }
+        },
+        "math": "25.153\\times (-0.858)=-21.581274"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.multiply/L3/golden/2",
+    "generator": "decimals.multiply",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.7",
+      "US.CCSS.6.NS.B.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "-30.974\\times 2.98",
+    "params": {
+      "expr": "(-30.974)*(2.98)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -2307563,
+        "den": 25000
+      },
+      "display": "−92.30252",
+      "math": "-92.30252",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−9.230252",
+        "math": "-9.230252",
+        "errorType": "dec-product-places"
+      },
+      {
+        "display": "−27.994",
+        "math": "-27.994",
+        "errorType": "int-wrong-operation"
+      },
+      {
+        "display": "−923.0252",
+        "math": "-923.0252",
+        "errorType": "dec-product-places"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.mul"
+      },
+      "dec-product-places": {
+        "key": "hint.dec-product-places"
+      },
+      "int-wrong-operation": {
+        "key": "hint.int-wrong-operation"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.mul.step.ignore"
+        },
+        "math": "30974\\times 298=9230252"
+      },
+      {
+        "message": {
+          "key": "dec.mul.step.places",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "-30.974\\times 2.98=-92.30252"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.multiply/L3/golden/3",
+    "generator": "decimals.multiply",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.7",
+      "US.CCSS.6.NS.B.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "1.79\\times 1.999",
+    "params": {
+      "expr": "(1.79)*(1.999)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 357821,
+        "den": 100000
+      },
+      "display": "3.57821",
+      "math": "3.57821",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "35.7821",
+        "math": "35.7821",
+        "errorType": "dec-product-places"
+      },
+      {
+        "display": "3.789",
+        "math": "3.789",
+        "errorType": "int-wrong-operation"
+      },
+      {
+        "display": "−3.57821",
+        "math": "-3.57821",
+        "errorType": "int-sign-rule"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.mul"
+      },
+      "dec-product-places": {
+        "key": "hint.dec-product-places"
+      },
+      "int-wrong-operation": {
+        "key": "hint.int-wrong-operation"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.mul.step.ignore"
+        },
+        "math": "179\\times 1999=357821"
+      },
+      {
+        "message": {
+          "key": "dec.mul.step.places",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "1.79\\times 1.999=3.57821"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.multiply/L4/golden/1",
+    "generator": "decimals.multiply",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.7",
+      "US.CCSS.6.NS.B.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "9.04\\times 3.61\\times 1.7",
+    "params": {
+      "expr": "(9.04)*(3.61)*(1.7)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 693481,
+        "den": 12500
+      },
+      "display": "55.47848",
+      "math": "55.47848",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−55.47848",
+        "math": "-55.47848",
+        "errorType": "int-sign-rule"
+      },
+      {
+        "display": "5.547848",
+        "math": "5.547848",
+        "errorType": "dec-product-places"
+      },
+      {
+        "display": "14.35",
+        "math": "14.35",
+        "errorType": "int-wrong-operation"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.mul"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      },
+      "dec-product-places": {
+        "key": "hint.dec-product-places"
+      },
+      "int-wrong-operation": {
+        "key": "hint.int-wrong-operation"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.mul.step.ignore"
+        },
+        "math": "904\\times 361\\times 17=5547848"
+      },
+      {
+        "message": {
+          "key": "dec.mul.step.places",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "9.04\\times 3.61\\times 1.7=55.47848"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.multiply/L4/golden/2",
+    "generator": "decimals.multiply",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.7",
+      "US.CCSS.6.NS.B.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "34.946\\times 8.699",
+    "params": {
+      "expr": "(34.946)*(8.699)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 151997627,
+        "den": 500000
+      },
+      "display": "303.995254",
+      "math": "303.995254",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3039.95254",
+        "math": "3039.95254",
+        "errorType": "dec-product-places"
+      },
+      {
+        "display": "43.645",
+        "math": "43.645",
+        "errorType": "int-wrong-operation"
+      },
+      {
+        "display": "30.3995254",
+        "math": "30.3995254",
+        "errorType": "dec-product-places"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.mul"
+      },
+      "dec-product-places": {
+        "key": "hint.dec-product-places"
+      },
+      "int-wrong-operation": {
+        "key": "hint.int-wrong-operation"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.mul.step.ignore"
+        },
+        "math": "34946\\times 8699=303995254"
+      },
+      {
+        "message": {
+          "key": "dec.mul.step.places",
+          "params": {
+            "k": 6
+          }
+        },
+        "math": "34.946\\times 8.699=303.995254"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.multiply/L4/golden/3",
+    "generator": "decimals.multiply",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.7",
+      "US.CCSS.6.NS.B.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "1.38\\times (-0.629)\\times (-4.7)",
+    "params": {
+      "expr": "(1.38)*(-0.629)*(-4.7)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2039847,
+        "den": 500000
+      },
+      "display": "4.079694",
+      "math": "4.079694",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−4.079694",
+        "math": "-4.079694",
+        "errorType": "int-sign-rule"
+      },
+      {
+        "display": "40.79694",
+        "math": "40.79694",
+        "errorType": "dec-product-places"
+      },
+      {
+        "display": "0.4079694",
+        "math": "0.4079694",
+        "errorType": "dec-product-places"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.mul"
+      },
+      "int-sign-rule": {
+        "key": "hint.int-sign-rule"
+      },
+      "dec-product-places": {
+        "key": "hint.dec-product-places"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.mul.step.ignore"
+        },
+        "math": "138\\times 629\\times 47=4079694"
+      },
+      {
+        "message": {
+          "key": "dec.mul.step.places",
+          "params": {
+            "k": 6
+          }
+        },
+        "math": "1.38\\times (-0.629)\\times (-4.7)=4.079694"
       }
     ]
   }

@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -105,7 +105,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -201,7 +201,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -297,7 +297,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -396,7 +396,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -495,7 +495,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -594,7 +594,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -690,7 +690,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -786,7 +786,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -877,12 +877,600 @@
   },
   {
     "schemaVersion": 2,
+    "id": "decimals.compare/L3/golden/1",
+    "generator": "decimals.compare",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.3"
+    ],
+    "prompt": {
+      "key": "cmp.dec.prompt.least.1",
+      "params": {
+        "list": "6.95; 6.965; 6.9537; 6.92"
+      }
+    },
+    "math": "6.95;\\quad 6.965;\\quad 6.9537;\\quad 6.92",
+    "params": {
+      "kind": "least",
+      "numbers": [
+        "6.95",
+        "6.965",
+        "6.9537",
+        "6.92"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 173,
+        "den": 25
+      },
+      "display": "6.92",
+      "math": "6.92",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "6.965",
+        "math": "6.965",
+        "errorType": "dec-reversed-order"
+      },
+      {
+        "display": "6.95",
+        "math": "6.95",
+        "errorType": "dec-compare-misread"
+      },
+      {
+        "display": "6.9537",
+        "math": "6.9537",
+        "errorType": "dec-compare-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.dec"
+      },
+      "dec-reversed-order": {
+        "key": "hint.dec-reversed-order"
+      },
+      "dec-compare-misread": {
+        "key": "hint.dec-compare-misread"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.dec.step.pad",
+          "params": {
+            "k": 4
+          }
+        },
+        "math": "6.9500;\\quad 6.9650;\\quad 6.9537;\\quad 6.9200"
+      },
+      {
+        "message": {
+          "key": "cmp.step.order"
+        },
+        "math": "6.92<6.95<6.9537<6.965"
+      },
+      {
+        "message": {
+          "key": "cmp.step.least"
+        },
+        "math": "6.92"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.compare/L3/golden/2",
+    "generator": "decimals.compare",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.3"
+    ],
+    "prompt": {
+      "key": "cmp.dec.prompt.greatest.3",
+      "params": {
+        "list": "8.1383; 8.1556; 8.183; 8.119"
+      }
+    },
+    "math": "8.1383;\\quad 8.1556;\\quad 8.183;\\quad 8.119",
+    "params": {
+      "kind": "greatest",
+      "numbers": [
+        "8.1383",
+        "8.1556",
+        "8.183",
+        "8.119"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8183,
+        "den": 1000
+      },
+      "display": "8.183",
+      "math": "8.183",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "8.1383",
+        "math": "8.1383",
+        "errorType": "dec-compare-misread"
+      },
+      {
+        "display": "8.1556",
+        "math": "8.1556",
+        "errorType": "dec-more-digits-bigger"
+      },
+      {
+        "display": "8.119",
+        "math": "8.119",
+        "errorType": "dec-reversed-order"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.dec"
+      },
+      "dec-compare-misread": {
+        "key": "hint.dec-compare-misread"
+      },
+      "dec-more-digits-bigger": {
+        "key": "hint.dec-more-digits-bigger"
+      },
+      "dec-reversed-order": {
+        "key": "hint.dec-reversed-order"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.dec.step.pad",
+          "params": {
+            "k": 4
+          }
+        },
+        "math": "8.1383;\\quad 8.1556;\\quad 8.1830;\\quad 8.1190"
+      },
+      {
+        "message": {
+          "key": "cmp.step.order"
+        },
+        "math": "8.119<8.1383<8.1556<8.183"
+      },
+      {
+        "message": {
+          "key": "cmp.step.greatest"
+        },
+        "math": "8.183"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.compare/L3/golden/3",
+    "generator": "decimals.compare",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.3"
+    ],
+    "prompt": {
+      "key": "cmp.dec.prompt.least.3",
+      "params": {
+        "list": "8.045; 8.083; 8.002; 8.0125"
+      }
+    },
+    "math": "8.045;\\quad 8.083;\\quad 8.002;\\quad 8.0125",
+    "params": {
+      "kind": "least",
+      "numbers": [
+        "8.045",
+        "8.083",
+        "8.002",
+        "8.0125"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4001,
+        "den": 500
+      },
+      "display": "8.002",
+      "math": "8.002",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "8.083",
+        "math": "8.083",
+        "errorType": "dec-reversed-order"
+      },
+      {
+        "display": "8.045",
+        "math": "8.045",
+        "errorType": "dec-compare-misread"
+      },
+      {
+        "display": "8.0125",
+        "math": "8.0125",
+        "errorType": "dec-compare-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.dec"
+      },
+      "dec-reversed-order": {
+        "key": "hint.dec-reversed-order"
+      },
+      "dec-compare-misread": {
+        "key": "hint.dec-compare-misread"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.dec.step.pad",
+          "params": {
+            "k": 4
+          }
+        },
+        "math": "8.0450;\\quad 8.0830;\\quad 8.0020;\\quad 8.0125"
+      },
+      {
+        "message": {
+          "key": "cmp.step.order"
+        },
+        "math": "8.002<8.0125<8.045<8.083"
+      },
+      {
+        "message": {
+          "key": "cmp.step.least"
+        },
+        "math": "8.002"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.compare/L4/golden/1",
+    "generator": "decimals.compare",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.3"
+    ],
+    "prompt": {
+      "key": "cmp.dec.prompt.greatest.2",
+      "params": {
+        "list": "2.61143; −2.612; 2.6182; 2.616"
+      }
+    },
+    "math": "2.61143;\\quad -2.612;\\quad 2.6182;\\quad 2.616",
+    "params": {
+      "kind": "greatest",
+      "numbers": [
+        "2.61143",
+        "-2.612",
+        "2.6182",
+        "2.616"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 13091,
+        "den": 5000
+      },
+      "display": "2.6182",
+      "math": "2.6182",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2.616",
+        "math": "2.616",
+        "errorType": "dec-compare-misread"
+      },
+      {
+        "display": "−2.612",
+        "math": "-2.612",
+        "errorType": "dec-reversed-order"
+      },
+      {
+        "display": "2.61143",
+        "math": "2.61143",
+        "errorType": "dec-more-digits-bigger"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.dec"
+      },
+      "dec-compare-misread": {
+        "key": "hint.dec-compare-misread"
+      },
+      "dec-reversed-order": {
+        "key": "hint.dec-reversed-order"
+      },
+      "dec-more-digits-bigger": {
+        "key": "hint.dec-more-digits-bigger"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.dec.step.pad",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "2.61143;\\quad -2.61200;\\quad 2.61820;\\quad 2.61600"
+      },
+      {
+        "message": {
+          "key": "cmp.step.order"
+        },
+        "math": "-2.612<2.61143<2.616<2.6182"
+      },
+      {
+        "message": {
+          "key": "cmp.step.greatest"
+        },
+        "math": "2.6182"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.compare/L4/golden/2",
+    "generator": "decimals.compare",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.3"
+    ],
+    "prompt": {
+      "key": "cmp.dec.prompt.greatest.2",
+      "params": {
+        "list": "−3.9158; 3.9115; 3.9123; 3.919"
+      }
+    },
+    "math": "-3.9158;\\quad 3.9115;\\quad 3.9123;\\quad 3.919",
+    "params": {
+      "kind": "greatest",
+      "numbers": [
+        "-3.9158",
+        "3.9115",
+        "3.9123",
+        "3.919"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3919,
+        "den": 1000
+      },
+      "display": "3.919",
+      "math": "3.919",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−3.9158",
+        "math": "-3.9158",
+        "errorType": "dec-reversed-order"
+      },
+      {
+        "display": "3.9123",
+        "math": "3.9123",
+        "errorType": "dec-more-digits-bigger"
+      },
+      {
+        "display": "3.9115",
+        "math": "3.9115",
+        "errorType": "dec-compare-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.dec"
+      },
+      "dec-reversed-order": {
+        "key": "hint.dec-reversed-order"
+      },
+      "dec-more-digits-bigger": {
+        "key": "hint.dec-more-digits-bigger"
+      },
+      "dec-compare-misread": {
+        "key": "hint.dec-compare-misread"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.dec.step.pad",
+          "params": {
+            "k": 4
+          }
+        },
+        "math": "-3.9158;\\quad 3.9115;\\quad 3.9123;\\quad 3.9190"
+      },
+      {
+        "message": {
+          "key": "cmp.step.order"
+        },
+        "math": "-3.9158<3.9115<3.9123<3.919"
+      },
+      {
+        "message": {
+          "key": "cmp.step.greatest"
+        },
+        "math": "3.919"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.compare/L4/golden/3",
+    "generator": "decimals.compare",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.3"
+    ],
+    "prompt": {
+      "key": "cmp.dec.prompt.greatest.1",
+      "params": {
+        "list": "−2.50473; −2.503; 2.505511; 2.506"
+      }
+    },
+    "math": "-2.50473;\\quad -2.503;\\quad 2.505511;\\quad 2.506",
+    "params": {
+      "kind": "greatest",
+      "numbers": [
+        "-2.50473",
+        "-2.503",
+        "2.505511",
+        "2.506"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1253,
+        "den": 500
+      },
+      "display": "2.506",
+      "math": "2.506",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−2.50473",
+        "math": "-2.50473",
+        "errorType": "dec-reversed-order"
+      },
+      {
+        "display": "2.505511",
+        "math": "2.505511",
+        "errorType": "dec-more-digits-bigger"
+      },
+      {
+        "display": "−2.503",
+        "math": "-2.503",
+        "errorType": "dec-compare-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.dec"
+      },
+      "dec-reversed-order": {
+        "key": "hint.dec-reversed-order"
+      },
+      "dec-more-digits-bigger": {
+        "key": "hint.dec-more-digits-bigger"
+      },
+      "dec-compare-misread": {
+        "key": "hint.dec-compare-misread"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.dec.step.pad",
+          "params": {
+            "k": 6
+          }
+        },
+        "math": "-2.504730;\\quad -2.503000;\\quad 2.505511;\\quad 2.506000"
+      },
+      {
+        "message": {
+          "key": "cmp.step.order"
+        },
+        "math": "-2.50473<-2.503<2.505511<2.506"
+      },
+      {
+        "message": {
+          "key": "cmp.step.greatest"
+        },
+        "math": "2.506"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
     "id": "decimals.compare/L0/golden/1/order",
     "generator": "decimals.compare",
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "order",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -970,7 +1558,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "order",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -1052,7 +1640,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "order",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -1130,6 +1718,176 @@
           "key": "cmp.step.reverse"
         },
         "math": "2.6>0.575>0.1>-1.95"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.compare/L3/golden/1/order",
+    "generator": "decimals.compare",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "order",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.3"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.asc.3"
+    },
+    "params": {
+      "kind": "order",
+      "direction": "asc",
+      "numbers": [
+        "6.95",
+        "6.965",
+        "6.9537",
+        "6.92"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "6.95",
+          "math": "6.95"
+        },
+        {
+          "display": "6.965",
+          "math": "6.965"
+        },
+        {
+          "display": "6.9537",
+          "math": "6.9537"
+        },
+        {
+          "display": "6.92",
+          "math": "6.92"
+        }
+      ],
+      "order": [
+        3,
+        0,
+        2,
+        1
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.dec"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.dec.step.pad",
+          "params": {
+            "k": 4
+          }
+        },
+        "math": "6.9500;\\quad 6.9650;\\quad 6.9537;\\quad 6.9200"
+      },
+      {
+        "message": {
+          "key": "cmp.step.order"
+        },
+        "math": "6.92<6.95<6.9537<6.965"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.compare/L4/golden/1/order",
+    "generator": "decimals.compare",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "order",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "order",
+      "comparison"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.3"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.desc.2"
+    },
+    "params": {
+      "kind": "order",
+      "direction": "desc",
+      "numbers": [
+        "2.61143",
+        "-2.612",
+        "2.6182",
+        "2.616"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "2.61143",
+          "math": "2.61143"
+        },
+        {
+          "display": "−2.612",
+          "math": "-2.612"
+        },
+        {
+          "display": "2.6182",
+          "math": "2.6182"
+        },
+        {
+          "display": "2.616",
+          "math": "2.616"
+        }
+      ],
+      "order": [
+        2,
+        3,
+        0,
+        1
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.dec"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.dec.step.pad",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "2.61143;\\quad -2.61200;\\quad 2.61820;\\quad 2.61600"
+      },
+      {
+        "message": {
+          "key": "cmp.step.order"
+        },
+        "math": "-2.612<2.61143<2.616<2.6182"
+      },
+      {
+        "message": {
+          "key": "cmp.step.reverse"
+        },
+        "math": "2.6182>2.616>2.61143>-2.612"
       }
     ]
   }

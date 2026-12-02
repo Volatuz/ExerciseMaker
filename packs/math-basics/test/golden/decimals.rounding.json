@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -87,7 +87,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -171,7 +171,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -255,7 +255,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -339,7 +339,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -420,7 +420,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -501,7 +501,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -585,7 +585,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -666,7 +666,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -740,6 +740,495 @@
           }
         },
         "math": "729.825\\approx 729"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.rounding/L3/golden/1",
+    "generator": "decimals.rounding",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "rounding",
+      "truncation",
+      "approximation"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.4"
+    ],
+    "prompt": {
+      "key": "dec.round.prompt.round.2",
+      "params": {
+        "x": "812.16085",
+        "place": "tenthousandths"
+      }
+    },
+    "params": {
+      "kind": "round",
+      "x": "812.16085",
+      "places": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8121609,
+        "den": 10000
+      },
+      "display": "812.1609",
+      "math": "812.1609",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "812.1608",
+        "math": "812.1608",
+        "errorType": "dec-truncated-instead"
+      },
+      {
+        "display": "812.1610",
+        "math": "812.1610",
+        "errorType": "dec-wrong-place"
+      },
+      {
+        "display": "812.16085",
+        "math": "812.16085",
+        "errorType": "dec-wrong-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.round"
+      },
+      "dec-truncated-instead": {
+        "key": "hint.dec-truncated-instead"
+      },
+      "dec-wrong-place": {
+        "key": "hint.dec-wrong-place"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.round.step.round",
+          "params": {
+            "place": "tenthousandths"
+          }
+        },
+        "math": "812.16085\\approx 812.1609"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.rounding/L3/golden/2",
+    "generator": "decimals.rounding",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "rounding",
+      "truncation",
+      "approximation"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.4"
+    ],
+    "prompt": {
+      "key": "dec.round.prompt.truncate.3",
+      "params": {
+        "x": "573.47959",
+        "place": "thousandths"
+      }
+    },
+    "params": {
+      "kind": "truncate",
+      "x": "573.47959",
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 573479,
+        "den": 1000
+      },
+      "display": "573.479",
+      "math": "573.479",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "573.470",
+        "math": "573.470",
+        "errorType": "dec-wrong-place"
+      },
+      {
+        "display": "573.480",
+        "math": "573.480",
+        "errorType": "dec-rounded-up"
+      },
+      {
+        "display": "573.4795",
+        "math": "573.4795",
+        "errorType": "dec-wrong-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.truncate"
+      },
+      "dec-wrong-place": {
+        "key": "hint.dec-wrong-place"
+      },
+      "dec-rounded-up": {
+        "key": "hint.dec-rounded-up"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.round.step.truncate",
+          "params": {
+            "place": "thousandths"
+          }
+        },
+        "math": "573.47959\\approx 573.479"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.rounding/L3/golden/3",
+    "generator": "decimals.rounding",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "rounding",
+      "truncation",
+      "approximation"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.4"
+    ],
+    "prompt": {
+      "key": "dec.round.prompt.round.1",
+      "params": {
+        "x": "451.26462",
+        "place": "tenthousandths"
+      }
+    },
+    "params": {
+      "kind": "round",
+      "x": "451.26462",
+      "places": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2256323,
+        "den": 5000
+      },
+      "display": "451.2646",
+      "math": "451.2646",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "451.2650",
+        "math": "451.2650",
+        "errorType": "dec-wrong-place"
+      },
+      {
+        "display": "451.2647",
+        "math": "451.2647",
+        "errorType": "dec-rounded-up"
+      },
+      {
+        "display": "451.26462",
+        "math": "451.26462",
+        "errorType": "dec-wrong-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.round"
+      },
+      "dec-wrong-place": {
+        "key": "hint.dec-wrong-place"
+      },
+      "dec-rounded-up": {
+        "key": "hint.dec-rounded-up"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.round.step.round",
+          "params": {
+            "place": "tenthousandths"
+          }
+        },
+        "math": "451.26462\\approx 451.2646"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.rounding/L4/golden/1",
+    "generator": "decimals.rounding",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "rounding",
+      "truncation",
+      "approximation"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.4"
+    ],
+    "prompt": {
+      "key": "dec.round.prompt.round.1",
+      "params": {
+        "x": "96.953795",
+        "place": "hundredthousandths"
+      }
+    },
+    "params": {
+      "kind": "round",
+      "x": "96.953795",
+      "places": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 484769,
+        "den": 5000
+      },
+      "display": "96.95380",
+      "math": "96.95380",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "96.95379",
+        "math": "96.95379",
+        "errorType": "dec-truncated-instead"
+      },
+      {
+        "display": "96.95378",
+        "math": "96.95378",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "96.95382",
+        "math": "96.95382",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.round"
+      },
+      "dec-truncated-instead": {
+        "key": "hint.dec-truncated-instead"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.round.step.round",
+          "params": {
+            "place": "hundredthousandths"
+          }
+        },
+        "math": "96.953795\\approx 96.95380"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.rounding/L4/golden/2",
+    "generator": "decimals.rounding",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "rounding",
+      "truncation",
+      "approximation"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.4"
+    ],
+    "prompt": {
+      "key": "dec.round.prompt.truncate.1",
+      "params": {
+        "x": "20.99992",
+        "place": "thousandths"
+      }
+    },
+    "params": {
+      "kind": "truncate",
+      "x": "20.99992",
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 20999,
+        "den": 1000
+      },
+      "display": "20.999",
+      "math": "20.999",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "21.000",
+        "math": "21.000",
+        "errorType": "dec-rounded-up"
+      },
+      {
+        "display": "20.990",
+        "math": "20.990",
+        "errorType": "dec-wrong-place"
+      },
+      {
+        "display": "20.9999",
+        "math": "20.9999",
+        "errorType": "dec-wrong-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.truncate"
+      },
+      "dec-rounded-up": {
+        "key": "hint.dec-rounded-up"
+      },
+      "dec-wrong-place": {
+        "key": "hint.dec-wrong-place"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.round.step.truncate",
+          "params": {
+            "place": "thousandths"
+          }
+        },
+        "math": "20.99992\\approx 20.999"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.rounding/L4/golden/3",
+    "generator": "decimals.rounding",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "rounding",
+      "truncation",
+      "approximation"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.4"
+    ],
+    "prompt": {
+      "key": "dec.round.prompt.truncate.3",
+      "params": {
+        "x": "93.810195",
+        "place": "hundredthousandths"
+      }
+    },
+    "params": {
+      "kind": "truncate",
+      "x": "93.810195",
+      "places": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 9381019,
+        "den": 100000
+      },
+      "display": "93.81019",
+      "math": "93.81019",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "93.81010",
+        "math": "93.81010",
+        "errorType": "dec-wrong-place"
+      },
+      {
+        "display": "93.81020",
+        "math": "93.81020",
+        "errorType": "dec-rounded-instead"
+      },
+      {
+        "display": "93.81021",
+        "math": "93.81021",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.truncate"
+      },
+      "dec-wrong-place": {
+        "key": "hint.dec-wrong-place"
+      },
+      "dec-rounded-instead": {
+        "key": "hint.dec-rounded-instead"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.round.step.truncate",
+          "params": {
+            "place": "hundredthousandths"
+          }
+        },
+        "math": "93.810195\\approx 93.81019"
       }
     ]
   }
