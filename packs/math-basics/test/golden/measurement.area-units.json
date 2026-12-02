@@ -1,0 +1,1403 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "measurement.area-units/L0/golden/1/open",
+    "generator": "measurement.area-units",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "area",
+      "unit-conversion",
+      "hectare",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "area.convert.3",
+      "params": {
+        "x": "30",
+        "from": "dam²",
+        "to": "hm²"
+      }
+    },
+    "params": {
+      "kind": "adjacent",
+      "x": "30",
+      "from": "dam²",
+      "to": "hm²"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 10
+      },
+      "display": "0.3",
+      "math": "0.3",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3000",
+        "math": "3000",
+        "errorType": "area-wrong-direction"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "area-linear"
+      },
+      {
+        "display": "0.003",
+        "math": "0.003",
+        "errorType": "area-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.convert"
+      },
+      "area-wrong-direction": {
+        "key": "hint.area-wrong-direction"
+      },
+      "area-linear": {
+        "key": "hint.area-linear"
+      },
+      "area-step-off": {
+        "key": "hint.area-step-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "area.step.larger",
+          "params": {
+            "steps": 1,
+            "f": "100"
+          }
+        },
+        "math": "30\\,\\text{dam}^2=0.3\\,\\text{hm}^2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.area-units/L0/golden/2/open",
+    "generator": "measurement.area-units",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "area",
+      "unit-conversion",
+      "hectare",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "area.convert.2",
+      "params": {
+        "x": "1600",
+        "from": "cm²",
+        "to": "dm²"
+      }
+    },
+    "params": {
+      "kind": "adjacent",
+      "x": "1600",
+      "from": "cm²",
+      "to": "dm²"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 16,
+        "den": 1
+      },
+      "display": "16",
+      "math": "16",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.16",
+        "math": "0.16",
+        "errorType": "area-step-off"
+      },
+      {
+        "display": "1600",
+        "math": "1600",
+        "errorType": "area-step-off"
+      },
+      {
+        "display": "160",
+        "math": "160",
+        "errorType": "area-linear"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.convert"
+      },
+      "area-step-off": {
+        "key": "hint.area-step-off"
+      },
+      "area-linear": {
+        "key": "hint.area-linear"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "area.step.larger",
+          "params": {
+            "steps": 1,
+            "f": "100"
+          }
+        },
+        "math": "1600\\,\\text{cm}^2=16\\,\\text{dm}^2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.area-units/L0/golden/3/open",
+    "generator": "measurement.area-units",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "area",
+      "unit-conversion",
+      "hectare",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "area.convert.3",
+      "params": {
+        "x": "1500",
+        "from": "cm²",
+        "to": "dm²"
+      }
+    },
+    "params": {
+      "kind": "adjacent",
+      "x": "1500",
+      "from": "cm²",
+      "to": "dm²"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 15,
+        "den": 1
+      },
+      "display": "15",
+      "math": "15",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "150",
+        "math": "150",
+        "errorType": "area-linear"
+      },
+      {
+        "display": "0.15",
+        "math": "0.15",
+        "errorType": "area-step-off"
+      },
+      {
+        "display": "150000",
+        "math": "150000",
+        "errorType": "area-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.convert"
+      },
+      "area-linear": {
+        "key": "hint.area-linear"
+      },
+      "area-step-off": {
+        "key": "hint.area-step-off"
+      },
+      "area-wrong-direction": {
+        "key": "hint.area-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "area.step.larger",
+          "params": {
+            "steps": 1,
+            "f": "100"
+          }
+        },
+        "math": "1500\\,\\text{cm}^2=15\\,\\text{dm}^2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.area-units/L1/golden/1/open",
+    "generator": "measurement.area-units",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "area",
+      "unit-conversion",
+      "hectare",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "area.convert.3",
+      "params": {
+        "x": "824.7",
+        "from": "mm²",
+        "to": "dm²"
+      }
+    },
+    "params": {
+      "kind": "multi-step",
+      "x": "824.7",
+      "from": "mm²",
+      "to": "dm²"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8247,
+        "den": 100000
+      },
+      "display": "0.08247",
+      "math": "0.08247",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "8247000",
+        "math": "8247000",
+        "errorType": "area-wrong-direction"
+      },
+      {
+        "display": "8.247",
+        "math": "8.247",
+        "errorType": "area-step-off"
+      },
+      {
+        "display": "0.0008247",
+        "math": "0.0008247",
+        "errorType": "area-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.convert"
+      },
+      "area-wrong-direction": {
+        "key": "hint.area-wrong-direction"
+      },
+      "area-step-off": {
+        "key": "hint.area-step-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "area.step.larger",
+          "params": {
+            "steps": 2,
+            "f": "10000"
+          }
+        },
+        "math": "824.7\\,\\text{mm}^2=0.08247\\,\\text{dm}^2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.area-units/L1/golden/2/open",
+    "generator": "measurement.area-units",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "area",
+      "unit-conversion",
+      "hectare",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "area.convert.1",
+      "params": {
+        "x": "538.24",
+        "from": "dm²",
+        "to": "dam²"
+      }
+    },
+    "params": {
+      "kind": "multi-step",
+      "x": "538.24",
+      "from": "dm²",
+      "to": "dam²"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 841,
+        "den": 15625
+      },
+      "display": "0.053824",
+      "math": "0.053824",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5.3824",
+        "math": "5.3824",
+        "errorType": "area-step-off"
+      },
+      {
+        "display": "0.00053824",
+        "math": "0.00053824",
+        "errorType": "area-step-off"
+      },
+      {
+        "display": "5382400",
+        "math": "5382400",
+        "errorType": "area-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.convert"
+      },
+      "area-step-off": {
+        "key": "hint.area-step-off"
+      },
+      "area-wrong-direction": {
+        "key": "hint.area-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "area.step.larger",
+          "params": {
+            "steps": 2,
+            "f": "10000"
+          }
+        },
+        "math": "538.24\\,\\text{dm}^2=0.053824\\,\\text{dam}^2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.area-units/L1/golden/3/open",
+    "generator": "measurement.area-units",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "area",
+      "unit-conversion",
+      "hectare",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "area.convert.3",
+      "params": {
+        "x": "3.21",
+        "from": "m²",
+        "to": "hm²"
+      }
+    },
+    "params": {
+      "kind": "multi-step",
+      "x": "3.21",
+      "from": "m²",
+      "to": "hm²"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 321,
+        "den": 1000000
+      },
+      "display": "0.000321",
+      "math": "0.000321",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.0321",
+        "math": "0.0321",
+        "errorType": "area-step-off"
+      },
+      {
+        "display": "32100",
+        "math": "32100",
+        "errorType": "area-wrong-direction"
+      },
+      {
+        "display": "0.00000321",
+        "math": "0.00000321",
+        "errorType": "area-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.convert"
+      },
+      "area-step-off": {
+        "key": "hint.area-step-off"
+      },
+      "area-wrong-direction": {
+        "key": "hint.area-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "area.step.larger",
+          "params": {
+            "steps": 2,
+            "f": "10000"
+          }
+        },
+        "math": "3.21\\,\\text{m}^2=0.000321\\,\\text{hm}^2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.area-units/L2/golden/1/open",
+    "generator": "measurement.area-units",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "area",
+      "unit-conversion",
+      "hectare",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "area.agrarian.1",
+      "params": {
+        "x": "7",
+        "from": "ha",
+        "to": "a"
+      }
+    },
+    "params": {
+      "kind": "agrarian",
+      "x": "7",
+      "from": "ha",
+      "to": "a"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 700,
+        "den": 1
+      },
+      "display": "700",
+      "math": "700",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "70000",
+        "math": "70000",
+        "errorType": "area-step-off"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "area-step-off"
+      },
+      {
+        "display": "70",
+        "math": "70",
+        "errorType": "area-linear"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.agrarian"
+      },
+      "area-step-off": {
+        "key": "hint.area-step-off"
+      },
+      "area-linear": {
+        "key": "hint.area-linear"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "area.step.smaller",
+          "params": {
+            "steps": 1,
+            "f": "100"
+          }
+        },
+        "math": "7\\,\\text{ha}=700\\,\\text{a}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.area-units/L2/golden/2/open",
+    "generator": "measurement.area-units",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "area",
+      "unit-conversion",
+      "hectare",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "area.agrarian.3",
+      "params": {
+        "x": "5",
+        "from": "ha",
+        "to": "ca"
+      }
+    },
+    "params": {
+      "kind": "agrarian",
+      "x": "5",
+      "from": "ha",
+      "to": "ca"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 50000,
+        "den": 1
+      },
+      "display": "50000",
+      "math": "50000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "500",
+        "math": "500",
+        "errorType": "area-linear"
+      },
+      {
+        "display": "0.0005",
+        "math": "0.0005",
+        "errorType": "area-wrong-direction"
+      },
+      {
+        "display": "5000000",
+        "math": "5000000",
+        "errorType": "area-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.agrarian"
+      },
+      "area-linear": {
+        "key": "hint.area-linear"
+      },
+      "area-wrong-direction": {
+        "key": "hint.area-wrong-direction"
+      },
+      "area-step-off": {
+        "key": "hint.area-step-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "area.step.smaller",
+          "params": {
+            "steps": 2,
+            "f": "10000"
+          }
+        },
+        "math": "5\\,\\text{ha}=50000\\,\\text{ca}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.area-units/L2/golden/3/open",
+    "generator": "measurement.area-units",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "area",
+      "unit-conversion",
+      "hectare",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "area.agrarian.3",
+      "params": {
+        "x": "313",
+        "from": "m²",
+        "to": "ha"
+      }
+    },
+    "params": {
+      "kind": "agrarian",
+      "x": "313",
+      "from": "m²",
+      "to": "ha"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 313,
+        "den": 10000
+      },
+      "display": "0.0313",
+      "math": "0.0313",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3.13",
+        "math": "3.13",
+        "errorType": "area-linear"
+      },
+      {
+        "display": "0.000313",
+        "math": "0.000313",
+        "errorType": "area-step-off"
+      },
+      {
+        "display": "3130000",
+        "math": "3130000",
+        "errorType": "area-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.agrarian"
+      },
+      "area-linear": {
+        "key": "hint.area-linear"
+      },
+      "area-step-off": {
+        "key": "hint.area-step-off"
+      },
+      "area-wrong-direction": {
+        "key": "hint.area-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "area.step.larger",
+          "params": {
+            "steps": 2,
+            "f": "10000"
+          }
+        },
+        "math": "313\\,\\text{m}^2=0.0313\\,\\text{ha}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.area-units/L3/golden/1/open",
+    "generator": "measurement.area-units",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "area",
+      "unit-conversion",
+      "hectare",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "area.sum.2",
+      "params": {
+        "x1": "55",
+        "u1": "km²",
+        "x2": "514",
+        "u2": "dam²",
+        "to": "dam²"
+      }
+    },
+    "params": {
+      "kind": "sum",
+      "x1": "55",
+      "u1": "km²",
+      "x2": "514",
+      "u2": "dam²",
+      "to": "dam²"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 550514,
+        "den": 1
+      },
+      "display": "550514",
+      "math": "550514",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "514.0055",
+        "math": "514.0055",
+        "errorType": "area-wrong-direction"
+      },
+      {
+        "display": "6014",
+        "math": "6014",
+        "errorType": "area-linear"
+      },
+      {
+        "display": "569",
+        "math": "569",
+        "errorType": "area-no-convert"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.sum"
+      },
+      "area-wrong-direction": {
+        "key": "hint.area-wrong-direction"
+      },
+      "area-linear": {
+        "key": "hint.area-linear"
+      },
+      "area-no-convert": {
+        "key": "hint.area-no-convert"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "area.step.same-unit",
+          "params": {
+            "to": "dam²"
+          }
+        },
+        "math": "55\\,\\text{km}^2=550000\\,\\text{dam}^2,\\quad 514\\,\\text{dam}^2=514\\,\\text{dam}^2"
+      },
+      {
+        "message": {
+          "key": "area.step.add"
+        },
+        "math": "550000+514=550514\\,\\text{dam}^2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.area-units/L3/golden/2/open",
+    "generator": "measurement.area-units",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "area",
+      "unit-conversion",
+      "hectare",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "area.sum.1",
+      "params": {
+        "x1": "2.3",
+        "u1": "dam²",
+        "x2": "254",
+        "u2": "dm²",
+        "to": "dm²"
+      }
+    },
+    "params": {
+      "kind": "sum",
+      "x1": "2.3",
+      "u1": "dam²",
+      "x2": "254",
+      "u2": "dm²",
+      "to": "dm²"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 23254,
+        "den": 1
+      },
+      "display": "23254",
+      "math": "23254",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "484",
+        "math": "484",
+        "errorType": "area-linear"
+      },
+      {
+        "display": "256.3",
+        "math": "256.3",
+        "errorType": "area-no-convert"
+      },
+      {
+        "display": "254.00023",
+        "math": "254.00023",
+        "errorType": "area-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.sum"
+      },
+      "area-linear": {
+        "key": "hint.area-linear"
+      },
+      "area-no-convert": {
+        "key": "hint.area-no-convert"
+      },
+      "area-wrong-direction": {
+        "key": "hint.area-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "area.step.same-unit",
+          "params": {
+            "to": "dm²"
+          }
+        },
+        "math": "2.3\\,\\text{dam}^2=23000\\,\\text{dm}^2,\\quad 254\\,\\text{dm}^2=254\\,\\text{dm}^2"
+      },
+      {
+        "message": {
+          "key": "area.step.add"
+        },
+        "math": "23000+254=23254\\,\\text{dm}^2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.area-units/L3/golden/3/open",
+    "generator": "measurement.area-units",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "area",
+      "unit-conversion",
+      "hectare",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "area.sum.1",
+      "params": {
+        "x1": "43.6",
+        "u1": "dam²",
+        "x2": "491",
+        "u2": "dm²",
+        "to": "dam²"
+      }
+    },
+    "params": {
+      "kind": "sum",
+      "x1": "43.6",
+      "u1": "dam²",
+      "x2": "491",
+      "u2": "dm²",
+      "to": "dam²"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 436491,
+        "den": 10000
+      },
+      "display": "43.6491",
+      "math": "43.6491",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "534.6",
+        "math": "534.6",
+        "errorType": "area-no-convert"
+      },
+      {
+        "display": "48.51",
+        "math": "48.51",
+        "errorType": "area-linear"
+      },
+      {
+        "display": "4910043.6",
+        "math": "4910043.6",
+        "errorType": "area-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.sum"
+      },
+      "area-no-convert": {
+        "key": "hint.area-no-convert"
+      },
+      "area-linear": {
+        "key": "hint.area-linear"
+      },
+      "area-wrong-direction": {
+        "key": "hint.area-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "area.step.same-unit",
+          "params": {
+            "to": "dam²"
+          }
+        },
+        "math": "43.6\\,\\text{dam}^2=43.6\\,\\text{dam}^2,\\quad 491\\,\\text{dm}^2=0.0491\\,\\text{dam}^2"
+      },
+      {
+        "message": {
+          "key": "area.step.add"
+        },
+        "math": "43.6+0.0491=43.6491\\,\\text{dam}^2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.area-units/L4/golden/1/open",
+    "generator": "measurement.area-units",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "area",
+      "unit-conversion",
+      "hectare",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "area.rectangle.1",
+      "params": {
+        "a": "6.48",
+        "la": "km",
+        "b": "88",
+        "lb": "m",
+        "to": "ha"
+      }
+    },
+    "params": {
+      "kind": "rectangle",
+      "a": "6.48",
+      "la": "km",
+      "b": "88",
+      "lb": "m",
+      "to": "ha"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7128,
+        "den": 125
+      },
+      "display": "57.024",
+      "math": "57.024",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5702.4",
+        "math": "5702.4",
+        "errorType": "area-step-off"
+      },
+      {
+        "display": "0.57024",
+        "math": "0.57024",
+        "errorType": "area-step-off"
+      },
+      {
+        "display": "13136",
+        "math": "13136",
+        "errorType": "area-perimeter"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.rectangle"
+      },
+      "area-step-off": {
+        "key": "hint.area-step-off"
+      },
+      "area-perimeter": {
+        "key": "hint.area-perimeter"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "area.step.same-length",
+          "params": {
+            "u": "m"
+          }
+        },
+        "math": "6.48\\,\\text{km}=6480\\,\\text{m}"
+      },
+      {
+        "message": {
+          "key": "area.step.multiply"
+        },
+        "math": "6480\\cdot 88=570240\\,\\text{m}^2"
+      },
+      {
+        "message": {
+          "key": "area.step.to-unit",
+          "params": {
+            "to": "ha"
+          }
+        },
+        "math": "570240\\,\\text{m}^2=57.024\\,\\text{ha}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.area-units/L4/golden/2/open",
+    "generator": "measurement.area-units",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "area",
+      "unit-conversion",
+      "hectare",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "area.rectangle.2",
+      "params": {
+        "a": "24.2",
+        "la": "km",
+        "b": "400",
+        "lb": "m",
+        "to": "m²"
+      }
+    },
+    "params": {
+      "kind": "rectangle",
+      "a": "24.2",
+      "la": "km",
+      "b": "400",
+      "lb": "m",
+      "to": "m²"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 9680000,
+        "den": 1
+      },
+      "display": "9680000",
+      "math": "9680000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "968000000",
+        "math": "968000000",
+        "errorType": "area-step-off"
+      },
+      {
+        "display": "49200",
+        "math": "49200",
+        "errorType": "area-perimeter"
+      },
+      {
+        "display": "96800",
+        "math": "96800",
+        "errorType": "area-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.rectangle"
+      },
+      "area-step-off": {
+        "key": "hint.area-step-off"
+      },
+      "area-perimeter": {
+        "key": "hint.area-perimeter"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "area.step.same-length",
+          "params": {
+            "u": "m"
+          }
+        },
+        "math": "24.2\\,\\text{km}=24200\\,\\text{m}"
+      },
+      {
+        "message": {
+          "key": "area.step.multiply"
+        },
+        "math": "24200\\cdot 400=9680000\\,\\text{m}^2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.area-units/L4/golden/3/open",
+    "generator": "measurement.area-units",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "area",
+      "unit-conversion",
+      "hectare",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "area.rectangle.3",
+      "params": {
+        "a": "11.87",
+        "la": "km",
+        "b": "385",
+        "lb": "m",
+        "to": "ha"
+      }
+    },
+    "params": {
+      "kind": "rectangle",
+      "a": "11.87",
+      "la": "km",
+      "b": "385",
+      "lb": "m",
+      "to": "ha"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 91399,
+        "den": 200
+      },
+      "display": "456.995",
+      "math": "456.995",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4.56995",
+        "math": "4.56995",
+        "errorType": "area-step-off"
+      },
+      {
+        "display": "24510",
+        "math": "24510",
+        "errorType": "area-perimeter"
+      },
+      {
+        "display": "45699.5",
+        "math": "45699.5",
+        "errorType": "area-linear"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.rectangle"
+      },
+      "area-step-off": {
+        "key": "hint.area-step-off"
+      },
+      "area-perimeter": {
+        "key": "hint.area-perimeter"
+      },
+      "area-linear": {
+        "key": "hint.area-linear"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "area.step.same-length",
+          "params": {
+            "u": "m"
+          }
+        },
+        "math": "11.87\\,\\text{km}=11870\\,\\text{m}"
+      },
+      {
+        "message": {
+          "key": "area.step.multiply"
+        },
+        "math": "11870\\cdot 385=4569950\\,\\text{m}^2"
+      },
+      {
+        "message": {
+          "key": "area.step.to-unit",
+          "params": {
+            "to": "ha"
+          }
+        },
+        "math": "4569950\\,\\text{m}^2=456.995\\,\\text{ha}"
+      }
+    ]
+  }
+]
