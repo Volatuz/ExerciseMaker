@@ -2,7 +2,7 @@
  * Decimal numbers: conversion to and from fractions, place value, comparing, rounding and truncating, the four
  * operations, multiplying and dividing by powers of ten, and unit prices. Answers are terminating decimals.
  */
-import { defineExercise, rat, ratLatex, rational, STANDARD_FORMATS } from "@exammaker/core";
+import { defineExercise, OPEN_FIRST, rat, rational, ratLatex, STANDARD_FORMATS } from "@exammaker/core";
 import type { InstanceBody, Rational, Rng, SolutionStep } from "@exammaker/core";
 import { type Cand, R, atLevel, cand, decAscii, decLatex, decTex, decText, decimal, decimalIn, draw, finish, gcd, keepPlaces, orderBody, orderSteps, placesOf, show, variant } from "./kit.js";
 import type { DecimalRange, Span } from "./kit.js";
@@ -87,7 +87,7 @@ export const fractionToDecimal = defineExercise({
   description:
     "Write a fraction as a decimal. Level 0: denominators 2, 4, 5, 10 and 100; level 1: denominators such as 8, 20 and 25, and improper fractions; level 2: negative fractions and denominators such as 16 and 125; level 3: denominators such as 32, 160 and 625 (ten-thousandths to millionths); level 4: denominators such as 128, 3200 and 15625 (millionths and ten-millionths). In the match format: pair four fractions with their decimals (plus one decimal that matches none).",
   levels: 5,
-  formats: [...STANDARD_FORMATS, "match"],
+  formats: [...OPEN_FIRST, "match"],
   generate({ rng, level, format }) {
     if (format === "match") return matchFractionsToDecimals(rng, level);
     const row = atLevel(F2D, level);
@@ -141,7 +141,7 @@ export const decimalToFraction = defineExercise({
   description:
     "Write a decimal as a fraction in lowest terms. Level 0: one or two decimal places, less than 1; level 1: up to three places, possibly greater than 1; level 2: negative numbers with up to four places; level 3: four or five places (ten-thousandths, hundred-thousandths); level 4: five or six places (millionths) and a whole part up to 19.",
   levels: 5,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     const row = atLevel(D2F, level);
     const k = draw(rng, row.places);
@@ -322,7 +322,7 @@ export const decimalCompare = defineExercise({
   description:
     "Pick the greatest or least of four decimals with different numbers of decimal places. Level 0: between 0 and 1; level 1: the same whole part; level 2: negative decimals too; level 3: the same whole part and first decimal digit, up to hundred-thousandths; level 4: the same first two decimal digits, up to millionths, some negative. In the order format: put the four decimals in order, from least to greatest or the other way round.",
   levels: 5,
-  formats: [...STANDARD_FORMATS, "order"],
+  formats: ["order", ...STANDARD_FORMATS],
   generate({ rng, level, format }) {
     const kind = rng.chance(0.5) ? "greatest" : "least";
     const xs = level <= 2 ? compareDecimals(rng, level) : closeDecimals(rng, level);
@@ -404,7 +404,7 @@ export const decimalRounding = defineExercise({
   description:
     "Round or truncate a decimal. Level 0: round to the nearest whole number or tenth; level 1: also hundredths, and truncation; level 2: both, with more digits and harder cases (a 5 or a 9 in the deciding place); level 3: to thousandths and ten-thousandths; level 4: up to hundred-thousandths, with carries over several places (0.0299|7 → 0.0300).",
   levels: 5,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     const row = atLevel(ROUND, level);
     const kind = level === 0 ? "round" : rng.pick(["round", "truncate"]);
@@ -467,7 +467,7 @@ export const decimalAddSubtract = defineExercise({
   description:
     "Add and subtract decimals. Level 0: two numbers with one decimal place; level 1: different numbers of decimal places; level 2: three terms, some negative; level 3: three terms up to 1000 with two to five decimal places; level 4: four terms with three to six decimal places (millionths).",
   levels: 5,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     const row = atLevel(ADD, level);
     const n = row.terms;
@@ -525,7 +525,7 @@ export const decimalPowersOfTen = defineExercise({
   description:
     "Multiply and divide decimals by 10, 100 and 1000. Level 0: multiplying; level 1: multiplying and dividing; level 2: also multiplying and dividing by 0.1, 0.01 and 0.001; level 3: 100 to 10 000 and 0.01 to 0.0001; level 4: 10 000 to 1 000 000 and 0.0001 to 0.000001, answers up to ten-millionths.",
   levels: 5,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     const row = atLevel(P10S, level);
     const x = decimalIn(rng, row.x);
@@ -562,7 +562,7 @@ export const decimalMultiply = defineExercise({
   description:
     "Multiply decimals. Level 0: a decimal times a whole number; level 1: a decimal times a decimal; level 2: with negative numbers or three factors; level 3: two factors with two or three decimal places (products to millionths); level 4: three factors, or factors with three and four places, some negative (products to ten-millionths).",
   levels: 5,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     let xs: Rational[];
     if (level === 0) xs = [decimal(rng, 0, 20, rng.int(1, 2)), R(rng.int(2, 12))];
@@ -624,7 +624,7 @@ export const decimalDivide = defineExercise({
   description:
     "Divide decimals (exact quotients). Level 0: a decimal divided by a whole number; level 1: divided by a decimal; level 2: negative numbers and quotients with up to three decimal places; level 3: divisors with two or three decimal places and quotients to ten-thousandths; level 4: quotients to hundred-thousandths, dividends to ten-millionths.",
   levels: 5,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     const row = atLevel(DIV, level);
     const q = decimalIn(rng, row.quotient);
@@ -727,7 +727,7 @@ export const decimalUnitPrice = defineExercise({
   description:
     "Prices with decimals. Level 0: the price of one item; level 1: the price of a different number of items; level 2: which of two packs is the better buy (lower unit price); level 3: the price of one kilogram, litre or metre from the price of a decimal quantity (2.375 kg); level 4: the better buy between two decimal quantities, where the cheaper pack overall is not the better buy.",
   levels: 5,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     const cents = (lo: number, hi: number) => R(rng.int(lo, hi) * 5, 100);
     if (level <= 1) {
