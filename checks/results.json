@@ -4,96 +4,6 @@
   "rows": [
     {
       "id": "decimals.fraction-to-decimal",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Write the fraction as a decimal number.",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "decimals.fraction-to-decimal",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Convert the fraction to a decimal:",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "decimals.fraction-to-decimal",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Convert the fraction to a decimal:",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "decimals.fraction-to-decimal",
-      "format": "choice",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Which decimal is equal to this fraction?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.fraction-to-decimal",
-      "format": "choice",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Which decimal is equal to this fraction?",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "decimals.fraction-to-decimal",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Escribe la fracción como número decimal.",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "decimals.fraction-to-decimal",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Convierte la fracción en decimal:",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "decimals.fraction-to-decimal",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Convierte la fracción en decimal:",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "decimals.fraction-to-decimal",
-      "format": "choice",
-      "locale": "es",
-      "level": "3",
-      "prompt": "¿Qué número decimal es igual a esta fracción?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.fraction-to-decimal",
-      "format": "choice",
-      "locale": "es",
-      "level": "4",
-      "prompt": "¿Qué número decimal es igual a esta fracción?",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "decimals.fraction-to-decimal",
       "format": "open",
       "locale": "en",
       "level": "0",
@@ -180,6 +90,96 @@
       "level": "4",
       "prompt": "¿Qué número decimal es igual a esta fracción?",
       "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.fraction-to-decimal",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Write the fraction as a decimal number.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.fraction-to-decimal",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Convert the fraction to a decimal:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.fraction-to-decimal",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Convert the fraction to a decimal:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.fraction-to-decimal",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Which decimal is equal to this fraction?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.fraction-to-decimal",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Which decimal is equal to this fraction?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.fraction-to-decimal",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Escribe la fracción como número decimal.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.fraction-to-decimal",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Convierte la fracción en decimal:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.fraction-to-decimal",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Convierte la fracción en decimal:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.fraction-to-decimal",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Qué número decimal es igual a esta fracción?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.fraction-to-decimal",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Qué número decimal es igual a esta fracción?",
+      "tries": 4,
       "steps": 2
     },
     {
@@ -364,96 +364,6 @@
     },
     {
       "id": "decimals.decimal-to-fraction",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Write the decimal as a fraction in lowest terms.",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "decimals.decimal-to-fraction",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Which fraction in lowest terms is equal to this decimal?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "decimals.decimal-to-fraction",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Which fraction in lowest terms is equal to this decimal?",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "decimals.decimal-to-fraction",
-      "format": "choice",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Which fraction in lowest terms is equal to this decimal?",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "decimals.decimal-to-fraction",
-      "format": "choice",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Which fraction in lowest terms is equal to this decimal?",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "decimals.decimal-to-fraction",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Escribe el número decimal como fracción simplificada.",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "decimals.decimal-to-fraction",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Qué fracción simplificada es igual a este decimal?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "decimals.decimal-to-fraction",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Qué fracción simplificada es igual a este decimal?",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "decimals.decimal-to-fraction",
-      "format": "choice",
-      "locale": "es",
-      "level": "3",
-      "prompt": "¿Qué fracción simplificada es igual a este decimal?",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "decimals.decimal-to-fraction",
-      "format": "choice",
-      "locale": "es",
-      "level": "4",
-      "prompt": "¿Qué fracción simplificada es igual a este decimal?",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "decimals.decimal-to-fraction",
       "format": "open",
       "locale": "en",
       "level": "0",
@@ -544,6 +454,96 @@
     },
     {
       "id": "decimals.decimal-to-fraction",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Write the decimal as a fraction in lowest terms.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.decimal-to-fraction",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Which fraction in lowest terms is equal to this decimal?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.decimal-to-fraction",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Which fraction in lowest terms is equal to this decimal?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.decimal-to-fraction",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Which fraction in lowest terms is equal to this decimal?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.decimal-to-fraction",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Which fraction in lowest terms is equal to this decimal?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.decimal-to-fraction",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Escribe el número decimal como fracción simplificada.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.decimal-to-fraction",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Qué fracción simplificada es igual a este decimal?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.decimal-to-fraction",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Qué fracción simplificada es igual a este decimal?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.decimal-to-fraction",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Qué fracción simplificada es igual a este decimal?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.decimal-to-fraction",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Qué fracción simplificada es igual a este decimal?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.decimal-to-fraction",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -631,546 +631,6 @@
       "prompt": "¿Qué fracción simplificada es igual a este decimal?",
       "tries": 2,
       "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "What is the value of the digit 4 in the number 7.46?",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "In 16.589, how much is the digit 5 worth?",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "In 159.0743, how much is the digit 9 worth?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "choice",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Which digit of 182.90357 is in the ones place?",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "choice",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Which digit of 9068.742135 is in the tenths place?",
-      "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuál es el valor de la cifra 4 en el número 7,46?",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "En 16,589, ¿cuánto vale la cifra 5?",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "En 159,0743, ¿cuánto vale la cifra 9?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "choice",
-      "locale": "es",
-      "level": "3",
-      "prompt": "¿Qué cifra de 182,90357 está en las unidades?",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "choice",
-      "locale": "es",
-      "level": "4",
-      "prompt": "¿Qué cifra de 9068,742135 está en las décimas?",
-      "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "What is the value of the digit 4 in the number 7.46?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "In 16.589, how much is the digit 5 worth?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "In 159.0743, how much is the digit 9 worth?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "open",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Which digit of 182.90357 is in the ones place?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "open",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Which digit of 9068.742135 is in the tenths place?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuál es el valor de la cifra 4 en el número 7,46?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "En 16,589, ¿cuánto vale la cifra 5?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "En 159,0743, ¿cuánto vale la cifra 9?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "open",
-      "locale": "es",
-      "level": "3",
-      "prompt": "¿Qué cifra de 182,90357 está en las unidades?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "open",
-      "locale": "es",
-      "level": "4",
-      "prompt": "¿Qué cifra de 9068,742135 está en las décimas?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "true-false",
-      "locale": "en",
-      "level": "0",
-      "prompt": "What is the value of the digit 4 in the number 7.46?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "true-false",
-      "locale": "en",
-      "level": "1",
-      "prompt": "In 16.589, how much is the digit 5 worth?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "true-false",
-      "locale": "en",
-      "level": "2",
-      "prompt": "In 159.0743, how much is the digit 9 worth?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "true-false",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Which digit of 182.90357 is in the ones place?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "true-false",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Which digit of 9068.742135 is in the tenths place?",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "true-false",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuál es el valor de la cifra 4 en el número 7,46?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "true-false",
-      "locale": "es",
-      "level": "1",
-      "prompt": "En 16,589, ¿cuánto vale la cifra 5?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "true-false",
-      "locale": "es",
-      "level": "2",
-      "prompt": "En 159,0743, ¿cuánto vale la cifra 9?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "true-false",
-      "locale": "es",
-      "level": "3",
-      "prompt": "¿Qué cifra de 182,90357 está en las unidades?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.place-value",
-      "format": "true-false",
-      "locale": "es",
-      "level": "4",
-      "prompt": "¿Qué cifra de 9068,742135 está en las décimas?",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "decimals.compare",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Of the numbers 0.99; 0.397; 0.819; 0.5, which one is greatest?",
-      "tries": 4,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Find the largest number: 3.663; 3.2; 3.1; 3.933.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Which of these decimals is the least? 0.3; −0.885; 1.8; −2.774",
-      "tries": 3,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "choice",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Find the smallest number: 1.55719; 1.59928; 1.5213; 1.58349.",
-      "tries": 1,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "choice",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Find the largest number: 5.1312; 5.136; −5.13367; −5.13939.",
-      "tries": 3,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "De los números 0,99; 0,397; 0,819; 0,5, ¿cuál es el mayor?",
-      "tries": 4,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Encuentra el número más grande: 3,663; 3,2; 3,1; 3,933.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuál de estos decimales es el menor? 0,3; −0,885; 1,8; −2,774",
-      "tries": 3,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "choice",
-      "locale": "es",
-      "level": "3",
-      "prompt": "Encuentra el número más pequeño: 1,55719; 1,59928; 1,5213; 1,58349.",
-      "tries": 1,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "choice",
-      "locale": "es",
-      "level": "4",
-      "prompt": "Encuentra el número más grande: 5,1312; 5,136; −5,13367; −5,13939.",
-      "tries": 3,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Of the numbers 0.99; 0.397; 0.819; 0.5, which one is greatest?",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Find the largest number: 3.663; 3.2; 3.1; 3.933.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Which of these decimals is the least? 0.3; −0.885; 1.8; −2.774",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "open",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Find the smallest number: 1.55719; 1.59928; 1.5213; 1.58349.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "open",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Find the largest number: 5.1312; 5.136; −5.13367; −5.13939.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "De los números 0,99; 0,397; 0,819; 0,5, ¿cuál es el mayor?",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Encuentra el número más grande: 3,663; 3,2; 3,1; 3,933.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuál de estos decimales es el menor? 0,3; −0,885; 1,8; −2,774",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "open",
-      "locale": "es",
-      "level": "3",
-      "prompt": "Encuentra el número más pequeño: 1,55719; 1,59928; 1,5213; 1,58349.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "open",
-      "locale": "es",
-      "level": "4",
-      "prompt": "Encuentra el número más grande: 5,1312; 5,136; −5,13367; −5,13939.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "true-false",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Of the numbers 0.99; 0.397; 0.819; 0.5, which one is greatest?",
-      "tries": 1,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "true-false",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Find the largest number: 3.663; 3.2; 3.1; 3.933.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "true-false",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Which of these decimals is the least? 0.3; −0.885; 1.8; −2.774",
-      "tries": 1,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "true-false",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Find the smallest number: 1.55719; 1.59928; 1.5213; 1.58349.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "true-false",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Find the largest number: 5.1312; 5.136; −5.13367; −5.13939.",
-      "tries": 1,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "true-false",
-      "locale": "es",
-      "level": "0",
-      "prompt": "De los números 0,99; 0,397; 0,819; 0,5, ¿cuál es el mayor?",
-      "tries": 1,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "true-false",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Encuentra el número más grande: 3,663; 3,2; 3,1; 3,933.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "true-false",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuál de estos decimales es el menor? 0,3; −0,885; 1,8; −2,774",
-      "tries": 1,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "true-false",
-      "locale": "es",
-      "level": "3",
-      "prompt": "Encuentra el número más pequeño: 1,55719; 1,59928; 1,5213; 1,58349.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "decimals.compare",
-      "format": "true-false",
-      "locale": "es",
-      "level": "4",
-      "prompt": "Encuentra el número más grande: 5,1312; 5,136; −5,13367; −5,13939.",
-      "tries": 1,
-      "steps": 3
     },
     {
       "id": "decimals.compare",
@@ -1263,6 +723,366 @@
       "steps": 7
     },
     {
+      "id": "decimals.compare",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Of the numbers 0.99; 0.397; 0.819; 0.5, which one is greatest?",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the largest number: 3.663; 3.2; 3.1; 3.933.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Which of these decimals is the least? 0.3; −0.885; 1.8; −2.774",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Find the smallest number: 1.55719; 1.59928; 1.5213; 1.58349.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Find the largest number: 5.1312; 5.136; −5.13367; −5.13939.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "De los números 0,99; 0,397; 0,819; 0,5, ¿cuál es el mayor?",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Encuentra el número más grande: 3,663; 3,2; 3,1; 3,933.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuál de estos decimales es el menor? 0,3; −0,885; 1,8; −2,774",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Encuentra el número más pequeño: 1,55719; 1,59928; 1,5213; 1,58349.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Encuentra el número más grande: 5,1312; 5,136; −5,13367; −5,13939.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Of the numbers 0.99; 0.397; 0.819; 0.5, which one is greatest?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the largest number: 3.663; 3.2; 3.1; 3.933.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Which of these decimals is the least? 0.3; −0.885; 1.8; −2.774",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Find the smallest number: 1.55719; 1.59928; 1.5213; 1.58349.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Find the largest number: 5.1312; 5.136; −5.13367; −5.13939.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "De los números 0,99; 0,397; 0,819; 0,5, ¿cuál es el mayor?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Encuentra el número más grande: 3,663; 3,2; 3,1; 3,933.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuál de estos decimales es el menor? 0,3; −0,885; 1,8; −2,774",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Encuentra el número más pequeño: 1,55719; 1,59928; 1,5213; 1,58349.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Encuentra el número más grande: 5,1312; 5,136; −5,13367; −5,13939.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Of the numbers 0.99; 0.397; 0.819; 0.5, which one is greatest?",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the largest number: 3.663; 3.2; 3.1; 3.933.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Which of these decimals is the least? 0.3; −0.885; 1.8; −2.774",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Find the smallest number: 1.55719; 1.59928; 1.5213; 1.58349.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Find the largest number: 5.1312; 5.136; −5.13367; −5.13939.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "De los números 0,99; 0,397; 0,819; 0,5, ¿cuál es el mayor?",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Encuentra el número más grande: 3,663; 3,2; 3,1; 3,933.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuál de estos decimales es el menor? 0,3; −0,885; 1,8; −2,774",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Encuentra el número más pequeño: 1,55719; 1,59928; 1,5213; 1,58349.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.compare",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Encuentra el número más grande: 5,1312; 5,136; −5,13367; −5,13939.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "decimals.rounding",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Approximate 23.4 by rounding to the nearest whole number.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.rounding",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Cut 82.33 off (truncate it) at one decimal place.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.rounding",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Round 928.461 to the nearest whole number.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.rounding",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Cut 544.9593 off (truncate it) at three decimal places.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.rounding",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "What do you get when you truncate 93.124998 to five decimal places?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.rounding",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Aproxima 23,4 redondeando a la unidad más cercana.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.rounding",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Corta (trunca) el número 82,33 en las décimas.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.rounding",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Redondea 928,461 a la unidad más cercana.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.rounding",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Corta (trunca) el número 544,9593 en las milésimas.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.rounding",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Qué obtienes al truncar 93,124998 en las cienmilésimas?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
       "id": "decimals.rounding",
       "format": "choice",
       "locale": "en",
@@ -1354,96 +1174,6 @@
     },
     {
       "id": "decimals.rounding",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Approximate 23.4 by rounding to the nearest whole number.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.rounding",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Cut 82.33 off (truncate it) at one decimal place.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.rounding",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Round 928.461 to the nearest whole number.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.rounding",
-      "format": "open",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Cut 544.9593 off (truncate it) at three decimal places.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.rounding",
-      "format": "open",
-      "locale": "en",
-      "level": "4",
-      "prompt": "What do you get when you truncate 93.124998 to five decimal places?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.rounding",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Aproxima 23,4 redondeando a la unidad más cercana.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.rounding",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Corta (trunca) el número 82,33 en las décimas.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.rounding",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Redondea 928,461 a la unidad más cercana.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.rounding",
-      "format": "open",
-      "locale": "es",
-      "level": "3",
-      "prompt": "Corta (trunca) el número 544,9593 en las milésimas.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.rounding",
-      "format": "open",
-      "locale": "es",
-      "level": "4",
-      "prompt": "¿Qué obtienes al truncar 93,124998 en las cienmilésimas?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.rounding",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -1531,6 +1261,96 @@
       "prompt": "¿Qué obtienes al truncar 93,124998 en las cienmilésimas?",
       "tries": 2,
       "steps": 1
+    },
+    {
+      "id": "decimals.add-subtract",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Calculate:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.add-subtract",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the value of the expression:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.add-subtract",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Calculate:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.add-subtract",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Find the value of the expression:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.add-subtract",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Evaluate the expression below.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.add-subtract",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Calcula:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.add-subtract",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.add-subtract",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Calcula:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.add-subtract",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.add-subtract",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 2,
+      "steps": 2
     },
     {
       "id": "decimals.add-subtract",
@@ -1624,96 +1444,6 @@
     },
     {
       "id": "decimals.add-subtract",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Calculate:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.add-subtract",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Find the value of the expression:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.add-subtract",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Calculate:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.add-subtract",
-      "format": "open",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Find the value of the expression:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.add-subtract",
-      "format": "open",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Evaluate the expression below.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.add-subtract",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Calcula:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.add-subtract",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Halla el valor de la expresión:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.add-subtract",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Calcula:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.add-subtract",
-      "format": "open",
-      "locale": "es",
-      "level": "3",
-      "prompt": "Halla el valor de la expresión:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.add-subtract",
-      "format": "open",
-      "locale": "es",
-      "level": "4",
-      "prompt": "Evalúa la siguiente expresión.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.add-subtract",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -1801,6 +1531,96 @@
       "prompt": "Evalúa la siguiente expresión.",
       "tries": 2,
       "steps": 2
+    },
+    {
+      "id": "decimals.powers-of-ten",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Calculate:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.powers-of-ten",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Work out the result:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.powers-of-ten",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Evaluate the expression below.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.powers-of-ten",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Find the value of the expression:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.powers-of-ten",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Find the value of the expression:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.powers-of-ten",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Calcula:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.powers-of-ten",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Resuelve la operación:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.powers-of-ten",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.powers-of-ten",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.powers-of-ten",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 2,
+      "steps": 1
     },
     {
       "id": "decimals.powers-of-ten",
@@ -1894,96 +1714,6 @@
     },
     {
       "id": "decimals.powers-of-ten",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Calculate:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.powers-of-ten",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Work out the result:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.powers-of-ten",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Evaluate the expression below.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.powers-of-ten",
-      "format": "open",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Find the value of the expression:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.powers-of-ten",
-      "format": "open",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Find the value of the expression:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.powers-of-ten",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Calcula:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.powers-of-ten",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Resuelve la operación:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.powers-of-ten",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Evalúa la siguiente expresión.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.powers-of-ten",
-      "format": "open",
-      "locale": "es",
-      "level": "3",
-      "prompt": "Halla el valor de la expresión:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.powers-of-ten",
-      "format": "open",
-      "locale": "es",
-      "level": "4",
-      "prompt": "Halla el valor de la expresión:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.powers-of-ten",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -2074,6 +1804,96 @@
     },
     {
       "id": "decimals.multiply",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Calculate:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.multiply",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the value of the expression:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.multiply",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Find the value of the expression:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.multiply",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Evaluate the expression below.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.multiply",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Evaluate the expression below.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.multiply",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Calcula:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.multiply",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.multiply",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.multiply",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.multiply",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.multiply",
       "format": "choice",
       "locale": "en",
       "level": "0",
@@ -2164,96 +1984,6 @@
     },
     {
       "id": "decimals.multiply",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Calculate:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.multiply",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Find the value of the expression:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.multiply",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Find the value of the expression:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.multiply",
-      "format": "open",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Evaluate the expression below.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.multiply",
-      "format": "open",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Evaluate the expression below.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.multiply",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Calcula:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.multiply",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Halla el valor de la expresión:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.multiply",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Halla el valor de la expresión:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.multiply",
-      "format": "open",
-      "locale": "es",
-      "level": "3",
-      "prompt": "Evalúa la siguiente expresión.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.multiply",
-      "format": "open",
-      "locale": "es",
-      "level": "4",
-      "prompt": "Evalúa la siguiente expresión.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.multiply",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -2336,6 +2066,96 @@
     {
       "id": "decimals.multiply",
       "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.divide",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Evaluate the expression below.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.divide",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the value of the expression:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.divide",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Calculate:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.divide",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Calculate:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.divide",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Evaluate the expression below.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.divide",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.divide",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.divide",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Calcula:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.divide",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Calcula:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.divide",
+      "format": "open",
       "locale": "es",
       "level": "4",
       "prompt": "Evalúa la siguiente expresión.",
@@ -2434,96 +2254,6 @@
     },
     {
       "id": "decimals.divide",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Evaluate the expression below.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.divide",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Find the value of the expression:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.divide",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Calculate:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.divide",
-      "format": "open",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Calculate:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.divide",
-      "format": "open",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Evaluate the expression below.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.divide",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Evalúa la siguiente expresión.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.divide",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Halla el valor de la expresión:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.divide",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Calcula:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.divide",
-      "format": "open",
-      "locale": "es",
-      "level": "3",
-      "prompt": "Calcula:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.divide",
-      "format": "open",
-      "locale": "es",
-      "level": "4",
-      "prompt": "Evalúa la siguiente expresión.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.divide",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -2610,6 +2340,96 @@
       "level": "4",
       "prompt": "Evalúa la siguiente expresión.",
       "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.unit-price",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "12 litres of milk cost $204.60. What is the price of one litre?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.unit-price",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "If 7 kg of apples cost $133.35, how much do 9 kg cost?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.unit-price",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "One shop sells 2 pencils for $22.70 and another sells 8 pencils for $111.20. What is the lower price per pencil?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.unit-price",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "A bag with 5.8 kg of coffee costs $122.09. What is the price per kilogram?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.unit-price",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A bag with 0.6 kg of rice costs $10.86 and a bag with 1.8 kg costs $23.85. What is the lower price per kilogram?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.unit-price",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "12 litros de leche cuestan $204,60. ¿Cuál es el precio de un litro?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.unit-price",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Si 7 kg de manzanas cuestan $133,35, ¿cuánto cuestan 9 kg?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.unit-price",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Una tienda vende 2 lápices por $22,70 y otra vende 8 lápices por $111,20. ¿Cuál es el menor precio por lápiz?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.unit-price",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Una bolsa con 5,8 kg de café cuesta $122,09. ¿Cuál es el precio por kilogramo?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.unit-price",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Una bolsa con 0,6 kg de arroz cuesta $10,86 y una con 1,8 kg cuesta $23,85. ¿Cuál es el menor precio por kilogramo?",
+      "tries": 2,
       "steps": 2
     },
     {
@@ -2704,96 +2524,6 @@
     },
     {
       "id": "decimals.unit-price",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "12 litres of milk cost $204.60. What is the price of one litre?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.unit-price",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "If 7 kg of apples cost $133.35, how much do 9 kg cost?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.unit-price",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "One shop sells 2 pencils for $22.70 and another sells 8 pencils for $111.20. What is the lower price per pencil?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.unit-price",
-      "format": "open",
-      "locale": "en",
-      "level": "3",
-      "prompt": "A bag with 5.8 kg of coffee costs $122.09. What is the price per kilogram?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.unit-price",
-      "format": "open",
-      "locale": "en",
-      "level": "4",
-      "prompt": "A bag with 0.6 kg of rice costs $10.86 and a bag with 1.8 kg costs $23.85. What is the lower price per kilogram?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.unit-price",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "12 litros de leche cuestan $204,60. ¿Cuál es el precio de un litro?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.unit-price",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Si 7 kg de manzanas cuestan $133,35, ¿cuánto cuestan 9 kg?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.unit-price",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Una tienda vende 2 lápices por $22,70 y otra vende 8 lápices por $111,20. ¿Cuál es el menor precio por lápiz?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.unit-price",
-      "format": "open",
-      "locale": "es",
-      "level": "3",
-      "prompt": "Una bolsa con 5,8 kg de café cuesta $122,09. ¿Cuál es el precio por kilogramo?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "decimals.unit-price",
-      "format": "open",
-      "locale": "es",
-      "level": "4",
-      "prompt": "Una bolsa con 0,6 kg de arroz cuesta $10,86 y una con 1,8 kg cuesta $23,85. ¿Cuál es el menor precio por kilogramo?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "decimals.unit-price",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -2881,498 +2611,12 @@
       "prompt": "Una bolsa con 0,6 kg de arroz cuesta $10,86 y una con 1,8 kg cuesta $23,85. ¿Cuál es el menor precio por kilogramo?",
       "tries": 2,
       "steps": 2
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Convert 4 cm to m.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "How many dam are there in 36.5 dm?",
-      "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Add 0.7 cm and 292 mm. Give the result in mm.",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "choice",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Express 795.6 cm in hm.",
-      "tries": 4,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "choice",
-      "locale": "en",
-      "level": "4",
-      "prompt": "A route has three stretches: 4.5 dm, 636 cm and 3.9 mm. How long is it in m?",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Convierte 4 cm a m.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Cuántos dam hay en 36,5 dm?",
-      "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Suma 0,7 cm y 292 mm. Da el resultado en mm.",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "choice",
-      "locale": "es",
-      "level": "3",
-      "prompt": "Expresa 795,6 cm en hm.",
-      "tries": 4,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "choice",
-      "locale": "es",
-      "level": "4",
-      "prompt": "Un recorrido tiene tres tramos: 4,5 dm, 636 cm y 3,9 mm. ¿Cuánto mide en m?",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Convert 4 cm to m.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "How many dam are there in 36.5 dm?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Add 0.7 cm and 292 mm. Give the result in mm.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "open",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Express 795.6 cm in hm.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "open",
-      "locale": "en",
-      "level": "4",
-      "prompt": "A route has three stretches: 4.5 dm, 636 cm and 3.9 mm. How long is it in m?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Convierte 4 cm a m.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Cuántos dam hay en 36,5 dm?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Suma 0,7 cm y 292 mm. Da el resultado en mm.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "open",
-      "locale": "es",
-      "level": "3",
-      "prompt": "Expresa 795,6 cm en hm.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "open",
-      "locale": "es",
-      "level": "4",
-      "prompt": "Un recorrido tiene tres tramos: 4,5 dm, 636 cm y 3,9 mm. ¿Cuánto mide en m?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "true-false",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Convert 4 cm to m.",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "true-false",
-      "locale": "en",
-      "level": "1",
-      "prompt": "How many dam are there in 36.5 dm?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "true-false",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Add 0.7 cm and 292 mm. Give the result in mm.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "true-false",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Express 795.6 cm in hm.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "true-false",
-      "locale": "en",
-      "level": "4",
-      "prompt": "A route has three stretches: 4.5 dm, 636 cm and 3.9 mm. How long is it in m?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "true-false",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Convierte 4 cm a m.",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "true-false",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Cuántos dam hay en 36,5 dm?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "true-false",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Suma 0,7 cm y 292 mm. Da el resultado en mm.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "true-false",
-      "locale": "es",
-      "level": "3",
-      "prompt": "Expresa 795,6 cm en hm.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-length",
-      "format": "true-false",
-      "locale": "es",
-      "level": "4",
-      "prompt": "Un recorrido tiene tres tramos: 4,5 dm, 636 cm y 3,9 mm. ¿Cuánto mide en m?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "match",
-      "locale": "en",
-      "level": "0",
-      "prompt": "What does each prefix mean? Join it to its factor (one factor is not used).",
-      "tries": 2,
-      "steps": 9
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "match",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Pair each prefix with its factor. One of the factors belongs to none of the prefixes.",
-      "tries": 2,
-      "steps": 9
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "match",
-      "locale": "en",
-      "level": "2",
-      "prompt": "What does each prefix mean? Join it to its factor (one factor is not used).",
-      "tries": 2,
-      "steps": 9
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "match",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Qué significa cada prefijo? Únelo con su factor (un factor no se usa).",
-      "tries": 2,
-      "steps": 9
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "match",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Empareja cada prefijo con su factor. Uno de los factores no corresponde a ningún prefijo.",
-      "tries": 2,
-      "steps": 9
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "match",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Qué significa cada prefijo? Únelo con su factor (un factor no se usa).",
-      "tries": 2,
-      "steps": 9
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "How many metres are there in one kilometre?",
-      "tries": 4,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "How many litres are there in one hectolitre?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "How many grams are there in one megagram?",
-      "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuántos metros hay en un kilómetro?",
-      "tries": 4,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Cuántos litros hay en un hectolitro?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuántos gramos hay en un megagramo?",
-      "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "How many metres are there in one kilometre?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "How many litres are there in one hectolitre?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "How many grams are there in one megagram?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuántos metros hay en un kilómetro?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Cuántos litros hay en un hectolitro?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuántos gramos hay en un megagramo?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "true-false",
-      "locale": "en",
-      "level": "0",
-      "prompt": "How many metres are there in one kilometre?",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "true-false",
-      "locale": "en",
-      "level": "1",
-      "prompt": "How many litres are there in one hectolitre?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "true-false",
-      "locale": "en",
-      "level": "2",
-      "prompt": "How many grams are there in one megagram?",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "true-false",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuántos metros hay en un kilómetro?",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "true-false",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Cuántos litros hay en un hectolitro?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "measurement.metric-prefixes",
-      "format": "true-false",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuántos gramos hay en un megagramo?",
-      "tries": 1,
-      "steps": 1
     }
   ],
   "scope": {
     "all": false,
-    "reason": "12 exercise(s) changed or new since f32b1c0",
-    "base": "f32b1c090ea9f4c55450689e340077b5bce99776",
+    "reason": "9 exercise(s) changed or new since bba4a89",
+    "base": "bba4a895922e3ae9ac008011b762784862fdf61a",
     "check": [
       "decimals.add-subtract",
       "decimals.compare",
@@ -3380,12 +2624,9 @@
       "decimals.divide",
       "decimals.fraction-to-decimal",
       "decimals.multiply",
-      "decimals.place-value",
       "decimals.powers-of-ten",
       "decimals.rounding",
-      "decimals.unit-price",
-      "measurement.metric-length",
-      "measurement.metric-prefixes"
+      "decimals.unit-price"
     ],
     "skipped": [
       "integers.add-subtract",
@@ -3408,12 +2649,15 @@
       "fractions.powers-roots",
       "fractions.order-of-operations",
       "fractions.word-problems",
+      "decimals.place-value",
       "algebra.one-step-equations",
       "algebra.linear-equations",
       "proportionality.direct",
       "proportionality.inverse",
       "proportionality.compound",
+      "measurement.metric-length",
       "measurement.imperial-length",
+      "measurement.metric-prefixes",
       "geometry.pythagorean",
       "geometry.triangle-area",
       "geometry.quadrilateral-area",
