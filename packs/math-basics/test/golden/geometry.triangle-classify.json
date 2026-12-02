@@ -1,0 +1,1522 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-classify/L0/golden/1/multi-select",
+    "generator": "geometry.triangle-classify",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "triangle",
+      "classification",
+      "isosceles",
+      "right-triangle",
+      "triangle-inequality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.A.2"
+    ],
+    "prompt": {
+      "key": "tri.sides.1",
+      "params": {
+        "t": "equilateral"
+      }
+    },
+    "params": {
+      "kind": "sides",
+      "target": "equilateral",
+      "options": [
+        "13, 14, 13",
+        "15, 13, 14",
+        "11, 11, 11",
+        "7, 7, 7",
+        "13, 13, 13"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "13, 14, 13",
+          "correct": false,
+          "errorType": "tri-is-isosceles"
+        },
+        {
+          "display": "15, 13, 14",
+          "correct": false,
+          "errorType": "tri-is-scalene"
+        },
+        {
+          "display": "11, 11, 11",
+          "correct": true
+        },
+        {
+          "display": "7, 7, 7",
+          "correct": true
+        },
+        {
+          "display": "13, 13, 13",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tri.sides"
+      },
+      "tri-is-isosceles": {
+        "key": "hint.tri-is-isosceles"
+      },
+      "tri-is-scalene": {
+        "key": "hint.tri-is-scalene"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.side.equilateral"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.selected"
+        },
+        "math": "(11, 11, 11),\\ (7, 7, 7),\\ (13, 13, 13)"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-classify/L0/golden/2/multi-select",
+    "generator": "geometry.triangle-classify",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "triangle",
+      "classification",
+      "isosceles",
+      "right-triangle",
+      "triangle-inequality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.A.2"
+    ],
+    "prompt": {
+      "key": "tri.sides.1",
+      "params": {
+        "t": "scalene"
+      }
+    },
+    "params": {
+      "kind": "sides",
+      "target": "scalene",
+      "options": [
+        "15, 15, 11",
+        "7, 7, 7",
+        "11, 11, 11",
+        "4, 6, 9",
+        "6, 11, 9"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "15, 15, 11",
+          "correct": false,
+          "errorType": "tri-is-isosceles"
+        },
+        {
+          "display": "7, 7, 7",
+          "correct": false,
+          "errorType": "tri-is-equilateral"
+        },
+        {
+          "display": "11, 11, 11",
+          "correct": false,
+          "errorType": "tri-is-equilateral"
+        },
+        {
+          "display": "4, 6, 9",
+          "correct": true
+        },
+        {
+          "display": "6, 11, 9",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tri.sides"
+      },
+      "tri-is-isosceles": {
+        "key": "hint.tri-is-isosceles"
+      },
+      "tri-is-equilateral": {
+        "key": "hint.tri-is-equilateral"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.side.scalene"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.selected"
+        },
+        "math": "(4, 6, 9),\\ (6, 11, 9)"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-classify/L0/golden/3/multi-select",
+    "generator": "geometry.triangle-classify",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "triangle",
+      "classification",
+      "isosceles",
+      "right-triangle",
+      "triangle-inequality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.A.2"
+    ],
+    "prompt": {
+      "key": "tri.sides.2",
+      "params": {
+        "t": "equilateral"
+      }
+    },
+    "params": {
+      "kind": "sides",
+      "target": "equilateral",
+      "options": [
+        "8, 11, 7",
+        "4, 4, 4",
+        "8, 9, 4",
+        "5, 5, 5",
+        "13, 13, 15"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "8, 11, 7",
+          "correct": false,
+          "errorType": "tri-is-scalene"
+        },
+        {
+          "display": "4, 4, 4",
+          "correct": true
+        },
+        {
+          "display": "8, 9, 4",
+          "correct": false,
+          "errorType": "tri-is-scalene"
+        },
+        {
+          "display": "5, 5, 5",
+          "correct": true
+        },
+        {
+          "display": "13, 13, 15",
+          "correct": false,
+          "errorType": "tri-is-isosceles"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tri.sides"
+      },
+      "tri-is-scalene": {
+        "key": "hint.tri-is-scalene"
+      },
+      "tri-is-isosceles": {
+        "key": "hint.tri-is-isosceles"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.side.equilateral"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.selected"
+        },
+        "math": "(4, 4, 4),\\ (5, 5, 5)"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-classify/L1/golden/1/multi-select",
+    "generator": "geometry.triangle-classify",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "triangle",
+      "classification",
+      "isosceles",
+      "right-triangle",
+      "triangle-inequality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.A.2"
+    ],
+    "prompt": {
+      "key": "tri.angles.1",
+      "params": {
+        "t": "acute"
+      }
+    },
+    "params": {
+      "kind": "angles",
+      "target": "acute",
+      "options": [
+        "57°, 76°, 47°",
+        "90°, 21°, 69°",
+        "157°, 12°, 11°",
+        "17°, 129°, 34°",
+        "28°, 71°, 81°",
+        "86°, 55°, 39°"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "57°, 76°, 47°",
+          "correct": true
+        },
+        {
+          "display": "90°, 21°, 69°",
+          "correct": false,
+          "errorType": "tri-is-right"
+        },
+        {
+          "display": "157°, 12°, 11°",
+          "correct": false,
+          "errorType": "tri-is-obtuse"
+        },
+        {
+          "display": "17°, 129°, 34°",
+          "correct": false,
+          "errorType": "tri-is-obtuse"
+        },
+        {
+          "display": "28°, 71°, 81°",
+          "correct": true
+        },
+        {
+          "display": "86°, 55°, 39°",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tri.angles"
+      },
+      "tri-is-right": {
+        "key": "hint.tri-is-right"
+      },
+      "tri-is-obtuse": {
+        "key": "hint.tri-is-obtuse"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.angle.acute"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.selected"
+        },
+        "math": "(57^\\circ, 76^\\circ, 47^\\circ),\\ (28^\\circ, 71^\\circ, 81^\\circ),\\ (86^\\circ, 55^\\circ, 39^\\circ)"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-classify/L1/golden/2/multi-select",
+    "generator": "geometry.triangle-classify",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "triangle",
+      "classification",
+      "isosceles",
+      "right-triangle",
+      "triangle-inequality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.A.2"
+    ],
+    "prompt": {
+      "key": "tri.angles.1",
+      "params": {
+        "t": "obtuse"
+      }
+    },
+    "params": {
+      "kind": "angles",
+      "target": "obtuse",
+      "options": [
+        "70°, 76°, 34°",
+        "90°, 34°, 56°",
+        "63°, 44°, 73°",
+        "62°, 45°, 73°",
+        "50°, 40°, 90°",
+        "11°, 10°, 159°"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "70°, 76°, 34°",
+          "correct": false,
+          "errorType": "tri-is-acute"
+        },
+        {
+          "display": "90°, 34°, 56°",
+          "correct": false,
+          "errorType": "tri-is-right"
+        },
+        {
+          "display": "63°, 44°, 73°",
+          "correct": false,
+          "errorType": "tri-is-acute"
+        },
+        {
+          "display": "62°, 45°, 73°",
+          "correct": false,
+          "errorType": "tri-is-acute"
+        },
+        {
+          "display": "50°, 40°, 90°",
+          "correct": false,
+          "errorType": "tri-is-right"
+        },
+        {
+          "display": "11°, 10°, 159°",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tri.angles"
+      },
+      "tri-is-acute": {
+        "key": "hint.tri-is-acute"
+      },
+      "tri-is-right": {
+        "key": "hint.tri-is-right"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.angle.obtuse"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.selected"
+        },
+        "math": "(11^\\circ, 10^\\circ, 159^\\circ)"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-classify/L1/golden/3/multi-select",
+    "generator": "geometry.triangle-classify",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "triangle",
+      "classification",
+      "isosceles",
+      "right-triangle",
+      "triangle-inequality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.A.2"
+    ],
+    "prompt": {
+      "key": "tri.angles.2",
+      "params": {
+        "t": "obtuse"
+      }
+    },
+    "params": {
+      "kind": "angles",
+      "target": "obtuse",
+      "options": [
+        "56°, 114°, 10°",
+        "60°, 51°, 69°",
+        "49°, 90°, 41°",
+        "73°, 59°, 48°",
+        "98°, 41°, 41°",
+        "42°, 108°, 30°"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "56°, 114°, 10°",
+          "correct": true
+        },
+        {
+          "display": "60°, 51°, 69°",
+          "correct": false,
+          "errorType": "tri-is-acute"
+        },
+        {
+          "display": "49°, 90°, 41°",
+          "correct": false,
+          "errorType": "tri-is-right"
+        },
+        {
+          "display": "73°, 59°, 48°",
+          "correct": false,
+          "errorType": "tri-is-acute"
+        },
+        {
+          "display": "98°, 41°, 41°",
+          "correct": true
+        },
+        {
+          "display": "42°, 108°, 30°",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tri.angles"
+      },
+      "tri-is-acute": {
+        "key": "hint.tri-is-acute"
+      },
+      "tri-is-right": {
+        "key": "hint.tri-is-right"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.angle.obtuse"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.selected"
+        },
+        "math": "(56^\\circ, 114^\\circ, 10^\\circ),\\ (98^\\circ, 41^\\circ, 41^\\circ),\\ (42^\\circ, 108^\\circ, 30^\\circ)"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-classify/L2/golden/1/multi-select",
+    "generator": "geometry.triangle-classify",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "triangle",
+      "classification",
+      "isosceles",
+      "right-triangle",
+      "triangle-inequality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.A.2"
+    ],
+    "prompt": {
+      "key": "tri.angles-two.2",
+      "params": {
+        "t": "right"
+      }
+    },
+    "params": {
+      "kind": "angles-two",
+      "target": "right",
+      "options": [
+        "90°, 62°",
+        "105°, 42°",
+        "26°, 128°",
+        "26°, 77°",
+        "98°, 71°",
+        "36°, 39°"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "90°, 62°",
+          "correct": true
+        },
+        {
+          "display": "105°, 42°",
+          "correct": false,
+          "errorType": "tri-is-obtuse"
+        },
+        {
+          "display": "26°, 128°",
+          "correct": false,
+          "errorType": "tri-is-obtuse"
+        },
+        {
+          "display": "26°, 77°",
+          "correct": false,
+          "errorType": "tri-is-acute"
+        },
+        {
+          "display": "98°, 71°",
+          "correct": false,
+          "errorType": "tri-is-obtuse"
+        },
+        {
+          "display": "36°, 39°",
+          "correct": false,
+          "errorType": "tri-is-obtuse"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tri.angles-two"
+      },
+      "tri-is-obtuse": {
+        "key": "hint.tri-is-obtuse"
+      },
+      "tri-is-acute": {
+        "key": "hint.tri-is-acute"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.third"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.angle.right"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.selected"
+        },
+        "math": "(90^\\circ, 62^\\circ)"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-classify/L2/golden/2/multi-select",
+    "generator": "geometry.triangle-classify",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "triangle",
+      "classification",
+      "isosceles",
+      "right-triangle",
+      "triangle-inequality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.A.2"
+    ],
+    "prompt": {
+      "key": "tri.angles-two.2",
+      "params": {
+        "t": "isosceles"
+      }
+    },
+    "params": {
+      "kind": "angles-two",
+      "target": "isosceles",
+      "options": [
+        "29°, 49°",
+        "90°, 45°",
+        "136°, 22°",
+        "26°, 128°",
+        "90°, 28°",
+        "154°, 12°"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "29°, 49°",
+          "correct": false,
+          "errorType": "tri-is-scalene"
+        },
+        {
+          "display": "90°, 45°",
+          "correct": true
+        },
+        {
+          "display": "136°, 22°",
+          "correct": true
+        },
+        {
+          "display": "26°, 128°",
+          "correct": true
+        },
+        {
+          "display": "90°, 28°",
+          "correct": false,
+          "errorType": "tri-is-scalene"
+        },
+        {
+          "display": "154°, 12°",
+          "correct": false,
+          "errorType": "tri-is-scalene"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tri.angles-two"
+      },
+      "tri-is-scalene": {
+        "key": "hint.tri-is-scalene"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.third"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.angle.isosceles"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.selected"
+        },
+        "math": "(90^\\circ, 45^\\circ),\\ (136^\\circ, 22^\\circ),\\ (26^\\circ, 128^\\circ)"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-classify/L2/golden/3/multi-select",
+    "generator": "geometry.triangle-classify",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "triangle",
+      "classification",
+      "isosceles",
+      "right-triangle",
+      "triangle-inequality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.A.2"
+    ],
+    "prompt": {
+      "key": "tri.angles-two.1",
+      "params": {
+        "t": "right"
+      }
+    },
+    "params": {
+      "kind": "angles-two",
+      "target": "right",
+      "options": [
+        "17°, 36°",
+        "50°, 90°",
+        "64°, 11°",
+        "96°, 12°",
+        "87°, 59°",
+        "28°, 58°"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "17°, 36°",
+          "correct": false,
+          "errorType": "tri-is-obtuse"
+        },
+        {
+          "display": "50°, 90°",
+          "correct": true
+        },
+        {
+          "display": "64°, 11°",
+          "correct": false,
+          "errorType": "tri-is-obtuse"
+        },
+        {
+          "display": "96°, 12°",
+          "correct": false,
+          "errorType": "tri-is-obtuse"
+        },
+        {
+          "display": "87°, 59°",
+          "correct": false,
+          "errorType": "tri-is-acute"
+        },
+        {
+          "display": "28°, 58°",
+          "correct": false,
+          "errorType": "tri-is-obtuse"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tri.angles-two"
+      },
+      "tri-is-obtuse": {
+        "key": "hint.tri-is-obtuse"
+      },
+      "tri-is-acute": {
+        "key": "hint.tri-is-acute"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.third"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.angle.right"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.selected"
+        },
+        "math": "(50^\\circ, 90^\\circ)"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-classify/L3/golden/1/multi-select",
+    "generator": "geometry.triangle-classify",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "triangle",
+      "classification",
+      "isosceles",
+      "right-triangle",
+      "triangle-inequality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.A.2"
+    ],
+    "prompt": {
+      "key": "tri.inequality.3",
+      "params": {
+        "t": "triangle"
+      }
+    },
+    "params": {
+      "kind": "inequality",
+      "target": "triangle",
+      "options": [
+        "4, 6, 10",
+        "10, 15, 4",
+        "12, 23, 8",
+        "9, 7, 19",
+        "15, 15, 18",
+        "3, 17, 10"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "4, 6, 10",
+          "correct": false,
+          "errorType": "tri-flat"
+        },
+        {
+          "display": "10, 15, 4",
+          "correct": false,
+          "errorType": "tri-too-long"
+        },
+        {
+          "display": "12, 23, 8",
+          "correct": false,
+          "errorType": "tri-too-long"
+        },
+        {
+          "display": "9, 7, 19",
+          "correct": false,
+          "errorType": "tri-too-long"
+        },
+        {
+          "display": "15, 15, 18",
+          "correct": true
+        },
+        {
+          "display": "3, 17, 10",
+          "correct": false,
+          "errorType": "tri-too-long"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tri.inequality"
+      },
+      "tri-flat": {
+        "key": "hint.tri-flat"
+      },
+      "tri-too-long": {
+        "key": "hint.tri-too-long"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.inequality"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.selected"
+        },
+        "math": "(15, 15, 18)"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-classify/L3/golden/2/multi-select",
+    "generator": "geometry.triangle-classify",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "triangle",
+      "classification",
+      "isosceles",
+      "right-triangle",
+      "triangle-inequality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.A.2"
+    ],
+    "prompt": {
+      "key": "tri.inequality.3",
+      "params": {
+        "t": "triangle"
+      }
+    },
+    "params": {
+      "kind": "inequality",
+      "target": "triangle",
+      "options": [
+        "5, 6, 13",
+        "10, 13, 2",
+        "14, 3, 16",
+        "2, 6, 6",
+        "14, 3, 8",
+        "13, 2, 11"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "5, 6, 13",
+          "correct": false,
+          "errorType": "tri-too-long"
+        },
+        {
+          "display": "10, 13, 2",
+          "correct": false,
+          "errorType": "tri-too-long"
+        },
+        {
+          "display": "14, 3, 16",
+          "correct": true
+        },
+        {
+          "display": "2, 6, 6",
+          "correct": true
+        },
+        {
+          "display": "14, 3, 8",
+          "correct": false,
+          "errorType": "tri-too-long"
+        },
+        {
+          "display": "13, 2, 11",
+          "correct": false,
+          "errorType": "tri-flat"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tri.inequality"
+      },
+      "tri-too-long": {
+        "key": "hint.tri-too-long"
+      },
+      "tri-flat": {
+        "key": "hint.tri-flat"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.inequality"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.selected"
+        },
+        "math": "(14, 3, 16),\\ (2, 6, 6)"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-classify/L3/golden/3/multi-select",
+    "generator": "geometry.triangle-classify",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "triangle",
+      "classification",
+      "isosceles",
+      "right-triangle",
+      "triangle-inequality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.A.2"
+    ],
+    "prompt": {
+      "key": "tri.inequality.3",
+      "params": {
+        "t": "triangle"
+      }
+    },
+    "params": {
+      "kind": "inequality",
+      "target": "triangle",
+      "options": [
+        "9, 15, 18",
+        "8, 7, 18",
+        "8, 14, 6",
+        "15, 3, 11",
+        "4, 6, 4",
+        "6, 2, 10"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "9, 15, 18",
+          "correct": true
+        },
+        {
+          "display": "8, 7, 18",
+          "correct": false,
+          "errorType": "tri-too-long"
+        },
+        {
+          "display": "8, 14, 6",
+          "correct": false,
+          "errorType": "tri-flat"
+        },
+        {
+          "display": "15, 3, 11",
+          "correct": false,
+          "errorType": "tri-too-long"
+        },
+        {
+          "display": "4, 6, 4",
+          "correct": true
+        },
+        {
+          "display": "6, 2, 10",
+          "correct": false,
+          "errorType": "tri-too-long"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tri.inequality"
+      },
+      "tri-too-long": {
+        "key": "hint.tri-too-long"
+      },
+      "tri-flat": {
+        "key": "hint.tri-flat"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.inequality"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.selected"
+        },
+        "math": "(9, 15, 18),\\ (4, 6, 4)"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-classify/L4/golden/1/multi-select",
+    "generator": "geometry.triangle-classify",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "triangle",
+      "classification",
+      "isosceles",
+      "right-triangle",
+      "triangle-inequality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.A.2"
+    ],
+    "prompt": {
+      "key": "tri.both.1",
+      "params": {
+        "a": "right",
+        "s": "scalene"
+      }
+    },
+    "params": {
+      "kind": "both",
+      "target": "right-scalene",
+      "options": [
+        "56°, 68°",
+        "90°, 69°",
+        "11°, 11°",
+        "45°, 90°",
+        "90°, 34°",
+        "62°, 90°"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "56°, 68°",
+          "correct": false,
+          "errorType": "tri-is-acute"
+        },
+        {
+          "display": "90°, 69°",
+          "correct": true
+        },
+        {
+          "display": "11°, 11°",
+          "correct": false,
+          "errorType": "tri-is-obtuse"
+        },
+        {
+          "display": "45°, 90°",
+          "correct": false,
+          "errorType": "tri-is-isosceles"
+        },
+        {
+          "display": "90°, 34°",
+          "correct": true
+        },
+        {
+          "display": "62°, 90°",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tri.both"
+      },
+      "tri-is-acute": {
+        "key": "hint.tri-is-acute"
+      },
+      "tri-is-obtuse": {
+        "key": "hint.tri-is-obtuse"
+      },
+      "tri-is-isosceles": {
+        "key": "hint.tri-is-isosceles"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.third"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.angle.right"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.side-from-angles.scalene"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.selected"
+        },
+        "math": "(90^\\circ, 69^\\circ),\\ (90^\\circ, 34^\\circ),\\ (62^\\circ, 90^\\circ)"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-classify/L4/golden/2/multi-select",
+    "generator": "geometry.triangle-classify",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "triangle",
+      "classification",
+      "isosceles",
+      "right-triangle",
+      "triangle-inequality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.A.2"
+    ],
+    "prompt": {
+      "key": "tri.both.3",
+      "params": {
+        "a": "acute",
+        "s": "scalene"
+      }
+    },
+    "params": {
+      "kind": "both",
+      "target": "acute-scalene",
+      "options": [
+        "14°, 149°",
+        "38°, 52°",
+        "18°, 133°",
+        "61°, 61°",
+        "70°, 85°",
+        "29°, 122°"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "14°, 149°",
+          "correct": false,
+          "errorType": "tri-is-obtuse"
+        },
+        {
+          "display": "38°, 52°",
+          "correct": false,
+          "errorType": "tri-is-right"
+        },
+        {
+          "display": "18°, 133°",
+          "correct": false,
+          "errorType": "tri-is-obtuse"
+        },
+        {
+          "display": "61°, 61°",
+          "correct": false,
+          "errorType": "tri-is-isosceles"
+        },
+        {
+          "display": "70°, 85°",
+          "correct": true
+        },
+        {
+          "display": "29°, 122°",
+          "correct": false,
+          "errorType": "tri-is-obtuse"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tri.both"
+      },
+      "tri-is-obtuse": {
+        "key": "hint.tri-is-obtuse"
+      },
+      "tri-is-right": {
+        "key": "hint.tri-is-right"
+      },
+      "tri-is-isosceles": {
+        "key": "hint.tri-is-isosceles"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.third"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.angle.acute"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.side-from-angles.scalene"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.selected"
+        },
+        "math": "(70^\\circ, 85^\\circ)"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-classify/L4/golden/3/multi-select",
+    "generator": "geometry.triangle-classify",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "triangle",
+      "classification",
+      "isosceles",
+      "right-triangle",
+      "triangle-inequality"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.A.2"
+    ],
+    "prompt": {
+      "key": "tri.both.1",
+      "params": {
+        "a": "obtuse",
+        "s": "scalene"
+      }
+    },
+    "params": {
+      "kind": "both",
+      "target": "obtuse-scalene",
+      "options": [
+        "28°, 28°",
+        "90°, 18°",
+        "106°, 20°",
+        "51°, 78°",
+        "19°, 131°",
+        "47°, 37°"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "28°, 28°",
+          "correct": false,
+          "errorType": "tri-is-isosceles"
+        },
+        {
+          "display": "90°, 18°",
+          "correct": false,
+          "errorType": "tri-is-right"
+        },
+        {
+          "display": "106°, 20°",
+          "correct": true
+        },
+        {
+          "display": "51°, 78°",
+          "correct": false,
+          "errorType": "tri-is-acute"
+        },
+        {
+          "display": "19°, 131°",
+          "correct": true
+        },
+        {
+          "display": "47°, 37°",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tri.both"
+      },
+      "tri-is-isosceles": {
+        "key": "hint.tri-is-isosceles"
+      },
+      "tri-is-right": {
+        "key": "hint.tri-is-right"
+      },
+      "tri-is-acute": {
+        "key": "hint.tri-is-acute"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.third"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.angle.obtuse"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.side-from-angles.scalene"
+        }
+      },
+      {
+        "message": {
+          "key": "tri.step.selected"
+        },
+        "math": "(106^\\circ, 20^\\circ),\\ (19^\\circ, 131^\\circ),\\ (47^\\circ, 37^\\circ)"
+      }
+    ]
+  }
+]

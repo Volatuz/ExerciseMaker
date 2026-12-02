@@ -1,0 +1,3162 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-pairs/L0/golden/1/open",
+    "generator": "geometry.angle-pairs",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "complementary",
+      "supplementary",
+      "vertical-angles"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.B.5"
+    ],
+    "prompt": {
+      "key": "apair.find.1"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.093,
+        "xMax": 5.923,
+        "yMin": -6.501,
+        "yMax": 1.593
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "apair.alt"
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -2.5,
+            "y": -4.33
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -0.954,
+            "y": -4.908
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 4.33,
+            "y": -2.5
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": -0.21,
+            "y": -0.364
+          },
+          "to": {
+            "x": 0.154,
+            "y": -0.574
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0.154,
+            "y": -0.574
+          },
+          "to": {
+            "x": 0.364,
+            "y": -0.21
+          },
+          "role": "label"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 240,
+          "to": 259,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.753,
+            "y": -2.014
+          },
+          "text": "19°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 19
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 259,
+          "to": 330,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.518,
+            "y": -1.137
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "start"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "complement",
+      "a": "19",
+      "rot": 240
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 71,
+        "den": 1
+      },
+      "display": "71",
+      "math": "71",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "19",
+        "math": "19",
+        "errorType": "apair-copied"
+      },
+      {
+        "display": "161",
+        "math": "161",
+        "errorType": "apair-used-supplement"
+      },
+      {
+        "display": "341",
+        "math": "341",
+        "errorType": "apair-full-turn"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.apair.complement"
+      },
+      "apair-copied": {
+        "key": "hint.apair-copied"
+      },
+      "apair-used-supplement": {
+        "key": "hint.apair-used-supplement"
+      },
+      "apair-full-turn": {
+        "key": "hint.apair-full-turn"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "apair.step.complement"
+        },
+        "math": "x=90^\\circ-19^\\circ=71^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-pairs/L0/golden/2/open",
+    "generator": "geometry.angle-pairs",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "complementary",
+      "supplementary",
+      "vertical-angles"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.B.5"
+    ],
+    "prompt": {
+      "key": "apair.find.3"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.386,
+        "xMax": 5.359,
+        "yMin": -6.216,
+        "yMax": 6.216
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "apair.alt"
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 2.5,
+            "y": -4.33
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 3.473,
+            "y": 3.597
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -2.5,
+            "y": 4.33
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 300,
+          "to": 46,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.241,
+            "y": -0.152
+          },
+          "text": "106°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 106
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 46,
+          "to": 120,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.189,
+            "y": 1.538
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "middle"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "supplement",
+      "a": "106",
+      "rot": 300
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 74,
+        "den": 1
+      },
+      "display": "74",
+      "math": "74",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "106",
+        "math": "106",
+        "errorType": "apair-copied"
+      },
+      {
+        "display": "254",
+        "math": "254",
+        "errorType": "apair-full-turn"
+      },
+      {
+        "display": "286",
+        "math": "286",
+        "errorType": "apair-added"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.apair.supplement"
+      },
+      "apair-copied": {
+        "key": "hint.apair-copied"
+      },
+      "apair-full-turn": {
+        "key": "hint.apair-full-turn"
+      },
+      "apair-added": {
+        "key": "hint.apair-added"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "apair.step.supplement"
+        },
+        "math": "x=180^\\circ-106^\\circ=74^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-pairs/L0/golden/3/open",
+    "generator": "geometry.angle-pairs",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "complementary",
+      "supplementary",
+      "vertical-angles"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.B.5"
+    ],
+    "prompt": {
+      "key": "apair.find.1"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.774,
+        "xMax": 6.31,
+        "yMin": -1.48,
+        "yMax": 6.31
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "apair.alt"
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 4.83,
+            "y": 1.294
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 1.71,
+            "y": 4.698
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -1.294,
+            "y": 4.83
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0.406,
+            "y": 0.109
+          },
+          "to": {
+            "x": 0.297,
+            "y": 0.514
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0.297,
+            "y": 0.514
+          },
+          "to": {
+            "x": -0.109,
+            "y": 0.406
+          },
+          "role": "label"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 15,
+          "to": 70,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.922,
+            "y": 0.844
+          },
+          "text": "55°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 55
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 70,
+          "to": 105,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.094,
+            "y": 2.148
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "middle"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "complement",
+      "a": "55",
+      "rot": 15
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 35,
+        "den": 1
+      },
+      "display": "35",
+      "math": "35",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "145",
+        "math": "145",
+        "errorType": "apair-added"
+      },
+      {
+        "display": "125",
+        "math": "125",
+        "errorType": "apair-used-supplement"
+      },
+      {
+        "display": "305",
+        "math": "305",
+        "errorType": "apair-full-turn"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.apair.complement"
+      },
+      "apair-added": {
+        "key": "hint.apair-added"
+      },
+      "apair-used-supplement": {
+        "key": "hint.apair-used-supplement"
+      },
+      "apair-full-turn": {
+        "key": "hint.apair-full-turn"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "apair.step.complement"
+        },
+        "math": "x=90^\\circ-55^\\circ=35^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-pairs/L1/golden/1/open",
+    "generator": "geometry.angle-pairs",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "complementary",
+      "supplementary",
+      "vertical-angles"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.B.5"
+    ],
+    "prompt": {
+      "key": "apair.find.3"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -5.731,
+        "xMax": 6.345,
+        "yMin": -6.547,
+        "yMax": 6.953
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "apair.alt"
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 4.33,
+            "y": -2.5
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0.782,
+            "y": 4.938
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -3.716,
+            "y": 3.346
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -2.113,
+            "y": -4.532
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 330,
+          "to": 81,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.128,
+            "y": 0.538
+          },
+          "text": "111°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 111
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 81,
+          "to": 138,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.517,
+            "y": 1.461
+          },
+          "text": "57°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 57
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 138,
+          "to": 245,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.225,
+            "y": -0.249
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 245,
+          "to": 330,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.466,
+            "y": -1.478
+          },
+          "text": "85°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 85
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "around",
+      "given": "57 85 111",
+      "rot": 330,
+      "order": "111 57 x 85"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 107,
+        "den": 1
+      },
+      "display": "107",
+      "math": "107",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "218",
+        "math": "218",
+        "errorType": "apair-forgot-one"
+      },
+      {
+        "display": "253",
+        "math": "253",
+        "errorType": "apair-copied-sum"
+      },
+      {
+        "display": "192",
+        "math": "192",
+        "errorType": "apair-forgot-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.apair.around"
+      },
+      "apair-forgot-one": {
+        "key": "hint.apair-forgot-one"
+      },
+      "apair-copied-sum": {
+        "key": "hint.apair-copied-sum"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "apair.step.around-sum"
+        },
+        "math": "57^\\circ+85^\\circ+111^\\circ=253^\\circ"
+      },
+      {
+        "message": {
+          "key": "apair.step.around"
+        },
+        "math": "x=360^\\circ-253^\\circ=107^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-pairs/L1/golden/2/open",
+    "generator": "geometry.angle-pairs",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "complementary",
+      "supplementary",
+      "vertical-angles"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.B.5"
+    ],
+    "prompt": {
+      "key": "apair.find.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -5.39,
+        "xMax": 5.39,
+        "yMin": -6.778,
+        "yMax": 5.39
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "apair.alt"
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -3.536,
+            "y": 3.536
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -3.536,
+            "y": -3.536
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -0.868,
+            "y": -4.924
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 3.536,
+            "y": -3.536
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 135,
+          "to": 225,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.25,
+            "y": 0
+          },
+          "text": "90°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 90
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 225,
+          "to": 260,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.993,
+            "y": -1.907
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 260,
+          "to": 315,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.466,
+            "y": -1.478
+          },
+          "text": "55°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 55
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "straight-two",
+      "a": "55",
+      "b": "90",
+      "rot": 135,
+      "order": "90 x 55"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 35,
+        "den": 1
+      },
+      "display": "35",
+      "math": "35",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "215",
+        "math": "215",
+        "errorType": "apair-full-turn"
+      },
+      {
+        "display": "125",
+        "math": "125",
+        "errorType": "apair-forgot-one"
+      },
+      {
+        "display": "145",
+        "math": "145",
+        "errorType": "apair-copied-sum"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.apair.straight-two"
+      },
+      "apair-full-turn": {
+        "key": "hint.apair-full-turn"
+      },
+      "apair-forgot-one": {
+        "key": "hint.apair-forgot-one"
+      },
+      "apair-copied-sum": {
+        "key": "hint.apair-copied-sum"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "apair.step.straight"
+        },
+        "math": "x=180^\\circ-55^\\circ-90^\\circ=35^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-pairs/L1/golden/3/open",
+    "generator": "geometry.angle-pairs",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "complementary",
+      "supplementary",
+      "vertical-angles"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.B.5"
+    ],
+    "prompt": {
+      "key": "apair.find.1"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.216,
+        "xMax": 6.216,
+        "yMin": -6.301,
+        "yMax": 4.386
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "apair.alt"
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -4.33,
+            "y": 2.5
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -4.193,
+            "y": -2.723
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -2.347,
+            "y": -4.415
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 4.33,
+            "y": -2.5
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 150,
+          "to": 213,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.25,
+            "y": -0.033
+          },
+          "text": "63°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 63
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 213,
+          "to": 242,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.453,
+            "y": -1.585
+          },
+          "text": "29°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 29
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 242,
+          "to": 330,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.427,
+            "y": -1.49
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "middle"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "straight-two",
+      "a": "63",
+      "b": "29",
+      "rot": 150,
+      "order": "63 29 x"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 88,
+        "den": 1
+      },
+      "display": "88",
+      "math": "88",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "117",
+        "math": "117",
+        "errorType": "apair-forgot-one"
+      },
+      {
+        "display": "151",
+        "math": "151",
+        "errorType": "apair-forgot-one"
+      },
+      {
+        "display": "92",
+        "math": "92",
+        "errorType": "apair-copied-sum"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.apair.straight-two"
+      },
+      "apair-forgot-one": {
+        "key": "hint.apair-forgot-one"
+      },
+      "apair-copied-sum": {
+        "key": "hint.apair-copied-sum"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "apair.step.straight"
+        },
+        "math": "x=180^\\circ-63^\\circ-29^\\circ=88^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-pairs/L2/golden/1/open",
+    "generator": "geometry.angle-pairs",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "complementary",
+      "supplementary",
+      "vertical-angles"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.B.5"
+    ],
+    "prompt": {
+      "key": "apair.find.1"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.862,
+        "xMax": 2.986,
+        "yMin": -6.94,
+        "yMax": 6.7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "apair.alt"
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -4.83,
+            "y": 1.294
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -2.5,
+            "y": -4.33
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0.954,
+            "y": -4.908
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -1.792,
+            "y": 4.668
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 165,
+          "to": 240,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.155,
+            "y": -0.478
+          },
+          "text": "75°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 75
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 240,
+          "to": 281,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.355,
+            "y": -2.121
+          },
+          "text": "41°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 41
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 281,
+          "to": 111,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.202,
+            "y": 0.345
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "start"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 111,
+          "to": 165,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.929,
+            "y": 0.836
+          },
+          "text": "54°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 54
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "around",
+      "given": "75 54 41",
+      "rot": 165,
+      "order": "75 41 x 54"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 190,
+        "den": 1
+      },
+      "display": "190",
+      "math": "190",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "231",
+        "math": "231",
+        "errorType": "apair-forgot-one"
+      },
+      {
+        "display": "170",
+        "math": "170",
+        "errorType": "apair-copied-sum"
+      },
+      {
+        "display": "244",
+        "math": "244",
+        "errorType": "apair-forgot-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.apair.around"
+      },
+      "apair-forgot-one": {
+        "key": "hint.apair-forgot-one"
+      },
+      "apair-copied-sum": {
+        "key": "hint.apair-copied-sum"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "apair.step.around-sum"
+        },
+        "math": "75^\\circ+54^\\circ+41^\\circ=170^\\circ"
+      },
+      {
+        "message": {
+          "key": "apair.step.around"
+        },
+        "math": "x=360^\\circ-170^\\circ=190^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-pairs/L2/golden/2/open",
+    "generator": "geometry.angle-pairs",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "complementary",
+      "supplementary",
+      "vertical-angles"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.B.5"
+    ],
+    "prompt": {
+      "key": "apair.find.3"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.316,
+        "xMax": 6.56,
+        "yMin": -6.265,
+        "yMax": 6.222
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "apair.alt"
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 2.5,
+            "y": 4.33
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -2.424,
+            "y": -4.373
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 4.668,
+            "y": -1.792
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 60,
+          "to": 241,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.088,
+            "y": 0.616
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 241,
+          "to": 339,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.53,
+            "y": -1.457
+          },
+          "text": "98°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 98
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 339,
+          "to": 60,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.178,
+            "y": 0.417
+          },
+          "text": "81°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 81
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "around",
+      "given": "81 98",
+      "rot": 60,
+      "order": "x 98 81"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 181,
+        "den": 1
+      },
+      "display": "181",
+      "math": "181",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "91",
+        "math": "91",
+        "errorType": "apair-arithmetic-turn"
+      },
+      {
+        "display": "262",
+        "math": "262",
+        "errorType": "apair-forgot-one"
+      },
+      {
+        "display": "179",
+        "math": "179",
+        "errorType": "apair-copied-sum"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.apair.around"
+      },
+      "apair-arithmetic-turn": {
+        "key": "hint.apair-arithmetic-turn"
+      },
+      "apair-forgot-one": {
+        "key": "hint.apair-forgot-one"
+      },
+      "apair-copied-sum": {
+        "key": "hint.apair-copied-sum"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "apair.step.around-sum"
+        },
+        "math": "81^\\circ+98^\\circ=179^\\circ"
+      },
+      {
+        "message": {
+          "key": "apair.step.around"
+        },
+        "math": "x=360^\\circ-179^\\circ=181^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-pairs/L2/golden/3/open",
+    "generator": "geometry.angle-pairs",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "complementary",
+      "supplementary",
+      "vertical-angles"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.B.5"
+    ],
+    "prompt": {
+      "key": "apair.find.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.924,
+        "xMax": 6.706,
+        "yMin": -6.492,
+        "yMax": 6.254
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "apair.alt"
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 2.5,
+            "y": 4.33
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 2.034,
+            "y": -4.568
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 4.782,
+            "y": -1.462
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 60,
+          "to": 294,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.248,
+            "y": 0.065
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 294,
+          "to": 343,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.936,
+            "y": -0.828
+          },
+          "text": "49°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 49
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 343,
+          "to": 60,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.163,
+            "y": 0.458
+          },
+          "text": "77°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 77
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "around",
+      "given": "49 77",
+      "rot": 60,
+      "order": "x 49 77"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 234,
+        "den": 1
+      },
+      "display": "234",
+      "math": "234",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "311",
+        "math": "311",
+        "errorType": "apair-forgot-one"
+      },
+      {
+        "display": "283",
+        "math": "283",
+        "errorType": "apair-forgot-one"
+      },
+      {
+        "display": "126",
+        "math": "126",
+        "errorType": "apair-copied-sum"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.apair.around"
+      },
+      "apair-forgot-one": {
+        "key": "hint.apair-forgot-one"
+      },
+      "apair-copied-sum": {
+        "key": "hint.apair-copied-sum"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "apair.step.around-sum"
+        },
+        "math": "49^\\circ+77^\\circ=126^\\circ"
+      },
+      {
+        "message": {
+          "key": "apair.step.around"
+        },
+        "math": "x=360^\\circ-126^\\circ=234^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-pairs/L3/golden/1/open",
+    "generator": "geometry.angle-pairs",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "complementary",
+      "supplementary",
+      "vertical-angles"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.B.5"
+    ],
+    "prompt": {
+      "key": "apair.find.1"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.34,
+        "xMax": 6.815,
+        "yMin": -6.876,
+        "yMax": 6.876
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "apair.alt"
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -1.294,
+            "y": -4.83
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 4.769,
+            "y": -1.504
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 1.294,
+            "y": 4.83
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 255,
+          "to": 342.5,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.601,
+            "y": -1.096
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "start"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 342.5,
+          "to": 75,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.096,
+            "y": 0.601
+          },
+          "text": "92.5°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 92.5
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "supplement",
+      "a": "92.5",
+      "rot": 255
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 175,
+        "den": 2
+      },
+      "display": "87.5",
+      "math": "87.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "272.5",
+        "math": "272.5",
+        "errorType": "apair-added"
+      },
+      {
+        "display": "267.5",
+        "math": "267.5",
+        "errorType": "apair-full-turn"
+      },
+      {
+        "display": "92.5",
+        "math": "92.5",
+        "errorType": "apair-copied"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.apair.supplement"
+      },
+      "apair-added": {
+        "key": "hint.apair-added"
+      },
+      "apair-full-turn": {
+        "key": "hint.apair-full-turn"
+      },
+      "apair-copied": {
+        "key": "hint.apair-copied"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "apair.step.supplement"
+        },
+        "math": "x=180^\\circ-92.5^\\circ=87.5^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-pairs/L3/golden/2/open",
+    "generator": "geometry.angle-pairs",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "complementary",
+      "supplementary",
+      "vertical-angles"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.B.5"
+    ],
+    "prompt": {
+      "key": "apair.find.1"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.876,
+        "xMax": 6.876,
+        "yMin": -6.263,
+        "yMax": 3.34
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "apair.alt"
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -4.83,
+            "y": -1.294
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -2.686,
+            "y": -4.217
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 4.83,
+            "y": 1.294
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 195,
+          "to": 237.5,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.734,
+            "y": -1.271
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 237.5,
+          "to": 15,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.739,
+            "y": -1.008
+          },
+          "text": "137.5°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 137.5
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "supplement",
+      "a": "137.5",
+      "rot": 195
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 85,
+        "den": 2
+      },
+      "display": "42.5",
+      "math": "42.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "222.5",
+        "math": "222.5",
+        "errorType": "apair-full-turn"
+      },
+      {
+        "display": "137.5",
+        "math": "137.5",
+        "errorType": "apair-copied"
+      },
+      {
+        "display": "317.5",
+        "math": "317.5",
+        "errorType": "apair-added"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.apair.supplement"
+      },
+      "apair-full-turn": {
+        "key": "hint.apair-full-turn"
+      },
+      "apair-copied": {
+        "key": "hint.apair-copied"
+      },
+      "apair-added": {
+        "key": "hint.apair-added"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "apair.step.supplement"
+        },
+        "math": "x=180^\\circ-137.5^\\circ=42.5^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-pairs/L3/golden/3/open",
+    "generator": "geometry.angle-pairs",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "complementary",
+      "supplementary",
+      "vertical-angles"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.B.5"
+    ],
+    "prompt": {
+      "key": "apair.find.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.3,
+        "xMax": 6.3,
+        "yMin": -6.3,
+        "yMax": 1.3
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "apair.alt"
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0,
+            "y": -5
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 2.904,
+            "y": -4.071
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 5,
+            "y": 0
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": -0.42
+          },
+          "to": {
+            "x": 0.42,
+            "y": -0.42
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0.42,
+            "y": -0.42
+          },
+          "to": {
+            "x": 0.42,
+            "y": 0
+          },
+          "role": "label"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 270,
+          "to": 305.5,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.655,
+            "y": -2.048
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "middle"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 305.5,
+          "to": 0,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.111,
+            "y": -0.572
+          },
+          "text": "54.5°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 54.5
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "complement",
+      "a": "54.5",
+      "rot": 270
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 71,
+        "den": 2
+      },
+      "display": "35.5",
+      "math": "35.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "125.5",
+        "math": "125.5",
+        "errorType": "apair-used-supplement"
+      },
+      {
+        "display": "54.5",
+        "math": "54.5",
+        "errorType": "apair-copied"
+      },
+      {
+        "display": "305.5",
+        "math": "305.5",
+        "errorType": "apair-full-turn"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.apair.complement"
+      },
+      "apair-used-supplement": {
+        "key": "hint.apair-used-supplement"
+      },
+      "apair-copied": {
+        "key": "hint.apair-copied"
+      },
+      "apair-full-turn": {
+        "key": "hint.apair-full-turn"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "apair.step.complement"
+        },
+        "math": "x=90^\\circ-54.5^\\circ=35.5^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-pairs/L4/golden/1/open",
+    "generator": "geometry.angle-pairs",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "complementary",
+      "supplementary",
+      "vertical-angles"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.B.5"
+    ],
+    "prompt": {
+      "key": "apair.find.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.407,
+        "xMax": 6.901,
+        "yMin": -7.069,
+        "yMax": 6.889
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "apair.alt"
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 4.83,
+            "y": 1.294
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -1.336,
+            "y": 4.818
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -0.131,
+            "y": -4.998
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 15,
+          "to": 105.5,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.62,
+            "y": 1.085
+          },
+          "text": "90.5°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 90.5
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 105.5,
+          "to": 268.5,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.241,
+            "y": -0.152
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 268.5,
+          "to": 15,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.982,
+            "y": -0.774
+          },
+          "text": "106.5°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 106.5
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "around",
+      "given": "106.5 90.5",
+      "rot": 15,
+      "order": "90.5 x 106.5"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 163,
+        "den": 1
+      },
+      "display": "163",
+      "math": "163",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "73",
+        "math": "73",
+        "errorType": "apair-arithmetic-turn"
+      },
+      {
+        "display": "269.5",
+        "math": "269.5",
+        "errorType": "apair-forgot-one"
+      },
+      {
+        "display": "253.5",
+        "math": "253.5",
+        "errorType": "apair-forgot-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.apair.around"
+      },
+      "apair-arithmetic-turn": {
+        "key": "hint.apair-arithmetic-turn"
+      },
+      "apair-forgot-one": {
+        "key": "hint.apair-forgot-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "apair.step.around-sum"
+        },
+        "math": "106.5^\\circ+90.5^\\circ=197^\\circ"
+      },
+      {
+        "message": {
+          "key": "apair.step.around"
+        },
+        "math": "x=360^\\circ-197^\\circ=163^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-pairs/L4/golden/2/open",
+    "generator": "geometry.angle-pairs",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "complementary",
+      "supplementary",
+      "vertical-angles"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.B.5"
+    ],
+    "prompt": {
+      "key": "apair.find.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.746,
+        "xMax": 6.866,
+        "yMin": -6.734,
+        "yMax": 6.936
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "apair.alt"
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 4.83,
+            "y": -1.294
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -0.997,
+            "y": 4.9
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -1.71,
+            "y": -4.698
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 345,
+          "to": 101.5,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.91,
+            "y": 0.856
+          },
+          "text": "116.5°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 116.5
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 101.5,
+          "to": 250,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.247,
+            "y": 0.093
+          },
+          "text": "148.5°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 148.5
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.9,
+          "from": 250,
+          "to": 345,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.577,
+            "y": -1.109
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "start"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "around",
+      "given": "148.5 116.5",
+      "rot": 345,
+      "order": "116.5 148.5 x"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 95,
+        "den": 1
+      },
+      "display": "95",
+      "math": "95",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "265",
+        "math": "265",
+        "errorType": "apair-copied-sum"
+      },
+      {
+        "display": "243.5",
+        "math": "243.5",
+        "errorType": "apair-forgot-one"
+      },
+      {
+        "display": "211.5",
+        "math": "211.5",
+        "errorType": "apair-forgot-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.apair.around"
+      },
+      "apair-copied-sum": {
+        "key": "hint.apair-copied-sum"
+      },
+      "apair-forgot-one": {
+        "key": "hint.apair-forgot-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "apair.step.around-sum"
+        },
+        "math": "148.5^\\circ+116.5^\\circ=265^\\circ"
+      },
+      {
+        "message": {
+          "key": "apair.step.around"
+        },
+        "math": "x=360^\\circ-265^\\circ=95^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-pairs/L4/golden/3/open",
+    "generator": "geometry.angle-pairs",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "complementary",
+      "supplementary",
+      "vertical-angles"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.7.G.B.5"
+    ],
+    "prompt": {
+      "key": "apair.diff.3",
+      "params": {
+        "type": "supplementary",
+        "which": "smaller",
+        "d": "155"
+      }
+    },
+    "params": {
+      "kind": "difference",
+      "type": "supplementary",
+      "which": "smaller",
+      "d": "155"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 25,
+        "den": 2
+      },
+      "display": "12.5",
+      "math": "12.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "245",
+        "math": "245",
+        "errorType": "apair-diff-whole-difference"
+      },
+      {
+        "display": "25",
+        "math": "25",
+        "errorType": "apair-diff-not-halved"
+      },
+      {
+        "display": "167.5",
+        "math": "167.5",
+        "errorType": "apair-diff-other"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.apair.difference"
+      },
+      "apair-diff-whole-difference": {
+        "key": "hint.apair-diff-whole-difference"
+      },
+      "apair-diff-not-halved": {
+        "key": "hint.apair-diff-not-halved"
+      },
+      "apair-diff-other": {
+        "key": "hint.apair-diff-other"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "apair.step.diff-larger"
+        },
+        "math": "\\frac{180^\\circ+155^\\circ}{2}=167.5^\\circ"
+      },
+      {
+        "message": {
+          "key": "apair.step.diff-smaller"
+        },
+        "math": "180^\\circ-167.5^\\circ=12.5^\\circ"
+      }
+    ]
+  }
+]

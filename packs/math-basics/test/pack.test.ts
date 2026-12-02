@@ -22,10 +22,12 @@ import { numbersExtraCases } from "./cases/numbers-extra.js";
 import { ratiosCases } from "./cases/ratios.js";
 import { measuresExtraCases } from "./cases/measures-extra.js";
 import { geometryExtraCases } from "./cases/geometry-extra.js";
+import { geometryAnglesCases } from "./cases/geometry-angles.js";
+import { geometryShapesCases } from "./cases/geometry-shapes.js";
 import { catalog } from "./harness.js";
 import { extraCases } from "./cases/extra.js";
 
-const allCases = [...coreCases, ...integerCases, ...fractionCases, ...decimalCases, ...measureCases, ...geometryCases, ...moreCases, ...numberTheoryCases, ...setCases, ...appliedCases, ...figureCases, ...graphCases, ...extraCases, ...numbersExtraCases, ...ratiosCases, ...measuresExtraCases, ...geometryExtraCases];
+const allCases = [...coreCases, ...integerCases, ...fractionCases, ...decimalCases, ...measureCases, ...geometryCases, ...moreCases, ...numberTheoryCases, ...setCases, ...appliedCases, ...figureCases, ...graphCases, ...extraCases, ...numbersExtraCases, ...ratiosCases, ...measuresExtraCases, ...geometryExtraCases, ...geometryAnglesCases, ...geometryShapesCases];
 
 describe("taxonomy", () => {
   const listed = pack.taxonomy.flatMap((a) => a.subtopics.flatMap((s) => s.generators));

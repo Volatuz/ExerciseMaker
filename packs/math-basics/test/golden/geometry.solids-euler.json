@@ -1,0 +1,1752 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "geometry.solids-euler/L0/golden/1/open",
+    "generator": "geometry.solids-euler",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "solids",
+      "polyhedra",
+      "faces-edges-vertices",
+      "euler-formula",
+      "prism",
+      "pyramid"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.G.A.4"
+    ],
+    "prompt": {
+      "key": "solid.count-drawn.3",
+      "params": {
+        "solid": "prism",
+        "n": 4,
+        "what": "vertices"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.767,
+        "xMax": 3.767,
+        "yMin": -2.296,
+        "yMax": 6.696
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "solid.alt-prism"
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -2.298,
+            "y": -0.694
+          },
+          "to": {
+            "x": 1.928,
+            "y": -0.827
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.928,
+            "y": -0.827
+          },
+          "to": {
+            "x": 2.298,
+            "y": 0.694
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.298,
+            "y": 0.694
+          },
+          "to": {
+            "x": -1.928,
+            "y": 0.827
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": -1.928,
+            "y": 0.827
+          },
+          "to": {
+            "x": -2.298,
+            "y": -0.694
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": -2.298,
+            "y": 3.706
+          },
+          "to": {
+            "x": 1.928,
+            "y": 3.573
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.928,
+            "y": 3.573
+          },
+          "to": {
+            "x": 2.298,
+            "y": 5.094
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.298,
+            "y": 5.094
+          },
+          "to": {
+            "x": -1.928,
+            "y": 5.227
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": -1.928,
+            "y": 5.227
+          },
+          "to": {
+            "x": -2.298,
+            "y": 3.706
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": -2.298,
+            "y": -0.694
+          },
+          "to": {
+            "x": -2.298,
+            "y": 3.706
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.928,
+            "y": -0.827
+          },
+          "to": {
+            "x": 1.928,
+            "y": 3.573
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.298,
+            "y": 0.694
+          },
+          "to": {
+            "x": 2.298,
+            "y": 5.094
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": -1.928,
+            "y": 0.827
+          },
+          "to": {
+            "x": -1.928,
+            "y": 5.227
+          },
+          "role": "shape",
+          "dashed": true
+        }
+      ]
+    },
+    "params": {
+      "kind": "prism",
+      "n": 4,
+      "what": "vertices",
+      "rot": 220
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 1
+      },
+      "display": "8",
+      "math": "8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "solid-other-solid"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "solid-counted-edges"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "solid-counted-faces"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.solid.prism"
+      },
+      "solid-other-solid": {
+        "key": "hint.solid-other-solid"
+      },
+      "solid-counted-edges": {
+        "key": "hint.solid-counted-edges"
+      },
+      "solid-counted-faces": {
+        "key": "hint.solid-counted-faces"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "solid.step.prism-vertices",
+          "params": {
+            "n": 4
+          }
+        },
+        "math": "2\\cdot 4=8"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.solids-euler/L0/golden/2/open",
+    "generator": "geometry.solids-euler",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "solids",
+      "polyhedra",
+      "faces-edges-vertices",
+      "euler-formula",
+      "prism",
+      "pyramid"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.G.A.4"
+    ],
+    "prompt": {
+      "key": "solid.count-drawn.3",
+      "params": {
+        "solid": "prism",
+        "n": 3,
+        "what": "faces"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.194,
+        "xMax": 3.932,
+        "yMin": -2.094,
+        "yMax": 6.951
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "solid.alt-prism"
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -2.719,
+            "y": -0.456
+          },
+          "to": {
+            "x": 2.457,
+            "y": -0.619
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.457,
+            "y": -0.619
+          },
+          "to": {
+            "x": 0.261,
+            "y": 1.076
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0.261,
+            "y": 1.076
+          },
+          "to": {
+            "x": -2.719,
+            "y": -0.456
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": -2.719,
+            "y": 3.944
+          },
+          "to": {
+            "x": 2.457,
+            "y": 3.781
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.457,
+            "y": 3.781
+          },
+          "to": {
+            "x": 0.261,
+            "y": 5.476
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0.261,
+            "y": 5.476
+          },
+          "to": {
+            "x": -2.719,
+            "y": 3.944
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": -2.719,
+            "y": -0.456
+          },
+          "to": {
+            "x": -2.719,
+            "y": 3.944
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.457,
+            "y": -0.619
+          },
+          "to": {
+            "x": 2.457,
+            "y": 3.781
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0.261,
+            "y": 1.076
+          },
+          "to": {
+            "x": 0.261,
+            "y": 5.476
+          },
+          "role": "shape",
+          "dashed": true
+        }
+      ]
+    },
+    "params": {
+      "kind": "prism",
+      "n": 3,
+      "what": "faces",
+      "rot": 205
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 1
+      },
+      "display": "5",
+      "math": "5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "solid-other-solid"
+      },
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "solid-counted-edges"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "solid-counted-vertices"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.solid.prism"
+      },
+      "solid-other-solid": {
+        "key": "hint.solid-other-solid"
+      },
+      "solid-counted-edges": {
+        "key": "hint.solid-counted-edges"
+      },
+      "solid-counted-vertices": {
+        "key": "hint.solid-counted-vertices"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "solid.step.prism-faces",
+          "params": {
+            "n": 3
+          }
+        },
+        "math": "3+2=5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.solids-euler/L0/golden/3/open",
+    "generator": "geometry.solids-euler",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "solids",
+      "polyhedra",
+      "faces-edges-vertices",
+      "euler-formula",
+      "prism",
+      "pyramid"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.G.A.4"
+    ],
+    "prompt": {
+      "key": "solid.count-drawn.1",
+      "params": {
+        "solid": "pyramid",
+        "n": 3,
+        "what": "edges"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.492,
+        "xMax": 4.269,
+        "yMin": -2.414,
+        "yMax": 5.771
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "solid.alt-pyramid"
+      },
+      "elements": [
+        {
+          "type": "segment",
+          "from": {
+            "x": -0.776,
+            "y": -1.043
+          },
+          "to": {
+            "x": 2.898,
+            "y": 0.28
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.898,
+            "y": 0.28
+          },
+          "to": {
+            "x": -2.121,
+            "y": 0.764
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": -2.121,
+            "y": 0.764
+          },
+          "to": {
+            "x": -0.776,
+            "y": -1.043
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": -0.776,
+            "y": -1.043
+          },
+          "to": {
+            "x": 0,
+            "y": 4.4
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.898,
+            "y": 0.28
+          },
+          "to": {
+            "x": 0,
+            "y": 4.4
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": -2.121,
+            "y": 0.764
+          },
+          "to": {
+            "x": 0,
+            "y": 4.4
+          },
+          "role": "shape"
+        }
+      ]
+    },
+    "params": {
+      "kind": "pyramid",
+      "n": 3,
+      "what": "edges",
+      "rot": 255
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 1
+      },
+      "display": "6",
+      "math": "6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "solid-other-solid"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "solid-counted-vertices"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "solid-base-sides"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.solid.pyramid"
+      },
+      "solid-other-solid": {
+        "key": "hint.solid-other-solid"
+      },
+      "solid-counted-vertices": {
+        "key": "hint.solid-counted-vertices"
+      },
+      "solid-base-sides": {
+        "key": "hint.solid-base-sides"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "solid.step.pyramid-edges",
+          "params": {
+            "n": 3
+          }
+        },
+        "math": "2\\cdot 3=6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.solids-euler/L1/golden/1/open",
+    "generator": "geometry.solids-euler",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "solids",
+      "polyhedra",
+      "faces-edges-vertices",
+      "euler-formula",
+      "prism",
+      "pyramid"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.G.A.4"
+    ],
+    "prompt": {
+      "key": "solid.count.1",
+      "params": {
+        "solid": "prism",
+        "n": 3,
+        "what": "vertices"
+      }
+    },
+    "params": {
+      "kind": "prism",
+      "n": 3,
+      "what": "vertices"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 1
+      },
+      "display": "6",
+      "math": "6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "solid-other-solid"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "solid-counted-faces"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "solid-base-sides"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.solid.prism"
+      },
+      "solid-other-solid": {
+        "key": "hint.solid-other-solid"
+      },
+      "solid-counted-faces": {
+        "key": "hint.solid-counted-faces"
+      },
+      "solid-base-sides": {
+        "key": "hint.solid-base-sides"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "solid.step.prism-vertices",
+          "params": {
+            "n": 3
+          }
+        },
+        "math": "2\\cdot 3=6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.solids-euler/L1/golden/2/open",
+    "generator": "geometry.solids-euler",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "solids",
+      "polyhedra",
+      "faces-edges-vertices",
+      "euler-formula",
+      "prism",
+      "pyramid"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.G.A.4"
+    ],
+    "prompt": {
+      "key": "solid.count.1",
+      "params": {
+        "solid": "pyramid",
+        "n": 6,
+        "what": "edges"
+      }
+    },
+    "params": {
+      "kind": "pyramid",
+      "n": 6,
+      "what": "edges"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 12,
+        "den": 1
+      },
+      "display": "12",
+      "math": "12",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "solid-counted-vertices"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "solid-base-sides"
+      },
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "solid-other-solid"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.solid.pyramid"
+      },
+      "solid-counted-vertices": {
+        "key": "hint.solid-counted-vertices"
+      },
+      "solid-base-sides": {
+        "key": "hint.solid-base-sides"
+      },
+      "solid-other-solid": {
+        "key": "hint.solid-other-solid"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "solid.step.pyramid-edges",
+          "params": {
+            "n": 6
+          }
+        },
+        "math": "2\\cdot 6=12"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.solids-euler/L1/golden/3/open",
+    "generator": "geometry.solids-euler",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "solids",
+      "polyhedra",
+      "faces-edges-vertices",
+      "euler-formula",
+      "prism",
+      "pyramid"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.G.A.4"
+    ],
+    "prompt": {
+      "key": "solid.count.1",
+      "params": {
+        "solid": "pyramid",
+        "n": 8,
+        "what": "faces"
+      }
+    },
+    "params": {
+      "kind": "pyramid",
+      "n": 8,
+      "what": "faces"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 9,
+        "den": 1
+      },
+      "display": "9",
+      "math": "9",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "solid-base-sides"
+      },
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "solid-counted-edges"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "solid-other-solid"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.solid.pyramid"
+      },
+      "solid-base-sides": {
+        "key": "hint.solid-base-sides"
+      },
+      "solid-counted-edges": {
+        "key": "hint.solid-counted-edges"
+      },
+      "solid-other-solid": {
+        "key": "hint.solid-other-solid"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "solid.step.pyramid-faces",
+          "params": {
+            "n": 8
+          }
+        },
+        "math": "8+1=9"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.solids-euler/L2/golden/1/open",
+    "generator": "geometry.solids-euler",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "solids",
+      "polyhedra",
+      "faces-edges-vertices",
+      "euler-formula",
+      "prism",
+      "pyramid"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.G.A.4"
+    ],
+    "prompt": {
+      "key": "solid.euler-edges.3",
+      "params": {
+        "F": 11,
+        "V": 11,
+        "E": 20
+      }
+    },
+    "params": {
+      "kind": "euler",
+      "what": "edges",
+      "F": 11,
+      "V": 11,
+      "E": "?"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 20,
+        "den": 1
+      },
+      "display": "20",
+      "math": "20",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "24",
+        "math": "24",
+        "errorType": "euler-sign"
+      },
+      {
+        "display": "22",
+        "math": "22",
+        "errorType": "euler-forgot-2"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "euler-subtracted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.solid.euler"
+      },
+      "euler-sign": {
+        "key": "hint.euler-sign"
+      },
+      "euler-forgot-2": {
+        "key": "hint.euler-forgot-2"
+      },
+      "euler-subtracted": {
+        "key": "hint.euler-subtracted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "solid.step.euler"
+        }
+      },
+      {
+        "message": {
+          "key": "solid.step.euler-edges"
+        },
+        "math": "11+11-2=20"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.solids-euler/L2/golden/2/open",
+    "generator": "geometry.solids-euler",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "solids",
+      "polyhedra",
+      "faces-edges-vertices",
+      "euler-formula",
+      "prism",
+      "pyramid"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.G.A.4"
+    ],
+    "prompt": {
+      "key": "solid.euler-vertices.3",
+      "params": {
+        "F": 62,
+        "V": 60,
+        "E": 120
+      }
+    },
+    "params": {
+      "kind": "euler",
+      "what": "vertices",
+      "F": 62,
+      "V": "?",
+      "E": 120
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 60,
+        "den": 1
+      },
+      "display": "60",
+      "math": "60",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "180",
+        "math": "180",
+        "errorType": "euler-added"
+      },
+      {
+        "display": "58",
+        "math": "58",
+        "errorType": "euler-forgot-2"
+      },
+      {
+        "display": "56",
+        "math": "56",
+        "errorType": "euler-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.solid.euler"
+      },
+      "euler-added": {
+        "key": "hint.euler-added"
+      },
+      "euler-forgot-2": {
+        "key": "hint.euler-forgot-2"
+      },
+      "euler-sign": {
+        "key": "hint.euler-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "solid.step.euler"
+        }
+      },
+      {
+        "message": {
+          "key": "solid.step.euler-vertices"
+        },
+        "math": "2+120-62=60"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.solids-euler/L2/golden/3/open",
+    "generator": "geometry.solids-euler",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "solids",
+      "polyhedra",
+      "faces-edges-vertices",
+      "euler-formula",
+      "prism",
+      "pyramid"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.G.A.4"
+    ],
+    "prompt": {
+      "key": "solid.euler-edges.1",
+      "params": {
+        "F": 5,
+        "V": 6,
+        "E": 9
+      }
+    },
+    "params": {
+      "kind": "euler",
+      "what": "edges",
+      "F": 5,
+      "V": 6,
+      "E": "?"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 9,
+        "den": 1
+      },
+      "display": "9",
+      "math": "9",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "euler-sign"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "euler-subtracted"
+      },
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "euler-forgot-2"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.solid.euler"
+      },
+      "euler-sign": {
+        "key": "hint.euler-sign"
+      },
+      "euler-subtracted": {
+        "key": "hint.euler-subtracted"
+      },
+      "euler-forgot-2": {
+        "key": "hint.euler-forgot-2"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "solid.step.euler"
+        }
+      },
+      {
+        "message": {
+          "key": "solid.step.euler-edges"
+        },
+        "math": "5+6-2=9"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.solids-euler/L3/golden/1/open",
+    "generator": "geometry.solids-euler",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "solids",
+      "polyhedra",
+      "faces-edges-vertices",
+      "euler-formula",
+      "prism",
+      "pyramid"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.G.A.4"
+    ],
+    "prompt": {
+      "key": "solid.inverse.1",
+      "params": {
+        "solid": "pyramid",
+        "g": 32,
+        "from": "edges",
+        "to": "sides"
+      }
+    },
+    "params": {
+      "kind": "pyramid-inverse",
+      "from": "edges",
+      "g": 32,
+      "to": "sides"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 16,
+        "den": 1
+      },
+      "display": "16",
+      "math": "16",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "17",
+        "math": "17",
+        "errorType": "solid-off-by-one"
+      },
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "solid-off-by-one"
+      },
+      {
+        "display": "32",
+        "math": "32",
+        "errorType": "solid-given-as-base"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.solid.pyramid-inverse"
+      },
+      "solid-off-by-one": {
+        "key": "hint.solid-off-by-one"
+      },
+      "solid-given-as-base": {
+        "key": "hint.solid-given-as-base"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "solid.step.find-n"
+        },
+        "math": "2\\cdot n=32\\ \\Rightarrow\\ n=16"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.solids-euler/L3/golden/2/open",
+    "generator": "geometry.solids-euler",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "solids",
+      "polyhedra",
+      "faces-edges-vertices",
+      "euler-formula",
+      "prism",
+      "pyramid"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.G.A.4"
+    ],
+    "prompt": {
+      "key": "solid.inverse.1",
+      "params": {
+        "solid": "prism",
+        "g": 24,
+        "from": "vertices",
+        "to": "faces"
+      }
+    },
+    "params": {
+      "kind": "prism-inverse",
+      "from": "vertices",
+      "g": 24,
+      "to": "faces"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 14,
+        "den": 1
+      },
+      "display": "14",
+      "math": "14",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "25",
+        "math": "25",
+        "errorType": "solid-other-solid"
+      },
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "solid-off-by-one"
+      },
+      {
+        "display": "26",
+        "math": "26",
+        "errorType": "solid-given-as-base"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.solid.prism-inverse"
+      },
+      "solid-other-solid": {
+        "key": "hint.solid-other-solid"
+      },
+      "solid-off-by-one": {
+        "key": "hint.solid-off-by-one"
+      },
+      "solid-given-as-base": {
+        "key": "hint.solid-given-as-base"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "solid.step.find-n"
+        },
+        "math": "2\\cdot n=24\\ \\Rightarrow\\ n=12"
+      },
+      {
+        "message": {
+          "key": "solid.step.prism-faces",
+          "params": {
+            "n": 12
+          }
+        },
+        "math": "12+2=14"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.solids-euler/L3/golden/3/open",
+    "generator": "geometry.solids-euler",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "solids",
+      "polyhedra",
+      "faces-edges-vertices",
+      "euler-formula",
+      "prism",
+      "pyramid"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.G.A.4"
+    ],
+    "prompt": {
+      "key": "solid.inverse.1",
+      "params": {
+        "solid": "prism",
+        "g": 30,
+        "from": "edges",
+        "to": "vertices"
+      }
+    },
+    "params": {
+      "kind": "prism-inverse",
+      "from": "edges",
+      "g": 30,
+      "to": "vertices"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 20,
+        "den": 1
+      },
+      "display": "20",
+      "math": "20",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "solid-other-solid"
+      },
+      {
+        "display": "60",
+        "math": "60",
+        "errorType": "solid-given-as-base"
+      },
+      {
+        "display": "22",
+        "math": "22",
+        "errorType": "solid-off-by-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.solid.prism-inverse"
+      },
+      "solid-other-solid": {
+        "key": "hint.solid-other-solid"
+      },
+      "solid-given-as-base": {
+        "key": "hint.solid-given-as-base"
+      },
+      "solid-off-by-one": {
+        "key": "hint.solid-off-by-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "solid.step.find-n"
+        },
+        "math": "3\\cdot n=30\\ \\Rightarrow\\ n=10"
+      },
+      {
+        "message": {
+          "key": "solid.step.prism-vertices",
+          "params": {
+            "n": 10
+          }
+        },
+        "math": "2\\cdot 10=20"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.solids-euler/L4/golden/1/open",
+    "generator": "geometry.solids-euler",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "solids",
+      "polyhedra",
+      "faces-edges-vertices",
+      "euler-formula",
+      "prism",
+      "pyramid"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.G.A.4"
+    ],
+    "prompt": {
+      "key": "solid.faces2-edges.2",
+      "params": {
+        "c1": 1,
+        "s1": 5,
+        "c2": 5,
+        "s2": 3
+      }
+    },
+    "params": {
+      "kind": "faces",
+      "what": "edges",
+      "faces": "1x5 5x3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 10,
+        "den": 1
+      },
+      "display": "10",
+      "math": "10",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "euler-forgot-2"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "euler-edges-not-halved"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "solid-counted-faces"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.solid.faces"
+      },
+      "euler-forgot-2": {
+        "key": "hint.euler-forgot-2"
+      },
+      "euler-edges-not-halved": {
+        "key": "hint.euler-edges-not-halved"
+      },
+      "solid-counted-faces": {
+        "key": "hint.solid-counted-faces"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "solid.step.faces-count"
+        },
+        "math": "1+5=6"
+      },
+      {
+        "message": {
+          "key": "solid.step.edges-shared"
+        },
+        "math": "\\frac{1\\cdot 5+5\\cdot 3}{2}=\\frac{20}{2}=10"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.solids-euler/L4/golden/2/open",
+    "generator": "geometry.solids-euler",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "solids",
+      "polyhedra",
+      "faces-edges-vertices",
+      "euler-formula",
+      "prism",
+      "pyramid"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.G.A.4"
+    ],
+    "prompt": {
+      "key": "solid.faces2-edges.3",
+      "params": {
+        "c1": 2,
+        "s1": 11,
+        "c2": 22,
+        "s2": 3
+      }
+    },
+    "params": {
+      "kind": "faces",
+      "what": "edges",
+      "faces": "2x11 22x3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 44,
+        "den": 1
+      },
+      "display": "44",
+      "math": "44",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "24",
+        "math": "24",
+        "errorType": "solid-counted-faces"
+      },
+      {
+        "display": "88",
+        "math": "88",
+        "errorType": "euler-edges-not-halved"
+      },
+      {
+        "display": "46",
+        "math": "46",
+        "errorType": "euler-forgot-2"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.solid.faces"
+      },
+      "solid-counted-faces": {
+        "key": "hint.solid-counted-faces"
+      },
+      "euler-edges-not-halved": {
+        "key": "hint.euler-edges-not-halved"
+      },
+      "euler-forgot-2": {
+        "key": "hint.euler-forgot-2"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "solid.step.faces-count"
+        },
+        "math": "2+22=24"
+      },
+      {
+        "message": {
+          "key": "solid.step.edges-shared"
+        },
+        "math": "\\frac{2\\cdot 11+22\\cdot 3}{2}=\\frac{88}{2}=44"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.solids-euler/L4/golden/3/open",
+    "generator": "geometry.solids-euler",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.solids",
+    "tags": [
+      "solids",
+      "polyhedra",
+      "faces-edges-vertices",
+      "euler-formula",
+      "prism",
+      "pyramid"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.G.A.4"
+    ],
+    "prompt": {
+      "key": "solid.faces2-edges.2",
+      "params": {
+        "c1": 1,
+        "s1": 12,
+        "c2": 12,
+        "s2": 3
+      }
+    },
+    "params": {
+      "kind": "faces",
+      "what": "edges",
+      "faces": "1x12 12x3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 24,
+        "den": 1
+      },
+      "display": "24",
+      "math": "24",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "48",
+        "math": "48",
+        "errorType": "euler-edges-not-halved"
+      },
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "euler-divided-by-3"
+      },
+      {
+        "display": "26",
+        "math": "26",
+        "errorType": "euler-forgot-2"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.solid.faces"
+      },
+      "euler-edges-not-halved": {
+        "key": "hint.euler-edges-not-halved"
+      },
+      "euler-divided-by-3": {
+        "key": "hint.euler-divided-by-3"
+      },
+      "euler-forgot-2": {
+        "key": "hint.euler-forgot-2"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "solid.step.faces-count"
+        },
+        "math": "1+12=13"
+      },
+      {
+        "message": {
+          "key": "solid.step.edges-shared"
+        },
+        "math": "\\frac{1\\cdot 12+12\\cdot 3}{2}=\\frac{48}{2}=24"
+      }
+    ]
+  }
+]

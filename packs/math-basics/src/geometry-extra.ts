@@ -12,31 +12,31 @@ const dl = (r: Rational) => decLatex(r) as string;
 const dt = (r: Rational) => decText(r) as string;
 const n = (r: Rational) => r.num / r.den;
 const PI = R(314, 100);
-const tidy = (max: number) => (r: Rational) => r.num > 0 && decText(r) !== null && placesOf(r) <= max;
+export const tidy = (max: number) => (r: Rational) => r.num > 0 && decText(r) !== null && placesOf(r) <= max;
 const p10 = (k: number): Rational => (k >= 0 ? R(10 ** k) : R(1, 10 ** -k));
-function nearScale(a: Rational): Cand[] {
+export function nearScale(a: Rational): Cand[] {
   const unit = p10(-placesOf(a));
   const step = (k: number) => add(a, mul(unit, R(k)));
   return [step(1), step(-1), step(2), step(-2), mul(a, R(2)), step(10), step(-10)].map((v) => cand(v, "arithmetic"));
 }
-const r2 = (v: number) => Math.round(v * 1000) / 1000;
-const pt = (x: number, y: number): Point => ({ x: r2(x), y: r2(y) });
+export const r2 = (v: number) => Math.round(v * 1000) / 1000;
+export const pt = (x: number, y: number): Point => ({ x: r2(x), y: r2(y) });
 
 /** A length written on the figure ("12.5 cm"), with the reader's decimal separator. */
-function lenText(x: Rational, u: string, at: Point, anchor?: "start" | "middle" | "end"): FigureElement {
+export function lenText(x: Rational, u: string, at: Point, anchor?: "start" | "middle" | "end"): FigureElement {
   return { type: "text", at, text: `${dt(x)} ${u}`, message: { key: "fig.len", params: { x: n(x), u } }, role: "label", size: 12, bold: false, ...(anchor && { anchor }) };
 }
 /** A letter on the figure for an unknown measure. */
-const letter = (t: string, at: Point, anchor?: "start" | "middle" | "end"): FigureElement => ({ type: "text", at, text: t, role: "a", size: 13, ...(anchor && { anchor }) });
+export const letter = (t: string, at: Point, anchor?: "start" | "middle" | "end"): FigureElement => ({ type: "text", at, text: t, role: "a", size: 13, ...(anchor && { anchor }) });
 /** A plain figure that fits the elements' points, with a margin for the labels. */
-function fit(elements: FigureElement[], alt: string, pts: Point[]): FigureSpec {
+export function fit(elements: FigureElement[], alt: string, pts: Point[]): FigureSpec {
   const xs = pts.map((p) => p.x), ys = pts.map((p) => p.y);
   const w = Math.max(...xs) - Math.min(...xs), h = Math.max(...ys) - Math.min(...ys);
   const m = Math.max(w, h) * 0.16 + 0.5;
   return { kind: "plain", viewport: { xMin: r2(Math.min(...xs) - m), xMax: r2(Math.max(...xs) + m), yMin: r2(Math.min(...ys) - m), yMax: r2(Math.max(...ys) + m) }, gridStep: 1, alt: { key: alt }, elements };
 }
 /** Twice the signed area of a polygon (shoelace), for a self-check of a drawn shape. */
-const shoelace = (ps: Point[]) => Math.abs(ps.reduce((s, p, i) => s + p.x * ps[(i + 1) % ps.length]!.y - ps[(i + 1) % ps.length]!.x * p.y, 0)) / 2;
+export const shoelace = (ps: Point[]) => Math.abs(ps.reduce((s, p, i) => s + p.x * ps[(i + 1) % ps.length]!.y - ps[(i + 1) % ps.length]!.x * p.y, 0)) / 2;
 
 // ---------------------------------------------------------------------------------------------
 // geometry.composite-area

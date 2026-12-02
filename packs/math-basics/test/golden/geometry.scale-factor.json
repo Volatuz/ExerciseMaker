@@ -1,0 +1,2133 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "geometry.scale-factor/L0/golden/1/open",
+    "generator": "geometry.scale-factor",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "sfac-factor",
+      "enlargement",
+      "reduction",
+      "similar-figures",
+      "perimeter",
+      "area"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "sfac.find-side.2",
+      "params": {
+        "u": "m",
+        "dir": "up"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.396,
+        "xMax": 43.246,
+        "yMin": -6.396,
+        "yMax": 30.396
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sfac.alt-rectangle"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 7,
+              "y": 0
+            },
+            {
+              "x": 7,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 15.85,
+              "y": 0
+            },
+            {
+              "x": 36.85,
+              "y": 0
+            },
+            {
+              "x": 36.85,
+              "y": 24
+            },
+            {
+              "x": 15.85,
+              "y": 24
+            }
+          ],
+          "role": "b",
+          "fill": 0.14
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.5,
+            "y": -2.948
+          },
+          "text": "7 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 7,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.843,
+            "y": 4
+          },
+          "text": "8 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 8,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 26.35,
+            "y": -2.948
+          },
+          "text": "21 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 21,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 14.008,
+            "y": 12
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "end"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-side",
+      "shape": "rectangle",
+      "a": "7",
+      "b": "8",
+      "ka": "21"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 24,
+        "den": 1
+      },
+      "display": "24",
+      "math": "24",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "72",
+        "math": "72",
+        "errorType": "sfac-squared"
+      },
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "sfac-added-factor"
+      },
+      {
+        "display": "22",
+        "math": "22",
+        "errorType": "sfac-added-difference"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sfac.find-side"
+      },
+      "sfac-squared": {
+        "key": "hint.sfac-squared"
+      },
+      "sfac-added-factor": {
+        "key": "hint.sfac-added-factor"
+      },
+      "sfac-added-difference": {
+        "key": "hint.sfac-added-difference"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sfac.step.factor"
+        },
+        "math": "k=\\frac{21}{7}=3"
+      },
+      {
+        "message": {
+          "key": "sfac.step.side"
+        },
+        "math": "x=8\\cdot 3=24"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.scale-factor/L0/golden/2/open",
+    "generator": "geometry.scale-factor",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "sfac-factor",
+      "enlargement",
+      "reduction",
+      "similar-figures",
+      "perimeter",
+      "area"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "sfac.find-side.1",
+      "params": {
+        "u": "m",
+        "dir": "up"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -8.932,
+        "xMax": 61.632,
+        "yMin": -8.932,
+        "yMax": 24.932
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sfac.alt-rectangle"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 4
+            },
+            {
+              "x": 0,
+              "y": 4
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 20.7,
+              "y": 0
+            },
+            {
+              "x": 52.7,
+              "y": 0
+            },
+            {
+              "x": 52.7,
+              "y": 16
+            },
+            {
+              "x": 20.7,
+              "y": 16
+            }
+          ],
+          "role": "b",
+          "fill": 0.14
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4,
+            "y": -4.216
+          },
+          "text": "8 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 8,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -2.635,
+            "y": 2
+          },
+          "text": "4 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 4,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 36.7,
+            "y": -4.216
+          },
+          "text": "32 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 32,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 18.065,
+            "y": 8
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "end"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-side",
+      "shape": "rectangle",
+      "a": "8",
+      "b": "4",
+      "ka": "32"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 16,
+        "den": 1
+      },
+      "display": "16",
+      "math": "16",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "64",
+        "math": "64",
+        "errorType": "sfac-squared"
+      },
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "sfac-divided"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "sfac-added-factor"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sfac.find-side"
+      },
+      "sfac-squared": {
+        "key": "hint.sfac-squared"
+      },
+      "sfac-divided": {
+        "key": "hint.sfac-divided"
+      },
+      "sfac-added-factor": {
+        "key": "hint.sfac-added-factor"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sfac.step.factor"
+        },
+        "math": "k=\\frac{32}{8}=4"
+      },
+      {
+        "message": {
+          "key": "sfac.step.side"
+        },
+        "math": "x=4\\cdot 4=16"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.scale-factor/L0/golden/3/open",
+    "generator": "geometry.scale-factor",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "sfac-factor",
+      "enlargement",
+      "reduction",
+      "similar-figures",
+      "perimeter",
+      "area"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "sfac.find-side.2",
+      "params": {
+        "u": "cm",
+        "dir": "up"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.068,
+        "xMax": 40.868,
+        "yMin": -6.068,
+        "yMax": 12.068
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sfac.alt-rectangle"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 3
+            },
+            {
+              "x": 0,
+              "y": 3
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 16.8,
+              "y": 0
+            },
+            {
+              "x": 34.8,
+              "y": 0
+            },
+            {
+              "x": 34.8,
+              "y": 6
+            },
+            {
+              "x": 16.8,
+              "y": 6
+            }
+          ],
+          "role": "b",
+          "fill": 0.14
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.5,
+            "y": -2.784
+          },
+          "text": "9 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 9,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.74,
+            "y": 1.5
+          },
+          "text": "3 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 3,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25.8,
+            "y": -2.784
+          },
+          "text": "18 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 18,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15.06,
+            "y": 3
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "end"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-side",
+      "shape": "rectangle",
+      "a": "9",
+      "b": "3",
+      "ka": "18"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 1
+      },
+      "display": "6",
+      "math": "6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "sfac-squared"
+      },
+      {
+        "display": "1.5",
+        "math": "1.5",
+        "errorType": "sfac-divided"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "sfac-added-factor"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sfac.find-side"
+      },
+      "sfac-squared": {
+        "key": "hint.sfac-squared"
+      },
+      "sfac-divided": {
+        "key": "hint.sfac-divided"
+      },
+      "sfac-added-factor": {
+        "key": "hint.sfac-added-factor"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sfac.step.factor"
+        },
+        "math": "k=\\frac{18}{9}=2"
+      },
+      {
+        "message": {
+          "key": "sfac.step.side"
+        },
+        "math": "x=3\\cdot 2=6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.scale-factor/L1/golden/1/open",
+    "generator": "geometry.scale-factor",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "sfac-factor",
+      "enlargement",
+      "reduction",
+      "similar-figures",
+      "perimeter",
+      "area"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "sfac.find-side.2",
+      "params": {
+        "u": "cm",
+        "dir": "down"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.98,
+        "xMax": 32.08,
+        "yMin": -4.98,
+        "yMax": 32.98
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sfac.alt-rectangle"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 16,
+              "y": 0
+            },
+            {
+              "x": 16,
+              "y": 28
+            },
+            {
+              "x": 0,
+              "y": 28
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 23.1,
+              "y": 0
+            },
+            {
+              "x": 27.1,
+              "y": 0
+            },
+            {
+              "x": 27.1,
+              "y": 7
+            },
+            {
+              "x": 23.1,
+              "y": 7
+            }
+          ],
+          "role": "b",
+          "fill": 0.14
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8,
+            "y": -2.24
+          },
+          "text": "16 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 16,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.4,
+            "y": 14
+          },
+          "text": "28 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 28,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25.1,
+            "y": -2.24
+          },
+          "text": "4 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 4,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 21.7,
+            "y": 3.5
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "end"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-side",
+      "shape": "rectangle",
+      "a": "16",
+      "b": "28",
+      "ka": "4"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7,
+        "den": 1
+      },
+      "display": "7",
+      "math": "7",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "28.25",
+        "math": "28.25",
+        "errorType": "sfac-added-factor"
+      },
+      {
+        "display": "1.75",
+        "math": "1.75",
+        "errorType": "sfac-squared"
+      },
+      {
+        "display": "112",
+        "math": "112",
+        "errorType": "sfac-divided"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sfac.find-side"
+      },
+      "sfac-added-factor": {
+        "key": "hint.sfac-added-factor"
+      },
+      "sfac-squared": {
+        "key": "hint.sfac-squared"
+      },
+      "sfac-divided": {
+        "key": "hint.sfac-divided"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sfac.step.factor"
+        },
+        "math": "k=\\frac{4}{16}=0.25"
+      },
+      {
+        "message": {
+          "key": "sfac.step.side"
+        },
+        "math": "x=28\\cdot 0.25=7"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.scale-factor/L1/golden/2/open",
+    "generator": "geometry.scale-factor",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "sfac-factor",
+      "enlargement",
+      "reduction",
+      "similar-figures",
+      "perimeter",
+      "area"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "sfac.find-side.3",
+      "params": {
+        "u": "m",
+        "dir": "up"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -7.204,
+        "xMax": 49.104,
+        "yMin": -7.204,
+        "yMax": 13.204
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sfac.alt-rectangle"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 2
+            },
+            {
+              "x": 0,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 17.9,
+              "y": 0
+            },
+            {
+              "x": 41.9,
+              "y": 0
+            },
+            {
+              "x": 41.9,
+              "y": 6
+            },
+            {
+              "x": 17.9,
+              "y": 6
+            }
+          ],
+          "role": "b",
+          "fill": 0.14
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4,
+            "y": -3.352
+          },
+          "text": "8 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 8,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -2.095,
+            "y": 1
+          },
+          "text": "2 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 2,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 29.9,
+            "y": -3.352
+          },
+          "text": "24 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 24,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15.805,
+            "y": 3
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "end"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-side",
+      "shape": "rectangle",
+      "a": "8",
+      "b": "2",
+      "ka": "24"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 1
+      },
+      "display": "6",
+      "math": "6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "sfac-added-factor"
+      },
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "sfac-squared"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sfac.find-side"
+      },
+      "sfac-added-factor": {
+        "key": "hint.sfac-added-factor"
+      },
+      "sfac-squared": {
+        "key": "hint.sfac-squared"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sfac.step.factor"
+        },
+        "math": "k=\\frac{24}{8}=3"
+      },
+      {
+        "message": {
+          "key": "sfac.step.side"
+        },
+        "math": "x=2\\cdot 3=6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.scale-factor/L1/golden/3/open",
+    "generator": "geometry.scale-factor",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "sfac-factor",
+      "enlargement",
+      "reduction",
+      "similar-figures",
+      "perimeter",
+      "area"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "sfac.find-side.1",
+      "params": {
+        "u": "cm",
+        "dir": "up"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -8.012,
+        "xMax": 54.962,
+        "yMin": -8.012,
+        "yMax": 14.012
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sfac.alt-rectangle"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 2
+            },
+            {
+              "x": 0,
+              "y": 2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 19.95,
+              "y": 0
+            },
+            {
+              "x": 46.95,
+              "y": 0
+            },
+            {
+              "x": 46.95,
+              "y": 6
+            },
+            {
+              "x": 19.95,
+              "y": 6
+            }
+          ],
+          "role": "b",
+          "fill": 0.14
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.5,
+            "y": -3.756
+          },
+          "text": "9 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 9,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -2.347,
+            "y": 1
+          },
+          "text": "2 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 2,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 33.45,
+            "y": -3.756
+          },
+          "text": "27 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 27,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 17.603,
+            "y": 3
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "end"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-side",
+      "shape": "rectangle",
+      "a": "9",
+      "b": "2",
+      "ka": "27"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 1
+      },
+      "display": "6",
+      "math": "6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "sfac-added-factor"
+      },
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "sfac-squared"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "sfac-added-difference"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sfac.find-side"
+      },
+      "sfac-added-factor": {
+        "key": "hint.sfac-added-factor"
+      },
+      "sfac-squared": {
+        "key": "hint.sfac-squared"
+      },
+      "sfac-added-difference": {
+        "key": "hint.sfac-added-difference"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sfac.step.factor"
+        },
+        "math": "k=\\frac{27}{9}=3"
+      },
+      {
+        "message": {
+          "key": "sfac.step.side"
+        },
+        "math": "x=2\\cdot 3=6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.scale-factor/L2/golden/1/open",
+    "generator": "geometry.scale-factor",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "sfac-factor",
+      "enlargement",
+      "reduction",
+      "similar-figures",
+      "perimeter",
+      "area"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "sfac.perimeter.3",
+      "params": {
+        "P": "56",
+        "k": "3",
+        "u": "m"
+      }
+    },
+    "params": {
+      "kind": "perimeter",
+      "k": "3",
+      "P": "56"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 168,
+        "den": 1
+      },
+      "display": "168",
+      "math": "168",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "59",
+        "math": "59",
+        "errorType": "sfac-added-factor"
+      },
+      {
+        "display": "672",
+        "math": "672",
+        "errorType": "sfac-times-sides"
+      },
+      {
+        "display": "504",
+        "math": "504",
+        "errorType": "sfac-squared-perimeter"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sfac.perimeter"
+      },
+      "sfac-added-factor": {
+        "key": "hint.sfac-added-factor"
+      },
+      "sfac-times-sides": {
+        "key": "hint.sfac-times-sides"
+      },
+      "sfac-squared-perimeter": {
+        "key": "hint.sfac-squared-perimeter"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sfac.step.perimeter"
+        },
+        "math": "56\\cdot 3=168"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.scale-factor/L2/golden/2/open",
+    "generator": "geometry.scale-factor",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "sfac-factor",
+      "enlargement",
+      "reduction",
+      "similar-figures",
+      "perimeter",
+      "area"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "sfac.perimeter-original.2",
+      "params": {
+        "P": "177",
+        "k": "1.5",
+        "u": "m"
+      }
+    },
+    "params": {
+      "kind": "perimeter-original",
+      "k": "1.5",
+      "P": "177"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 118,
+        "den": 1
+      },
+      "display": "118",
+      "math": "118",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "398.25",
+        "math": "398.25",
+        "errorType": "sfac-squared"
+      },
+      {
+        "display": "265.5",
+        "math": "265.5",
+        "errorType": "sfac-multiplied-back"
+      },
+      {
+        "display": "175.5",
+        "math": "175.5",
+        "errorType": "sfac-added-factor"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sfac.perimeter-original"
+      },
+      "sfac-squared": {
+        "key": "hint.sfac-squared"
+      },
+      "sfac-multiplied-back": {
+        "key": "hint.sfac-multiplied-back"
+      },
+      "sfac-added-factor": {
+        "key": "hint.sfac-added-factor"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sfac.step.perimeter-back"
+        },
+        "math": "177\\div 1.5=118"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.scale-factor/L2/golden/3/open",
+    "generator": "geometry.scale-factor",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "sfac-factor",
+      "enlargement",
+      "reduction",
+      "similar-figures",
+      "perimeter",
+      "area"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "sfac.perimeter-original.2",
+      "params": {
+        "P": "40",
+        "k": "2.5",
+        "u": "cm"
+      }
+    },
+    "params": {
+      "kind": "perimeter-original",
+      "k": "2.5",
+      "P": "40"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 16,
+        "den": 1
+      },
+      "display": "16",
+      "math": "16",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "6.4",
+        "math": "6.4",
+        "errorType": "sfac-squared-perimeter"
+      },
+      {
+        "display": "250",
+        "math": "250",
+        "errorType": "sfac-squared"
+      },
+      {
+        "display": "100",
+        "math": "100",
+        "errorType": "sfac-multiplied-back"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sfac.perimeter-original"
+      },
+      "sfac-squared-perimeter": {
+        "key": "hint.sfac-squared-perimeter"
+      },
+      "sfac-squared": {
+        "key": "hint.sfac-squared"
+      },
+      "sfac-multiplied-back": {
+        "key": "hint.sfac-multiplied-back"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sfac.step.perimeter-back"
+        },
+        "math": "40\\div 2.5=16"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.scale-factor/L3/golden/1/open",
+    "generator": "geometry.scale-factor",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "sfac-factor",
+      "enlargement",
+      "reduction",
+      "similar-figures",
+      "perimeter",
+      "area"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "sfac.area.2",
+      "params": {
+        "A": "44",
+        "k": "0.5",
+        "u": "m"
+      }
+    },
+    "params": {
+      "kind": "area",
+      "k": "0.5",
+      "A": "44"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 11,
+        "den": 1
+      },
+      "display": "11",
+      "math": "11",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5.5",
+        "math": "5.5",
+        "errorType": "sfac-cubed"
+      },
+      {
+        "display": "44.25",
+        "math": "44.25",
+        "errorType": "sfac-added-factor"
+      },
+      {
+        "display": "44",
+        "math": "44",
+        "errorType": "sfac-area-doubled-k"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sfac.area"
+      },
+      "sfac-cubed": {
+        "key": "hint.sfac-cubed"
+      },
+      "sfac-added-factor": {
+        "key": "hint.sfac-added-factor"
+      },
+      "sfac-area-doubled-k": {
+        "key": "hint.sfac-area-doubled-k"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sfac.step.area-factor"
+        },
+        "math": "k^2=0.5^2=0.25"
+      },
+      {
+        "message": {
+          "key": "sfac.step.area"
+        },
+        "math": "44\\cdot 0.25=11"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.scale-factor/L3/golden/2/open",
+    "generator": "geometry.scale-factor",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "sfac-factor",
+      "enlargement",
+      "reduction",
+      "similar-figures",
+      "perimeter",
+      "area"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "sfac.area.3",
+      "params": {
+        "A": "19",
+        "k": "5",
+        "u": "m"
+      }
+    },
+    "params": {
+      "kind": "area",
+      "k": "5",
+      "A": "19"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 475,
+        "den": 1
+      },
+      "display": "475",
+      "math": "475",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "190",
+        "math": "190",
+        "errorType": "sfac-area-doubled-k"
+      },
+      {
+        "display": "44",
+        "math": "44",
+        "errorType": "sfac-added-factor"
+      },
+      {
+        "display": "2375",
+        "math": "2375",
+        "errorType": "sfac-cubed"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sfac.area"
+      },
+      "sfac-area-doubled-k": {
+        "key": "hint.sfac-area-doubled-k"
+      },
+      "sfac-added-factor": {
+        "key": "hint.sfac-added-factor"
+      },
+      "sfac-cubed": {
+        "key": "hint.sfac-cubed"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sfac.step.area-factor"
+        },
+        "math": "k^2=5^2=25"
+      },
+      {
+        "message": {
+          "key": "sfac.step.area"
+        },
+        "math": "19\\cdot 25=475"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.scale-factor/L3/golden/3/open",
+    "generator": "geometry.scale-factor",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "sfac-factor",
+      "enlargement",
+      "reduction",
+      "similar-figures",
+      "perimeter",
+      "area"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "sfac.area-original.2",
+      "params": {
+        "A": "43",
+        "k": "0.5",
+        "u": "cm"
+      }
+    },
+    "params": {
+      "kind": "area-original",
+      "k": "0.5",
+      "A": "43"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 172,
+        "den": 1
+      },
+      "display": "172",
+      "math": "172",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "10.75",
+        "math": "10.75",
+        "errorType": "sfac-multiplied-back"
+      },
+      {
+        "display": "43",
+        "math": "43",
+        "errorType": "sfac-area-doubled-k"
+      },
+      {
+        "display": "86",
+        "math": "86",
+        "errorType": "sfac-area-linear"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sfac.area-original"
+      },
+      "sfac-multiplied-back": {
+        "key": "hint.sfac-multiplied-back"
+      },
+      "sfac-area-doubled-k": {
+        "key": "hint.sfac-area-doubled-k"
+      },
+      "sfac-area-linear": {
+        "key": "hint.sfac-area-linear"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sfac.step.area-factor"
+        },
+        "math": "k^2=0.5^2=0.25"
+      },
+      {
+        "message": {
+          "key": "sfac.step.area-back"
+        },
+        "math": "43\\div 0.25=172"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.scale-factor/L4/golden/1/open",
+    "generator": "geometry.scale-factor",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "sfac-factor",
+      "enlargement",
+      "reduction",
+      "similar-figures",
+      "perimeter",
+      "area"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "sfac.factor-from-area.1",
+      "params": {
+        "A": "88",
+        "B": "22",
+        "u": "cm"
+      }
+    },
+    "params": {
+      "kind": "factor-from-area",
+      "A": "88",
+      "B": "22"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 2
+      },
+      "display": "0.5",
+      "math": "0.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "sfac-inverted"
+      },
+      {
+        "display": "0.125",
+        "math": "0.125",
+        "errorType": "sfac-halved"
+      },
+      {
+        "display": "0.25",
+        "math": "0.25",
+        "errorType": "sfac-no-root"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sfac.factor-from-area"
+      },
+      "sfac-inverted": {
+        "key": "hint.sfac-inverted"
+      },
+      "sfac-halved": {
+        "key": "hint.sfac-halved"
+      },
+      "sfac-no-root": {
+        "key": "hint.sfac-no-root"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sfac.step.area-ratio"
+        },
+        "math": "\\frac{22}{88}=0.25"
+      },
+      {
+        "message": {
+          "key": "sfac.step.root"
+        },
+        "math": "k=\\sqrt{0.25}=0.5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.scale-factor/L4/golden/2/open",
+    "generator": "geometry.scale-factor",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "sfac-factor",
+      "enlargement",
+      "reduction",
+      "similar-figures",
+      "perimeter",
+      "area"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "sfac.perimeter-from-area.2",
+      "params": {
+        "A": "80",
+        "B": "500",
+        "P": "94",
+        "u": "m"
+      }
+    },
+    "params": {
+      "kind": "perimeter-from-area",
+      "A": "80",
+      "B": "500",
+      "P": "94"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 235,
+        "den": 1
+      },
+      "display": "235",
+      "math": "235",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "514",
+        "math": "514",
+        "errorType": "sfac-added-difference"
+      },
+      {
+        "display": "587.5",
+        "math": "587.5",
+        "errorType": "sfac-no-root"
+      },
+      {
+        "display": "293.75",
+        "math": "293.75",
+        "errorType": "sfac-halved"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sfac.perimeter-from-area"
+      },
+      "sfac-added-difference": {
+        "key": "hint.sfac-added-difference"
+      },
+      "sfac-no-root": {
+        "key": "hint.sfac-no-root"
+      },
+      "sfac-halved": {
+        "key": "hint.sfac-halved"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sfac.step.area-ratio"
+        },
+        "math": "\\frac{500}{80}=6.25"
+      },
+      {
+        "message": {
+          "key": "sfac.step.root"
+        },
+        "math": "k=\\sqrt{6.25}=2.5"
+      },
+      {
+        "message": {
+          "key": "sfac.step.perimeter"
+        },
+        "math": "94\\cdot 2.5=235"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.scale-factor/L4/golden/3/open",
+    "generator": "geometry.scale-factor",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "sfac-factor",
+      "enlargement",
+      "reduction",
+      "similar-figures",
+      "perimeter",
+      "area"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEM",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "sfac.perimeter-from-area.3",
+      "params": {
+        "A": "128",
+        "B": "800",
+        "P": "38",
+        "u": "m"
+      }
+    },
+    "params": {
+      "kind": "perimeter-from-area",
+      "A": "128",
+      "B": "800",
+      "P": "38"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 95,
+        "den": 1
+      },
+      "display": "95",
+      "math": "95",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "710",
+        "math": "710",
+        "errorType": "sfac-added-difference"
+      },
+      {
+        "display": "118.75",
+        "math": "118.75",
+        "errorType": "sfac-halved"
+      },
+      {
+        "display": "15.2",
+        "math": "15.2",
+        "errorType": "sfac-inverted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sfac.perimeter-from-area"
+      },
+      "sfac-added-difference": {
+        "key": "hint.sfac-added-difference"
+      },
+      "sfac-halved": {
+        "key": "hint.sfac-halved"
+      },
+      "sfac-inverted": {
+        "key": "hint.sfac-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sfac.step.area-ratio"
+        },
+        "math": "\\frac{800}{128}=6.25"
+      },
+      {
+        "message": {
+          "key": "sfac.step.root"
+        },
+        "math": "k=\\sqrt{6.25}=2.5"
+      },
+      {
+        "message": {
+          "key": "sfac.step.perimeter"
+        },
+        "math": "38\\cdot 2.5=95"
+      }
+    ]
+  }
+]
