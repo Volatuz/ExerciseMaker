@@ -31,10 +31,11 @@ import { transformations } from "./transformations.js";
 import { graphs } from "./graphs.js";
 import { numbersExtra } from "./numbers-extra.js";
 import { ratiosPack } from "./ratios.js";
+import { measuresExtra } from "./measures-extra.js";
 
 export const pack = {
   id: "math-basics",
-  generators: [combinations, linearEquations, slopeTwoPoints, geometricMean, harmonicMean, quadraticMean, centralTendency, meanMedianMode, range, probability, permutations, ...integers, ...divisibility, ...fractions, ...decimals, ...proportionMeasure, metricPrefixes, ...geometryMeasures, ...numeration, ...numberTheory, ...fractionTypes, ...sets, ...measuresStats, ...percent, ...decimalContext, ...geometryFigures, ...transformations, ...graphs, ...numbersExtra, ...ratiosPack] as ExerciseDefinition[],
+  generators: [combinations, linearEquations, slopeTwoPoints, geometricMean, harmonicMean, quadraticMean, centralTendency, meanMedianMode, range, probability, permutations, ...integers, ...divisibility, ...fractions, ...decimals, ...proportionMeasure, metricPrefixes, ...geometryMeasures, ...numeration, ...numberTheory, ...fractionTypes, ...sets, ...measuresStats, ...percent, ...decimalContext, ...geometryFigures, ...transformations, ...graphs, ...numbersExtra, ...ratiosPack, ...measuresExtra] as ExerciseDefinition[],
   locales,
   taxonomy,
 };
@@ -58,4 +59,5 @@ export * from "./graphs.js";
 export * from "./decimal-context.js";
 export * from "./numbers-extra.js";
 export * from "./ratios.js";
+export * from "./measures-extra.js";
 export { localeParts } from "./locales.js";

@@ -1,0 +1,2496 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L0/golden/1/open",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.to-seconds.3",
+      "params": {
+        "a": 20,
+        "b": 48
+      }
+    },
+    "params": {
+      "kind": "to-seconds",
+      "a": 20,
+      "b": 48
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1248,
+        "den": 1
+      },
+      "display": "1248",
+      "math": "1248",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "68",
+        "math": "68",
+        "errorType": "time-no-convert"
+      },
+      {
+        "display": "1152",
+        "math": "1152",
+        "errorType": "time-subtracted"
+      },
+      {
+        "display": "2048",
+        "math": "2048",
+        "errorType": "time-base-100"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.time.convert"
+      },
+      "time-no-convert": {
+        "key": "hint.time-no-convert"
+      },
+      "time-subtracted": {
+        "key": "hint.time-subtracted"
+      },
+      "time-base-100": {
+        "key": "hint.time-base-100"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.min-to-s",
+          "params": {
+            "a": 20
+          }
+        },
+        "math": "20\\cdot 60+48=1248"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L0/golden/2/open",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.to-seconds.2",
+      "params": {
+        "a": 15,
+        "b": 47
+      }
+    },
+    "params": {
+      "kind": "to-seconds",
+      "a": 15,
+      "b": 47
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 947,
+        "den": 1
+      },
+      "display": "947",
+      "math": "947",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "900",
+        "math": "900",
+        "errorType": "time-dropped-part"
+      },
+      {
+        "display": "853",
+        "math": "853",
+        "errorType": "time-subtracted"
+      },
+      {
+        "display": "62",
+        "math": "62",
+        "errorType": "time-no-convert"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.time.convert"
+      },
+      "time-dropped-part": {
+        "key": "hint.time-dropped-part"
+      },
+      "time-subtracted": {
+        "key": "hint.time-subtracted"
+      },
+      "time-no-convert": {
+        "key": "hint.time-no-convert"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.min-to-s",
+          "params": {
+            "a": 15
+          }
+        },
+        "math": "15\\cdot 60+47=947"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L0/golden/3/open",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.to-minutes.3",
+      "params": {
+        "a": 5,
+        "b": 46
+      }
+    },
+    "params": {
+      "kind": "to-minutes",
+      "a": 5,
+      "b": 46
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 346,
+        "den": 1
+      },
+      "display": "346",
+      "math": "346",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "51",
+        "math": "51",
+        "errorType": "time-no-convert"
+      },
+      {
+        "display": "546",
+        "math": "546",
+        "errorType": "time-base-100"
+      },
+      {
+        "display": "300",
+        "math": "300",
+        "errorType": "time-dropped-part"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.time.convert"
+      },
+      "time-no-convert": {
+        "key": "hint.time-no-convert"
+      },
+      "time-base-100": {
+        "key": "hint.time-base-100"
+      },
+      "time-dropped-part": {
+        "key": "hint.time-dropped-part"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.h-to-min",
+          "params": {
+            "a": 5
+          }
+        },
+        "math": "5\\cdot 60+46=346"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L1/golden/1/open",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.split.2",
+      "params": {
+        "kind": "split",
+        "s": 9354
+      }
+    },
+    "params": {
+      "kind": "split",
+      "s": 9354
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "time.part.h"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.min"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 35,
+              "den": 1
+            },
+            "display": "35",
+            "math": "35",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.s"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 54,
+              "den": 1
+            },
+            "display": "54",
+            "math": "54",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.time.split"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.hours"
+        },
+        "math": "9354\\div 3600=2\\ \\text{r}\\ 2154"
+      },
+      {
+        "message": {
+          "key": "time.step.minutes"
+        },
+        "math": "2154\\div 60=35\\ \\text{r}\\ 54"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L1/golden/2/open",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.split.3",
+      "params": {
+        "kind": "split",
+        "s": 30997
+      }
+    },
+    "params": {
+      "kind": "split",
+      "s": 30997
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "time.part.h"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 8,
+              "den": 1
+            },
+            "display": "8",
+            "math": "8",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.min"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 36,
+              "den": 1
+            },
+            "display": "36",
+            "math": "36",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.s"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 37,
+              "den": 1
+            },
+            "display": "37",
+            "math": "37",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.time.split"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.hours"
+        },
+        "math": "30997\\div 3600=8\\ \\text{r}\\ 2197"
+      },
+      {
+        "message": {
+          "key": "time.step.minutes"
+        },
+        "math": "2197\\div 60=36\\ \\text{r}\\ 37"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L1/golden/3/open",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.split.1",
+      "params": {
+        "kind": "split",
+        "s": 13759
+      }
+    },
+    "params": {
+      "kind": "split",
+      "s": 13759
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "time.part.h"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3,
+              "den": 1
+            },
+            "display": "3",
+            "math": "3",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.min"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 49,
+              "den": 1
+            },
+            "display": "49",
+            "math": "49",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.s"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 19,
+              "den": 1
+            },
+            "display": "19",
+            "math": "19",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.time.split"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.hours"
+        },
+        "math": "13759\\div 3600=3\\ \\text{r}\\ 2959"
+      },
+      {
+        "message": {
+          "key": "time.step.minutes"
+        },
+        "math": "2959\\div 60=49\\ \\text{r}\\ 19"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L2/golden/1/open",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.add.1",
+      "params": {
+        "kind": "add",
+        "a": "5:15:27",
+        "b": "5:44:59"
+      }
+    },
+    "math": "5\\,\\text{h}\\,15\\,\\text{min}\\,27\\,\\text{s}+5\\,\\text{h}\\,44\\,\\text{min}\\,59\\,\\text{s}",
+    "params": {
+      "kind": "add",
+      "a": "5:15:27",
+      "b": "5:44:59"
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "time.part.h"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 11,
+              "den": 1
+            },
+            "display": "11",
+            "math": "11",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.min"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.s"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 26,
+              "den": 1
+            },
+            "display": "26",
+            "math": "26",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.time.add"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.add-parts"
+        },
+        "math": "10\\,\\text{h}\\,59\\,\\text{min}\\,86\\,\\text{s}"
+      },
+      {
+        "message": {
+          "key": "time.step.carry"
+        },
+        "math": "10\\,\\text{h}\\,59\\,\\text{min}\\,86\\,\\text{s}=11\\,\\text{h}\\,0\\,\\text{min}\\,26\\,\\text{s}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L2/golden/2/open",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.add.3",
+      "params": {
+        "kind": "add",
+        "a": "9:52:16",
+        "b": "5:45:59"
+      }
+    },
+    "math": "9\\,\\text{h}\\,52\\,\\text{min}\\,16\\,\\text{s}+5\\,\\text{h}\\,45\\,\\text{min}\\,59\\,\\text{s}",
+    "params": {
+      "kind": "add",
+      "a": "9:52:16",
+      "b": "5:45:59"
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "time.part.h"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 15,
+              "den": 1
+            },
+            "display": "15",
+            "math": "15",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.min"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 38,
+              "den": 1
+            },
+            "display": "38",
+            "math": "38",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.s"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 15,
+              "den": 1
+            },
+            "display": "15",
+            "math": "15",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.time.add"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.add-parts"
+        },
+        "math": "14\\,\\text{h}\\,97\\,\\text{min}\\,75\\,\\text{s}"
+      },
+      {
+        "message": {
+          "key": "time.step.carry"
+        },
+        "math": "14\\,\\text{h}\\,97\\,\\text{min}\\,75\\,\\text{s}=15\\,\\text{h}\\,38\\,\\text{min}\\,15\\,\\text{s}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L2/golden/3/open",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.add.3",
+      "params": {
+        "kind": "add",
+        "a": "7:28:59",
+        "b": "4:48:44"
+      }
+    },
+    "math": "7\\,\\text{h}\\,28\\,\\text{min}\\,59\\,\\text{s}+4\\,\\text{h}\\,48\\,\\text{min}\\,44\\,\\text{s}",
+    "params": {
+      "kind": "add",
+      "a": "7:28:59",
+      "b": "4:48:44"
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "time.part.h"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 12,
+              "den": 1
+            },
+            "display": "12",
+            "math": "12",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.min"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 17,
+              "den": 1
+            },
+            "display": "17",
+            "math": "17",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.s"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 43,
+              "den": 1
+            },
+            "display": "43",
+            "math": "43",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.time.add"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.add-parts"
+        },
+        "math": "11\\,\\text{h}\\,76\\,\\text{min}\\,103\\,\\text{s}"
+      },
+      {
+        "message": {
+          "key": "time.step.carry"
+        },
+        "math": "11\\,\\text{h}\\,76\\,\\text{min}\\,103\\,\\text{s}=12\\,\\text{h}\\,17\\,\\text{min}\\,43\\,\\text{s}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L3/golden/1/open",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.clock.1",
+      "params": {
+        "kind": "clock",
+        "start": "6:39:54",
+        "end": "13:04:03"
+      }
+    },
+    "params": {
+      "kind": "clock",
+      "start": "6:39:54",
+      "end": "13:04:03"
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "time.part.h"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 6,
+              "den": 1
+            },
+            "display": "6",
+            "math": "6",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.min"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 24,
+              "den": 1
+            },
+            "display": "24",
+            "math": "24",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.s"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 9,
+              "den": 1
+            },
+            "display": "9",
+            "math": "9",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.time.clock"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.borrow"
+        },
+        "math": "13\\,\\text{h}\\,4\\,\\text{min}\\,3\\,\\text{s}=12\\,\\text{h}\\,63\\,\\text{min}\\,63\\,\\text{s}"
+      },
+      {
+        "message": {
+          "key": "time.step.subtract-parts"
+        },
+        "math": "12\\,\\text{h}\\,63\\,\\text{min}\\,63\\,\\text{s}-6\\,\\text{h}\\,39\\,\\text{min}\\,54\\,\\text{s}=6\\,\\text{h}\\,24\\,\\text{min}\\,9\\,\\text{s}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L3/golden/2/open",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.clock.3",
+      "params": {
+        "kind": "clock",
+        "start": "1:20:51",
+        "end": "8:08:29"
+      }
+    },
+    "params": {
+      "kind": "clock",
+      "start": "1:20:51",
+      "end": "8:08:29"
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "time.part.h"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 6,
+              "den": 1
+            },
+            "display": "6",
+            "math": "6",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.min"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 47,
+              "den": 1
+            },
+            "display": "47",
+            "math": "47",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.s"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 38,
+              "den": 1
+            },
+            "display": "38",
+            "math": "38",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.time.clock"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.borrow"
+        },
+        "math": "8\\,\\text{h}\\,8\\,\\text{min}\\,29\\,\\text{s}=7\\,\\text{h}\\,67\\,\\text{min}\\,89\\,\\text{s}"
+      },
+      {
+        "message": {
+          "key": "time.step.subtract-parts"
+        },
+        "math": "7\\,\\text{h}\\,67\\,\\text{min}\\,89\\,\\text{s}-1\\,\\text{h}\\,20\\,\\text{min}\\,51\\,\\text{s}=6\\,\\text{h}\\,47\\,\\text{min}\\,38\\,\\text{s}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L3/golden/3/open",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.subtract.1",
+      "params": {
+        "kind": "subtract",
+        "a": "19:17:0",
+        "b": "7:48:11"
+      }
+    },
+    "math": "19\\,\\text{h}\\,17\\,\\text{min}\\,0\\,\\text{s}-7\\,\\text{h}\\,48\\,\\text{min}\\,11\\,\\text{s}",
+    "params": {
+      "kind": "subtract",
+      "a": "19:17:0",
+      "b": "7:48:11"
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "time.part.h"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 11,
+              "den": 1
+            },
+            "display": "11",
+            "math": "11",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.min"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 28,
+              "den": 1
+            },
+            "display": "28",
+            "math": "28",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.s"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 49,
+              "den": 1
+            },
+            "display": "49",
+            "math": "49",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.time.subtract"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.borrow"
+        },
+        "math": "19\\,\\text{h}\\,17\\,\\text{min}\\,0\\,\\text{s}=18\\,\\text{h}\\,76\\,\\text{min}\\,60\\,\\text{s}"
+      },
+      {
+        "message": {
+          "key": "time.step.subtract-parts"
+        },
+        "math": "18\\,\\text{h}\\,76\\,\\text{min}\\,60\\,\\text{s}-7\\,\\text{h}\\,48\\,\\text{min}\\,11\\,\\text{s}=11\\,\\text{h}\\,28\\,\\text{min}\\,49\\,\\text{s}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L4/golden/1/open",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.angle-subtract.1",
+      "params": {
+        "kind": "angle-subtract",
+        "a": "61:14:20",
+        "b": "13:41:59"
+      }
+    },
+    "math": "61^\\circ\\,14'\\,20''-13^\\circ\\,41'\\,59''",
+    "params": {
+      "kind": "angle-subtract",
+      "a": "61:14:20",
+      "b": "13:41:59"
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "time.part.deg"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 47,
+              "den": 1
+            },
+            "display": "47",
+            "math": "47",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.arcmin"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 32,
+              "den": 1
+            },
+            "display": "32",
+            "math": "32",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.arcsec"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 21,
+              "den": 1
+            },
+            "display": "21",
+            "math": "21",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.time.angle.subtract"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.borrow-angle"
+        },
+        "math": "61^\\circ\\,14'\\,20''=60^\\circ\\,73'\\,80''"
+      },
+      {
+        "message": {
+          "key": "time.step.subtract-parts"
+        },
+        "math": "60^\\circ\\,73'\\,80''-13^\\circ\\,41'\\,59''=47^\\circ\\,32'\\,21''"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L4/golden/2/open",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.angle-multiply.3",
+      "params": {
+        "kind": "angle-multiply",
+        "a": "57:45:56",
+        "n": 4
+      }
+    },
+    "math": "4\\cdot\\left(57^\\circ\\,45'\\,56''\\right)",
+    "params": {
+      "kind": "angle-multiply",
+      "a": "57:45:56",
+      "n": 4
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "time.part.deg"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 231,
+              "den": 1
+            },
+            "display": "231",
+            "math": "231",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.arcmin"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3,
+              "den": 1
+            },
+            "display": "3",
+            "math": "3",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.arcsec"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 44,
+              "den": 1
+            },
+            "display": "44",
+            "math": "44",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.time.angle.multiply"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.multiply-parts",
+          "params": {
+            "n": 4
+          }
+        },
+        "math": "228^\\circ\\,180'\\,224''"
+      },
+      {
+        "message": {
+          "key": "time.step.carry-angle"
+        },
+        "math": "228^\\circ\\,180'\\,224''=231^\\circ\\,3'\\,44''"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L4/golden/3/open",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.angle-multiply.3",
+      "params": {
+        "kind": "angle-multiply",
+        "a": "39:28:32",
+        "n": 6
+      }
+    },
+    "math": "6\\cdot\\left(39^\\circ\\,28'\\,32''\\right)",
+    "params": {
+      "kind": "angle-multiply",
+      "a": "39:28:32",
+      "n": 6
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "time.part.deg"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 236,
+              "den": 1
+            },
+            "display": "236",
+            "math": "236",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.arcmin"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 51,
+              "den": 1
+            },
+            "display": "51",
+            "math": "51",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "time.part.arcsec"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 12,
+              "den": 1
+            },
+            "display": "12",
+            "math": "12",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.time.angle.multiply"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.multiply-parts",
+          "params": {
+            "n": 6
+          }
+        },
+        "math": "234^\\circ\\,168'\\,192''"
+      },
+      {
+        "message": {
+          "key": "time.step.carry-angle"
+        },
+        "math": "234^\\circ\\,168'\\,192''=236^\\circ\\,51'\\,12''"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L1/golden/1",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.split.1",
+      "params": {
+        "kind": "split",
+        "s": 9354
+      }
+    },
+    "params": {
+      "kind": "split",
+      "s": 9354
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "2 h 35 min 54 s"
+      ],
+      "display": "2 h 35 min 54 s",
+      "displayMessage": {
+        "key": "time.opt.hms",
+        "params": {
+          "a": 2,
+          "b": 35,
+          "c": 54
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "0 h 93 min 54 s",
+        "displayMessage": {
+          "key": "time.opt.hms",
+          "params": {
+            "a": 0,
+            "b": 93,
+            "c": 54
+          }
+        },
+        "math": "0\\,\\text{h}\\,93\\,\\text{min}\\,54\\,\\text{s}",
+        "errorType": "time-base-100"
+      },
+      {
+        "display": "2 h 54 min 35 s",
+        "displayMessage": {
+          "key": "time.opt.hms",
+          "params": {
+            "a": 2,
+            "b": 54,
+            "c": 35
+          }
+        },
+        "math": "2\\,\\text{h}\\,54\\,\\text{min}\\,35\\,\\text{s}",
+        "errorType": "time-swapped"
+      },
+      {
+        "display": "2 h 21 min 54 s",
+        "displayMessage": {
+          "key": "time.opt.hms",
+          "params": {
+            "a": 2,
+            "b": 21,
+            "c": 54
+          }
+        },
+        "math": "2\\,\\text{h}\\,21\\,\\text{min}\\,54\\,\\text{s}",
+        "errorType": "time-base-100"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.time.split"
+      },
+      "time-base-100": {
+        "key": "hint.time-base-100"
+      },
+      "time-swapped": {
+        "key": "hint.time-swapped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.hours"
+        },
+        "math": "9354\\div 3600=2\\ \\text{r}\\ 2154"
+      },
+      {
+        "message": {
+          "key": "time.step.minutes"
+        },
+        "math": "2154\\div 60=35\\ \\text{r}\\ 54"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L2/golden/1",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "choice",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.add.1",
+      "params": {
+        "kind": "add",
+        "a": "5:15:27",
+        "b": "5:44:59"
+      }
+    },
+    "math": "5\\,\\text{h}\\,15\\,\\text{min}\\,27\\,\\text{s}+5\\,\\text{h}\\,44\\,\\text{min}\\,59\\,\\text{s}",
+    "params": {
+      "kind": "add",
+      "a": "5:15:27",
+      "b": "5:44:59"
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "11 h 0 min 26 s"
+      ],
+      "display": "11 h 0 min 26 s",
+      "displayMessage": {
+        "key": "time.opt.hms",
+        "params": {
+          "a": 11,
+          "b": 0,
+          "c": 26
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "10 h 60 min 26 s",
+        "displayMessage": {
+          "key": "time.opt.hms",
+          "params": {
+            "a": 10,
+            "b": 60,
+            "c": 26
+          }
+        },
+        "math": "10\\,\\text{h}\\,60\\,\\text{min}\\,26\\,\\text{s}",
+        "errorType": "time-carry-once"
+      },
+      {
+        "display": "12 h 0 min 26 s",
+        "displayMessage": {
+          "key": "time.opt.hms",
+          "params": {
+            "a": 12,
+            "b": 0,
+            "c": 26
+          }
+        },
+        "math": "12\\,\\text{h}\\,0\\,\\text{min}\\,26\\,\\text{s}",
+        "errorType": "time-extra-carry"
+      },
+      {
+        "display": "10 h 59 min 86 s",
+        "displayMessage": {
+          "key": "time.opt.hms",
+          "params": {
+            "a": 10,
+            "b": 59,
+            "c": 86
+          }
+        },
+        "math": "10\\,\\text{h}\\,59\\,\\text{min}\\,86\\,\\text{s}",
+        "errorType": "time-no-carry"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.time.add"
+      },
+      "time-carry-once": {
+        "key": "hint.time-carry-once"
+      },
+      "time-extra-carry": {
+        "key": "hint.time-extra-carry"
+      },
+      "time-no-carry": {
+        "key": "hint.time-no-carry"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.add-parts"
+        },
+        "math": "10\\,\\text{h}\\,59\\,\\text{min}\\,86\\,\\text{s}"
+      },
+      {
+        "message": {
+          "key": "time.step.carry"
+        },
+        "math": "10\\,\\text{h}\\,59\\,\\text{min}\\,86\\,\\text{s}=11\\,\\text{h}\\,0\\,\\text{min}\\,26\\,\\text{s}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L3/golden/1",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.clock.3",
+      "params": {
+        "kind": "clock",
+        "start": "6:39:54",
+        "end": "13:04:03"
+      }
+    },
+    "params": {
+      "kind": "clock",
+      "start": "6:39:54",
+      "end": "13:04:03"
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "6 h 24 min 9 s"
+      ],
+      "display": "6 h 24 min 9 s",
+      "displayMessage": {
+        "key": "time.opt.hms",
+        "params": {
+          "a": 6,
+          "b": 24,
+          "c": 9
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "7 h 24 min 9 s",
+        "displayMessage": {
+          "key": "time.opt.hms",
+          "params": {
+            "a": 7,
+            "b": 24,
+            "c": 9
+          }
+        },
+        "math": "7\\,\\text{h}\\,24\\,\\text{min}\\,9\\,\\text{s}",
+        "errorType": "time-borrow-once"
+      },
+      {
+        "display": "6 h 64 min 49 s",
+        "displayMessage": {
+          "key": "time.opt.hms",
+          "params": {
+            "a": 6,
+            "b": 64,
+            "c": 49
+          }
+        },
+        "math": "6\\,\\text{h}\\,64\\,\\text{min}\\,49\\,\\text{s}",
+        "errorType": "time-base-100"
+      },
+      {
+        "display": "7 h 35 min 51 s",
+        "displayMessage": {
+          "key": "time.opt.hms",
+          "params": {
+            "a": 7,
+            "b": 35,
+            "c": 51
+          }
+        },
+        "math": "7\\,\\text{h}\\,35\\,\\text{min}\\,51\\,\\text{s}",
+        "errorType": "time-no-borrow"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.time.clock"
+      },
+      "time-borrow-once": {
+        "key": "hint.time-borrow-once"
+      },
+      "time-base-100": {
+        "key": "hint.time-base-100"
+      },
+      "time-no-borrow": {
+        "key": "hint.time-no-borrow"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.borrow"
+        },
+        "math": "13\\,\\text{h}\\,4\\,\\text{min}\\,3\\,\\text{s}=12\\,\\text{h}\\,63\\,\\text{min}\\,63\\,\\text{s}"
+      },
+      {
+        "message": {
+          "key": "time.step.subtract-parts"
+        },
+        "math": "12\\,\\text{h}\\,63\\,\\text{min}\\,63\\,\\text{s}-6\\,\\text{h}\\,39\\,\\text{min}\\,54\\,\\text{s}=6\\,\\text{h}\\,24\\,\\text{min}\\,9\\,\\text{s}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L4/golden/1",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.angle-subtract.3",
+      "params": {
+        "kind": "angle-subtract",
+        "a": "61:14:20",
+        "b": "13:41:59"
+      }
+    },
+    "math": "61^\\circ\\,14'\\,20''-13^\\circ\\,41'\\,59''",
+    "params": {
+      "kind": "angle-subtract",
+      "a": "61:14:20",
+      "b": "13:41:59"
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "47° 32′ 21″"
+      ],
+      "display": "47° 32′ 21″",
+      "displayMessage": {
+        "key": "time.opt.dms",
+        "params": {
+          "a": 47,
+          "b": 32,
+          "c": 21
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "48° 32′ 21″",
+        "displayMessage": {
+          "key": "time.opt.dms",
+          "params": {
+            "a": 48,
+            "b": 32,
+            "c": 21
+          }
+        },
+        "math": "48^\\circ\\,32'\\,21''",
+        "errorType": "time-borrow-once"
+      },
+      {
+        "display": "48° 27′ 39″",
+        "displayMessage": {
+          "key": "time.opt.dms",
+          "params": {
+            "a": 48,
+            "b": 27,
+            "c": 39
+          }
+        },
+        "math": "48^\\circ\\,27'\\,39''",
+        "errorType": "time-no-borrow"
+      },
+      {
+        "display": "47° 72′ 61″",
+        "displayMessage": {
+          "key": "time.opt.dms",
+          "params": {
+            "a": 47,
+            "b": 72,
+            "c": 61
+          }
+        },
+        "math": "47^\\circ\\,72'\\,61''",
+        "errorType": "time-base-100"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.time.angle.subtract"
+      },
+      "time-borrow-once": {
+        "key": "hint.time-borrow-once"
+      },
+      "time-no-borrow": {
+        "key": "hint.time-no-borrow"
+      },
+      "time-base-100": {
+        "key": "hint.time-base-100"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.borrow-angle"
+        },
+        "math": "61^\\circ\\,14'\\,20''=60^\\circ\\,73'\\,80''"
+      },
+      {
+        "message": {
+          "key": "time.step.subtract-parts"
+        },
+        "math": "60^\\circ\\,73'\\,80''-13^\\circ\\,41'\\,59''=47^\\circ\\,32'\\,21''"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L1/golden/1/true-false",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.split.1",
+      "params": {
+        "kind": "split",
+        "s": 9354
+      }
+    },
+    "params": {
+      "kind": "split",
+      "s": 9354
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "2 h 35 min 54 s"
+      ],
+      "display": "2 h 35 min 54 s",
+      "displayMessage": {
+        "key": "time.opt.hms",
+        "params": {
+          "a": 2,
+          "b": 35,
+          "c": 54
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "0 h 93 min 54 s",
+        "displayMessage": {
+          "key": "time.opt.hms",
+          "params": {
+            "a": 0,
+            "b": 93,
+            "c": 54
+          }
+        },
+        "math": "0\\,\\text{h}\\,93\\,\\text{min}\\,54\\,\\text{s}",
+        "errorType": "time-base-100"
+      },
+      {
+        "display": "2 h 54 min 35 s",
+        "displayMessage": {
+          "key": "time.opt.hms",
+          "params": {
+            "a": 2,
+            "b": 54,
+            "c": 35
+          }
+        },
+        "math": "2\\,\\text{h}\\,54\\,\\text{min}\\,35\\,\\text{s}",
+        "errorType": "time-swapped"
+      },
+      {
+        "display": "2 h 21 min 54 s",
+        "displayMessage": {
+          "key": "time.opt.hms",
+          "params": {
+            "a": 2,
+            "b": 21,
+            "c": 54
+          }
+        },
+        "math": "2\\,\\text{h}\\,21\\,\\text{min}\\,54\\,\\text{s}",
+        "errorType": "time-base-100"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.time.split"
+      },
+      "time-base-100": {
+        "key": "hint.time-base-100"
+      },
+      "time-swapped": {
+        "key": "hint.time-swapped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.hours"
+        },
+        "math": "9354\\div 3600=2\\ \\text{r}\\ 2154"
+      },
+      {
+        "message": {
+          "key": "time.step.minutes"
+        },
+        "math": "2154\\div 60=35\\ \\text{r}\\ 54"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L2/golden/1/true-false",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.add.1",
+      "params": {
+        "kind": "add",
+        "a": "5:15:27",
+        "b": "5:44:59"
+      }
+    },
+    "math": "5\\,\\text{h}\\,15\\,\\text{min}\\,27\\,\\text{s}+5\\,\\text{h}\\,44\\,\\text{min}\\,59\\,\\text{s}",
+    "params": {
+      "kind": "add",
+      "a": "5:15:27",
+      "b": "5:44:59"
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "11 h 0 min 26 s"
+      ],
+      "display": "11 h 0 min 26 s",
+      "displayMessage": {
+        "key": "time.opt.hms",
+        "params": {
+          "a": 11,
+          "b": 0,
+          "c": 26
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "10 h 60 min 26 s",
+        "displayMessage": {
+          "key": "time.opt.hms",
+          "params": {
+            "a": 10,
+            "b": 60,
+            "c": 26
+          }
+        },
+        "math": "10\\,\\text{h}\\,60\\,\\text{min}\\,26\\,\\text{s}",
+        "errorType": "time-carry-once"
+      },
+      {
+        "display": "12 h 0 min 26 s",
+        "displayMessage": {
+          "key": "time.opt.hms",
+          "params": {
+            "a": 12,
+            "b": 0,
+            "c": 26
+          }
+        },
+        "math": "12\\,\\text{h}\\,0\\,\\text{min}\\,26\\,\\text{s}",
+        "errorType": "time-extra-carry"
+      },
+      {
+        "display": "10 h 59 min 86 s",
+        "displayMessage": {
+          "key": "time.opt.hms",
+          "params": {
+            "a": 10,
+            "b": 59,
+            "c": 86
+          }
+        },
+        "math": "10\\,\\text{h}\\,59\\,\\text{min}\\,86\\,\\text{s}",
+        "errorType": "time-no-carry"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.time.add"
+      },
+      "time-carry-once": {
+        "key": "hint.time-carry-once"
+      },
+      "time-extra-carry": {
+        "key": "hint.time-extra-carry"
+      },
+      "time-no-carry": {
+        "key": "hint.time-no-carry"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.add-parts"
+        },
+        "math": "10\\,\\text{h}\\,59\\,\\text{min}\\,86\\,\\text{s}"
+      },
+      {
+        "message": {
+          "key": "time.step.carry"
+        },
+        "math": "10\\,\\text{h}\\,59\\,\\text{min}\\,86\\,\\text{s}=11\\,\\text{h}\\,0\\,\\text{min}\\,26\\,\\text{s}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L3/golden/1/true-false",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.clock.3",
+      "params": {
+        "kind": "clock",
+        "start": "6:39:54",
+        "end": "13:04:03"
+      }
+    },
+    "params": {
+      "kind": "clock",
+      "start": "6:39:54",
+      "end": "13:04:03"
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "6 h 24 min 9 s"
+      ],
+      "display": "6 h 24 min 9 s",
+      "displayMessage": {
+        "key": "time.opt.hms",
+        "params": {
+          "a": 6,
+          "b": 24,
+          "c": 9
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "7 h 24 min 9 s",
+        "displayMessage": {
+          "key": "time.opt.hms",
+          "params": {
+            "a": 7,
+            "b": 24,
+            "c": 9
+          }
+        },
+        "math": "7\\,\\text{h}\\,24\\,\\text{min}\\,9\\,\\text{s}",
+        "errorType": "time-borrow-once"
+      },
+      {
+        "display": "6 h 64 min 49 s",
+        "displayMessage": {
+          "key": "time.opt.hms",
+          "params": {
+            "a": 6,
+            "b": 64,
+            "c": 49
+          }
+        },
+        "math": "6\\,\\text{h}\\,64\\,\\text{min}\\,49\\,\\text{s}",
+        "errorType": "time-base-100"
+      },
+      {
+        "display": "7 h 35 min 51 s",
+        "displayMessage": {
+          "key": "time.opt.hms",
+          "params": {
+            "a": 7,
+            "b": 35,
+            "c": 51
+          }
+        },
+        "math": "7\\,\\text{h}\\,35\\,\\text{min}\\,51\\,\\text{s}",
+        "errorType": "time-no-borrow"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.time.clock"
+      },
+      "time-borrow-once": {
+        "key": "hint.time-borrow-once"
+      },
+      "time-base-100": {
+        "key": "hint.time-base-100"
+      },
+      "time-no-borrow": {
+        "key": "hint.time-no-borrow"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.borrow"
+        },
+        "math": "13\\,\\text{h}\\,4\\,\\text{min}\\,3\\,\\text{s}=12\\,\\text{h}\\,63\\,\\text{min}\\,63\\,\\text{s}"
+      },
+      {
+        "message": {
+          "key": "time.step.subtract-parts"
+        },
+        "math": "12\\,\\text{h}\\,63\\,\\text{min}\\,63\\,\\text{s}-6\\,\\text{h}\\,39\\,\\text{min}\\,54\\,\\text{s}=6\\,\\text{h}\\,24\\,\\text{min}\\,9\\,\\text{s}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.time-sexagesimal/L4/golden/1/true-false",
+    "generator": "measurement.time-sexagesimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "time",
+      "sexagesimal",
+      "angles",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.4.MD.A.2"
+    ],
+    "prompt": {
+      "key": "time.angle-subtract.3",
+      "params": {
+        "kind": "angle-subtract",
+        "a": "61:14:20",
+        "b": "13:41:59"
+      }
+    },
+    "math": "61^\\circ\\,14'\\,20''-13^\\circ\\,41'\\,59''",
+    "params": {
+      "kind": "angle-subtract",
+      "a": "61:14:20",
+      "b": "13:41:59"
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "47° 32′ 21″"
+      ],
+      "display": "47° 32′ 21″",
+      "displayMessage": {
+        "key": "time.opt.dms",
+        "params": {
+          "a": 47,
+          "b": 32,
+          "c": 21
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "48° 32′ 21″",
+        "displayMessage": {
+          "key": "time.opt.dms",
+          "params": {
+            "a": 48,
+            "b": 32,
+            "c": 21
+          }
+        },
+        "math": "48^\\circ\\,32'\\,21''",
+        "errorType": "time-borrow-once"
+      },
+      {
+        "display": "48° 27′ 39″",
+        "displayMessage": {
+          "key": "time.opt.dms",
+          "params": {
+            "a": 48,
+            "b": 27,
+            "c": 39
+          }
+        },
+        "math": "48^\\circ\\,27'\\,39''",
+        "errorType": "time-no-borrow"
+      },
+      {
+        "display": "47° 72′ 61″",
+        "displayMessage": {
+          "key": "time.opt.dms",
+          "params": {
+            "a": 47,
+            "b": 72,
+            "c": 61
+          }
+        },
+        "math": "47^\\circ\\,72'\\,61''",
+        "errorType": "time-base-100"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.time.angle.subtract"
+      },
+      "time-borrow-once": {
+        "key": "hint.time-borrow-once"
+      },
+      "time-no-borrow": {
+        "key": "hint.time-no-borrow"
+      },
+      "time-base-100": {
+        "key": "hint.time-base-100"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "time.step.borrow-angle"
+        },
+        "math": "61^\\circ\\,14'\\,20''=60^\\circ\\,73'\\,80''"
+      },
+      {
+        "message": {
+          "key": "time.step.subtract-parts"
+        },
+        "math": "60^\\circ\\,73'\\,80''-13^\\circ\\,41'\\,59''=47^\\circ\\,32'\\,21''"
+      }
+    ]
+  }
+]

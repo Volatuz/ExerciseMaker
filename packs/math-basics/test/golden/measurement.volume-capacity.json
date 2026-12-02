@@ -1,0 +1,1361 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "measurement.volume-capacity/L0/golden/1/open",
+    "generator": "measurement.volume-capacity",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "volume",
+      "capacity",
+      "litre",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.C.3"
+    ],
+    "prompt": {
+      "key": "vol.convert.2",
+      "params": {
+        "x": "444.2",
+        "from": "dL",
+        "to": "daL"
+      }
+    },
+    "params": {
+      "kind": "capacity",
+      "x": "444.2",
+      "from": "dL",
+      "to": "daL"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2221,
+        "den": 500
+      },
+      "display": "4.442",
+      "math": "4.442",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.4442",
+        "math": "0.4442",
+        "errorType": "vol-thousand"
+      },
+      {
+        "display": "44420",
+        "math": "44420",
+        "errorType": "vol-wrong-direction"
+      },
+      {
+        "display": "44.42",
+        "math": "44.42",
+        "errorType": "vol-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vol.capacity"
+      },
+      "vol-thousand": {
+        "key": "hint.vol-thousand"
+      },
+      "vol-wrong-direction": {
+        "key": "hint.vol-wrong-direction"
+      },
+      "vol-step-off": {
+        "key": "hint.vol-step-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vol.step.larger",
+          "params": {
+            "f": "100"
+          }
+        },
+        "math": "444.2\\,\\text{dL}=4.442\\,\\text{daL}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.volume-capacity/L0/golden/2/open",
+    "generator": "measurement.volume-capacity",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "volume",
+      "capacity",
+      "litre",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.C.3"
+    ],
+    "prompt": {
+      "key": "vol.convert.1",
+      "params": {
+        "x": "12.7",
+        "from": "L",
+        "to": "dL"
+      }
+    },
+    "params": {
+      "kind": "capacity",
+      "x": "12.7",
+      "from": "L",
+      "to": "dL"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 127,
+        "den": 1
+      },
+      "display": "127",
+      "math": "127",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1.27",
+        "math": "1.27",
+        "errorType": "vol-wrong-direction"
+      },
+      {
+        "display": "12.7",
+        "math": "12.7",
+        "errorType": "vol-step-off"
+      },
+      {
+        "display": "1270",
+        "math": "1270",
+        "errorType": "vol-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vol.capacity"
+      },
+      "vol-wrong-direction": {
+        "key": "hint.vol-wrong-direction"
+      },
+      "vol-step-off": {
+        "key": "hint.vol-step-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vol.step.smaller",
+          "params": {
+            "f": "10"
+          }
+        },
+        "math": "12.7\\,\\text{L}=127\\,\\text{dL}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.volume-capacity/L0/golden/3/open",
+    "generator": "measurement.volume-capacity",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "volume",
+      "capacity",
+      "litre",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.C.3"
+    ],
+    "prompt": {
+      "key": "vol.convert.1",
+      "params": {
+        "x": "458",
+        "from": "L",
+        "to": "daL"
+      }
+    },
+    "params": {
+      "kind": "capacity",
+      "x": "458",
+      "from": "L",
+      "to": "daL"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 229,
+        "den": 5
+      },
+      "display": "45.8",
+      "math": "45.8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "458",
+        "math": "458",
+        "errorType": "vol-step-off"
+      },
+      {
+        "display": "4.58",
+        "math": "4.58",
+        "errorType": "vol-step-off"
+      },
+      {
+        "display": "4580",
+        "math": "4580",
+        "errorType": "vol-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vol.capacity"
+      },
+      "vol-step-off": {
+        "key": "hint.vol-step-off"
+      },
+      "vol-wrong-direction": {
+        "key": "hint.vol-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vol.step.larger",
+          "params": {
+            "f": "10"
+          }
+        },
+        "math": "458\\,\\text{L}=45.8\\,\\text{daL}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.volume-capacity/L1/golden/1/open",
+    "generator": "measurement.volume-capacity",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "volume",
+      "capacity",
+      "litre",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.C.3"
+    ],
+    "prompt": {
+      "key": "vol.convert.1",
+      "params": {
+        "x": "70.9",
+        "from": "mm³",
+        "to": "dm³"
+      }
+    },
+    "params": {
+      "kind": "volume",
+      "x": "70.9",
+      "from": "mm³",
+      "to": "dm³"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 709,
+        "den": 10000000
+      },
+      "display": "0.0000709",
+      "math": "0.0000709",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.00709",
+        "math": "0.00709",
+        "errorType": "vol-square"
+      },
+      {
+        "display": "70900000",
+        "math": "70900000",
+        "errorType": "vol-wrong-direction"
+      },
+      {
+        "display": "0.709",
+        "math": "0.709",
+        "errorType": "vol-linear"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vol.volume"
+      },
+      "vol-square": {
+        "key": "hint.vol-square"
+      },
+      "vol-wrong-direction": {
+        "key": "hint.vol-wrong-direction"
+      },
+      "vol-linear": {
+        "key": "hint.vol-linear"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vol.step.larger",
+          "params": {
+            "f": "1000000"
+          }
+        },
+        "math": "70.9\\,\\text{mm}^3=0.0000709\\,\\text{dm}^3"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.volume-capacity/L1/golden/2/open",
+    "generator": "measurement.volume-capacity",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "volume",
+      "capacity",
+      "litre",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.C.3"
+    ],
+    "prompt": {
+      "key": "vol.convert.1",
+      "params": {
+        "x": "30",
+        "from": "mm³",
+        "to": "cm³"
+      }
+    },
+    "params": {
+      "kind": "volume",
+      "x": "30",
+      "from": "mm³",
+      "to": "cm³"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 100
+      },
+      "display": "0.03",
+      "math": "0.03",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "30000",
+        "math": "30000",
+        "errorType": "vol-wrong-direction"
+      },
+      {
+        "display": "0.3",
+        "math": "0.3",
+        "errorType": "vol-square"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "vol-linear"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vol.volume"
+      },
+      "vol-wrong-direction": {
+        "key": "hint.vol-wrong-direction"
+      },
+      "vol-square": {
+        "key": "hint.vol-square"
+      },
+      "vol-linear": {
+        "key": "hint.vol-linear"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vol.step.larger",
+          "params": {
+            "f": "1000"
+          }
+        },
+        "math": "30\\,\\text{mm}^3=0.03\\,\\text{cm}^3"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.volume-capacity/L1/golden/3/open",
+    "generator": "measurement.volume-capacity",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "volume",
+      "capacity",
+      "litre",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.C.3"
+    ],
+    "prompt": {
+      "key": "vol.convert.1",
+      "params": {
+        "x": "92.74",
+        "from": "cm³",
+        "to": "m³"
+      }
+    },
+    "params": {
+      "kind": "volume",
+      "x": "92.74",
+      "from": "cm³",
+      "to": "m³"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4637,
+        "den": 50000000
+      },
+      "display": "0.00009274",
+      "math": "0.00009274",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.9274",
+        "math": "0.9274",
+        "errorType": "vol-linear"
+      },
+      {
+        "display": "0.009274",
+        "math": "0.009274",
+        "errorType": "vol-square"
+      },
+      {
+        "display": "92740000",
+        "math": "92740000",
+        "errorType": "vol-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vol.volume"
+      },
+      "vol-linear": {
+        "key": "hint.vol-linear"
+      },
+      "vol-square": {
+        "key": "hint.vol-square"
+      },
+      "vol-wrong-direction": {
+        "key": "hint.vol-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vol.step.larger",
+          "params": {
+            "f": "1000000"
+          }
+        },
+        "math": "92.74\\,\\text{cm}^3=0.00009274\\,\\text{m}^3"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.volume-capacity/L2/golden/1/open",
+    "generator": "measurement.volume-capacity",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "volume",
+      "capacity",
+      "litre",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.C.3"
+    ],
+    "prompt": {
+      "key": "vol.relate.2",
+      "params": {
+        "x": "89.4",
+        "from": "L",
+        "to": "cm³"
+      }
+    },
+    "params": {
+      "kind": "volume-capacity",
+      "x": "89.4",
+      "from": "L",
+      "to": "cm³"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 89400,
+        "den": 1
+      },
+      "display": "89400",
+      "math": "89400",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "894000",
+        "math": "894000",
+        "errorType": "vol-step-off"
+      },
+      {
+        "display": "89400000",
+        "math": "89400000",
+        "errorType": "vol-wrong-pair"
+      },
+      {
+        "display": "89.4",
+        "math": "89.4",
+        "errorType": "vol-wrong-pair"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vol.relate"
+      },
+      "vol-step-off": {
+        "key": "hint.vol-step-off"
+      },
+      "vol-wrong-pair": {
+        "key": "hint.vol-wrong-pair"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vol.step.relate",
+          "params": {
+            "f": "1000"
+          }
+        },
+        "math": "89.4\\,\\text{L}=89400\\,\\text{cm}^3"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.volume-capacity/L2/golden/2/open",
+    "generator": "measurement.volume-capacity",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "volume",
+      "capacity",
+      "litre",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.C.3"
+    ],
+    "prompt": {
+      "key": "vol.relate.1",
+      "params": {
+        "x": "829",
+        "from": "kL",
+        "to": "dm³"
+      }
+    },
+    "params": {
+      "kind": "volume-capacity",
+      "x": "829",
+      "from": "kL",
+      "to": "dm³"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 829000,
+        "den": 1
+      },
+      "display": "829000",
+      "math": "829000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "8290000",
+        "math": "8290000",
+        "errorType": "vol-step-off"
+      },
+      {
+        "display": "0.829",
+        "math": "0.829",
+        "errorType": "vol-wrong-direction"
+      },
+      {
+        "display": "829000000",
+        "math": "829000000",
+        "errorType": "vol-wrong-pair"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vol.relate"
+      },
+      "vol-step-off": {
+        "key": "hint.vol-step-off"
+      },
+      "vol-wrong-direction": {
+        "key": "hint.vol-wrong-direction"
+      },
+      "vol-wrong-pair": {
+        "key": "hint.vol-wrong-pair"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vol.step.relate",
+          "params": {
+            "f": "1000"
+          }
+        },
+        "math": "829\\,\\text{kL}=829000\\,\\text{dm}^3"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.volume-capacity/L2/golden/3/open",
+    "generator": "measurement.volume-capacity",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "volume",
+      "capacity",
+      "litre",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.C.3"
+    ],
+    "prompt": {
+      "key": "vol.relate.1",
+      "params": {
+        "x": "896",
+        "from": "L",
+        "to": "cm³"
+      }
+    },
+    "params": {
+      "kind": "volume-capacity",
+      "x": "896",
+      "from": "L",
+      "to": "cm³"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 896000,
+        "den": 1
+      },
+      "display": "896000",
+      "math": "896000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "896000000",
+        "math": "896000000",
+        "errorType": "vol-wrong-pair"
+      },
+      {
+        "display": "0.896",
+        "math": "0.896",
+        "errorType": "vol-wrong-direction"
+      },
+      {
+        "display": "896",
+        "math": "896",
+        "errorType": "vol-wrong-pair"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vol.relate"
+      },
+      "vol-wrong-pair": {
+        "key": "hint.vol-wrong-pair"
+      },
+      "vol-wrong-direction": {
+        "key": "hint.vol-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vol.step.relate",
+          "params": {
+            "f": "1000"
+          }
+        },
+        "math": "896\\,\\text{L}=896000\\,\\text{cm}^3"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.volume-capacity/L3/golden/1/open",
+    "generator": "measurement.volume-capacity",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "volume",
+      "capacity",
+      "litre",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.C.3"
+    ],
+    "prompt": {
+      "key": "vol.tank.3",
+      "params": {
+        "l": "150",
+        "w": "10",
+        "h": "40",
+        "u": "cm"
+      }
+    },
+    "params": {
+      "kind": "tank",
+      "l": "150",
+      "w": "10",
+      "h": "40",
+      "unit": "cm"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 60,
+        "den": 1
+      },
+      "display": "60",
+      "math": "60",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1500",
+        "math": "1500",
+        "errorType": "vol-base-only"
+      },
+      {
+        "display": "60000",
+        "math": "60000",
+        "errorType": "vol-not-converted"
+      },
+      {
+        "display": "600",
+        "math": "600",
+        "errorType": "vol-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vol.tank"
+      },
+      "vol-base-only": {
+        "key": "hint.vol-base-only"
+      },
+      "vol-not-converted": {
+        "key": "hint.vol-not-converted"
+      },
+      "vol-step-off": {
+        "key": "hint.vol-step-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vol.step.box"
+        },
+        "math": "150\\cdot 10\\cdot 40=60000\\,\\text{cm}^3"
+      },
+      {
+        "message": {
+          "key": "vol.step.cm3-to-l"
+        },
+        "math": "60000\\,\\text{cm}^3=60\\,\\text{L}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.volume-capacity/L3/golden/2/open",
+    "generator": "measurement.volume-capacity",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "volume",
+      "capacity",
+      "litre",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.C.3"
+    ],
+    "prompt": {
+      "key": "vol.tank.2",
+      "params": {
+        "l": "70",
+        "w": "60",
+        "h": "30",
+        "u": "cm"
+      }
+    },
+    "params": {
+      "kind": "tank",
+      "l": "70",
+      "w": "60",
+      "h": "30",
+      "unit": "cm"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 126,
+        "den": 1
+      },
+      "display": "126",
+      "math": "126",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "126000",
+        "math": "126000",
+        "errorType": "vol-not-converted"
+      },
+      {
+        "display": "1260",
+        "math": "1260",
+        "errorType": "vol-step-off"
+      },
+      {
+        "display": "126000000",
+        "math": "126000000",
+        "errorType": "vol-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vol.tank"
+      },
+      "vol-not-converted": {
+        "key": "hint.vol-not-converted"
+      },
+      "vol-step-off": {
+        "key": "hint.vol-step-off"
+      },
+      "vol-wrong-direction": {
+        "key": "hint.vol-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vol.step.box"
+        },
+        "math": "70\\cdot 60\\cdot 30=126000\\,\\text{cm}^3"
+      },
+      {
+        "message": {
+          "key": "vol.step.cm3-to-l"
+        },
+        "math": "126000\\,\\text{cm}^3=126\\,\\text{L}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.volume-capacity/L3/golden/3/open",
+    "generator": "measurement.volume-capacity",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "volume",
+      "capacity",
+      "litre",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.C.3"
+    ],
+    "prompt": {
+      "key": "vol.tank.2",
+      "params": {
+        "l": "40",
+        "w": "40",
+        "h": "15",
+        "u": "cm"
+      }
+    },
+    "params": {
+      "kind": "tank",
+      "l": "40",
+      "w": "40",
+      "h": "15",
+      "unit": "cm"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 24,
+        "den": 1
+      },
+      "display": "24",
+      "math": "24",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "24000",
+        "math": "24000",
+        "errorType": "vol-not-converted"
+      },
+      {
+        "display": "1600",
+        "math": "1600",
+        "errorType": "vol-base-only"
+      },
+      {
+        "display": "24000000",
+        "math": "24000000",
+        "errorType": "vol-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vol.tank"
+      },
+      "vol-not-converted": {
+        "key": "hint.vol-not-converted"
+      },
+      "vol-base-only": {
+        "key": "hint.vol-base-only"
+      },
+      "vol-wrong-direction": {
+        "key": "hint.vol-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vol.step.box"
+        },
+        "math": "40\\cdot 40\\cdot 15=24000\\,\\text{cm}^3"
+      },
+      {
+        "message": {
+          "key": "vol.step.cm3-to-l"
+        },
+        "math": "24000\\,\\text{cm}^3=24\\,\\text{L}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.volume-capacity/L4/golden/1/open",
+    "generator": "measurement.volume-capacity",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "volume",
+      "capacity",
+      "litre",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.C.3"
+    ],
+    "prompt": {
+      "key": "vol.fill.3",
+      "params": {
+        "l": "2.1",
+        "w": "2",
+        "h": "1.2",
+        "rate": 60
+      }
+    },
+    "params": {
+      "kind": "fill-time",
+      "l": "2.1",
+      "w": "2",
+      "h": "1.2",
+      "rate": 60
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 84,
+        "den": 1
+      },
+      "display": "84",
+      "math": "84",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1.4",
+        "math": "1.4",
+        "errorType": "vol-hours"
+      },
+      {
+        "display": "302400",
+        "math": "302400",
+        "errorType": "vol-multiplied-rate"
+      },
+      {
+        "display": "8.4",
+        "math": "8.4",
+        "errorType": "vol-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vol.fill"
+      },
+      "vol-hours": {
+        "key": "hint.vol-hours"
+      },
+      "vol-multiplied-rate": {
+        "key": "hint.vol-multiplied-rate"
+      },
+      "vol-step-off": {
+        "key": "hint.vol-step-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vol.step.box"
+        },
+        "math": "2.1\\cdot 2\\cdot 1.2=5.04\\,\\text{m}^3=5040\\,\\text{L}"
+      },
+      {
+        "message": {
+          "key": "vol.step.rate",
+          "params": {
+            "rate": 60
+          }
+        },
+        "math": "5040\\div 60=84\\,\\text{min}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.volume-capacity/L4/golden/2/open",
+    "generator": "measurement.volume-capacity",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "volume",
+      "capacity",
+      "litre",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.C.3"
+    ],
+    "prompt": {
+      "key": "vol.fill.2",
+      "params": {
+        "l": "3.7",
+        "w": "2",
+        "h": "1.8",
+        "rate": 10
+      }
+    },
+    "params": {
+      "kind": "fill-time",
+      "l": "3.7",
+      "w": "2",
+      "h": "1.8",
+      "rate": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1332,
+        "den": 1
+      },
+      "display": "1332",
+      "math": "1332",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "133.2",
+        "math": "133.2",
+        "errorType": "vol-step-off"
+      },
+      {
+        "display": "22.2",
+        "math": "22.2",
+        "errorType": "vol-hours"
+      },
+      {
+        "display": "1.332",
+        "math": "1.332",
+        "errorType": "vol-not-converted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vol.fill"
+      },
+      "vol-step-off": {
+        "key": "hint.vol-step-off"
+      },
+      "vol-hours": {
+        "key": "hint.vol-hours"
+      },
+      "vol-not-converted": {
+        "key": "hint.vol-not-converted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vol.step.box"
+        },
+        "math": "3.7\\cdot 2\\cdot 1.8=13.32\\,\\text{m}^3=13320\\,\\text{L}"
+      },
+      {
+        "message": {
+          "key": "vol.step.rate",
+          "params": {
+            "rate": 10
+          }
+        },
+        "math": "13320\\div 10=1332\\,\\text{min}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.volume-capacity/L4/golden/3/open",
+    "generator": "measurement.volume-capacity",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.area-volume",
+    "tags": [
+      "measurement",
+      "volume",
+      "capacity",
+      "litre",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.5.MD.C.3"
+    ],
+    "prompt": {
+      "key": "vol.bottles.2",
+      "params": {
+        "l": "90",
+        "w": "20",
+        "h": "25",
+        "b": 1500
+      }
+    },
+    "params": {
+      "kind": "bottles",
+      "l": "90",
+      "w": "20",
+      "h": "25",
+      "bottle": 1500
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 30,
+        "den": 1
+      },
+      "display": "30",
+      "math": "30",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "300",
+        "math": "300",
+        "errorType": "vol-step-off"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "vol-step-off"
+      },
+      {
+        "display": "0.03",
+        "math": "0.03",
+        "errorType": "vol-wrong-pair"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vol.bottles"
+      },
+      "vol-step-off": {
+        "key": "hint.vol-step-off"
+      },
+      "vol-wrong-pair": {
+        "key": "hint.vol-wrong-pair"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vol.step.box"
+        },
+        "math": "90\\cdot 20\\cdot 25=45000\\,\\text{cm}^3=45000\\,\\text{mL}"
+      },
+      {
+        "message": {
+          "key": "vol.step.bottles",
+          "params": {
+            "b": 1500
+          }
+        },
+        "math": "45000\\div 1500=30"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1285 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "measurement.mass/L0/golden/1/open",
+    "generator": "measurement.mass",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "mass",
+      "unit-conversion",
+      "libra",
+      "arroba"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "mass.convert.2",
+      "params": {
+        "x": "440",
+        "from": "mg",
+        "to": "g"
+      }
+    },
+    "params": {
+      "kind": "metric-common",
+      "x": "440",
+      "from": "mg",
+      "to": "g"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 11,
+        "den": 25
+      },
+      "display": "0.44",
+      "math": "0.44",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "440000",
+        "math": "440000",
+        "errorType": "mass-wrong-direction"
+      },
+      {
+        "display": "4.4",
+        "math": "4.4",
+        "errorType": "mass-step-off"
+      },
+      {
+        "display": "0.0044",
+        "math": "0.0044",
+        "errorType": "mass-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mass.metric"
+      },
+      "mass-wrong-direction": {
+        "key": "hint.mass-wrong-direction"
+      },
+      "mass-step-off": {
+        "key": "hint.mass-step-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mass.step.larger",
+          "params": {
+            "f": "1000"
+          }
+        },
+        "math": "440\\,\\text{mg}=0.44\\,\\text{g}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.mass/L0/golden/2/open",
+    "generator": "measurement.mass",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "mass",
+      "unit-conversion",
+      "libra",
+      "arroba"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "mass.convert.3",
+      "params": {
+        "x": "103",
+        "from": "kg",
+        "to": "t"
+      }
+    },
+    "params": {
+      "kind": "metric-common",
+      "x": "103",
+      "from": "kg",
+      "to": "t"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 103,
+        "den": 1000
+      },
+      "display": "0.103",
+      "math": "0.103",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.00103",
+        "math": "0.00103",
+        "errorType": "mass-step-off"
+      },
+      {
+        "display": "1.03",
+        "math": "1.03",
+        "errorType": "mass-step-off"
+      },
+      {
+        "display": "103000",
+        "math": "103000",
+        "errorType": "mass-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mass.metric"
+      },
+      "mass-step-off": {
+        "key": "hint.mass-step-off"
+      },
+      "mass-wrong-direction": {
+        "key": "hint.mass-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mass.step.larger",
+          "params": {
+            "f": "1000"
+          }
+        },
+        "math": "103\\,\\text{kg}=0.103\\,\\text{t}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.mass/L0/golden/3/open",
+    "generator": "measurement.mass",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "mass",
+      "unit-conversion",
+      "libra",
+      "arroba"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "mass.convert.1",
+      "params": {
+        "x": "80",
+        "from": "g",
+        "to": "mg"
+      }
+    },
+    "params": {
+      "kind": "metric-common",
+      "x": "80",
+      "from": "g",
+      "to": "mg"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 80000,
+        "den": 1
+      },
+      "display": "80000",
+      "math": "80000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "8000000",
+        "math": "8000000",
+        "errorType": "mass-step-off"
+      },
+      {
+        "display": "800000",
+        "math": "800000",
+        "errorType": "mass-step-off"
+      },
+      {
+        "display": "0.08",
+        "math": "0.08",
+        "errorType": "mass-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mass.metric"
+      },
+      "mass-step-off": {
+        "key": "hint.mass-step-off"
+      },
+      "mass-wrong-direction": {
+        "key": "hint.mass-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mass.step.smaller",
+          "params": {
+            "f": "1000"
+          }
+        },
+        "math": "80\\,\\text{g}=80000\\,\\text{mg}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.mass/L1/golden/1/open",
+    "generator": "measurement.mass",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "mass",
+      "unit-conversion",
+      "libra",
+      "arroba"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "mass.convert.1",
+      "params": {
+        "x": "168.53",
+        "from": "hg",
+        "to": "dg"
+      }
+    },
+    "params": {
+      "kind": "metric",
+      "x": "168.53",
+      "from": "hg",
+      "to": "dg"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 168530,
+        "den": 1
+      },
+      "display": "168530",
+      "math": "168530",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.16853",
+        "math": "0.16853",
+        "errorType": "mass-wrong-direction"
+      },
+      {
+        "display": "1685300",
+        "math": "1685300",
+        "errorType": "mass-step-off"
+      },
+      {
+        "display": "16853",
+        "math": "16853",
+        "errorType": "mass-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mass.metric"
+      },
+      "mass-wrong-direction": {
+        "key": "hint.mass-wrong-direction"
+      },
+      "mass-step-off": {
+        "key": "hint.mass-step-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mass.step.smaller",
+          "params": {
+            "f": "1000"
+          }
+        },
+        "math": "168.53\\,\\text{hg}=168530\\,\\text{dg}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.mass/L1/golden/2/open",
+    "generator": "measurement.mass",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "mass",
+      "unit-conversion",
+      "libra",
+      "arroba"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "mass.convert.1",
+      "params": {
+        "x": "748",
+        "from": "dg",
+        "to": "mg"
+      }
+    },
+    "params": {
+      "kind": "metric",
+      "x": "748",
+      "from": "dg",
+      "to": "mg"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 74800,
+        "den": 1
+      },
+      "display": "74800",
+      "math": "74800",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "748000",
+        "math": "748000",
+        "errorType": "mass-step-off"
+      },
+      {
+        "display": "7.48",
+        "math": "7.48",
+        "errorType": "mass-wrong-direction"
+      },
+      {
+        "display": "7480",
+        "math": "7480",
+        "errorType": "mass-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mass.metric"
+      },
+      "mass-step-off": {
+        "key": "hint.mass-step-off"
+      },
+      "mass-wrong-direction": {
+        "key": "hint.mass-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mass.step.smaller",
+          "params": {
+            "f": "100"
+          }
+        },
+        "math": "748\\,\\text{dg}=74800\\,\\text{mg}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.mass/L1/golden/3/open",
+    "generator": "measurement.mass",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "mass",
+      "unit-conversion",
+      "libra",
+      "arroba"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "mass.convert.3",
+      "params": {
+        "x": "687.88",
+        "from": "dg",
+        "to": "cg"
+      }
+    },
+    "params": {
+      "kind": "metric",
+      "x": "687.88",
+      "from": "dg",
+      "to": "cg"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 34394,
+        "den": 5
+      },
+      "display": "6878.8",
+      "math": "6878.8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "687880",
+        "math": "687880",
+        "errorType": "mass-step-off"
+      },
+      {
+        "display": "68.788",
+        "math": "68.788",
+        "errorType": "mass-wrong-direction"
+      },
+      {
+        "display": "68788",
+        "math": "68788",
+        "errorType": "mass-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mass.metric"
+      },
+      "mass-step-off": {
+        "key": "hint.mass-step-off"
+      },
+      "mass-wrong-direction": {
+        "key": "hint.mass-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mass.step.smaller",
+          "params": {
+            "f": "10"
+          }
+        },
+        "math": "687.88\\,\\text{dg}=6878.8\\,\\text{cg}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.mass/L2/golden/1/open",
+    "generator": "measurement.mass",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "mass",
+      "unit-conversion",
+      "libra",
+      "arroba"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "mass.libra.1",
+      "params": {
+        "x": "52",
+        "dir": "lb_kg"
+      }
+    },
+    "params": {
+      "kind": "libra",
+      "x": "52",
+      "dir": "lb_kg"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 26,
+        "den": 1
+      },
+      "display": "26",
+      "math": "26",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "104",
+        "math": "104",
+        "errorType": "mass-wrong-direction"
+      },
+      {
+        "display": "10.4",
+        "math": "10.4",
+        "errorType": "mass-step-off"
+      },
+      {
+        "display": "52",
+        "math": "52",
+        "errorType": "mass-libra-as-kg"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mass.libra"
+      },
+      "mass-wrong-direction": {
+        "key": "hint.mass-wrong-direction"
+      },
+      "mass-step-off": {
+        "key": "hint.mass-step-off"
+      },
+      "mass-libra-as-kg": {
+        "key": "hint.mass-libra-as-kg"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mass.step.lb-kg"
+        },
+        "math": "52\\cdot 0.5=26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.mass/L2/golden/2/open",
+    "generator": "measurement.mass",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "mass",
+      "unit-conversion",
+      "libra",
+      "arroba"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "mass.libra.2",
+      "params": {
+        "x": "10.5",
+        "dir": "lb_g"
+      }
+    },
+    "params": {
+      "kind": "libra",
+      "x": "10.5",
+      "dir": "lb_g"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5250,
+        "den": 1
+      },
+      "display": "5250",
+      "math": "5250",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "10500",
+        "math": "10500",
+        "errorType": "mass-libra-as-kg"
+      },
+      {
+        "display": "0.021",
+        "math": "0.021",
+        "errorType": "mass-wrong-direction"
+      },
+      {
+        "display": "525",
+        "math": "525",
+        "errorType": "mass-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mass.libra"
+      },
+      "mass-libra-as-kg": {
+        "key": "hint.mass-libra-as-kg"
+      },
+      "mass-wrong-direction": {
+        "key": "hint.mass-wrong-direction"
+      },
+      "mass-step-off": {
+        "key": "hint.mass-step-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mass.step.lb-g"
+        },
+        "math": "10.5\\cdot 500=5250"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.mass/L2/golden/3/open",
+    "generator": "measurement.mass",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "mass",
+      "unit-conversion",
+      "libra",
+      "arroba"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "mass.libra.2",
+      "params": {
+        "x": "13.5",
+        "dir": "lb_g"
+      }
+    },
+    "params": {
+      "kind": "libra",
+      "x": "13.5",
+      "dir": "lb_g"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6750,
+        "den": 1
+      },
+      "display": "6750",
+      "math": "6750",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "13500",
+        "math": "13500",
+        "errorType": "mass-libra-as-kg"
+      },
+      {
+        "display": "0.027",
+        "math": "0.027",
+        "errorType": "mass-wrong-direction"
+      },
+      {
+        "display": "675",
+        "math": "675",
+        "errorType": "mass-step-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mass.libra"
+      },
+      "mass-libra-as-kg": {
+        "key": "hint.mass-libra-as-kg"
+      },
+      "mass-wrong-direction": {
+        "key": "hint.mass-wrong-direction"
+      },
+      "mass-step-off": {
+        "key": "hint.mass-step-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mass.step.lb-g"
+        },
+        "math": "13.5\\cdot 500=6750"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.mass/L3/golden/1/open",
+    "generator": "measurement.mass",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "mass",
+      "unit-conversion",
+      "libra",
+      "arroba"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "mass.arroba.3",
+      "params": {
+        "x": "14",
+        "dir": "arroba_kg"
+      }
+    },
+    "params": {
+      "kind": "arroba",
+      "x": "14",
+      "dir": "arroba_kg"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 175,
+        "den": 1
+      },
+      "display": "175",
+      "math": "175",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "350",
+        "math": "350",
+        "errorType": "mass-libra-as-kg"
+      },
+      {
+        "display": "140",
+        "math": "140",
+        "errorType": "mass-arroba-as-10"
+      },
+      {
+        "display": "1.12",
+        "math": "1.12",
+        "errorType": "mass-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mass.arroba"
+      },
+      "mass-libra-as-kg": {
+        "key": "hint.mass-libra-as-kg"
+      },
+      "mass-arroba-as-10": {
+        "key": "hint.mass-arroba-as-10"
+      },
+      "mass-wrong-direction": {
+        "key": "hint.mass-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mass.step.arroba-kg"
+        },
+        "math": "14\\cdot 12.5=175"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.mass/L3/golden/2/open",
+    "generator": "measurement.mass",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "mass",
+      "unit-conversion",
+      "libra",
+      "arroba"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "mass.arroba.3",
+      "params": {
+        "x": "21",
+        "dir": "arroba_lb"
+      }
+    },
+    "params": {
+      "kind": "arroba",
+      "x": "21",
+      "dir": "arroba_lb"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 525,
+        "den": 1
+      },
+      "display": "525",
+      "math": "525",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "262.5",
+        "math": "262.5",
+        "errorType": "mass-libra-as-kg"
+      },
+      {
+        "display": "0.84",
+        "math": "0.84",
+        "errorType": "mass-wrong-direction"
+      },
+      {
+        "display": "420",
+        "math": "420",
+        "errorType": "mass-arroba-as-10"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mass.arroba"
+      },
+      "mass-libra-as-kg": {
+        "key": "hint.mass-libra-as-kg"
+      },
+      "mass-wrong-direction": {
+        "key": "hint.mass-wrong-direction"
+      },
+      "mass-arroba-as-10": {
+        "key": "hint.mass-arroba-as-10"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mass.step.arroba-lb"
+        },
+        "math": "21\\cdot 25=525"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.mass/L3/golden/3/open",
+    "generator": "measurement.mass",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "mass",
+      "unit-conversion",
+      "libra",
+      "arroba"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "mass.arroba.1",
+      "params": {
+        "x": "287.5",
+        "dir": "lb_arroba"
+      }
+    },
+    "params": {
+      "kind": "arroba",
+      "x": "287.5",
+      "dir": "lb_arroba"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 23,
+        "den": 2
+      },
+      "display": "11.5",
+      "math": "11.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "23",
+        "math": "23",
+        "errorType": "mass-libra-as-kg"
+      },
+      {
+        "display": "14.375",
+        "math": "14.375",
+        "errorType": "mass-arroba-as-10"
+      },
+      {
+        "display": "7187.5",
+        "math": "7187.5",
+        "errorType": "mass-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mass.arroba"
+      },
+      "mass-libra-as-kg": {
+        "key": "hint.mass-libra-as-kg"
+      },
+      "mass-arroba-as-10": {
+        "key": "hint.mass-arroba-as-10"
+      },
+      "mass-wrong-direction": {
+        "key": "hint.mass-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mass.step.lb-arroba"
+        },
+        "math": "287.5\\div 25=11.5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.mass/L4/golden/1/open",
+    "generator": "measurement.mass",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "mass",
+      "unit-conversion",
+      "libra",
+      "arroba"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "mass.mixed.2",
+      "params": {
+        "ar": 10,
+        "lb": 7
+      }
+    },
+    "params": {
+      "kind": "mixed",
+      "ar": 10,
+      "lb": 7
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 257,
+        "den": 2
+      },
+      "display": "128.5",
+      "math": "128.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "17",
+        "math": "17",
+        "errorType": "mass-no-convert"
+      },
+      {
+        "display": "107",
+        "math": "107",
+        "errorType": "mass-arroba-as-10"
+      },
+      {
+        "display": "132",
+        "math": "132",
+        "errorType": "mass-libra-as-kg"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mass.mixed"
+      },
+      "mass-no-convert": {
+        "key": "hint.mass-no-convert"
+      },
+      "mass-arroba-as-10": {
+        "key": "hint.mass-arroba-as-10"
+      },
+      "mass-libra-as-kg": {
+        "key": "hint.mass-libra-as-kg"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mass.step.mixed-lb",
+          "params": {
+            "ar": 10
+          }
+        },
+        "math": "10\\cdot 25+7=257\\,\\text{lb}"
+      },
+      {
+        "message": {
+          "key": "mass.step.lb-kg"
+        },
+        "math": "257\\cdot 0.5=128.5\\,\\text{kg}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.mass/L4/golden/2/open",
+    "generator": "measurement.mass",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "mass",
+      "unit-conversion",
+      "libra",
+      "arroba"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "mass.price.2",
+      "params": {
+        "kg": "2.25",
+        "price": 4100,
+        "product": "rice"
+      }
+    },
+    "params": {
+      "kind": "price",
+      "kg": "2.25",
+      "price": 4100,
+      "product": "rice"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 18450,
+        "den": 1
+      },
+      "display": "18450",
+      "math": "18450",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "9225",
+        "math": "9225",
+        "errorType": "mass-libra-as-kg"
+      },
+      {
+        "display": "9225000",
+        "math": "9225000",
+        "errorType": "mass-step-off"
+      },
+      {
+        "display": "4612.5",
+        "math": "4612.5",
+        "errorType": "mass-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mass.price"
+      },
+      "mass-libra-as-kg": {
+        "key": "hint.mass-libra-as-kg"
+      },
+      "mass-step-off": {
+        "key": "hint.mass-step-off"
+      },
+      "mass-wrong-direction": {
+        "key": "hint.mass-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mass.step.kg-lb"
+        },
+        "math": "2.25\\div 0.5=4.5"
+      },
+      {
+        "message": {
+          "key": "mass.step.price",
+          "params": {
+            "price": 4100
+          }
+        },
+        "math": "4.5\\cdot 4100=18450"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.mass/L4/golden/3/open",
+    "generator": "measurement.mass",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "measurement.mass-time",
+    "tags": [
+      "measurement",
+      "mass",
+      "unit-conversion",
+      "libra",
+      "arroba"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "mass.mixed.3",
+      "params": {
+        "ar": 8,
+        "lb": 20
+      }
+    },
+    "params": {
+      "kind": "mixed",
+      "ar": 8,
+      "lb": 20
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 110,
+        "den": 1
+      },
+      "display": "110",
+      "math": "110",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "120",
+        "math": "120",
+        "errorType": "mass-libra-as-kg"
+      },
+      {
+        "display": "220",
+        "math": "220",
+        "errorType": "mass-libra-as-kg"
+      },
+      {
+        "display": "28",
+        "math": "28",
+        "errorType": "mass-no-convert"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mass.mixed"
+      },
+      "mass-libra-as-kg": {
+        "key": "hint.mass-libra-as-kg"
+      },
+      "mass-no-convert": {
+        "key": "hint.mass-no-convert"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mass.step.mixed-lb",
+          "params": {
+            "ar": 8
+          }
+        },
+        "math": "8\\cdot 25+20=220\\,\\text{lb}"
+      },
+      {
+        "message": {
+          "key": "mass.step.lb-kg"
+        },
+        "math": "220\\cdot 0.5=110\\,\\text{kg}"
+      }
+    ]
+  }
+]
