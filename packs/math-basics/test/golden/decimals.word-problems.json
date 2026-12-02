@@ -1,0 +1,1292 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "decimals.word-problems/L0/golden/1/open",
+    "generator": "decimals.word-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "word-problems",
+      "addition",
+      "subtraction",
+      "multiplication"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.B.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "dec.wp.add.fabric",
+      "params": {
+        "a": "10.33",
+        "b": "3.122"
+      }
+    },
+    "params": {
+      "kind": "add",
+      "context": "fabric",
+      "a": "10.33",
+      "b": "3.122"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3363,
+        "den": 250
+      },
+      "display": "13.452",
+      "math": "13.452",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "134.52",
+        "math": "134.52",
+        "errorType": "dec-wp-point-shift"
+      },
+      {
+        "display": "4.155",
+        "math": "4.155",
+        "errorType": "dec-wp-misaligned"
+      },
+      {
+        "display": "7.208",
+        "math": "7.208",
+        "errorType": "dec-wp-wrong-operation"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.wp.add"
+      },
+      "dec-wp-point-shift": {
+        "key": "hint.dec-wp-point-shift"
+      },
+      "dec-wp-misaligned": {
+        "key": "hint.dec-wp-misaligned"
+      },
+      "dec-wp-wrong-operation": {
+        "key": "hint.dec-wp-wrong-operation"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.wp.step.add"
+        },
+        "math": "10.33+3.122=13.452"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.word-problems/L0/golden/2/open",
+    "generator": "decimals.word-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "word-problems",
+      "addition",
+      "subtraction",
+      "multiplication"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.B.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "dec.wp.add.wood",
+      "params": {
+        "a": "3.1",
+        "b": "6.27"
+      }
+    },
+    "params": {
+      "kind": "add",
+      "context": "wood",
+      "a": "3.1",
+      "b": "6.27"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 937,
+        "den": 100
+      },
+      "display": "9.37",
+      "math": "9.37",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "6.58",
+        "math": "6.58",
+        "errorType": "dec-wp-misaligned"
+      },
+      {
+        "display": "0.937",
+        "math": "0.937",
+        "errorType": "dec-wp-point-shift"
+      },
+      {
+        "display": "93.7",
+        "math": "93.7",
+        "errorType": "dec-wp-point-shift"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.wp.add"
+      },
+      "dec-wp-misaligned": {
+        "key": "hint.dec-wp-misaligned"
+      },
+      "dec-wp-point-shift": {
+        "key": "hint.dec-wp-point-shift"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.wp.step.add"
+        },
+        "math": "3.1+6.27=9.37"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.word-problems/L0/golden/3/open",
+    "generator": "decimals.word-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "word-problems",
+      "addition",
+      "subtraction",
+      "multiplication"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.B.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "dec.wp.add.wood",
+      "params": {
+        "a": "19.7",
+        "b": "7.96"
+      }
+    },
+    "params": {
+      "kind": "add",
+      "context": "wood",
+      "a": "19.7",
+      "b": "7.96"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1383,
+        "den": 50
+      },
+      "display": "27.66",
+      "math": "27.66",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "276.6",
+        "math": "276.6",
+        "errorType": "dec-wp-point-shift"
+      },
+      {
+        "display": "2.766",
+        "math": "2.766",
+        "errorType": "dec-wp-point-shift"
+      },
+      {
+        "display": "11.74",
+        "math": "11.74",
+        "errorType": "dec-wp-wrong-operation"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.wp.add"
+      },
+      "dec-wp-point-shift": {
+        "key": "hint.dec-wp-point-shift"
+      },
+      "dec-wp-wrong-operation": {
+        "key": "hint.dec-wp-wrong-operation"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.wp.step.add"
+        },
+        "math": "19.7+7.96=27.66"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.word-problems/L1/golden/1/open",
+    "generator": "decimals.word-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "word-problems",
+      "addition",
+      "subtraction",
+      "multiplication"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.B.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "dec.wp.subtract.water-tank",
+      "params": {
+        "a": "54.51",
+        "b": "12.7"
+      }
+    },
+    "params": {
+      "kind": "subtract",
+      "context": "water-tank",
+      "a": "54.51",
+      "b": "12.7"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4181,
+        "den": 100
+      },
+      "display": "41.81",
+      "math": "41.81",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "418.1",
+        "math": "418.1",
+        "errorType": "dec-wp-point-shift"
+      },
+      {
+        "display": "53.24",
+        "math": "53.24",
+        "errorType": "dec-wp-misaligned"
+      },
+      {
+        "display": "67.21",
+        "math": "67.21",
+        "errorType": "dec-wp-wrong-operation"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.wp.subtract"
+      },
+      "dec-wp-point-shift": {
+        "key": "hint.dec-wp-point-shift"
+      },
+      "dec-wp-misaligned": {
+        "key": "hint.dec-wp-misaligned"
+      },
+      "dec-wp-wrong-operation": {
+        "key": "hint.dec-wp-wrong-operation"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.wp.step.subtract"
+        },
+        "math": "54.51-12.7=41.81"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.word-problems/L1/golden/2/open",
+    "generator": "decimals.word-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "word-problems",
+      "addition",
+      "subtraction",
+      "multiplication"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.B.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "dec.wp.subtract.race",
+      "params": {
+        "a": "19.2",
+        "b": "13.322"
+      }
+    },
+    "params": {
+      "kind": "subtract",
+      "context": "race",
+      "a": "19.2",
+      "b": "13.322"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2939,
+        "den": 500
+      },
+      "display": "5.878",
+      "math": "5.878",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.5878",
+        "math": "0.5878",
+        "errorType": "dec-wp-point-shift"
+      },
+      {
+        "display": "32.522",
+        "math": "32.522",
+        "errorType": "dec-wp-wrong-operation"
+      },
+      {
+        "display": "58.78",
+        "math": "58.78",
+        "errorType": "dec-wp-point-shift"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.wp.subtract"
+      },
+      "dec-wp-point-shift": {
+        "key": "hint.dec-wp-point-shift"
+      },
+      "dec-wp-wrong-operation": {
+        "key": "hint.dec-wp-wrong-operation"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.wp.step.subtract"
+        },
+        "math": "19.2-13.322=5.878"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.word-problems/L1/golden/3/open",
+    "generator": "decimals.word-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "word-problems",
+      "addition",
+      "subtraction",
+      "multiplication"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.B.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "dec.wp.subtract.race",
+      "params": {
+        "a": "27.7",
+        "b": "10.438"
+      }
+    },
+    "params": {
+      "kind": "subtract",
+      "context": "race",
+      "a": "27.7",
+      "b": "10.438"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8631,
+        "den": 500
+      },
+      "display": "17.262",
+      "math": "17.262",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "38.138",
+        "math": "38.138",
+        "errorType": "dec-wp-wrong-operation"
+      },
+      {
+        "display": "172.62",
+        "math": "172.62",
+        "errorType": "dec-wp-point-shift"
+      },
+      {
+        "display": "1.7262",
+        "math": "1.7262",
+        "errorType": "dec-wp-point-shift"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.wp.subtract"
+      },
+      "dec-wp-wrong-operation": {
+        "key": "hint.dec-wp-wrong-operation"
+      },
+      "dec-wp-point-shift": {
+        "key": "hint.dec-wp-point-shift"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.wp.step.subtract"
+        },
+        "math": "27.7-10.438=17.262"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.word-problems/L2/golden/1/open",
+    "generator": "decimals.word-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "word-problems",
+      "addition",
+      "subtraction",
+      "multiplication"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.B.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "dec.wp.multiply.cement",
+      "params": {
+        "a": "8.3",
+        "n": 22
+      }
+    },
+    "params": {
+      "kind": "multiply",
+      "context": "cement",
+      "a": "8.3",
+      "n": 22
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 913,
+        "den": 5
+      },
+      "display": "182.6",
+      "math": "182.6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1826",
+        "math": "1826",
+        "errorType": "dec-wp-point-shift"
+      },
+      {
+        "display": "30.3",
+        "math": "30.3",
+        "errorType": "dec-wp-wrong-operation"
+      },
+      {
+        "display": "18.26",
+        "math": "18.26",
+        "errorType": "dec-wp-point-shift"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.wp.multiply"
+      },
+      "dec-wp-point-shift": {
+        "key": "hint.dec-wp-point-shift"
+      },
+      "dec-wp-wrong-operation": {
+        "key": "hint.dec-wp-wrong-operation"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.wp.step.multiply"
+        },
+        "math": "8.3\\times 22=182.6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.word-problems/L2/golden/2/open",
+    "generator": "decimals.word-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "word-problems",
+      "addition",
+      "subtraction",
+      "multiplication"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.B.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "dec.wp.multiply.bottles",
+      "params": {
+        "a": "4.129",
+        "n": 28
+      }
+    },
+    "params": {
+      "kind": "multiply",
+      "context": "bottles",
+      "a": "4.129",
+      "n": 28
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 28903,
+        "den": 250
+      },
+      "display": "115.612",
+      "math": "115.612",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1156.12",
+        "math": "1156.12",
+        "errorType": "dec-wp-point-shift"
+      },
+      {
+        "display": "32.129",
+        "math": "32.129",
+        "errorType": "dec-wp-wrong-operation"
+      },
+      {
+        "display": "11.5612",
+        "math": "11.5612",
+        "errorType": "dec-wp-point-shift"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.wp.multiply"
+      },
+      "dec-wp-point-shift": {
+        "key": "hint.dec-wp-point-shift"
+      },
+      "dec-wp-wrong-operation": {
+        "key": "hint.dec-wp-wrong-operation"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.wp.step.multiply"
+        },
+        "math": "4.129\\times 28=115.612"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.word-problems/L2/golden/3/open",
+    "generator": "decimals.word-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "word-problems",
+      "addition",
+      "subtraction",
+      "multiplication"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.B.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "dec.wp.multiply.boxes",
+      "params": {
+        "a": "34.9",
+        "n": 6
+      }
+    },
+    "params": {
+      "kind": "multiply",
+      "context": "boxes",
+      "a": "34.9",
+      "n": 6
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1047,
+        "den": 5
+      },
+      "display": "209.4",
+      "math": "209.4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "20.94",
+        "math": "20.94",
+        "errorType": "dec-wp-point-shift"
+      },
+      {
+        "display": "40.9",
+        "math": "40.9",
+        "errorType": "dec-wp-wrong-operation"
+      },
+      {
+        "display": "2094",
+        "math": "2094",
+        "errorType": "dec-wp-point-shift"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.wp.multiply"
+      },
+      "dec-wp-point-shift": {
+        "key": "hint.dec-wp-point-shift"
+      },
+      "dec-wp-wrong-operation": {
+        "key": "hint.dec-wp-wrong-operation"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.wp.step.multiply"
+        },
+        "math": "34.9\\times 6=209.4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.word-problems/L3/golden/1/open",
+    "generator": "decimals.word-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "word-problems",
+      "addition",
+      "subtraction",
+      "multiplication"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.B.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "dec.wp.three.cyclist",
+      "params": {
+        "a": "9.399",
+        "b": "33.229",
+        "c": "7.552"
+      }
+    },
+    "params": {
+      "kind": "three",
+      "context": "cyclist",
+      "a": "9.399",
+      "b": "33.229",
+      "c": "7.552"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2509,
+        "den": 50
+      },
+      "display": "50.18",
+      "math": "50.18",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "35.076",
+        "math": "35.076",
+        "errorType": "dec-wp-wrong-operation"
+      },
+      {
+        "display": "42.628",
+        "math": "42.628",
+        "errorType": "dec-wp-stopped"
+      },
+      {
+        "display": "501.8",
+        "math": "501.8",
+        "errorType": "dec-wp-point-shift"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.wp.three"
+      },
+      "dec-wp-wrong-operation": {
+        "key": "hint.dec-wp-wrong-operation"
+      },
+      "dec-wp-stopped": {
+        "key": "hint.dec-wp-stopped"
+      },
+      "dec-wp-point-shift": {
+        "key": "hint.dec-wp-point-shift"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.wp.step.add"
+        },
+        "math": "9.399+33.229+7.552=50.18"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.word-problems/L3/golden/2/open",
+    "generator": "decimals.word-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "word-problems",
+      "addition",
+      "subtraction",
+      "multiplication"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.B.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "dec.wp.three.shopping-kg",
+      "params": {
+        "a": "6.1",
+        "n": 10,
+        "b": "8.5"
+      }
+    },
+    "params": {
+      "kind": "three",
+      "context": "shopping-kg",
+      "a": "6.1",
+      "n": 10,
+      "b": "8.5"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 105,
+        "den": 2
+      },
+      "display": "52.5",
+      "math": "52.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "61",
+        "math": "61",
+        "errorType": "dec-wp-stopped"
+      },
+      {
+        "display": "54.9",
+        "math": "54.9",
+        "errorType": "dec-wp-stopped"
+      },
+      {
+        "display": "69.5",
+        "math": "69.5",
+        "errorType": "dec-wp-wrong-operation"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.wp.three"
+      },
+      "dec-wp-stopped": {
+        "key": "hint.dec-wp-stopped"
+      },
+      "dec-wp-wrong-operation": {
+        "key": "hint.dec-wp-wrong-operation"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.wp.step.multiply"
+        },
+        "math": "6.1\\times 10=61"
+      },
+      {
+        "message": {
+          "key": "dec.wp.step.subtract"
+        },
+        "math": "61-8.5=52.5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.word-problems/L3/golden/3/open",
+    "generator": "decimals.word-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "word-problems",
+      "addition",
+      "subtraction",
+      "multiplication"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.B.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "dec.wp.three.shopping-kg",
+      "params": {
+        "a": "4.5",
+        "n": 6,
+        "b": "8.98"
+      }
+    },
+    "params": {
+      "kind": "three",
+      "context": "shopping-kg",
+      "a": "4.5",
+      "n": 6,
+      "b": "8.98"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 901,
+        "den": 50
+      },
+      "display": "18.02",
+      "math": "18.02",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "35.98",
+        "math": "35.98",
+        "errorType": "dec-wp-wrong-operation"
+      },
+      {
+        "display": "27",
+        "math": "27",
+        "errorType": "dec-wp-stopped"
+      },
+      {
+        "display": "22.5",
+        "math": "22.5",
+        "errorType": "dec-wp-stopped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.wp.three"
+      },
+      "dec-wp-wrong-operation": {
+        "key": "hint.dec-wp-wrong-operation"
+      },
+      "dec-wp-stopped": {
+        "key": "hint.dec-wp-stopped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.wp.step.multiply"
+        },
+        "math": "4.5\\times 6=27"
+      },
+      {
+        "message": {
+          "key": "dec.wp.step.subtract"
+        },
+        "math": "27-8.98=18.02"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.word-problems/L4/golden/1/open",
+    "generator": "decimals.word-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "word-problems",
+      "addition",
+      "subtraction",
+      "multiplication"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.B.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "dec.wp.grouped.paint",
+      "params": {
+        "a": "20.7",
+        "b": "38.4",
+        "c": "2.95"
+      }
+    },
+    "params": {
+      "kind": "grouped",
+      "context": "paint",
+      "a": "20.7",
+      "b": "38.4",
+      "c": "2.95",
+      "op": "-"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 146763,
+        "den": 200
+      },
+      "display": "733.815",
+      "math": "733.815",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "791.93",
+        "math": "791.93",
+        "errorType": "dec-wp-ignored-parentheses"
+      },
+      {
+        "display": "855.945",
+        "math": "855.945",
+        "errorType": "dec-wp-wrong-operation"
+      },
+      {
+        "display": "794.88",
+        "math": "794.88",
+        "errorType": "dec-wp-stopped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.wp.grouped"
+      },
+      "dec-wp-ignored-parentheses": {
+        "key": "hint.dec-wp-ignored-parentheses"
+      },
+      "dec-wp-wrong-operation": {
+        "key": "hint.dec-wp-wrong-operation"
+      },
+      "dec-wp-stopped": {
+        "key": "hint.dec-wp-stopped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.wp.step.inner-subtract"
+        },
+        "math": "38.4-2.95=35.45"
+      },
+      {
+        "message": {
+          "key": "dec.wp.step.multiply"
+        },
+        "math": "20.7\\times 35.45=733.815"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.word-problems/L4/golden/2/open",
+    "generator": "decimals.word-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "word-problems",
+      "addition",
+      "subtraction",
+      "multiplication"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.B.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "dec.wp.grouped.juice",
+      "params": {
+        "a": "5.2",
+        "b": "20.4",
+        "c": "3.2"
+      }
+    },
+    "params": {
+      "kind": "grouped",
+      "context": "juice",
+      "a": "5.2",
+      "b": "20.4",
+      "c": "3.2",
+      "op": "+"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3068,
+        "den": 25
+      },
+      "display": "122.72",
+      "math": "122.72",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1227.2",
+        "math": "1227.2",
+        "errorType": "dec-wp-point-shift"
+      },
+      {
+        "display": "106.08",
+        "math": "106.08",
+        "errorType": "dec-wp-stopped"
+      },
+      {
+        "display": "89.44",
+        "math": "89.44",
+        "errorType": "dec-wp-wrong-operation"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.wp.grouped"
+      },
+      "dec-wp-point-shift": {
+        "key": "hint.dec-wp-point-shift"
+      },
+      "dec-wp-stopped": {
+        "key": "hint.dec-wp-stopped"
+      },
+      "dec-wp-wrong-operation": {
+        "key": "hint.dec-wp-wrong-operation"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.wp.step.inner-add"
+        },
+        "math": "20.4+3.2=23.6"
+      },
+      {
+        "message": {
+          "key": "dec.wp.step.multiply"
+        },
+        "math": "5.2\\times 23.6=122.72"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.word-problems/L4/golden/3/open",
+    "generator": "decimals.word-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "word-problems",
+      "addition",
+      "subtraction",
+      "multiplication"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.B.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "dec.wp.grouped.paint",
+      "params": {
+        "a": "25.6",
+        "b": "9.1",
+        "c": "3.6"
+      }
+    },
+    "params": {
+      "kind": "grouped",
+      "context": "paint",
+      "a": "25.6",
+      "b": "9.1",
+      "c": "3.6",
+      "op": "-"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 704,
+        "den": 5
+      },
+      "display": "140.8",
+      "math": "140.8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "232.96",
+        "math": "232.96",
+        "errorType": "dec-wp-stopped"
+      },
+      {
+        "display": "1408",
+        "math": "1408",
+        "errorType": "dec-wp-point-shift"
+      },
+      {
+        "display": "14.08",
+        "math": "14.08",
+        "errorType": "dec-wp-point-shift"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.wp.grouped"
+      },
+      "dec-wp-stopped": {
+        "key": "hint.dec-wp-stopped"
+      },
+      "dec-wp-point-shift": {
+        "key": "hint.dec-wp-point-shift"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.wp.step.inner-subtract"
+        },
+        "math": "9.1-3.6=5.5"
+      },
+      {
+        "message": {
+          "key": "dec.wp.step.multiply"
+        },
+        "math": "25.6\\times 5.5=140.8"
+      }
+    ]
+  }
+]

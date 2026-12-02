@@ -41,9 +41,9 @@ export const taxonomy: TaxonomyArea[] = [
   {
     id: "decimals",
     subtopics: [
-      { id: "concepts", generators: ["decimals.fraction-to-decimal", "decimals.decimal-to-fraction", "decimals.place-value", "decimals.compare", "decimals.rounding"] },
+      { id: "concepts", generators: ["decimals.fraction-to-decimal", "decimals.decimal-to-fraction", "decimals.place-value", "decimals.compare", "decimals.rounding", "decimals.words-to-number"] },
       { id: "operations", generators: ["decimals.add-subtract", "decimals.powers-of-ten", "decimals.multiply", "decimals.divide"] },
-      { id: "problems", generators: ["decimals.unit-price"] },
+      { id: "problems", generators: ["decimals.unit-price", "decimals.word-problems"] },
     ],
   },
   {
@@ -52,12 +52,15 @@ export const taxonomy: TaxonomyArea[] = [
   },
   {
     id: "proportionality",
-    subtopics: [{ id: "rule-of-three", generators: ["proportionality.direct", "proportionality.inverse", "proportionality.compound"] }],
+    subtopics: [
+      { id: "rule-of-three", generators: ["proportionality.direct", "proportionality.inverse", "proportionality.compound"] },
+      { id: "percent", generators: ["proportionality.percent-problems"] },
+    ],
   },
   {
     id: "measurement",
     subtopics: [
-      { id: "length", generators: ["measurement.metric-length", "measurement.imperial-length"] },
+      { id: "length", generators: ["measurement.metric-length", "measurement.imperial-length", "measurement.castilla-length"] },
       { id: "prefixes", generators: ["measurement.metric-prefixes"] },
     ],
   },
@@ -78,6 +81,7 @@ export const taxonomy: TaxonomyArea[] = [
         generators: ["statistics.central-tendency", "statistics.mean-median-mode", "statistics.geometric-mean", "statistics.harmonic-mean", "statistics.quadratic-mean"],
       },
       { id: "dispersion", generators: ["statistics.range"] },
+      { id: "data", generators: ["statistics.variable-types", "statistics.summation"] },
     ],
   },
   {

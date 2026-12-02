@@ -23,10 +23,13 @@ import { numeration } from "./numeration.js";
 import { numberTheory } from "./number-theory.js";
 import { fractionTypes } from "./fraction-types.js";
 import { sets } from "./sets.js";
+import { measuresStats } from "./measures-stats.js";
+import { percent } from "./percent.js";
+import { decimalContext } from "./decimal-context.js";
 
 export const pack = {
   id: "math-basics",
-  generators: [combinations, linearEquations, slopeTwoPoints, geometricMean, harmonicMean, quadraticMean, centralTendency, meanMedianMode, range, probability, permutations, ...integers, ...divisibility, ...fractions, ...decimals, ...proportionMeasure, metricPrefixes, ...geometryMeasures, ...numeration, ...numberTheory, ...fractionTypes, ...sets] as ExerciseDefinition[],
+  generators: [combinations, linearEquations, slopeTwoPoints, geometricMean, harmonicMean, quadraticMean, centralTendency, meanMedianMode, range, probability, permutations, ...integers, ...divisibility, ...fractions, ...decimals, ...proportionMeasure, metricPrefixes, ...geometryMeasures, ...numeration, ...numberTheory, ...fractionTypes, ...sets, ...measuresStats, ...percent, ...decimalContext] as ExerciseDefinition[],
   locales,
   taxonomy,
 };
@@ -42,4 +45,7 @@ export * from "./numeration.js";
 export * from "./number-theory.js";
 export * from "./fraction-types.js";
 export * from "./sets.js";
+export * from "./measures-stats.js";
+export * from "./percent.js";
+export * from "./decimal-context.js";
 export { localeParts } from "./locales.js";
