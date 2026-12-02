@@ -1,0 +1,1533 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "probability.experimental/L0/golden/1/open",
+    "generator": "probability.experimental",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "probability.experimental",
+    "tags": [
+      "probability",
+      "experimental-probability",
+      "relative-frequency",
+      "expected-value"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.6",
+      "US.CCSS.7.SP.C.7"
+    ],
+    "prompt": {
+      "key": "exp.face.3",
+      "params": {
+        "n": 25,
+        "v": 6
+      }
+    },
+    "math": "\\begin{array}{c|cccccc}x_i&1&2&3&4&5&6\\\\\\hline f_i&4&5&3&5&3&5\\end{array}",
+    "params": {
+      "kind": "face",
+      "n": 25,
+      "fs": [
+        4,
+        5,
+        3,
+        5,
+        3,
+        5
+      ],
+      "v": 6
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 5
+      },
+      "display": "0.2",
+      "math": "0.2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.25",
+        "math": "0.25",
+        "errorType": "exp-odds"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "exp-inverted"
+      },
+      {
+        "display": "0.05",
+        "math": "0.05",
+        "errorType": "exp-over-100"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.exp.face"
+      },
+      "exp-odds": {
+        "key": "hint.exp-odds"
+      },
+      "exp-inverted": {
+        "key": "hint.exp-inverted"
+      },
+      "exp-over-100": {
+        "key": "hint.exp-over-100"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "exp.step.relative",
+          "params": {
+            "f": 5,
+            "n": 25
+          }
+        },
+        "math": "\\frac{5}{25}=0.2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "probability.experimental/L0/golden/2/open",
+    "generator": "probability.experimental",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "probability.experimental",
+    "tags": [
+      "probability",
+      "experimental-probability",
+      "relative-frequency",
+      "expected-value"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.6",
+      "US.CCSS.7.SP.C.7"
+    ],
+    "prompt": {
+      "key": "exp.face.3",
+      "params": {
+        "n": 20,
+        "v": 1
+      }
+    },
+    "math": "\\begin{array}{c|cccccc}x_i&1&2&3&4&5&6\\\\\\hline f_i&4&4&3&4&4&1\\end{array}",
+    "params": {
+      "kind": "face",
+      "n": 20,
+      "fs": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        1
+      ],
+      "v": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 5
+      },
+      "display": "0.2",
+      "math": "0.2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.25",
+        "math": "0.25",
+        "errorType": "exp-odds"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "exp-inverted"
+      },
+      {
+        "display": "0.04",
+        "math": "0.04",
+        "errorType": "exp-over-100"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.exp.face"
+      },
+      "exp-odds": {
+        "key": "hint.exp-odds"
+      },
+      "exp-inverted": {
+        "key": "hint.exp-inverted"
+      },
+      "exp-over-100": {
+        "key": "hint.exp-over-100"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "exp.step.relative",
+          "params": {
+            "f": 4,
+            "n": 20
+          }
+        },
+        "math": "\\frac{4}{20}=0.2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "probability.experimental/L0/golden/3/open",
+    "generator": "probability.experimental",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "probability.experimental",
+    "tags": [
+      "probability",
+      "experimental-probability",
+      "relative-frequency",
+      "expected-value"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.6",
+      "US.CCSS.7.SP.C.7"
+    ],
+    "prompt": {
+      "key": "exp.face.1",
+      "params": {
+        "n": 25,
+        "v": 2
+      }
+    },
+    "math": "\\begin{array}{c|cccccc}x_i&1&2&3&4&5&6\\\\\\hline f_i&3&5&5&5&2&5\\end{array}",
+    "params": {
+      "kind": "face",
+      "n": 25,
+      "fs": [
+        3,
+        5,
+        5,
+        5,
+        2,
+        5
+      ],
+      "v": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 5
+      },
+      "display": "0.2",
+      "math": "0.2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.25",
+        "math": "0.25",
+        "errorType": "exp-odds"
+      },
+      {
+        "display": "0.05",
+        "math": "0.05",
+        "errorType": "exp-over-100"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "exp-inverted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.exp.face"
+      },
+      "exp-odds": {
+        "key": "hint.exp-odds"
+      },
+      "exp-over-100": {
+        "key": "hint.exp-over-100"
+      },
+      "exp-inverted": {
+        "key": "hint.exp-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "exp.step.relative",
+          "params": {
+            "f": 5,
+            "n": 25
+          }
+        },
+        "math": "\\frac{5}{25}=0.2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "probability.experimental/L1/golden/1/open",
+    "generator": "probability.experimental",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "probability.experimental",
+    "tags": [
+      "probability",
+      "experimental-probability",
+      "relative-frequency",
+      "expected-value"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.6",
+      "US.CCSS.7.SP.C.7"
+    ],
+    "prompt": {
+      "key": "exp.event.1",
+      "params": {
+        "n": 25,
+        "ev": "odd"
+      }
+    },
+    "math": "\\begin{array}{c|cccccc}x_i&1&2&3&4&5&6\\\\\\hline f_i&4&4&6&3&3&5\\end{array}",
+    "params": {
+      "kind": "event",
+      "n": 25,
+      "fs": [
+        4,
+        4,
+        6,
+        3,
+        3,
+        5
+      ],
+      "ev": "odd"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 13,
+        "den": 25
+      },
+      "display": "0.52",
+      "math": "0.52",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.48",
+        "math": "0.48",
+        "errorType": "exp-complement"
+      },
+      {
+        "display": "0.16",
+        "math": "0.16",
+        "errorType": "exp-one-face"
+      },
+      {
+        "display": "0.5",
+        "math": "0.5",
+        "errorType": "exp-theoretical"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.exp.event"
+      },
+      "exp-complement": {
+        "key": "hint.exp-complement"
+      },
+      "exp-one-face": {
+        "key": "hint.exp-one-face"
+      },
+      "exp-theoretical": {
+        "key": "hint.exp-theoretical"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "exp.step.event-count",
+          "params": {
+            "ev": "odd"
+          }
+        },
+        "math": "4+6+3=13"
+      },
+      {
+        "message": {
+          "key": "exp.step.relative",
+          "params": {
+            "f": 13,
+            "n": 25
+          }
+        },
+        "math": "\\frac{13}{25}=0.52"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "probability.experimental/L1/golden/2/open",
+    "generator": "probability.experimental",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "probability.experimental",
+    "tags": [
+      "probability",
+      "experimental-probability",
+      "relative-frequency",
+      "expected-value"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.6",
+      "US.CCSS.7.SP.C.7"
+    ],
+    "prompt": {
+      "key": "exp.event.2",
+      "params": {
+        "n": 25,
+        "ev": "lessthan3"
+      }
+    },
+    "math": "\\begin{array}{c|cccccc}x_i&1&2&3&4&5&6\\\\\\hline f_i&5&3&4&4&5&4\\end{array}",
+    "params": {
+      "kind": "event",
+      "n": 25,
+      "fs": [
+        5,
+        3,
+        4,
+        4,
+        5,
+        4
+      ],
+      "ev": "less-than-3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 25
+      },
+      "display": "0.32",
+      "math": "0.32",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.2",
+        "math": "0.2",
+        "errorType": "exp-one-face"
+      },
+      {
+        "display": "0.68",
+        "math": "0.68",
+        "errorType": "exp-complement"
+      },
+      {
+        "display": "0.33",
+        "math": "0.33",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.exp.event"
+      },
+      "exp-one-face": {
+        "key": "hint.exp-one-face"
+      },
+      "exp-complement": {
+        "key": "hint.exp-complement"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "exp.step.event-count",
+          "params": {
+            "ev": "lessthan3"
+          }
+        },
+        "math": "5+3=8"
+      },
+      {
+        "message": {
+          "key": "exp.step.relative",
+          "params": {
+            "f": 8,
+            "n": 25
+          }
+        },
+        "math": "\\frac{8}{25}=0.32"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "probability.experimental/L1/golden/3/open",
+    "generator": "probability.experimental",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "probability.experimental",
+    "tags": [
+      "probability",
+      "experimental-probability",
+      "relative-frequency",
+      "expected-value"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.6",
+      "US.CCSS.7.SP.C.7"
+    ],
+    "prompt": {
+      "key": "exp.event.3",
+      "params": {
+        "n": 50,
+        "ev": "even"
+      }
+    },
+    "math": "\\begin{array}{c|cccccc}x_i&1&2&3&4&5&6\\\\\\hline f_i&8&6&7&13&7&9\\end{array}",
+    "params": {
+      "kind": "event",
+      "n": 50,
+      "fs": [
+        8,
+        6,
+        7,
+        13,
+        7,
+        9
+      ],
+      "ev": "even"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 14,
+        "den": 25
+      },
+      "display": "0.56",
+      "math": "0.56",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.12",
+        "math": "0.12",
+        "errorType": "exp-one-face"
+      },
+      {
+        "display": "0.44",
+        "math": "0.44",
+        "errorType": "exp-complement"
+      },
+      {
+        "display": "0.5",
+        "math": "0.5",
+        "errorType": "exp-theoretical"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.exp.event"
+      },
+      "exp-one-face": {
+        "key": "hint.exp-one-face"
+      },
+      "exp-complement": {
+        "key": "hint.exp-complement"
+      },
+      "exp-theoretical": {
+        "key": "hint.exp-theoretical"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "exp.step.event-count",
+          "params": {
+            "ev": "even"
+          }
+        },
+        "math": "6+13+9=28"
+      },
+      {
+        "message": {
+          "key": "exp.step.relative",
+          "params": {
+            "f": 28,
+            "n": 50
+          }
+        },
+        "math": "\\frac{28}{50}=0.56"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "probability.experimental/L2/golden/1/open",
+    "generator": "probability.experimental",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "probability.experimental",
+    "tags": [
+      "probability",
+      "experimental-probability",
+      "relative-frequency",
+      "expected-value"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.6",
+      "US.CCSS.7.SP.C.7"
+    ],
+    "prompt": {
+      "key": "exp.event.1",
+      "params": {
+        "n": 100,
+        "ev": "odd"
+      }
+    },
+    "math": "\\begin{array}{c|cccccc}x_i&1&2&3&4&5&6\\\\\\hline f_i&16&15&15&20&18&16\\end{array}",
+    "params": {
+      "kind": "event",
+      "n": 100,
+      "fs": [
+        16,
+        15,
+        15,
+        20,
+        18,
+        16
+      ],
+      "ev": "odd"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 49,
+        "den": 100
+      },
+      "display": "0.49",
+      "math": "0.49",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.5",
+        "math": "0.5",
+        "errorType": "exp-theoretical"
+      },
+      {
+        "display": "0.16",
+        "math": "0.16",
+        "errorType": "exp-one-face"
+      },
+      {
+        "display": "0.51",
+        "math": "0.51",
+        "errorType": "exp-complement"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.exp.event"
+      },
+      "exp-theoretical": {
+        "key": "hint.exp-theoretical"
+      },
+      "exp-one-face": {
+        "key": "hint.exp-one-face"
+      },
+      "exp-complement": {
+        "key": "hint.exp-complement"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "exp.step.event-count",
+          "params": {
+            "ev": "odd"
+          }
+        },
+        "math": "16+15+18=49"
+      },
+      {
+        "message": {
+          "key": "exp.step.relative",
+          "params": {
+            "f": 49,
+            "n": 100
+          }
+        },
+        "math": "\\frac{49}{100}=0.49"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "probability.experimental/L2/golden/2/open",
+    "generator": "probability.experimental",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "probability.experimental",
+    "tags": [
+      "probability",
+      "experimental-probability",
+      "relative-frequency",
+      "expected-value"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.6",
+      "US.CCSS.7.SP.C.7"
+    ],
+    "prompt": {
+      "key": "exp.event.3",
+      "params": {
+        "n": 200,
+        "ev": "lessthan3"
+      }
+    },
+    "math": "\\begin{array}{c|cccccc}x_i&1&2&3&4&5&6\\\\\\hline f_i&37&33&26&36&38&30\\end{array}",
+    "params": {
+      "kind": "event",
+      "n": 200,
+      "fs": [
+        37,
+        33,
+        26,
+        36,
+        38,
+        30
+      ],
+      "ev": "less-than-3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7,
+        "den": 20
+      },
+      "display": "0.35",
+      "math": "0.35",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.65",
+        "math": "0.65",
+        "errorType": "exp-complement"
+      },
+      {
+        "display": "0.185",
+        "math": "0.185",
+        "errorType": "exp-one-face"
+      },
+      {
+        "display": "0.36",
+        "math": "0.36",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.exp.event"
+      },
+      "exp-complement": {
+        "key": "hint.exp-complement"
+      },
+      "exp-one-face": {
+        "key": "hint.exp-one-face"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "exp.step.event-count",
+          "params": {
+            "ev": "lessthan3"
+          }
+        },
+        "math": "37+33=70"
+      },
+      {
+        "message": {
+          "key": "exp.step.relative",
+          "params": {
+            "f": 70,
+            "n": 200
+          }
+        },
+        "math": "\\frac{70}{200}=0.35"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "probability.experimental/L2/golden/3/open",
+    "generator": "probability.experimental",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "probability.experimental",
+    "tags": [
+      "probability",
+      "experimental-probability",
+      "relative-frequency",
+      "expected-value"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.6",
+      "US.CCSS.7.SP.C.7"
+    ],
+    "prompt": {
+      "key": "exp.expected-even.1",
+      "params": {
+        "N": 126,
+        "k": 6,
+        "v": 4
+      }
+    },
+    "params": {
+      "kind": "expected",
+      "what": "even",
+      "N": 126,
+      "parts": 6
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 63,
+        "den": 1
+      },
+      "display": "63",
+      "math": "63",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "756",
+        "math": "756",
+        "errorType": "exp-multiplied"
+      },
+      {
+        "display": "10.5",
+        "math": "10.5",
+        "errorType": "exp-halved"
+      },
+      {
+        "display": "12.6",
+        "math": "12.6",
+        "errorType": "exp-tenth"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.exp.expected"
+      },
+      "exp-multiplied": {
+        "key": "hint.exp-multiplied"
+      },
+      "exp-halved": {
+        "key": "hint.exp-halved"
+      },
+      "exp-tenth": {
+        "key": "hint.exp-tenth"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "exp.step.p-even",
+          "params": {
+            "k": 6
+          }
+        },
+        "math": "P=\\frac{3}{6}=\\frac{1}{2}"
+      },
+      {
+        "message": {
+          "key": "exp.step.expected",
+          "params": {
+            "N": 126
+          }
+        },
+        "math": "126\\cdot \\frac{1}{2}=63"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "probability.experimental/L3/golden/1/open",
+    "generator": "probability.experimental",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "probability.experimental",
+    "tags": [
+      "probability",
+      "experimental-probability",
+      "relative-frequency",
+      "expected-value"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.6",
+      "US.CCSS.7.SP.C.7"
+    ],
+    "prompt": {
+      "key": "exp.event.3",
+      "params": {
+        "n": 40,
+        "ev": "atleast3"
+      }
+    },
+    "math": "\\begin{array}{c|cccccc}x_i&1&2&3&4&5&6\\\\\\hline f_i&7&3&6&6&9&9\\end{array}",
+    "params": {
+      "kind": "event",
+      "n": 40,
+      "fs": [
+        7,
+        3,
+        6,
+        6,
+        9,
+        9
+      ],
+      "ev": "at-least-3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 4
+      },
+      "display": "0.75",
+      "math": "0.75",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.15",
+        "math": "0.15",
+        "errorType": "exp-one-face"
+      },
+      {
+        "display": "0.25",
+        "math": "0.25",
+        "errorType": "exp-complement"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "exp-odds"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.exp.event"
+      },
+      "exp-one-face": {
+        "key": "hint.exp-one-face"
+      },
+      "exp-complement": {
+        "key": "hint.exp-complement"
+      },
+      "exp-odds": {
+        "key": "hint.exp-odds"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "exp.step.event-count",
+          "params": {
+            "ev": "atleast3"
+          }
+        },
+        "math": "6+6+9+9=30"
+      },
+      {
+        "message": {
+          "key": "exp.step.relative",
+          "params": {
+            "f": 30,
+            "n": 40
+          }
+        },
+        "math": "\\frac{30}{40}=0.75"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "probability.experimental/L3/golden/2/open",
+    "generator": "probability.experimental",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "probability.experimental",
+    "tags": [
+      "probability",
+      "experimental-probability",
+      "relative-frequency",
+      "expected-value"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.6",
+      "US.CCSS.7.SP.C.7"
+    ],
+    "prompt": {
+      "key": "exp.event.2",
+      "params": {
+        "n": 100,
+        "ev": "morethan4"
+      }
+    },
+    "math": "\\begin{array}{c|cccccc}x_i&1&2&3&4&5&6\\\\\\hline f_i&18&20&16&18&15&13\\end{array}",
+    "params": {
+      "kind": "event",
+      "n": 100,
+      "fs": [
+        18,
+        20,
+        16,
+        18,
+        15,
+        13
+      ],
+      "ev": "more-than-4"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7,
+        "den": 25
+      },
+      "display": "0.28",
+      "math": "0.28",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.72",
+        "math": "0.72",
+        "errorType": "exp-complement"
+      },
+      {
+        "display": "0.15",
+        "math": "0.15",
+        "errorType": "exp-one-face"
+      },
+      {
+        "display": "0.27",
+        "math": "0.27",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.exp.event"
+      },
+      "exp-complement": {
+        "key": "hint.exp-complement"
+      },
+      "exp-one-face": {
+        "key": "hint.exp-one-face"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "exp.step.event-count",
+          "params": {
+            "ev": "morethan4"
+          }
+        },
+        "math": "15+13=28"
+      },
+      {
+        "message": {
+          "key": "exp.step.relative",
+          "params": {
+            "f": 28,
+            "n": 100
+          }
+        },
+        "math": "\\frac{28}{100}=0.28"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "probability.experimental/L3/golden/3/open",
+    "generator": "probability.experimental",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "probability.experimental",
+    "tags": [
+      "probability",
+      "experimental-probability",
+      "relative-frequency",
+      "expected-value"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.6",
+      "US.CCSS.7.SP.C.7"
+    ],
+    "prompt": {
+      "key": "exp.event.1",
+      "params": {
+        "n": 50,
+        "ev": "morethan4"
+      }
+    },
+    "math": "\\begin{array}{c|cccccc}x_i&1&2&3&4&5&6\\\\\\hline f_i&13&10&6&5&6&10\\end{array}",
+    "params": {
+      "kind": "event",
+      "n": 50,
+      "fs": [
+        13,
+        10,
+        6,
+        5,
+        6,
+        10
+      ],
+      "ev": "more-than-4"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 25
+      },
+      "display": "0.32",
+      "math": "0.32",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.68",
+        "math": "0.68",
+        "errorType": "exp-complement"
+      },
+      {
+        "display": "0.12",
+        "math": "0.12",
+        "errorType": "exp-one-face"
+      },
+      {
+        "display": "0.31",
+        "math": "0.31",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.exp.event"
+      },
+      "exp-complement": {
+        "key": "hint.exp-complement"
+      },
+      "exp-one-face": {
+        "key": "hint.exp-one-face"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "exp.step.event-count",
+          "params": {
+            "ev": "morethan4"
+          }
+        },
+        "math": "6+10=16"
+      },
+      {
+        "message": {
+          "key": "exp.step.relative",
+          "params": {
+            "f": 16,
+            "n": 50
+          }
+        },
+        "math": "\\frac{16}{50}=0.32"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "probability.experimental/L4/golden/1/open",
+    "generator": "probability.experimental",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "probability.experimental",
+    "tags": [
+      "probability",
+      "experimental-probability",
+      "relative-frequency",
+      "expected-value"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.6",
+      "US.CCSS.7.SP.C.7"
+    ],
+    "prompt": {
+      "key": "exp.estimate.1",
+      "params": {
+        "n": 20,
+        "T": 40,
+        "f": 14
+      }
+    },
+    "params": {
+      "kind": "estimate",
+      "n": 20,
+      "T": 40,
+      "f": 14
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 28,
+        "den": 1
+      },
+      "display": "28",
+      "math": "28",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "exp-count-copied"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "exp-complement"
+      },
+      {
+        "display": "0.7",
+        "math": "0.7",
+        "errorType": "exp-probability-not-count"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.exp.estimate"
+      },
+      "exp-count-copied": {
+        "key": "hint.exp-count-copied"
+      },
+      "exp-complement": {
+        "key": "hint.exp-complement"
+      },
+      "exp-probability-not-count": {
+        "key": "hint.exp-probability-not-count"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "exp.step.relative",
+          "params": {
+            "f": 14,
+            "n": 20
+          }
+        },
+        "math": "\\frac{14}{20}=0.7"
+      },
+      {
+        "message": {
+          "key": "exp.step.estimate",
+          "params": {
+            "T": 40
+          }
+        },
+        "math": "40\\cdot 0.7=28"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "probability.experimental/L4/golden/2/open",
+    "generator": "probability.experimental",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "probability.experimental",
+    "tags": [
+      "probability",
+      "experimental-probability",
+      "relative-frequency",
+      "expected-value"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.6",
+      "US.CCSS.7.SP.C.7"
+    ],
+    "prompt": {
+      "key": "exp.estimate.1",
+      "params": {
+        "n": 20,
+        "T": 120,
+        "f": 9
+      }
+    },
+    "params": {
+      "kind": "estimate",
+      "n": 20,
+      "T": 120,
+      "f": 9
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 54,
+        "den": 1
+      },
+      "display": "54",
+      "math": "54",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.45",
+        "math": "0.45",
+        "errorType": "exp-probability-not-count"
+      },
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "exp-count-copied"
+      },
+      {
+        "display": "66",
+        "math": "66",
+        "errorType": "exp-complement"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.exp.estimate"
+      },
+      "exp-probability-not-count": {
+        "key": "hint.exp-probability-not-count"
+      },
+      "exp-count-copied": {
+        "key": "hint.exp-count-copied"
+      },
+      "exp-complement": {
+        "key": "hint.exp-complement"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "exp.step.relative",
+          "params": {
+            "f": 9,
+            "n": 20
+          }
+        },
+        "math": "\\frac{9}{20}=0.45"
+      },
+      {
+        "message": {
+          "key": "exp.step.estimate",
+          "params": {
+            "T": 120
+          }
+        },
+        "math": "120\\cdot 0.45=54"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "probability.experimental/L4/golden/3/open",
+    "generator": "probability.experimental",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "probability.experimental",
+    "tags": [
+      "probability",
+      "experimental-probability",
+      "relative-frequency",
+      "expected-value"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.6",
+      "US.CCSS.7.SP.C.7"
+    ],
+    "prompt": {
+      "key": "exp.compare.3",
+      "params": {
+        "n": 250,
+        "ev": "odd"
+      }
+    },
+    "math": "\\begin{array}{c|cccccc}x_i&1&2&3&4&5&6\\\\\\hline f_i&45&37&40&47&43&38\\end{array}",
+    "params": {
+      "kind": "compare",
+      "n": 250,
+      "fs": [
+        45,
+        37,
+        40,
+        47,
+        43,
+        38
+      ],
+      "ev": "odd"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 250
+      },
+      "display": "0.012",
+      "math": "0.012",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1.012",
+        "math": "1.012",
+        "errorType": "exp-added"
+      },
+      {
+        "display": "0.512",
+        "math": "0.512",
+        "errorType": "exp-only-experimental"
+      },
+      {
+        "display": "0.988",
+        "math": "0.988",
+        "errorType": "exp-complement"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.exp.compare"
+      },
+      "exp-added": {
+        "key": "hint.exp-added"
+      },
+      "exp-only-experimental": {
+        "key": "hint.exp-only-experimental"
+      },
+      "exp-complement": {
+        "key": "hint.exp-complement"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "exp.step.event-count",
+          "params": {
+            "ev": "odd"
+          }
+        },
+        "math": "\\frac{45+40+43}{250}=\\frac{128}{250}=0.512"
+      },
+      {
+        "message": {
+          "key": "exp.step.theoretical",
+          "params": {
+            "k": 3
+          }
+        },
+        "math": "\\frac{3}{6}=0.5"
+      },
+      {
+        "message": {
+          "key": "exp.step.difference"
+        },
+        "math": "|0.512-0.5|=0.012"
+      }
+    ]
+  }
+]

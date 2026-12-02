@@ -1,0 +1,1291 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "combinatorics.multiplication-principle/L0/golden/1/open",
+    "generator": "combinatorics.multiplication-principle",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "combinatorics.counting",
+    "tags": [
+      "combinatorics",
+      "counting",
+      "multiplication-principle",
+      "tree-diagram"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.8"
+    ],
+    "prompt": {
+      "key": "mprin.outfit2.2",
+      "params": {
+        "a": 7,
+        "b": 5,
+        "c": 0
+      }
+    },
+    "params": {
+      "kind": "two-stages",
+      "ctx": "outfit",
+      "ns": [
+        7,
+        5
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 35,
+        "den": 1
+      },
+      "display": "35",
+      "math": "35",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "mprin-added"
+      },
+      {
+        "display": "70",
+        "math": "70",
+        "errorType": "mprin-doubled"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "mprin-forgot-stage"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mprin.two-stages"
+      },
+      "mprin-added": {
+        "key": "hint.mprin-added"
+      },
+      "mprin-doubled": {
+        "key": "hint.mprin-doubled"
+      },
+      "mprin-forgot-stage": {
+        "key": "hint.mprin-forgot-stage"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mprin.step.product"
+        },
+        "math": "7\\cdot 5=35"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "combinatorics.multiplication-principle/L0/golden/2/open",
+    "generator": "combinatorics.multiplication-principle",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "combinatorics.counting",
+    "tags": [
+      "combinatorics",
+      "counting",
+      "multiplication-principle",
+      "tree-diagram"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.8"
+    ],
+    "prompt": {
+      "key": "mprin.route2.3",
+      "params": {
+        "a": 3,
+        "b": 5,
+        "c": 0
+      }
+    },
+    "params": {
+      "kind": "two-stages",
+      "ctx": "route",
+      "ns": [
+        3,
+        5
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 15,
+        "den": 1
+      },
+      "display": "15",
+      "math": "15",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "mprin-forgot-stage"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "mprin-forgot-stage"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "mprin-added"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mprin.two-stages"
+      },
+      "mprin-forgot-stage": {
+        "key": "hint.mprin-forgot-stage"
+      },
+      "mprin-added": {
+        "key": "hint.mprin-added"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mprin.step.product"
+        },
+        "math": "3\\cdot 5=15"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "combinatorics.multiplication-principle/L0/golden/3/open",
+    "generator": "combinatorics.multiplication-principle",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "combinatorics.counting",
+    "tags": [
+      "combinatorics",
+      "counting",
+      "multiplication-principle",
+      "tree-diagram"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.8"
+    ],
+    "prompt": {
+      "key": "mprin.pizza2.2",
+      "params": {
+        "a": 3,
+        "b": 4,
+        "c": 0
+      }
+    },
+    "params": {
+      "kind": "two-stages",
+      "ctx": "pizza",
+      "ns": [
+        3,
+        4
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 12,
+        "den": 1
+      },
+      "display": "12",
+      "math": "12",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "mprin-forgot-stage"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "mprin-forgot-stage"
+      },
+      {
+        "display": "24",
+        "math": "24",
+        "errorType": "mprin-doubled"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mprin.two-stages"
+      },
+      "mprin-forgot-stage": {
+        "key": "hint.mprin-forgot-stage"
+      },
+      "mprin-doubled": {
+        "key": "hint.mprin-doubled"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mprin.step.product"
+        },
+        "math": "3\\cdot 4=12"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "combinatorics.multiplication-principle/L1/golden/1/open",
+    "generator": "combinatorics.multiplication-principle",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "combinatorics.counting",
+    "tags": [
+      "combinatorics",
+      "counting",
+      "multiplication-principle",
+      "tree-diagram"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.8"
+    ],
+    "prompt": {
+      "key": "mprin.menu3.3",
+      "params": {
+        "a": 3,
+        "b": 4,
+        "c": 5
+      }
+    },
+    "params": {
+      "kind": "three-stages",
+      "ctx": "menu",
+      "ns": [
+        3,
+        4,
+        5
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 60,
+        "den": 1
+      },
+      "display": "60",
+      "math": "60",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "mprin-forgot-stage"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "mprin-forgot-stage"
+      },
+      {
+        "display": "120",
+        "math": "120",
+        "errorType": "mprin-doubled"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mprin.three-stages"
+      },
+      "mprin-forgot-stage": {
+        "key": "hint.mprin-forgot-stage"
+      },
+      "mprin-doubled": {
+        "key": "hint.mprin-doubled"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mprin.step.product"
+        },
+        "math": "3\\cdot 4\\cdot 5=60"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "combinatorics.multiplication-principle/L1/golden/2/open",
+    "generator": "combinatorics.multiplication-principle",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "combinatorics.counting",
+    "tags": [
+      "combinatorics",
+      "counting",
+      "multiplication-principle",
+      "tree-diagram"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.8"
+    ],
+    "prompt": {
+      "key": "mprin.outfit3.2",
+      "params": {
+        "a": 5,
+        "b": 5,
+        "c": 2
+      }
+    },
+    "params": {
+      "kind": "three-stages",
+      "ctx": "outfit",
+      "ns": [
+        5,
+        5,
+        2
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 50,
+        "den": 1
+      },
+      "display": "50",
+      "math": "50",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "100",
+        "math": "100",
+        "errorType": "mprin-doubled"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "mprin-forgot-stage"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "mprin-added"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mprin.three-stages"
+      },
+      "mprin-doubled": {
+        "key": "hint.mprin-doubled"
+      },
+      "mprin-forgot-stage": {
+        "key": "hint.mprin-forgot-stage"
+      },
+      "mprin-added": {
+        "key": "hint.mprin-added"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mprin.step.product"
+        },
+        "math": "5\\cdot 5\\cdot 2=50"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "combinatorics.multiplication-principle/L1/golden/3/open",
+    "generator": "combinatorics.multiplication-principle",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "combinatorics.counting",
+    "tags": [
+      "combinatorics",
+      "counting",
+      "multiplication-principle",
+      "tree-diagram"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.8"
+    ],
+    "prompt": {
+      "key": "mprin.pizza3.1",
+      "params": {
+        "a": 4,
+        "b": 6,
+        "c": 3
+      }
+    },
+    "params": {
+      "kind": "three-stages",
+      "ctx": "pizza",
+      "ns": [
+        4,
+        6,
+        3
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 72,
+        "den": 1
+      },
+      "display": "72",
+      "math": "72",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "144",
+        "math": "144",
+        "errorType": "mprin-doubled"
+      },
+      {
+        "display": "24",
+        "math": "24",
+        "errorType": "mprin-forgot-stage"
+      },
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "mprin-added"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mprin.three-stages"
+      },
+      "mprin-doubled": {
+        "key": "hint.mprin-doubled"
+      },
+      "mprin-forgot-stage": {
+        "key": "hint.mprin-forgot-stage"
+      },
+      "mprin-added": {
+        "key": "hint.mprin-added"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mprin.step.product"
+        },
+        "math": "4\\cdot 6\\cdot 3=72"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "combinatorics.multiplication-principle/L2/golden/1/open",
+    "generator": "combinatorics.multiplication-principle",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "combinatorics.counting",
+    "tags": [
+      "combinatorics",
+      "counting",
+      "multiplication-principle",
+      "tree-diagram"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.8"
+    ],
+    "prompt": {
+      "key": "mprin.coins.3",
+      "params": {
+        "t": 5,
+        "k": 2
+      }
+    },
+    "params": {
+      "kind": "coins",
+      "k": 2,
+      "t": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 32,
+        "den": 1
+      },
+      "display": "32",
+      "math": "32",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "mprin-forgot-stage"
+      },
+      {
+        "display": "25",
+        "math": "25",
+        "errorType": "mprin-power-swapped"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "mprin-counted-heads"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mprin.coins"
+      },
+      "mprin-forgot-stage": {
+        "key": "hint.mprin-forgot-stage"
+      },
+      "mprin-power-swapped": {
+        "key": "hint.mprin-power-swapped"
+      },
+      "mprin-counted-heads": {
+        "key": "hint.mprin-counted-heads"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mprin.step.repeated",
+          "params": {
+            "t": 5,
+            "k": 2
+          }
+        },
+        "math": "2\\cdot 2\\cdot 2\\cdot 2\\cdot 2=2^{5}=32"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "combinatorics.multiplication-principle/L2/golden/2/open",
+    "generator": "combinatorics.multiplication-principle",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "combinatorics.counting",
+    "tags": [
+      "combinatorics",
+      "counting",
+      "multiplication-principle",
+      "tree-diagram"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.8"
+    ],
+    "prompt": {
+      "key": "mprin.quiz.1",
+      "params": {
+        "t": 6,
+        "k": 2
+      }
+    },
+    "params": {
+      "kind": "quiz",
+      "k": 2,
+      "t": 6
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 64,
+        "den": 1
+      },
+      "display": "64",
+      "math": "64",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "mprin-times-not-power"
+      },
+      {
+        "display": "32",
+        "math": "32",
+        "errorType": "mprin-forgot-stage"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "mprin-counted-heads"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mprin.quiz"
+      },
+      "mprin-times-not-power": {
+        "key": "hint.mprin-times-not-power"
+      },
+      "mprin-forgot-stage": {
+        "key": "hint.mprin-forgot-stage"
+      },
+      "mprin-counted-heads": {
+        "key": "hint.mprin-counted-heads"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mprin.step.repeated",
+          "params": {
+            "t": 6,
+            "k": 2
+          }
+        },
+        "math": "2\\cdot 2\\cdot 2\\cdot 2\\cdot 2\\cdot 2=2^{6}=64"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "combinatorics.multiplication-principle/L2/golden/3/open",
+    "generator": "combinatorics.multiplication-principle",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "combinatorics.counting",
+    "tags": [
+      "combinatorics",
+      "counting",
+      "multiplication-principle",
+      "tree-diagram"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.8"
+    ],
+    "prompt": {
+      "key": "mprin.spinner.2",
+      "params": {
+        "t": 3,
+        "k": 8
+      }
+    },
+    "params": {
+      "kind": "spinner",
+      "k": 8,
+      "t": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 512,
+        "den": 1
+      },
+      "display": "512",
+      "math": "512",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "6561",
+        "math": "6561",
+        "errorType": "mprin-power-swapped"
+      },
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "mprin-added"
+      },
+      {
+        "display": "64",
+        "math": "64",
+        "errorType": "mprin-forgot-stage"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mprin.spinner"
+      },
+      "mprin-power-swapped": {
+        "key": "hint.mprin-power-swapped"
+      },
+      "mprin-added": {
+        "key": "hint.mprin-added"
+      },
+      "mprin-forgot-stage": {
+        "key": "hint.mprin-forgot-stage"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mprin.step.repeated",
+          "params": {
+            "t": 3,
+            "k": 8
+          }
+        },
+        "math": "8\\cdot 8\\cdot 8=8^{3}=512"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "combinatorics.multiplication-principle/L3/golden/1/open",
+    "generator": "combinatorics.multiplication-principle",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "combinatorics.counting",
+    "tags": [
+      "combinatorics",
+      "counting",
+      "multiplication-principle",
+      "tree-diagram"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.8"
+    ],
+    "prompt": {
+      "key": "mprin.missing-menu.2",
+      "params": {
+        "a": 2,
+        "b": 5,
+        "total": 40
+      }
+    },
+    "params": {
+      "kind": "missing",
+      "ctx": "menu",
+      "a": 2,
+      "b": 5,
+      "total": 40
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4,
+        "den": 1
+      },
+      "display": "4",
+      "math": "4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "mprin-divided-once"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "mprin-product-not-quotient"
+      },
+      {
+        "display": "33",
+        "math": "33",
+        "errorType": "mprin-subtracted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mprin.missing"
+      },
+      "mprin-divided-once": {
+        "key": "hint.mprin-divided-once"
+      },
+      "mprin-product-not-quotient": {
+        "key": "hint.mprin-product-not-quotient"
+      },
+      "mprin-subtracted": {
+        "key": "hint.mprin-subtracted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mprin.step.missing"
+        },
+        "math": "2\\cdot 5\\cdot x=40\\ \\Rightarrow\\ x=\\frac{40}{10}=4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "combinatorics.multiplication-principle/L3/golden/2/open",
+    "generator": "combinatorics.multiplication-principle",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "combinatorics.counting",
+    "tags": [
+      "combinatorics",
+      "counting",
+      "multiplication-principle",
+      "tree-diagram"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.8"
+    ],
+    "prompt": {
+      "key": "mprin.missing-outfit.1",
+      "params": {
+        "a": 3,
+        "b": 2,
+        "total": 36
+      }
+    },
+    "params": {
+      "kind": "missing",
+      "ctx": "outfit",
+      "a": 3,
+      "b": 2,
+      "total": 36
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 1
+      },
+      "display": "6",
+      "math": "6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "mprin-divided-once"
+      },
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "mprin-divided-once"
+      },
+      {
+        "display": "31",
+        "math": "31",
+        "errorType": "mprin-subtracted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mprin.missing"
+      },
+      "mprin-divided-once": {
+        "key": "hint.mprin-divided-once"
+      },
+      "mprin-subtracted": {
+        "key": "hint.mprin-subtracted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mprin.step.missing"
+        },
+        "math": "3\\cdot 2\\cdot x=36\\ \\Rightarrow\\ x=\\frac{36}{6}=6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "combinatorics.multiplication-principle/L3/golden/3/open",
+    "generator": "combinatorics.multiplication-principle",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "combinatorics.counting",
+    "tags": [
+      "combinatorics",
+      "counting",
+      "multiplication-principle",
+      "tree-diagram"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.8"
+    ],
+    "prompt": {
+      "key": "mprin.codes-norep.3",
+      "params": {
+        "s": 5,
+        "l": 3
+      }
+    },
+    "params": {
+      "kind": "codes",
+      "set": 5,
+      "len": 3,
+      "rep": false
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 60,
+        "den": 1
+      },
+      "display": "60",
+      "math": "60",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "243",
+        "math": "243",
+        "errorType": "mprin-power-swapped"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "mprin-added"
+      },
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "mprin-times-not-power"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mprin.codes"
+      },
+      "mprin-power-swapped": {
+        "key": "hint.mprin-power-swapped"
+      },
+      "mprin-added": {
+        "key": "hint.mprin-added"
+      },
+      "mprin-times-not-power": {
+        "key": "hint.mprin-times-not-power"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mprin.step.codes-norep",
+          "params": {
+            "s": 5,
+            "l": 3
+          }
+        },
+        "math": "5\\cdot 4\\cdot 3=60"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "combinatorics.multiplication-principle/L4/golden/1/open",
+    "generator": "combinatorics.multiplication-principle",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "combinatorics.counting",
+    "tags": [
+      "combinatorics",
+      "counting",
+      "multiplication-principle",
+      "tree-diagram"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.8"
+    ],
+    "prompt": {
+      "key": "mprin.or-and.3",
+      "params": {
+        "a": 3,
+        "b": 4,
+        "c": 4
+      }
+    },
+    "params": {
+      "kind": "or-and",
+      "a": 3,
+      "b": 4,
+      "c": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 28,
+        "den": 1
+      },
+      "display": "28",
+      "math": "28",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "mprin-added"
+      },
+      {
+        "display": "48",
+        "math": "48",
+        "errorType": "mprin-multiplied-or"
+      },
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "mprin-order"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mprin.or-and"
+      },
+      "mprin-added": {
+        "key": "hint.mprin-added"
+      },
+      "mprin-multiplied-or": {
+        "key": "hint.mprin-multiplied-or"
+      },
+      "mprin-order": {
+        "key": "hint.mprin-order"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mprin.step.or"
+        },
+        "math": "3+4=7"
+      },
+      {
+        "message": {
+          "key": "mprin.step.and"
+        },
+        "math": "7\\cdot 4=28"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "combinatorics.multiplication-principle/L4/golden/2/open",
+    "generator": "combinatorics.multiplication-principle",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "combinatorics.counting",
+    "tags": [
+      "combinatorics",
+      "counting",
+      "multiplication-principle",
+      "tree-diagram"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.8"
+    ],
+    "prompt": {
+      "key": "mprin.or-and.2",
+      "params": {
+        "a": 4,
+        "b": 3,
+        "c": 4
+      }
+    },
+    "params": {
+      "kind": "or-and",
+      "a": 4,
+      "b": 3,
+      "c": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 28,
+        "den": 1
+      },
+      "display": "28",
+      "math": "28",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "mprin-added"
+      },
+      {
+        "display": "19",
+        "math": "19",
+        "errorType": "mprin-order"
+      },
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "mprin-order"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mprin.or-and"
+      },
+      "mprin-added": {
+        "key": "hint.mprin-added"
+      },
+      "mprin-order": {
+        "key": "hint.mprin-order"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mprin.step.or"
+        },
+        "math": "4+3=7"
+      },
+      {
+        "message": {
+          "key": "mprin.step.and"
+        },
+        "math": "7\\cdot 4=28"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "combinatorics.multiplication-principle/L4/golden/3/open",
+    "generator": "combinatorics.multiplication-principle",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "combinatorics.counting",
+    "tags": [
+      "combinatorics",
+      "counting",
+      "multiplication-principle",
+      "tree-diagram"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.C.8"
+    ],
+    "prompt": {
+      "key": "mprin.or-and.2",
+      "params": {
+        "a": 3,
+        "b": 3,
+        "c": 3
+      }
+    },
+    "params": {
+      "kind": "or-and",
+      "a": 3,
+      "b": 3,
+      "c": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 18,
+        "den": 1
+      },
+      "display": "18",
+      "math": "18",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "27",
+        "math": "27",
+        "errorType": "mprin-multiplied-or"
+      },
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "mprin-added"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "mprin-order"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.mprin.or-and"
+      },
+      "mprin-multiplied-or": {
+        "key": "hint.mprin-multiplied-or"
+      },
+      "mprin-added": {
+        "key": "hint.mprin-added"
+      },
+      "mprin-order": {
+        "key": "hint.mprin-order"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "mprin.step.or"
+        },
+        "math": "3+3=6"
+      },
+      {
+        "message": {
+          "key": "mprin.step.and"
+        },
+        "math": "6\\cdot 3=18"
+      }
+    ]
+  }
+]

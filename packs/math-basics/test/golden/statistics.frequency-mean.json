@@ -1,0 +1,2031 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "statistics.frequency-mean/L0/golden/1/open",
+    "generator": "statistics.frequency-mean",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "statistics",
+      "mean",
+      "median",
+      "mode",
+      "frequency-table",
+      "weighted-mean"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "fmean.table.1",
+      "params": {
+        "ctx": "books"
+      }
+    },
+    "math": "\\begin{array}{c|cccc}x_i&0&1&2&3\\\\\\hline f_i&5&1&3&1\\end{array}",
+    "params": {
+      "kind": "table",
+      "ctx": "books",
+      "xs": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "fs": [
+        5,
+        1,
+        3,
+        1
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 2
+            },
+            "display": "0.5",
+            "math": "0.5",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fmean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fmean.step.products"
+        },
+        "math": "\\sum x_i f_i=0\\cdot 5+1\\cdot 1+2\\cdot 3+3\\cdot 1=10"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mean",
+          "params": {
+            "n": 10
+          }
+        },
+        "math": "\\bar{x}=\\frac{10}{10}=1"
+      },
+      {
+        "message": {
+          "key": "fmean.step.median-even",
+          "params": {
+            "n": 10,
+            "a": 5,
+            "b": 6
+          }
+        },
+        "math": "\\tilde{x}=0.5"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mode",
+          "params": {
+            "f": 5
+          }
+        },
+        "math": "Mo=0"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.frequency-mean/L0/golden/2/open",
+    "generator": "statistics.frequency-mean",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "statistics",
+      "mean",
+      "median",
+      "mode",
+      "frequency-table",
+      "weighted-mean"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "fmean.table.1",
+      "params": {
+        "ctx": "books"
+      }
+    },
+    "math": "\\begin{array}{c|cccc}x_i&0&1&2&3\\\\\\hline f_i&6&1&2&2\\end{array}",
+    "params": {
+      "kind": "table",
+      "ctx": "books",
+      "xs": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "fs": [
+        6,
+        1,
+        2,
+        2
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fmean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fmean.step.products"
+        },
+        "math": "\\sum x_i f_i=0\\cdot 6+1\\cdot 1+2\\cdot 2+3\\cdot 2=11"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mean",
+          "params": {
+            "n": 11
+          }
+        },
+        "math": "\\bar{x}=\\frac{11}{11}=1"
+      },
+      {
+        "message": {
+          "key": "fmean.step.median-odd",
+          "params": {
+            "n": 11,
+            "p": 6
+          }
+        },
+        "math": "\\tilde{x}=0"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mode",
+          "params": {
+            "f": 6
+          }
+        },
+        "math": "Mo=0"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.frequency-mean/L0/golden/3/open",
+    "generator": "statistics.frequency-mean",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "statistics",
+      "mean",
+      "median",
+      "mode",
+      "frequency-table",
+      "weighted-mean"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "fmean.table.3",
+      "params": {
+        "ctx": "siblings"
+      }
+    },
+    "math": "\\begin{array}{c|cccc}x_i&1&2&3&4\\\\\\hline f_i&6&1&4&1\\end{array}",
+    "params": {
+      "kind": "table",
+      "ctx": "siblings",
+      "xs": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "fs": [
+        6,
+        1,
+        4,
+        1
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3,
+              "den": 2
+            },
+            "display": "1.5",
+            "math": "1.5",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fmean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fmean.step.products"
+        },
+        "math": "\\sum x_i f_i=1\\cdot 6+2\\cdot 1+3\\cdot 4+4\\cdot 1=24"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mean",
+          "params": {
+            "n": 12
+          }
+        },
+        "math": "\\bar{x}=\\frac{24}{12}=2"
+      },
+      {
+        "message": {
+          "key": "fmean.step.median-even",
+          "params": {
+            "n": 12,
+            "a": 6,
+            "b": 7
+          }
+        },
+        "math": "\\tilde{x}=1.5"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mode",
+          "params": {
+            "f": 6
+          }
+        },
+        "math": "Mo=1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.frequency-mean/L1/golden/1/open",
+    "generator": "statistics.frequency-mean",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "statistics",
+      "mean",
+      "median",
+      "mode",
+      "frequency-table",
+      "weighted-mean"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "fmean.table.3",
+      "params": {
+        "ctx": "pets"
+      }
+    },
+    "math": "\\begin{array}{c|cccc}x_i&1&2&3&4\\\\\\hline f_i&2&3&1&7\\end{array}",
+    "params": {
+      "kind": "table",
+      "ctx": "pets",
+      "xs": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "fs": [
+        2,
+        3,
+        1,
+        7
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3,
+              "den": 1
+            },
+            "display": "3",
+            "math": "3",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 4,
+              "den": 1
+            },
+            "display": "4",
+            "math": "4",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 4,
+              "den": 1
+            },
+            "display": "4",
+            "math": "4",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fmean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fmean.step.products"
+        },
+        "math": "\\sum x_i f_i=1\\cdot 2+2\\cdot 3+3\\cdot 1+4\\cdot 7=39"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mean",
+          "params": {
+            "n": 13
+          }
+        },
+        "math": "\\bar{x}=\\frac{39}{13}=3"
+      },
+      {
+        "message": {
+          "key": "fmean.step.median-odd",
+          "params": {
+            "n": 13,
+            "p": 7
+          }
+        },
+        "math": "\\tilde{x}=4"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mode",
+          "params": {
+            "f": 7
+          }
+        },
+        "math": "Mo=4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.frequency-mean/L1/golden/2/open",
+    "generator": "statistics.frequency-mean",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "statistics",
+      "mean",
+      "median",
+      "mode",
+      "frequency-table",
+      "weighted-mean"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "fmean.table.3",
+      "params": {
+        "ctx": "siblings"
+      }
+    },
+    "math": "\\begin{array}{c|ccccc}x_i&0&1&2&3&4\\\\\\hline f_i&1&2&3&2&2\\end{array}",
+    "params": {
+      "kind": "table",
+      "ctx": "siblings",
+      "xs": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "fs": [
+        1,
+        2,
+        3,
+        2,
+        2
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 11,
+              "den": 5
+            },
+            "display": "2.2",
+            "math": "2.2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fmean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fmean.step.products"
+        },
+        "math": "\\sum x_i f_i=0\\cdot 1+1\\cdot 2+2\\cdot 3+3\\cdot 2+4\\cdot 2=22"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mean",
+          "params": {
+            "n": 10
+          }
+        },
+        "math": "\\bar{x}=\\frac{22}{10}=2.2"
+      },
+      {
+        "message": {
+          "key": "fmean.step.median-even",
+          "params": {
+            "n": 10,
+            "a": 5,
+            "b": 6
+          }
+        },
+        "math": "\\tilde{x}=2"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mode",
+          "params": {
+            "f": 3
+          }
+        },
+        "math": "Mo=2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.frequency-mean/L1/golden/3/open",
+    "generator": "statistics.frequency-mean",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "statistics",
+      "mean",
+      "median",
+      "mode",
+      "frequency-table",
+      "weighted-mean"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "fmean.table.3",
+      "params": {
+        "ctx": "siblings"
+      }
+    },
+    "math": "\\begin{array}{c|cccc}x_i&0&1&2&3\\\\\\hline f_i&5&4&3&8\\end{array}",
+    "params": {
+      "kind": "table",
+      "ctx": "siblings",
+      "xs": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "fs": [
+        5,
+        4,
+        3,
+        8
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 17,
+              "den": 10
+            },
+            "display": "1.7",
+            "math": "1.7",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3,
+              "den": 1
+            },
+            "display": "3",
+            "math": "3",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fmean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fmean.step.products"
+        },
+        "math": "\\sum x_i f_i=0\\cdot 5+1\\cdot 4+2\\cdot 3+3\\cdot 8=34"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mean",
+          "params": {
+            "n": 20
+          }
+        },
+        "math": "\\bar{x}=\\frac{34}{20}=1.7"
+      },
+      {
+        "message": {
+          "key": "fmean.step.median-even",
+          "params": {
+            "n": 20,
+            "a": 10,
+            "b": 11
+          }
+        },
+        "math": "\\tilde{x}=2"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mode",
+          "params": {
+            "f": 8
+          }
+        },
+        "math": "Mo=3"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.frequency-mean/L2/golden/1/open",
+    "generator": "statistics.frequency-mean",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "statistics",
+      "mean",
+      "median",
+      "mode",
+      "frequency-table",
+      "weighted-mean"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "fmean.table.2",
+      "params": {
+        "ctx": "siblings"
+      }
+    },
+    "math": "\\begin{array}{c|cccccc}x_i&2&3&4&5&6&7\\\\\\hline f_i&2&3&3&2&3&7\\end{array}",
+    "params": {
+      "kind": "table",
+      "ctx": "siblings",
+      "xs": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "fs": [
+        2,
+        3,
+        3,
+        2,
+        3,
+        7
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 51,
+              "den": 10
+            },
+            "display": "5.1",
+            "math": "5.1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 11,
+              "den": 2
+            },
+            "display": "5.5",
+            "math": "5.5",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 7,
+              "den": 1
+            },
+            "display": "7",
+            "math": "7",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fmean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fmean.step.products"
+        },
+        "math": "\\sum x_i f_i=2\\cdot 2+3\\cdot 3+4\\cdot 3+5\\cdot 2+6\\cdot 3+7\\cdot 7=102"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mean",
+          "params": {
+            "n": 20
+          }
+        },
+        "math": "\\bar{x}=\\frac{102}{20}=5.1"
+      },
+      {
+        "message": {
+          "key": "fmean.step.median-even",
+          "params": {
+            "n": 20,
+            "a": 10,
+            "b": 11
+          }
+        },
+        "math": "\\tilde{x}=5.5"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mode",
+          "params": {
+            "f": 7
+          }
+        },
+        "math": "Mo=7"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.frequency-mean/L2/golden/2/open",
+    "generator": "statistics.frequency-mean",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "statistics",
+      "mean",
+      "median",
+      "mode",
+      "frequency-table",
+      "weighted-mean"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "fmean.table.1",
+      "params": {
+        "ctx": "goals"
+      }
+    },
+    "math": "\\begin{array}{c|cccccc}x_i&1&2&3&4&5&6\\\\\\hline f_i&5&7&5&7&8&4\\end{array}",
+    "params": {
+      "kind": "table",
+      "ctx": "goals",
+      "xs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "fs": [
+        5,
+        7,
+        5,
+        7,
+        8,
+        4
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 7,
+              "den": 2
+            },
+            "display": "3.5",
+            "math": "3.5",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 4,
+              "den": 1
+            },
+            "display": "4",
+            "math": "4",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5,
+              "den": 1
+            },
+            "display": "5",
+            "math": "5",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fmean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fmean.step.products"
+        },
+        "math": "\\sum x_i f_i=1\\cdot 5+2\\cdot 7+3\\cdot 5+4\\cdot 7+5\\cdot 8+6\\cdot 4=126"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mean",
+          "params": {
+            "n": 36
+          }
+        },
+        "math": "\\bar{x}=\\frac{126}{36}=3.5"
+      },
+      {
+        "message": {
+          "key": "fmean.step.median-even",
+          "params": {
+            "n": 36,
+            "a": 18,
+            "b": 19
+          }
+        },
+        "math": "\\tilde{x}=4"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mode",
+          "params": {
+            "f": 8
+          }
+        },
+        "math": "Mo=5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.frequency-mean/L2/golden/3/open",
+    "generator": "statistics.frequency-mean",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "statistics",
+      "mean",
+      "median",
+      "mode",
+      "frequency-table",
+      "weighted-mean"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "fmean.table.2",
+      "params": {
+        "ctx": "goals"
+      }
+    },
+    "math": "\\begin{array}{c|cccccc}x_i&2&3&4&5&6&7\\\\\\hline f_i&3&2&4&1&7&5\\end{array}",
+    "params": {
+      "kind": "table",
+      "ctx": "goals",
+      "xs": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "fs": [
+        3,
+        2,
+        4,
+        1,
+        7,
+        5
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5,
+              "den": 1
+            },
+            "display": "5",
+            "math": "5",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 6,
+              "den": 1
+            },
+            "display": "6",
+            "math": "6",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 6,
+              "den": 1
+            },
+            "display": "6",
+            "math": "6",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fmean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fmean.step.products"
+        },
+        "math": "\\sum x_i f_i=2\\cdot 3+3\\cdot 2+4\\cdot 4+5\\cdot 1+6\\cdot 7+7\\cdot 5=110"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mean",
+          "params": {
+            "n": 22
+          }
+        },
+        "math": "\\bar{x}=\\frac{110}{22}=5"
+      },
+      {
+        "message": {
+          "key": "fmean.step.median-even",
+          "params": {
+            "n": 22,
+            "a": 11,
+            "b": 12
+          }
+        },
+        "math": "\\tilde{x}=6"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mode",
+          "params": {
+            "f": 7
+          }
+        },
+        "math": "Mo=6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.frequency-mean/L3/golden/1/open",
+    "generator": "statistics.frequency-mean",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "statistics",
+      "mean",
+      "median",
+      "mode",
+      "frequency-table",
+      "weighted-mean"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "fmean.table.2",
+      "params": {
+        "ctx": "shoes"
+      }
+    },
+    "math": "\\begin{array}{c|cccc}x_i&38&38.5&39&39.5\\\\\\hline f_i&5&4&4&2\\end{array}",
+    "params": {
+      "kind": "halves",
+      "ctx": "shoes",
+      "xs": [
+        "38",
+        "38.5",
+        "39",
+        "39.5"
+      ],
+      "fs": [
+        5,
+        4,
+        4,
+        2
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 193,
+              "den": 5
+            },
+            "display": "38.6",
+            "math": "38.6",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 77,
+              "den": 2
+            },
+            "display": "38.5",
+            "math": "38.5",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 38,
+              "den": 1
+            },
+            "display": "38",
+            "math": "38",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fmean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fmean.step.products"
+        },
+        "math": "\\sum x_i f_i=38\\cdot 5+38.5\\cdot 4+39\\cdot 4+39.5\\cdot 2=579"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mean",
+          "params": {
+            "n": 15
+          }
+        },
+        "math": "\\bar{x}=\\frac{579}{15}=38.6"
+      },
+      {
+        "message": {
+          "key": "fmean.step.median-odd",
+          "params": {
+            "n": 15,
+            "p": 8
+          }
+        },
+        "math": "\\tilde{x}=38.5"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mode",
+          "params": {
+            "f": 5
+          }
+        },
+        "math": "Mo=38"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.frequency-mean/L3/golden/2/open",
+    "generator": "statistics.frequency-mean",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "statistics",
+      "mean",
+      "median",
+      "mode",
+      "frequency-table",
+      "weighted-mean"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "fmean.table.3",
+      "params": {
+        "ctx": "shoes"
+      }
+    },
+    "math": "\\begin{array}{c|cccc}x_i&36&36.5&37&37.5\\\\\\hline f_i&8&7&5&5\\end{array}",
+    "params": {
+      "kind": "halves",
+      "ctx": "shoes",
+      "xs": [
+        "36",
+        "36.5",
+        "37",
+        "37.5"
+      ],
+      "fs": [
+        8,
+        7,
+        5,
+        5
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 916,
+              "den": 25
+            },
+            "display": "36.64",
+            "math": "36.64",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 73,
+              "den": 2
+            },
+            "display": "36.5",
+            "math": "36.5",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 36,
+              "den": 1
+            },
+            "display": "36",
+            "math": "36",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fmean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fmean.step.products"
+        },
+        "math": "\\sum x_i f_i=36\\cdot 8+36.5\\cdot 7+37\\cdot 5+37.5\\cdot 5=916"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mean",
+          "params": {
+            "n": 25
+          }
+        },
+        "math": "\\bar{x}=\\frac{916}{25}=36.64"
+      },
+      {
+        "message": {
+          "key": "fmean.step.median-odd",
+          "params": {
+            "n": 25,
+            "p": 13
+          }
+        },
+        "math": "\\tilde{x}=36.5"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mode",
+          "params": {
+            "f": 8
+          }
+        },
+        "math": "Mo=36"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.frequency-mean/L3/golden/3/open",
+    "generator": "statistics.frequency-mean",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "statistics",
+      "mean",
+      "median",
+      "mode",
+      "frequency-table",
+      "weighted-mean"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "fmean.table.1",
+      "params": {
+        "ctx": "weights"
+      }
+    },
+    "math": "\\begin{array}{c|cccc}x_i&3&3.5&4&4.5\\\\\\hline f_i&6&7&13&4\\end{array}",
+    "params": {
+      "kind": "halves",
+      "ctx": "weights",
+      "xs": [
+        "3",
+        "3.5",
+        "4",
+        "4.5"
+      ],
+      "fs": [
+        6,
+        7,
+        13,
+        4
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 15,
+              "den": 4
+            },
+            "display": "3.75",
+            "math": "3.75",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 4,
+              "den": 1
+            },
+            "display": "4",
+            "math": "4",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 4,
+              "den": 1
+            },
+            "display": "4",
+            "math": "4",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fmean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fmean.step.products"
+        },
+        "math": "\\sum x_i f_i=3\\cdot 6+3.5\\cdot 7+4\\cdot 13+4.5\\cdot 4=112.5"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mean",
+          "params": {
+            "n": 30
+          }
+        },
+        "math": "\\bar{x}=\\frac{112.5}{30}=3.75"
+      },
+      {
+        "message": {
+          "key": "fmean.step.median-even",
+          "params": {
+            "n": 30,
+            "a": 15,
+            "b": 16
+          }
+        },
+        "math": "\\tilde{x}=4"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mode",
+          "params": {
+            "f": 13
+          }
+        },
+        "math": "Mo=4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.frequency-mean/L4/golden/1/open",
+    "generator": "statistics.frequency-mean",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "statistics",
+      "mean",
+      "median",
+      "mode",
+      "frequency-table",
+      "weighted-mean"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "fmean.grouped.3",
+      "params": {
+        "ctx": "classes"
+      }
+    },
+    "math": "\\begin{array}{c|cccccc}\\text{}&[25,30)&[30,35)&[35,40)&[40,45)&[45,50)&[50,55)\\\\\\hline f_i&1&6&3&4&8&3\\end{array}",
+    "params": {
+      "kind": "grouped",
+      "ctx": "classes",
+      "xs": [
+        "27.5",
+        "32.5",
+        "37.5",
+        "42.5",
+        "47.5",
+        "52.5"
+      ],
+      "fs": [
+        1,
+        6,
+        3,
+        4,
+        8,
+        3
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 417,
+              "den": 10
+            },
+            "display": "41.7",
+            "math": "41.7",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "fmean.part.modal-mark"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 95,
+              "den": 2
+            },
+            "display": "47.5",
+            "math": "47.5",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fmean.grouped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fmean.step.marks"
+        },
+        "math": "\\sum x_i f_i=27.5\\cdot 1+32.5\\cdot 6+37.5\\cdot 3+42.5\\cdot 4+47.5\\cdot 8+52.5\\cdot 3=1042.5"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mean",
+          "params": {
+            "n": 25
+          }
+        },
+        "math": "\\bar{x}=\\frac{1042.5}{25}=41.7"
+      },
+      {
+        "message": {
+          "key": "fmean.step.modal-class",
+          "params": {
+            "f": 8
+          }
+        },
+        "math": "[45,\\ 50)\\ \\Rightarrow\\ 47.5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.frequency-mean/L4/golden/2/open",
+    "generator": "statistics.frequency-mean",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "statistics",
+      "mean",
+      "median",
+      "mode",
+      "frequency-table",
+      "weighted-mean"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "fmean.grouped.2",
+      "params": {
+        "ctx": "classes"
+      }
+    },
+    "math": "\\begin{array}{c|cccccc}\\text{}&[12,14)&[14,16)&[16,18)&[18,20)&[20,22)&[22,24)\\\\\\hline f_i&10&5&5&3&7&5\\end{array}",
+    "params": {
+      "kind": "grouped",
+      "ctx": "classes",
+      "xs": [
+        "13",
+        "15",
+        "17",
+        "19",
+        "21",
+        "23"
+      ],
+      "fs": [
+        10,
+        5,
+        5,
+        3,
+        7,
+        5
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 87,
+              "den": 5
+            },
+            "display": "17.4",
+            "math": "17.4",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "fmean.part.modal-mark"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 13,
+              "den": 1
+            },
+            "display": "13",
+            "math": "13",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fmean.grouped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fmean.step.marks"
+        },
+        "math": "\\sum x_i f_i=13\\cdot 10+15\\cdot 5+17\\cdot 5+19\\cdot 3+21\\cdot 7+23\\cdot 5=609"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mean",
+          "params": {
+            "n": 35
+          }
+        },
+        "math": "\\bar{x}=\\frac{609}{35}=17.4"
+      },
+      {
+        "message": {
+          "key": "fmean.step.modal-class",
+          "params": {
+            "f": 10
+          }
+        },
+        "math": "[12,\\ 14)\\ \\Rightarrow\\ 13"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.frequency-mean/L4/golden/3/open",
+    "generator": "statistics.frequency-mean",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "statistics",
+      "mean",
+      "median",
+      "mode",
+      "frequency-table",
+      "weighted-mean"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PAD",
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "fmean.grouped.1",
+      "params": {
+        "ctx": "classes"
+      }
+    },
+    "math": "\\begin{array}{c|cccccc}\\text{}&[2,4)&[4,6)&[6,8)&[8,10)&[10,12)&[12,14)\\\\\\hline f_i&5&10&7&7&7&4\\end{array}",
+    "params": {
+      "kind": "grouped",
+      "ctx": "classes",
+      "xs": [
+        "3",
+        "5",
+        "7",
+        "9",
+        "11",
+        "13"
+      ],
+      "fs": [
+        5,
+        10,
+        7,
+        7,
+        7,
+        4
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 153,
+              "den": 20
+            },
+            "display": "7.65",
+            "math": "7.65",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "fmean.part.modal-mark"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5,
+              "den": 1
+            },
+            "display": "5",
+            "math": "5",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fmean.grouped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fmean.step.marks"
+        },
+        "math": "\\sum x_i f_i=3\\cdot 5+5\\cdot 10+7\\cdot 7+9\\cdot 7+11\\cdot 7+13\\cdot 4=306"
+      },
+      {
+        "message": {
+          "key": "fmean.step.mean",
+          "params": {
+            "n": 40
+          }
+        },
+        "math": "\\bar{x}=\\frac{306}{40}=7.65"
+      },
+      {
+        "message": {
+          "key": "fmean.step.modal-class",
+          "params": {
+            "f": 10
+          }
+        },
+        "math": "[4,\\ 6)\\ \\Rightarrow\\ 5"
+      }
+    ]
+  }
+]

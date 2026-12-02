@@ -1,0 +1,1262 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "statistics.population-sample/L0/golden/1/match",
+    "generator": "statistics.population-sample",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "match",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "population",
+      "sample",
+      "variable",
+      "individual"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.A.1"
+    ],
+    "prompt": {
+      "key": "pop.shoes.study",
+      "params": {
+        "N": 700,
+        "n": 52
+      }
+    },
+    "params": {
+      "kind": "shoes",
+      "N": 700,
+      "n": 52,
+      "phrases": [
+        "sample",
+        "variable",
+        "population"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "shoes.sample",
+          "displayMessage": {
+            "key": "pop.shoes.sample",
+            "params": {
+              "N": 700,
+              "n": 52
+            }
+          }
+        },
+        {
+          "display": "shoes.variable",
+          "displayMessage": {
+            "key": "pop.shoes.variable",
+            "params": {
+              "N": 700,
+              "n": 52
+            }
+          }
+        },
+        {
+          "display": "shoes.population",
+          "displayMessage": {
+            "key": "pop.shoes.population",
+            "params": {
+              "N": 700,
+              "n": 52
+            }
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "population",
+          "displayMessage": {
+            "key": "pop.concept.population"
+          }
+        },
+        {
+          "display": "sample",
+          "displayMessage": {
+            "key": "pop.concept.sample"
+          }
+        },
+        {
+          "display": "variable",
+          "displayMessage": {
+            "key": "pop.concept.variable"
+          }
+        }
+      ],
+      "pairs": [
+        1,
+        2,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pop"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pop.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "pop.shoes.answer",
+          "params": {
+            "N": 700,
+            "n": 52
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.population-sample/L0/golden/2/match",
+    "generator": "statistics.population-sample",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 3,
+    "format": "match",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "population",
+      "sample",
+      "variable",
+      "individual"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.A.1"
+    ],
+    "prompt": {
+      "key": "pop.sleep.study",
+      "params": {
+        "N": 870,
+        "n": 34
+      }
+    },
+    "params": {
+      "kind": "sleep",
+      "N": 870,
+      "n": 34,
+      "phrases": [
+        "sample",
+        "variable",
+        "population"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "sleep.sample",
+          "displayMessage": {
+            "key": "pop.sleep.sample",
+            "params": {
+              "N": 870,
+              "n": 34
+            }
+          }
+        },
+        {
+          "display": "sleep.variable",
+          "displayMessage": {
+            "key": "pop.sleep.variable",
+            "params": {
+              "N": 870,
+              "n": 34
+            }
+          }
+        },
+        {
+          "display": "sleep.population",
+          "displayMessage": {
+            "key": "pop.sleep.population",
+            "params": {
+              "N": 870,
+              "n": 34
+            }
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "population",
+          "displayMessage": {
+            "key": "pop.concept.population"
+          }
+        },
+        {
+          "display": "sample",
+          "displayMessage": {
+            "key": "pop.concept.sample"
+          }
+        },
+        {
+          "display": "variable",
+          "displayMessage": {
+            "key": "pop.concept.variable"
+          }
+        }
+      ],
+      "pairs": [
+        1,
+        2,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pop"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pop.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "pop.sleep.answer",
+          "params": {
+            "N": 870,
+            "n": 34
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.population-sample/L0/golden/3/match",
+    "generator": "statistics.population-sample",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 3,
+    "format": "match",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "population",
+      "sample",
+      "variable",
+      "individual"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.A.1"
+    ],
+    "prompt": {
+      "key": "pop.transport.study",
+      "params": {
+        "N": 1470,
+        "n": 85
+      }
+    },
+    "params": {
+      "kind": "transport",
+      "N": 1470,
+      "n": 85,
+      "phrases": [
+        "population",
+        "variable",
+        "sample"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "transport.population",
+          "displayMessage": {
+            "key": "pop.transport.population",
+            "params": {
+              "N": 1470,
+              "n": 85
+            }
+          }
+        },
+        {
+          "display": "transport.variable",
+          "displayMessage": {
+            "key": "pop.transport.variable",
+            "params": {
+              "N": 1470,
+              "n": 85
+            }
+          }
+        },
+        {
+          "display": "transport.sample",
+          "displayMessage": {
+            "key": "pop.transport.sample",
+            "params": {
+              "N": 1470,
+              "n": 85
+            }
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "population",
+          "displayMessage": {
+            "key": "pop.concept.population"
+          }
+        },
+        {
+          "display": "sample",
+          "displayMessage": {
+            "key": "pop.concept.sample"
+          }
+        },
+        {
+          "display": "variable",
+          "displayMessage": {
+            "key": "pop.concept.variable"
+          }
+        }
+      ],
+      "pairs": [
+        0,
+        2,
+        1
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pop"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pop.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "pop.transport.answer",
+          "params": {
+            "N": 1470,
+            "n": 85
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.population-sample/L1/golden/1/match",
+    "generator": "statistics.population-sample",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "match",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "population",
+      "sample",
+      "variable",
+      "individual"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.A.1"
+    ],
+    "prompt": {
+      "key": "pop.phones.study",
+      "params": {
+        "N": 1520,
+        "n": 76
+      }
+    },
+    "params": {
+      "kind": "phones",
+      "N": 1520,
+      "n": 76,
+      "phrases": [
+        "variable",
+        "sample",
+        "population",
+        "individual"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "phones.variable",
+          "displayMessage": {
+            "key": "pop.phones.variable",
+            "params": {
+              "N": 1520,
+              "n": 76
+            }
+          }
+        },
+        {
+          "display": "phones.sample",
+          "displayMessage": {
+            "key": "pop.phones.sample",
+            "params": {
+              "N": 1520,
+              "n": 76
+            }
+          }
+        },
+        {
+          "display": "phones.population",
+          "displayMessage": {
+            "key": "pop.phones.population",
+            "params": {
+              "N": 1520,
+              "n": 76
+            }
+          }
+        },
+        {
+          "display": "phones.individual",
+          "displayMessage": {
+            "key": "pop.phones.individual",
+            "params": {
+              "N": 1520,
+              "n": 76
+            }
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "population",
+          "displayMessage": {
+            "key": "pop.concept.population"
+          }
+        },
+        {
+          "display": "sample",
+          "displayMessage": {
+            "key": "pop.concept.sample"
+          }
+        },
+        {
+          "display": "variable",
+          "displayMessage": {
+            "key": "pop.concept.variable"
+          }
+        },
+        {
+          "display": "individual",
+          "displayMessage": {
+            "key": "pop.concept.individual"
+          }
+        }
+      ],
+      "pairs": [
+        2,
+        1,
+        0,
+        3
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pop"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pop.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "pop.phones.answer",
+          "params": {
+            "N": 1520,
+            "n": 76
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.population-sample/L1/golden/2/match",
+    "generator": "statistics.population-sample",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 3,
+    "format": "match",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "population",
+      "sample",
+      "variable",
+      "individual"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.A.1"
+    ],
+    "prompt": {
+      "key": "pop.water.study",
+      "params": {
+        "N": 340,
+        "n": 42
+      }
+    },
+    "params": {
+      "kind": "water",
+      "N": 340,
+      "n": 42,
+      "phrases": [
+        "variable",
+        "sample",
+        "population",
+        "individual"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "water.variable",
+          "displayMessage": {
+            "key": "pop.water.variable",
+            "params": {
+              "N": 340,
+              "n": 42
+            }
+          }
+        },
+        {
+          "display": "water.sample",
+          "displayMessage": {
+            "key": "pop.water.sample",
+            "params": {
+              "N": 340,
+              "n": 42
+            }
+          }
+        },
+        {
+          "display": "water.population",
+          "displayMessage": {
+            "key": "pop.water.population",
+            "params": {
+              "N": 340,
+              "n": 42
+            }
+          }
+        },
+        {
+          "display": "water.individual",
+          "displayMessage": {
+            "key": "pop.water.individual",
+            "params": {
+              "N": 340,
+              "n": 42
+            }
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "population",
+          "displayMessage": {
+            "key": "pop.concept.population"
+          }
+        },
+        {
+          "display": "sample",
+          "displayMessage": {
+            "key": "pop.concept.sample"
+          }
+        },
+        {
+          "display": "variable",
+          "displayMessage": {
+            "key": "pop.concept.variable"
+          }
+        },
+        {
+          "display": "individual",
+          "displayMessage": {
+            "key": "pop.concept.individual"
+          }
+        }
+      ],
+      "pairs": [
+        2,
+        1,
+        0,
+        3
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pop"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pop.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "pop.water.answer",
+          "params": {
+            "N": 340,
+            "n": 42
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.population-sample/L1/golden/3/match",
+    "generator": "statistics.population-sample",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 3,
+    "format": "match",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "population",
+      "sample",
+      "variable",
+      "individual"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.A.1"
+    ],
+    "prompt": {
+      "key": "pop.fish.study",
+      "params": {
+        "N": 3260,
+        "n": 54
+      }
+    },
+    "params": {
+      "kind": "fish",
+      "N": 3260,
+      "n": 54,
+      "phrases": [
+        "variable",
+        "sample",
+        "individual",
+        "population"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "fish.variable",
+          "displayMessage": {
+            "key": "pop.fish.variable",
+            "params": {
+              "N": 3260,
+              "n": 54
+            }
+          }
+        },
+        {
+          "display": "fish.sample",
+          "displayMessage": {
+            "key": "pop.fish.sample",
+            "params": {
+              "N": 3260,
+              "n": 54
+            }
+          }
+        },
+        {
+          "display": "fish.individual",
+          "displayMessage": {
+            "key": "pop.fish.individual",
+            "params": {
+              "N": 3260,
+              "n": 54
+            }
+          }
+        },
+        {
+          "display": "fish.population",
+          "displayMessage": {
+            "key": "pop.fish.population",
+            "params": {
+              "N": 3260,
+              "n": 54
+            }
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "population",
+          "displayMessage": {
+            "key": "pop.concept.population"
+          }
+        },
+        {
+          "display": "sample",
+          "displayMessage": {
+            "key": "pop.concept.sample"
+          }
+        },
+        {
+          "display": "variable",
+          "displayMessage": {
+            "key": "pop.concept.variable"
+          }
+        },
+        {
+          "display": "individual",
+          "displayMessage": {
+            "key": "pop.concept.individual"
+          }
+        }
+      ],
+      "pairs": [
+        2,
+        1,
+        3,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pop"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pop.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "pop.fish.answer",
+          "params": {
+            "N": 3260,
+            "n": 54
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.population-sample/L2/golden/1/match",
+    "generator": "statistics.population-sample",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "match",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "population",
+      "sample",
+      "variable",
+      "individual"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.A.1"
+    ],
+    "prompt": {
+      "key": "pop.sleep.study",
+      "params": {
+        "N": 730,
+        "n": 32
+      }
+    },
+    "params": {
+      "kind": "sleep",
+      "N": 730,
+      "n": 32,
+      "phrases": [
+        "population",
+        "sample",
+        "individual",
+        "variable",
+        "datum"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "sleep.population",
+          "displayMessage": {
+            "key": "pop.sleep.population",
+            "params": {
+              "N": 730,
+              "n": 32
+            }
+          }
+        },
+        {
+          "display": "sleep.sample",
+          "displayMessage": {
+            "key": "pop.sleep.sample",
+            "params": {
+              "N": 730,
+              "n": 32
+            }
+          }
+        },
+        {
+          "display": "sleep.individual",
+          "displayMessage": {
+            "key": "pop.sleep.individual",
+            "params": {
+              "N": 730,
+              "n": 32
+            }
+          }
+        },
+        {
+          "display": "sleep.variable",
+          "displayMessage": {
+            "key": "pop.sleep.variable",
+            "params": {
+              "N": 730,
+              "n": 32
+            }
+          }
+        },
+        {
+          "display": "sleep.datum",
+          "displayMessage": {
+            "key": "pop.sleep.datum",
+            "params": {
+              "N": 730,
+              "n": 32
+            }
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "population",
+          "displayMessage": {
+            "key": "pop.concept.population"
+          }
+        },
+        {
+          "display": "sample",
+          "displayMessage": {
+            "key": "pop.concept.sample"
+          }
+        },
+        {
+          "display": "variable",
+          "displayMessage": {
+            "key": "pop.concept.variable"
+          }
+        },
+        {
+          "display": "individual",
+          "displayMessage": {
+            "key": "pop.concept.individual"
+          }
+        },
+        {
+          "display": "datum",
+          "displayMessage": {
+            "key": "pop.concept.datum"
+          }
+        }
+      ],
+      "pairs": [
+        0,
+        1,
+        3,
+        2,
+        4
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pop"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pop.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "pop.sleep.answer",
+          "params": {
+            "N": 730,
+            "n": 32
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.population-sample/L2/golden/2/match",
+    "generator": "statistics.population-sample",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 3,
+    "format": "match",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "population",
+      "sample",
+      "variable",
+      "individual"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.A.1"
+    ],
+    "prompt": {
+      "key": "pop.fruit.study",
+      "params": {
+        "N": 210,
+        "n": 59
+      }
+    },
+    "params": {
+      "kind": "fruit",
+      "N": 210,
+      "n": 59,
+      "phrases": [
+        "population",
+        "datum",
+        "sample",
+        "individual",
+        "variable"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "fruit.population",
+          "displayMessage": {
+            "key": "pop.fruit.population",
+            "params": {
+              "N": 210,
+              "n": 59
+            }
+          }
+        },
+        {
+          "display": "fruit.datum",
+          "displayMessage": {
+            "key": "pop.fruit.datum",
+            "params": {
+              "N": 210,
+              "n": 59
+            }
+          }
+        },
+        {
+          "display": "fruit.sample",
+          "displayMessage": {
+            "key": "pop.fruit.sample",
+            "params": {
+              "N": 210,
+              "n": 59
+            }
+          }
+        },
+        {
+          "display": "fruit.individual",
+          "displayMessage": {
+            "key": "pop.fruit.individual",
+            "params": {
+              "N": 210,
+              "n": 59
+            }
+          }
+        },
+        {
+          "display": "fruit.variable",
+          "displayMessage": {
+            "key": "pop.fruit.variable",
+            "params": {
+              "N": 210,
+              "n": 59
+            }
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "population",
+          "displayMessage": {
+            "key": "pop.concept.population"
+          }
+        },
+        {
+          "display": "sample",
+          "displayMessage": {
+            "key": "pop.concept.sample"
+          }
+        },
+        {
+          "display": "variable",
+          "displayMessage": {
+            "key": "pop.concept.variable"
+          }
+        },
+        {
+          "display": "individual",
+          "displayMessage": {
+            "key": "pop.concept.individual"
+          }
+        },
+        {
+          "display": "datum",
+          "displayMessage": {
+            "key": "pop.concept.datum"
+          }
+        }
+      ],
+      "pairs": [
+        0,
+        4,
+        1,
+        3,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pop"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pop.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "pop.fruit.answer",
+          "params": {
+            "N": 210,
+            "n": 59
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.population-sample/L2/golden/3/match",
+    "generator": "statistics.population-sample",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 3,
+    "format": "match",
+    "topic": "statistics.data",
+    "tags": [
+      "statistics",
+      "population",
+      "sample",
+      "variable",
+      "individual"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PAD",
+      "CO.MEN.7.PAD",
+      "US.CCSS.7.SP.A.1"
+    ],
+    "prompt": {
+      "key": "pop.sport.study",
+      "params": {
+        "N": 770,
+        "n": 36
+      }
+    },
+    "params": {
+      "kind": "sport",
+      "N": 770,
+      "n": 36,
+      "phrases": [
+        "sample",
+        "individual",
+        "datum",
+        "population",
+        "variable"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "sport.sample",
+          "displayMessage": {
+            "key": "pop.sport.sample",
+            "params": {
+              "N": 770,
+              "n": 36
+            }
+          }
+        },
+        {
+          "display": "sport.individual",
+          "displayMessage": {
+            "key": "pop.sport.individual",
+            "params": {
+              "N": 770,
+              "n": 36
+            }
+          }
+        },
+        {
+          "display": "sport.datum",
+          "displayMessage": {
+            "key": "pop.sport.datum",
+            "params": {
+              "N": 770,
+              "n": 36
+            }
+          }
+        },
+        {
+          "display": "sport.population",
+          "displayMessage": {
+            "key": "pop.sport.population",
+            "params": {
+              "N": 770,
+              "n": 36
+            }
+          }
+        },
+        {
+          "display": "sport.variable",
+          "displayMessage": {
+            "key": "pop.sport.variable",
+            "params": {
+              "N": 770,
+              "n": 36
+            }
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "population",
+          "displayMessage": {
+            "key": "pop.concept.population"
+          }
+        },
+        {
+          "display": "sample",
+          "displayMessage": {
+            "key": "pop.concept.sample"
+          }
+        },
+        {
+          "display": "variable",
+          "displayMessage": {
+            "key": "pop.concept.variable"
+          }
+        },
+        {
+          "display": "individual",
+          "displayMessage": {
+            "key": "pop.concept.individual"
+          }
+        },
+        {
+          "display": "datum",
+          "displayMessage": {
+            "key": "pop.concept.datum"
+          }
+        }
+      ],
+      "pairs": [
+        1,
+        3,
+        4,
+        0,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pop"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pop.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "pop.sport.answer",
+          "params": {
+            "N": 770,
+            "n": 36
+          }
+        }
+      }
+    ]
+  }
+]

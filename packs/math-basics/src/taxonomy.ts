@@ -96,20 +96,25 @@ export const taxonomy: TaxonomyArea[] = [
     subtopics: [
       {
         id: "central-tendency",
-        generators: ["statistics.central-tendency", "statistics.mean-median-mode", "statistics.geometric-mean", "statistics.harmonic-mean", "statistics.quadratic-mean"],
+        generators: ["statistics.central-tendency", "statistics.mean-median-mode", "statistics.frequency-mean", "statistics.geometric-mean", "statistics.harmonic-mean", "statistics.quadratic-mean"],
       },
       { id: "dispersion", generators: ["statistics.range"] },
-      { id: "data", generators: ["statistics.variable-types", "statistics.summation"] },
+      { id: "data", generators: ["statistics.population-sample", "statistics.variable-types", "statistics.summation"] },
+      { id: "frequency", generators: ["statistics.frequency-table"] },
       { id: "graphs", generators: ["statistics.bar-chart", "statistics.line-chart", "statistics.pie-chart", "statistics.histogram"] },
     ],
   },
   {
     id: "probability",
-    subtopics: [{ id: "simple-events", generators: ["probability.simple-events"] }],
+    subtopics: [
+      { id: "simple-events", generators: ["probability.simple-events"] },
+      { id: "experimental", generators: ["probability.experimental"] },
+    ],
   },
   {
     id: "combinatorics",
     subtopics: [
+      { id: "counting", generators: ["combinatorics.multiplication-principle"] },
       { id: "combinations", generators: ["combinatorics.combinations"] },
       { id: "permutations", generators: ["combinatorics.permutations"] },
     ],
