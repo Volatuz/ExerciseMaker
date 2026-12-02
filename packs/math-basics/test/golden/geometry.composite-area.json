@@ -1,0 +1,3460 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "geometry.composite-area/L0/golden/1/open",
+    "generator": "geometry.composite-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "composite-figures",
+      "rectangle",
+      "triangle",
+      "circle"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.1",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "comp.prompt.3",
+      "params": {
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.78,
+        "xMax": 8.78,
+        "yMin": -1.78,
+        "yMax": 9.78
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "comp.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 7,
+              "y": 0
+            },
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.5,
+            "y": -0.728
+          },
+          "text": "7 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 7,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.56,
+            "y": 4
+          },
+          "text": "8 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 8,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.5,
+            "y": 8.56
+          },
+          "text": "3 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 3,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.56,
+            "y": 3
+          },
+          "text": "6 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 6,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "l-shape",
+      "unit": "cm",
+      "W": "7",
+      "H": "8",
+      "c": "4",
+      "d": "2"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 48,
+        "den": 1
+      },
+      "display": "48",
+      "math": "48",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "comp-one-part"
+      },
+      {
+        "display": "30",
+        "math": "30",
+        "errorType": "comp-perimeter"
+      },
+      {
+        "display": "56",
+        "math": "56",
+        "errorType": "comp-no-cut"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.comp.l-shape"
+      },
+      "comp-one-part": {
+        "key": "hint.comp-one-part"
+      },
+      "comp-perimeter": {
+        "key": "hint.comp-perimeter"
+      },
+      "comp-no-cut": {
+        "key": "hint.comp-no-cut"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "comp.step.cut",
+          "params": {
+            "c": "4",
+            "d": "2"
+          }
+        },
+        "math": "7-3=4,\\quad 8-6=2"
+      },
+      {
+        "message": {
+          "key": "comp.step.big-minus-cut"
+        },
+        "math": "7\\cdot 8-4\\cdot 2=56-8=48"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.composite-area/L0/golden/2/open",
+    "generator": "geometry.composite-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "composite-figures",
+      "rectangle",
+      "triangle",
+      "circle"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.1",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "comp.prompt.3",
+      "params": {
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.54,
+        "xMax": 22.54,
+        "yMin": -3.54,
+        "yMax": 20.54
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "comp.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 19,
+              "y": 0
+            },
+            {
+              "x": 19,
+              "y": 6
+            },
+            {
+              "x": 16,
+              "y": 6
+            },
+            {
+              "x": 16,
+              "y": 17
+            },
+            {
+              "x": 0,
+              "y": 17
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 9.5,
+            "y": -1.729
+          },
+          "text": "19 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 19,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.33,
+            "y": 8.5
+          },
+          "text": "17 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 17,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8,
+            "y": 18.33
+          },
+          "text": "16 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 16,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 20.33,
+            "y": 3
+          },
+          "text": "6 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 6,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "l-shape",
+      "unit": "cm",
+      "W": "19",
+      "H": "17",
+      "c": "3",
+      "d": "11"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 290,
+        "den": 1
+      },
+      "display": "290",
+      "math": "290",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "96",
+        "math": "96",
+        "errorType": "comp-one-part"
+      },
+      {
+        "display": "356",
+        "math": "356",
+        "errorType": "comp-added-cut"
+      },
+      {
+        "display": "386",
+        "math": "386",
+        "errorType": "comp-overlap"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.comp.l-shape"
+      },
+      "comp-one-part": {
+        "key": "hint.comp-one-part"
+      },
+      "comp-added-cut": {
+        "key": "hint.comp-added-cut"
+      },
+      "comp-overlap": {
+        "key": "hint.comp-overlap"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "comp.step.cut",
+          "params": {
+            "c": "3",
+            "d": "11"
+          }
+        },
+        "math": "19-16=3,\\quad 17-6=11"
+      },
+      {
+        "message": {
+          "key": "comp.step.big-minus-cut"
+        },
+        "math": "19\\cdot 17-3\\cdot 11=323-33=290"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.composite-area/L0/golden/3/open",
+    "generator": "geometry.composite-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "composite-figures",
+      "rectangle",
+      "triangle",
+      "circle"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.1",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "comp.prompt.1",
+      "params": {
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.06,
+        "xMax": 12.06,
+        "yMin": -3.06,
+        "yMax": 19.06
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "comp.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 0
+            },
+            {
+              "x": 9,
+              "y": 6
+            },
+            {
+              "x": 6,
+              "y": 6
+            },
+            {
+              "x": 6,
+              "y": 16
+            },
+            {
+              "x": 0,
+              "y": 16
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.5,
+            "y": -1.456
+          },
+          "text": "9 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 9,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.12,
+            "y": 8
+          },
+          "text": "16 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 16,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3,
+            "y": 17.12
+          },
+          "text": "6 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 6,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.12,
+            "y": 3
+          },
+          "text": "6 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 6,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "l-shape",
+      "unit": "cm",
+      "W": "9",
+      "H": "16",
+      "c": "3",
+      "d": "10"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 114,
+        "den": 1
+      },
+      "display": "114",
+      "math": "114",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "174",
+        "math": "174",
+        "errorType": "comp-added-cut"
+      },
+      {
+        "display": "150",
+        "math": "150",
+        "errorType": "comp-overlap"
+      },
+      {
+        "display": "36",
+        "math": "36",
+        "errorType": "comp-one-part"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.comp.l-shape"
+      },
+      "comp-added-cut": {
+        "key": "hint.comp-added-cut"
+      },
+      "comp-overlap": {
+        "key": "hint.comp-overlap"
+      },
+      "comp-one-part": {
+        "key": "hint.comp-one-part"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "comp.step.cut",
+          "params": {
+            "c": "3",
+            "d": "10"
+          }
+        },
+        "math": "9-6=3,\\quad 16-6=10"
+      },
+      {
+        "message": {
+          "key": "comp.step.big-minus-cut"
+        },
+        "math": "9\\cdot 16-3\\cdot 10=144-30=114"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.composite-area/L1/golden/1/open",
+    "generator": "geometry.composite-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "composite-figures",
+      "rectangle",
+      "triangle",
+      "circle"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.1",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "comp.prompt.3",
+      "params": {
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.7,
+        "xMax": 23.7,
+        "yMin": -3.7,
+        "yMax": 12.7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "comp.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5.5,
+              "y": 0
+            },
+            {
+              "x": 14.5,
+              "y": 0
+            },
+            {
+              "x": 14.5,
+              "y": 6
+            },
+            {
+              "x": 20,
+              "y": 6
+            },
+            {
+              "x": 20,
+              "y": 9
+            },
+            {
+              "x": 0,
+              "y": 9
+            },
+            {
+              "x": 0,
+              "y": 6
+            },
+            {
+              "x": 5.5,
+              "y": 6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10,
+            "y": 10.4
+          },
+          "text": "20 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 20,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 21.4,
+            "y": 7.5
+          },
+          "text": "3 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 3,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10,
+            "y": -1.82
+          },
+          "text": "9 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 9,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15.06,
+            "y": 3
+          },
+          "text": "6 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 6,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "t-shape",
+      "unit": "cm",
+      "W": "20",
+      "t": "3",
+      "s": "9",
+      "h": "6"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 114,
+        "den": 1
+      },
+      "display": "114",
+      "math": "114",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "180",
+        "math": "180",
+        "errorType": "comp-no-cut"
+      },
+      {
+        "display": "60",
+        "math": "60",
+        "errorType": "comp-one-part"
+      },
+      {
+        "display": "141",
+        "math": "141",
+        "errorType": "comp-overlap"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.comp.t-shape"
+      },
+      "comp-no-cut": {
+        "key": "hint.comp-no-cut"
+      },
+      "comp-one-part": {
+        "key": "hint.comp-one-part"
+      },
+      "comp-overlap": {
+        "key": "hint.comp-overlap"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "comp.step.add-parts"
+        },
+        "math": "20\\cdot 3+9\\cdot 6=60+54=114"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.composite-area/L1/golden/2/open",
+    "generator": "geometry.composite-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "composite-figures",
+      "rectangle",
+      "triangle",
+      "circle"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.1",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "comp.prompt.1",
+      "params": {
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.06,
+        "xMax": 18.06,
+        "yMin": -3.06,
+        "yMax": 19.06
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "comp.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 15,
+              "y": 0
+            },
+            {
+              "x": 15,
+              "y": 16
+            },
+            {
+              "x": 8,
+              "y": 16
+            },
+            {
+              "x": 8,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 16
+            },
+            {
+              "x": 0,
+              "y": 16
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.5,
+            "y": -1.456
+          },
+          "text": "15 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 15,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.12,
+            "y": 8
+          },
+          "text": "16 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 16,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6.5,
+            "y": 4.88
+          },
+          "text": "3 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 3,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8.448,
+            "y": 11
+          },
+          "text": "10 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 10,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "u-shape",
+      "unit": "cm",
+      "W": "15",
+      "H": "16",
+      "c": "3",
+      "d": "10"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 210,
+        "den": 1
+      },
+      "display": "210",
+      "math": "210",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "72",
+        "math": "72",
+        "errorType": "comp-one-part"
+      },
+      {
+        "display": "270",
+        "math": "270",
+        "errorType": "comp-added-cut"
+      },
+      {
+        "display": "62",
+        "math": "62",
+        "errorType": "comp-perimeter"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.comp.u-shape"
+      },
+      "comp-one-part": {
+        "key": "hint.comp-one-part"
+      },
+      "comp-added-cut": {
+        "key": "hint.comp-added-cut"
+      },
+      "comp-perimeter": {
+        "key": "hint.comp-perimeter"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "comp.step.big-minus-cut"
+        },
+        "math": "15\\cdot 16-3\\cdot 10=240-30=210"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.composite-area/L1/golden/3/open",
+    "generator": "geometry.composite-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "composite-figures",
+      "rectangle",
+      "triangle",
+      "circle"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.1",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "comp.prompt.3",
+      "params": {
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.06,
+        "xMax": 19.06,
+        "yMin": -3.06,
+        "yMax": 9.06
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "comp.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 16,
+              "y": 0
+            },
+            {
+              "x": 16,
+              "y": 6
+            },
+            {
+              "x": 15,
+              "y": 6
+            },
+            {
+              "x": 15,
+              "y": 2
+            },
+            {
+              "x": 12,
+              "y": 2
+            },
+            {
+              "x": 12,
+              "y": 6
+            },
+            {
+              "x": 0,
+              "y": 6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8,
+            "y": -1.456
+          },
+          "text": "16 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 16,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.12,
+            "y": 3
+          },
+          "text": "6 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 6,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 13.5,
+            "y": 0.88
+          },
+          "text": "3 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 3,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15.448,
+            "y": 4
+          },
+          "text": "4 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 4,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "u-shape",
+      "unit": "m",
+      "W": "16",
+      "H": "6",
+      "c": "3",
+      "d": "4"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 84,
+        "den": 1
+      },
+      "display": "84",
+      "math": "84",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "96",
+        "math": "96",
+        "errorType": "comp-no-cut"
+      },
+      {
+        "display": "26",
+        "math": "26",
+        "errorType": "comp-one-part"
+      },
+      {
+        "display": "44",
+        "math": "44",
+        "errorType": "comp-perimeter"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.comp.u-shape"
+      },
+      "comp-no-cut": {
+        "key": "hint.comp-no-cut"
+      },
+      "comp-one-part": {
+        "key": "hint.comp-one-part"
+      },
+      "comp-perimeter": {
+        "key": "hint.comp-perimeter"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "comp.step.big-minus-cut"
+        },
+        "math": "16\\cdot 6-3\\cdot 4=96-12=84"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.composite-area/L2/golden/1/open",
+    "generator": "geometry.composite-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "composite-figures",
+      "rectangle",
+      "triangle",
+      "circle"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.1",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "comp.prompt.3",
+      "params": {
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.42,
+        "xMax": 13.42,
+        "yMin": -2.42,
+        "yMax": 14.42
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "comp.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 11,
+              "y": 0
+            },
+            {
+              "x": 11,
+              "y": 8
+            },
+            {
+              "x": 5.5,
+              "y": 12
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 8
+          },
+          "to": {
+            "x": 11,
+            "y": 8
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 5.5,
+            "y": 8
+          },
+          "to": {
+            "x": 5.5,
+            "y": 12
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.5,
+            "y": -1.092
+          },
+          "text": "11 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 11,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.84,
+            "y": 4
+          },
+          "text": "8 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 8,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.92,
+            "y": 9.2
+          },
+          "text": "4 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 4,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "house",
+      "unit": "m",
+      "W": "11",
+      "H": "8",
+      "t": "4"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 110,
+        "den": 1
+      },
+      "display": "110",
+      "math": "110",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "42",
+        "math": "42",
+        "errorType": "comp-perimeter"
+      },
+      {
+        "display": "132",
+        "math": "132",
+        "errorType": "comp-triangle-no-half"
+      },
+      {
+        "display": "88",
+        "math": "88",
+        "errorType": "comp-one-part"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.comp.house"
+      },
+      "comp-perimeter": {
+        "key": "hint.comp-perimeter"
+      },
+      "comp-triangle-no-half": {
+        "key": "hint.comp-triangle-no-half"
+      },
+      "comp-one-part": {
+        "key": "hint.comp-one-part"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "comp.step.rectangle"
+        },
+        "math": "11\\cdot 8=88"
+      },
+      {
+        "message": {
+          "key": "comp.step.triangle"
+        },
+        "math": "\\frac{11\\cdot 4}{2}=22"
+      },
+      {
+        "message": {
+          "key": "comp.step.sum"
+        },
+        "math": "88+22=110"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.composite-area/L2/golden/2/open",
+    "generator": "geometry.composite-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "composite-figures",
+      "rectangle",
+      "triangle",
+      "circle"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.1",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "comp.prompt.2",
+      "params": {
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.06,
+        "xMax": 14.06,
+        "yMin": -3.06,
+        "yMax": 19.06
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "comp.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 11,
+              "y": 0
+            },
+            {
+              "x": 11,
+              "y": 12
+            },
+            {
+              "x": 3.85,
+              "y": 16
+            },
+            {
+              "x": 0,
+              "y": 12
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 12
+          },
+          "to": {
+            "x": 11,
+            "y": 12
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 3.85,
+            "y": 12
+          },
+          "to": {
+            "x": 3.85,
+            "y": 16
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.5,
+            "y": -1.456
+          },
+          "text": "11 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 11,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.12,
+            "y": 6
+          },
+          "text": "12 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 12,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.41,
+            "y": 13.2
+          },
+          "text": "4 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 4,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "house",
+      "unit": "cm",
+      "W": "11",
+      "H": "12",
+      "t": "4"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 154,
+        "den": 1
+      },
+      "display": "154",
+      "math": "154",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "50",
+        "math": "50",
+        "errorType": "comp-perimeter"
+      },
+      {
+        "display": "176",
+        "math": "176",
+        "errorType": "comp-one-rectangle"
+      },
+      {
+        "display": "132",
+        "math": "132",
+        "errorType": "comp-one-part"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.comp.house"
+      },
+      "comp-perimeter": {
+        "key": "hint.comp-perimeter"
+      },
+      "comp-one-rectangle": {
+        "key": "hint.comp-one-rectangle"
+      },
+      "comp-one-part": {
+        "key": "hint.comp-one-part"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "comp.step.rectangle"
+        },
+        "math": "11\\cdot 12=132"
+      },
+      {
+        "message": {
+          "key": "comp.step.triangle"
+        },
+        "math": "\\frac{11\\cdot 4}{2}=22"
+      },
+      {
+        "message": {
+          "key": "comp.step.sum"
+        },
+        "math": "132+22=154"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.composite-area/L2/golden/3/open",
+    "generator": "geometry.composite-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "composite-figures",
+      "rectangle",
+      "triangle",
+      "circle"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.1",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "comp.prompt.1",
+      "params": {
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.18,
+        "xMax": 23.18,
+        "yMin": -4.18,
+        "yMax": 27.18
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "comp.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 19,
+              "y": 0
+            },
+            {
+              "x": 19,
+              "y": 14
+            },
+            {
+              "x": 12.35,
+              "y": 23
+            },
+            {
+              "x": 0,
+              "y": 14
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 14
+          },
+          "to": {
+            "x": 19,
+            "y": 14
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 12.35,
+            "y": 14
+          },
+          "to": {
+            "x": 12.35,
+            "y": 23
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 9.5,
+            "y": -2.093
+          },
+          "text": "19 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 19,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.61,
+            "y": 7
+          },
+          "text": "14 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 14,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 11.545,
+            "y": 16.7
+          },
+          "text": "9 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 9,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        }
+      ]
+    },
+    "params": {
+      "kind": "house",
+      "unit": "cm",
+      "W": "19",
+      "H": "14",
+      "t": "9"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 703,
+        "den": 2
+      },
+      "display": "351.5",
+      "math": "351.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "75",
+        "math": "75",
+        "errorType": "comp-perimeter"
+      },
+      {
+        "display": "266",
+        "math": "266",
+        "errorType": "comp-one-part"
+      },
+      {
+        "display": "437",
+        "math": "437",
+        "errorType": "comp-triangle-no-half"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.comp.house"
+      },
+      "comp-perimeter": {
+        "key": "hint.comp-perimeter"
+      },
+      "comp-one-part": {
+        "key": "hint.comp-one-part"
+      },
+      "comp-triangle-no-half": {
+        "key": "hint.comp-triangle-no-half"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "comp.step.rectangle"
+        },
+        "math": "19\\cdot 14=266"
+      },
+      {
+        "message": {
+          "key": "comp.step.triangle"
+        },
+        "math": "\\frac{19\\cdot 9}{2}=85.5"
+      },
+      {
+        "message": {
+          "key": "comp.step.sum"
+        },
+        "math": "266+85.5=351.5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.composite-area/L3/golden/1/open",
+    "generator": "geometry.composite-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "composite-figures",
+      "rectangle",
+      "triangle",
+      "circle"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.1",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "comp.prompt.1",
+      "params": {
+        "u": "m"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.892,
+        "xMax": 10.592,
+        "yMin": -1.892,
+        "yMax": 10.592
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "comp.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 8.7,
+              "y": 0
+            },
+            {
+              "x": 8.7,
+              "y": 3.6
+            },
+            {
+              "x": 4.35,
+              "y": 8.7
+            },
+            {
+              "x": 0,
+              "y": 3.6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 3.6
+          },
+          "to": {
+            "x": 8.7,
+            "y": 3.6
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.35,
+            "y": 3.6
+          },
+          "to": {
+            "x": 4.35,
+            "y": 8.7
+          },
+          "role": "a",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.35,
+            "y": -0.792
+          },
+          "text": "8.7 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 8.7,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.609,
+            "y": 1.8
+          },
+          "text": "3.6 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 3.6,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.655,
+            "y": 5.13
+          },
+          "text": "5.1 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 5.1,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "house",
+      "unit": "m",
+      "W": "8.7",
+      "H": "3.6",
+      "t": "5.1"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 10701,
+        "den": 200
+      },
+      "display": "53.505",
+      "math": "53.505",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "75.69",
+        "math": "75.69",
+        "errorType": "comp-one-rectangle"
+      },
+      {
+        "display": "31.32",
+        "math": "31.32",
+        "errorType": "comp-one-part"
+      },
+      {
+        "display": "29.7",
+        "math": "29.7",
+        "errorType": "comp-perimeter"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.comp.house"
+      },
+      "comp-one-rectangle": {
+        "key": "hint.comp-one-rectangle"
+      },
+      "comp-one-part": {
+        "key": "hint.comp-one-part"
+      },
+      "comp-perimeter": {
+        "key": "hint.comp-perimeter"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "comp.step.rectangle"
+        },
+        "math": "8.7\\cdot 3.6=31.32"
+      },
+      {
+        "message": {
+          "key": "comp.step.triangle"
+        },
+        "math": "\\frac{8.7\\cdot 5.1}{2}=22.185"
+      },
+      {
+        "message": {
+          "key": "comp.step.sum"
+        },
+        "math": "31.32+22.185=53.505"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.composite-area/L3/golden/2/open",
+    "generator": "geometry.composite-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "composite-figures",
+      "rectangle",
+      "triangle",
+      "circle"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.1",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "comp.prompt.3",
+      "params": {
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.084,
+        "xMax": 9.984,
+        "yMin": -2.084,
+        "yMax": 11.984
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "comp.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 7.9,
+              "y": 0
+            },
+            {
+              "x": 7.9,
+              "y": 5.4
+            },
+            {
+              "x": 4.5,
+              "y": 5.4
+            },
+            {
+              "x": 4.5,
+              "y": 9.9
+            },
+            {
+              "x": 0,
+              "y": 9.9
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.95,
+            "y": -0.901
+          },
+          "text": "7.9 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 7.9,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.693,
+            "y": 4.95
+          },
+          "text": "9.9 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 9.9,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.25,
+            "y": 10.593
+          },
+          "text": "4.5 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 4.5,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8.593,
+            "y": 2.7
+          },
+          "text": "5.4 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 5.4,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "l-shape",
+      "unit": "cm",
+      "W": "7.9",
+      "H": "9.9",
+      "c": "3.4",
+      "d": "4.5"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6291,
+        "den": 100
+      },
+      "display": "62.91",
+      "math": "62.91",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "93.51",
+        "math": "93.51",
+        "errorType": "comp-added-cut"
+      },
+      {
+        "display": "35.6",
+        "math": "35.6",
+        "errorType": "comp-perimeter"
+      },
+      {
+        "display": "24.3",
+        "math": "24.3",
+        "errorType": "comp-one-part"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.comp.l-shape"
+      },
+      "comp-added-cut": {
+        "key": "hint.comp-added-cut"
+      },
+      "comp-perimeter": {
+        "key": "hint.comp-perimeter"
+      },
+      "comp-one-part": {
+        "key": "hint.comp-one-part"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "comp.step.cut",
+          "params": {
+            "c": "3.4",
+            "d": "4.5"
+          }
+        },
+        "math": "7.9-4.5=3.4,\\quad 9.9-5.4=4.5"
+      },
+      {
+        "message": {
+          "key": "comp.step.big-minus-cut"
+        },
+        "math": "7.9\\cdot 9.9-3.4\\cdot 4.5=78.21-15.3=62.91"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.composite-area/L3/golden/3/open",
+    "generator": "geometry.composite-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "composite-figures",
+      "rectangle",
+      "triangle",
+      "circle"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.1",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "comp.prompt.3",
+      "params": {
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.252,
+        "xMax": 12.452,
+        "yMin": -3.252,
+        "yMax": 20.452
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "comp.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 9.2,
+              "y": 0
+            },
+            {
+              "x": 9.2,
+              "y": 4.5
+            },
+            {
+              "x": 5.8,
+              "y": 4.5
+            },
+            {
+              "x": 5.8,
+              "y": 17.2
+            },
+            {
+              "x": 0,
+              "y": 17.2
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.6,
+            "y": -1.565
+          },
+          "text": "9.2 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 9.2,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.204,
+            "y": 8.6
+          },
+          "text": "17.2 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 17.2,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.9,
+            "y": 18.404
+          },
+          "text": "5.8 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 5.8,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 10.404,
+            "y": 2.25
+          },
+          "text": "4.5 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 4.5,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "l-shape",
+      "unit": "cm",
+      "W": "9.2",
+      "H": "17.2",
+      "c": "3.4",
+      "d": "12.7"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5753,
+        "den": 50
+      },
+      "display": "115.06",
+      "math": "115.06",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "158.24",
+        "math": "158.24",
+        "errorType": "comp-no-cut"
+      },
+      {
+        "display": "52.8",
+        "math": "52.8",
+        "errorType": "comp-perimeter"
+      },
+      {
+        "display": "26.1",
+        "math": "26.1",
+        "errorType": "comp-one-part"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.comp.l-shape"
+      },
+      "comp-no-cut": {
+        "key": "hint.comp-no-cut"
+      },
+      "comp-perimeter": {
+        "key": "hint.comp-perimeter"
+      },
+      "comp-one-part": {
+        "key": "hint.comp-one-part"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "comp.step.cut",
+          "params": {
+            "c": "3.4",
+            "d": "12.7"
+          }
+        },
+        "math": "9.2-5.8=3.4,\\quad 17.2-4.5=12.7"
+      },
+      {
+        "message": {
+          "key": "comp.step.big-minus-cut"
+        },
+        "math": "9.2\\cdot 17.2-3.4\\cdot 12.7=158.24-43.18=115.06"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.composite-area/L4/golden/1/open",
+    "generator": "geometry.composite-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "composite-figures",
+      "rectangle",
+      "triangle",
+      "circle"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.1",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "comp.prompt-pi.2",
+      "params": {
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.18,
+        "xMax": 27.18,
+        "yMin": -4.18,
+        "yMax": 18.18
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "comp.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 16,
+              "y": 0
+            },
+            {
+              "x": 16.914,
+              "y": 0.06
+            },
+            {
+              "x": 17.812,
+              "y": 0.239
+            },
+            {
+              "x": 18.679,
+              "y": 0.533
+            },
+            {
+              "x": 19.5,
+              "y": 0.938
+            },
+            {
+              "x": 20.261,
+              "y": 1.447
+            },
+            {
+              "x": 20.95,
+              "y": 2.05
+            },
+            {
+              "x": 21.553,
+              "y": 2.739
+            },
+            {
+              "x": 22.062,
+              "y": 3.5
+            },
+            {
+              "x": 22.467,
+              "y": 4.321
+            },
+            {
+              "x": 22.761,
+              "y": 5.188
+            },
+            {
+              "x": 22.94,
+              "y": 6.086
+            },
+            {
+              "x": 23,
+              "y": 7
+            },
+            {
+              "x": 22.94,
+              "y": 7.914
+            },
+            {
+              "x": 22.761,
+              "y": 8.812
+            },
+            {
+              "x": 22.467,
+              "y": 9.679
+            },
+            {
+              "x": 22.062,
+              "y": 10.5
+            },
+            {
+              "x": 21.553,
+              "y": 11.261
+            },
+            {
+              "x": 20.95,
+              "y": 11.95
+            },
+            {
+              "x": 20.261,
+              "y": 12.553
+            },
+            {
+              "x": 19.5,
+              "y": 13.062
+            },
+            {
+              "x": 18.679,
+              "y": 13.467
+            },
+            {
+              "x": 17.812,
+              "y": 13.761
+            },
+            {
+              "x": 16.914,
+              "y": 13.94
+            },
+            {
+              "x": 16,
+              "y": 14
+            },
+            {
+              "x": 0,
+              "y": 14
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 16,
+            "y": 0
+          },
+          "to": {
+            "x": 16,
+            "y": 14
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8,
+            "y": -1.456
+          },
+          "text": "16 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 16,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.12,
+            "y": 7
+          },
+          "text": "14 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 14,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        }
+      ]
+    },
+    "params": {
+      "kind": "semicircle",
+      "unit": "cm",
+      "W": "16",
+      "H": "14"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 30093,
+        "den": 100
+      },
+      "display": "300.93",
+      "math": "300.93",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "224",
+        "math": "224",
+        "errorType": "comp-one-part"
+      },
+      {
+        "display": "377.86",
+        "math": "377.86",
+        "errorType": "comp-full-circle"
+      },
+      {
+        "display": "245.98",
+        "math": "245.98",
+        "errorType": "comp-circumference"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.comp.semicircle"
+      },
+      "comp-one-part": {
+        "key": "hint.comp-one-part"
+      },
+      "comp-full-circle": {
+        "key": "hint.comp-full-circle"
+      },
+      "comp-circumference": {
+        "key": "hint.comp-circumference"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "comp.step.rectangle"
+        },
+        "math": "16\\cdot 14=224"
+      },
+      {
+        "message": {
+          "key": "comp.step.half-circle",
+          "params": {
+            "r": "7"
+          }
+        },
+        "math": "\\frac{3.14\\cdot 7^2}{2}=76.93"
+      },
+      {
+        "message": {
+          "key": "comp.step.sum"
+        },
+        "math": "224+76.93=300.93"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.composite-area/L4/golden/2/open",
+    "generator": "geometry.composite-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "composite-figures",
+      "rectangle",
+      "triangle",
+      "circle"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.1",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "comp.prompt-pi.3",
+      "params": {
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.38,
+        "xMax": 21.38,
+        "yMin": -3.38,
+        "yMax": 9.38
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "comp.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 15,
+              "y": 0
+            },
+            {
+              "x": 15.392,
+              "y": 0.026
+            },
+            {
+              "x": 15.776,
+              "y": 0.102
+            },
+            {
+              "x": 16.148,
+              "y": 0.228
+            },
+            {
+              "x": 16.5,
+              "y": 0.402
+            },
+            {
+              "x": 16.826,
+              "y": 0.62
+            },
+            {
+              "x": 17.121,
+              "y": 0.879
+            },
+            {
+              "x": 17.38,
+              "y": 1.174
+            },
+            {
+              "x": 17.598,
+              "y": 1.5
+            },
+            {
+              "x": 17.772,
+              "y": 1.852
+            },
+            {
+              "x": 17.898,
+              "y": 2.224
+            },
+            {
+              "x": 17.974,
+              "y": 2.608
+            },
+            {
+              "x": 18,
+              "y": 3
+            },
+            {
+              "x": 17.974,
+              "y": 3.392
+            },
+            {
+              "x": 17.898,
+              "y": 3.776
+            },
+            {
+              "x": 17.772,
+              "y": 4.148
+            },
+            {
+              "x": 17.598,
+              "y": 4.5
+            },
+            {
+              "x": 17.38,
+              "y": 4.826
+            },
+            {
+              "x": 17.121,
+              "y": 5.121
+            },
+            {
+              "x": 16.826,
+              "y": 5.38
+            },
+            {
+              "x": 16.5,
+              "y": 5.598
+            },
+            {
+              "x": 16.148,
+              "y": 5.772
+            },
+            {
+              "x": 15.776,
+              "y": 5.898
+            },
+            {
+              "x": 15.392,
+              "y": 5.974
+            },
+            {
+              "x": 15,
+              "y": 6
+            },
+            {
+              "x": 0,
+              "y": 6
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 15,
+            "y": 0
+          },
+          "to": {
+            "x": 15,
+            "y": 6
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.5,
+            "y": -1.365
+          },
+          "text": "15 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 15,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.05,
+            "y": 3
+          },
+          "text": "6 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 6,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        }
+      ]
+    },
+    "params": {
+      "kind": "semicircle",
+      "unit": "cm",
+      "W": "15",
+      "H": "6"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 10413,
+        "den": 100
+      },
+      "display": "104.13",
+      "math": "104.13",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "118.26",
+        "math": "118.26",
+        "errorType": "comp-full-circle"
+      },
+      {
+        "display": "146.52",
+        "math": "146.52",
+        "errorType": "comp-diameter-as-radius"
+      },
+      {
+        "display": "90",
+        "math": "90",
+        "errorType": "comp-one-part"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.comp.semicircle"
+      },
+      "comp-full-circle": {
+        "key": "hint.comp-full-circle"
+      },
+      "comp-diameter-as-radius": {
+        "key": "hint.comp-diameter-as-radius"
+      },
+      "comp-one-part": {
+        "key": "hint.comp-one-part"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "comp.step.rectangle"
+        },
+        "math": "15\\cdot 6=90"
+      },
+      {
+        "message": {
+          "key": "comp.step.half-circle",
+          "params": {
+            "r": "3"
+          }
+        },
+        "math": "\\frac{3.14\\cdot 3^2}{2}=14.13"
+      },
+      {
+        "message": {
+          "key": "comp.step.sum"
+        },
+        "math": "90+14.13=104.13"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.composite-area/L4/golden/3/open",
+    "generator": "geometry.composite-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.polygon-areas",
+    "tags": [
+      "area",
+      "composite-figures",
+      "rectangle",
+      "triangle",
+      "circle"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "CO.MEN.7.PEM",
+      "US.CCSS.6.G.A.1",
+      "US.CCSS.7.G.B.6"
+    ],
+    "prompt": {
+      "key": "comp.prompt-pi.3",
+      "params": {
+        "u": "cm"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.18,
+        "xMax": 27.18,
+        "yMin": -4.18,
+        "yMax": 24.18
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "comp.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 13,
+              "y": 0
+            },
+            {
+              "x": 14.305,
+              "y": 0.086
+            },
+            {
+              "x": 15.588,
+              "y": 0.341
+            },
+            {
+              "x": 16.827,
+              "y": 0.761
+            },
+            {
+              "x": 18,
+              "y": 1.34
+            },
+            {
+              "x": 19.088,
+              "y": 2.066
+            },
+            {
+              "x": 20.071,
+              "y": 2.929
+            },
+            {
+              "x": 20.934,
+              "y": 3.912
+            },
+            {
+              "x": 21.66,
+              "y": 5
+            },
+            {
+              "x": 22.239,
+              "y": 6.173
+            },
+            {
+              "x": 22.659,
+              "y": 7.412
+            },
+            {
+              "x": 22.914,
+              "y": 8.695
+            },
+            {
+              "x": 23,
+              "y": 10
+            },
+            {
+              "x": 22.914,
+              "y": 11.305
+            },
+            {
+              "x": 22.659,
+              "y": 12.588
+            },
+            {
+              "x": 22.239,
+              "y": 13.827
+            },
+            {
+              "x": 21.66,
+              "y": 15
+            },
+            {
+              "x": 20.934,
+              "y": 16.088
+            },
+            {
+              "x": 20.071,
+              "y": 17.071
+            },
+            {
+              "x": 19.088,
+              "y": 17.934
+            },
+            {
+              "x": 18,
+              "y": 18.66
+            },
+            {
+              "x": 16.827,
+              "y": 19.239
+            },
+            {
+              "x": 15.588,
+              "y": 19.659
+            },
+            {
+              "x": 14.305,
+              "y": 19.914
+            },
+            {
+              "x": 13,
+              "y": 20
+            },
+            {
+              "x": 0,
+              "y": 20
+            }
+          ],
+          "role": "shape",
+          "fill": 0.14
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 13,
+            "y": 0
+          },
+          "to": {
+            "x": 13,
+            "y": 20
+          },
+          "role": "shape",
+          "dashed": true
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6.5,
+            "y": -1.82
+          },
+          "text": "13 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 13,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.4,
+            "y": 10
+          },
+          "text": "20 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 20,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        }
+      ]
+    },
+    "params": {
+      "kind": "semicircle",
+      "unit": "cm",
+      "W": "13",
+      "H": "20"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 417,
+        "den": 1
+      },
+      "display": "417",
+      "math": "417",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "888",
+        "math": "888",
+        "errorType": "comp-diameter-as-radius"
+      },
+      {
+        "display": "291.4",
+        "math": "291.4",
+        "errorType": "comp-circumference"
+      },
+      {
+        "display": "574",
+        "math": "574",
+        "errorType": "comp-full-circle"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.comp.semicircle"
+      },
+      "comp-diameter-as-radius": {
+        "key": "hint.comp-diameter-as-radius"
+      },
+      "comp-circumference": {
+        "key": "hint.comp-circumference"
+      },
+      "comp-full-circle": {
+        "key": "hint.comp-full-circle"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "comp.step.rectangle"
+        },
+        "math": "13\\cdot 20=260"
+      },
+      {
+        "message": {
+          "key": "comp.step.half-circle",
+          "params": {
+            "r": "10"
+          }
+        },
+        "math": "\\frac{3.14\\cdot 10^2}{2}=157"
+      },
+      {
+        "message": {
+          "key": "comp.step.sum"
+        },
+        "math": "260+157=417"
+      }
+    ]
+  }
+]
