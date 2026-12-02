@@ -1,0 +1,2512 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "geometry.interior-angles/L0/golden/1/open",
+    "generator": "geometry.interior-angles",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "triangle",
+      "polygon",
+      "interior-angles",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.5"
+    ],
+    "prompt": {
+      "key": "iang.find.1"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -12.138,
+        "xMax": 2.105,
+        "yMin": -2.105,
+        "yMax": 7.898
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "iang.alt-triangle"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -10.033,
+              "y": 5.793
+            },
+            {
+              "x": -8.703,
+              "y": 0.456
+            }
+          ],
+          "role": "shape",
+          "fill": 0.1
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.85,
+          "from": 150,
+          "to": 177,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -2.014,
+            "y": 0.596
+          },
+          "text": "27°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 27
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": -10.033,
+            "y": 5.793
+          },
+          "radius": 0.85,
+          "from": 284,
+          "to": 330,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -9.311,
+            "y": 4.834
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "start"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": -8.703,
+            "y": 0.456
+          },
+          "radius": 0.85,
+          "from": 357,
+          "to": 104,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -7.939,
+            "y": 1.382
+          },
+          "text": "107°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 107
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "triangle",
+      "a": "107",
+      "b": "27",
+      "rot": 150,
+      "at": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 46,
+        "den": 1
+      },
+      "display": "46",
+      "math": "46",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "153",
+        "math": "153",
+        "errorType": "iang-forgot-one"
+      },
+      {
+        "display": "73",
+        "math": "73",
+        "errorType": "iang-forgot-one"
+      },
+      {
+        "display": "134",
+        "math": "134",
+        "errorType": "iang-added"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iang.triangle"
+      },
+      "iang-forgot-one": {
+        "key": "hint.iang-forgot-one"
+      },
+      "iang-added": {
+        "key": "hint.iang-added"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iang.step.triangle"
+        },
+        "math": "x=180^\\circ-107^\\circ-27^\\circ=46^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.interior-angles/L0/golden/2/open",
+    "generator": "geometry.interior-angles",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "triangle",
+      "polygon",
+      "interior-angles",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.5"
+    ],
+    "prompt": {
+      "key": "iang.find.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -9.474,
+        "xMax": 6.532,
+        "yMin": -6.45,
+        "yMax": 2.319
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "iang.alt-triangle"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -7.155,
+              "y": -4.131
+            },
+            {
+              "x": 4.213,
+              "y": -3.535
+            }
+          ],
+          "role": "shape",
+          "fill": 0.1
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.85,
+          "from": 210,
+          "to": 320,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.131,
+            "y": -1.494
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "middle"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": -7.155,
+            "y": -4.131
+          },
+          "radius": 0.85,
+          "from": 3,
+          "to": 30,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.142,
+            "y": -3.535
+          },
+          "text": "27°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 27
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 4.213,
+            "y": -3.535
+          },
+          "radius": 0.85,
+          "from": 140,
+          "to": 183,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.222,
+            "y": -2.869
+          },
+          "text": "43°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 43
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        }
+      ]
+    },
+    "params": {
+      "kind": "triangle",
+      "a": "27",
+      "b": "43",
+      "rot": 210,
+      "at": 0
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 110,
+        "den": 1
+      },
+      "display": "110",
+      "math": "110",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "137",
+        "math": "137",
+        "errorType": "iang-forgot-one"
+      },
+      {
+        "display": "290",
+        "math": "290",
+        "errorType": "iang-full-turn"
+      },
+      {
+        "display": "153",
+        "math": "153",
+        "errorType": "iang-forgot-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iang.triangle"
+      },
+      "iang-forgot-one": {
+        "key": "hint.iang-forgot-one"
+      },
+      "iang-full-turn": {
+        "key": "hint.iang-full-turn"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iang.step.triangle"
+        },
+        "math": "x=180^\\circ-27^\\circ-43^\\circ=110^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.interior-angles/L0/golden/3/open",
+    "generator": "geometry.interior-angles",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "triangle",
+      "polygon",
+      "interior-angles",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.5"
+    ],
+    "prompt": {
+      "key": "iang.find.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -7.787,
+        "xMax": 1.558,
+        "yMin": -6.501,
+        "yMax": 3.227
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "iang.alt-triangle"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -6.229,
+              "y": 1.669
+            },
+            {
+              "x": -2.411,
+              "y": -4.943
+            }
+          ],
+          "role": "shape",
+          "fill": 0.1
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.85,
+          "from": 165,
+          "to": 244,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.092,
+            "y": -0.498
+          },
+          "text": "79°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 79
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": -6.229,
+            "y": 1.669
+          },
+          "radius": 0.85,
+          "from": 300,
+          "to": 345,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.277,
+            "y": 0.938
+          },
+          "text": "45°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 45
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": -2.411,
+            "y": -4.943
+          },
+          "radius": 0.85,
+          "from": 64,
+          "to": 120,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -2.463,
+            "y": -3.444
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "middle"
+        }
+      ]
+    },
+    "params": {
+      "kind": "triangle",
+      "a": "79",
+      "b": "45",
+      "rot": 165,
+      "at": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 56,
+        "den": 1
+      },
+      "display": "56",
+      "math": "56",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "135",
+        "math": "135",
+        "errorType": "iang-forgot-one"
+      },
+      {
+        "display": "124",
+        "math": "124",
+        "errorType": "iang-added"
+      },
+      {
+        "display": "101",
+        "math": "101",
+        "errorType": "iang-forgot-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iang.triangle"
+      },
+      "iang-forgot-one": {
+        "key": "hint.iang-forgot-one"
+      },
+      "iang-added": {
+        "key": "hint.iang-added"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iang.step.triangle"
+        },
+        "math": "x=180^\\circ-79^\\circ-45^\\circ=56^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.interior-angles/L1/golden/1/open",
+    "generator": "geometry.interior-angles",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "triangle",
+      "polygon",
+      "interior-angles",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.5"
+    ],
+    "prompt": {
+      "key": "iang.find.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.015,
+        "xMax": 11.482,
+        "yMin": -4.552,
+        "yMax": 3.159
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "iang.alt-isosceles"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 9.467,
+              "y": -2.537
+            },
+            {
+              "x": 5.38,
+              "y": 1.144
+            }
+          ],
+          "role": "shape",
+          "fill": 0.1
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.236,
+            "y": -0.905
+          },
+          "to": {
+            "x": 7.611,
+            "y": -0.489
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.748,
+            "y": 0.298
+          },
+          "to": {
+            "x": 2.632,
+            "y": 0.846
+          },
+          "role": "label"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.85,
+          "from": 345,
+          "to": 12,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.099,
+            "y": -0.055
+          },
+          "text": "27°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 27
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 5.38,
+            "y": 1.144
+          },
+          "radius": 0.85,
+          "from": 192,
+          "to": 318,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.992,
+            "y": -0.305
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "middle"
+        }
+      ]
+    },
+    "params": {
+      "kind": "iso-apex",
+      "base": "27",
+      "rot": 345
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 126,
+        "den": 1
+      },
+      "display": "126",
+      "math": "126",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "63",
+        "math": "63",
+        "errorType": "iang-used-90"
+      },
+      {
+        "display": "76.5",
+        "math": "76.5",
+        "errorType": "iang-wrong-angle"
+      },
+      {
+        "display": "153",
+        "math": "153",
+        "errorType": "iang-one-base"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iang.iso-apex"
+      },
+      "iang-used-90": {
+        "key": "hint.iang-used-90"
+      },
+      "iang-wrong-angle": {
+        "key": "hint.iang-wrong-angle"
+      },
+      "iang-one-base": {
+        "key": "hint.iang-one-base"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iang.step.iso-equal"
+        }
+      },
+      {
+        "message": {
+          "key": "iang.step.iso-apex"
+        },
+        "math": "x=180^\\circ-2\\cdot 27^\\circ=126^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.interior-angles/L1/golden/2/open",
+    "generator": "geometry.interior-angles",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "triangle",
+      "polygon",
+      "interior-angles",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.5"
+    ],
+    "prompt": {
+      "key": "iang.find.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.628,
+        "xMax": 8.677,
+        "yMin": -1.628,
+        "yMax": 8.677
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "iang.alt-isosceles"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 7.049,
+              "y": 7.049
+            },
+            {
+              "x": 1.881,
+              "y": 5.168
+            }
+          ],
+          "role": "shape",
+          "fill": 0.1
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4.561,
+            "y": 5.846
+          },
+          "to": {
+            "x": 4.369,
+            "y": 6.372
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 1.204,
+            "y": 2.488
+          },
+          "to": {
+            "x": 0.677,
+            "y": 2.68
+          },
+          "role": "label"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 7.049,
+            "y": 7.049
+          },
+          "radius": 0.85,
+          "from": 200,
+          "to": 225,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.278,
+            "y": 5.921
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 1.881,
+            "y": 5.168
+          },
+          "radius": 0.85,
+          "from": 250,
+          "to": 20,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.73,
+            "y": 4.32
+          },
+          "text": "130°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 130
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "iso-base",
+      "apex": "130",
+      "rot": 45
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 25,
+        "den": 1
+      },
+      "display": "25",
+      "math": "25",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "50",
+        "math": "50",
+        "errorType": "iang-not-halved"
+      },
+      {
+        "display": "65",
+        "math": "65",
+        "errorType": "iang-halved-apex"
+      },
+      {
+        "display": "130",
+        "math": "130",
+        "errorType": "iang-all-equal"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iang.iso-base"
+      },
+      "iang-not-halved": {
+        "key": "hint.iang-not-halved"
+      },
+      "iang-halved-apex": {
+        "key": "hint.iang-halved-apex"
+      },
+      "iang-all-equal": {
+        "key": "hint.iang-all-equal"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iang.step.iso-equal"
+        }
+      },
+      {
+        "message": {
+          "key": "iang.step.iso-base"
+        },
+        "math": "x=\\frac{180^\\circ-130^\\circ}{2}=25^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.interior-angles/L1/golden/3/open",
+    "generator": "geometry.interior-angles",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "triangle",
+      "polygon",
+      "interior-angles",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.5"
+    ],
+    "prompt": {
+      "key": "iang.find.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.971,
+        "xMax": 7.767,
+        "yMin": -1.971,
+        "yMax": 11.163
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "iang.alt-isosceles"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 5.796,
+              "y": 1.553
+            },
+            {
+              "x": 0.643,
+              "y": 9.192
+            }
+          ],
+          "role": "shape",
+          "fill": 0.1
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.987,
+            "y": 5.216
+          },
+          "to": {
+            "x": 3.451,
+            "y": 5.529
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0.601,
+            "y": 4.577
+          },
+          "to": {
+            "x": 0.042,
+            "y": 4.616
+          },
+          "role": "label"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 5.796,
+            "y": 1.553
+          },
+          "radius": 0.85,
+          "from": 124,
+          "to": 195,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.672,
+            "y": 1.973
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0.643,
+            "y": 9.192
+          },
+          "radius": 0.85,
+          "from": 266,
+          "to": 304,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.186,
+            "y": 7.164
+          },
+          "text": "38°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 38
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "middle"
+        }
+      ]
+    },
+    "params": {
+      "kind": "iso-base",
+      "apex": "38",
+      "rot": 15
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 71,
+        "den": 1
+      },
+      "display": "71",
+      "math": "71",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "19",
+        "math": "19",
+        "errorType": "iang-halved-apex"
+      },
+      {
+        "display": "142",
+        "math": "142",
+        "errorType": "iang-not-halved"
+      },
+      {
+        "display": "52",
+        "math": "52",
+        "errorType": "iang-used-90"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iang.iso-base"
+      },
+      "iang-halved-apex": {
+        "key": "hint.iang-halved-apex"
+      },
+      "iang-not-halved": {
+        "key": "hint.iang-not-halved"
+      },
+      "iang-used-90": {
+        "key": "hint.iang-used-90"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iang.step.iso-equal"
+        }
+      },
+      {
+        "message": {
+          "key": "iang.step.iso-base"
+        },
+        "math": "x=\\frac{180^\\circ-38^\\circ}{2}=71^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.interior-angles/L2/golden/1/open",
+    "generator": "geometry.interior-angles",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "triangle",
+      "polygon",
+      "interior-angles",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.5"
+    ],
+    "prompt": {
+      "key": "iang.sum.1",
+      "params": {
+        "n": 8
+      }
+    },
+    "params": {
+      "kind": "sum",
+      "n": 8
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1080,
+        "den": 1
+      },
+      "display": "1080",
+      "math": "1080",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1260",
+        "math": "1260",
+        "errorType": "iang-sum-n-1"
+      },
+      {
+        "display": "540",
+        "math": "540",
+        "errorType": "iang-sum-halved"
+      },
+      {
+        "display": "360",
+        "math": "360",
+        "errorType": "iang-sum-constant"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iang.sum"
+      },
+      "iang-sum-n-1": {
+        "key": "hint.iang-sum-n-1"
+      },
+      "iang-sum-halved": {
+        "key": "hint.iang-sum-halved"
+      },
+      "iang-sum-constant": {
+        "key": "hint.iang-sum-constant"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iang.step.sum",
+          "params": {
+            "n": 8,
+            "t": 6
+          }
+        },
+        "math": "(8-2)\\cdot 180^\\circ=6\\cdot 180^\\circ=1080^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.interior-angles/L2/golden/2/open",
+    "generator": "geometry.interior-angles",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "triangle",
+      "polygon",
+      "interior-angles",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.5"
+    ],
+    "prompt": {
+      "key": "iang.sum.3",
+      "params": {
+        "n": 15
+      }
+    },
+    "params": {
+      "kind": "sum",
+      "n": 15
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2340,
+        "den": 1
+      },
+      "display": "2340",
+      "math": "2340",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "360",
+        "math": "360",
+        "errorType": "iang-sum-constant"
+      },
+      {
+        "display": "2520",
+        "math": "2520",
+        "errorType": "iang-sum-n-1"
+      },
+      {
+        "display": "4680",
+        "math": "4680",
+        "errorType": "iang-sum-doubled"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iang.sum"
+      },
+      "iang-sum-constant": {
+        "key": "hint.iang-sum-constant"
+      },
+      "iang-sum-n-1": {
+        "key": "hint.iang-sum-n-1"
+      },
+      "iang-sum-doubled": {
+        "key": "hint.iang-sum-doubled"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iang.step.sum",
+          "params": {
+            "n": 15,
+            "t": 13
+          }
+        },
+        "math": "(15-2)\\cdot 180^\\circ=13\\cdot 180^\\circ=2340^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.interior-angles/L2/golden/3/open",
+    "generator": "geometry.interior-angles",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "triangle",
+      "polygon",
+      "interior-angles",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.5"
+    ],
+    "prompt": {
+      "key": "iang.find.3"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -7.052,
+        "xMax": 1.989,
+        "yMin": -1.989,
+        "yMax": 11.297
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "iang.alt-exterior"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 6.708
+            },
+            {
+              "x": -5.063,
+              "y": 4.559
+            }
+          ],
+          "role": "shape",
+          "fill": 0.1
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6.708
+          },
+          "to": {
+            "x": 0,
+            "y": 9.308
+          },
+          "role": "shape"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.85,
+          "from": 90,
+          "to": 138,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.488,
+            "y": 1.096
+          },
+          "text": "48°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 48
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": -5.063,
+            "y": 4.559
+          },
+          "radius": 0.85,
+          "from": 318,
+          "to": 23,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -3.879,
+            "y": 4.36
+          },
+          "text": "65°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 65
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 6.708
+          },
+          "radius": 0.9,
+          "from": 90,
+          "to": 203,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.042,
+            "y": 7.397
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "end"
+        }
+      ]
+    },
+    "params": {
+      "kind": "exterior",
+      "a": "48",
+      "c": "65",
+      "rot": 90
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 113,
+        "den": 1
+      },
+      "display": "113",
+      "math": "113",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "67",
+        "math": "67",
+        "errorType": "iang-interior-not-exterior"
+      },
+      {
+        "display": "132",
+        "math": "132",
+        "errorType": "iang-forgot-one"
+      },
+      {
+        "display": "17",
+        "math": "17",
+        "errorType": "iang-subtracted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iang.exterior"
+      },
+      "iang-interior-not-exterior": {
+        "key": "hint.iang-interior-not-exterior"
+      },
+      "iang-forgot-one": {
+        "key": "hint.iang-forgot-one"
+      },
+      "iang-subtracted": {
+        "key": "hint.iang-subtracted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iang.step.exterior-interior"
+        },
+        "math": "180^\\circ-48^\\circ-65^\\circ=67^\\circ"
+      },
+      {
+        "message": {
+          "key": "iang.step.exterior"
+        },
+        "math": "x=180^\\circ-67^\\circ=113^\\circ=48^\\circ+65^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.interior-angles/L3/golden/1/open",
+    "generator": "geometry.interior-angles",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "triangle",
+      "polygon",
+      "interior-angles",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.5"
+    ],
+    "prompt": {
+      "key": "iang.find.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -11.729,
+        "xMax": 2.049,
+        "yMin": -3.847,
+        "yMax": 6.15
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "iang.alt-quadrilateral"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -4.101,
+              "y": 4.101
+            },
+            {
+              "x": -9.68,
+              "y": 2.18
+            },
+            {
+              "x": -4.939,
+              "y": -1.798
+            }
+          ],
+          "role": "shape",
+          "fill": 0.1
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.75,
+          "from": 135,
+          "to": 200,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.074,
+            "y": 0.238
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": -4.101,
+            "y": 4.101
+          },
+          "radius": 0.75,
+          "from": 199,
+          "to": 315,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4.416,
+            "y": 2.737
+          },
+          "text": "116°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 116
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": -9.68,
+            "y": 2.18
+          },
+          "radius": 0.75,
+          "from": 320,
+          "to": 19,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -8.598,
+            "y": 1.98
+          },
+          "text": "59°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 59
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": -4.939,
+            "y": -1.798
+          },
+          "radius": 0.75,
+          "from": 20,
+          "to": 140,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4.696,
+            "y": -0.419
+          },
+          "text": "120°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 120
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "middle"
+        }
+      ]
+    },
+    "params": {
+      "kind": "quadrilateral",
+      "given": "116 59 120",
+      "at": 0,
+      "rot": 135
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 65,
+        "den": 1
+      },
+      "display": "65",
+      "math": "65",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "185",
+        "math": "185",
+        "errorType": "iang-forgot-one"
+      },
+      {
+        "display": "90",
+        "math": "90",
+        "errorType": "iang-assumed-regular"
+      },
+      {
+        "display": "124",
+        "math": "124",
+        "errorType": "iang-forgot-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iang.quadrilateral"
+      },
+      "iang-forgot-one": {
+        "key": "hint.iang-forgot-one"
+      },
+      "iang-assumed-regular": {
+        "key": "hint.iang-assumed-regular"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iang.step.sum",
+          "params": {
+            "n": 4,
+            "t": 2
+          }
+        },
+        "math": "(4-2)\\cdot 180^\\circ=360^\\circ"
+      },
+      {
+        "message": {
+          "key": "iang.step.missing"
+        },
+        "math": "x=360^\\circ-(116^\\circ+59^\\circ+120^\\circ)=360^\\circ-295^\\circ=65^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.interior-angles/L3/golden/2/open",
+    "generator": "geometry.interior-angles",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "triangle",
+      "polygon",
+      "interior-angles",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.5"
+    ],
+    "prompt": {
+      "key": "iang.find.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -1.806,
+        "xMax": 9.852,
+        "yMin": -4.106,
+        "yMax": 7.669
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "iang.alt-quadrilateral"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3.984,
+              "y": -2.3
+            },
+            {
+              "x": 8.046,
+              "y": 0.44
+            },
+            {
+              "x": 4.106,
+              "y": 5.863
+            }
+          ],
+          "role": "shape",
+          "fill": 0.1
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.75,
+          "from": 330,
+          "to": 55,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.074,
+            "y": 0.238
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "start"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 3.984,
+            "y": -2.3
+          },
+          "radius": 0.75,
+          "from": 34,
+          "to": 150,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.935,
+            "y": -0.901
+          },
+          "text": "116°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 116
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 8.046,
+            "y": 0.44
+          },
+          "radius": 0.75,
+          "from": 126,
+          "to": 214,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6.963,
+            "y": 0.631
+          },
+          "text": "88°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 88
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 4.106,
+            "y": 5.863
+          },
+          "radius": 0.75,
+          "from": 235,
+          "to": 306,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.118,
+            "y": 4.464
+          },
+          "text": "71°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 71
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "middle"
+        }
+      ]
+    },
+    "params": {
+      "kind": "quadrilateral",
+      "given": "116 88 71",
+      "at": 0,
+      "rot": 330
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 85,
+        "den": 1
+      },
+      "display": "85",
+      "math": "85",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "156",
+        "math": "156",
+        "errorType": "iang-forgot-one"
+      },
+      {
+        "display": "265",
+        "math": "265",
+        "errorType": "iang-sum-wrong-polygon"
+      },
+      {
+        "display": "90",
+        "math": "90",
+        "errorType": "iang-assumed-regular"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iang.quadrilateral"
+      },
+      "iang-forgot-one": {
+        "key": "hint.iang-forgot-one"
+      },
+      "iang-sum-wrong-polygon": {
+        "key": "hint.iang-sum-wrong-polygon"
+      },
+      "iang-assumed-regular": {
+        "key": "hint.iang-assumed-regular"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iang.step.sum",
+          "params": {
+            "n": 4,
+            "t": 2
+          }
+        },
+        "math": "(4-2)\\cdot 180^\\circ=360^\\circ"
+      },
+      {
+        "message": {
+          "key": "iang.step.missing"
+        },
+        "math": "x=360^\\circ-(116^\\circ+88^\\circ+71^\\circ)=360^\\circ-275^\\circ=85^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.interior-angles/L3/golden/3/open",
+    "generator": "geometry.interior-angles",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "triangle",
+      "polygon",
+      "interior-angles",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.5"
+    ],
+    "prompt": {
+      "key": "iang.find.3"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -5.106,
+        "xMax": 1.244,
+        "yMin": -5.893,
+        "yMax": 1.244
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "iang.alt-quadrilateral"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -3.574,
+              "y": -0.958
+            },
+            {
+              "x": -3.862,
+              "y": -4.245
+            },
+            {
+              "x": -0.571,
+              "y": -4.649
+            }
+          ],
+          "role": "shape",
+          "fill": 0.1
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0.75,
+          "from": 195,
+          "to": 263,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.722,
+            "y": -0.83
+          },
+          "text": "x",
+          "role": "a",
+          "size": 13,
+          "anchor": "end"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": -3.574,
+            "y": -0.958
+          },
+          "radius": 0.75,
+          "from": 265,
+          "to": 15,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -2.731,
+            "y": -1.665
+          },
+          "text": "110°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 110
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": -3.862,
+            "y": -4.245
+          },
+          "radius": 0.75,
+          "from": 353,
+          "to": 85,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -3.007,
+            "y": -3.553
+          },
+          "text": "92°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 92
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": -0.571,
+            "y": -4.649
+          },
+          "radius": 0.75,
+          "from": 83,
+          "to": 173,
+          "role": "b"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.248,
+            "y": -3.782
+          },
+          "text": "90°",
+          "message": {
+            "key": "fig.deg",
+            "params": {
+              "x": 90
+            }
+          },
+          "role": "label",
+          "size": 12,
+          "bold": false,
+          "anchor": "end"
+        }
+      ]
+    },
+    "params": {
+      "kind": "quadrilateral",
+      "given": "110 92 90",
+      "at": 0,
+      "rot": 195
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 68,
+        "den": 1
+      },
+      "display": "68",
+      "math": "68",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "158",
+        "math": "158",
+        "errorType": "iang-forgot-one"
+      },
+      {
+        "display": "248",
+        "math": "248",
+        "errorType": "iang-sum-wrong-polygon"
+      },
+      {
+        "display": "178",
+        "math": "178",
+        "errorType": "iang-forgot-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iang.quadrilateral"
+      },
+      "iang-forgot-one": {
+        "key": "hint.iang-forgot-one"
+      },
+      "iang-sum-wrong-polygon": {
+        "key": "hint.iang-sum-wrong-polygon"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iang.step.sum",
+          "params": {
+            "n": 4,
+            "t": 2
+          }
+        },
+        "math": "(4-2)\\cdot 180^\\circ=360^\\circ"
+      },
+      {
+        "message": {
+          "key": "iang.step.missing"
+        },
+        "math": "x=360^\\circ-(110^\\circ+92^\\circ+90^\\circ)=360^\\circ-292^\\circ=68^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.interior-angles/L4/golden/1/open",
+    "generator": "geometry.interior-angles",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "triangle",
+      "polygon",
+      "interior-angles",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.5"
+    ],
+    "prompt": {
+      "key": "iang.regular-angle.2",
+      "params": {
+        "n": 9
+      }
+    },
+    "params": {
+      "kind": "regular-angle",
+      "n": 9
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 140,
+        "den": 1
+      },
+      "display": "140",
+      "math": "140",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "160",
+        "math": "160",
+        "errorType": "iang-sum-n-1"
+      },
+      {
+        "display": "157.5",
+        "math": "157.5",
+        "errorType": "iang-divided-wrong"
+      },
+      {
+        "display": "40",
+        "math": "40",
+        "errorType": "iang-exterior"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iang.regular-angle"
+      },
+      "iang-sum-n-1": {
+        "key": "hint.iang-sum-n-1"
+      },
+      "iang-divided-wrong": {
+        "key": "hint.iang-divided-wrong"
+      },
+      "iang-exterior": {
+        "key": "hint.iang-exterior"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iang.step.sum",
+          "params": {
+            "n": 9,
+            "t": 7
+          }
+        },
+        "math": "(9-2)\\cdot 180^\\circ=1260^\\circ"
+      },
+      {
+        "message": {
+          "key": "iang.step.regular-angle",
+          "params": {
+            "n": 9
+          }
+        },
+        "math": "1260^\\circ\\div 9=140^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.interior-angles/L4/golden/2/open",
+    "generator": "geometry.interior-angles",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "triangle",
+      "polygon",
+      "interior-angles",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.5"
+    ],
+    "prompt": {
+      "key": "iang.regular-sides.2",
+      "params": {
+        "a": "156"
+      }
+    },
+    "params": {
+      "kind": "regular-sides",
+      "a": "156"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 15,
+        "den": 1
+      },
+      "display": "15",
+      "math": "15",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "17",
+        "math": "17",
+        "errorType": "iang-plus-two"
+      },
+      {
+        "display": "7.5",
+        "math": "7.5",
+        "errorType": "iang-180-not-360"
+      },
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "iang-minus-two"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iang.regular-sides"
+      },
+      "iang-plus-two": {
+        "key": "hint.iang-plus-two"
+      },
+      "iang-180-not-360": {
+        "key": "hint.iang-180-not-360"
+      },
+      "iang-minus-two": {
+        "key": "hint.iang-minus-two"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iang.step.exterior-of-regular"
+        },
+        "math": "180^\\circ-156^\\circ=24^\\circ"
+      },
+      {
+        "message": {
+          "key": "iang.step.sides"
+        },
+        "math": "n=360^\\circ\\div 24^\\circ=15"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.interior-angles/L4/golden/3/open",
+    "generator": "geometry.interior-angles",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "triangle",
+      "polygon",
+      "interior-angles",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.5"
+    ],
+    "prompt": {
+      "key": "iang.regular-sides.3",
+      "params": {
+        "a": "171"
+      }
+    },
+    "params": {
+      "kind": "regular-sides",
+      "a": "171"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 40,
+        "den": 1
+      },
+      "display": "40",
+      "math": "40",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "42",
+        "math": "42",
+        "errorType": "iang-plus-two"
+      },
+      {
+        "display": "38",
+        "math": "38",
+        "errorType": "iang-minus-two"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "iang-180-not-360"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iang.regular-sides"
+      },
+      "iang-plus-two": {
+        "key": "hint.iang-plus-two"
+      },
+      "iang-minus-two": {
+        "key": "hint.iang-minus-two"
+      },
+      "iang-180-not-360": {
+        "key": "hint.iang-180-not-360"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iang.step.exterior-of-regular"
+        },
+        "math": "180^\\circ-171^\\circ=9^\\circ"
+      },
+      {
+        "message": {
+          "key": "iang.step.sides"
+        },
+        "math": "n=360^\\circ\\div 9^\\circ=40"
+      }
+    ]
+  }
+]

@@ -33,10 +33,12 @@ import { numbersExtra } from "./numbers-extra.js";
 import { ratiosPack } from "./ratios.js";
 import { measuresExtra } from "./measures-extra.js";
 import { geometryExtra } from "./geometry-extra.js";
+import { geometryAngles } from "./geometry-angles.js";
+import { geometryShapes } from "./geometry-shapes.js";
 
 export const pack = {
   id: "math-basics",
-  generators: [combinations, linearEquations, slopeTwoPoints, geometricMean, harmonicMean, quadraticMean, centralTendency, meanMedianMode, range, probability, permutations, ...integers, ...divisibility, ...fractions, ...decimals, ...proportionMeasure, metricPrefixes, ...geometryMeasures, ...numeration, ...numberTheory, ...fractionTypes, ...sets, ...measuresStats, ...percent, ...decimalContext, ...geometryFigures, ...transformations, ...graphs, ...numbersExtra, ...ratiosPack, ...measuresExtra, ...geometryExtra] as ExerciseDefinition[],
+  generators: [combinations, linearEquations, slopeTwoPoints, geometricMean, harmonicMean, quadraticMean, centralTendency, meanMedianMode, range, probability, permutations, ...integers, ...divisibility, ...fractions, ...decimals, ...proportionMeasure, metricPrefixes, ...geometryMeasures, ...numeration, ...numberTheory, ...fractionTypes, ...sets, ...measuresStats, ...percent, ...decimalContext, ...geometryFigures, ...transformations, ...graphs, ...numbersExtra, ...ratiosPack, ...measuresExtra, ...geometryExtra, ...geometryAngles, ...geometryShapes] as ExerciseDefinition[],
   locales,
   taxonomy,
 };
@@ -62,4 +64,6 @@ export * from "./numbers-extra.js";
 export * from "./ratios.js";
 export * from "./measures-extra.js";
 export * from "./geometry-extra.js";
+export * from "./geometry-angles.js";
+export * from "./geometry-shapes.js";
 export { localeParts } from "./locales.js";

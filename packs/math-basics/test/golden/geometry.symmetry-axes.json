@@ -1,0 +1,2477 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "geometry.symmetry-axes/L0/golden/1/open",
+    "generator": "geometry.symmetry-axes",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "symmetry",
+      "axis-of-symmetry",
+      "reflection",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.4.G.A.3"
+    ],
+    "prompt": {
+      "key": "sym.count.3"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.46,
+        "xMax": 1.46,
+        "yMin": -1.46,
+        "yMax": 7.46
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sym.alt-basic"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 5
+            },
+            {
+              "x": -2,
+              "y": 6
+            },
+            {
+              "x": -2,
+              "y": 1
+            }
+          ],
+          "role": "shape",
+          "fill": 0.2
+        }
+      ]
+    },
+    "params": {
+      "kind": "basic",
+      "shape": "parallelogram",
+      "rot": 90,
+      "pts": "0,0 5,0 6,2 1,2"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 0,
+        "den": 1
+      },
+      "display": "0",
+      "math": "0",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "sym-rotation"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "sym-counted-sides"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sym.basic"
+      },
+      "sym-rotation": {
+        "key": "hint.sym-rotation"
+      },
+      "sym-counted-sides": {
+        "key": "hint.sym-counted-sides"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sym.step.basic",
+          "params": {
+            "a": 0,
+            "r": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.symmetry-axes/L0/golden/2/open",
+    "generator": "geometry.symmetry-axes",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "symmetry",
+      "axis-of-symmetry",
+      "reflection",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.4.G.A.3"
+    ],
+    "prompt": {
+      "key": "sym.count.3"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -5.031,
+        "xMax": 1.433,
+        "yMin": -2.933,
+        "yMax": 5.763
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sym.alt-basic"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -2.5,
+              "y": 4.33
+            },
+            {
+              "x": -3.598,
+              "y": 0.232
+            },
+            {
+              "x": -2.598,
+              "y": -1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.2
+        }
+      ]
+    },
+    "params": {
+      "kind": "basic",
+      "shape": "right-trapezoid",
+      "rot": 120,
+      "pts": "0,0 5,0 2,3 0,3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 0,
+        "den": 1
+      },
+      "display": "0",
+      "math": "0",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "sym-rotation"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "sym-counted-sides"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sym.basic"
+      },
+      "sym-rotation": {
+        "key": "hint.sym-rotation"
+      },
+      "sym-counted-sides": {
+        "key": "hint.sym-counted-sides"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sym.step.basic",
+          "params": {
+            "a": 0,
+            "r": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.symmetry-axes/L0/golden/3/open",
+    "generator": "geometry.symmetry-axes",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "symmetry",
+      "axis-of-symmetry",
+      "reflection",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.4.G.A.3"
+    ],
+    "prompt": {
+      "key": "sym.count.1"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -3.929,
+        "xMax": 3.929,
+        "yMin": -4.795,
+        "yMax": 3.063
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sym.alt-basic"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -1,
+              "y": 1.732
+            },
+            {
+              "x": -2.598,
+              "y": -1.5
+            },
+            {
+              "x": 2,
+              "y": -3.464
+            },
+            {
+              "x": 2.598,
+              "y": 1.5
+            }
+          ],
+          "role": "shape",
+          "fill": 0.2
+        }
+      ]
+    },
+    "params": {
+      "kind": "basic",
+      "shape": "kite",
+      "rot": 210,
+      "pts": "0,-2 3,0 0,4 -3,0"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 1
+      },
+      "display": "1",
+      "math": "1",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "sym-counted-sides"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "sym-doubled"
+      },
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "sym-missed-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sym.basic"
+      },
+      "sym-counted-sides": {
+        "key": "hint.sym-counted-sides"
+      },
+      "sym-doubled": {
+        "key": "hint.sym-doubled"
+      },
+      "sym-missed-one": {
+        "key": "hint.sym-missed-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sym.step.basic",
+          "params": {
+            "a": 1,
+            "r": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.symmetry-axes/L1/golden/1/open",
+    "generator": "geometry.symmetry-axes",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "symmetry",
+      "axis-of-symmetry",
+      "reflection",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.4.G.A.3"
+    ],
+    "prompt": {
+      "key": "sym.count.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.295,
+        "xMax": 4.295,
+        "yMin": -4.724,
+        "yMax": 4.724
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sym.alt-star"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2.771,
+              "y": -1.6
+            },
+            {
+              "x": 1.44,
+              "y": 0
+            },
+            {
+              "x": 2.771,
+              "y": 1.6
+            },
+            {
+              "x": 0.72,
+              "y": 1.247
+            },
+            {
+              "x": 0,
+              "y": 3.2
+            },
+            {
+              "x": -0.72,
+              "y": 1.247
+            },
+            {
+              "x": -2.771,
+              "y": 1.6
+            },
+            {
+              "x": -1.44,
+              "y": 0
+            },
+            {
+              "x": -2.771,
+              "y": -1.6
+            },
+            {
+              "x": -0.72,
+              "y": -1.247
+            },
+            {
+              "x": 0,
+              "y": -3.2
+            },
+            {
+              "x": 0.72,
+              "y": -1.247
+            }
+          ],
+          "role": "shape",
+          "fill": 0.2
+        }
+      ]
+    },
+    "params": {
+      "kind": "star",
+      "n": 6,
+      "rot": 240
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 1
+      },
+      "display": "6",
+      "math": "6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "sym-halved"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "sym-missed-one"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "sym-doubled"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sym.star"
+      },
+      "sym-halved": {
+        "key": "hint.sym-halved"
+      },
+      "sym-missed-one": {
+        "key": "hint.sym-missed-one"
+      },
+      "sym-doubled": {
+        "key": "hint.sym-doubled"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sym.step.star",
+          "params": {
+            "a": 6,
+            "r": 6
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.symmetry-axes/L1/golden/2/open",
+    "generator": "geometry.symmetry-axes",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "symmetry",
+      "axis-of-symmetry",
+      "reflection",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.4.G.A.3"
+    ],
+    "prompt": {
+      "key": "sym.count.1"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.724,
+        "xMax": 4.724,
+        "yMin": -4.295,
+        "yMax": 4.295
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sym.alt-star"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.6,
+              "y": -2.771
+            },
+            {
+              "x": 1.247,
+              "y": -0.72
+            },
+            {
+              "x": 3.2,
+              "y": 0
+            },
+            {
+              "x": 1.247,
+              "y": 0.72
+            },
+            {
+              "x": 1.6,
+              "y": 2.771
+            },
+            {
+              "x": 0,
+              "y": 1.44
+            },
+            {
+              "x": -1.6,
+              "y": 2.771
+            },
+            {
+              "x": -1.247,
+              "y": 0.72
+            },
+            {
+              "x": -3.2,
+              "y": 0
+            },
+            {
+              "x": -1.247,
+              "y": -0.72
+            },
+            {
+              "x": -1.6,
+              "y": -2.771
+            },
+            {
+              "x": 0,
+              "y": -1.44
+            }
+          ],
+          "role": "shape",
+          "fill": 0.2
+        }
+      ]
+    },
+    "params": {
+      "kind": "star",
+      "n": 6,
+      "rot": 210
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 1
+      },
+      "display": "6",
+      "math": "6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "sym-missed-one"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "sym-halved"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "sym-doubled"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sym.star"
+      },
+      "sym-missed-one": {
+        "key": "hint.sym-missed-one"
+      },
+      "sym-halved": {
+        "key": "hint.sym-halved"
+      },
+      "sym-doubled": {
+        "key": "hint.sym-doubled"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sym.step.star",
+          "params": {
+            "a": 6,
+            "r": 6
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.symmetry-axes/L1/golden/3/open",
+    "generator": "geometry.symmetry-axes",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "symmetry",
+      "axis-of-symmetry",
+      "reflection",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.4.G.A.3"
+    ],
+    "prompt": {
+      "key": "sym.count.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.46,
+        "xMax": 4.46,
+        "yMin": -4.058,
+        "yMax": 4.058
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sym.alt-regular"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -1.5,
+              "y": 2.598
+            },
+            {
+              "x": -3,
+              "y": 0
+            },
+            {
+              "x": -1.5,
+              "y": -2.598
+            },
+            {
+              "x": 1.5,
+              "y": -2.598
+            },
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 1.5,
+              "y": 2.598
+            }
+          ],
+          "role": "shape",
+          "fill": 0.2
+        }
+      ]
+    },
+    "params": {
+      "kind": "regular",
+      "n": 6,
+      "rot": 30
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 1
+      },
+      "display": "6",
+      "math": "6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "sym-missed-one"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "sym-halved"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "sym-doubled"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sym.regular"
+      },
+      "sym-missed-one": {
+        "key": "hint.sym-missed-one"
+      },
+      "sym-halved": {
+        "key": "hint.sym-halved"
+      },
+      "sym-doubled": {
+        "key": "hint.sym-doubled"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sym.step.regular",
+          "params": {
+            "a": 6,
+            "r": 6
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.symmetry-axes/L2/golden/1/open",
+    "generator": "geometry.symmetry-axes",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "symmetry",
+      "axis-of-symmetry",
+      "reflection",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.4.G.A.3"
+    ],
+    "prompt": {
+      "key": "sym.count-whole.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.835,
+        "xMax": 4.835,
+        "yMin": -4.835,
+        "yMax": 4.835
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sym.alt-marked"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0.88,
+              "y": -3.284
+            },
+            {
+              "x": 2.944,
+              "y": -1.7
+            },
+            {
+              "x": 3.284,
+              "y": 0.88
+            },
+            {
+              "x": 1.7,
+              "y": 2.944
+            },
+            {
+              "x": -0.88,
+              "y": 3.284
+            },
+            {
+              "x": -2.944,
+              "y": 1.7
+            },
+            {
+              "x": -3.284,
+              "y": -0.88
+            },
+            {
+              "x": -1.7,
+              "y": -2.944
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0.88,
+            "y": -3.284
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 2.944,
+            "y": -1.7
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 1.7,
+            "y": 2.944
+          },
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "marked",
+      "n": 8,
+      "marked": "0 1 3",
+      "rot": 195
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 0,
+        "den": 1
+      },
+      "display": "0",
+      "math": "0",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "sym-rotation"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "sym-counted-sides"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sym.marked"
+      },
+      "sym-rotation": {
+        "key": "hint.sym-rotation"
+      },
+      "sym-counted-sides": {
+        "key": "hint.sym-counted-sides"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sym.step.marked",
+          "params": {
+            "a": 0,
+            "r": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.symmetry-axes/L2/golden/2/open",
+    "generator": "geometry.symmetry-axes",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "symmetry",
+      "axis-of-symmetry",
+      "reflection",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.4.G.A.3"
+    ],
+    "prompt": {
+      "key": "sym.count-whole.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.988,
+        "xMax": 4.988,
+        "yMin": -4.988,
+        "yMax": 4.988
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sym.alt-marked"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": -3.4
+            },
+            {
+              "x": 3.4,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 3.4
+            },
+            {
+              "x": -3.4,
+              "y": 0
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3.4,
+            "y": 0
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 3.4
+          },
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "marked",
+      "n": 4,
+      "marked": "1 2",
+      "rot": 180
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 1
+      },
+      "display": "1",
+      "math": "1",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "sym-missed-one"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "sym-doubled"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "sym-counted-sides"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sym.marked"
+      },
+      "sym-missed-one": {
+        "key": "hint.sym-missed-one"
+      },
+      "sym-doubled": {
+        "key": "hint.sym-doubled"
+      },
+      "sym-counted-sides": {
+        "key": "hint.sym-counted-sides"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sym.step.marked",
+          "params": {
+            "a": 1,
+            "r": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.symmetry-axes/L2/golden/3/open",
+    "generator": "geometry.symmetry-axes",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "symmetry",
+      "axis-of-symmetry",
+      "reflection",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.4.G.A.3"
+    ],
+    "prompt": {
+      "key": "sym.count-whole.3"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.835,
+        "xMax": 4.835,
+        "yMin": -4.835,
+        "yMax": 4.835
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sym.alt-marked"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.284,
+              "y": -0.88
+            },
+            {
+              "x": 0.88,
+              "y": 3.284
+            },
+            {
+              "x": -3.284,
+              "y": 0.88
+            },
+            {
+              "x": -0.88,
+              "y": -3.284
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3.284,
+            "y": -0.88
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -0.88,
+            "y": -3.284
+          },
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "marked",
+      "n": 4,
+      "marked": "0 3",
+      "rot": 255
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 1
+      },
+      "display": "1",
+      "math": "1",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "sym-counted-sides"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "sym-doubled"
+      },
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "sym-missed-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sym.marked"
+      },
+      "sym-counted-sides": {
+        "key": "hint.sym-counted-sides"
+      },
+      "sym-doubled": {
+        "key": "hint.sym-doubled"
+      },
+      "sym-missed-one": {
+        "key": "hint.sym-missed-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sym.step.marked",
+          "params": {
+            "a": 1,
+            "r": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.symmetry-axes/L3/golden/1/open",
+    "generator": "geometry.symmetry-axes",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "symmetry",
+      "axis-of-symmetry",
+      "reflection",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.4.G.A.3"
+    ],
+    "prompt": {
+      "key": "sym.count-whole.3"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.707,
+        "xMax": 4.817,
+        "yMin": -4.384,
+        "yMax": 4.928
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sym.alt-marked"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.284,
+              "y": 0.88
+            },
+            {
+              "x": 0.178,
+              "y": 3.395
+            },
+            {
+              "x": -3.174,
+              "y": 1.218
+            },
+            {
+              "x": -2.14,
+              "y": -2.642
+            },
+            {
+              "x": 1.852,
+              "y": -2.851
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0.178,
+            "y": 3.395
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -2.14,
+            "y": -2.642
+          },
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "marked",
+      "n": 5,
+      "marked": "1 3",
+      "rot": 285
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 1
+      },
+      "display": "1",
+      "math": "1",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "sym-counted-sides"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "sym-doubled"
+      },
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "sym-missed-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sym.marked"
+      },
+      "sym-counted-sides": {
+        "key": "hint.sym-counted-sides"
+      },
+      "sym-doubled": {
+        "key": "hint.sym-doubled"
+      },
+      "sym-missed-one": {
+        "key": "hint.sym-missed-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sym.step.marked",
+          "params": {
+            "a": 1,
+            "r": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.symmetry-axes/L3/golden/2/open",
+    "generator": "geometry.symmetry-axes",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "symmetry",
+      "axis-of-symmetry",
+      "reflection",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.4.G.A.3"
+    ],
+    "prompt": {
+      "key": "sym.count-whole.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.551,
+        "xMax": 4.88,
+        "yMin": -4.88,
+        "yMax": 4.551
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sym.alt-marked"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -2.404,
+              "y": 2.404
+            },
+            {
+              "x": -3.029,
+              "y": -1.544
+            },
+            {
+              "x": 0.532,
+              "y": -3.358
+            },
+            {
+              "x": 3.358,
+              "y": -0.532
+            },
+            {
+              "x": 1.544,
+              "y": 3.029
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -2.404,
+            "y": 2.404
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -3.029,
+            "y": -1.544
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 1.544,
+            "y": 3.029
+          },
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "marked",
+      "n": 5,
+      "marked": "0 1 4",
+      "rot": 45
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 1
+      },
+      "display": "1",
+      "math": "1",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "sym-doubled"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "sym-counted-sides"
+      },
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "sym-missed-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sym.marked"
+      },
+      "sym-doubled": {
+        "key": "hint.sym-doubled"
+      },
+      "sym-counted-sides": {
+        "key": "hint.sym-counted-sides"
+      },
+      "sym-missed-one": {
+        "key": "hint.sym-missed-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sym.step.marked",
+          "params": {
+            "a": 1,
+            "r": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.symmetry-axes/L3/golden/3/open",
+    "generator": "geometry.symmetry-axes",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "symmetry",
+      "axis-of-symmetry",
+      "reflection",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.4.G.A.3"
+    ],
+    "prompt": {
+      "key": "sym.count-whole.1"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.919,
+        "xMax": 4.919,
+        "yMin": -4.971,
+        "yMax": 4.766
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sym.alt-marked"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": -3.4
+            },
+            {
+              "x": 2.185,
+              "y": -2.605
+            },
+            {
+              "x": 3.348,
+              "y": -0.59
+            },
+            {
+              "x": 2.944,
+              "y": 1.7
+            },
+            {
+              "x": 1.163,
+              "y": 3.195
+            },
+            {
+              "x": -1.163,
+              "y": 3.195
+            },
+            {
+              "x": -2.944,
+              "y": 1.7
+            },
+            {
+              "x": -3.348,
+              "y": -0.59
+            },
+            {
+              "x": -2.185,
+              "y": -2.605
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3.348,
+            "y": -0.59
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 2.944,
+            "y": 1.7
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 1.163,
+            "y": 3.195
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -1.163,
+            "y": 3.195
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -3.348,
+            "y": -0.59
+          },
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "marked",
+      "n": 9,
+      "marked": "2 3 4 5 7",
+      "rot": 180
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 0,
+        "den": 1
+      },
+      "display": "0",
+      "math": "0",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "sym-counted-sides"
+      },
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "sym-rotation"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sym.marked"
+      },
+      "sym-counted-sides": {
+        "key": "hint.sym-counted-sides"
+      },
+      "sym-rotation": {
+        "key": "hint.sym-rotation"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sym.step.marked",
+          "params": {
+            "a": 0,
+            "r": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.symmetry-axes/L4/golden/1/open",
+    "generator": "geometry.symmetry-axes",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "symmetry",
+      "axis-of-symmetry",
+      "reflection",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.4.G.A.3"
+    ],
+    "prompt": {
+      "key": "sym.count-whole.3"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.901,
+        "xMax": 4.844,
+        "yMin": -4.676,
+        "yMax": 4.958
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sym.alt-sectors"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.284,
+              "y": -0.88
+            },
+            {
+              "x": 2.736,
+              "y": 2.019
+            },
+            {
+              "x": 0.127,
+              "y": 3.398
+            },
+            {
+              "x": -2.577,
+              "y": 2.218
+            },
+            {
+              "x": -3.341,
+              "y": -0.632
+            },
+            {
+              "x": -1.589,
+              "y": -3.006
+            },
+            {
+              "x": 1.36,
+              "y": -3.116
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3.284,
+              "y": -0.88
+            },
+            {
+              "x": 2.736,
+              "y": 2.019
+            }
+          ],
+          "role": "a",
+          "fill": 0.45
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -2.577,
+              "y": 2.218
+            },
+            {
+              "x": -3.341,
+              "y": -0.632
+            }
+          ],
+          "role": "a",
+          "fill": 0.45
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 3.284,
+            "y": -0.88
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 2.736,
+            "y": 2.019
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0.127,
+            "y": 3.398
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -2.577,
+            "y": 2.218
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -3.341,
+            "y": -0.632
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -1.589,
+            "y": -3.006
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 1.36,
+            "y": -3.116
+          },
+          "role": "label"
+        }
+      ]
+    },
+    "params": {
+      "kind": "sectors",
+      "n": 7,
+      "marked": "0 3",
+      "rot": 255
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 1
+      },
+      "display": "1",
+      "math": "1",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "sym-missed-one"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "sym-doubled"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "sym-counted-sides"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sym.sectors"
+      },
+      "sym-missed-one": {
+        "key": "hint.sym-missed-one"
+      },
+      "sym-doubled": {
+        "key": "hint.sym-doubled"
+      },
+      "sym-counted-sides": {
+        "key": "hint.sym-counted-sides"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sym.step.sectors",
+          "params": {
+            "a": 1,
+            "r": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.symmetry-axes/L4/golden/2/open",
+    "generator": "geometry.symmetry-axes",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "symmetry",
+      "axis-of-symmetry",
+      "reflection",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.4.G.A.3"
+    ],
+    "prompt": {
+      "key": "sym.count-whole.1"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.386,
+        "xMax": 4.386,
+        "yMin": -4.386,
+        "yMax": 4.386
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sym.alt-sectors"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -2.944,
+              "y": -1.7
+            },
+            {
+              "x": 1.7,
+              "y": -2.944
+            },
+            {
+              "x": 2.944,
+              "y": 1.7
+            },
+            {
+              "x": -1.7,
+              "y": 2.944
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -2.944,
+              "y": -1.7
+            },
+            {
+              "x": 1.7,
+              "y": -2.944
+            }
+          ],
+          "role": "a",
+          "fill": 0.45
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -1.7,
+              "y": 2.944
+            },
+            {
+              "x": -2.944,
+              "y": -1.7
+            }
+          ],
+          "role": "a",
+          "fill": 0.45
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -2.944,
+            "y": -1.7
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 1.7,
+            "y": -2.944
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 2.944,
+            "y": 1.7
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -1.7,
+            "y": 2.944
+          },
+          "role": "label"
+        }
+      ]
+    },
+    "params": {
+      "kind": "sectors",
+      "n": 4,
+      "marked": "0 3",
+      "rot": 120
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 1
+      },
+      "display": "1",
+      "math": "1",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "sym-missed-one"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "sym-counted-sides"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "sym-doubled"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sym.sectors"
+      },
+      "sym-missed-one": {
+        "key": "hint.sym-missed-one"
+      },
+      "sym-counted-sides": {
+        "key": "hint.sym-counted-sides"
+      },
+      "sym-doubled": {
+        "key": "hint.sym-doubled"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sym.step.sectors",
+          "params": {
+            "a": 1,
+            "r": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.symmetry-axes/L4/golden/3/open",
+    "generator": "geometry.symmetry-axes",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "symmetry",
+      "axis-of-symmetry",
+      "reflection",
+      "regular-polygon"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.4.G.A.3"
+    ],
+    "prompt": {
+      "key": "sym.count-whole.1"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -4.961,
+        "xMax": 4.624,
+        "yMin": -4.876,
+        "yMax": 4.876
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "sym.alt-sectors"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -3.4,
+              "y": 0
+            },
+            {
+              "x": -2.12,
+              "y": -2.658
+            },
+            {
+              "x": 0.757,
+              "y": -3.315
+            },
+            {
+              "x": 3.063,
+              "y": -1.475
+            },
+            {
+              "x": 3.063,
+              "y": 1.475
+            },
+            {
+              "x": 0.757,
+              "y": 3.315
+            },
+            {
+              "x": -2.12,
+              "y": 2.658
+            }
+          ],
+          "role": "shape",
+          "fill": 0.08
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -2.12,
+              "y": -2.658
+            },
+            {
+              "x": 0.757,
+              "y": -3.315
+            }
+          ],
+          "role": "a",
+          "fill": 0.45
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0.757,
+              "y": -3.315
+            },
+            {
+              "x": 3.063,
+              "y": -1.475
+            }
+          ],
+          "role": "a",
+          "fill": 0.45
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3.063,
+              "y": -1.475
+            },
+            {
+              "x": 3.063,
+              "y": 1.475
+            }
+          ],
+          "role": "a",
+          "fill": 0.45
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3.063,
+              "y": 1.475
+            },
+            {
+              "x": 0.757,
+              "y": 3.315
+            }
+          ],
+          "role": "a",
+          "fill": 0.45
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": -2.12,
+              "y": 2.658
+            },
+            {
+              "x": -3.4,
+              "y": 0
+            }
+          ],
+          "role": "a",
+          "fill": 0.45
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -3.4,
+            "y": 0
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -2.12,
+            "y": -2.658
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0.757,
+            "y": -3.315
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 3.063,
+            "y": -1.475
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 3.063,
+            "y": 1.475
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0.757,
+            "y": 3.315
+          },
+          "role": "label"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -2.12,
+            "y": 2.658
+          },
+          "role": "label"
+        }
+      ]
+    },
+    "params": {
+      "kind": "sectors",
+      "n": 7,
+      "marked": "1 2 3 4 6",
+      "rot": 90
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 1
+      },
+      "display": "1",
+      "math": "1",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "sym-counted-sides"
+      },
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "sym-missed-one"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "sym-doubled"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sym.sectors"
+      },
+      "sym-counted-sides": {
+        "key": "hint.sym-counted-sides"
+      },
+      "sym-missed-one": {
+        "key": "hint.sym-missed-one"
+      },
+      "sym-doubled": {
+        "key": "hint.sym-doubled"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sym.step.sectors",
+          "params": {
+            "a": 1,
+            "r": 1
+          }
+        }
+      }
+    ]
+  }
+]
