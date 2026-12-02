@@ -1,0 +1,1827 @@
+{
+  "ok": true,
+  "problems": [],
+  "rows": [
+    {
+      "id": "integers.word-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "At dawn the temperature in a town was −13 °C. During the morning it fell 12 °C. What was the temperature then?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "At noon a thermometer read 15 °C and at midnight −12 °C. By how many degrees did the temperature fall?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Laura has $32,000 in her account. She withdraws $378,000, receives $214,000 and spends $232,000 with her card. What integer represents her balance?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "A freezer is at 11 °C. When it is switched on, its temperature drops 5 °C per hour. What is its temperature after 4 hours?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A submarine is at −93 m. It dives 14 m per minute for 8 minutes and then rises 34 m. At what integer position is it now?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Al amanecer la temperatura en un pueblo era de −13 °C. Durante la mañana bajó 12 °C. ¿Qué temperatura hubo entonces?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Al mediodía un termómetro marcaba 15 °C y a la medianoche −12 °C. ¿Cuántos grados bajó la temperatura?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Laura tiene $32.000 en su cuenta. Retira $378.000, recibe $214.000 y gasta $232.000 con su tarjeta. ¿Qué número entero representa su saldo?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Un congelador está a 11 °C. Al encenderlo, su temperatura baja 5 °C por hora. ¿Qué temperatura tiene después de 4 horas?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Un submarino está a −93 m. Desciende 14 m por minuto durante 8 minutos y luego sube 34 m. ¿En qué posición entera está ahora?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "At dawn the temperature in a town was −13 °C. During the morning it fell 12 °C. What was the temperature then?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "At noon a thermometer read 15 °C and at midnight −12 °C. By how many degrees did the temperature fall?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Laura has $32,000 in her account. She withdraws $378,000, receives $214,000 and spends $232,000 with her card. What integer represents her balance?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "A freezer is at 11 °C. When it is switched on, its temperature drops 5 °C per hour. What is its temperature after 4 hours?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A submarine is at −93 m. It dives 14 m per minute for 8 minutes and then rises 34 m. At what integer position is it now?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Al amanecer la temperatura en un pueblo era de −13 °C. Durante la mañana bajó 12 °C. ¿Qué temperatura hubo entonces?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Al mediodía un termómetro marcaba 15 °C y a la medianoche −12 °C. ¿Cuántos grados bajó la temperatura?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Laura tiene $32.000 en su cuenta. Retira $378.000, recibe $214.000 y gasta $232.000 con su tarjeta. ¿Qué número entero representa su saldo?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Un congelador está a 11 °C. Al encenderlo, su temperatura baja 5 °C por hora. ¿Qué temperatura tiene después de 4 horas?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Un submarino está a −93 m. Desciende 14 m por minuto durante 8 minutos y luego sube 34 m. ¿En qué posición entera está ahora?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "At dawn the temperature in a town was −13 °C. During the morning it fell 12 °C. What was the temperature then?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "At noon a thermometer read 15 °C and at midnight −12 °C. By how many degrees did the temperature fall?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Laura has $32,000 in her account. She withdraws $378,000, receives $214,000 and spends $232,000 with her card. What integer represents her balance?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "A freezer is at 11 °C. When it is switched on, its temperature drops 5 °C per hour. What is its temperature after 4 hours?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A submarine is at −93 m. It dives 14 m per minute for 8 minutes and then rises 34 m. At what integer position is it now?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Al amanecer la temperatura en un pueblo era de −13 °C. Durante la mañana bajó 12 °C. ¿Qué temperatura hubo entonces?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Al mediodía un termómetro marcaba 15 °C y a la medianoche −12 °C. ¿Cuántos grados bajó la temperatura?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Laura tiene $32.000 en su cuenta. Retira $378.000, recibe $214.000 y gasta $232.000 con su tarjeta. ¿Qué número entero representa su saldo?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Un congelador está a 11 °C. Al encenderlo, su temperatura baja 5 °C por hora. ¿Qué temperatura tiene después de 4 horas?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "integers.word-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Un submarino está a −93 m. Desciende 14 m por minuto durante 8 minutos y luego sube 34 m. ¿En qué posición entera está ahora?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.order",
+      "format": "order",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Order the numbers from the smallest to the largest.",
+      "tries": 2,
+      "steps": 6
+    },
+    {
+      "id": "rationals.order",
+      "format": "order",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Arrange the numbers in increasing order.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "rationals.order",
+      "format": "order",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Order the numbers from the largest to the smallest.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "rationals.order",
+      "format": "order",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Order the numbers from the smallest to the largest.",
+      "tries": 2,
+      "steps": 8
+    },
+    {
+      "id": "rationals.order",
+      "format": "order",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Arrange the numbers in decreasing order.",
+      "tries": 2,
+      "steps": 8
+    },
+    {
+      "id": "rationals.order",
+      "format": "order",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Ordena los números del más pequeño al más grande.",
+      "tries": 2,
+      "steps": 6
+    },
+    {
+      "id": "rationals.order",
+      "format": "order",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Escribe los números en orden creciente.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "rationals.order",
+      "format": "order",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Ordena los números del más grande al más pequeño.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "rationals.order",
+      "format": "order",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Ordena los números del más pequeño al más grande.",
+      "tries": 2,
+      "steps": 8
+    },
+    {
+      "id": "rationals.order",
+      "format": "order",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Escribe los números en orden decreciente.",
+      "tries": 2,
+      "steps": 8
+    },
+    {
+      "id": "rationals.order",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Find the largest number of the list.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Which number is furthest to the right on the number line?",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Find the smallest number of the list.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Find the largest number of the list.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Which number is furthest to the left on the number line?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Halla el número más grande de la lista.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Qué número está más a la derecha en la recta numérica?",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Halla el número más pequeño de la lista.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Halla el número más grande de la lista.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Qué número está más a la izquierda en la recta numérica?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Find the largest number of the list.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Which number is furthest to the right on the number line?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Find the smallest number of the list.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Find the largest number of the list.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Which number is furthest to the left on the number line?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Halla el número más grande de la lista.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Qué número está más a la derecha en la recta numérica?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Halla el número más pequeño de la lista.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Halla el número más grande de la lista.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Qué número está más a la izquierda en la recta numérica?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Find the largest number of the list.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Which number is furthest to the right on the number line?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Find the smallest number of the list.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Find the largest number of the list.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Which number is furthest to the left on the number line?",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Halla el número más grande de la lista.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Qué número está más a la derecha en la recta numérica?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Halla el número más pequeño de la lista.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Halla el número más grande de la lista.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "rationals.order",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Qué número está más a la izquierda en la recta numérica?",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "What number is marked with the point M on the number line? Write it as an integer or a fraction.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Write the number that corresponds to the point A.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Write the number that corresponds to the point A.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "What number is marked with the point A on the number line? Write it as an integer or a fraction.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Write the number that corresponds to the point M.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Qué número está marcado con el punto M en la recta numérica? Escríbelo como entero o como fracción.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Escribe el número que corresponde al punto A.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Escribe el número que corresponde al punto A.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Qué número está marcado con el punto A en la recta numérica? Escríbelo como entero o como fracción.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Escribe el número que corresponde al punto M.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "What number is marked with the point M on the number line? Write it as an integer or a fraction.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Write the number that corresponds to the point A.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Write the number that corresponds to the point A.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "What number is marked with the point A on the number line? Write it as an integer or a fraction.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Write the number that corresponds to the point M.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Qué número está marcado con el punto M en la recta numérica? Escríbelo como entero o como fracción.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Escribe el número que corresponde al punto A.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Escribe el número que corresponde al punto A.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Qué número está marcado con el punto A en la recta numérica? Escríbelo como entero o como fracción.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Escribe el número que corresponde al punto M.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "What number is marked with the point M on the number line? Write it as an integer or a fraction.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Write the number that corresponds to the point A.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Write the number that corresponds to the point A.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "What number is marked with the point A on the number line? Write it as an integer or a fraction.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Write the number that corresponds to the point M.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Qué número está marcado con el punto M en la recta numérica? Escríbelo como entero o como fracción.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Escribe el número que corresponde al punto A.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Escribe el número que corresponde al punto A.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Qué número está marcado con el punto A en la recta numérica? Escríbelo como entero o como fracción.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "rationals.number-line",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Escribe el número que corresponde al punto M.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Write this number in scientific notation.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Write the following quantity in scientific notation:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Write this number in scientific notation.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Write this number in standard decimal form.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Find the product in scientific notation:",
+      "tries": 2,
+      "steps": 4
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Escribe este número en notación científica.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Escribe la siguiente cantidad en notación científica:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Escribe este número en notación científica.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Escribe este número en forma decimal usual.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Halla el producto en notación científica:",
+      "tries": 2,
+      "steps": 4
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Express the number in the form a × 10ⁿ, with 1 ≤ a < 10.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Write this number in scientific notation.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Express the number in the form a × 10ⁿ, with 1 ≤ a < 10.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Write this number in standard decimal form.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Find the product in scientific notation:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Expresa el número en la forma a × 10ⁿ, con 1 ≤ a < 10.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Escribe este número en notación científica.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Expresa el número en la forma a × 10ⁿ, con 1 ≤ a < 10.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Escribe este número en forma decimal usual.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Halla el producto en notación científica:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Express the number in the form a × 10ⁿ, with 1 ≤ a < 10.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Write this number in scientific notation.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Express the number in the form a × 10ⁿ, with 1 ≤ a < 10.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Write this number in standard decimal form.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Find the product in scientific notation:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Expresa el número en la forma a × 10ⁿ, con 1 ≤ a < 10.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Escribe este número en notación científica.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Expresa el número en la forma a × 10ⁿ, con 1 ≤ a < 10.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Escribe este número en forma decimal usual.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.scientific-notation",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Halla el producto en notación científica:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Round every number to the nearest ten and calculate the estimate.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Estimate the result by rounding each number to the nearest hundred first.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Round every number so that it has only one non-zero digit, and calculate the estimate.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Make an estimate: round to whole numbers and then calculate.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Make a quick estimate: keep only the first significant digit of each number, rounded, and calculate.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Redondea cada número a la decena más cercana y calcula la estimación.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Estima el resultado redondeando primero cada número a la centena más cercana.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Redondea cada número para que tenga una sola cifra distinta de cero, y calcula la estimación.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Haz una estimación: redondea a números enteros y luego calcula.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Haz una estimación rápida: deja solo la primera cifra significativa de cada número, redondeada, y calcula.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Round every number to the nearest ten and calculate the estimate.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Estimate the result by rounding each number to the nearest hundred first.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Round every number so that it has only one non-zero digit, and calculate the estimate.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Make an estimate: round to whole numbers and then calculate.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Make a quick estimate: keep only the first significant digit of each number, rounded, and calculate.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Redondea cada número a la decena más cercana y calcula la estimación.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Estima el resultado redondeando primero cada número a la centena más cercana.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Redondea cada número para que tenga una sola cifra distinta de cero, y calcula la estimación.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Haz una estimación: redondea a números enteros y luego calcula.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Haz una estimación rápida: deja solo la primera cifra significativa de cada número, redondeada, y calcula.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Round every number to the nearest ten and calculate the estimate.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Estimate the result by rounding each number to the nearest hundred first.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Round every number so that it has only one non-zero digit, and calculate the estimate.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Make an estimate: round to whole numbers and then calculate.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Make a quick estimate: keep only the first significant digit of each number, rounded, and calculate.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Redondea cada número a la decena más cercana y calcula la estimación.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Estima el resultado redondeando primero cada número a la centena más cercana.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Redondea cada número para que tenga una sola cifra distinta de cero, y calcula la estimación.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Haz una estimación: redondea a números enteros y luego calcula.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.estimation",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Haz una estimación rápida: deja solo la primera cifra significativa de cada número, redondeada, y calcula.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Continue the sequence: what number comes next?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Continue the sequence: what number comes next?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Find the rule of the sequence and write the term that comes next.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Find the term in position 30 of this sequence.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Find the rule of the sequence and write the term that comes next.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Continúa la sucesión: ¿qué número sigue?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Continúa la sucesión: ¿qué número sigue?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Halla la regla de la sucesión y escribe el término que sigue.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Halla el término que ocupa la posición 30 en esta sucesión.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Halla la regla de la sucesión y escribe el término que sigue.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Continue the sequence: what number comes next?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Continue the sequence: what number comes next?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Find the rule of the sequence and write the term that comes next.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Find the term in position 30 of this sequence.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Find the rule of the sequence and write the term that comes next.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Continúa la sucesión: ¿qué número sigue?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Continúa la sucesión: ¿qué número sigue?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Halla la regla de la sucesión y escribe el término que sigue.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Halla el término que ocupa la posición 30 en esta sucesión.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Halla la regla de la sucesión y escribe el término que sigue.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Continue the sequence: what number comes next?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Continue the sequence: what number comes next?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Find the rule of the sequence and write the term that comes next.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Find the term in position 30 of this sequence.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Find the rule of the sequence and write the term that comes next.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Continúa la sucesión: ¿qué número sigue?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Continúa la sucesión: ¿qué número sigue?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Halla la regla de la sucesión y escribe el término que sigue.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Halla el término que ocupa la posición 30 en esta sucesión.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "patterns.sequences",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Halla la regla de la sucesión y escribe el término que sigue.",
+      "tries": 1,
+      "steps": 2
+    }
+  ],
+  "scope": {
+    "all": false,
+    "reason": "6 exercise(s) changed or new since 9246412",
+    "base": "9246412b7ca072a214b15b4a54a3d5913952ca42",
+    "check": [
+      "decimals.estimation",
+      "decimals.scientific-notation",
+      "integers.word-problems",
+      "patterns.sequences",
+      "rationals.number-line",
+      "rationals.order"
+    ],
+    "skipped": [
+      "numeration.roman-to-arabic",
+      "numeration.arabic-to-roman",
+      "numeration.binary-to-decimal",
+      "numeration.decimal-to-binary",
+      "numeration.base-to-decimal",
+      "sets.extension-to-comprehension",
+      "sets.comprehension-to-extension",
+      "sets.cardinality",
+      "sets.membership",
+      "sets.inclusion",
+      "sets.operations",
+      "sets.venn-problems",
+      "integers.add-subtract",
+      "integers.multiply-divide",
+      "integers.order-of-operations",
+      "integers.long-multiplication",
+      "integers.compare",
+      "integers.absolute-value",
+      "integers.divisibility",
+      "integers.division-remainder",
+      "integers.multiples",
+      "integers.divisors",
+      "integers.primes",
+      "integers.prime-factorization",
+      "integers.gcd",
+      "integers.lcm",
+      "integers.powers",
+      "integers.roots",
+      "integers.logarithms",
+      "fractions.equivalent",
+      "fractions.simplify",
+      "fractions.compare",
+      "fractions.mixed-numbers",
+      "fractions.proper-improper",
+      "fractions.like-unlike",
+      "fractions.from-picture",
+      "fractions.add-subtract",
+      "fractions.multiply",
+      "fractions.divide",
+      "fractions.powers-roots",
+      "fractions.order-of-operations",
+      "fractions.word-problems",
+      "decimals.fraction-to-decimal",
+      "decimals.decimal-to-fraction",
+      "decimals.place-value",
+      "decimals.compare",
+      "decimals.rounding",
+      "decimals.words-to-number",
+      "decimals.from-grid",
+      "decimals.number-line",
+      "decimals.add-subtract",
+      "decimals.powers-of-ten",
+      "decimals.multiply",
+      "decimals.divide",
+      "decimals.unit-price",
+      "decimals.word-problems",
+      "algebra.one-step-equations",
+      "algebra.linear-equations",
+      "proportionality.direct",
+      "proportionality.inverse",
+      "proportionality.compound",
+      "proportionality.percent-problems",
+      "measurement.metric-length",
+      "measurement.imperial-length",
+      "measurement.castilla-length",
+      "measurement.metric-prefixes",
+      "geometry.coordinates",
+      "geometry.angle-measure",
+      "geometry.angle-classify",
+      "geometry.polygon-identify",
+      "geometry.convex-concave",
+      "geometry.reflection",
+      "geometry.translation",
+      "geometry.rotation",
+      "geometry.pythagorean",
+      "geometry.triangle-area",
+      "geometry.quadrilateral-area",
+      "geometry.circle-area",
+      "geometry.circumference",
+      "geometry.slope-two-points",
+      "geometry.distance-two-points",
+      "statistics.central-tendency",
+      "statistics.mean-median-mode",
+      "statistics.geometric-mean",
+      "statistics.harmonic-mean",
+      "statistics.quadratic-mean",
+      "statistics.range",
+      "statistics.variable-types",
+      "statistics.summation",
+      "statistics.bar-chart",
+      "statistics.line-chart",
+      "statistics.pie-chart",
+      "statistics.histogram",
+      "probability.simple-events",
+      "combinatorics.combinations",
+      "combinatorics.permutations"
+    ]
+  }
+}
