@@ -306,7 +306,7 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, 
     if (it.math !== undefined) section.append(el("p", { class: "eq" }, mathOrText(it.math, it.math)));
     if (it.figure) {
       const fig = el("figure", { class: "figure" });
-      fig.innerHTML = renderSvg(it.figure, { title: catalog.t(it.figure.alt, state.locale) });
+      fig.innerHTML = renderSvg(it.figure, { title: catalog.t(it.figure.alt, state.locale), t: (m) => catalog.t(m, state.locale) });
       section.append(fig);
     }
     if (it.format !== "choice") section.append(el("p", { class: "directive" }, t(`ui.directive.${it.format}`)));

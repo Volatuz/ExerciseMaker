@@ -25,7 +25,7 @@ export function messageRefs(inst: ExerciseInstance): MessageRef[] {
     inst.prompt,
     ...Object.values(inst.hints),
     ...inst.solution.map((s) => s.message),
-    ...(inst.figure ? [inst.figure.alt] : []),
+    ...(inst.figure ? [inst.figure.alt, ...inst.figure.elements.flatMap((e) => (e.type === "text" && e.message ? [e.message] : []))] : []),
     ...(inst.answer.kind === "multi" ? inst.answer.parts.map((p) => p.label) : []),
     ...shown.flatMap((x) => (x.displayMessage ? [x.displayMessage] : [])),
   ];

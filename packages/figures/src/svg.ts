@@ -1,4 +1,4 @@
-import type { FigureElement, FigureSpec, Point } from "@exammaker/core";
+import type { FigureElement, FigureSpec, MessageRef, Point } from "@exammaker/core";
 
 export interface RenderOptions {
   /** Resolved alt text (the spec only carries a message reference). */
@@ -9,6 +9,8 @@ export interface RenderOptions {
    * Letters, digits, "-" and "_" only. Omitted: the id is "plot".
    */
   id?: string;
+  /** Resolves translatable figure texts (`text` elements with a `message`). Without it the fallback text is shown. */
+  t?: (m: MessageRef) => string;
 }
 
 const PALETTE: Record<string, string> = {
@@ -21,6 +23,15 @@ const PALETTE: Record<string, string> = {
   vector: "#147838",
   center: "#c81e5a",
   ray: "#222222",
+  axis: "#222222",
+  grid: "#d8d8d8",
+  label: "#444444",
+  c1: "#1e5ac8",
+  c2: "#e08a1e",
+  c3: "#147838",
+  c4: "#c81e5a",
+  c5: "#7a3fb8",
+  c6: "#0f8f9a",
   default: "#333333",
 };
 
@@ -87,7 +98,7 @@ export function renderSvg(spec: FigureSpec, opts: RenderOptions = {}): string {
   out.push(`<defs><clipPath id="${clipId}"><rect x="${f(X(v.xMin))}" y="${f(Y(v.yMax))}" width="${f(X(v.xMax) - X(v.xMin))}" height="${f(Y(v.yMin) - Y(v.yMax))}"/></clipPath></defs>`);
 
   if (!plain) drawPlane(spec, out, X, Y);
-  drawElements(spec, out, { X, Y, scale: sx, size: W, clipId, color });
+  drawElements(spec, out, { X, Y, scale: sx, size: W, clipId, color, t: opts.t });
   out.push("</svg>");
   return `${out.join("\n")}\n`;
 }
@@ -135,6 +146,7 @@ interface Ctx {
   size: number;
   clipId: string;
   color: (role?: string) => string;
+  t?: (m: MessageRef) => string;
 }
 
 /** Paint order: protractor, filled shapes, lines, marks, then points and texts on top. */
@@ -153,12 +165,12 @@ function drawElements(spec: FigureSpec, out: string[], c: Ctx) {
         );
     } else if (el.type === "segment") {
       out.push(
-        `<line x1="${f(X(el.from.x))}" y1="${f(Y(el.from.y))}" x2="${f(X(el.to.x))}" y2="${f(Y(el.to.y))}" stroke="${color(el.role)}" stroke-width="1.6"${el.dashed ? ' stroke-dasharray="5 4"' : ""}/>`,
+        `<line x1="${f(X(el.from.x))}" y1="${f(Y(el.from.y))}" x2="${f(X(el.to.x))}" y2="${f(Y(el.to.y))}" stroke="${color(el.role)}" stroke-width="${el.role === "grid" ? 1 : 1.6}"${el.dashed ? ' stroke-dasharray="5 4"' : ""}/>`,
       );
     } else if (el.type === "polygon") {
       const pts = el.points.map((p) => `${f(X(p.x))},${f(Y(p.y))}`).join(" ");
       const col = color(el.role ?? "shape");
-      out.push(`<polygon points="${pts}" fill="${col}" fill-opacity="0.12" stroke="${col}" stroke-width="2" stroke-linejoin="round"${el.dashed ? ' stroke-dasharray="6 4"' : ""}/>`);
+      out.push(`<polygon points="${pts}" fill="${col}" fill-opacity="${el.fill ?? 0.12}" stroke="${col}" stroke-width="2" stroke-linejoin="round"${el.dashed ? ' stroke-dasharray="6 4"' : ""}/>`);
     } else if (el.type === "arrow") {
       out.push(arrow(X(el.from.x), Y(el.from.y), X(el.to.x), Y(el.to.y), color(el.role ?? "vector")));
     } else if (el.type === "arc") {
@@ -166,7 +178,9 @@ function drawElements(spec: FigureSpec, out: string[], c: Ctx) {
     } else if (el.type === "protractor") {
       out.push(protractor(X(el.center.x), Y(el.center.y), el.radius * c.scale));
     } else if (el.type === "text") {
-      out.push(`<text x="${f(X(el.at.x))}" y="${f(Y(el.at.y) + 5)}" font-size="14" font-weight="700" fill="${color(el.role)}" text-anchor="middle">${esc(el.text)}</text>`);
+      const fs = el.size ?? 14;
+      const shown = el.message && c.t ? c.t(el.message) : el.text;
+      out.push(`<text x="${f(X(el.at.x))}" y="${f(Y(el.at.y) + fs * 0.35)}" font-size="${fs}"${el.bold === false ? "" : ' font-weight="700"'} fill="${color(el.role)}" text-anchor="${el.anchor ?? "middle"}">${esc(shown)}</text>`);
     } else {
       const cx = X(el.at.x);
       const cy = Y(el.at.y);

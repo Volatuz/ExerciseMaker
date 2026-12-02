@@ -29,13 +29,15 @@ import grade7AppliedEn from "../locales/parts/grade7-applied.en.json";
 import grade7AppliedEs from "../locales/parts/grade7-applied.es.json";
 import geometryFiguresEn from "../locales/parts/geometry-figures.en.json";
 import geometryFiguresEs from "../locales/parts/geometry-figures.es.json";
+import graphsEn from "../locales/parts/graphs.en.json";
+import graphsEs from "../locales/parts/graphs.es.json";
 
 type Messages = Record<string, string>;
 
 /** Every catalog file, by language and part name. */
 export const localeParts: Record<string, Record<string, Messages>> = {
-  en: { base: en, common: commonEn, integers: integersEn, fractions: fractionsEn, decimals: decimalsEn, "proportion-measure": proportionMeasureEn, geometry: geometryEn, numeration: numerationEn, "number-theory": numberTheoryEn, "fraction-types": fractionTypesEn, sets: setsEn, "grade7-applied": grade7AppliedEn, "geometry-figures": geometryFiguresEn },
-  es: { base: es, common: commonEs, integers: integersEs, fractions: fractionsEs, decimals: decimalsEs, "proportion-measure": proportionMeasureEs, geometry: geometryEs, numeration: numerationEs, "number-theory": numberTheoryEs, "fraction-types": fractionTypesEs, sets: setsEs, "grade7-applied": grade7AppliedEs, "geometry-figures": geometryFiguresEs },
+  en: { base: en, common: commonEn, integers: integersEn, fractions: fractionsEn, decimals: decimalsEn, "proportion-measure": proportionMeasureEn, geometry: geometryEn, numeration: numerationEn, "number-theory": numberTheoryEn, "fraction-types": fractionTypesEn, sets: setsEn, "grade7-applied": grade7AppliedEn, "geometry-figures": geometryFiguresEn, graphs: graphsEn },
+  es: { base: es, common: commonEs, integers: integersEs, fractions: fractionsEs, decimals: decimalsEs, "proportion-measure": proportionMeasureEs, geometry: geometryEs, numeration: numerationEs, "number-theory": numberTheoryEs, "fraction-types": fractionTypesEs, sets: setsEs, "grade7-applied": grade7AppliedEs, "geometry-figures": geometryFiguresEs, graphs: graphsEs },
 };
 
 export const locales: Record<string, Messages> = Object.fromEntries(

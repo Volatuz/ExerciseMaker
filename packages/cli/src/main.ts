@@ -102,7 +102,7 @@ function main(argv: string[]): number {
     for (const it of items) {
       if (!it.figure) continue;
       const file = join(svgDir, `${it.generator}-L${it.level}-${it.seed}-${it.index}.svg`);
-      writeFileSync(file, renderSvg(it.figure, { title: catalog.t(it.figure.alt, locale) }));
+      writeFileSync(file, renderSvg(it.figure, { title: catalog.t(it.figure.alt, locale), t: (m) => catalog.t(m, locale) }));
       console.error(`wrote ${file}`);
     }
   }

@@ -33,7 +33,7 @@ export const taxonomy: TaxonomyArea[] = [
   {
     id: "fractions",
     subtopics: [
-      { id: "concepts", generators: ["fractions.equivalent", "fractions.simplify", "fractions.compare", "fractions.mixed-numbers", "fractions.proper-improper", "fractions.like-unlike"] },
+      { id: "concepts", generators: ["fractions.equivalent", "fractions.simplify", "fractions.compare", "fractions.mixed-numbers", "fractions.proper-improper", "fractions.like-unlike", "fractions.from-picture"] },
       { id: "operations", generators: ["fractions.add-subtract", "fractions.multiply", "fractions.divide", "fractions.powers-roots", "fractions.order-of-operations"] },
       { id: "problems", generators: ["fractions.word-problems"] },
     ],
@@ -41,7 +41,7 @@ export const taxonomy: TaxonomyArea[] = [
   {
     id: "decimals",
     subtopics: [
-      { id: "concepts", generators: ["decimals.fraction-to-decimal", "decimals.decimal-to-fraction", "decimals.place-value", "decimals.compare", "decimals.rounding", "decimals.words-to-number"] },
+      { id: "concepts", generators: ["decimals.fraction-to-decimal", "decimals.decimal-to-fraction", "decimals.place-value", "decimals.compare", "decimals.rounding", "decimals.words-to-number", "decimals.from-grid", "decimals.number-line"] },
       { id: "operations", generators: ["decimals.add-subtract", "decimals.powers-of-ten", "decimals.multiply", "decimals.divide"] },
       { id: "problems", generators: ["decimals.unit-price", "decimals.word-problems"] },
     ],
@@ -86,6 +86,7 @@ export const taxonomy: TaxonomyArea[] = [
       },
       { id: "dispersion", generators: ["statistics.range"] },
       { id: "data", generators: ["statistics.variable-types", "statistics.summation"] },
+      { id: "graphs", generators: ["statistics.bar-chart", "statistics.line-chart", "statistics.pie-chart", "statistics.histogram"] },
     ],
   },
   {
