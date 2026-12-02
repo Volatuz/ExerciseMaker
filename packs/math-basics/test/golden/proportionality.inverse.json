@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "proportionality.rule-of-three",
     "tags": [
@@ -94,7 +94,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "proportionality.rule-of-three",
     "tags": [
@@ -179,7 +179,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "proportionality.rule-of-three",
     "tags": [
@@ -267,7 +267,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "proportionality.rule-of-three",
     "tags": [
@@ -352,7 +352,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "proportionality.rule-of-three",
     "tags": [
@@ -437,7 +437,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "proportionality.rule-of-three",
     "tags": [
@@ -525,7 +525,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "proportionality.rule-of-three",
     "tags": [
@@ -613,7 +613,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "proportionality.rule-of-three",
     "tags": [
@@ -698,7 +698,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "proportionality.rule-of-three",
     "tags": [
@@ -776,6 +776,519 @@
           "key": "rule3.step.product"
         },
         "math": "8\\times 5=16\\times x\\Rightarrow x=\\frac{40}{16}=2.5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.inverse/L3/golden/1/open",
+    "generator": "proportionality.inverse",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "inverse-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-CED.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.inverse.dec.prompt.1",
+      "params": {
+        "a": "12.3",
+        "b": "5.922",
+        "c": "4.7"
+      }
+    },
+    "params": {
+      "kind": "inverse",
+      "a": "12.3",
+      "b": "5.922",
+      "c": "4.7"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7749,
+        "den": 500
+      },
+      "display": "15.498",
+      "math": "15.498",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "13.522",
+        "math": "13.522",
+        "errorType": "rule3-additive"
+      },
+      {
+        "display": "154.98",
+        "math": "154.98",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "1.5498",
+        "math": "1.5498",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.inverse"
+      },
+      "rule3-additive": {
+        "key": "hint.rule3-additive"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.product"
+        },
+        "math": "12.3\\times 5.922=4.7\\times x\\Rightarrow x=\\frac{72.8406}{4.7}=15.498"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.inverse/L3/golden/2/open",
+    "generator": "proportionality.inverse",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "inverse-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-CED.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.inverse.dec.prompt.2",
+      "params": {
+        "a": "11.7",
+        "b": "5.64",
+        "c": "9.4"
+      }
+    },
+    "params": {
+      "kind": "inverse",
+      "a": "11.7",
+      "b": "5.64",
+      "c": "9.4"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 351,
+        "den": 50
+      },
+      "display": "7.02",
+      "math": "7.02",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "70.2",
+        "math": "70.2",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "19.5",
+        "math": "19.5",
+        "errorType": "rule3-swapped"
+      },
+      {
+        "display": "0.702",
+        "math": "0.702",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.inverse"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "rule3-swapped": {
+        "key": "hint.rule3-swapped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.product"
+        },
+        "math": "11.7\\times 5.64=9.4\\times x\\Rightarrow x=\\frac{65.988}{9.4}=7.02"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.inverse/L3/golden/3/open",
+    "generator": "proportionality.inverse",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "inverse-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-CED.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.inverse.dec.prompt.1",
+      "params": {
+        "a": "13.2",
+        "b": "2.48",
+        "c": "6.2"
+      }
+    },
+    "params": {
+      "kind": "inverse",
+      "a": "13.2",
+      "b": "2.48",
+      "c": "6.2"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 132,
+        "den": 25
+      },
+      "display": "5.28",
+      "math": "5.28",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "9.48",
+        "math": "9.48",
+        "errorType": "rule3-additive"
+      },
+      {
+        "display": "33",
+        "math": "33",
+        "errorType": "rule3-swapped"
+      },
+      {
+        "display": "52.8",
+        "math": "52.8",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.inverse"
+      },
+      "rule3-additive": {
+        "key": "hint.rule3-additive"
+      },
+      "rule3-swapped": {
+        "key": "hint.rule3-swapped"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.product"
+        },
+        "math": "13.2\\times 2.48=6.2\\times x\\Rightarrow x=\\frac{32.736}{6.2}=5.28"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.inverse/L4/golden/1/open",
+    "generator": "proportionality.inverse",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "inverse-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-CED.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.inverse.dec.prompt.1",
+      "params": {
+        "a": "14.87",
+        "b": "11.5221",
+        "c": "5.79"
+      }
+    },
+    "params": {
+      "kind": "inverse",
+      "a": "14.87",
+      "b": "11.5221",
+      "c": "5.79"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 295913,
+        "den": 10000
+      },
+      "display": "29.5913",
+      "math": "29.5913",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "295.913",
+        "math": "295.913",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "20.6021",
+        "math": "20.6021",
+        "errorType": "rule3-additive"
+      },
+      {
+        "display": "2.95913",
+        "math": "2.95913",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.inverse"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "rule3-additive": {
+        "key": "hint.rule3-additive"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.product"
+        },
+        "math": "14.87\\times 11.5221=5.79\\times x\\Rightarrow x=\\frac{171.333627}{5.79}=29.5913"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.inverse/L4/golden/2/open",
+    "generator": "proportionality.inverse",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "inverse-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-CED.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.inverse.dec.prompt.2",
+      "params": {
+        "a": "1.15",
+        "b": "188.892",
+        "c": "17.49"
+      }
+    },
+    "params": {
+      "kind": "inverse",
+      "a": "1.15",
+      "b": "188.892",
+      "c": "17.49"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 621,
+        "den": 50
+      },
+      "display": "12.42",
+      "math": "12.42",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "172.552",
+        "math": "172.552",
+        "errorType": "rule3-additive"
+      },
+      {
+        "display": "124.2",
+        "math": "124.2",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "1.242",
+        "math": "1.242",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.inverse"
+      },
+      "rule3-additive": {
+        "key": "hint.rule3-additive"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.product"
+        },
+        "math": "1.15\\times 188.892=17.49\\times x\\Rightarrow x=\\frac{217.2258}{17.49}=12.42"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.inverse/L4/golden/3/open",
+    "generator": "proportionality.inverse",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "inverse-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-CED.A.2"
+    ],
+    "prompt": {
+      "key": "rule3.inverse.dec.prompt.2",
+      "params": {
+        "a": "4.43",
+        "b": "8.721",
+        "c": "16.15"
+      }
+    },
+    "params": {
+      "kind": "inverse",
+      "a": "4.43",
+      "b": "8.721",
+      "c": "16.15"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 11961,
+        "den": 5000
+      },
+      "display": "2.3922",
+      "math": "2.3922",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.23922",
+        "math": "0.23922",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "23.922",
+        "math": "23.922",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "1.3922",
+        "math": "1.3922",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.inverse"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.inverse"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.product"
+        },
+        "math": "4.43\\times 8.721=16.15\\times x\\Rightarrow x=\\frac{38.63403}{16.15}=2.3922"
       }
     ]
   }

@@ -3,7 +3,7 @@
  */
 import { defineExercise, OPEN_FIRST, rational, STANDARD_FORMATS } from "@exammaker/core";
 import type { InstanceBody, Rational, Rng, SolutionStep } from "@exammaker/core";
-import { type Cand, type Fmt, R, cand, decAscii, decLatex, decText, finish, fracAscii, keepPlaces, nearby, placesOf, show, showLatex, variant } from "./kit.js";
+import { type Cand, type Fmt, R, atLevel, cand, decAscii, decLatex, decText, decimalIn, draw, finish, fracAscii, keepPlaces, nearby, placesOf, show, showLatex, variant } from "./kit.js";
 
 const { add, sub, mul, div, neg } = rational;
 
@@ -100,16 +100,86 @@ function okAnswer(r: Rational, level: number) {
   return r.den !== 1 && terminating(r) && (decText(r)!.split(".")[1]?.length ?? 0) <= 2;
 }
 
+/**
+ * Levels 3 and 4 of the direct and inverse rule of three: every given quantity is a decimal, in contexts where
+ * decimals are natural (maps, fuel, solutions, springs; speed, rectangles, gases). Rows 0 to 2 are unused.
+ */
+const R3_DIRECT = [null, null, null, { a: { lo: 1, hi: 10, places: 1 }, u: { lo: 0.5, hi: 30, places: 2 }, c: { lo: 1, hi: 20, places: [1, 2] }, max: 3 },
+  { a: { lo: 0.5, hi: 10, places: 2 }, u: { lo: 0.2, hi: 30, places: [2, 3] }, c: { lo: 0.5, hi: 20, places: [2, 3] }, max: 6 }] as const;
+const R3_INVERSE = [null, null, null, { a: { lo: 1, hi: 20, places: 1 }, x: { lo: 1, hi: 30, places: [1, 3] }, c: { lo: 1, hi: 20, places: 1 }, max: 3 },
+  { a: { lo: 1, hi: 20, places: 2 }, x: { lo: 0.5, hi: 30, places: [2, 4] }, c: { lo: 1, hi: 20, places: 2 }, max: 4 }] as const;
+
+function directDecimal(rng: Rng, level: number): InstanceBody | null {
+  const row = atLevel(R3_DIRECT, level)!;
+  const a = decimalIn(rng, row.a), u = decimalIn(rng, row.u), c = decimalIn(rng, row.c);
+  if (a.num === c.num && a.den === c.den) return null;
+  const b = mul(a, u), value = mul(c, u);
+  // The answer must need the level's precision some of the time, and never more than it allows.
+  if (placesOf(b) > row.max || placesOf(value) > row.max || placesOf(value) < 2) return null;
+  if ([a, b, c].some((r) => dt(r).includes(dt(value)))) return null; // the answer must not be read off the question
+  return finish(rng, {
+    prompt: variant(rng, "rule3.direct.dec.prompt", 4, { a: dt(a), b: dt(b), c: dt(c) }),
+    params: { kind: "direct", a: decAscii(a), b: decAscii(b), c: decAscii(c) },
+    answer: value,
+    fmt: "dec",
+    candidates: [cand(div(mul(a, b), c), "rule3-inverse-instead"), cand(add(b, sub(c, a)), "rule3-additive"), cand(div(mul(a, c), b), "rule3-swapped"), cand(mul(value, R(10)), "dec-place-value"), cand(mul(value, R(1, 10)), "dec-place-value")],
+    pick: { keep: (r) => r.num > 0 && keepPlaces(row.max + 1).keep!(r) },
+    solution: [
+      { message: { key: "rule3.step.direct" } },
+      { message: { key: "rule3.step.cross" }, math: `x=\\frac{${dl(b)}\\times ${dl(c)}}{${dl(a)}}=${dl(value)}` },
+    ],
+    hint: "hint.rule3.direct",
+  });
+}
+
+const gcd = (m: number, n: number): number => (n === 0 ? m : gcd(n, m % n));
+
+function inverseDecimal(rng: Rng, level: number): InstanceBody | null {
+  const row = atLevel(R3_INVERSE, level)!;
+  // Draw a, c and the answer x, then the given value b = c·x / a. For b to terminate, x's digits must be a
+  // multiple of the part of a's numerator (other than 2s and 5s) that c does not cancel.
+  const a = decimalIn(rng, row.a), c = decimalIn(rng, row.c);
+  if (a.num === c.num && a.den === c.den) return null;
+  let odd = a.num;
+  while (odd % 2 === 0) odd /= 2;
+  while (odd % 5 === 0) odd /= 5;
+  const g = odd / gcd(odd, c.num);
+  const scale = 10 ** draw(rng, row.x.places);
+  const tLo = Math.max(1, Math.ceil((row.x.lo * scale) / g)), tHi = Math.floor((row.x.hi * scale - 1) / g);
+  if (tHi < tLo) return null;
+  const t = rng.int(tLo, tHi);
+  const x = R(g * t, scale);
+  const b = div(mul(c, x), a);
+  if (decText(b) === null || placesOf(b) > row.max || placesOf(x) < 2) return null;
+  if (b.num * 10 < b.den || b.num > 200 * b.den) return null;
+  if ([a, b, c].some((r) => dt(r).includes(dt(x)))) return null; // the answer must not be read off the question
+  const k = mul(a, b);
+  return finish(rng, {
+    prompt: variant(rng, "rule3.inverse.dec.prompt", 3, { a: dt(a), b: dt(b), c: dt(c) }),
+    params: { kind: "inverse", a: decAscii(a), b: decAscii(b), c: decAscii(c) },
+    answer: x,
+    fmt: "dec",
+    candidates: [cand(div(mul(b, c), a), "rule3-direct-instead"), cand(sub(b, sub(c, a)), "rule3-additive"), cand(div(mul(a, c), b), "rule3-swapped"), cand(mul(x, R(10)), "dec-place-value"), cand(mul(x, R(1, 10)), "dec-place-value")],
+    pick: { keep: (r) => r.num > 0 && keepPlaces(row.max + 1).keep!(r) },
+    solution: [
+      { message: { key: "rule3.step.inverse" } },
+      { message: { key: "rule3.step.product" }, math: `${dl(a)}\\times ${dl(b)}=${dl(c)}\\times x\\Rightarrow x=\\frac{${dl(k)}}{${dl(c)}}=${dl(x)}` },
+    ],
+    hint: "hint.rule3.inverse",
+  });
+}
+
 export const ruleOfThreeDirect = defineExercise({
   id: "proportionality.direct",
   topic: "proportionality.rule-of-three",
   tags: ["proportionality", "rule-of-three", "direct-proportion", "word-problems"],
   curriculum: ["US.CCSS.7.RP.A.2", "US.CCSS.6.RP.A.3"],
   description:
-    "Direct rule of three. Level 0: the new quantity is a multiple of the given one; level 1: any whole-number case; level 2: answers with decimals.",
-  levels: 3,
+    "Direct rule of three. Level 0: the new quantity is a multiple of the given one; level 1: any whole-number case; level 2: answers with decimals; level 3: decimal data, answers to thousandths; level 4: data with hundredths and thousandths, answers to millionths.",
+  levels: 5,
   formats: OPEN_FIRST,
   generate({ rng, level }) {
+    if (level >= 3) return directDecimal(rng, level);
     const a = rng.int(2, 12);
     const c = level === 0 ? a * rng.int(2, 6) : rng.int(2, 30);
     const u = level === 2 ? R(rng.int(11, 250), 10) : R(rng.int(2, 25));
@@ -140,10 +210,11 @@ export const ruleOfThreeInverse = defineExercise({
   tags: ["proportionality", "rule-of-three", "inverse-proportion", "word-problems"],
   curriculum: ["US.CCSS.HSA-CED.A.2"],
   description:
-    "Inverse rule of three (more of one quantity, less of the other). Level 0: one quantity is a multiple of the other; level 1: any whole-number case; level 2: answers with decimals.",
-  levels: 3,
+    "Inverse rule of three (more of one quantity, less of the other). Level 0: one quantity is a multiple of the other; level 1: any whole-number case; level 2: answers with decimals; level 3: decimal data, answers to thousandths; level 4: data with hundredths, answers to ten-thousandths.",
+  levels: 5,
   formats: OPEN_FIRST,
   generate({ rng, level }) {
+    if (level >= 3) return inverseDecimal(rng, level);
     const a = rng.int(2, 12), b = rng.int(2, 30);
     const k = a * b;
     const options = [2, 3, 4, 6].map((f) => (rng.chance(0.5) ? a * f : a / f)).filter((x) => Number.isInteger(x) && x > 1);

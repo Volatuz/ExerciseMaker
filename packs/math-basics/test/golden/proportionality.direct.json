@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "proportionality.rule-of-three",
     "tags": [
@@ -95,7 +95,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "proportionality.rule-of-three",
     "tags": [
@@ -181,7 +181,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "proportionality.rule-of-three",
     "tags": [
@@ -270,7 +270,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "proportionality.rule-of-three",
     "tags": [
@@ -356,7 +356,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "proportionality.rule-of-three",
     "tags": [
@@ -445,7 +445,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "proportionality.rule-of-three",
     "tags": [
@@ -531,7 +531,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "proportionality.rule-of-three",
     "tags": [
@@ -620,7 +620,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "proportionality.rule-of-three",
     "tags": [
@@ -709,7 +709,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "proportionality.rule-of-three",
     "tags": [
@@ -785,6 +785,522 @@
           "key": "rule3.step.cross"
         },
         "math": "x=\\frac{4.2\\times 19}{3}=26.6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.direct/L3/golden/1/open",
+    "generator": "proportionality.direct",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "direct-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.7.RP.A.2",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "rule3.direct.dec.prompt.3",
+      "params": {
+        "a": "2.5",
+        "b": "69.725",
+        "c": "6.3"
+      }
+    },
+    "params": {
+      "kind": "direct",
+      "a": "2.5",
+      "b": "69.725",
+      "c": "6.3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 175707,
+        "den": 1000
+      },
+      "display": "175.707",
+      "math": "175.707",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "17.5707",
+        "math": "17.5707",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "73.525",
+        "math": "73.525",
+        "errorType": "rule3-additive"
+      },
+      {
+        "display": "1757.07",
+        "math": "1757.07",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.direct"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "rule3-additive": {
+        "key": "hint.rule3-additive"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.direct"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.cross"
+        },
+        "math": "x=\\frac{69.725\\times 6.3}{2.5}=175.707"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.direct/L3/golden/2/open",
+    "generator": "proportionality.direct",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "direct-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.7.RP.A.2",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "rule3.direct.dec.prompt.1",
+      "params": {
+        "a": "8.3",
+        "b": "77.605",
+        "c": "7.2"
+      }
+    },
+    "params": {
+      "kind": "direct",
+      "a": "8.3",
+      "b": "77.605",
+      "c": "7.2"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1683,
+        "den": 25
+      },
+      "display": "67.32",
+      "math": "67.32",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "673.2",
+        "math": "673.2",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "6.732",
+        "math": "6.732",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "76.505",
+        "math": "76.505",
+        "errorType": "rule3-additive"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.direct"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "rule3-additive": {
+        "key": "hint.rule3-additive"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.direct"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.cross"
+        },
+        "math": "x=\\frac{77.605\\times 7.2}{8.3}=67.32"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.direct/L3/golden/3/open",
+    "generator": "proportionality.direct",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "direct-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.7.RP.A.2",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "rule3.direct.dec.prompt.1",
+      "params": {
+        "a": "2.5",
+        "b": "44.575",
+        "c": "16.6"
+      }
+    },
+    "params": {
+      "kind": "direct",
+      "a": "2.5",
+      "b": "44.575",
+      "c": "16.6"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 147989,
+        "den": 500
+      },
+      "display": "295.978",
+      "math": "295.978",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2959.78",
+        "math": "2959.78",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "29.5978",
+        "math": "29.5978",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "58.675",
+        "math": "58.675",
+        "errorType": "rule3-additive"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.direct"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "rule3-additive": {
+        "key": "hint.rule3-additive"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.direct"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.cross"
+        },
+        "math": "x=\\frac{44.575\\times 16.6}{2.5}=295.978"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.direct/L4/golden/1/open",
+    "generator": "proportionality.direct",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "direct-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.7.RP.A.2",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "rule3.direct.dec.prompt.3",
+      "params": {
+        "a": "8.89",
+        "b": "163.6649",
+        "c": "18.68"
+      }
+    },
+    "params": {
+      "kind": "direct",
+      "a": "8.89",
+      "b": "163.6649",
+      "c": "18.68"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 859747,
+        "den": 2500
+      },
+      "display": "343.8988",
+      "math": "343.8988",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "173.4549",
+        "math": "173.4549",
+        "errorType": "rule3-additive"
+      },
+      {
+        "display": "34.38988",
+        "math": "34.38988",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "3438.988",
+        "math": "3438.988",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.direct"
+      },
+      "rule3-additive": {
+        "key": "hint.rule3-additive"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.direct"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.cross"
+        },
+        "math": "x=\\frac{163.6649\\times 18.68}{8.89}=343.8988"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.direct/L4/golden/2/open",
+    "generator": "proportionality.direct",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "direct-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.7.RP.A.2",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "rule3.direct.dec.prompt.1",
+      "params": {
+        "a": "2.72",
+        "b": "32.48496",
+        "c": "16.71"
+      }
+    },
+    "params": {
+      "kind": "direct",
+      "a": "2.72",
+      "b": "32.48496",
+      "c": "16.71"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 19956753,
+        "den": 100000
+      },
+      "display": "199.56753",
+      "math": "199.56753",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1995.6753",
+        "math": "1995.6753",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "46.47496",
+        "math": "46.47496",
+        "errorType": "rule3-additive"
+      },
+      {
+        "display": "19.956753",
+        "math": "19.956753",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.direct"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "rule3-additive": {
+        "key": "hint.rule3-additive"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.direct"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.cross"
+        },
+        "math": "x=\\frac{32.48496\\times 16.71}{2.72}=199.56753"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.direct/L4/golden/3/open",
+    "generator": "proportionality.direct",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.rule-of-three",
+    "tags": [
+      "proportionality",
+      "rule-of-three",
+      "direct-proportion",
+      "word-problems"
+    ],
+    "curriculum": [
+      "US.CCSS.7.RP.A.2",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "rule3.direct.dec.prompt.3",
+      "params": {
+        "a": "7.32",
+        "b": "101.25756",
+        "c": "13.541"
+      }
+    },
+    "params": {
+      "kind": "direct",
+      "a": "7.32",
+      "b": "101.25756",
+      "c": "13.541"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 187312653,
+        "den": 1000000
+      },
+      "display": "187.312653",
+      "math": "187.312653",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1873.12653",
+        "math": "1873.12653",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "107.47856",
+        "math": "107.47856",
+        "errorType": "rule3-additive"
+      },
+      {
+        "display": "18.7312653",
+        "math": "18.7312653",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rule3.direct"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "rule3-additive": {
+        "key": "hint.rule3-additive"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rule3.step.direct"
+        }
+      },
+      {
+        "message": {
+          "key": "rule3.step.cross"
+        },
+        "math": "x=\\frac{101.25756\\times 13.541}{7.32}=187.312653"
       }
     ]
   }

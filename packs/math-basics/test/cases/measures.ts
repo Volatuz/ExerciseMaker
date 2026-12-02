@@ -28,8 +28,19 @@ import {
 
 export const measureCases: Case[] = [
   { def: oneStepEquations, oracle: oneStepOracle, minDistinct: [1700, 1800, 1800], kinds: { all: ["add", "sub", "mul", "div"] } },
-  { def: ruleOfThreeDirect, oracle: ruleOfThreeOracle, minDistinct: [1500, 1700, 1800] },
-  { def: ruleOfThreeInverse, oracle: ruleOfThreeOracle, minDistinct: [1200, 1500, 1500] },
+  {
+    def: ruleOfThreeDirect,
+    oracle: ruleOfThreeOracle,
+    minDistinct: [1500, 1700, 1800, 1900, 1900],
+    rigor: { reach: [[0, 1], [0, 1], [1, 1], [3, 0.9], [5, 0.6]], maxPlaces: [0, 0, 2, 3, 6] },
+  },
+  {
+    def: ruleOfThreeInverse,
+    oracle: ruleOfThreeOracle,
+    minDistinct: [1200, 1500, 1500, 1900, 1900],
+    // Levels 0 and 1 keep their whole-number answers, some of which already appear in the question.
+    rigor: { reach: [[0, 1], [0, 1], [1, 1], [3, 0.4], [4, 0.3]], maxPlaces: [0, 0, 2, 3, 4], maxTrivial: 0.25 },
+  },
   { def: ruleOfThreeCompound, oracle: ruleOfThreeOracle, minDistinct: [1800, 1800, 1700], kinds: { 0: ["direct-direct"], 1: ["direct-inverse"], 2: ["inverse-inverse"] } },
   {
     def: metricLength,
