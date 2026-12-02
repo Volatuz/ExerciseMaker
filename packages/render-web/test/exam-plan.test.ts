@@ -4,7 +4,8 @@ import {
   addRow, emptyPlan, isExamHash, MAX_ITEM_COUNT, MAX_QUESTIONS, MAX_ROWS, MAX_TITLE_LENGTH, maxCountFor, moveRow, normalizeTitle,
   parsePlan, parseState, removeRow, serializePlan, setCount, setFormat, setLevel, totalQuestions, type ExamPlan, type PracticeState,
 } from "../src/index.js";
-import { generators, locales } from "../src/app/setup.js";
+import { locales } from "../src/app/setup.js";
+import { generators } from "./fixtures.js";
 
 const ids = generators.map((g) => g.id);
 const [A, B, C] = ids as [string, string, string];

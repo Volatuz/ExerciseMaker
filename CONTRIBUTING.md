@@ -42,6 +42,13 @@ Work in a pack, for example `packs/math-basics`. Read `packs/math-basics/src/slo
    `minDistinct` number per level. The shared harness (`test/harness.ts`) runs everything else for it, at every
    level and in every format: fuzzing with invariants and the oracle, determinism,
    variety, the problem kinds each level must reach, and the golden file. A test fails if a generator has no case.
+   Add `rigor` to pin how demanding each level is: `reach: [[k, share], …]` (at least that share of the questions
+   handle k or more decimal places, and k never goes down from one level to the next), `maxPlaces` per level, and
+   optionally `maxTrivial` (default 5% of answers that are 0, 1 or copied from the question). Then a change that
+   makes a level easier by mistake fails the tests.
+6b. **Keep each level's ranges in one table.** Declare a row of settings per level (sizes, decimal places, signs)
+   and read it with `atLevel(table, level)` from `src/kit.ts`; `draw` and `decimalIn` pick counts and decimals from
+   a row. Adding a level then means adding a row, and a missing row fails loudly instead of reusing the last one.
 7. Run `pnpm test` (creates golden files under `test/golden/` and updates `test/fingerprints.json`; review and
    commit them) and `pnpm typecheck`. Look at the wording with
    `pnpm exec tsx packs/math-basics/test/peek.ts <id-prefix> 2 es`, or try it:
@@ -57,6 +64,8 @@ already checked and did not change are not checked again.
 - Same seed gives the same exercise.
 - Every prompt, hint and solution step is a message key present in `en`.
 - The first level is approachable and each level is a real step up. Say how in `description`.
+- The hardest level matches what grades 6 to 9 actually work with: decimals reach ten-thousandths and millionths,
+  not just thousandths. With five levels the app calls them Very easy, Easy, Medium, Hard and Very hard.
 
 ## Coming later: no-code YAML tier
 

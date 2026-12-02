@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 1,
+    "levels": 3,
     "format": "match",
     "topic": "measurement.units",
     "tags": [
@@ -140,7 +140,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 1,
+    "levels": 3,
     "format": "match",
     "topic": "measurement.units",
     "tags": [
@@ -274,7 +274,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 1,
+    "levels": 3,
     "format": "match",
     "topic": "measurement.units",
     "tags": [
@@ -403,12 +403,816 @@
   },
   {
     "schemaVersion": 2,
+    "id": "measurement.metric-prefixes/L1/golden/1/match",
+    "generator": "measurement.metric-prefixes",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "match",
+    "topic": "measurement.units",
+    "tags": [
+      "measurement",
+      "metric",
+      "prefixes",
+      "units"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "prefix.match.prompt.3"
+    },
+    "params": {
+      "kind": "match",
+      "prefixes": [
+        "kilo",
+        "centi",
+        "micro",
+        "hecto"
+      ],
+      "factors": [
+        "0.1",
+        "0.000001",
+        "100",
+        "1000",
+        "0.01"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "kilo-",
+          "displayMessage": {
+            "key": "prefix.name.kilo"
+          }
+        },
+        {
+          "display": "centi-",
+          "displayMessage": {
+            "key": "prefix.name.centi"
+          }
+        },
+        {
+          "display": "micro-",
+          "displayMessage": {
+            "key": "prefix.name.micro"
+          }
+        },
+        {
+          "display": "hecto-",
+          "displayMessage": {
+            "key": "prefix.name.hecto"
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "0.1",
+          "math": "0.1"
+        },
+        {
+          "display": "0.000001",
+          "math": "0.000001"
+        },
+        {
+          "display": "100",
+          "math": "100"
+        },
+        {
+          "display": "1000",
+          "math": "1000"
+        },
+        {
+          "display": "0.01",
+          "math": "0.01"
+        }
+      ],
+      "pairs": [
+        3,
+        4,
+        1,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.metric-prefixes.wide"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prefix.means.kilo"
+        },
+        "math": "1000"
+      },
+      {
+        "message": {
+          "key": "prefix.means.centi"
+        },
+        "math": "0.01"
+      },
+      {
+        "message": {
+          "key": "prefix.means.micro"
+        },
+        "math": "0.000001"
+      },
+      {
+        "message": {
+          "key": "prefix.means.hecto"
+        },
+        "math": "100"
+      },
+      {
+        "message": {
+          "key": "prefix.step.decoy"
+        },
+        "math": "0.1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.metric-prefixes/L1/golden/2/match",
+    "generator": "measurement.metric-prefixes",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 3,
+    "format": "match",
+    "topic": "measurement.units",
+    "tags": [
+      "measurement",
+      "metric",
+      "prefixes",
+      "units"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "prefix.match.prompt.3"
+    },
+    "params": {
+      "kind": "match",
+      "prefixes": [
+        "deca",
+        "micro",
+        "mega",
+        "kilo"
+      ],
+      "factors": [
+        "0.000001",
+        "1000000",
+        "10",
+        "1000",
+        "0.1"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "deca-",
+          "displayMessage": {
+            "key": "prefix.name.deca"
+          }
+        },
+        {
+          "display": "micro-",
+          "displayMessage": {
+            "key": "prefix.name.micro"
+          }
+        },
+        {
+          "display": "mega-",
+          "displayMessage": {
+            "key": "prefix.name.mega"
+          }
+        },
+        {
+          "display": "kilo-",
+          "displayMessage": {
+            "key": "prefix.name.kilo"
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "0.000001",
+          "math": "0.000001"
+        },
+        {
+          "display": "1000000",
+          "math": "1000000"
+        },
+        {
+          "display": "10",
+          "math": "10"
+        },
+        {
+          "display": "1000",
+          "math": "1000"
+        },
+        {
+          "display": "0.1",
+          "math": "0.1"
+        }
+      ],
+      "pairs": [
+        2,
+        0,
+        1,
+        3
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.metric-prefixes.wide"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prefix.means.deca"
+        },
+        "math": "10"
+      },
+      {
+        "message": {
+          "key": "prefix.means.micro"
+        },
+        "math": "0.000001"
+      },
+      {
+        "message": {
+          "key": "prefix.means.mega"
+        },
+        "math": "1000000"
+      },
+      {
+        "message": {
+          "key": "prefix.means.kilo"
+        },
+        "math": "1000"
+      },
+      {
+        "message": {
+          "key": "prefix.step.decoy"
+        },
+        "math": "0.1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.metric-prefixes/L1/golden/3/match",
+    "generator": "measurement.metric-prefixes",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 3,
+    "format": "match",
+    "topic": "measurement.units",
+    "tags": [
+      "measurement",
+      "metric",
+      "prefixes",
+      "units"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "prefix.match.prompt.2"
+    },
+    "params": {
+      "kind": "match",
+      "prefixes": [
+        "hecto",
+        "micro",
+        "mega",
+        "deci"
+      ],
+      "factors": [
+        "1000000",
+        "100",
+        "0.000001",
+        "0.001",
+        "0.1"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "hecto-",
+          "displayMessage": {
+            "key": "prefix.name.hecto"
+          }
+        },
+        {
+          "display": "micro-",
+          "displayMessage": {
+            "key": "prefix.name.micro"
+          }
+        },
+        {
+          "display": "mega-",
+          "displayMessage": {
+            "key": "prefix.name.mega"
+          }
+        },
+        {
+          "display": "deci-",
+          "displayMessage": {
+            "key": "prefix.name.deci"
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "1000000",
+          "math": "1000000"
+        },
+        {
+          "display": "100",
+          "math": "100"
+        },
+        {
+          "display": "0.000001",
+          "math": "0.000001"
+        },
+        {
+          "display": "0.001",
+          "math": "0.001"
+        },
+        {
+          "display": "0.1",
+          "math": "0.1"
+        }
+      ],
+      "pairs": [
+        1,
+        2,
+        0,
+        4
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.metric-prefixes.wide"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prefix.means.hecto"
+        },
+        "math": "100"
+      },
+      {
+        "message": {
+          "key": "prefix.means.micro"
+        },
+        "math": "0.000001"
+      },
+      {
+        "message": {
+          "key": "prefix.means.mega"
+        },
+        "math": "1000000"
+      },
+      {
+        "message": {
+          "key": "prefix.means.deci"
+        },
+        "math": "0.1"
+      },
+      {
+        "message": {
+          "key": "prefix.step.decoy"
+        },
+        "math": "0.001"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.metric-prefixes/L2/golden/1/match",
+    "generator": "measurement.metric-prefixes",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "match",
+    "topic": "measurement.units",
+    "tags": [
+      "measurement",
+      "metric",
+      "prefixes",
+      "units"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "prefix.match.prompt.3"
+    },
+    "params": {
+      "kind": "match",
+      "prefixes": [
+        "kilo",
+        "milli",
+        "micro",
+        "giga"
+      ],
+      "factors": [
+        "0.001",
+        "1000",
+        "0.000001",
+        "1000000000",
+        "1000000"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "kilo-",
+          "displayMessage": {
+            "key": "prefix.name.kilo"
+          }
+        },
+        {
+          "display": "milli-",
+          "displayMessage": {
+            "key": "prefix.name.milli"
+          }
+        },
+        {
+          "display": "micro-",
+          "displayMessage": {
+            "key": "prefix.name.micro"
+          }
+        },
+        {
+          "display": "giga-",
+          "displayMessage": {
+            "key": "prefix.name.giga"
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "0.001",
+          "math": "0.001"
+        },
+        {
+          "display": "1000",
+          "math": "1000"
+        },
+        {
+          "display": "0.000001",
+          "math": "0.000001"
+        },
+        {
+          "display": "1000000000",
+          "math": "1000000000"
+        },
+        {
+          "display": "1000000",
+          "math": "1000000"
+        }
+      ],
+      "pairs": [
+        1,
+        0,
+        2,
+        3
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.metric-prefixes.wide"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prefix.means.kilo"
+        },
+        "math": "1000"
+      },
+      {
+        "message": {
+          "key": "prefix.means.milli"
+        },
+        "math": "0.001"
+      },
+      {
+        "message": {
+          "key": "prefix.means.micro"
+        },
+        "math": "0.000001"
+      },
+      {
+        "message": {
+          "key": "prefix.means.giga"
+        },
+        "math": "1000000000"
+      },
+      {
+        "message": {
+          "key": "prefix.step.decoy"
+        },
+        "math": "1000000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.metric-prefixes/L2/golden/2/match",
+    "generator": "measurement.metric-prefixes",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 3,
+    "format": "match",
+    "topic": "measurement.units",
+    "tags": [
+      "measurement",
+      "metric",
+      "prefixes",
+      "units"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "prefix.match.prompt.1"
+    },
+    "params": {
+      "kind": "match",
+      "prefixes": [
+        "kilo",
+        "deci",
+        "nano",
+        "centi"
+      ],
+      "factors": [
+        "1000000",
+        "1000",
+        "0.1",
+        "0.01",
+        "0.000000001"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "kilo-",
+          "displayMessage": {
+            "key": "prefix.name.kilo"
+          }
+        },
+        {
+          "display": "deci-",
+          "displayMessage": {
+            "key": "prefix.name.deci"
+          }
+        },
+        {
+          "display": "nano-",
+          "displayMessage": {
+            "key": "prefix.name.nano"
+          }
+        },
+        {
+          "display": "centi-",
+          "displayMessage": {
+            "key": "prefix.name.centi"
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "1000000",
+          "math": "1000000"
+        },
+        {
+          "display": "1000",
+          "math": "1000"
+        },
+        {
+          "display": "0.1",
+          "math": "0.1"
+        },
+        {
+          "display": "0.01",
+          "math": "0.01"
+        },
+        {
+          "display": "0.000000001",
+          "math": "0.000000001"
+        }
+      ],
+      "pairs": [
+        1,
+        2,
+        4,
+        3
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.metric-prefixes.wide"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prefix.means.kilo"
+        },
+        "math": "1000"
+      },
+      {
+        "message": {
+          "key": "prefix.means.deci"
+        },
+        "math": "0.1"
+      },
+      {
+        "message": {
+          "key": "prefix.means.nano"
+        },
+        "math": "0.000000001"
+      },
+      {
+        "message": {
+          "key": "prefix.means.centi"
+        },
+        "math": "0.01"
+      },
+      {
+        "message": {
+          "key": "prefix.step.decoy"
+        },
+        "math": "1000000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.metric-prefixes/L2/golden/3/match",
+    "generator": "measurement.metric-prefixes",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 3,
+    "format": "match",
+    "topic": "measurement.units",
+    "tags": [
+      "measurement",
+      "metric",
+      "prefixes",
+      "units"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "prefix.match.prompt.1"
+    },
+    "params": {
+      "kind": "match",
+      "prefixes": [
+        "hecto",
+        "deca",
+        "nano",
+        "deci"
+      ],
+      "factors": [
+        "100",
+        "0.000000001",
+        "1000000",
+        "0.1",
+        "10"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "hecto-",
+          "displayMessage": {
+            "key": "prefix.name.hecto"
+          }
+        },
+        {
+          "display": "deca-",
+          "displayMessage": {
+            "key": "prefix.name.deca"
+          }
+        },
+        {
+          "display": "nano-",
+          "displayMessage": {
+            "key": "prefix.name.nano"
+          }
+        },
+        {
+          "display": "deci-",
+          "displayMessage": {
+            "key": "prefix.name.deci"
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "100",
+          "math": "100"
+        },
+        {
+          "display": "0.000000001",
+          "math": "0.000000001"
+        },
+        {
+          "display": "1000000",
+          "math": "1000000"
+        },
+        {
+          "display": "0.1",
+          "math": "0.1"
+        },
+        {
+          "display": "10",
+          "math": "10"
+        }
+      ],
+      "pairs": [
+        0,
+        4,
+        1,
+        3
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.metric-prefixes.wide"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prefix.means.hecto"
+        },
+        "math": "100"
+      },
+      {
+        "message": {
+          "key": "prefix.means.deca"
+        },
+        "math": "10"
+      },
+      {
+        "message": {
+          "key": "prefix.means.nano"
+        },
+        "math": "0.000000001"
+      },
+      {
+        "message": {
+          "key": "prefix.means.deci"
+        },
+        "math": "0.1"
+      },
+      {
+        "message": {
+          "key": "prefix.step.decoy"
+        },
+        "math": "1000000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
     "id": "measurement.metric-prefixes/L0/golden/1",
     "generator": "measurement.metric-prefixes",
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 1,
+    "levels": 3,
     "format": "choice",
     "topic": "measurement.units",
     "tags": [
@@ -479,12 +1283,164 @@
   },
   {
     "schemaVersion": 2,
+    "id": "measurement.metric-prefixes/L1/golden/1",
+    "generator": "measurement.metric-prefixes",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "choice",
+    "topic": "measurement.units",
+    "tags": [
+      "measurement",
+      "metric",
+      "prefixes",
+      "units"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "prefix.prompt.3",
+      "params": {
+        "p": "mega"
+      }
+    },
+    "params": {
+      "kind": "factor",
+      "prefix": "mega"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1000000,
+        "den": 1
+      },
+      "display": "1000000",
+      "math": "1000000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "100000",
+        "math": "100000",
+        "errorType": "prefix-neighbour"
+      },
+      {
+        "display": "10000000",
+        "math": "10000000",
+        "errorType": "prefix-neighbour"
+      },
+      {
+        "display": "0.000001",
+        "math": "0.000001",
+        "errorType": "prefix-mega-micro"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.metric-prefixes.wide"
+      },
+      "prefix-neighbour": {
+        "key": "hint.prefix-neighbour"
+      },
+      "prefix-mega-micro": {
+        "key": "hint.prefix-mega-micro"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prefix.means.mega"
+        },
+        "math": "1000000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.metric-prefixes/L2/golden/1",
+    "generator": "measurement.metric-prefixes",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "choice",
+    "topic": "measurement.units",
+    "tags": [
+      "measurement",
+      "metric",
+      "prefixes",
+      "units"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "prefix.prompt.2",
+      "params": {
+        "p": "deci"
+      }
+    },
+    "params": {
+      "kind": "factor",
+      "prefix": "deci"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 10
+      },
+      "display": "0.1",
+      "math": "0.1",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "prefix-deci-deca"
+      },
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "prefix-neighbour"
+      },
+      {
+        "display": "0.01",
+        "math": "0.01",
+        "errorType": "prefix-neighbour"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.metric-prefixes.wide"
+      },
+      "prefix-deci-deca": {
+        "key": "hint.prefix-deci-deca"
+      },
+      "prefix-neighbour": {
+        "key": "hint.prefix-neighbour"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prefix.means.deci"
+        },
+        "math": "0.1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
     "id": "measurement.metric-prefixes/L0/golden/1/open",
     "generator": "measurement.metric-prefixes",
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 1,
+    "levels": 3,
     "format": "open",
     "topic": "measurement.units",
     "tags": [
@@ -555,12 +1511,164 @@
   },
   {
     "schemaVersion": 2,
+    "id": "measurement.metric-prefixes/L1/golden/1/open",
+    "generator": "measurement.metric-prefixes",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "open",
+    "topic": "measurement.units",
+    "tags": [
+      "measurement",
+      "metric",
+      "prefixes",
+      "units"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "prefix.prompt.3",
+      "params": {
+        "p": "mega"
+      }
+    },
+    "params": {
+      "kind": "factor",
+      "prefix": "mega"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1000000,
+        "den": 1
+      },
+      "display": "1000000",
+      "math": "1000000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "100000",
+        "math": "100000",
+        "errorType": "prefix-neighbour"
+      },
+      {
+        "display": "10000000",
+        "math": "10000000",
+        "errorType": "prefix-neighbour"
+      },
+      {
+        "display": "0.000001",
+        "math": "0.000001",
+        "errorType": "prefix-mega-micro"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.metric-prefixes.wide"
+      },
+      "prefix-neighbour": {
+        "key": "hint.prefix-neighbour"
+      },
+      "prefix-mega-micro": {
+        "key": "hint.prefix-mega-micro"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prefix.means.mega"
+        },
+        "math": "1000000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.metric-prefixes/L2/golden/1/open",
+    "generator": "measurement.metric-prefixes",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "open",
+    "topic": "measurement.units",
+    "tags": [
+      "measurement",
+      "metric",
+      "prefixes",
+      "units"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "prefix.prompt.2",
+      "params": {
+        "p": "deci"
+      }
+    },
+    "params": {
+      "kind": "factor",
+      "prefix": "deci"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 10
+      },
+      "display": "0.1",
+      "math": "0.1",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "prefix-deci-deca"
+      },
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "prefix-neighbour"
+      },
+      {
+        "display": "0.01",
+        "math": "0.01",
+        "errorType": "prefix-neighbour"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.metric-prefixes.wide"
+      },
+      "prefix-deci-deca": {
+        "key": "hint.prefix-deci-deca"
+      },
+      "prefix-neighbour": {
+        "key": "hint.prefix-neighbour"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prefix.means.deci"
+        },
+        "math": "0.1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
     "id": "measurement.metric-prefixes/L0/golden/1/true-false",
     "generator": "measurement.metric-prefixes",
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 1,
+    "levels": 3,
     "format": "true-false",
     "topic": "measurement.units",
     "tags": [
@@ -626,6 +1734,158 @@
           "key": "prefix.means.hecto"
         },
         "math": "100"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.metric-prefixes/L1/golden/1/true-false",
+    "generator": "measurement.metric-prefixes",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "true-false",
+    "topic": "measurement.units",
+    "tags": [
+      "measurement",
+      "metric",
+      "prefixes",
+      "units"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "prefix.prompt.3",
+      "params": {
+        "p": "mega"
+      }
+    },
+    "params": {
+      "kind": "factor",
+      "prefix": "mega"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1000000,
+        "den": 1
+      },
+      "display": "1000000",
+      "math": "1000000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "100000",
+        "math": "100000",
+        "errorType": "prefix-neighbour"
+      },
+      {
+        "display": "10000000",
+        "math": "10000000",
+        "errorType": "prefix-neighbour"
+      },
+      {
+        "display": "0.000001",
+        "math": "0.000001",
+        "errorType": "prefix-mega-micro"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.metric-prefixes.wide"
+      },
+      "prefix-neighbour": {
+        "key": "hint.prefix-neighbour"
+      },
+      "prefix-mega-micro": {
+        "key": "hint.prefix-mega-micro"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prefix.means.mega"
+        },
+        "math": "1000000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "measurement.metric-prefixes/L2/golden/1/true-false",
+    "generator": "measurement.metric-prefixes",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "true-false",
+    "topic": "measurement.units",
+    "tags": [
+      "measurement",
+      "metric",
+      "prefixes",
+      "units"
+    ],
+    "curriculum": [
+      "US.CCSS.5.MD.A.1"
+    ],
+    "prompt": {
+      "key": "prefix.prompt.2",
+      "params": {
+        "p": "deci"
+      }
+    },
+    "params": {
+      "kind": "factor",
+      "prefix": "deci"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 10
+      },
+      "display": "0.1",
+      "math": "0.1",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "prefix-deci-deca"
+      },
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "prefix-neighbour"
+      },
+      {
+        "display": "0.01",
+        "math": "0.01",
+        "errorType": "prefix-neighbour"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.metric-prefixes.wide"
+      },
+      "prefix-deci-deca": {
+        "key": "hint.prefix-deci-deca"
+      },
+      "prefix-neighbour": {
+        "key": "hint.prefix-neighbour"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prefix.means.deci"
+        },
+        "math": "0.1"
       }
     ]
   }

@@ -76,6 +76,7 @@ function checkFormat(inst: ExerciseInstance, bad: (m: string) => void) {
     case "expression":
       // choice and true-false show the distractors; open uses them to recognise typical mistakes.
       if (inst.format !== "open" && inst.distractors.length !== 3) bad(`expected 3 distractors, got ${inst.distractors.length}`);
+      if (a.kind === "rational" && !(Number.isSafeInteger(a.value.num) && Number.isSafeInteger(a.value.den))) bad(`answer ${a.value.num}/${a.value.den} is outside the exact integer range, so it may have lost precision`);
       checkDistractors(inst, a, inst.distractors, bad);
       if (!checkAnswer(a, stripVar(a.display)).correct) bad("answer matcher rejects its own displayed answer");
       break;
@@ -230,4 +231,55 @@ export function checkDeterminism(def: ExerciseDefinition, level: Level, seeds: s
   }
   return problems;
 }
+/** Numbers written in an instance's question (params and math) and in its answer, as decimal strings without sign. */
+function numbersIn(text: string): string[] {
+  return [...text.matchAll(/\d+(?:\.\d+)?/g)].map((m) => m[0]);
+}
+const placesIn = (n: string) => (n.includes(".") ? n.split(".")[1]!.replace(/0+$/, "").length : 0);
+
+/** What one instance asks of the student, in numbers: how many decimal places it handles and how large it gets. */
+export interface Rigor {
+  /** Most decimal places of any number in the question or the answer (0.000125 has 6). */
+  places: number;
+  /** Largest absolute value of any number in the question or the answer. */
+  max: number;
+  /**
+   * True when the answer is trivial: a single value answer that is 0 or 1, or that already appears, written the
+   * same way, in the question.
+   */
+  trivial: boolean;
+}
+
+export function rigorOf(inst: ExerciseInstance): Rigor {
+  const question = numbersIn(`${JSON.stringify(inst.params)} ${inst.math ?? ""}`);
+  const answer = answerDisplays(inst.answer).flatMap((d) => numbersIn(d.replace(/,(?=\d)/g, ".")));
+  const all = [...question, ...answer];
+  const a = inst.answer;
+  let trivial = false;
+  if (a.kind === "rational") {
+    const v = a.value;
+    const shown = numbersIn(a.display);
+    trivial = v.num === 0 || (v.num === v.den) || (shown.length === 1 && question.includes(shown[0]!) && !/[/]/.test(a.display));
+  }
+  return { places: Math.max(0, ...all.map(placesIn)), max: Math.max(0, ...all.map(Number)), trivial };
+}
+
+/** The rigor of a batch of instances: the share reaching each number of decimal places, the largest number, the share of trivial answers. */
+export interface RigorReport {
+  count: number;
+  /** reach[k] = share of instances that handle at least k decimal places. */
+  reach: number[];
+  maxPlaces: number;
+  max: number;
+  trivialShare: number;
+}
+
+export function rigor(instances: ExerciseInstance[]): RigorReport {
+  const rs = instances.map(rigorOf);
+  const maxPlaces = Math.max(0, ...rs.map((r) => r.places));
+  const n = rs.length || 1;
+  const reach = Array.from({ length: maxPlaces + 1 }, (_, k) => rs.filter((r) => r.places >= k).length / n);
+  return { count: rs.length, reach, maxPlaces, max: Math.max(0, ...rs.map((r) => r.max)), trivialShare: rs.filter((r) => r.trivial).length / n };
+}
+
 export * from "./fingerprint.js";

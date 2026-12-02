@@ -146,6 +146,16 @@ export const unitPriceOracle: Oracle = (inst) => {
       const a = qs(p.t1).div(qs(p.n1)), b = qs(p.t2).div(qs(p.n2));
       return same(inst, a.lt(b) ? a : b);
     }
+    case "unit-dec":
+      return same(inst, qs(p.total).div(qs(p.w)));
+    case "best-dec": {
+      const a = qs(p.t1).div(qs(p.w1)), b = qs(p.t2).div(qs(p.w2));
+      if (a.eq(b)) return "both packs have the same unit price";
+      // The better buy per unit must cost more in total than the other pack, or comparing totals would be enough.
+      const [cheap, dear] = a.lt(b) ? [qs(p.t1), qs(p.t2)] : [qs(p.t2), qs(p.t1)];
+      if (!dear.lt(cheap)) return "the better buy is also the cheaper pack overall";
+      return same(inst, a.lt(b) ? a : b);
+    }
     default:
       return `unknown kind ${String(p.kind)}`;
   }

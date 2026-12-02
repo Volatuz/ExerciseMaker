@@ -4,7 +4,8 @@ import { assembleExam, MAX_ITEM_COUNT } from "@exammaker/core";
 import { emptyPlan, MAX_QUESTIONS, serializePlan, type ExamPlan, type PracticeState } from "../src/index.js";
 import { downloadName } from "../src/app/exam-view.js";
 import { mount, type AppHandle } from "../src/app/mount.js";
-import { buildCatalog, generators, locales, taxonomy } from "../src/app/setup.js";
+import { buildCatalog, locales, taxonomy } from "../src/app/setup.js";
+import { generators } from "./fixtures.js";
 
 const catalog = buildCatalog();
 const start: PracticeState = { generator: "geometry.slope-two-points", level: 1, format: "choice", seed: "7", locale: "en" };

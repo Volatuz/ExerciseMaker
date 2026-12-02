@@ -20,7 +20,7 @@ export const R = (n: number, d = 1): Rational => rat(n, d);
 export type Fmt = "frac" | "mixed" | "dec" | "money";
 
 /** Decimal digits of a terminating rational, as an unsigned string with a point, or null. */
-function decimalDigits(r: Rational, minPlaces = 0, maxPlaces = 8): string | null {
+function decimalDigits(r: Rational, minPlaces = 0, maxPlaces = 10): string | null {
   let d = r.den, twos = 0, fives = 0;
   while (d % 2 === 0) {
     d /= 2;
@@ -56,7 +56,7 @@ export function decLatex(r: Rational, minPlaces = 0): string | null {
 }
 
 /** Number as plain text in a format, or null if the format cannot show it. */
-export function show(r: Rational, fmt: Fmt): string | null {
+export function show(r: Rational, fmt: Fmt, minPlaces = 0): string | null {
   switch (fmt) {
     case "frac":
       return ratText(r);
@@ -66,7 +66,7 @@ export function show(r: Rational, fmt: Fmt): string | null {
       return `${r.num < 0 ? "−" : ""}${Math.abs(whole)} ${rest}/${r.den}`;
     }
     case "dec":
-      return decText(r);
+      return decText(r, minPlaces);
     case "money":
       // Non-negative whole cents only, always with two decimals.
       return r.num < 0 || 100 % r.den !== 0 ? null : decText(r, 2);
@@ -74,7 +74,7 @@ export function show(r: Rational, fmt: Fmt): string | null {
 }
 
 /** Number as LaTeX in a format, or null. */
-export function showLatex(r: Rational, fmt: Fmt): string | null {
+export function showLatex(r: Rational, fmt: Fmt, minPlaces = 0): string | null {
   switch (fmt) {
     case "frac":
       return ratLatex(r);
@@ -84,7 +84,7 @@ export function showLatex(r: Rational, fmt: Fmt): string | null {
       return `${r.num < 0 ? "-" : ""}${Math.abs(whole)}\\frac{${rest}}{${r.den}}`;
     }
     case "dec":
-      return decLatex(r);
+      return decLatex(r, minPlaces);
     case "money":
       return show(r, "money") === null ? null : decLatex(r, 2);
   }
@@ -121,11 +121,13 @@ export interface PickOptions {
   allowEquivalent?: boolean;
   /** Override the plain text of a candidate (e.g. an unreduced fraction). */
   text?: (c: Cand) => { display: string; math: string } | null;
+  /** "dec" format: write every option with at least this many decimal places (3.5 as 3.500 when rounding to thousandths). */
+  minPlaces?: number;
 }
 
 /** Three distractors, formatted like the answer, never equal to it, each tagged with the mistake that produces it. */
 export function pickDistractors(rng: Rng, answer: Rational, fmt: Fmt, candidates: Cand[], fallbacks: Cand[], opts: PickOptions = {}, count = 3): Distractor[] | null {
-  const answerText = show(answer, fmt);
+  const answerText = show(answer, fmt, opts.minPlaces);
   const shown = new Set<string>([answerText ?? ""]);
   const values: Rational[] = opts.allowEquivalent ? [] : [answer];
   const out: Distractor[] = [];
@@ -135,8 +137,8 @@ export function pickDistractors(rng: Rng, answer: Rational, fmt: Fmt, candidates
     if (opts.keep && !opts.keep(c.value)) return;
     if (values.some((v) => eq(v, c.value))) return;
     const custom = c.as ?? opts.text?.(c) ?? null;
-    const display = custom ? custom.display : show(c.value, fmt);
-    const math = custom ? custom.math : showLatex(c.value, fmt);
+    const display = custom ? custom.display : show(c.value, fmt, opts.minPlaces);
+    const math = custom ? custom.math : showLatex(c.value, fmt, opts.minPlaces);
     if (display === null || math === null || shown.has(display)) return;
     if (!opts.allowEquivalent || !eq(c.value, answer)) values.push(c.value);
     shown.add(display);
@@ -186,7 +188,9 @@ export interface FinishSpec {
 
 /** Assemble an instance body; null (redraw) if the answer cannot be shown in its format or too few (modelled) distractors survive. */
 export function finish(rng: Rng, s: FinishSpec): InstanceBody | null {
-  const display = show(s.answer, s.fmt), math = showLatex(s.answer, s.fmt);
+  // Rationals are plain JS numbers: past 2^53 they silently lose digits, so such a draw is rejected.
+  if (!isExact(s.answer)) return null;
+  const display = show(s.answer, s.fmt, s.pick?.minPlaces), math = showLatex(s.answer, s.fmt, s.pick?.minPlaces);
   if (display === null || math === null) return null;
   const distractors = pickDistractors(rng, s.answer, s.fmt, s.candidates, s.fallbacks ?? nearby(s.answer, s.fmt), s.pick);
   if (!distractors) return null;
@@ -212,6 +216,53 @@ export function finish(rng: Rng, s: FinishSpec): InstanceBody | null {
     solution: s.solution,
   };
 }
+
+/** True if numerator and denominator are exact integers (below 2^53), so no digit was lost on the way. */
+export const isExact = (r: Rational) => Number.isSafeInteger(r.num) && Number.isSafeInteger(r.den);
+
+// ---------------------------------------------------------------------------------------------
+// Levels: one row of settings per level, so a generator's ranges and precision can be read (and raised) in one place.
+
+/**
+ * The settings row for `level` from a per-level table. Throws when the table has no row for that level, so adding a
+ * level without saying how hard it is fails loudly instead of quietly reusing the last row.
+ */
+export function atLevel<T>(table: readonly T[], level: number): T {
+  const row = table[level];
+  if (row === undefined) throw new RangeError(`no settings for level ${level} (the table has ${table.length} rows)`);
+  return row;
+}
+
+/** A count fixed for the level (3) or drawn from a range ([2, 4]). A fixed count draws nothing from the rng. */
+export type Span = number | readonly [number, number];
+export const draw = (rng: Rng, s: Span): number => (typeof s === "number" ? s : rng.int(s[0], s[1]));
+
+const P10 = (k: number) => 10 ** k;
+
+/** Random decimal with exactly `places` decimal places (last digit non-zero) and absolute value in [lo, hi). */
+export function decimal(rng: Rng, lo: number, hi: number, places: number): Rational {
+  for (;;) {
+    const n = rng.int(lo * P10(places), hi * P10(places) - 1);
+    if (places === 0 || n % 10 !== 0) return R(n, P10(places));
+  }
+}
+
+/** How a level draws a decimal: absolute value in [lo, hi), with a number of decimal places fixed or in a range. */
+export interface DecimalRange {
+  lo?: number;
+  hi: number;
+  places: Span;
+}
+export const decimalIn = (rng: Rng, r: DecimalRange): Rational => {
+  const places = draw(rng, r.places);
+  return decimal(rng, r.lo ?? 0, r.hi, places);
+};
+
+/** Number of decimal places of a terminating rational as written (0.250 → 2); 0 if it does not terminate. */
+export const placesOf = (r: Rational) => (decText(r) ?? "").split(".")[1]?.length ?? 0;
+
+/** Distractor filter: a terminating decimal with at most `max` decimal places. */
+export const keepPlaces = (max: number): PickOptions => ({ keep: (r: Rational) => decText(r) !== null && placesOf(r) <= max });
 
 /** A prompt key with a random variant number: `${base}.${1..variants}`. */
 export const variant = (rng: Rng, base: string, variants: number, params?: MessageRef["params"]): MessageRef => ({

@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -82,7 +82,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -170,7 +170,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -258,7 +258,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -346,7 +346,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -434,7 +434,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -522,7 +522,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -598,7 +598,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -686,7 +686,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -761,6 +761,510 @@
           }
         },
         "math": "=\\frac{91}{25}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.decimal-to-fraction/L3/golden/1",
+    "generator": "decimals.decimal-to-fraction",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6"
+    ],
+    "prompt": {
+      "key": "dec.d2f.prompt.1"
+    },
+    "math": "-7.7192",
+    "params": {
+      "x": "-7.7192"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -9649,
+        "den": 1250
+      },
+      "display": "−9649/1250",
+      "math": "-\\frac{9649}{1250}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "−19298/2500",
+        "math": "-\\frac{19298}{2500}",
+        "errorType": "frac-partial-simplify"
+      },
+      {
+        "display": "−9649/125",
+        "math": "-\\frac{9649}{125}",
+        "errorType": "dec-wrong-power"
+      },
+      {
+        "display": "−1250/9649",
+        "math": "-\\frac{1250}{9649}",
+        "errorType": "frac-inverted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.d2f"
+      },
+      "frac-partial-simplify": {
+        "key": "hint.frac-partial-simplify"
+      },
+      "dec-wrong-power": {
+        "key": "hint.dec-wrong-power"
+      },
+      "frac-inverted": {
+        "key": "hint.frac-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.d2f.step.power",
+          "params": {
+            "k": 4
+          }
+        },
+        "math": "-7.7192=-\\frac{77192}{10000}"
+      },
+      {
+        "message": {
+          "key": "frac.simp.step.divide",
+          "params": {
+            "g": 8
+          }
+        },
+        "math": "=-\\frac{9649}{1250}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.decimal-to-fraction/L3/golden/2",
+    "generator": "decimals.decimal-to-fraction",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6"
+    ],
+    "prompt": {
+      "key": "dec.d2f.prompt.3"
+    },
+    "math": "4.60715",
+    "params": {
+      "x": "4.60715"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 92143,
+        "den": 20000
+      },
+      "display": "92143/20000",
+      "math": "\\frac{92143}{20000}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "92143/2000",
+        "math": "\\frac{92143}{2000}",
+        "errorType": "dec-wrong-power"
+      },
+      {
+        "display": "20000/92143",
+        "math": "\\frac{20000}{92143}",
+        "errorType": "frac-inverted"
+      },
+      {
+        "display": "460715/100000",
+        "math": "\\frac{460715}{100000}",
+        "errorType": "frac-partial-simplify"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.d2f"
+      },
+      "dec-wrong-power": {
+        "key": "hint.dec-wrong-power"
+      },
+      "frac-inverted": {
+        "key": "hint.frac-inverted"
+      },
+      "frac-partial-simplify": {
+        "key": "hint.frac-partial-simplify"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.d2f.step.power",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "4.60715=\\frac{460715}{100000}"
+      },
+      {
+        "message": {
+          "key": "frac.simp.step.divide",
+          "params": {
+            "g": 5
+          }
+        },
+        "math": "=\\frac{92143}{20000}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.decimal-to-fraction/L3/golden/3",
+    "generator": "decimals.decimal-to-fraction",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6"
+    ],
+    "prompt": {
+      "key": "dec.d2f.prompt.3"
+    },
+    "math": "5.54114",
+    "params": {
+      "x": "5.54114"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 277057,
+        "den": 50000
+      },
+      "display": "277057/50000",
+      "math": "\\frac{277057}{50000}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "277057/5000",
+        "math": "\\frac{277057}{5000}",
+        "errorType": "dec-wrong-power"
+      },
+      {
+        "display": "50000/277057",
+        "math": "\\frac{50000}{277057}",
+        "errorType": "frac-inverted"
+      },
+      {
+        "display": "554114/100000",
+        "math": "\\frac{554114}{100000}",
+        "errorType": "frac-partial-simplify"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.d2f"
+      },
+      "dec-wrong-power": {
+        "key": "hint.dec-wrong-power"
+      },
+      "frac-inverted": {
+        "key": "hint.frac-inverted"
+      },
+      "frac-partial-simplify": {
+        "key": "hint.frac-partial-simplify"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.d2f.step.power",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "5.54114=\\frac{554114}{100000}"
+      },
+      {
+        "message": {
+          "key": "frac.simp.step.divide",
+          "params": {
+            "g": 2
+          }
+        },
+        "math": "=\\frac{277057}{50000}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.decimal-to-fraction/L4/golden/1",
+    "generator": "decimals.decimal-to-fraction",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6"
+    ],
+    "prompt": {
+      "key": "dec.d2f.prompt.1"
+    },
+    "math": "8.908276",
+    "params": {
+      "x": "8.908276"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2227069,
+        "den": 250000
+      },
+      "display": "2227069/250000",
+      "math": "\\frac{2227069}{250000}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "2227069/2500000",
+        "math": "\\frac{2227069}{2500000}",
+        "errorType": "dec-wrong-power"
+      },
+      {
+        "display": "8908276/1000000",
+        "math": "\\frac{8908276}{1000000}",
+        "errorType": "frac-partial-simplify"
+      },
+      {
+        "display": "250000/2227069",
+        "math": "\\frac{250000}{2227069}",
+        "errorType": "frac-inverted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.d2f"
+      },
+      "dec-wrong-power": {
+        "key": "hint.dec-wrong-power"
+      },
+      "frac-partial-simplify": {
+        "key": "hint.frac-partial-simplify"
+      },
+      "frac-inverted": {
+        "key": "hint.frac-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.d2f.step.power",
+          "params": {
+            "k": 6
+          }
+        },
+        "math": "8.908276=\\frac{8908276}{1000000}"
+      },
+      {
+        "message": {
+          "key": "frac.simp.step.divide",
+          "params": {
+            "g": 4
+          }
+        },
+        "math": "=\\frac{2227069}{250000}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.decimal-to-fraction/L4/golden/2",
+    "generator": "decimals.decimal-to-fraction",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6"
+    ],
+    "prompt": {
+      "key": "dec.d2f.prompt.2"
+    },
+    "math": "4.37589",
+    "params": {
+      "x": "4.37589"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 437589,
+        "den": 100000
+      },
+      "display": "437589/100000",
+      "math": "\\frac{437589}{100000}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "437589/10000",
+        "math": "\\frac{437589}{10000}",
+        "errorType": "dec-wrong-power"
+      },
+      {
+        "display": "100000/437589",
+        "math": "\\frac{100000}{437589}",
+        "errorType": "frac-inverted"
+      },
+      {
+        "display": "437589/1000000",
+        "math": "\\frac{437589}{1000000}",
+        "errorType": "dec-wrong-power"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.d2f"
+      },
+      "dec-wrong-power": {
+        "key": "hint.dec-wrong-power"
+      },
+      "frac-inverted": {
+        "key": "hint.frac-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.d2f.step.power",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "4.37589=\\frac{437589}{100000}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.decimal-to-fraction/L4/golden/3",
+    "generator": "decimals.decimal-to-fraction",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.C.6"
+    ],
+    "prompt": {
+      "key": "dec.d2f.prompt.3"
+    },
+    "math": "3.48931",
+    "params": {
+      "x": "3.48931"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 348931,
+        "den": 100000
+      },
+      "display": "348931/100000",
+      "math": "\\frac{348931}{100000}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "100000/348931",
+        "math": "\\frac{100000}{348931}",
+        "errorType": "frac-inverted"
+      },
+      {
+        "display": "348931/1000000",
+        "math": "\\frac{348931}{1000000}",
+        "errorType": "dec-wrong-power"
+      },
+      {
+        "display": "348931/10000",
+        "math": "\\frac{348931}{10000}",
+        "errorType": "dec-wrong-power"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.d2f"
+      },
+      "frac-inverted": {
+        "key": "hint.frac-inverted"
+      },
+      "dec-wrong-power": {
+        "key": "hint.dec-wrong-power"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.d2f.step.power",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "3.48931=\\frac{348931}{100000}"
       }
     ]
   }

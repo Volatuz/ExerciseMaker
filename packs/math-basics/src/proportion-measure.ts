@@ -2,8 +2,8 @@
  * One-step equations, rule of three (direct, inverse, compound) and length conversions (metric and imperial).
  */
 import { defineExercise, OPEN_FIRST, rational, STANDARD_FORMATS } from "@exammaker/core";
-import type { Rational, Rng, SolutionStep } from "@exammaker/core";
-import { type Cand, type Fmt, R, cand, decAscii, decLatex, decText, finish, fracAscii, nearby, show, showLatex, variant } from "./kit.js";
+import type { InstanceBody, Rational, Rng, SolutionStep } from "@exammaker/core";
+import { type Cand, type Fmt, R, cand, decAscii, decLatex, decText, finish, fracAscii, keepPlaces, nearby, placesOf, show, showLatex, variant } from "./kit.js";
 
 const { add, sub, mul, div, neg } = rational;
 
@@ -235,16 +235,70 @@ const METRIC = ["km", "hm", "dam", "m", "dm", "cm", "mm"];
 const metricExp = (u: string) => 3 - METRIC.indexOf(u); // km = 10^3 m ... mm = 10^-3 m
 const pow10 = (k: number) => (k >= 0 ? R(10 ** k) : R(1, 10 ** -k));
 
+/** Up to millionths, below ten million: the size of answers at levels 3 and 4. */
+const fineLength = (r: Rational) => decText(r) !== null && placesOf(r) <= 7 && Math.abs(r.num) < 1e7 * r.den;
+
+/** Level 3: convert across four to six steps (km to mm, mm to km): answers from millions down to ten-millionths. */
+function farConvert(rng: Rng): InstanceBody | null {
+  const from = rng.pick(METRIC), to = rng.pick(METRIC);
+  const k = metricExp(from) - metricExp(to);
+  if (Math.abs(k) < 4) return null;
+  const x = R(rng.int(11, 9999), rng.pick([10, 100, 1000]));
+  const value = mul(x, pow10(k));
+  if (!fineLength(value)) return null;
+  return finish(rng, {
+    prompt: variant(rng, "measure.metric.prompt", 3, { x: dt(x), from, to }),
+    params: { kind: "convert", x: decAscii(x), from, to },
+    answer: value,
+    fmt: "dec",
+    candidates: [cand(mul(x, pow10(-k)), "measure-wrong-direction"), cand(mul(x, pow10(k + Math.sign(k))), "measure-step-off"), cand(mul(x, pow10(k - Math.sign(k))), "measure-step-off"), cand(mul(x, pow10(k - 2 * Math.sign(k))), "measure-step-off")],
+    pick: keepPlaces(8),
+    solution: [{ message: { key: k > 0 ? "measure.step.smaller" : "measure.step.larger", params: { from, to, f: dt(pow10(Math.abs(k))) } }, math: `${dl(x)}\\,\\text{${from}}=${dl(value)}\\,\\text{${to}}` }],
+    hint: "hint.measure.metric",
+  });
+}
+
+/** Level 4: three lengths in three different units, added in a fourth (or one of theirs): every term needs its own conversion. */
+function sumThree(rng: Rng): InstanceBody | null {
+  const units = rng.shuffle(METRIC).slice(0, 3).sort((a, b) => metricExp(b) - metricExp(a));
+  const to = rng.pick(METRIC);
+  const xs = [R(rng.int(2, 99), rng.pick([1, 10])), R(rng.int(5, 999)), R(rng.int(5, 999), rng.pick([1, 10]))];
+  const conv = (x: Rational, u: string, t: string) => mul(x, pow10(metricExp(u) - metricExp(t)));
+  const vs = xs.map((x, i) => conv(x, units[i]!, to));
+  const value = vs.reduce((a, v) => add(a, v), R(0));
+  if (!fineLength(value) || placesOf(value) < 2) return null;
+  const sum = (ys: Rational[]) => ys.reduce((a, v) => add(a, v), R(0));
+  const j = rng.int(0, 2); // the term a typical slip gets wrong
+  const swap = (v: Rational) => vs.map((w, i) => (i === j ? v : w));
+  const wrongWay = mul(xs[j]!, pow10(metricExp(to) - metricExp(units[j]!)));
+  const u = units as [string, string, string];
+  return finish(rng, {
+    prompt: variant(rng, "measure.metric.prompt.sum3", 3, { x1: dt(xs[0]!), u1: u[0], x2: dt(xs[1]!), u2: u[1], x3: dt(xs[2]!), u3: u[2], to }),
+    params: { kind: "sum3", x1: decAscii(xs[0]!), u1: u[0], x2: decAscii(xs[1]!), u2: u[1], x3: decAscii(xs[2]!), u3: u[2], to },
+    answer: value,
+    fmt: "dec",
+    candidates: [cand(sum(xs), "measure-no-convert"), cand(sum(swap(mul(vs[j]!, R(10)))), "measure-step-off"), cand(sum(swap(rational.div(vs[j]!, R(10)))), "measure-step-off"), cand(sum(swap(wrongWay)), "measure-wrong-direction")],
+    pick: keepPlaces(8),
+    solution: [
+      { message: { key: "measure.step.same-unit3", params: { to } }, math: xs.map((x, i) => `${dl(x)}\\,\\text{${u[i]}}=${dl(vs[i]!)}\\,\\text{${to}}`).join(",\\quad ") },
+      { message: { key: "measure.step.add" }, math: `${vs.map(dl).join("+")}=${dl(value)}\\,\\text{${to}}` },
+    ],
+    hint: "hint.measure.metric",
+  });
+}
+
 export const metricLength = defineExercise({
   id: "measurement.metric-length",
   topic: "measurement.length",
   tags: ["measurement", "length", "metric", "unit-conversion"],
   curriculum: ["US.CCSS.5.MD.A.1"],
   description:
-    "Convert lengths between metric units (km, hm, dam, m, dm, cm, mm). Level 0: common pairs and whole numbers; level 1: any pair up to three steps apart, with decimals; level 2: add two lengths in different units.",
-  levels: 3,
+    "Convert lengths between metric units (km, hm, dam, m, dm, cm, mm). Level 0: common pairs and whole numbers; level 1: any pair up to three steps apart, with decimals; level 2: add two lengths in different units; level 3: four to six steps apart (km to mm), answers down to ten-millionths; level 4: add three lengths in three different units.",
+  levels: 5,
   formats: STANDARD_FORMATS,
   generate({ rng, level }) {
+    if (level === 3) return farConvert(rng);
+    if (level === 4) return sumThree(rng);
     const pairs = [["km", "m"], ["m", "cm"], ["m", "mm"], ["cm", "mm"], ["m", "km"], ["cm", "m"]];
     let from: string, to: string;
     if (level === 0) [from, to] = rng.pick(pairs) as [string, string];

@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -82,7 +82,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -158,7 +158,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -234,7 +234,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -310,7 +310,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -386,7 +386,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -462,7 +462,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -538,7 +538,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -614,7 +614,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -680,6 +680,468 @@
           }
         },
         "math": "98.24\\times 1000=98240"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.powers-of-ten/L3/golden/1",
+    "generator": "decimals.powers-of-ten",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "powers-of-ten",
+      "multiplication",
+      "division"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "30.2\\div 0.0001",
+    "params": {
+      "expr": "30.2/0.0001"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 302000,
+        "den": 1
+      },
+      "display": "302000",
+      "math": "302000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.00302",
+        "math": "0.00302",
+        "errorType": "dec-moved-wrong-way"
+      },
+      {
+        "display": "3020000",
+        "math": "3020000",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "30200",
+        "math": "30200",
+        "errorType": "dec-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.p10"
+      },
+      "dec-moved-wrong-way": {
+        "key": "hint.dec-moved-wrong-way"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.p10.step.right",
+          "params": {
+            "n": 4
+          }
+        },
+        "math": "30.2\\div 0.0001=302000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.powers-of-ten/L3/golden/2",
+    "generator": "decimals.powers-of-ten",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "powers-of-ten",
+      "multiplication",
+      "division"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "71.11\\div 10000",
+    "params": {
+      "expr": "71.11/10000"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7111,
+        "den": 1000000
+      },
+      "display": "0.007111",
+      "math": "0.007111",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.07111",
+        "math": "0.07111",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "711100",
+        "math": "711100",
+        "errorType": "dec-moved-wrong-way"
+      },
+      {
+        "display": "1.007111",
+        "math": "1.007111",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.p10"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "dec-moved-wrong-way": {
+        "key": "hint.dec-moved-wrong-way"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.p10.step.left",
+          "params": {
+            "n": 4
+          }
+        },
+        "math": "71.11\\div 10000=0.007111"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.powers-of-ten/L3/golden/3",
+    "generator": "decimals.powers-of-ten",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "powers-of-ten",
+      "multiplication",
+      "division"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "456.25\\div 100",
+    "params": {
+      "expr": "456.25/100"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 73,
+        "den": 16
+      },
+      "display": "4.5625",
+      "math": "4.5625",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.45625",
+        "math": "0.45625",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "45.625",
+        "math": "45.625",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "45625",
+        "math": "45625",
+        "errorType": "dec-moved-wrong-way"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.p10"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "dec-moved-wrong-way": {
+        "key": "hint.dec-moved-wrong-way"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.p10.step.left",
+          "params": {
+            "n": 2
+          }
+        },
+        "math": "456.25\\div 100=4.5625"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.powers-of-ten/L4/golden/1",
+    "generator": "decimals.powers-of-ten",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "powers-of-ten",
+      "multiplication",
+      "division"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "164.896\\div 0.00001",
+    "params": {
+      "expr": "164.896/0.00001"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 16489600,
+        "den": 1
+      },
+      "display": "16489600",
+      "math": "16489600",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "164896000",
+        "math": "164896000",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "1648960",
+        "math": "1648960",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "16489599.9",
+        "math": "16489599.9",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.p10"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.p10.step.right",
+          "params": {
+            "n": 5
+          }
+        },
+        "math": "164.896\\div 0.00001=16489600"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.powers-of-ten/L4/golden/2",
+    "generator": "decimals.powers-of-ten",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "powers-of-ten",
+      "multiplication",
+      "division"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "756.7251\\times 10000",
+    "params": {
+      "expr": "756.7251*10000"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7567251,
+        "den": 1
+      },
+      "display": "7567251",
+      "math": "7567251",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "75672510",
+        "math": "75672510",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "756725.1",
+        "math": "756725.1",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "7567252",
+        "math": "7567252",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.p10"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.p10.step.right",
+          "params": {
+            "n": 4
+          }
+        },
+        "math": "756.7251\\times 10000=7567251"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.powers-of-ten/L4/golden/3",
+    "generator": "decimals.powers-of-ten",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "powers-of-ten",
+      "multiplication",
+      "division"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.A.2"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "548.13\\times 0.00001",
+    "params": {
+      "expr": "548.13*0.00001"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 54813,
+        "den": 10000000
+      },
+      "display": "0.0054813",
+      "math": "0.0054813",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.054813",
+        "math": "0.054813",
+        "errorType": "dec-place-value"
+      },
+      {
+        "display": "54813000",
+        "math": "54813000",
+        "errorType": "dec-moved-wrong-way"
+      },
+      {
+        "display": "0.1054813",
+        "math": "0.1054813",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.p10"
+      },
+      "dec-place-value": {
+        "key": "hint.dec-place-value"
+      },
+      "dec-moved-wrong-way": {
+        "key": "hint.dec-moved-wrong-way"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.p10.step.left",
+          "params": {
+            "n": 5
+          }
+        },
+        "math": "548.13\\times 0.00001=0.0054813"
       }
     ]
   }

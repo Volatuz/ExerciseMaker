@@ -13,7 +13,7 @@
  */
 import { describe, expect, it } from "vitest";
 import { Catalog } from "@exammaker/i18n";
-import { checkDeterminism, fuzz, variety } from "@exammaker/verify";
+import { checkDeterminism, fuzz, rigor as rigorReport, variety } from "@exammaker/verify";
 import { generate, levelsOf } from "@exammaker/core";
 import type { ExerciseDefinition, ExerciseInstance, Level, ResponseFormat } from "@exammaker/core";
 import type { Oracle } from "@exammaker/verify";
@@ -33,6 +33,23 @@ export interface Case {
   kinds?: Partial<Record<Level, string[]>> | { all: string[] };
   /** Default "kind". */
   kindParam?: string;
+  /**
+   * How demanding each level must be, measured on the default format's instances (see `rigor` in
+   * @exammaker/verify). Declaring it pins a level's difficulty: making a level easier by mistake fails the test.
+   */
+  rigor?: RigorSpec;
+}
+
+export interface RigorSpec {
+  /**
+   * One entry per level, [k, share]: at least `share` of the instances handle k or more decimal places (counting
+   * the question and the answer). The k must not go down from one level to the next.
+   */
+  reach: [number, number][];
+  /** One entry per level: no instance handles more decimal places than this. */
+  maxPlaces: number[];
+  /** Highest share of trivial answers (0, 1, or a number copied from the question) per level. Default 0.05. */
+  maxTrivial?: number;
 }
 
 export const catalog = new Catalog("en");
@@ -44,7 +61,7 @@ export const SEEDS = Number(process.env.FUZZ_SEEDS ?? 2000);
 const body = (i: ExerciseInstance) => JSON.stringify({ ...i, id: undefined, format: undefined });
 
 export function testGenerators(cases: Case[]): void {
-  describe.each(cases)("$def.id", ({ def, oracle, minDistinct, formatMinDistinct = {}, kinds, kindParam = "kind" }) => {
+  describe.each(cases)("$def.id", ({ def, oracle, minDistinct, formatMinDistinct = {}, kinds, kindParam = "kind", rigor }) => {
     const report = fuzz(def, { seeds: SEEDS, oracle, catalog });
     const levels = levelsOf(def);
 
@@ -73,6 +90,21 @@ export function testGenerators(cases: Case[]): void {
           expect(v.distinctAnswers, `${at} answers`).toBeGreaterThanOrEqual(5);
         }
     });
+
+    if (rigor) {
+      it("keeps the declared rigor per level: decimal places reached, upper bound, few trivial answers", () => {
+        expect(rigor.reach.length, "reach entries").toBe(def.levels);
+        expect(rigor.maxPlaces.length, "maxPlaces entries").toBe(def.levels);
+        for (let l = 1; l < def.levels; l++) expect(rigor.reach[l]![0], `L${l} reaches fewer places than L${l - 1}`).toBeGreaterThanOrEqual(rigor.reach[l - 1]![0]);
+        for (const level of levels) {
+          const r = rigorReport(report.byLevel[level]!);
+          const [k, share] = rigor.reach[level]!;
+          expect(r.reach[k] ?? 0, `L${level}: share of instances with ${k}+ decimal places`).toBeGreaterThanOrEqual(share);
+          expect(r.maxPlaces, `L${level}: most decimal places`).toBeLessThanOrEqual(rigor.maxPlaces[level]!);
+          expect(r.trivialShare, `L${level}: share of trivial answers`).toBeLessThanOrEqual(rigor.maxTrivial ?? 0.05);
+        }
+      });
+    }
 
     if (kinds) {
       it("reaches exactly the expected kinds", () => {

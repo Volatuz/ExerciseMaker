@@ -98,7 +98,18 @@ export const meanMedianModeOracle: Oracle = (inst) => {
   return null;
 };
 
-const PREFIX_FACTOR: Record<string, string> = { kilo: "1000", hecto: "100", deca: "10", deci: "1/10", centi: "1/100", milli: "1/1000" };
+const PREFIX_FACTOR: Record<string, string> = {
+  giga: "1000000000",
+  mega: "1000000",
+  kilo: "1000",
+  hecto: "100",
+  deca: "10",
+  deci: "1/10",
+  centi: "1/100",
+  milli: "1/1000",
+  micro: "1/1000000",
+  nano: "1/1000000000",
+};
 
 /** params: { kind: "factor", prefix } or { kind: "match", prefixes, factors }. */
 export const metricPrefixOracle: Oracle = (inst) => {

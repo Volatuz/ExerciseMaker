@@ -5,7 +5,8 @@ import { generate } from "@exammaker/core";
 import type { ExerciseInstance, ResponseFormat } from "@exammaker/core";
 import { trueFalseClaim, type PracticeState } from "../src/index.js";
 import { mount, type AppHandle } from "../src/app/mount.js";
-import { buildCatalog, generators, locales, taxonomy } from "../src/app/setup.js";
+import { buildCatalog, locales, taxonomy } from "../src/app/setup.js";
+import { generators } from "./fixtures.js";
 
 const catalog = buildCatalog();
 let root: HTMLElement;

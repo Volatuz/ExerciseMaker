@@ -31,7 +31,13 @@ export const measureCases: Case[] = [
   { def: ruleOfThreeDirect, oracle: ruleOfThreeOracle, minDistinct: [1500, 1700, 1800] },
   { def: ruleOfThreeInverse, oracle: ruleOfThreeOracle, minDistinct: [1200, 1500, 1500] },
   { def: ruleOfThreeCompound, oracle: ruleOfThreeOracle, minDistinct: [1800, 1800, 1700], kinds: { 0: ["direct-direct"], 1: ["direct-inverse"], 2: ["inverse-inverse"] } },
-  { def: metricLength, oracle: metricOracle, minDistinct: [1000, 1800, 1800], kinds: { 0: ["convert"], 1: ["convert"], 2: ["sum"] } },
+  {
+    def: metricLength,
+    oracle: metricOracle,
+    minDistinct: [1000, 1800, 1800, 1800, 1800],
+    kinds: { 0: ["convert"], 1: ["convert"], 2: ["sum"], 3: ["convert"], 4: ["sum3"] },
+    rigor: { reach: [[0, 1], [2, 0.3], [2, 0.2], [4, 0.4], [4, 0.4]], maxPlaces: [3, 4, 4, 7, 7] },
+  },
   { def: imperialLength, oracle: imperialOracle, minDistinct: [500, 1000, 170], kinds: { 0: ["convert"], 1: ["convert"], 2: ["feet-inches"] } },
 ];
 

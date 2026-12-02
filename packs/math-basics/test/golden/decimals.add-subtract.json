@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -90,7 +90,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -174,7 +174,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -258,7 +258,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -342,7 +342,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -426,7 +426,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -510,7 +510,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -594,7 +594,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -678,7 +678,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "choice",
     "topic": "arithmetic.decimals",
     "tags": [
@@ -752,6 +752,510 @@
           "key": "dec.add.step.compute"
         },
         "math": "=35.164"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.add-subtract/L3/golden/1",
+    "generator": "decimals.add-subtract",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "addition",
+      "subtraction"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "290.55721-258.4358-(-112.31)",
+    "params": {
+      "expr": "(290.55721)-(258.4358)-(-112.31)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 14443141,
+        "den": 100000
+      },
+      "display": "144.43141",
+      "math": "144.43141",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "436.68301",
+        "math": "436.68301",
+        "errorType": "wrong-op"
+      },
+      {
+        "display": "264.82594",
+        "math": "264.82594",
+        "errorType": "dec-misaligned"
+      },
+      {
+        "display": "−144.43141",
+        "math": "-144.43141",
+        "errorType": "int-sign-of-result"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.add"
+      },
+      "wrong-op": {
+        "key": "hint.wrong-op"
+      },
+      "dec-misaligned": {
+        "key": "hint.dec-misaligned"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.add.step.align",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "290.55721;\\quad 258.43580;\\quad -112.31000"
+      },
+      {
+        "message": {
+          "key": "dec.add.step.compute"
+        },
+        "math": "=144.43141"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.add-subtract/L3/golden/2",
+    "generator": "decimals.add-subtract",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "addition",
+      "subtraction"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "-139.64+891.33+637.00688",
+    "params": {
+      "expr": "(-139.64)+(891.33)+(637.00688)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 17358711,
+        "den": 12500
+      },
+      "display": "1388.69688",
+      "math": "1388.69688",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "637.75857",
+        "math": "637.75857",
+        "errorType": "dec-misaligned"
+      },
+      {
+        "display": "−1667.97688",
+        "math": "-1667.97688",
+        "errorType": "wrong-op"
+      },
+      {
+        "display": "−1388.69688",
+        "math": "-1388.69688",
+        "errorType": "int-sign-of-result"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.add"
+      },
+      "dec-misaligned": {
+        "key": "hint.dec-misaligned"
+      },
+      "wrong-op": {
+        "key": "hint.wrong-op"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.add.step.align",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "-139.64000;\\quad 891.33000;\\quad 637.00688"
+      },
+      {
+        "message": {
+          "key": "dec.add.step.compute"
+        },
+        "math": "=1388.69688"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.add-subtract/L3/golden/3",
+    "generator": "decimals.add-subtract",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "addition",
+      "subtraction"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "215.64468-211.4482-(-242.04256)",
+    "params": {
+      "expr": "(215.64468)-(211.4482)-(-242.04256)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 769497,
+        "den": 3125
+      },
+      "display": "246.23904",
+      "math": "246.23904",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−246.23904",
+        "math": "-246.23904",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "185.05032",
+        "math": "185.05032",
+        "errorType": "wrong-op"
+      },
+      {
+        "display": "436.54242",
+        "math": "436.54242",
+        "errorType": "dec-misaligned"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.add"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "wrong-op": {
+        "key": "hint.wrong-op"
+      },
+      "dec-misaligned": {
+        "key": "hint.dec-misaligned"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.add.step.align",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "215.64468;\\quad 211.44820;\\quad -242.04256"
+      },
+      {
+        "message": {
+          "key": "dec.add.step.compute"
+        },
+        "math": "=246.23904"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.add-subtract/L4/golden/1",
+    "generator": "decimals.add-subtract",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "addition",
+      "subtraction"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "-460.09921-(-466.985)+(-252.367)+853.125317",
+    "params": {
+      "expr": "(-460.09921)-(-466.985)+(-252.367)+(853.125317)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 607644107,
+        "den": 1000000
+      },
+      "display": "607.644107",
+      "math": "607.644107",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−607.644107",
+        "math": "-607.644107",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "807.330014",
+        "math": "807.330014",
+        "errorType": "dec-misaligned"
+      },
+      {
+        "display": "−1527.842527",
+        "math": "-1527.842527",
+        "errorType": "wrong-op"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.add"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "dec-misaligned": {
+        "key": "hint.dec-misaligned"
+      },
+      "wrong-op": {
+        "key": "hint.wrong-op"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.add.step.align",
+          "params": {
+            "k": 6
+          }
+        },
+        "math": "-460.099210;\\quad -466.985000;\\quad -252.367000;\\quad 853.125317"
+      },
+      {
+        "message": {
+          "key": "dec.add.step.compute"
+        },
+        "math": "=607.644107"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.add-subtract/L4/golden/2",
+    "generator": "decimals.add-subtract",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "addition",
+      "subtraction"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "625.242258-452.16237-694.965+(-154.882702)",
+    "params": {
+      "expr": "(625.242258)-(452.16237)-(694.965)+(-154.882702)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -338383907,
+        "den": 500000
+      },
+      "display": "−676.767814",
+      "math": "-676.767814",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1927.25233",
+        "math": "1927.25233",
+        "errorType": "wrong-op"
+      },
+      {
+        "display": "424.448354",
+        "math": "424.448354",
+        "errorType": "dec-misaligned"
+      },
+      {
+        "display": "676.767814",
+        "math": "676.767814",
+        "errorType": "int-sign-of-result"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.add"
+      },
+      "wrong-op": {
+        "key": "hint.wrong-op"
+      },
+      "dec-misaligned": {
+        "key": "hint.dec-misaligned"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.add.step.align",
+          "params": {
+            "k": 6
+          }
+        },
+        "math": "625.242258;\\quad 452.162370;\\quad 694.965000;\\quad -154.882702"
+      },
+      {
+        "message": {
+          "key": "dec.add.step.compute"
+        },
+        "math": "=-676.767814"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.add-subtract/L4/golden/3",
+    "generator": "decimals.add-subtract",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "addition",
+      "subtraction"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.3"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "229.2893+(-56.1402)-(-204.22728)-45.70669",
+    "params": {
+      "expr": "(229.2893)+(-56.1402)-(-204.22728)-(45.70669)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 33166969,
+        "den": 100000
+      },
+      "display": "331.66969",
+      "math": "331.66969",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "126.90891",
+        "math": "126.90891",
+        "errorType": "wrong-op"
+      },
+      {
+        "display": "−331.66969",
+        "math": "-331.66969",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "175.8355",
+        "math": "175.8355",
+        "errorType": "dec-misaligned"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.dec.add"
+      },
+      "wrong-op": {
+        "key": "hint.wrong-op"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "dec-misaligned": {
+        "key": "hint.dec-misaligned"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "dec.add.step.align",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "229.28930;\\quad -56.14020;\\quad -204.22728;\\quad 45.70669"
+      },
+      {
+        "message": {
+          "key": "dec.add.step.compute"
+        },
+        "math": "=331.66969"
       }
     ]
   }

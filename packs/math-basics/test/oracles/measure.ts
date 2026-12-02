@@ -47,6 +47,7 @@ export const metricOracle: Oracle = (inst) => {
   const p = inst.params as P;
   if (p.kind === "convert") return same(inst, q(p.x).mul(mm(p.from)).div(mm(p.to)));
   if (p.kind === "sum") return same(inst, q(p.x1).mul(mm(p.u1)).add(q(p.x2).mul(mm(p.u2))).div(mm(p.to)));
+  if (p.kind === "sum3") return same(inst, q(p.x1).mul(mm(p.u1)).add(q(p.x2).mul(mm(p.u2))).add(q(p.x3).mul(mm(p.u3))).div(mm(p.to)));
   return `unknown kind ${String(p.kind)}`;
 };
 
