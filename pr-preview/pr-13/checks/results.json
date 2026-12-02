@@ -1,0 +1,1554 @@
+{
+  "ok": true,
+  "problems": [],
+  "rows": [
+    {
+      "id": "decimals.words-to-number",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Which decimal number is read “one and six tenths”?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Write in digits the number “five hundredths”.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Which decimal number is read “three hundred eighty-five and one ten-thousandth”?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Which decimal number is read “seventy-three and five hundred seventy-eight millionths”?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Write in digits the number “eighty-seven hundred-thousandths”.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Qué número decimal se lee «un entero con seis décimas»?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Escribe en cifras el número «cinco centésimas».",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Qué número decimal se lee «trescientos ochenta y cinco enteros con una diezmilésima»?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Qué número decimal se lee «setenta y tres enteros con quinientas setenta y ocho millonésimas»?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Escribe en cifras el número «ochenta y siete cienmilésimas».",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Which decimal number is read “one and six tenths”?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Write in digits the number “five hundredths”.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Which decimal number is read “three hundred eighty-five and one ten-thousandth”?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Which decimal number is read “seventy-three and five hundred seventy-eight millionths”?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Write in digits the number “eighty-seven hundred-thousandths”.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Qué número decimal se lee «un entero con seis décimas»?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Escribe en cifras el número «cinco centésimas».",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Qué número decimal se lee «trescientos ochenta y cinco enteros con una diezmilésima»?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Qué número decimal se lee «setenta y tres enteros con quinientas setenta y ocho millonésimas»?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Escribe en cifras el número «ochenta y siete cienmilésimas».",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Which decimal number is read “one and six tenths”?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Write in digits the number “five hundredths”.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Which decimal number is read “three hundred eighty-five and one ten-thousandth”?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Which decimal number is read “seventy-three and five hundred seventy-eight millionths”?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Write in digits the number “eighty-seven hundred-thousandths”.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Qué número decimal se lee «un entero con seis décimas»?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Escribe en cifras el número «cinco centésimas».",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Qué número decimal se lee «trescientos ochenta y cinco enteros con una diezmilésima»?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Qué número decimal se lee «setenta y tres enteros con quinientas setenta y ocho millonésimas»?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Escribe en cifras el número «ochenta y siete cienmilésimas».",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A carpenter used a board of 11.22 m and another of 17.5 m. How many metres of wood were used in total?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "A runner must complete a race of 26.3 km and has run 9.42 km. How many kilometres are left to run?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A builder buys 32 bags of cement of 5.6 kg each. How many kilograms of cement are bought?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Three pieces of rope measure 37.8 m, 25.5 m and 3.7 m. Laid end to end, how many metres do they measure?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A tractor uses 19.3 L of fuel per hour of work. It was in the field 11.6 hours, but for 3.01 hours the engine was off. How many litres of fuel did it use?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un carpintero usó una tabla de 11,22 m y otra de 17,5 m. ¿Cuántos metros de madera usó en total?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Un corredor debe completar una carrera de 26,3 km y ya ha corrido 9,42 km. ¿Cuántos kilómetros le faltan por correr?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Un albañil compra 32 bultos de cemento de 5,6 kg cada uno. ¿Cuántos kilogramos de cemento compra?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Tres trozos de cuerda miden 37,8 m, 25,5 m y 3,7 m. Puestos uno tras otro, ¿cuántos metros miden?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Un tractor gasta 19,3 L de combustible por hora de trabajo. Estuvo 11,6 horas en el campo, pero durante 3,01 horas tuvo el motor apagado. ¿Cuántos litros de combustible gastó?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A carpenter used a board of 11.22 m and another of 17.5 m. How many metres of wood were used in total?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "A runner must complete a race of 26.3 km and has run 9.42 km. How many kilometres are left to run?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A builder buys 32 bags of cement of 5.6 kg each. How many kilograms of cement are bought?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Three pieces of rope measure 37.8 m, 25.5 m and 3.7 m. Laid end to end, how many metres do they measure?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A tractor uses 19.3 L of fuel per hour of work. It was in the field 11.6 hours, but for 3.01 hours the engine was off. How many litres of fuel did it use?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un carpintero usó una tabla de 11,22 m y otra de 17,5 m. ¿Cuántos metros de madera usó en total?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Un corredor debe completar una carrera de 26,3 km y ya ha corrido 9,42 km. ¿Cuántos kilómetros le faltan por correr?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Un albañil compra 32 bultos de cemento de 5,6 kg cada uno. ¿Cuántos kilogramos de cemento compra?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Tres trozos de cuerda miden 37,8 m, 25,5 m y 3,7 m. Puestos uno tras otro, ¿cuántos metros miden?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Un tractor gasta 19,3 L de combustible por hora de trabajo. Estuvo 11,6 horas en el campo, pero durante 3,01 horas tuvo el motor apagado. ¿Cuántos litros de combustible gastó?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A carpenter used a board of 11.22 m and another of 17.5 m. How many metres of wood were used in total?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "A runner must complete a race of 26.3 km and has run 9.42 km. How many kilometres are left to run?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A builder buys 32 bags of cement of 5.6 kg each. How many kilograms of cement are bought?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Three pieces of rope measure 37.8 m, 25.5 m and 3.7 m. Laid end to end, how many metres do they measure?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A tractor uses 19.3 L of fuel per hour of work. It was in the field 11.6 hours, but for 3.01 hours the engine was off. How many litres of fuel did it use?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un carpintero usó una tabla de 11,22 m y otra de 17,5 m. ¿Cuántos metros de madera usó en total?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Un corredor debe completar una carrera de 26,3 km y ya ha corrido 9,42 km. ¿Cuántos kilómetros le faltan por correr?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Un albañil compra 32 bultos de cemento de 5,6 kg cada uno. ¿Cuántos kilogramos de cemento compra?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Tres trozos de cuerda miden 37,8 m, 25,5 m y 3,7 m. Puestos uno tras otro, ¿cuántos metros miden?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Un tractor gasta 19,3 L de combustible por hora de trabajo. Estuvo 11,6 horas en el campo, pero durante 3,01 horas tuvo el motor apagado. ¿Cuántos litros de combustible gastó?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "In a survey of 250 students, 10% prefer music to sport. How many students prefer music?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "A pair of shoes costs $22,000 and has a 5% discount. How much money is saved?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "In a town of 40 families, 28 have a car. What percentage of the families have a car?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "After a 20% discount, a jacket costs $362,400. What was its price before the discount?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A shop takes 20% off a backpack that costs $1,660,000, and then a further 10% off the new price. What is the final price?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "En una encuesta a 250 estudiantes, el 10 % prefiere la música al deporte. ¿Cuántos estudiantes prefieren la música?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Un par de zapatos cuesta $22.000 y tiene un descuento del 5 %. ¿Cuánto dinero se ahorra?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "En un pueblo de 40 familias, 28 tienen carro. ¿Qué porcentaje de las familias tiene carro?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Después de un descuento del 20 %, una chaqueta cuesta $362.400. ¿Cuál era su precio antes del descuento?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Una tienda rebaja un 20 % a un morral que cuesta $1.660.000, y luego otro 10 % sobre el nuevo precio. ¿Cuál es el precio final?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "In a survey of 250 students, 10% prefer music to sport. How many students prefer music?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "A pair of shoes costs $22,000 and has a 5% discount. How much money is saved?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "In a town of 40 families, 28 have a car. What percentage of the families have a car?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "After a 20% discount, a jacket costs $362,400. What was its price before the discount?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A shop takes 20% off a backpack that costs $1,660,000, and then a further 10% off the new price. What is the final price?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "En una encuesta a 250 estudiantes, el 10 % prefiere la música al deporte. ¿Cuántos estudiantes prefieren la música?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Un par de zapatos cuesta $22.000 y tiene un descuento del 5 %. ¿Cuánto dinero se ahorra?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "En un pueblo de 40 familias, 28 tienen carro. ¿Qué porcentaje de las familias tiene carro?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Después de un descuento del 20 %, una chaqueta cuesta $362.400. ¿Cuál era su precio antes del descuento?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Una tienda rebaja un 20 % a un morral que cuesta $1.660.000, y luego otro 10 % sobre el nuevo precio. ¿Cuál es el precio final?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "In a survey of 250 students, 10% prefer music to sport. How many students prefer music?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "A pair of shoes costs $22,000 and has a 5% discount. How much money is saved?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "In a town of 40 families, 28 have a car. What percentage of the families have a car?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "After a 20% discount, a jacket costs $362,400. What was its price before the discount?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A shop takes 20% off a backpack that costs $1,660,000, and then a further 10% off the new price. What is the final price?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "En una encuesta a 250 estudiantes, el 10 % prefiere la música al deporte. ¿Cuántos estudiantes prefieren la música?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Un par de zapatos cuesta $22.000 y tiene un descuento del 5 %. ¿Cuánto dinero se ahorra?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "En un pueblo de 40 familias, 28 tienen carro. ¿Qué porcentaje de las familias tiene carro?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Después de un descuento del 20 %, una chaqueta cuesta $362.400. ¿Cuál era su precio antes del descuento?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Una tienda rebaja un 20 % a un morral que cuesta $1.660.000, y luego otro 10 % sobre el nuevo precio. ¿Cuál es el precio final?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "1 vara = 3 Castilian feet = 4 cuartas = 36 Castilian inches. How many Castilian feet are 15 varas?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Convert 2 varas to metres, using 1 vara = 0.8359 m.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "In the old Castilian system, 1 Castilian foot = 0.2786 m. How many metres are 30 Castilian feet?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Two towns are 5 leguas apart. Using 1 legua = 5000 varas and 1 vara = 0.8359 m, how far apart are they in kilometres?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Convert 10 leguas and 4926 varas to kilometres, knowing that 1 legua = 5000 varas and 1 vara = 0.8359 m.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "1 vara = 3 pies = 4 cuartas = 36 pulgadas. ¿Cuántos pies hay en 15 varas?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Convierte 2 varas a metros, sabiendo que 1 vara = 0,8359 m.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "En el antiguo sistema de Castilla, 1 pie = 0,2786 m. ¿Cuántos metros son 30 pies?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Dos pueblos están a 5 leguas de distancia. Con 1 legua = 5000 varas y 1 vara = 0,8359 m, ¿a cuántos kilómetros están?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Convierte 10 leguas y 4926 varas a kilómetros, sabiendo que 1 legua = 5000 varas y 1 vara = 0,8359 m.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "1 vara = 3 Castilian feet = 4 cuartas = 36 Castilian inches. How many Castilian feet are 15 varas?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Convert 2 varas to metres, using 1 vara = 0.8359 m.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "In the old Castilian system, 1 Castilian foot = 0.2786 m. How many metres are 30 Castilian feet?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Two towns are 5 leguas apart. Using 1 legua = 5000 varas and 1 vara = 0.8359 m, how far apart are they in kilometres?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Convert 10 leguas and 4926 varas to kilometres, knowing that 1 legua = 5000 varas and 1 vara = 0.8359 m.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "1 vara = 3 pies = 4 cuartas = 36 pulgadas. ¿Cuántos pies hay en 15 varas?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Convierte 2 varas a metros, sabiendo que 1 vara = 0,8359 m.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "En el antiguo sistema de Castilla, 1 pie = 0,2786 m. ¿Cuántos metros son 30 pies?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Dos pueblos están a 5 leguas de distancia. Con 1 legua = 5000 varas y 1 vara = 0,8359 m, ¿a cuántos kilómetros están?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Convierte 10 leguas y 4926 varas a kilómetros, sabiendo que 1 legua = 5000 varas y 1 vara = 0,8359 m.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "1 vara = 3 Castilian feet = 4 cuartas = 36 Castilian inches. How many Castilian feet are 15 varas?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Convert 2 varas to metres, using 1 vara = 0.8359 m.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "In the old Castilian system, 1 Castilian foot = 0.2786 m. How many metres are 30 Castilian feet?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Two towns are 5 leguas apart. Using 1 legua = 5000 varas and 1 vara = 0.8359 m, how far apart are they in kilometres?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Convert 10 leguas and 4926 varas to kilometres, knowing that 1 legua = 5000 varas and 1 vara = 0.8359 m.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "1 vara = 3 pies = 4 cuartas = 36 pulgadas. ¿Cuántos pies hay en 15 varas?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Convierte 2 varas a metros, sabiendo que 1 vara = 0,8359 m.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "En el antiguo sistema de Castilla, 1 pie = 0,2786 m. ¿Cuántos metros son 30 pies?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Dos pueblos están a 5 leguas de distancia. Con 1 legua = 5000 varas y 1 vara = 0,8359 m, ¿a cuántos kilómetros están?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Convierte 10 leguas y 4926 varas a kilómetros, sabiendo que 1 legua = 5000 varas y 1 vara = 0,8359 m.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "multi-select",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Select the variables that describe a quality or category.",
+      "tries": 2,
+      "steps": 10
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "multi-select",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Which of these variables are qualitative ordinal? Select all that apply.",
+      "tries": 2,
+      "steps": 11
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "multi-select",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Which of these variables are qualitative nominal? Select all that apply.",
+      "tries": 2,
+      "steps": 10
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "multi-select",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Selecciona las variables que describen una cualidad o categoría.",
+      "tries": 2,
+      "steps": 10
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "multi-select",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Cuáles de estas variables son cualitativas ordinales? Elige todas las que correspondan.",
+      "tries": 2,
+      "steps": 11
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "multi-select",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuáles de estas variables son cualitativas nominales? Elige todas las que correspondan.",
+      "tries": 2,
+      "steps": 10
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "match",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A survey records these variables. Pair each one with its kind.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "match",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Match each variable with its kind.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "match",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Match each variable with its kind.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "match",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Una encuesta registra estas variables. Relaciona cada una con su tipo.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "match",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Une cada variable con su tipo.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "match",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Une cada variable con su tipo.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "What is the value of this sum?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Replace i by each whole number from the lower to the upper limit and add the results:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Evaluate the sum:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "What is the value of this sum?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "What is the value of this sum?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuál es el valor de esta sumatoria?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Reemplaza i por cada número entero desde el límite inferior hasta el superior y suma los resultados:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Calcula la sumatoria:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Cuál es el valor de esta sumatoria?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Cuál es el valor de esta sumatoria?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "What is the value of this sum?",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Replace i by each whole number from the lower to the upper limit and add the results:",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Evaluate the sum:",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "What is the value of this sum?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "What is the value of this sum?",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuál es el valor de esta sumatoria?",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Reemplaza i por cada número entero desde el límite inferior hasta el superior y suma los resultados:",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Calcula la sumatoria:",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Cuál es el valor de esta sumatoria?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Cuál es el valor de esta sumatoria?",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "What is the value of this sum?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Replace i by each whole number from the lower to the upper limit and add the results:",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Evaluate the sum:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "What is the value of this sum?",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "What is the value of this sum?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuál es el valor de esta sumatoria?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Reemplaza i por cada número entero desde el límite inferior hasta el superior y suma los resultados:",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Calcula la sumatoria:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Cuál es el valor de esta sumatoria?",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Cuál es el valor de esta sumatoria?",
+      "tries": 2,
+      "steps": 3
+    }
+  ],
+  "scope": {
+    "all": false,
+    "reason": "6 exercise(s) changed or new since c9c2157",
+    "base": "c9c21570b8a02449c134a9ad7cbc5e85316b765a",
+    "check": [
+      "decimals.word-problems",
+      "decimals.words-to-number",
+      "measurement.castilla-length",
+      "proportionality.percent-problems",
+      "statistics.summation",
+      "statistics.variable-types"
+    ],
+    "skipped": [
+      "numeration.roman-to-arabic",
+      "numeration.arabic-to-roman",
+      "numeration.binary-to-decimal",
+      "numeration.decimal-to-binary",
+      "numeration.base-to-decimal",
+      "sets.extension-to-comprehension",
+      "sets.comprehension-to-extension",
+      "sets.cardinality",
+      "sets.membership",
+      "sets.inclusion",
+      "sets.operations",
+      "sets.venn-problems",
+      "integers.add-subtract",
+      "integers.multiply-divide",
+      "integers.order-of-operations",
+      "integers.long-multiplication",
+      "integers.compare",
+      "integers.absolute-value",
+      "integers.divisibility",
+      "integers.division-remainder",
+      "integers.multiples",
+      "integers.divisors",
+      "integers.primes",
+      "integers.prime-factorization",
+      "integers.gcd",
+      "integers.lcm",
+      "integers.powers",
+      "integers.roots",
+      "integers.logarithms",
+      "fractions.equivalent",
+      "fractions.simplify",
+      "fractions.compare",
+      "fractions.mixed-numbers",
+      "fractions.proper-improper",
+      "fractions.like-unlike",
+      "fractions.add-subtract",
+      "fractions.multiply",
+      "fractions.divide",
+      "fractions.powers-roots",
+      "fractions.order-of-operations",
+      "fractions.word-problems",
+      "decimals.fraction-to-decimal",
+      "decimals.decimal-to-fraction",
+      "decimals.place-value",
+      "decimals.compare",
+      "decimals.rounding",
+      "decimals.add-subtract",
+      "decimals.powers-of-ten",
+      "decimals.multiply",
+      "decimals.divide",
+      "decimals.unit-price",
+      "algebra.one-step-equations",
+      "algebra.linear-equations",
+      "proportionality.direct",
+      "proportionality.inverse",
+      "proportionality.compound",
+      "measurement.metric-length",
+      "measurement.imperial-length",
+      "measurement.metric-prefixes",
+      "geometry.pythagorean",
+      "geometry.triangle-area",
+      "geometry.quadrilateral-area",
+      "geometry.circle-area",
+      "geometry.circumference",
+      "geometry.slope-two-points",
+      "geometry.distance-two-points",
+      "statistics.central-tendency",
+      "statistics.mean-median-mode",
+      "statistics.geometric-mean",
+      "statistics.harmonic-mean",
+      "statistics.quadratic-mean",
+      "statistics.range",
+      "probability.simple-events",
+      "combinatorics.combinations",
+      "combinatorics.permutations"
+    ]
+  }
+}
