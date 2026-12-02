@@ -1,0 +1,1988 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L0/golden/1/open",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.p2f.2",
+      "params": {
+        "p": 50
+      }
+    },
+    "params": {
+      "direction": "to-fraction",
+      "percent": "50"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 2
+      },
+      "display": "1/2",
+      "math": "\\frac{1}{2}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "fp-inverted"
+      },
+      {
+        "display": "50",
+        "math": "50",
+        "errorType": "fp-not-divided"
+      },
+      {
+        "display": "50/100",
+        "math": "\\frac{50}{100}",
+        "errorType": "fp-not-simplified"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.fp.p2f"
+      },
+      "fp-inverted": {
+        "key": "hint.fp-inverted"
+      },
+      "fp-not-divided": {
+        "key": "hint.fp-not-divided"
+      },
+      "fp-not-simplified": {
+        "key": "hint.fp-not-simplified"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.over100"
+        },
+        "math": "\\frac{50}{100}"
+      },
+      {
+        "message": {
+          "key": "fp.step.simplify",
+          "params": {
+            "g": 50
+          }
+        },
+        "math": "\\frac{50}{100}=\\frac{1}{2}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L0/golden/2/open",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.f2p.3"
+    },
+    "math": "\\frac{1}{2}",
+    "params": {
+      "direction": "to-percent",
+      "n": 1,
+      "d": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 50,
+        "den": 1
+      },
+      "display": "50",
+      "math": "50",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "200",
+        "math": "200",
+        "errorType": "fp-inverted"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "fp-concatenated"
+      },
+      {
+        "display": "0.5",
+        "math": "0.5",
+        "errorType": "fp-not-multiplied"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.fp.f2p"
+      },
+      "fp-inverted": {
+        "key": "hint.fp-inverted"
+      },
+      "fp-concatenated": {
+        "key": "hint.fp-concatenated"
+      },
+      "fp-not-multiplied": {
+        "key": "hint.fp-not-multiplied"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.times100"
+        },
+        "math": "\\frac{1}{2}\\times 100=50"
+      },
+      {
+        "message": {
+          "key": "fp.step.percent",
+          "params": {
+            "p": 50
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L0/golden/3/open",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.f2p.3"
+    },
+    "math": "\\frac{3}{5}",
+    "params": {
+      "direction": "to-percent",
+      "n": 3,
+      "d": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 60,
+        "den": 1
+      },
+      "display": "60",
+      "math": "60",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "fp-times-ten"
+      },
+      {
+        "display": "0.6",
+        "math": "0.6",
+        "errorType": "fp-not-multiplied"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "fp-numerator"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.fp.f2p"
+      },
+      "fp-times-ten": {
+        "key": "hint.fp-times-ten"
+      },
+      "fp-not-multiplied": {
+        "key": "hint.fp-not-multiplied"
+      },
+      "fp-numerator": {
+        "key": "hint.fp-numerator"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.times100"
+        },
+        "math": "\\frac{3}{5}\\times 100=60"
+      },
+      {
+        "message": {
+          "key": "fp.step.percent",
+          "params": {
+            "p": 60
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L1/golden/1/open",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.f2p.1"
+    },
+    "math": "\\frac{9}{25}",
+    "params": {
+      "direction": "to-percent",
+      "n": 9,
+      "d": 25
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 36,
+        "den": 1
+      },
+      "display": "36",
+      "math": "36",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "fp-numerator"
+      },
+      {
+        "display": "0.36",
+        "math": "0.36",
+        "errorType": "fp-not-multiplied"
+      },
+      {
+        "display": "925",
+        "math": "925",
+        "errorType": "fp-concatenated"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.fp.f2p"
+      },
+      "fp-numerator": {
+        "key": "hint.fp-numerator"
+      },
+      "fp-not-multiplied": {
+        "key": "hint.fp-not-multiplied"
+      },
+      "fp-concatenated": {
+        "key": "hint.fp-concatenated"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.times100"
+        },
+        "math": "\\frac{9}{25}\\times 100=36"
+      },
+      {
+        "message": {
+          "key": "fp.step.percent",
+          "params": {
+            "p": 36
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L1/golden/2/open",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.p2f.1",
+      "params": {
+        "p": 35
+      }
+    },
+    "params": {
+      "direction": "to-fraction",
+      "percent": "35"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7,
+        "den": 20
+      },
+      "display": "7/20",
+      "math": "\\frac{7}{20}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "20/7",
+        "math": "\\frac{20}{7}",
+        "errorType": "fp-inverted"
+      },
+      {
+        "display": "7/2",
+        "math": "\\frac{7}{2}",
+        "errorType": "fp-over-ten"
+      },
+      {
+        "display": "35/100",
+        "math": "\\frac{35}{100}",
+        "errorType": "fp-not-simplified"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.fp.p2f"
+      },
+      "fp-inverted": {
+        "key": "hint.fp-inverted"
+      },
+      "fp-over-ten": {
+        "key": "hint.fp-over-ten"
+      },
+      "fp-not-simplified": {
+        "key": "hint.fp-not-simplified"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.over100"
+        },
+        "math": "\\frac{35}{100}"
+      },
+      {
+        "message": {
+          "key": "fp.step.simplify",
+          "params": {
+            "g": 5
+          }
+        },
+        "math": "\\frac{35}{100}=\\frac{7}{20}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L1/golden/3/open",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.f2p.2"
+    },
+    "math": "\\frac{7}{50}",
+    "params": {
+      "direction": "to-percent",
+      "n": 7,
+      "d": 50
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 14,
+        "den": 1
+      },
+      "display": "14",
+      "math": "14",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "0.14",
+        "math": "0.14",
+        "errorType": "fp-not-multiplied"
+      },
+      {
+        "display": "750",
+        "math": "750",
+        "errorType": "fp-concatenated"
+      },
+      {
+        "display": "1.4",
+        "math": "1.4",
+        "errorType": "fp-times-ten"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.fp.f2p"
+      },
+      "fp-not-multiplied": {
+        "key": "hint.fp-not-multiplied"
+      },
+      "fp-concatenated": {
+        "key": "hint.fp-concatenated"
+      },
+      "fp-times-ten": {
+        "key": "hint.fp-times-ten"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.times100"
+        },
+        "math": "\\frac{7}{50}\\times 100=14"
+      },
+      {
+        "message": {
+          "key": "fp.step.percent",
+          "params": {
+            "p": 14
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L2/golden/1/open",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.f2p.3"
+    },
+    "math": "\\frac{69}{25}",
+    "params": {
+      "direction": "to-percent",
+      "n": 69,
+      "d": 25
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 276,
+        "den": 1
+      },
+      "display": "276",
+      "math": "276",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "2.76",
+        "math": "2.76",
+        "errorType": "fp-not-multiplied"
+      },
+      {
+        "display": "6925",
+        "math": "6925",
+        "errorType": "fp-concatenated"
+      },
+      {
+        "display": "69",
+        "math": "69",
+        "errorType": "fp-numerator"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.fp.f2p"
+      },
+      "fp-not-multiplied": {
+        "key": "hint.fp-not-multiplied"
+      },
+      "fp-concatenated": {
+        "key": "hint.fp-concatenated"
+      },
+      "fp-numerator": {
+        "key": "hint.fp-numerator"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.times100"
+        },
+        "math": "\\frac{69}{25}\\times 100=276"
+      },
+      {
+        "message": {
+          "key": "fp.step.percent",
+          "params": {
+            "p": 276
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L2/golden/2/open",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.p2f.3",
+      "params": {
+        "p": 175
+      }
+    },
+    "params": {
+      "direction": "to-fraction",
+      "percent": "175"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7,
+        "den": 4
+      },
+      "display": "7/4",
+      "math": "\\frac{7}{4}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "175/100",
+        "math": "\\frac{175}{100}",
+        "errorType": "fp-not-simplified"
+      },
+      {
+        "display": "175",
+        "math": "175",
+        "errorType": "fp-not-divided"
+      },
+      {
+        "display": "4/7",
+        "math": "\\frac{4}{7}",
+        "errorType": "fp-inverted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.fp.p2f"
+      },
+      "fp-not-simplified": {
+        "key": "hint.fp-not-simplified"
+      },
+      "fp-not-divided": {
+        "key": "hint.fp-not-divided"
+      },
+      "fp-inverted": {
+        "key": "hint.fp-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.over100"
+        },
+        "math": "\\frac{175}{100}"
+      },
+      {
+        "message": {
+          "key": "fp.step.simplify",
+          "params": {
+            "g": 25
+          }
+        },
+        "math": "\\frac{175}{100}=\\frac{7}{4}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L2/golden/3/open",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.f2p.2"
+    },
+    "math": "\\frac{39}{25}",
+    "params": {
+      "direction": "to-percent",
+      "n": 39,
+      "d": 25
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 156,
+        "den": 1
+      },
+      "display": "156",
+      "math": "156",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "1.56",
+        "math": "1.56",
+        "errorType": "fp-not-multiplied"
+      },
+      {
+        "display": "15.6",
+        "math": "15.6",
+        "errorType": "fp-times-ten"
+      },
+      {
+        "display": "3925",
+        "math": "3925",
+        "errorType": "fp-concatenated"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.fp.f2p"
+      },
+      "fp-not-multiplied": {
+        "key": "hint.fp-not-multiplied"
+      },
+      "fp-times-ten": {
+        "key": "hint.fp-times-ten"
+      },
+      "fp-concatenated": {
+        "key": "hint.fp-concatenated"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.times100"
+        },
+        "math": "\\frac{39}{25}\\times 100=156"
+      },
+      {
+        "message": {
+          "key": "fp.step.percent",
+          "params": {
+            "p": 156
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L3/golden/1/open",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.f2p.3"
+    },
+    "math": "\\frac{7}{8}",
+    "params": {
+      "direction": "to-percent",
+      "n": 7,
+      "d": 8
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 175,
+        "den": 2
+      },
+      "display": "87.5",
+      "math": "87.5",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "fp-numerator"
+      },
+      {
+        "display": "78",
+        "math": "78",
+        "errorType": "fp-concatenated"
+      },
+      {
+        "display": "8.75",
+        "math": "8.75",
+        "errorType": "fp-times-ten"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.fp.f2p"
+      },
+      "fp-numerator": {
+        "key": "hint.fp-numerator"
+      },
+      "fp-concatenated": {
+        "key": "hint.fp-concatenated"
+      },
+      "fp-times-ten": {
+        "key": "hint.fp-times-ten"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.times100"
+        },
+        "math": "\\frac{7}{8}\\times 100=87.5"
+      },
+      {
+        "message": {
+          "key": "fp.step.percent",
+          "params": {
+            "p": 87.5
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L3/golden/2/open",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.f2p.1"
+    },
+    "math": "\\frac{193}{200}",
+    "params": {
+      "direction": "to-percent",
+      "n": 193,
+      "d": 200
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 193,
+        "den": 2
+      },
+      "display": "96.5",
+      "math": "96.5",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "193200",
+        "math": "193200",
+        "errorType": "fp-concatenated"
+      },
+      {
+        "display": "193",
+        "math": "193",
+        "errorType": "fp-numerator"
+      },
+      {
+        "display": "9.65",
+        "math": "9.65",
+        "errorType": "fp-times-ten"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.fp.f2p"
+      },
+      "fp-concatenated": {
+        "key": "hint.fp-concatenated"
+      },
+      "fp-numerator": {
+        "key": "hint.fp-numerator"
+      },
+      "fp-times-ten": {
+        "key": "hint.fp-times-ten"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.times100"
+        },
+        "math": "\\frac{193}{200}\\times 100=96.5"
+      },
+      {
+        "message": {
+          "key": "fp.step.percent",
+          "params": {
+            "p": 96.5
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L3/golden/3/open",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.f2p.2"
+    },
+    "math": "\\frac{23}{40}",
+    "params": {
+      "direction": "to-percent",
+      "n": 23,
+      "d": 40
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 115,
+        "den": 2
+      },
+      "display": "57.5",
+      "math": "57.5",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "2340",
+        "math": "2340",
+        "errorType": "fp-concatenated"
+      },
+      {
+        "display": "23",
+        "math": "23",
+        "errorType": "fp-numerator"
+      },
+      {
+        "display": "5.75",
+        "math": "5.75",
+        "errorType": "fp-times-ten"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.fp.f2p"
+      },
+      "fp-concatenated": {
+        "key": "hint.fp-concatenated"
+      },
+      "fp-numerator": {
+        "key": "hint.fp-numerator"
+      },
+      "fp-times-ten": {
+        "key": "hint.fp-times-ten"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.times100"
+        },
+        "math": "\\frac{23}{40}\\times 100=57.5"
+      },
+      {
+        "message": {
+          "key": "fp.step.percent",
+          "params": {
+            "p": 57.5
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L4/golden/1/open",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.f2p.round.2"
+    },
+    "math": "\\frac{1}{3}",
+    "params": {
+      "direction": "to-percent",
+      "n": 1,
+      "d": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 333,
+        "den": 10
+      },
+      "display": "33.3",
+      "math": "33.3",
+      "equivalence": "decimal",
+      "tolerance": 0.05,
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "300",
+        "math": "300",
+        "errorType": "fp-inverted"
+      },
+      {
+        "display": "3.3",
+        "math": "3.3",
+        "errorType": "fp-times-ten"
+      },
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "fp-numerator"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.fp.f2p"
+      },
+      "fp-inverted": {
+        "key": "hint.fp-inverted"
+      },
+      "fp-times-ten": {
+        "key": "hint.fp-times-ten"
+      },
+      "fp-numerator": {
+        "key": "hint.fp-numerator"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.times100"
+        },
+        "math": "\\frac{1}{3}\\times 100=\\frac{100}{3}\\approx 33.3"
+      },
+      {
+        "message": {
+          "key": "fp.step.rounded",
+          "params": {
+            "p": 33.3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L4/golden/2/open",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.f2p.round.1"
+    },
+    "math": "\\frac{2}{7}",
+    "params": {
+      "direction": "to-percent",
+      "n": 2,
+      "d": 7
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 143,
+        "den": 5
+      },
+      "display": "28.6",
+      "math": "28.6",
+      "equivalence": "decimal",
+      "tolerance": 0.05,
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "27",
+        "math": "27",
+        "errorType": "fp-concatenated"
+      },
+      {
+        "display": "2.9",
+        "math": "2.9",
+        "errorType": "fp-times-ten"
+      },
+      {
+        "display": "0.3",
+        "math": "0.3",
+        "errorType": "fp-not-multiplied"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.fp.f2p"
+      },
+      "fp-concatenated": {
+        "key": "hint.fp-concatenated"
+      },
+      "fp-times-ten": {
+        "key": "hint.fp-times-ten"
+      },
+      "fp-not-multiplied": {
+        "key": "hint.fp-not-multiplied"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.times100"
+        },
+        "math": "\\frac{2}{7}\\times 100=\\frac{200}{7}\\approx 28.6"
+      },
+      {
+        "message": {
+          "key": "fp.step.rounded",
+          "params": {
+            "p": 28.6
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L4/golden/3/open",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.f2p.round.2"
+    },
+    "math": "\\frac{5}{7}",
+    "params": {
+      "direction": "to-percent",
+      "n": 5,
+      "d": 7
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 357,
+        "den": 5
+      },
+      "display": "71.4",
+      "math": "71.4",
+      "equivalence": "decimal",
+      "tolerance": 0.05,
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "fp-numerator"
+      },
+      {
+        "display": "7.1",
+        "math": "7.1",
+        "errorType": "fp-times-ten"
+      },
+      {
+        "display": "57",
+        "math": "57",
+        "errorType": "fp-concatenated"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.fp.f2p"
+      },
+      "fp-numerator": {
+        "key": "hint.fp-numerator"
+      },
+      "fp-times-ten": {
+        "key": "hint.fp-times-ten"
+      },
+      "fp-concatenated": {
+        "key": "hint.fp-concatenated"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.times100"
+        },
+        "math": "\\frac{5}{7}\\times 100=\\frac{500}{7}\\approx 71.4"
+      },
+      {
+        "message": {
+          "key": "fp.step.rounded",
+          "params": {
+            "p": 71.4
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L0/golden/1/match",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "match",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.match.2"
+    },
+    "params": {
+      "kind": "match",
+      "fractions": [
+        "1/5",
+        "1/4",
+        "1/2",
+        "3/5"
+      ],
+      "percents": [
+        "25",
+        "20",
+        "60",
+        "50",
+        "2"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "1/5",
+          "math": "\\frac{1}{5}"
+        },
+        {
+          "display": "1/4",
+          "math": "\\frac{1}{4}"
+        },
+        {
+          "display": "1/2",
+          "math": "\\frac{1}{2}"
+        },
+        {
+          "display": "3/5",
+          "math": "\\frac{3}{5}"
+        }
+      ],
+      "right": [
+        {
+          "display": "25 %",
+          "math": "25\\,\\%"
+        },
+        {
+          "display": "20 %",
+          "math": "20\\,\\%"
+        },
+        {
+          "display": "60 %",
+          "math": "60\\,\\%"
+        },
+        {
+          "display": "50 %",
+          "math": "50\\,\\%"
+        },
+        {
+          "display": "2 %",
+          "math": "2\\,\\%"
+        }
+      ],
+      "pairs": [
+        1,
+        0,
+        3,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fp.f2p"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.each"
+        }
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{1}{5}\\times 100=20\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{1}{4}\\times 100=25\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{1}{2}\\times 100=50\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{3}{5}\\times 100=60\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.decoy"
+        },
+        "math": "2\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L1/golden/1/match",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "match",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.match.2"
+    },
+    "params": {
+      "kind": "match",
+      "fractions": [
+        "8/25",
+        "9/25",
+        "7/20",
+        "16/25"
+      ],
+      "percents": [
+        "35",
+        "36",
+        "32",
+        "6.4",
+        "64"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "8/25",
+          "math": "\\frac{8}{25}"
+        },
+        {
+          "display": "9/25",
+          "math": "\\frac{9}{25}"
+        },
+        {
+          "display": "7/20",
+          "math": "\\frac{7}{20}"
+        },
+        {
+          "display": "16/25",
+          "math": "\\frac{16}{25}"
+        }
+      ],
+      "right": [
+        {
+          "display": "35 %",
+          "math": "35\\,\\%"
+        },
+        {
+          "display": "36 %",
+          "math": "36\\,\\%"
+        },
+        {
+          "display": "32 %",
+          "math": "32\\,\\%"
+        },
+        {
+          "display": "6.4 %",
+          "math": "6.4\\,\\%"
+        },
+        {
+          "display": "64 %",
+          "math": "64\\,\\%"
+        }
+      ],
+      "pairs": [
+        2,
+        1,
+        0,
+        4
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fp.f2p"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.each"
+        }
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{8}{25}\\times 100=32\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{9}{25}\\times 100=36\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{7}{20}\\times 100=35\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{16}{25}\\times 100=64\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.decoy"
+        },
+        "math": "6.4\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L2/golden/1/match",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "match",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.match.2"
+    },
+    "params": {
+      "kind": "match",
+      "fractions": [
+        "69/25",
+        "1/2",
+        "1/50",
+        "33/50"
+      ],
+      "percents": [
+        "2",
+        "66",
+        "6.6",
+        "50",
+        "276"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "69/25",
+          "math": "\\frac{69}{25}"
+        },
+        {
+          "display": "1/2",
+          "math": "\\frac{1}{2}"
+        },
+        {
+          "display": "1/50",
+          "math": "\\frac{1}{50}"
+        },
+        {
+          "display": "33/50",
+          "math": "\\frac{33}{50}"
+        }
+      ],
+      "right": [
+        {
+          "display": "2 %",
+          "math": "2\\,\\%"
+        },
+        {
+          "display": "66 %",
+          "math": "66\\,\\%"
+        },
+        {
+          "display": "6.6 %",
+          "math": "6.6\\,\\%"
+        },
+        {
+          "display": "50 %",
+          "math": "50\\,\\%"
+        },
+        {
+          "display": "276 %",
+          "math": "276\\,\\%"
+        }
+      ],
+      "pairs": [
+        4,
+        3,
+        0,
+        1
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fp.f2p"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.each"
+        }
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{69}{25}\\times 100=276\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{1}{2}\\times 100=50\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{1}{50}\\times 100=2\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{33}{50}\\times 100=66\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.decoy"
+        },
+        "math": "6.6\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L3/golden/1/match",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "match",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.match.1"
+    },
+    "params": {
+      "kind": "match",
+      "fractions": [
+        "1/8",
+        "389/400",
+        "3/16",
+        "3/8"
+      ],
+      "percents": [
+        "97.25",
+        "37.5",
+        "12.5",
+        "18.75",
+        "3.75"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "1/8",
+          "math": "\\frac{1}{8}"
+        },
+        {
+          "display": "389/400",
+          "math": "\\frac{389}{400}"
+        },
+        {
+          "display": "3/16",
+          "math": "\\frac{3}{16}"
+        },
+        {
+          "display": "3/8",
+          "math": "\\frac{3}{8}"
+        }
+      ],
+      "right": [
+        {
+          "display": "97.25 %",
+          "math": "97.25\\,\\%"
+        },
+        {
+          "display": "37.5 %",
+          "math": "37.5\\,\\%"
+        },
+        {
+          "display": "12.5 %",
+          "math": "12.5\\,\\%"
+        },
+        {
+          "display": "18.75 %",
+          "math": "18.75\\,\\%"
+        },
+        {
+          "display": "3.75 %",
+          "math": "3.75\\,\\%"
+        }
+      ],
+      "pairs": [
+        2,
+        0,
+        3,
+        1
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fp.f2p"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.each"
+        }
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{1}{8}\\times 100=12.5\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{389}{400}\\times 100=97.25\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{3}{16}\\times 100=18.75\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{3}{8}\\times 100=37.5\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.decoy"
+        },
+        "math": "3.75\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.fraction-percent/L4/golden/1/match",
+    "generator": "proportionality.fraction-percent",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "match",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "fractions",
+      "conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.RP.A.3.C"
+    ],
+    "prompt": {
+      "key": "fp.match.1"
+    },
+    "params": {
+      "kind": "match",
+      "fractions": [
+        "3/40",
+        "3/8",
+        "99/200",
+        "93/200"
+      ],
+      "percents": [
+        "37.5",
+        "7.5",
+        "3.75",
+        "49.5",
+        "46.5"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "3/40",
+          "math": "\\frac{3}{40}"
+        },
+        {
+          "display": "3/8",
+          "math": "\\frac{3}{8}"
+        },
+        {
+          "display": "99/200",
+          "math": "\\frac{99}{200}"
+        },
+        {
+          "display": "93/200",
+          "math": "\\frac{93}{200}"
+        }
+      ],
+      "right": [
+        {
+          "display": "37.5 %",
+          "math": "37.5\\,\\%"
+        },
+        {
+          "display": "7.5 %",
+          "math": "7.5\\,\\%"
+        },
+        {
+          "display": "3.75 %",
+          "math": "3.75\\,\\%"
+        },
+        {
+          "display": "49.5 %",
+          "math": "49.5\\,\\%"
+        },
+        {
+          "display": "46.5 %",
+          "math": "46.5\\,\\%"
+        }
+      ],
+      "pairs": [
+        1,
+        0,
+        3,
+        4
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.fp.f2p"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "fp.step.each"
+        }
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{3}{40}\\times 100=7.5\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{3}{8}\\times 100=37.5\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{99}{200}\\times 100=49.5\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.pair"
+        },
+        "math": "\\frac{93}{200}\\times 100=46.5\\,\\%"
+      },
+      {
+        "message": {
+          "key": "fp.step.decoy"
+        },
+        "math": "3.75\\,\\%"
+      }
+    ]
+  }
+]

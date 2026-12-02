@@ -136,7 +136,14 @@ export function checkInvariants(inst: ExerciseInstance, catalog?: Catalog): stri
   if (inst.solution.length === 0) bad("no worked solution");
   for (const d of untranslatedDisplays(inst)) bad(`display text "${d}" is a word but has no displayMessage, so it cannot be translated`);
   if (catalog) {
-    for (const ref of messageRefs(inst)) if (!catalog.has(ref.key)) bad(`message key "${ref.key}" missing from catalog`);
+    for (const ref of messageRefs(inst)) {
+      if (!catalog.has(ref.key)) {
+        bad(`message key "${ref.key}" missing from catalog`);
+        continue;
+      }
+      // A decimal param reaches the message as localized text, so "{x, number}" would print NaN: use "{x}".
+      for (const loc of catalog.localesAvailable()) if (catalog.t(ref, loc).includes("NaN")) bad(`message "${ref.key}" renders NaN in ${loc}`);
+    }
   }
   return problems;
 }
