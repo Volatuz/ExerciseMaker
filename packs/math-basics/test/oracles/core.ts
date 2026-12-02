@@ -263,9 +263,14 @@ function kth(xs: number[], k: number): number {
 }
 
 export const centralOracle: Oracle = (inst) => {
-  const p = inst.params as { kind: string; data: number[]; mean?: number };
-  const xs = p.data;
-  if (!Array.isArray(xs) || xs.some((x) => !Number.isInteger(x) || x <= 0)) return "data must be positive integers";
+  const p = inst.params as { kind: string; data: number[]; mean?: number; places?: number };
+  // Levels 3 and 4 give measurements with `places` decimals: work in whole units of 10^-places, then scale back.
+  if ((p.places !== undefined) !== inst.level >= 3) return "decimal data belongs to levels 3 and 4 only";
+  const unit = 10 ** (p.places ?? 0);
+  if (!Array.isArray(p.data) || p.data.some((x) => Math.abs(x * unit - Math.round(x * unit)) > 1e-9)) return `data must have at most ${p.places ?? 0} decimals`;
+  const xs = p.data.map((x) => Math.round(x * unit));
+  const mean = p.mean === undefined ? undefined : p.mean * unit;
+  if (xs.some((x) => !Number.isInteger(x) || x <= 0)) return "data must be positive";
   const total = xs.reduce((a, b) => a + b, 0);
   let expected: Q;
   switch (p.kind) {
@@ -286,10 +291,10 @@ export const centralOracle: Oracle = (inst) => {
       break;
     }
     case "missing": {
-      if (!Number.isInteger(p.mean)) return "missing: mean must be an integer";
+      if (mean === undefined || Math.abs(mean - Math.round(mean)) > 1e-9) return "missing: mean must be a whole number of units";
       // brute force: the unique positive value v with (total + v) / (n + 1) = mean
       let found: number | null = null;
-      for (let v = 1; v <= 1000; v++) if ((total + v) === p.mean! * (xs.length + 1)) found = v;
+      for (let v = 1; v <= 1000 * unit; v++) if (total + v === Math.round(mean) * (xs.length + 1)) found = v;
       if (found === null) return "missing: no positive value gives that mean";
       expected = q(found);
       break;
@@ -297,7 +302,8 @@ export const centralOracle: Oracle = (inst) => {
     default:
       return `unknown kind ${p.kind}`;
   }
-  if (expected[1] !== 1) return `answer ${expected[0]}/${expected[1]} is not an integer`;
+  if (unit === 1 && expected[1] !== 1) return `answer ${expected[0]}/${expected[1]} is not an integer`;
+  if (unit !== 1) expected = qdiv(expected, q(unit));
   if (inst.answer.kind !== "rational" || !qeq([inst.answer.value.num, inst.answer.value.den], expected)) return `answer != recomputed ${expected[0]}`;
   for (const d of inst.distractors) if (qeq(parseQ(d.display), expected)) return `distractor ${d.display} equals the answer`;
   return null;

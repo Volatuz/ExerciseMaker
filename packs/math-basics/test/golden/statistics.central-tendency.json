@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.descriptive",
     "tags": [
@@ -96,7 +96,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.descriptive",
     "tags": [
@@ -186,7 +186,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.descriptive",
     "tags": [
@@ -275,7 +275,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.descriptive",
     "tags": [
@@ -369,7 +369,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.descriptive",
     "tags": [
@@ -457,7 +457,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.descriptive",
     "tags": [
@@ -545,7 +545,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.descriptive",
     "tags": [
@@ -638,7 +638,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.descriptive",
     "tags": [
@@ -728,7 +728,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.descriptive",
     "tags": [
@@ -810,6 +810,606 @@
           }
         },
         "math": "\\bar{x}=\\frac{93+38+33+67+13+12+81+79}{8}=\\frac{416}{8}=52"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.central-tendency/L3/golden/1/open",
+    "generator": "statistics.central-tendency",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5",
+      "US.CCSS.6.SP.A.3"
+    ],
+    "prompt": {
+      "key": "central.prompt.missing.3",
+      "params": {
+        "data": "58.87; 49.64; 92; 61.69; 62.56; 2.18; 63.72; 11.66; 45.55",
+        "n": 10,
+        "mean": "51.87"
+      }
+    },
+    "params": {
+      "kind": "missing",
+      "data": [
+        58.87,
+        49.64,
+        92,
+        61.69,
+        62.56,
+        2.18,
+        63.72,
+        11.66,
+        45.55
+      ],
+      "places": 2,
+      "mean": 51.87
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7083,
+        "den": 100
+      },
+      "display": "70.83",
+      "math": "70.83",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "51.87",
+        "math": "51.87",
+        "errorType": "used-mean"
+      },
+      {
+        "display": "518.7",
+        "math": "518.7",
+        "errorType": "total-not-missing"
+      },
+      {
+        "display": "18.96",
+        "math": "18.96",
+        "errorType": "wrong-count"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.central.missing"
+      },
+      "used-mean": {
+        "key": "hint.used-mean"
+      },
+      "total-not-missing": {
+        "key": "hint.total-not-missing"
+      },
+      "wrong-count": {
+        "key": "hint.wrong-count"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.missing.total",
+          "params": {
+            "n": 10,
+            "mean": "51.87"
+          }
+        },
+        "math": "10\\cdot 51.87=518.7"
+      },
+      {
+        "message": {
+          "key": "central.step.missing.subtract"
+        },
+        "math": "518.7-447.87=70.83"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.central-tendency/L3/golden/2/open",
+    "generator": "statistics.central-tendency",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5",
+      "US.CCSS.6.SP.A.3"
+    ],
+    "prompt": {
+      "key": "central.prompt.missing.3",
+      "params": {
+        "data": "33.53; 27.25; 47.57; 54.17; 22.95; 39.65; 25.08",
+        "n": 8,
+        "mean": "35.87"
+      }
+    },
+    "params": {
+      "kind": "missing",
+      "data": [
+        33.53,
+        27.25,
+        47.57,
+        54.17,
+        22.95,
+        39.65,
+        25.08
+      ],
+      "places": 2,
+      "mean": 35.87
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 919,
+        "den": 25
+      },
+      "display": "36.76",
+      "math": "36.76",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.89",
+        "math": "0.89",
+        "errorType": "wrong-count"
+      },
+      {
+        "display": "35.87",
+        "math": "35.87",
+        "errorType": "used-mean"
+      },
+      {
+        "display": "286.96",
+        "math": "286.96",
+        "errorType": "total-not-missing"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.central.missing"
+      },
+      "wrong-count": {
+        "key": "hint.wrong-count"
+      },
+      "used-mean": {
+        "key": "hint.used-mean"
+      },
+      "total-not-missing": {
+        "key": "hint.total-not-missing"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.missing.total",
+          "params": {
+            "n": 8,
+            "mean": "35.87"
+          }
+        },
+        "math": "8\\cdot 35.87=286.96"
+      },
+      {
+        "message": {
+          "key": "central.step.missing.subtract"
+        },
+        "math": "286.96-250.2=36.76"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.central-tendency/L3/golden/3/open",
+    "generator": "statistics.central-tendency",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5",
+      "US.CCSS.6.SP.A.3"
+    ],
+    "prompt": {
+      "key": "central.prompt.missing.1",
+      "params": {
+        "data": "95.54; 3.37; 70.35; 70.62; 3.63; 18.59; 29.76; 72.66; 29.43",
+        "n": 10,
+        "mean": "41.01"
+      }
+    },
+    "params": {
+      "kind": "missing",
+      "data": [
+        95.54,
+        3.37,
+        70.35,
+        70.62,
+        3.63,
+        18.59,
+        29.76,
+        72.66,
+        29.43
+      ],
+      "places": 2,
+      "mean": 41.01
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 323,
+        "den": 20
+      },
+      "display": "16.15",
+      "math": "16.15",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "410.1",
+        "math": "410.1",
+        "errorType": "total-not-missing"
+      },
+      {
+        "display": "41.01",
+        "math": "41.01",
+        "errorType": "used-mean"
+      },
+      {
+        "display": "16.16",
+        "math": "16.16",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.central.missing"
+      },
+      "total-not-missing": {
+        "key": "hint.total-not-missing"
+      },
+      "used-mean": {
+        "key": "hint.used-mean"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.missing.total",
+          "params": {
+            "n": 10,
+            "mean": "41.01"
+          }
+        },
+        "math": "10\\cdot 41.01=410.1"
+      },
+      {
+        "message": {
+          "key": "central.step.missing.subtract"
+        },
+        "math": "410.1-393.95=16.15"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.central-tendency/L4/golden/1/open",
+    "generator": "statistics.central-tendency",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5",
+      "US.CCSS.6.SP.A.3"
+    ],
+    "prompt": {
+      "key": "central.prompt.median.3",
+      "params": {
+        "data": "9.592; 10.22; 17.349; 10.426; 12.19; 15.462; 6.259; 4.89; 17.469"
+      }
+    },
+    "params": {
+      "kind": "median",
+      "data": [
+        9.592,
+        10.22,
+        17.349,
+        10.426,
+        12.19,
+        15.462,
+        6.259,
+        4.89,
+        17.469
+      ],
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5213,
+        "den": 500
+      },
+      "display": "10.426",
+      "math": "10.426",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "11.1795",
+        "math": "11.1795",
+        "errorType": "midrange"
+      },
+      {
+        "display": "12.19",
+        "math": "12.19",
+        "errorType": "unsorted-median"
+      },
+      {
+        "display": "10.436",
+        "math": "10.436",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.central.median"
+      },
+      "midrange": {
+        "key": "hint.midrange"
+      },
+      "unsorted-median": {
+        "key": "hint.unsorted-median"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.sort"
+        },
+        "math": "4.89;\\ 6.259;\\ 9.592;\\ 10.22;\\ 10.426;\\ 12.19;\\ 15.462;\\ 17.349;\\ 17.469"
+      },
+      {
+        "message": {
+          "key": "central.step.median.odd",
+          "params": {
+            "position": 5
+          }
+        },
+        "math": "\\tilde{x}=10.426"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.central-tendency/L4/golden/2/open",
+    "generator": "statistics.central-tendency",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5",
+      "US.CCSS.6.SP.A.3"
+    ],
+    "prompt": {
+      "key": "central.prompt.mean.3",
+      "params": {
+        "data": "19.884; 4.49; 12.558; 13.636; 2.053; 8.115; 15.195; 7.274; 10.047; 19.99; 1.565"
+      }
+    },
+    "params": {
+      "kind": "mean",
+      "data": [
+        19.884,
+        4.49,
+        12.558,
+        13.636,
+        2.053,
+        8.115,
+        15.195,
+        7.274,
+        10.047,
+        19.99,
+        1.565
+      ],
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 10437,
+        "den": 1000
+      },
+      "display": "10.437",
+      "math": "10.437",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "9.56725",
+        "math": "9.56725",
+        "errorType": "wrong-count"
+      },
+      {
+        "display": "10.047",
+        "math": "10.047",
+        "errorType": "confused-median"
+      },
+      {
+        "display": "11.4807",
+        "math": "11.4807",
+        "errorType": "wrong-count"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.central.mean"
+      },
+      "wrong-count": {
+        "key": "hint.wrong-count"
+      },
+      "confused-median": {
+        "key": "hint.confused-median"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 11
+          }
+        },
+        "math": "\\bar{x}=\\frac{19.884+4.49+12.558+13.636+2.053+8.115+15.195+7.274+10.047+19.99+1.565}{11}=\\frac{114.807}{11}=10.437"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.central-tendency/L4/golden/3/open",
+    "generator": "statistics.central-tendency",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5",
+      "US.CCSS.6.SP.A.3"
+    ],
+    "prompt": {
+      "key": "central.prompt.median.3",
+      "params": {
+        "data": "3.887; 4.999; 19.988; 1.226; 10.67; 19.626; 13.013; 14.305; 3.503"
+      }
+    },
+    "params": {
+      "kind": "median",
+      "data": [
+        3.887,
+        4.999,
+        19.988,
+        1.226,
+        10.67,
+        19.626,
+        13.013,
+        14.305,
+        3.503
+      ],
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1067,
+        "den": 100
+      },
+      "display": "10.67",
+      "math": "10.67",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "10.607",
+        "math": "10.607",
+        "errorType": "midrange"
+      },
+      {
+        "display": "10.66",
+        "math": "10.66",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "1.067",
+        "math": "1.067",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.central.median"
+      },
+      "midrange": {
+        "key": "hint.midrange"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.sort"
+        },
+        "math": "1.226;\\ 3.503;\\ 3.887;\\ 4.999;\\ 10.67;\\ 13.013;\\ 14.305;\\ 19.626;\\ 19.988"
+      },
+      {
+        "message": {
+          "key": "central.step.median.odd",
+          "params": {
+            "position": 5
+          }
+        },
+        "math": "\\tilde{x}=10.67"
       }
     ]
   }

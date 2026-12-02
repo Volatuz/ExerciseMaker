@@ -77,6 +77,9 @@ export const divisionRemainderOracle: Oracle = (inst) => {
 export const meanMedianModeOracle: Oracle = (inst) => {
   const data = (inst.params as { data: number[] }).data;
   const n = data.length;
+  const places = [0, 0, 1, 2][inst.level] ?? 0;
+  if (data.some((x) => (String(x).split(".")[1]?.length ?? 0) > places)) return `level ${inst.level} data has at most ${places} decimals`;
+  if (places > 0 && data.every((x) => Number.isInteger(x * 10 ** (places - 1)))) return `level ${inst.level} data needs values with ${places} decimals`;
   const mean = data.reduce((s, x) => s.add(Q.of(x)), Q.of(0)).div(Q.of(n));
   const pool = [...data], ordered: number[] = [];
   while (pool.length) {
