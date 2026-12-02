@@ -1,4 +1,4 @@
-import { defineExercise, pickRationalDistractors, rat, ratLatex, ratText, rational } from "@exammaker/core";
+import { defineExercise, pickRationalDistractors, rat, ratLatex, ratText, rational, STANDARD_FORMATS } from "@exammaker/core";
 import type { Distractor, FigureSpec, InstanceBody, Rational, RationalCandidate, Rng } from "@exammaker/core";
 
 const { add, div, eq, neg, sub, toNumber } = rational;
@@ -51,6 +51,8 @@ export const slopeTwoPoints = defineExercise({
   curriculum: ["US.CCSS.8.EE.B.5", "US.CCSS.HSG-GPE.B.5"],
   description:
     "Slope of the line through two points drawn on a coordinate plane. Level 0: first quadrant, integer slope; level 1: negative coordinates, fractional slope; level 2: half-integer coordinates, horizontal and vertical lines.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const drawn = drawPoints(rng, level);
     if (!drawn) return null;

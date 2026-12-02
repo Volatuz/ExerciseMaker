@@ -1,10 +1,11 @@
 import { generate, type ExerciseDefinition } from "./define.js";
-import { LEVELS, type ExerciseInstance, type Level } from "./types.js";
+import type { ExerciseInstance, Level, ResponseFormat } from "./types.js";
 
-/** One line of an exam plan: `count` exercises from one generator at one level. */
+/** One line of an exam plan: `count` exercises from one generator at one level, answered in one format. */
 export interface ExamItem {
   generator: string;
   level: Level;
+  format: ResponseFormat;
   count: number;
 }
 
@@ -26,8 +27,8 @@ function fingerprint(inst: ExerciseInstance): string {
  * Generate every exercise of an exam plan, in plan order. Deterministic: the same definitions, items and seed
  * always give the same instances.
  *
- * Instances of one generator and level take indices 0, 1, 2, ... from a counter shared by every item with that
- * generator and level, so repeating an item adds new exercises instead of copies. Within that sequence an index
+ * Instances of one generator, level and format take indices 0, 1, 2, ... from a counter shared by every item with that
+ * generator, level and format, so repeating an item adds new exercises instead of copies. Within that sequence an index
  * whose exercise repeats an earlier one (same parameters, possibly different wording) is skipped, as long as new
  * exercises can still be found.
  */
@@ -39,17 +40,18 @@ export function assembleExam(defs: readonly ExerciseDefinition[], items: readonl
   for (const item of items) {
     const def = byId.get(item.generator);
     if (!def) throw new Error(`Unknown generator "${item.generator}"`);
-    if (!LEVELS.includes(item.level)) throw new Error(`Invalid level ${item.level} for ${item.generator}`);
+    if (!Number.isInteger(item.level) || item.level < 0 || item.level >= def.levels) throw new Error(`Invalid level ${item.level} for ${item.generator} (it has ${def.levels})`);
+    if (!def.formats.includes(item.format)) throw new Error(`${item.generator} does not support the "${item.format}" format`);
     if (!Number.isInteger(item.count) || item.count < 1 || item.count > MAX_ITEM_COUNT) {
       throw new Error(`Invalid count ${item.count} for ${item.generator} (expected 1 to ${MAX_ITEM_COUNT})`);
     }
-    const key = `${item.generator}/L${item.level}`;
+    const key = `${item.generator}/L${item.level}/${item.format}`;
     const used = seen.get(key) ?? new Set<string>();
     seen.set(key, used);
     let index = next.get(key) ?? 0;
     let budget = item.count * LOOKAHEAD_PER_EXERCISE;
     for (let made = 0; made < item.count; ) {
-      const inst = generate(def, { seed, level: item.level, index: index++ });
+      const inst = generate(def, { seed, level: item.level, format: item.format, index: index++ });
       const fp = fingerprint(inst);
       if (used.has(fp) && budget-- > 0) continue;
       used.add(fp);

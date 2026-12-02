@@ -1,4 +1,4 @@
-import { defineExercise, pickRationalDistractors, rat } from "@exammaker/core";
+import { defineExercise, pickRationalDistractors, rat, STANDARD_FORMATS } from "@exammaker/core";
 import type { InstanceBody, RationalCandidate, SolutionStep } from "@exammaker/core";
 
 /** C(n, r) with an exact multiplicative loop (every intermediate product is divisible). */
@@ -42,6 +42,8 @@ export const combinations = defineExercise({
   curriculum: ["US.CCSS.HSS-CP.B.9"],
   description:
     "Count unordered selections C(n, r). Level 0: direct notation and simple selections; level 1: larger r (symmetry) and pairs; level 2: two groups, 'at least one', polygon diagonals, and solving C(n, 2) = k for n.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const kind = rng.pick(KINDS_BY_LEVEL[level] as Kind[]);
     const variant = rng.int(1, VARIANTS[kind]);

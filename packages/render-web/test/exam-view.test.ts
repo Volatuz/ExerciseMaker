@@ -7,7 +7,7 @@ import { mount, type AppHandle } from "../src/app/mount.js";
 import { buildCatalog, generators, locales, taxonomy } from "../src/app/setup.js";
 
 const catalog = buildCatalog();
-const start: PracticeState = { generator: "geometry.slope-two-points", level: 1, seed: "7", locale: "en" };
+const start: PracticeState = { generator: "geometry.slope-two-points", level: 1, format: "choice", seed: "7", locale: "en" };
 
 let root: HTMLElement;
 let app: AppHandle;
@@ -46,12 +46,13 @@ const set = (sel: string, value: string, event = "change") => {
   e.value = value;
   e.dispatchEvent(new Event(event));
 };
-const add = (generator: string, level: number, count: number) => {
+const add = (generator: string, level: number, count: number, format?: string) => {
   const p = taxonomy.flatMap((a) => a.subtopics.map((s) => ({ area: a.id, sub: s.id, gens: s.generators }))).find((x) => x.gens.includes(generator))!;
   set("#x-area", p.area);
   set("#x-subtopic", p.sub);
   set("#x-gen", generator);
   set("#x-level", String(level));
+  if (format) set("#x-format", format);
   set("#x-count", String(count));
   $<HTMLButtonElement>("#x-add").click();
 };
@@ -82,8 +83,8 @@ describe("exam builder", () => {
     expect($("#x-add-status").textContent).toBe("Added 2 exercises.");
     const plan = app.getPlan();
     expect(plan.rows).toEqual([
-      { generator: "algebra.linear-equations", level: 2, count: 3 },
-      { generator: "statistics.range", level: 0, count: 2 },
+      { generator: "algebra.linear-equations", level: 2, count: 3, format: "choice" },
+      { generator: "statistics.range", level: 0, count: 2, format: "choice" },
     ]);
     expect(app.exam()).toEqual(assembleExam(generators, plan.rows, "1"));
     expect(sheetQuestions()).toBe(5);
@@ -97,8 +98,8 @@ describe("exam builder", () => {
     add("statistics.range", 0, 4);
     add("statistics.range", 1, 1);
     expect(app.getPlan().rows).toEqual([
-      { generator: "statistics.range", level: 0, count: 6 },
-      { generator: "statistics.range", level: 1, count: 1 },
+      { generator: "statistics.range", level: 0, count: 6, format: "choice" },
+      { generator: "statistics.range", level: 1, count: 1, format: "choice" },
     ]);
   });
 
@@ -150,8 +151,8 @@ describe("exam builder", () => {
     add("statistics.range", 1, 3);
     set("#row-2-level", "0");
     expect(app.getPlan().rows).toEqual([
-      { generator: "statistics.range", level: 0, count: 5 },
-      { generator: "algebra.linear-equations", level: 0, count: 1 },
+      { generator: "statistics.range", level: 0, count: 5, format: "choice" },
+      { generator: "algebra.linear-equations", level: 0, count: 1, format: "choice" },
     ]);
     expect(rowTitles()).toEqual(["Range", "Linear equations"]);
   });
@@ -207,7 +208,7 @@ describe("exam builder", () => {
   });
 
   it("restores a plan given at mount (a shared link)", () => {
-    const plan: ExamPlan = { rows: [{ generator: "statistics.range", level: 2, count: 3 }], seed: "s", title: "T", key: false };
+    const plan: ExamPlan = { rows: [{ generator: "statistics.range", level: 2, count: 3, format: "choice" }], seed: "s", title: "T", key: false };
     setup({ view: "exam", plan });
     expect(app.getPlan()).toEqual(plan);
     expect(sheetQuestions()).toBe(3);
@@ -216,11 +217,40 @@ describe("exam builder", () => {
   });
 
   it("is reproducible: the same plan renders identical markup", () => {
-    const plan: ExamPlan = { ...emptyPlan(), rows: [{ generator: "geometry.slope-two-points", level: 2, count: 3 }] };
+    const plan: ExamPlan = { ...emptyPlan(), rows: [{ generator: "geometry.slope-two-points", level: 2, count: 3, format: "choice" }] };
     setup({ view: "exam", plan });
     const first = root.innerHTML;
     setup({ view: "exam", plan });
     expect(root.innerHTML).toBe(first);
+  });
+});
+
+describe("exam builder answer types", () => {
+  beforeEach(() => setup());
+
+  it("keeps the picked answer type where the exercise has it, and changes a row's type", () => {
+    add("integers.divisibility", 3, 1);
+    expect(app.getPlan().rows[0]!.format).toBe("choice");
+    $<HTMLButtonElement>("#row-0-remove").click();
+    add("integers.divisibility", 3, 2, "multi-select");
+    expect(app.getPlan().rows).toEqual([{ generator: "integers.divisibility", level: 3, count: 2, format: "multi-select" }]);
+    expect([...root.querySelectorAll("#row-0-level option")].map((o) => o.getAttribute("value"))).toEqual(["0", "1", "2", "3", "4"]);
+    set("#row-0-format", "true-false");
+    expect(app.getPlan().rows).toEqual([{ generator: "integers.divisibility", level: 3, count: 2, format: "true-false" }]);
+    expect(app.exam()!.every((x) => x.format === "true-false")).toBe(true);
+    expect(hashes.at(-1)).toContain("integers.divisibility_3_2_true-false");
+  });
+
+  it("an exercise with one level and one answer type disables both pickers", () => {
+    add("statistics.mean-median-mode", 1, 1);
+    expect($<HTMLSelectElement>("#row-0-format").disabled).toBe(true);
+    expect($<HTMLSelectElement>("#x-format").disabled).toBe(true);
+    add("measurement.metric-prefixes", 0, 1);
+    expect($<HTMLSelectElement>("#row-1-level").disabled).toBe(true);
+    // Open is kept (metric prefixes have it); a typed answer type can still be changed.
+    expect(app.getPlan().rows.map((r) => r.format)).toEqual(["open", "open"]);
+    set("#row-1-format", "match");
+    expect(app.getPlan().rows.map((r) => r.format)).toEqual(["open", "match"]);
   });
 });
 
@@ -239,7 +269,7 @@ describe("Practice | Build exam switch", () => {
     expect(root.querySelector("button.choice")).not.toBeNull();
     expect(hashes.at(-1)).toBe("practice");
     $<HTMLButtonElement>(".view-switch button[data-view=exam]").click();
-    expect(app.getPlan().rows).toEqual([{ generator: "statistics.range", level: 0, count: 1 }]);
+    expect(app.getPlan().rows).toEqual([{ generator: "statistics.range", level: 0, count: 1, format: "choice" }]);
   });
 });
 

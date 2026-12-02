@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { Rng, checkAnswer, decimalSeparator, localizeDecimals, localizeLatexDecimals, parseRational, rat } from "../src/index.js";
-import type { Answer } from "../src/index.js";
+import { Rng, checkAnswer, checkMatch, checkOrder, checkParts, checkSelection, decimalSeparator, defineExercise, generate, levelsOf, localizeDecimals, localizeLatexDecimals, parseRational, rat, STANDARD_FORMATS } from "../src/index.js";
+import type { Answer, ExerciseDefinition, ValueAnswer } from "../src/index.js";
+
+type Kind<K extends Answer["kind"]> = Extract<Answer, { kind: K }>;
 
 describe("Rng", () => {
   it("is reproducible and seed-sensitive", () => {
@@ -39,28 +41,76 @@ describe("parseRational", () => {
 });
 
 describe("checkAnswer", () => {
-  const half: Answer = { kind: "rational", value: rat(1, 2), display: "1/2", equivalence: "value" };
+  const half: ValueAnswer = { kind: "rational", value: rat(1, 2), display: "1/2", equivalence: "value" };
   it("accepts equivalent forms under 'value'", () => {
     for (const r of ["1/2", "2/4", "0.5", "0,5", "\\frac{1}{2}"]) expect(checkAnswer(half, r).correct).toBe(true);
     expect(checkAnswer(half, "1/3").correct).toBe(false);
   });
   it("requires lowest terms under 'reduced'", () => {
-    const a: Answer = { ...half, equivalence: "reduced" } as Answer;
+    const a: ValueAnswer = { ...half, equivalence: "reduced" } as ValueAnswer;
     expect(checkAnswer(a, "1/2").correct).toBe(true);
     expect(checkAnswer(a, "2/4")).toEqual({ correct: false, note: "not-reduced" });
     expect(checkAnswer(a, "0.5").correct).toBe(false);
   });
   it("uses tolerance under 'decimal'", () => {
-    const a: Answer = { kind: "rational", value: rat(1, 3), display: "0.33", equivalence: "decimal", tolerance: 0.01 };
+    const a: ValueAnswer = { kind: "rational", value: rat(1, 3), display: "0.33", equivalence: "decimal", tolerance: 0.01 };
     expect(checkAnswer(a, "0.333").correct).toBe(true);
     expect(checkAnswer(a, "0.4").correct).toBe(false);
   });
   it("handles keywords and multi-part", () => {
-    const k: Answer = { kind: "keyword", accepted: ["undefined"], display: "undefined" };
+    const k: ValueAnswer = { kind: "keyword", accepted: ["undefined"], display: "undefined" };
     expect(checkAnswer(k, "  Undefined ").correct).toBe(true);
-    const m: Answer = { kind: "multi", parts: [{ label: "x", answer: half }, { label: "y", answer: k }] };
+    const m: Kind<"multi"> = { kind: "multi", parts: [{ label: { key: "x" }, answer: half }, { label: { key: "y" }, answer: k }] };
     expect(checkAnswer(m, "2/4; undefined").correct).toBe(true);
     expect(checkAnswer(m, "2/4").correct).toBe(false);
+    expect(checkParts(m, ["0.5", "  "])).toEqual([{ correct: true }, { correct: false }]);
+    expect(checkParts(m, ["1/3", "undefined"]).map((r) => r.correct)).toEqual([false, true]);
+  });
+  it("accepts a typed answer that repeats the unknown (x = 3)", () => {
+    const a = { kind: "rational", value: rat(-3), display: "x = −3", equivalence: "value" } as const;
+    for (const r of ["x = -3", "X=−3", "-3", " −3 "]) expect(checkAnswer(a, r).correct, r).toBe(true);
+    expect(checkAnswer(a, "x = 3").correct).toBe(false);
+  });
+  it("checks the written form when the answer asks for one", () => {
+    const dec = { kind: "rational", value: rat(3, 4), display: "0.75", equivalence: "value", form: "decimal" } as const;
+    expect(checkAnswer(dec, "0.75").correct).toBe(true);
+    expect(checkAnswer(dec, ",75", { locale: "es" }).correct).toBe(true);
+    expect(checkAnswer(dec, "3/4")).toEqual({ correct: false, note: "wrong-form" });
+    const mixed = { kind: "rational", value: rat(7, 3), display: "2 1/3", equivalence: "value", form: "mixed" } as const;
+    expect(checkAnswer(mixed, "2 1/3").correct).toBe(true);
+    expect(checkAnswer(mixed, "-2 1/3").correct).toBe(false);
+    expect(checkAnswer(mixed, "7/3")).toEqual({ correct: false, note: "wrong-form" });
+    expect(checkAnswer({ ...mixed, value: rat(1, 3), display: "1/3" }, "1/3").correct).toBe(true);
+    const frac = { kind: "rational", value: rat(7, 3), display: "7/3", equivalence: "value", form: "fraction" } as const;
+    expect(checkAnswer(frac, "14/6").correct).toBe(true);
+    expect(checkAnswer(frac, "2 1/3")).toEqual({ correct: false, note: "wrong-form" });
+    expect(checkAnswer({ ...frac, value: rat(4), display: "4" }, "4").correct).toBe(true);
+  });
+});
+
+describe("selection, order and match checks", () => {
+  const item = (display: string) => ({ display });
+  it("multi-select is right only with exactly the correct options", () => {
+    const a: Kind<"select"> = { kind: "select", options: [{ display: "a", correct: true }, { display: "b", correct: false, errorType: "e" }, { display: "c", correct: true }] };
+    expect(checkSelection(a, [0, 2])).toEqual({ correct: true, missed: [], wrong: [] });
+    expect(checkSelection(a, [2, 0])).toEqual({ correct: true, missed: [], wrong: [] });
+    expect(checkSelection(a, [0])).toEqual({ correct: false, missed: [2], wrong: [] });
+    expect(checkSelection(a, [0, 1, 2])).toEqual({ correct: false, missed: [], wrong: [1] });
+  });
+  it("order compares positions, and equal-looking items are interchangeable", () => {
+    const a: Kind<"order"> = { kind: "order", items: [item("3"), item("1"), item("2")], order: [1, 2, 0] };
+    expect(checkOrder(a, [1, 2, 0]).correct).toBe(true);
+    expect(checkOrder(a, [2, 1, 0])).toEqual({ correct: false, wrong: [0, 1] });
+    expect(checkOrder(a, [1, 2]).correct).toBe(false);
+    expect(checkOrder(a, [1, 1, 0]).correct).toBe(false);
+    const ties: Kind<"order"> = { kind: "order", items: [item("2"), item("1"), item("2")], order: [1, 0, 2] };
+    expect(checkOrder(ties, [1, 2, 0]).correct).toBe(true);
+  });
+  it("match checks every left item", () => {
+    const a: Kind<"match"> = { kind: "match", left: [item("1/2"), item("1/4")], right: [item("0.25"), item("0.5"), item("0.75")], pairs: [1, 0] };
+    expect(checkMatch(a, [1, 0]).correct).toBe(true);
+    expect(checkMatch(a, [1, 2])).toEqual({ correct: false, wrong: [1] });
+    expect(checkMatch(a, [null, 0])).toEqual({ correct: false, wrong: [0] });
   });
 });
 
@@ -90,7 +140,56 @@ describe("locale-aware decimals", () => {
     expect(checkAnswer(a, "3,6", { locale: "es" }).correct).toBe(false);
     const v = { kind: "rational", value: rat(1, 2), display: "1/2", equivalence: "value" } as const;
     expect(checkAnswer(v, "0,5", { locale: "es" }).correct).toBe(true);
-    expect(checkAnswer({ kind: "multi", parts: [{ label: "a", answer: a }, { label: "b", answer: v }] }, "3,5; 0,5", { locale: "es" }).correct).toBe(true);
+    expect(checkAnswer({ kind: "multi", parts: [{ label: { key: "a" }, answer: a }, { label: { key: "b" }, answer: v }] }, "3,5; 0,5", { locale: "es" }).correct).toBe(true);
     expect(parseRational("2,5", ".")).toBeNull();
+  });
+});
+
+describe("levels and formats", () => {
+  const def = (over: Partial<ExerciseDefinition> = {}) =>
+    defineExercise({
+      id: "test.formats",
+      topic: "test",
+      tags: [],
+      curriculum: [],
+      description: "",
+      levels: 4,
+      formats: [...STANDARD_FORMATS, "order"],
+      generate: ({ rng, format }) => {
+        const v = rng.int(1, 1000);
+        if (format === "order") return { prompt: { key: "p" }, params: { v }, answer: { kind: "order", items: [{ display: "2" }, { display: "1" }, { display: "3" }], order: [1, 0, 2] }, distractors: [], hints: {}, solution: [] };
+        return { prompt: { key: "p" }, params: { v }, answer: { kind: "rational", value: rat(v), display: String(v), equivalence: "value" }, distractors: [], hints: {}, solution: [] };
+      },
+      ...over,
+    });
+
+  it("declares 1 to 5 levels and known, distinct formats", () => {
+    expect(levelsOf(def())).toEqual([0, 1, 2, 3]);
+    expect(levelsOf(def({ levels: 1 }))).toEqual([0]);
+    for (const levels of [0, 6, 2.5]) expect(() => def({ levels: levels as 1 })).toThrow(/levels must be 1 to 5/);
+    expect(() => def({ formats: [] })).toThrow(/at least one/);
+    expect(() => def({ formats: ["choice", "choice"] })).toThrow(/twice/);
+    expect(() => def({ formats: ["essay" as "open"] })).toThrow(/unknown response format/);
+  });
+
+  it("generates only the levels and formats a generator declares", () => {
+    expect(generate(def(), { seed: 1, level: 3 }).levels).toBe(4);
+    expect(() => generate(def(), { seed: 1, level: 4 })).toThrow(/has 4 level/);
+    expect(() => generate(def(), { seed: 1, level: 0, format: "match" })).toThrow(/does not support/);
+  });
+
+  it("defaults to the first format; choice, open and true-false of a seed ask the same question", () => {
+    const choice = generate(def(), { seed: 7, level: 1 });
+    expect(choice.format).toBe("choice");
+    expect(choice.id).toBe("test.formats/L1/7/0");
+    const open = generate(def(), { seed: 7, level: 1, format: "open" });
+    expect(open.id).toBe("test.formats/L1/7/0/open");
+    expect({ ...open, id: choice.id, format: "choice" }).toEqual(choice);
+    expect(generate(def(), { seed: 7, level: 1, format: "order" }).answer.kind).toBe("order");
+  });
+
+  it("rejects an answer that does not fit the format", () => {
+    const wrong = def({ generate: (c) => ({ ...def().generate({ ...c, format: "choice" })! }) });
+    expect(() => generate(wrong, { seed: 1, level: 0, format: "order" })).toThrow(/"rational" answer for the "order" format/);
   });
 });

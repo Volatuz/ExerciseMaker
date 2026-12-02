@@ -1,7 +1,7 @@
-import { checkAnswer, generate, LEVELS, messageRefs } from "@exammaker/core";
+import { answerItems, checkAnswer, checkOrder, FORMAT_ANSWER_KINDS, generate, levelsOf, MAX_LEVELS, messageRefs } from "@exammaker/core";
 
 export { messageRefs };
-import type { Answer, ExerciseDefinition, ExerciseInstance, Level, MessageRef } from "@exammaker/core";
+import type { Answer, Distractor, ExerciseDefinition, ExerciseInstance, Item, Level, ResponseFormat, ValueAnswer } from "@exammaker/core";
 import type { Catalog } from "@exammaker/i18n";
 
 /**
@@ -22,6 +22,7 @@ function hasBadValue(v: unknown): boolean {
 }
 
 const stripVar = (s: string) => s.replace(/^\s*[A-Za-z]\s*=\s*/, "");
+const textKey = (s: string) => s.replace(/\s+/g, "").toLowerCase();
 
 /**
  * A display string that contains a word (3+ letters in a row) is prose, so it must come with a `displayMessage`.
@@ -29,15 +30,91 @@ const stripVar = (s: string) => s.replace(/^\s*[A-Za-z]\s*=\s*/, "");
  */
 export function untranslatedDisplays(inst: ExerciseInstance): string[] {
   const isWordy = (s: string) => /\p{L}{3,}/u.test(s);
-  const items: { display: string; displayMessage?: MessageRef }[] = [
-    ...(inst.answer.kind === "multi" ? [] : [inst.answer]),
-    ...inst.distractors,
-  ];
-  return items.filter((x) => !("displayMessage" in x && x.displayMessage) && isWordy(x.display)).map((x) => x.display);
+  const items: Item[] = [...answerItems(inst.answer), ...inst.distractors];
+  return items.filter((x) => !x.displayMessage && isWordy(x.display)).map((x) => x.display);
 }
 
 function answerDisplays(a: Answer): string[] {
-  return a.kind === "multi" ? a.parts.flatMap((p) => answerDisplays(p.answer)) : [a.display];
+  return answerItems(a).map((x) => x.display);
+}
+
+const isPermutation = (xs: readonly number[], n: number) => xs.length === n && new Set(xs).size === n && xs.every((x) => Number.isInteger(x) && x >= 0 && x < n);
+
+/** Distractors of a value answer: unique, never equal to the answer (by text and by its matcher), each with a hint. */
+function checkDistractors(inst: ExerciseInstance, answer: ValueAnswer, distractors: readonly Distractor[], bad: (m: string) => void) {
+  const seen = new Set<string>();
+  for (const d of distractors) {
+    const key = textKey(d.display);
+    if (seen.has(key)) bad(`duplicate distractor "${d.display}"`);
+    seen.add(key);
+    if (d.display === answer.display || stripVar(d.display) === stripVar(answer.display)) bad(`distractor "${d.display}" equals the answer`);
+    if (checkAnswer(answer, stripVar(d.display)).correct) bad(`distractor "${d.display}" is accepted as correct by the answer matcher`);
+    if (!inst.hints[d.errorType]) bad(`no hint for error type "${d.errorType}"`);
+  }
+}
+
+function checkUnique(items: readonly Item[], what: string, bad: (m: string) => void) {
+  const seen = new Set<string>();
+  for (const x of items) {
+    const key = x.displayMessage ? JSON.stringify(x.displayMessage) : textKey(x.display);
+    if (seen.has(key)) bad(`duplicate ${what} "${x.display}"`);
+    seen.add(key);
+  }
+}
+
+/** Format-specific rules: what the answer must look like for the student to be able to answer it. */
+function checkFormat(inst: ExerciseInstance, bad: (m: string) => void) {
+  const a = inst.answer;
+  if (!FORMAT_ANSWER_KINDS[inst.format]?.includes(a.kind)) {
+    bad(`a "${a.kind}" answer cannot be used in the "${inst.format}" format`);
+    return;
+  }
+  const noDistractors = () => inst.distractors.length && bad(`the "${inst.format}" format uses no distractors, got ${inst.distractors.length}`);
+  switch (a.kind) {
+    case "rational":
+    case "keyword":
+    case "expression":
+      // choice and true-false show the distractors; open uses them to recognise typical mistakes.
+      if (inst.format !== "open" && inst.distractors.length !== 3) bad(`expected 3 distractors, got ${inst.distractors.length}`);
+      checkDistractors(inst, a, inst.distractors, bad);
+      if (!checkAnswer(a, stripVar(a.display)).correct) bad("answer matcher rejects its own displayed answer");
+      break;
+    case "multi":
+      noDistractors();
+      if (a.parts.length < 2) bad("a multi-part answer needs at least two parts");
+      if (new Set(a.parts.map((p) => JSON.stringify(p.label))).size !== a.parts.length) bad("two parts have the same label");
+      for (const p of a.parts) if (!checkAnswer(p.answer, stripVar(p.answer.display)).correct) bad(`part "${p.label.key}" rejects its own displayed answer`);
+      break;
+    case "select": {
+      noDistractors();
+      const right = a.options.filter((o) => o.correct).length;
+      if (a.options.length < 3 || a.options.length > 8) bad(`multi-select needs 3 to 8 options, got ${a.options.length}`);
+      if (right < 1 || right === a.options.length) bad(`multi-select needs at least one correct and one wrong option (${right} of ${a.options.length} correct)`);
+      checkUnique(a.options, "option", bad);
+      for (const o of a.options) {
+        if (o.correct && o.errorType !== undefined) bad(`correct option "${o.display}" has an error type`);
+        if (!o.correct && o.errorType !== undefined && !inst.hints[o.errorType]) bad(`no hint for error type "${o.errorType}"`);
+      }
+      break;
+    }
+    case "order":
+      noDistractors();
+      if (a.items.length < 3 || a.items.length > 8) bad(`order needs 3 to 8 items, got ${a.items.length}`);
+      if (!isPermutation(a.order, a.items.length)) bad("order is not a permutation of the items");
+      else if (checkOrder(a, a.items.map((_, i) => i)).correct) bad("the items are already shown in the correct order");
+      checkUnique(a.items, "item", bad);
+      break;
+    case "match": {
+      noDistractors();
+      if (a.left.length < 2 || a.left.length > 8) bad(`match needs 2 to 8 pairs, got ${a.left.length}`);
+      if (a.right.length < a.left.length || a.right.length > 8) bad(`match needs ${a.left.length} to 8 items on the right, got ${a.right.length}`);
+      if (a.pairs.length !== a.left.length || new Set(a.pairs).size !== a.pairs.length || a.pairs.some((p) => !Number.isInteger(p) || p < 0 || p >= a.right.length)) bad("pairs must map each left item to a different right item");
+      else if (a.pairs.every((p, i) => p === i)) bad("the right column is shown in the same order as the left one");
+      checkUnique(a.left, "left item", bad);
+      checkUnique(a.right, "right item", bad);
+      break;
+    }
+  }
 }
 
 /** Structural invariants every instance must satisfy, whatever the generator. Returns a list of problems. */
@@ -45,29 +122,15 @@ export function checkInvariants(inst: ExerciseInstance, catalog?: Catalog): stri
   const problems: string[] = [];
   const bad = (m: string) => problems.push(m);
 
-  if (inst.schemaVersion !== 1) bad("schemaVersion must be 1");
-  if (inst.difficulty !== inst.level) bad("difficulty must equal level");
-  if (!LEVELS.includes(inst.level)) bad("level out of range");
+  if (inst.schemaVersion !== 2) bad("schemaVersion must be 2");
+  if (!Number.isInteger(inst.levels) || inst.levels < 1 || inst.levels > MAX_LEVELS) bad(`levels must be 1 to ${MAX_LEVELS}`);
+  if (!Number.isInteger(inst.level) || inst.level < 0 || inst.level >= inst.levels) bad("level out of range");
   if (JSON.stringify(JSON.parse(JSON.stringify(inst))) !== JSON.stringify(inst)) bad("instance is not plain JSON (undefined/NaN/Infinity?)");
   if (hasBadValue(inst)) bad("degenerate value (NaN/Infinity/undefined) in instance");
 
-  const answerText = answerDisplays(inst.answer).join(" | ");
-  if (!answerText.trim()) bad("empty answer display");
-
-  // distractors: exactly 3, unique, never equal to the answer (by text AND by the answer's own matcher)
-  if (inst.distractors.length !== 3) bad(`expected 3 distractors, got ${inst.distractors.length}`);
-  const seen = new Set<string>();
-  for (const d of inst.distractors) {
-    const key = d.display.replace(/\s+/g, "").toLowerCase();
-    if (seen.has(key)) bad(`duplicate distractor "${d.display}"`);
-    seen.add(key);
-    if (inst.answer.kind !== "multi") {
-      if (d.display === inst.answer.display || stripVar(d.display) === stripVar(inst.answer.display)) bad(`distractor "${d.display}" equals the answer`);
-      if (checkAnswer(inst.answer, stripVar(d.display)).correct) bad(`distractor "${d.display}" is accepted as correct by the answer matcher`);
-    }
-    if (!inst.hints[d.errorType]) bad(`no hint for error type "${d.errorType}"`);
-  }
-  if (inst.answer.kind !== "multi" && !checkAnswer(inst.answer, stripVar(inst.answer.display)).correct) bad("answer matcher rejects its own displayed answer");
+  const shown = answerDisplays(inst.answer);
+  if (!shown.length || shown.some((d) => !d.trim())) bad("empty answer display");
+  checkFormat(inst, bad);
 
   if (inst.solution.length === 0) bad("no worked solution");
   for (const d of untranslatedDisplays(inst)) bad(`display text "${d}" is a word but has no displayMessage, so it cannot be translated`);
@@ -79,7 +142,10 @@ export function checkInvariants(inst: ExerciseInstance, catalog?: Catalog): stri
 
 export interface FuzzOptions {
   seeds: number;
+  /** Default: every level of the generator. */
   levels?: readonly Level[];
+  /** Default: every format the generator declares. */
+  formats?: readonly ResponseFormat[];
   oracle: Oracle;
   catalog?: Catalog;
 }
@@ -88,33 +154,40 @@ export interface FuzzReport {
   generator: string;
   total: number;
   failures: { id: string; problems: string[] }[];
+  /** Instances of the default (first) format, by level. */
   byLevel: Record<number, ExerciseInstance[]>;
+  /** Instances by format, then by level. */
+  byFormat: Partial<Record<ResponseFormat, Record<number, ExerciseInstance[]>>>;
 }
 
-/** Generate `seeds` instances per level and check invariants plus the independent oracle. */
+/** Generate `seeds` instances per level and format, and check invariants plus the independent oracle. */
 export function fuzz(def: ExerciseDefinition, opts: FuzzOptions): FuzzReport {
   const failures: FuzzReport["failures"] = [];
-  const byLevel: Record<number, ExerciseInstance[]> = {};
+  const byFormat: FuzzReport["byFormat"] = {};
   let total = 0;
-  for (const level of opts.levels ?? LEVELS) {
-    byLevel[level] = [];
-    for (let i = 0; i < opts.seeds; i++) {
-      total++;
-      let inst: ExerciseInstance;
-      try {
-        inst = generate(def, { seed: `fuzz-${i}`, level });
-      } catch (e) {
-        failures.push({ id: `${def.id}/L${level}/fuzz-${i}`, problems: [`generator threw: ${(e as Error).message}`] });
-        continue;
+  for (const format of opts.formats ?? def.formats) {
+    const byLevel: Record<number, ExerciseInstance[]> = {};
+    byFormat[format] = byLevel;
+    for (const level of opts.levels ?? levelsOf(def)) {
+      byLevel[level] = [];
+      for (let i = 0; i < opts.seeds; i++) {
+        total++;
+        let inst: ExerciseInstance;
+        try {
+          inst = generate(def, { seed: `fuzz-${i}`, level, format });
+        } catch (e) {
+          failures.push({ id: `${def.id}/L${level}/fuzz-${i}/${format}`, problems: [`generator threw: ${(e as Error).message}`] });
+          continue;
+        }
+        byLevel[level]!.push(inst);
+        const problems = checkInvariants(inst, opts.catalog);
+        const oracleProblem = opts.oracle(inst);
+        if (oracleProblem) problems.push(`oracle: ${oracleProblem}`);
+        if (problems.length) failures.push({ id: inst.id, problems });
       }
-      byLevel[level]!.push(inst);
-      const problems = checkInvariants(inst, opts.catalog);
-      const oracleProblem = opts.oracle(inst);
-      if (oracleProblem) problems.push(`oracle: ${oracleProblem}`);
-      if (problems.length) failures.push({ id: inst.id, problems });
     }
   }
-  return { generator: def.id, total, failures, byLevel };
+  return { generator: def.id, total, failures, byLevel: byFormat[def.formats[0]!] ?? {}, byFormat };
 }
 
 export interface Variety {
@@ -137,8 +210,8 @@ export function variety(instances: ExerciseInstance[]): Variety {
   return { count: instances.length, distinctInstances: sig.size, distinctPromptKeys: keys.size, distinctAnswers: answers.size, score: instances.length ? sig.size / instances.length : 0 };
 }
 
-/** Same seed + level must give a byte-identical instance, with Math.random disabled. */
-export function checkDeterminism(def: ExerciseDefinition, level: Level, seeds: string[]): string[] {
+/** Same seed + level (+ format) must give a byte-identical instance, with Math.random disabled. */
+export function checkDeterminism(def: ExerciseDefinition, level: Level, seeds: string[], format?: ResponseFormat): string[] {
   const problems: string[] = [];
   const realRandom = Math.random;
   Math.random = () => {
@@ -146,8 +219,8 @@ export function checkDeterminism(def: ExerciseDefinition, level: Level, seeds: s
   };
   try {
     for (const seed of seeds) {
-      const a = JSON.stringify(generate(def, { seed, level }));
-      const b = JSON.stringify(generate(def, { seed, level }));
+      const a = JSON.stringify(generate(def, { seed, level, format }));
+      const b = JSON.stringify(generate(def, { seed, level, format }));
       if (a !== b) problems.push(`seed ${seed}: two runs differ`);
     }
   } catch (e) {

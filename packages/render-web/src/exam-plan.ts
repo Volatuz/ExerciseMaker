@@ -1,17 +1,18 @@
-import { LEVELS, MAX_ITEM_COUNT } from "@exammaker/core";
-import type { ExamItem, Level } from "@exammaker/core";
-import { normalizeSeed } from "./practice.js";
+import { MAX_ITEM_COUNT } from "@exammaker/core";
+import type { ExamItem, Level, ResponseFormat } from "@exammaker/core";
+import { fitToGenerator, normalizeSeed, type GeneratorInfo } from "./practice.js";
 
 /**
  * Exam-builder state and its URL form. Pure: no DOM, no randomness.
  *
- * Hash: `#view=exam&lang=<l>&seed=<s>&key=<0|1>&title=<t>&q=<generator>_<level>_<count>&q=...`.
- * Generator ids never contain "_" (see defineExercise), so it is a safe separator. The names differ from the
+ * Hash: `#view=exam&lang=<l>&seed=<s>&key=<0|1>&title=<t>&q=<generator>_<level>_<count>_<format>&q=...`.
+ * Generator ids and format names never contain "_" (see defineExercise), so it is a safe separator. A `q` without
+ * a format (links made before formats existed) uses the generator's default format. The names differ from the
  * practice hash (g, l, s) so neither parser picks up the other's values.
  */
 
 export interface ExamPlan {
-  /** Exercises in exam order. A generator and level appears at most once; adding it again raises its count. */
+  /** Exercises in exam order. A generator, level and format appear together at most once; adding them again raises the count. */
   rows: ExamItem[];
   seed: string;
   /** Empty means "use the localised default title". */
@@ -37,13 +38,15 @@ export function maxCountFor(rows: readonly ExamItem[], index: number): number {
 
 export type AddResult = { rows: ExamItem[]; added: number; index: number };
 
+const sameRow = (a: ExamItem, b: Pick<ExamItem, "generator" | "level" | "format">) => a.generator === b.generator && a.level === b.level && a.format === b.format;
+
 /**
- * Add `count` exercises of a generator and level. An existing row with the same generator and level grows instead
+ * Add `count` exercises of a generator, level and format. An existing row with the same three grows instead
  * of a duplicate row appearing. The count is reduced to what the limits allow; `added` is what was actually added
  * (0 when the exam is full, in which case `rows` is unchanged and `index` is -1 unless the row exists).
  */
 export function addRow(rows: readonly ExamItem[], item: ExamItem): AddResult {
-  const at = rows.findIndex((r) => r.generator === item.generator && r.level === item.level);
+  const at = rows.findIndex((r) => sameRow(r, item));
   if (at >= 0) {
     const room = maxCountFor(rows, at) - rows[at]!.count;
     const added = Math.max(0, Math.min(item.count, room));
@@ -62,19 +65,25 @@ export function setCount(rows: readonly ExamItem[], index: number, count: number
 }
 
 /**
- * Change a row's level. If another row already has that generator and level, the two merge (counts add up to the
- * limits) at the position of the earlier one. Returns the new rows and the index of the changed row.
+ * Change a row's level and/or format. If another row already has that generator, level and format, the two merge
+ * (counts add up to the limits) at the position of the earlier one. Returns the new rows and the index of the
+ * changed row.
  */
-export function setLevel(rows: readonly ExamItem[], index: number, level: Level): { rows: ExamItem[]; index: number } {
+export function updateRow(rows: readonly ExamItem[], index: number, change: { level?: Level; format?: ResponseFormat }): { rows: ExamItem[]; index: number } {
   const row = rows[index];
-  if (!row || row.level === level) return { rows: [...rows], index };
-  const twin = rows.findIndex((r, i) => i !== index && r.generator === row.generator && r.level === level);
-  if (twin < 0) return { rows: rows.map((r, i) => (i === index ? { ...r, level } : r)), index };
+  if (!row) return { rows: [...rows], index };
+  const next: ExamItem = { ...row, ...change };
+  if (sameRow(row, next)) return { rows: [...rows], index };
+  const twin = rows.findIndex((r, i) => i !== index && sameRow(r, next));
+  if (twin < 0) return { rows: rows.map((r, i) => (i === index ? next : r)), index };
   const keep = Math.min(twin, index);
-  const merged: ExamItem = { generator: row.generator, level, count: Math.min(MAX_ITEM_COUNT, rows[twin]!.count + row.count) };
+  const merged: ExamItem = { ...next, count: Math.min(MAX_ITEM_COUNT, rows[twin]!.count + row.count) };
   const out = rows.flatMap((r, i) => (i === keep ? [merged] : i === twin || i === index ? [] : [r]));
   return { rows: out, index: keep };
 }
+
+export const setLevel = (rows: readonly ExamItem[], index: number, level: Level) => updateRow(rows, index, { level });
+export const setFormat = (rows: readonly ExamItem[], index: number, format: ResponseFormat) => updateRow(rows, index, { format });
 
 export function removeRow(rows: readonly ExamItem[], index: number): ExamItem[] {
   return rows.filter((_, i) => i !== index);
@@ -94,11 +103,12 @@ export function isExamHash(hash: string): boolean {
 }
 
 export interface PlanConstraints {
-  generators: readonly string[];
+  generators: readonly GeneratorInfo[];
 }
 
 /**
- * Parse the exam part of a hash. Invalid rows are dropped; repeated generator/level pairs merge; counts are
+ * Parse the exam part of a hash. Invalid rows (unknown generator, a level or format it lacks) are dropped;
+ * repeated generator/level/format rows merge; counts are
  * clamped so the plan always respects MAX_ROWS, MAX_ITEM_COUNT and MAX_QUESTIONS. Missing or invalid seed and
  * title fall back to `defaults`.
  */
@@ -106,13 +116,14 @@ export function parsePlan(hash: string, defaults: ExamPlan, c: PlanConstraints):
   const q = new URLSearchParams(hash.replace(/^#/, ""));
   let rows: ExamItem[] = [];
   for (const raw of q.getAll("q")) {
-    const m = /^([^_]+)_(\d)_(\d{1,4})$/.exec(raw);
+    const m = /^([^_]+)_(\d)_(\d{1,4})(?:_([a-z-]+))?$/.exec(raw);
     if (!m) continue;
-    const [, generator, l, n] = m;
-    const level = Number(l) as Level;
+    const [, generator, l, n, f] = m;
+    const info = c.generators.find((g) => g.id === generator);
+    const level = Number(l);
     const count = Number(n);
-    if (!c.generators.includes(generator!) || !LEVELS.includes(level) || count < 1) continue;
-    rows = addRow(rows, { generator: generator!, level, count }).rows;
+    if (!info || level >= info.levels || count < 1 || (f !== undefined && !(info.formats as readonly string[]).includes(f))) continue;
+    rows = addRow(rows, { generator: info.id, ...fitToGenerator(info, level, f ?? null), count }).rows;
   }
   const seed = normalizeSeed(q.get("seed") ?? "");
   const title = q.get("title");
@@ -128,7 +139,7 @@ export function parsePlan(hash: string, defaults: ExamPlan, c: PlanConstraints):
 export function serializePlan(p: ExamPlan, locale: string): string {
   const q = new URLSearchParams({ view: "exam", lang: locale, seed: p.seed, key: p.key ? "1" : "0" });
   if (p.title) q.set("title", p.title);
-  for (const r of p.rows) q.append("q", `${r.generator}_${r.level}_${r.count}`);
+  for (const r of p.rows) q.append("q", `${r.generator}_${r.level}_${r.count}_${r.format}`);
   return `#${q.toString()}`;
 }
 

@@ -14,10 +14,10 @@ document.head.append(Object.assign(document.createElement("style"), { textConten
 const root = document.getElementById("app");
 if (!root) throw new Error("#app missing from index.html");
 
-const constraints = { generators: generators.map((g) => g.id), locales };
+const constraints = { generators, locales };
 const fallback = defaultState(navigator.languages ?? [navigator.language]);
 const initial = parseState(location.hash, fallback, constraints);
-const planConstraints = { generators: constraints.generators };
+const planConstraints = { generators };
 
 /** The hash for what is on screen: the practice exercise, or the exam plan. */
 const hashFor = (a: AppHandle) => (a.getView() === "exam" ? serializePlan(a.getPlan(), a.getState().locale) : serializeState(a.getState()));

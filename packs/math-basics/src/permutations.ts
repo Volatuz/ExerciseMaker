@@ -1,4 +1,4 @@
-import { defineExercise, pickRationalDistractors, rat } from "@exammaker/core";
+import { defineExercise, pickRationalDistractors, rat, STANDARD_FORMATS } from "@exammaker/core";
 import type { InstanceBody, RationalCandidate, SolutionStep } from "@exammaker/core";
 
 type Kind = "arrange" | "podium" | "codes" | "repeated" | "together" | "unknown";
@@ -26,6 +26,8 @@ export const permutations = defineExercise({
   curriculum: ["US.CCSS.HSS-CP.B.9"],
   description:
     "Count ordered arrangements. Level 0: arranging n objects (n!) and podiums P(n, r); level 1: larger podiums and codes with repetition (k^r); level 2: arrangements with repeated letters, two people who must stay together, and solving P(n, 2) = k for n.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const kind = rng.pick(KINDS_BY_LEVEL[level] as Kind[]);
     let result: number;

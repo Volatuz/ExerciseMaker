@@ -1,4 +1,4 @@
-import { defineExercise, pickRationalDistractors, rat, ratLatex, ratText } from "@exammaker/core";
+import { defineExercise, pickRationalDistractors, rat, ratLatex, ratText, STANDARD_FORMATS } from "@exammaker/core";
 import type { InstanceBody, Rational, RationalCandidate, SolutionStep } from "@exammaker/core";
 
 type Kind = "bag" | "die" | "bag-not" | "cards" | "two-dice";
@@ -28,6 +28,8 @@ export const probability = defineExercise({
   curriculum: ["US.CCSS.7.SP.C.5", "US.CCSS.7.SP.C.7a", "US.CCSS.7.SP.C.8b"],
   description:
     "Probability of a simple event with equally likely outcomes, as a fraction. Level 0: a marble of one colour, or a die event; level 1: complements and numbered cards; level 2: the sum of two dice. Distractors model odds, complements, unequal outcomes treated as equal, and boundary mistakes.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const kind = rng.pick(KINDS_BY_LEVEL[level] as Kind[]);
     let fav: number, total: number;

@@ -1,4 +1,4 @@
-import type { Answer, ExerciseInstance, MessageRef } from "@exammaker/core";
+import type { Answer, ExerciseInstance, Item, MessageRef } from "@exammaker/core";
 import type { Catalog } from "@exammaker/i18n";
 
 export interface Choice {
@@ -12,14 +12,20 @@ export interface Choice {
   errorType?: string;
 }
 
-/** Deterministic option order: answer plus distractors, ordered by a hash of the instance id. */
+/** Deterministic hash of a string plus the instance id: orders options and picks the true/false claim. */
+const hashWith = (inst: ExerciseInstance, s: string) => [...(s + inst.id)].reduce((a, c) => (Math.imul(a, 31) + c.charCodeAt(0)) | 0, 7);
+
+/** The single value of choice, open and true-false answers, or null for other kinds. */
+const singleValue = (a: Answer) => (a.kind === "rational" || a.kind === "keyword" || a.kind === "expression" ? a : null);
+
+/** Deterministic option order: answer plus distractors, ordered by a hash of the instance id. Empty if the answer is not a single value. */
 export function choicesFor(inst: ExerciseInstance): Choice[] {
-  const ans = inst.answer;
-  const answerMath = ans.kind === "rational" || ans.kind === "expression" ? ans.math : undefined;
+  const ans = singleValue(inst.answer);
+  if (!ans) return [];
   const all: Choice[] = [
     {
-      text: ans.kind === "multi" ? "" : ans.display,
-      ...(answerMath !== undefined && { math: answerMath }),
+      text: ans.display,
+      ...(ans.kind !== "keyword" && ans.math !== undefined && { math: ans.math }),
       ...(ans.kind === "keyword" && ans.displayMessage && { displayMessage: ans.displayMessage }),
       correct: true,
     },
@@ -31,23 +37,42 @@ export function choicesFor(inst: ExerciseInstance): Choice[] {
       errorType: d.errorType,
     })),
   ];
-  const h = (s: string) => [...(s + inst.id)].reduce((a, c) => (Math.imul(a, 31) + c.charCodeAt(0)) | 0, 7);
-  return all.sort((x, y) => h(x.text) - h(y.text));
+  return all.sort((x, y) => hashWith(inst, x.text) - hashWith(inst, y.text));
 }
 
-/** Text of an option in `locale` (ordering always uses the language-neutral `text`). */
+/**
+ * The proposed answer of a true-false question: the real answer about half of the time, else one of the
+ * distractors (so a "true" reply then shows that distractor's hint). Fixed per instance id.
+ */
+export function trueFalseClaim(inst: ExerciseInstance): Choice {
+  const options = choicesFor(inst);
+  const wrong = options.filter((c) => !c.correct);
+  const h = Math.abs(hashWith(inst, "true-false"));
+  if (h % 2 === 0 || wrong.length === 0) return options.find((c) => c.correct)!;
+  return wrong[(h >> 1) % wrong.length]!;
+}
+
+/** Text of an option or item in `locale` (ordering always uses the language-neutral `text`). */
 export function choiceText(c: Choice, catalog: Catalog, locale: string): string {
   return catalog.display({ display: c.text, ...(c.displayMessage && { displayMessage: c.displayMessage }) }, locale);
 }
 
-/** Text of an answer in `locale`; multi-part answers read "label: value; label: value". */
+/** An answer item as a Choice-shaped value, for rendering with the same helpers. */
+export const itemChoice = (x: Item, correct = false): Choice => ({ text: x.display, ...(x.math !== undefined && { math: x.math }), ...(x.displayMessage && { displayMessage: x.displayMessage }), correct });
+
+/** Text of an answer in `locale`. Several values are separated by "; " (a comma is a decimal sign in some languages). */
 export function answerText(a: Answer, catalog: Catalog, locale: string): string {
+  const show = (x: Item) => catalog.display(x, locale);
   switch (a.kind) {
     case "multi":
-      return a.parts.map((p) => `${p.label}: ${answerText(p.answer, catalog, locale)}`).join("; ");
-    case "keyword":
-      return catalog.display(a, locale);
+      return a.parts.map((p) => `${catalog.t(p.label, locale)}: ${show(p.answer)}`).join("; ");
+    case "select":
+      return a.options.filter((o) => o.correct).map(show).join("; ");
+    case "order":
+      return a.order.map((i) => show(a.items[i]!)).join(" → ");
+    case "match":
+      return a.left.map((l, i) => `${show(l)} → ${show(a.right[a.pairs[i]!]!)}`).join("; ");
     default:
-      return catalog.display({ display: a.display }, locale);
+      return show(a);
   }
 }

@@ -2,9 +2,9 @@
  * Integers: addition and subtraction, multiplication and division, order of operations, absolute value,
  * ordering, powers, exact roots and logarithms. Every answer is an integer.
  */
-import { defineExercise, rational } from "@exammaker/core";
+import { defineExercise, rational, STANDARD_FORMATS } from "@exammaker/core";
 import type { Rational, Rng, SolutionStep } from "@exammaker/core";
-import { type Cand, R, cand, distinctInts, finish, int, intTex, variant } from "./kit.js";
+import { type Cand, R, cand, distinctInts, finish, int, intTex, orderBody, orderSteps, variant } from "./kit.js";
 
 const { add, sub, mul, div } = rational;
 
@@ -29,6 +29,8 @@ export const integerAddSubtract = defineExercise({
   curriculum: ["US.CCSS.7.NS.A.1"],
   description:
     "Add and subtract integers. Level 0: two terms; level 1: three terms with subtraction of negatives; level 2: four terms with a parenthesised group.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const op = (): Op => (rng.chance(0.5) ? "+" : "-");
     if (level < 2) {
@@ -100,6 +102,8 @@ export const integerMultiplyDivide = defineExercise({
   curriculum: ["US.CCSS.7.NS.A.2"],
   description:
     "Multiply and divide integers with the rule of signs. Level 0: one product or exact quotient; level 1: three numbers; level 2: four numbers worked left to right.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const n = level + 2;
     const pickNum = () => {
@@ -325,6 +329,8 @@ export const integerOrderOfOperations = defineExercise({
   curriculum: ["US.CCSS.6.EE.A.1", "US.CCSS.7.NS.A.3"],
   description:
     "Combined operations with integers. Level 0: products or quotients with a sum; level 1: negatives and parentheses; level 2: powers and the sign of -a².",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const built = rng.pick(OO_TEMPLATES[level]!)(rng);
     if (!built || built.value.den !== 1) return null;
@@ -445,6 +451,8 @@ export const integerAbsoluteValue = defineExercise({
   curriculum: ["US.CCSS.6.NS.C.7"],
   description:
     "Evaluate expressions with absolute value. Level 0: sums and differences of absolute values; level 1: an operation inside the bars; level 2: products, quotients and order of operations inside the bars.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const built = rng.pick(ABS_TEMPLATES[level]!)(rng);
     if (!built || built.value.den !== 1) return null;
@@ -472,14 +480,28 @@ export const integerCompare = defineExercise({
   tags: ["integers", "order", "number-line"],
   curriculum: ["US.CCSS.6.NS.C.7"],
   description:
-    "Order integers. Levels 0 and 1: pick the greatest or least of four integers (level 1 adds negatives with large absolute value); level 2: the number in a given position after ordering five integers.",
-  generate({ rng, level }) {
+    "Order integers. Levels 0 and 1: pick the greatest or least of four integers (level 1 adds negatives with large absolute value); level 2: the number in a given position after ordering five integers. In the order format: put the four (level 2: five) integers in order, from least to greatest or the other way round.",
+  levels: 3,
+  formats: [...STANDARD_FORMATS, "order"],
+  generate({ rng, level, format }) {
     const lim = level === 0 ? 10 : level === 1 ? 60 : 99;
     const n = level === 2 ? 5 : 4;
     const nums = distinctInts(rng, n, -lim, lim);
     if (!nums || nums.filter((v) => v < 0).length < 2) return null;
     const asc = [...nums].sort((a, b) => a - b);
     const byAbs = [...nums].sort((a, b) => Math.abs(a) - Math.abs(b) || a - b);
+    if (format === "order") {
+      const direction = rng.chance(0.5) ? "asc" : "desc";
+      return orderBody({
+        values: nums.map((v) => R(v)),
+        fmt: "frac",
+        direction,
+        prompt: variant(rng, `cmp.order.prompt.${direction}`, 3),
+        params: { kind: "order", direction, numbers: nums },
+        solution: orderSteps({ message: { key: "cmp.int.step.order" } }, asc.map((v) => R(v)), direction, "frac"),
+        hint: "hint.cmp.int",
+      });
+    }
     let kind: string, k = 0, value: number, typed: Cand[];
     if (level < 2) {
       kind = rng.chance(0.5) ? "greatest" : "least";
@@ -530,6 +552,8 @@ export const integerPowers = defineExercise({
   curriculum: ["US.CCSS.6.EE.A.1", "US.CCSS.8.EE.A.1"],
   description:
     "Powers of integers. Level 0: positive bases; level 1: negative bases, -aⁿ versus (-a)ⁿ and zero exponents; level 2: product, quotient and power-of-a-power rules.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     let tex: string, ascii: string, value: number, wrong: Cand[], steps: SolutionStep[], kind: string;
     if (level === 0) {
@@ -622,6 +646,8 @@ export const integerRoots = defineExercise({
   curriculum: ["US.CCSS.8.EE.A.2"],
   description:
     "Exact roots of integers. Level 0: square roots of perfect squares; level 1: cube and fourth roots, with negative radicands for odd indices; level 2: sums and products of roots.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     let tex: string, ascii: string, value: number, wrong: Cand[], steps: SolutionStep[], kind: string;
     if (level === 0) {
@@ -689,6 +715,8 @@ export const integerLogarithms = defineExercise({
   curriculum: ["US.CCSS.HSF-BF.B.5"],
   description:
     "Logarithms with integer results. Level 0: bases 2, 3 and 10; level 1: bases up to 9, including log of 1 and of the base; level 2: negative results, an unknown base, and sums of logarithms.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     let tex: string, ascii: string, value: number, wrong: Cand[], steps: SolutionStep[], kind: string;
     let prompt = CALC(rng);

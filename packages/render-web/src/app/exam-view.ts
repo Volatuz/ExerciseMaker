@@ -1,8 +1,8 @@
-import { assembleExam, LEVELS } from "@exammaker/core";
-import type { ExerciseDefinition, ExerciseInstance, Level, MessageRef, TaxonomyArea } from "@exammaker/core";
+import { assembleExam, levelsOf } from "@exammaker/core";
+import type { ExerciseDefinition, ExerciseInstance, Level, MessageRef, ResponseFormat, TaxonomyArea } from "@exammaker/core";
 import type { Catalog } from "@exammaker/i18n";
-import { addRow, MAX_ITEM_COUNT, MAX_QUESTIONS, MAX_ROWS, MAX_TITLE_LENGTH, moveRow, normalizeTitle, removeRow, setCount, setLevel, totalQuestions, type ExamPlan } from "../exam-plan.js";
-import { MAX_SEED_LENGTH, nextSeed, normalizeSeed } from "../practice.js";
+import { addRow, MAX_ITEM_COUNT, MAX_QUESTIONS, MAX_ROWS, MAX_TITLE_LENGTH, moveRow, normalizeTitle, removeRow, setCount, totalQuestions, updateRow, type ExamPlan } from "../exam-plan.js";
+import { fitToGenerator, formatLabelKey, levelLabelKey, MAX_SEED_LENGTH, nextSeed, normalizeSeed } from "../practice.js";
 import { examSheetHtml, renderExamHtml } from "../sheet.js";
 import { areaLabelKey, firstGenerator, locate, subtopicLabelKey } from "../taxonomy.js";
 import { el } from "./dom.js";
@@ -11,6 +11,7 @@ import { el } from "./dom.js";
 export interface ExamPick {
   generator: string;
   level: Level;
+  format: ResponseFormat;
   count: number;
 }
 
@@ -52,7 +53,7 @@ export function downloadName(title: string, seed: string): string {
 }
 
 /**
- * The exam builder: add exercises (Area > Topic > Exercise, level, how many), reorder or remove them, set title,
+ * The exam builder: add exercises (Area > Topic > Exercise, level, answer type, how many), reorder or remove them, set title,
  * seed and answer key, then print or download. Below, a live preview of exactly what will print.
  *
  * Field edits update only the parts that depend on them (list, totals, preview), never the field being edited,
@@ -74,6 +75,9 @@ export function examView(ctx: ExamViewContext): HTMLElement[] {
 
   function buildAddPanel() {
     if (!defs.has(pick.generator)) pick.generator = firstGenerator(ctx.tree, ctx.tree[0]?.id ?? "") ?? ctx.generators[0]?.id ?? "";
+    // Keep the picked level and answer type where this exercise has them (levels and formats differ per exercise).
+    const def = defs.get(pick.generator);
+    if (def) Object.assign(pick, fitToGenerator(def, pick.level, pick.format));
     const here = locate(ctx.tree, pick.generator) ?? { area: ctx.tree[0]?.id ?? "", subtopic: ctx.tree[0]?.subtopics[0]?.id ?? "" };
     const area = ctx.tree.find((a) => a.id === here.area);
     const sub = area?.subtopics.find((s) => s.id === here.subtopic);
@@ -83,8 +87,12 @@ export function examView(ctx: ExamViewContext): HTMLElement[] {
     subSel.value = here.subtopic;
     const genSel = el("select", { id: "x-gen", name: "generator" }, ...(sub?.generators ?? []).map((id) => el("option", { value: id }, ctx.generatorName(id))));
     genSel.value = pick.generator;
-    const levelSel = el("select", { id: "x-level", name: "level" }, ...LEVELS.map((l) => el("option", { value: String(l) }, t(`ui.level.${l}`))));
+    const levelSel = el("select", { id: "x-level", name: "level" }, ...(def ? levelsOf(def) : []).map((l) => el("option", { value: String(l) }, t(levelLabelKey(def!.levels, l)))));
     levelSel.value = String(pick.level);
+    levelSel.disabled = (def?.levels ?? 1) < 2;
+    const formatSel = el("select", { id: "x-format", name: "format" }, ...(def?.formats ?? []).map((f) => el("option", { value: f }, t(formatLabelKey(f)))));
+    formatSel.value = pick.format;
+    formatSel.disabled = (def?.formats.length ?? 1) < 2;
     const countIn = el("input", { id: "x-count", name: "count", type: "number", min: "1", max: String(MAX_ITEM_COUNT), step: "1", inputmode: "numeric", "aria-describedby": "x-add-status" });
     countIn.value = String(pick.count);
     const addBtn = el("button", { type: "submit", id: "x-add", class: "primary" }, t("ui.exam.add"));
@@ -101,6 +109,7 @@ export function examView(ctx: ExamViewContext): HTMLElement[] {
         el("div", { class: "field" }, el("label", { for: "x-gen" }, t("ui.generator")), genSel),
       ),
       el("div", { class: "field" }, el("label", { for: "x-level" }, t("ui.level")), levelSel),
+      el("div", { class: "field" }, el("label", { for: "x-format" }, t("ui.exam.format")), formatSel),
       el("div", { class: "field" }, el("label", { for: "x-count" }, t("ui.exam.count")), countIn),
       el("div", { class: "field field-end" }, addBtn),
     );
@@ -119,9 +128,14 @@ export function examView(ctx: ExamViewContext): HTMLElement[] {
     });
     genSel.addEventListener("change", () => {
       pick.generator = genSel.value;
+      // Its own levels and answer types.
+      rebuild("x-gen");
     });
     levelSel.addEventListener("change", () => {
       pick.level = Number(levelSel.value) as Level;
+    });
+    formatSel.addEventListener("change", () => {
+      pick.format = formatSel.value as ResponseFormat;
     });
     countIn.addEventListener("change", () => {
       const n = Number(countIn.value);
@@ -138,7 +152,7 @@ export function examView(ctx: ExamViewContext): HTMLElement[] {
       }
       countIn.removeAttribute("aria-invalid");
       pick.count = n;
-      const res = addRow(plan.rows, { generator: pick.generator, level: pick.level, count: n });
+      const res = addRow(plan.rows, { generator: pick.generator, level: pick.level, format: pick.format, count: n });
       if (res.added === 0) {
         setStatus(t("ui.exam.full", { max: MAX_QUESTIONS, rows: MAX_ROWS }), true);
         return;
@@ -181,8 +195,13 @@ export function examView(ctx: ExamViewContext): HTMLElement[] {
     rowsEl.replaceChildren(
       ...plan.rows.map((r, i) => {
         const name = ctx.generatorName(r.generator);
-        const levelSel = el("select", { id: `row-${i}-level`, "aria-label": t("ui.exam.rowLevel", { name }) }, ...LEVELS.map((l) => el("option", { value: String(l) }, t(`ui.level.${l}`))));
+        const def = defs.get(r.generator);
+        const levelSel = el("select", { id: `row-${i}-level`, "aria-label": t("ui.exam.rowLevel", { name }) }, ...(def ? levelsOf(def) : [r.level]).map((l) => el("option", { value: String(l) }, t(levelLabelKey(def?.levels ?? 3, l)))));
         levelSel.value = String(r.level);
+        levelSel.disabled = (def?.levels ?? 1) < 2;
+        const formatSel = el("select", { id: `row-${i}-format`, "aria-label": t("ui.exam.rowFormat", { name }) }, ...(def?.formats ?? [r.format]).map((f) => el("option", { value: f }, t(formatLabelKey(f)))));
+        formatSel.value = r.format;
+        formatSel.disabled = (def?.formats.length ?? 1) < 2;
         const countIn = el("input", { id: `row-${i}-count`, type: "number", min: "1", max: String(MAX_ITEM_COUNT), step: "1", inputmode: "numeric", "aria-label": t("ui.exam.rowCount", { name }) });
         countIn.value = String(r.count);
         const up = el("button", { type: "button", id: `row-${i}-up`, class: "icon", "aria-label": t("ui.exam.moveUp", { name }), title: t("ui.exam.moveUp", { name }) }, "↑");
@@ -191,15 +210,17 @@ export function examView(ctx: ExamViewContext): HTMLElement[] {
         up.disabled = i === 0;
         down.disabled = i === plan.rows.length - 1;
 
-        levelSel.addEventListener("change", () => {
-          const res = setLevel(plan.rows, i, Number(levelSel.value) as Level);
+        const change = (c: { level?: Level; format?: ResponseFormat }, control: "level" | "format") => {
+          const res = updateRow(plan.rows, i, c);
           const merged = res.rows.length !== plan.rows.length;
           update({ ...plan, rows: res.rows });
           // A merge removes a row, so indices shift: rebuild the list. Otherwise only the preview changes.
-          if (merged) renderList(`row-${res.index}-level`);
+          if (merged) renderList(`row-${res.index}-${control}`);
           else renderTotals();
           renderPreview();
-        });
+        };
+        levelSel.addEventListener("change", () => change({ level: Number(levelSel.value) as Level }, "level"));
+        formatSel.addEventListener("change", () => change({ format: formatSel.value as ResponseFormat }, "format"));
         countIn.addEventListener("change", () => {
           const n = Number(countIn.value);
           if (countIn.value.trim() === "" || !Number.isFinite(n)) {
@@ -230,7 +251,7 @@ export function examView(ctx: ExamViewContext): HTMLElement[] {
           "li",
           { class: "exam-row" },
           el("div", { class: "row-name" }, el("span", { class: "row-title" }, name), el("span", { class: "row-path" }, pathOf(r.generator))),
-          el("div", { class: "row-controls" }, levelSel, countIn, el("span", { class: "row-buttons" }, up, down, remove)),
+          el("div", { class: "row-controls" }, levelSel, formatSel, countIn, el("span", { class: "row-buttons" }, up, down, remove)),
         );
       }),
     );

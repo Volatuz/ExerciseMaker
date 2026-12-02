@@ -2,9 +2,9 @@
  * Fractions: equivalent fractions, simplifying, comparing, mixed numbers, the four operations, powers and roots,
  * combined operations and word problems. Answers are fractions in lowest terms (or integers and mixed numbers).
  */
-import { defineExercise, rat, ratLatex, ratText, rational } from "@exammaker/core";
-import type { Rational, Rng, SolutionStep } from "@exammaker/core";
-import { type Cand, R, cand, fracAscii, fracTex, finish, gcd, lcm, showLatex, variant } from "./kit.js";
+import { defineExercise, rat, ratLatex, ratText, rational, STANDARD_FORMATS } from "@exammaker/core";
+import type { InstanceBody, Rational, Rng, SolutionStep } from "@exammaker/core";
+import { type Cand, R, cand, fracAscii, fracTex, finish, gcd, lcm, orderBody, orderSteps, showLatex, variant } from "./kit.js";
 
 const { add, sub, mul, div, eq, neg } = rational;
 
@@ -28,6 +28,65 @@ const some = (xs: (Cand | null)[]): Cand[] => xs.filter((x): x is Cand => x !== 
 const simplifyStep = (unreduced: [number, number], r: Rational): SolutionStep[] =>
   gcd(unreduced[0], unreduced[1]) === 1 || unreduced[1] === 0 ? [] : [{ message: { key: "frac.step.simplify" }, math: `${sfrac(unreduced[0], unreduced[1])}=${ratLatex(r)}` }];
 
+/**
+ * Multi-select: which fractions are equivalent to a/b? Right options multiply or divide both terms by the same
+ * number; wrong ones model the usual mistakes (adding or subtracting the same number to both terms, scaling only
+ * one term, swapping the terms).
+ */
+function selectEquivalent(rng: Rng, level: number): InstanceBody | null {
+  const base = proper(rng, 2, level === 2 ? 9 : 7);
+  if (!base) return null;
+  // Level 0 asks about a fraction in lowest terms; levels 1 and 2 about one that can be simplified.
+  const s = level === 0 ? 1 : rng.int(2, level === 2 ? 4 : 3);
+  const given: [number, number] = [base.num * s, base.den * s];
+  const options = level === 0 ? 4 : level === 1 ? 5 : 6;
+  const rightCount = level === 2 ? rng.int(2, 3) : 2;
+  const right: [number, number][] = [];
+  const multiples = rng.shuffle([2, 3, 4, 5, 6, 7, 8].filter((m) => m !== s));
+  // At levels 1 and 2 the simplest form is always one of the right options.
+  if (level > 0) right.push([base.num, base.den]);
+  for (const m of multiples) if (right.length < rightCount) right.push([base.num * m, base.den * m]);
+  const wrong: { f: [number, number]; errorType: string }[] = [];
+  const k = rng.int(1, 4);
+  const tryWrong = (f: [number, number], errorType: string) => {
+    if (f[0] <= 0 || f[1] <= 0 || f[0] * given[1] === f[1] * given[0]) return;
+    if ([...right, ...wrong.map((w) => w.f), given].some((g) => g[0] === f[0] && g[1] === f[1])) return;
+    wrong.push({ f, errorType });
+  };
+  for (const c of rng.shuffle([
+    { f: [given[0] + k, given[1] + k] as [number, number], errorType: "frac-additive" },
+    { f: [given[0] - k, given[1] - k] as [number, number], errorType: "frac-subtracted" },
+    { f: [given[0] * (k + 1), given[1]] as [number, number], errorType: "frac-one-term" },
+    { f: [given[0], given[1] * (k + 1)] as [number, number], errorType: "frac-one-term" },
+    { f: [given[1], given[0]] as [number, number], errorType: "frac-inverted" },
+    { f: [base.num + 1, base.den] as [number, number], errorType: "frac-one-term" },
+    { f: [base.num * 2 + 1, base.den * 2] as [number, number], errorType: "frac-one-term" },
+  ]))
+    if (wrong.length < options - right.length) tryWrong(c.f, c.errorType);
+  if (wrong.length < options - right.length) return null;
+  const all = rng.shuffle([...right.map((f) => ({ f, correct: true as const })), ...wrong.map((w) => ({ f: w.f, correct: false as const, errorType: w.errorType }))]);
+  const hints: InstanceBody["hints"] = { general: { key: "hint.frac.eq" } };
+  for (const w of wrong) hints[w.errorType] = { key: `hint.${w.errorType}` };
+  const g = (f: [number, number]) => `\\frac{${f[0]}}{${f[1]}}`;
+  return {
+    prompt: variant(rng, "frac.eq.select.prompt", 3),
+    math: g(given),
+    params: { kind: "select", given, options: all.map((o) => o.f) },
+    answer: {
+      kind: "select",
+      options: all.map((o) => ({ display: `${o.f[0]}/${o.f[1]}`, math: g(o.f), correct: o.correct, ...(!o.correct && { errorType: o.errorType }) })),
+    },
+    distractors: [],
+    hints,
+    solution: [
+      ...(s > 1 ? [{ message: { key: "frac.eq.select.step.simplest", params: { k: s } }, math: `${g(given)}=${g([base.num, base.den])}` }] : []),
+      // The simplest form itself needs no equation; the other right options reduce to it.
+      { message: { key: "frac.eq.select.step.right" }, math: right.map((f) => (f[0] === base.num && f[1] === base.den ? g(f) : `${g(f)}=${g([base.num, base.den])}`)).join(",\\quad ") },
+      { message: { key: "frac.eq.select.step.wrong" }, math: wrong.map((w) => g(w.f)).join(",\\quad ") },
+    ],
+  };
+}
+
 // ---------------------------------------------------------------------------------------------
 // fractions.equivalent
 
@@ -37,8 +96,11 @@ export const fractionEquivalent = defineExercise({
   tags: ["fractions", "equivalent-fractions", "amplification", "simplification"],
   curriculum: ["US.CCSS.4.NF.A.1"],
   description:
-    "Find the missing term of two equivalent fractions. Level 0: multiply both terms by the same number; level 1: divide both terms; level 2: go through the simplest form.",
-  generate({ rng, level }) {
+    "Find the missing term of two equivalent fractions. Level 0: multiply both terms by the same number; level 1: divide both terms; level 2: go through the simplest form. In the multi-select format: tick every fraction equivalent to a given one (level 0: 4 options from a fraction in lowest terms; level 1: 5 options from one that can be simplified; level 2: 6 options).",
+  levels: 3,
+  formats: [...STANDARD_FORMATS, "multi-select"],
+  generate({ rng, level, format }) {
+    if (format === "multi-select") return selectEquivalent(rng, level);
     const base = proper(rng, 2, level === 2 ? 9 : 10);
     if (!base) return null;
     let left: [number, number], right: [number, number], missing: "num" | "den", value: number, steps: SolutionStep[], kind: string;
@@ -97,6 +159,8 @@ export const fractionSimplify = defineExercise({
   curriculum: ["US.CCSS.4.NF.A.1"],
   description:
     "Simplify a fraction to lowest terms (the answer must be fully reduced). Level 0: small common factors; level 1: larger common factors; level 2: improper and negative fractions.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const q = rng.int(2, level === 0 ? 10 : level === 1 ? 15 : 20);
     const p = level === 2 ? rng.int(1, 2 * q) : rng.int(1, q - 1);
@@ -140,8 +204,10 @@ export const fractionCompare = defineExercise({
   tags: ["fractions", "order", "comparison"],
   curriculum: ["US.CCSS.4.NF.A.2"],
   description:
-    "Pick the greatest or least of four fractions. Level 0: same denominator or same numerator; level 1: different denominators; level 2: negative and improper fractions.",
-  generate({ rng, level }) {
+    "Pick the greatest or least of four fractions. Level 0: same denominator or same numerator; level 1: different denominators; level 2: negative and improper fractions. In the order format: put the four fractions in order, from least to greatest or the other way round.",
+  levels: 3,
+  formats: [...STANDARD_FORMATS, "order"],
+  generate({ rng, level, format }) {
     const kind = rng.chance(0.5) ? "greatest" : "least";
     let form: string;
     const fs: Rational[] = [];
@@ -182,6 +248,24 @@ export const fractionCompare = defineExercise({
     }
     const commonDen = fs.reduce((l, f) => lcm(l, f.den), 1);
     if (commonDen > 120) return null;
+    const firstStep: SolutionStep =
+      form === "same-den"
+        ? { message: { key: "cmp.frac.step.same-den" } }
+        : form === "same-num"
+          ? { message: { key: "cmp.frac.step.same-num" } }
+          : { message: { key: "cmp.frac.step.common", params: { d: commonDen } }, math: fs.map((f) => sfrac((f.num * commonDen) / f.den, commonDen)).join(",\\quad ") };
+    if (format === "order") {
+      const direction = rng.chance(0.5) ? "asc" : "desc";
+      return orderBody({
+        values: fs,
+        fmt: "frac",
+        direction,
+        prompt: variant(rng, `cmp.order.prompt.${direction}`, 3),
+        params: { kind: "order", direction, form, numbers: fs.map(fracAscii) },
+        solution: [firstStep, ...orderSteps({ message: { key: "cmp.frac.step.order" } }, sorted, direction, "frac")],
+        hint: "hint.cmp.frac",
+      });
+    }
     return finish(rng, {
       prompt: variant(rng, `cmp.frac.prompt.${kind}`, 3, { list: fs.map(ratText).join(", ") }),
       math: fs.map(ratLatex).join(",\\quad "),
@@ -191,11 +275,7 @@ export const fractionCompare = defineExercise({
       candidates: candidates.slice(0, 3),
       fallbacks: candidates.slice(3),
       solution: [
-        form === "same-den"
-          ? { message: { key: "cmp.frac.step.same-den" } }
-          : form === "same-num"
-            ? { message: { key: "cmp.frac.step.same-num" } }
-            : { message: { key: "cmp.frac.step.common", params: { d: commonDen } }, math: fs.map((f) => sfrac((f.num * commonDen) / f.den, commonDen)).join(",\\quad ") },
+        firstStep,
         { message: { key: "cmp.frac.step.order" }, math: sorted.map(ratLatex).join("<") },
         { message: { key: `cmp.step.${kind}` }, math: ratLatex(answer) },
       ],
@@ -214,6 +294,8 @@ export const fractionMixedNumbers = defineExercise({
   curriculum: ["US.CCSS.4.NF.B.3"],
   description:
     "Convert between mixed numbers and improper fractions. Level 0: mixed number to improper fraction; level 1: improper fraction to mixed number; level 2: both directions with negative numbers and larger values.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const kind = level === 0 ? "to-improper" : level === 1 ? "to-mixed" : rng.pick(["to-improper", "to-mixed"]);
     const d = rng.int(2, level === 2 ? 15 : 9), w = rng.int(1, level === 2 ? 12 : 6), a = rng.int(1, d - 1);
@@ -229,6 +311,7 @@ export const fractionMixedNumbers = defineExercise({
         params: { kind, sign, whole: w, num: a, den: d },
         answer: value,
         fmt: "frac",
+        form: "fraction",
         candidates: some([
           raw(sign * (w + a), d, "mixed-added-whole"),
           raw(sign * (w * a + d), d, "mixed-wrong-product"),
@@ -248,6 +331,7 @@ export const fractionMixedNumbers = defineExercise({
       params: { kind, num: sign * n, den: d },
       answer: value,
       fmt: "mixed",
+      form: "mixed",
       candidates: some([
         a < d && w < d && a !== w ? cand(R(sign * (a * d + w), d), "mixed-swapped") : null,
         cand(R(sign * (w * n + a), n), "mixed-wrong-denominator"),
@@ -281,6 +365,8 @@ export const fractionAddSubtract = defineExercise({
   curriculum: ["US.CCSS.5.NF.A.1"],
   description:
     "Add and subtract fractions. Level 0: same denominator; level 1: different denominators; level 2: three fractions, some negative.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const n = level === 2 ? 3 : 2;
     const xs: Rational[] = [];
@@ -340,6 +426,8 @@ export const fractionMultiply = defineExercise({
   curriculum: ["US.CCSS.5.NF.B.4"],
   description:
     "Multiply fractions. Level 0: two proper fractions; level 1: a fraction times an integer, or with a negative factor; level 2: three factors.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const n = level === 2 ? 3 : 2;
     const xs: Rational[] = [];
@@ -388,6 +476,8 @@ export const fractionDivide = defineExercise({
   curriculum: ["US.CCSS.6.NS.A.1"],
   description:
     "Divide fractions by multiplying by the reciprocal. Level 0: two proper fractions; level 1: with integers and negative numbers; level 2: mixed numbers.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     let x = proper(rng, 2, 10), y = proper(rng, 2, 10);
     if (!x || !y || eq(x, y)) return null;
@@ -449,6 +539,8 @@ export const fractionPowersRoots = defineExercise({
   curriculum: ["US.CCSS.6.EE.A.1", "US.CCSS.8.EE.A.2"],
   description:
     "Powers and roots of fractions. Level 0: squares and cubes; level 1: negative bases and zero or negative exponents; level 2: square and cube roots, and roots combined with powers.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const f = proper(rng, 2, level === 0 ? 6 : 9);
     if (!f) return null;
@@ -618,6 +710,8 @@ export const fractionOrderOfOperations = defineExercise({
   curriculum: ["US.CCSS.6.EE.A.1"],
   description:
     "Combined operations with fractions. Level 0: a product or quotient with a sum or difference; level 1: parentheses; level 2: powers and two pairs of parentheses.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const b = rng.pick(FOO[level]!)(rng);
     if (!b || b.value.num === 0 || b.value.den > 400) return null;
@@ -645,6 +739,8 @@ export const fractionWordProblems = defineExercise({
   curriculum: ["US.CCSS.5.NF.B.6", "US.CCSS.6.NS.A.1"],
   description:
     "Everyday problems with fractions. Level 0: a fraction of a quantity; level 1: the fraction left after two parts are used; level 2: the whole from the part that is left, or a fraction of what remains.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     if (level === 0) {
       const f = proper(rng, 2, 10);

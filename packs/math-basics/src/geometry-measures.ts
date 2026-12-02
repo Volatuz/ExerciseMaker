@@ -2,7 +2,7 @@
  * Geometry with numbers: the Pythagorean theorem, distance between two points (with a figure), areas of
  * triangles and quadrilaterals, and the area and circumference of a circle (with π ≈ 3.14).
  */
-import { defineExercise, rational } from "@exammaker/core";
+import { defineExercise, rational, STANDARD_FORMATS } from "@exammaker/core";
 import type { FigureSpec, Rational, Rng, SolutionStep } from "@exammaker/core";
 import { type Cand, R, cand, decLatex, decText, finish, int, variant } from "./kit.js";
 
@@ -42,6 +42,8 @@ export const pythagorean = defineExercise({
   curriculum: ["US.CCSS.8.G.B.7"],
   description:
     "The Pythagorean theorem with whole-number sides. Level 0: find the hypotenuse; level 1: find a leg; level 2: word problems (ladders, diagonals, ramps).",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const t = triple(rng, level === 0 ? 30 : 60, level === 0 ? 3 : TRIPLES.length);
     if (!t) return null;
@@ -88,6 +90,8 @@ export const distanceTwoPoints = defineExercise({
   curriculum: ["US.CCSS.8.G.B.8"],
   description:
     "Distance between two points drawn on a coordinate plane (whole-number distances). Level 0: first quadrant, including horizontal and vertical segments; level 1: any quadrant, also horizontal and vertical; level 2: larger triples.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     let dx: number, dy: number;
     if (level < 2 && rng.chance(level === 0 ? 0.3 : 0.2)) {
@@ -153,6 +157,8 @@ export const triangleArea = defineExercise({
   curriculum: ["US.CCSS.6.G.A.1"],
   description:
     "Area of a triangle from its base and height. Level 0: whole-number areas; level 1: areas with .5 and right triangles from their legs; level 2: find the height or the base from the area.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const unit = rng.pick(UNITS);
     const b = rng.int(2, level === 0 ? 20 : 30), h = rng.int(2, level === 0 ? 20 : 30);
@@ -200,6 +206,8 @@ export const quadrilateralArea = defineExercise({
   curriculum: ["US.CCSS.6.G.A.1"],
   description:
     "Area of quadrilaterals. Level 0: squares and rectangles; level 1: parallelograms (with a distracting slanted side) and rhombuses; level 2: trapezoids, and a missing side of a rectangle from its area.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const unit = rng.pick(UNITS);
     const kind = rng.pick(level === 0 ? ["square", "rectangle"] : level === 1 ? ["parallelogram", "rhombus"] : ["trapezoid", "rectangle-side"]);
@@ -280,6 +288,8 @@ export const circleArea = defineExercise({
   curriculum: ["US.CCSS.7.G.B.4"],
   description:
     "Area of a circle with π ≈ 3.14. Level 0: from the radius; level 1: from the diameter; level 2: half circles, and the radius from the area.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const unit = rng.pick(UNITS);
     const kind = level === 0 ? "radius" : level === 1 ? "diameter" : rng.pick(["semicircle", "find-radius"]);
@@ -334,6 +344,8 @@ export const circumference = defineExercise({
   curriculum: ["US.CCSS.7.G.B.4"],
   description:
     "Circumference of a circle with π ≈ 3.14. Level 0: from the radius; level 1: from the diameter; level 2: the perimeter of a half circle, and the diameter from the circumference.",
+  levels: 3,
+  formats: STANDARD_FORMATS,
   generate({ rng, level }) {
     const unit = rng.pick(UNITS);
     const kind = level === 0 ? "radius" : level === 1 ? "diameter" : rng.pick(["semicircle", "find-diameter"]);

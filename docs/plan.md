@@ -7,7 +7,7 @@ Goal: an open, verifiable, localisable exercise and exam generator with a large 
 - TypeScript core; English first, Spanish as the first community locale.
 - v1 ships as a static web app plus a CLI; no hosted API.
 - Code: MIT. Exercise content (catalogs, templates): CC BY-SA 4.0.
-- Exercises are data (`ExerciseInstance` JSON), generators are pure functions of `(seed, level)`.
+- Exercises are data (`ExerciseInstance` JSON), generators are pure functions of `(seed, level, format)`.
 - Nothing ships without an independent answer check.
 
 ## Milestones

@@ -2,11 +2,11 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { parseArgs } from "node:util";
-import { assembleExam, generate, LEVELS } from "@exammaker/core";
-import type { ExerciseDefinition, ExerciseInstance, Level } from "@exammaker/core";
+import { assembleExam, generate, MAX_LEVELS, RESPONSE_FORMATS } from "@exammaker/core";
+import type { ExerciseDefinition, ExerciseInstance, Level, ResponseFormat } from "@exammaker/core";
 import { renderSvg } from "@exammaker/figures";
 import { pack } from "@exammaker/pack-math-basics";
-import { renderExamHtml } from "@exammaker/render-web";
+import { fitToGenerator, renderExamHtml } from "@exammaker/render-web";
 import { buildCatalog, formatText, parseItems } from "./text.js";
 
 const USAGE = `exammaker <command> [options]
@@ -20,9 +20,13 @@ Options (generate, exam)
   --topic <t>      generator id or topic prefix, e.g. combinatorics, algebra.linear-equations, all (default: all)
   --n <count>      number of exercises per generator (default: 3)
   --seed <s>       seed; same seed + level gives identical output (default: 1)
-  --level <0|1|2>  difficulty (default: 0)
-  --items <list>   exact exam plan instead of --topic/--n/--level: comma-separated generator:level:count,
-                   e.g. algebra.linear-equations:1:3,geometry.slope-two-points:0:2 (same as the web exam builder)
+  --level <0-4>    difficulty, 0 = easiest (default: 0). Exercises have 1 to 5 levels; one with fewer
+                   levels than asked uses its hardest.
+  --format <f>     answer type: choice, open, true-false, multi-select, order or match (default: each
+                   exercise's own default). Exercises that do not offer it are left out.
+  --items <list>   exact exam plan instead of --topic/--n/--level/--format: comma-separated
+                   generator:level:count or generator:level:count:format,
+                   e.g. algebra.linear-equations:1:3,geometry.slope-two-points:0:2:open (same as the web exam builder)
   --locale <l>     message locale, e.g. en, es (default: en)
   --text           generate: human-readable output instead of JSON
   --svg-dir <dir>  write each figure as an .svg file into <dir>
@@ -53,6 +57,7 @@ function main(argv: string[]): number {
       n: { type: "string", default: "3" },
       seed: { type: "string", default: "1" },
       level: { type: "string", default: "0" },
+      format: { type: "string" },
       locale: { type: "string", default: "en" },
       text: { type: "boolean", default: false },
       key: { type: "boolean", default: false },
@@ -64,23 +69,32 @@ function main(argv: string[]): number {
   });
 
   if (command === "list") {
-    for (const g of pack.generators) console.log(`${g.id.padEnd(32)} ${g.topic.padEnd(36)} ${g.description}`);
+    for (const g of pack.generators) console.log(`${g.id.padEnd(32)} ${g.topic.padEnd(36)} ${`${g.levels} level${g.levels === 1 ? "" : "s"}`.padEnd(9)} ${g.formats.join(",").padEnd(36)} ${g.description}`);
     return 0;
   }
 
   const level = Number(values.level);
-  if (!LEVELS.includes(level as Level)) throw new Error(`--level must be 0, 1 or 2 (got "${values.level}")`);
+  if (!/^\d$/.test(values.level as string) || level >= MAX_LEVELS) throw new Error(`--level must be 0 to ${MAX_LEVELS - 1} (got "${values.level}")`);
+  const format = values.format as ResponseFormat | undefined;
+  if (format !== undefined && !RESPONSE_FORMATS.includes(format)) throw new Error(`--format must be one of ${RESPONSE_FORMATS.join(", ")} (got "${format}")`);
   const n = Number(values.n);
   if (!Number.isInteger(n) || n < 1 || n > 1000) throw new Error("--n must be an integer from 1 to 1000");
   const locale = values.locale as string;
   if (!catalog.localesAvailable().includes(locale)) throw new Error(`Unknown locale "${locale}". Available: ${catalog.localesAvailable().join(", ")}`);
 
+  const chosen = () => {
+    const defs = select(values.topic as string);
+    const offering = format === undefined ? defs : defs.filter((d) => d.formats.includes(format));
+    if (!offering.length) throw new Error(`No matching generator offers the "${format}" format. Run "exammaker list".`);
+    return offering;
+  };
   const items: ExerciseInstance[] =
     values.items !== undefined
-      ? assembleExam(pack.generators, parseItems(values.items, pack.generators.map((g) => g.id)), values.seed as string)
-      : select(values.topic as string).flatMap((def) =>
-          Array.from({ length: n }, (_, i) => generate(def, { seed: values.seed as string, level: level as Level, index: i })),
-        );
+      ? assembleExam(pack.generators, parseItems(values.items, pack.generators), values.seed as string)
+      : chosen().flatMap((def) => {
+          const fit = fitToGenerator(def, level, format ?? null);
+          return Array.from({ length: n }, (_, i) => generate(def, { seed: values.seed as string, level: fit.level as Level, format: fit.format, index: i }));
+        });
 
   const svgDir = values["svg-dir"];
   if (svgDir) {

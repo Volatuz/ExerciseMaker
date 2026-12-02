@@ -1,0 +1,774 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "statistics.mean-median-mode/L0/golden/1/open",
+    "generator": "statistics.mean-median-mode",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 2,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "mmm.prompt.2",
+      "params": {
+        "data": "15, 6, 14, 14, 1"
+      }
+    },
+    "params": {
+      "kind": "odd",
+      "data": [
+        15,
+        6,
+        14,
+        14,
+        1
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 10,
+              "den": 1
+            },
+            "display": "10",
+            "math": "10",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 14,
+              "den": 1
+            },
+            "display": "14",
+            "math": "14",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 14,
+              "den": 1
+            },
+            "display": "14",
+            "math": "14",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.mmm"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 5
+          }
+        },
+        "math": "\\bar{x}=\\frac{15+6+14+14+1}{5}=\\frac{50}{5}=10"
+      },
+      {
+        "message": {
+          "key": "central.step.sort"
+        },
+        "math": "1,\\ 6,\\ 14,\\ 14,\\ 15"
+      },
+      {
+        "message": {
+          "key": "central.step.median.odd",
+          "params": {
+            "position": 3
+          }
+        },
+        "math": "\\tilde{x}=14"
+      },
+      {
+        "message": {
+          "key": "central.step.mode",
+          "params": {
+            "value": 14,
+            "count": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.mean-median-mode/L0/golden/2/open",
+    "generator": "statistics.mean-median-mode",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 2,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "mmm.prompt.3",
+      "params": {
+        "data": "8, 15, 20, 15, 7"
+      }
+    },
+    "params": {
+      "kind": "odd",
+      "data": [
+        8,
+        15,
+        20,
+        15,
+        7
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 13,
+              "den": 1
+            },
+            "display": "13",
+            "math": "13",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 15,
+              "den": 1
+            },
+            "display": "15",
+            "math": "15",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 15,
+              "den": 1
+            },
+            "display": "15",
+            "math": "15",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.mmm"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 5
+          }
+        },
+        "math": "\\bar{x}=\\frac{8+15+20+15+7}{5}=\\frac{65}{5}=13"
+      },
+      {
+        "message": {
+          "key": "central.step.sort"
+        },
+        "math": "7,\\ 8,\\ 15,\\ 15,\\ 20"
+      },
+      {
+        "message": {
+          "key": "central.step.median.odd",
+          "params": {
+            "position": 3
+          }
+        },
+        "math": "\\tilde{x}=15"
+      },
+      {
+        "message": {
+          "key": "central.step.mode",
+          "params": {
+            "value": 15,
+            "count": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.mean-median-mode/L0/golden/3/open",
+    "generator": "statistics.mean-median-mode",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 2,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "mmm.prompt.3",
+      "params": {
+        "data": "1, 2, 4, 17, 1"
+      }
+    },
+    "params": {
+      "kind": "odd",
+      "data": [
+        1,
+        2,
+        4,
+        17,
+        1
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5,
+              "den": 1
+            },
+            "display": "5",
+            "math": "5",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.mmm"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 5
+          }
+        },
+        "math": "\\bar{x}=\\frac{1+2+4+17+1}{5}=\\frac{25}{5}=5"
+      },
+      {
+        "message": {
+          "key": "central.step.sort"
+        },
+        "math": "1,\\ 1,\\ 2,\\ 4,\\ 17"
+      },
+      {
+        "message": {
+          "key": "central.step.median.odd",
+          "params": {
+            "position": 3
+          }
+        },
+        "math": "\\tilde{x}=2"
+      },
+      {
+        "message": {
+          "key": "central.step.mode",
+          "params": {
+            "value": 1,
+            "count": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.mean-median-mode/L1/golden/1/open",
+    "generator": "statistics.mean-median-mode",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 2,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "mmm.prompt.1",
+      "params": {
+        "data": "15, 49, 30, 39, 40, 49"
+      }
+    },
+    "params": {
+      "kind": "even",
+      "data": [
+        15,
+        49,
+        30,
+        39,
+        40,
+        49
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 37,
+              "den": 1
+            },
+            "display": "37",
+            "math": "37",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 79,
+              "den": 2
+            },
+            "display": "39.5",
+            "math": "39.5",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 49,
+              "den": 1
+            },
+            "display": "49",
+            "math": "49",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.mmm"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 6
+          }
+        },
+        "math": "\\bar{x}=\\frac{15+49+30+39+40+49}{6}=\\frac{222}{6}=37"
+      },
+      {
+        "message": {
+          "key": "central.step.sort"
+        },
+        "math": "15,\\ 30,\\ 39,\\ 40,\\ 49,\\ 49"
+      },
+      {
+        "message": {
+          "key": "central.step.median.even",
+          "params": {
+            "a": 3,
+            "b": 4
+          }
+        },
+        "math": "\\tilde{x}=\\frac{39+40}{2}=39.5"
+      },
+      {
+        "message": {
+          "key": "central.step.mode",
+          "params": {
+            "value": 49,
+            "count": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.mean-median-mode/L1/golden/2/open",
+    "generator": "statistics.mean-median-mode",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 2,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "mmm.prompt.1",
+      "params": {
+        "data": "20, 47, 9, 41, 41, 16, 22, 40"
+      }
+    },
+    "params": {
+      "kind": "even",
+      "data": [
+        20,
+        47,
+        9,
+        41,
+        41,
+        16,
+        22,
+        40
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 59,
+              "den": 2
+            },
+            "display": "29.5",
+            "math": "29.5",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 31,
+              "den": 1
+            },
+            "display": "31",
+            "math": "31",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 41,
+              "den": 1
+            },
+            "display": "41",
+            "math": "41",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.mmm"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 8
+          }
+        },
+        "math": "\\bar{x}=\\frac{20+47+9+41+41+16+22+40}{8}=\\frac{236}{8}=29.5"
+      },
+      {
+        "message": {
+          "key": "central.step.sort"
+        },
+        "math": "9,\\ 16,\\ 20,\\ 22,\\ 40,\\ 41,\\ 41,\\ 47"
+      },
+      {
+        "message": {
+          "key": "central.step.median.even",
+          "params": {
+            "a": 4,
+            "b": 5
+          }
+        },
+        "math": "\\tilde{x}=\\frac{22+40}{2}=31"
+      },
+      {
+        "message": {
+          "key": "central.step.mode",
+          "params": {
+            "value": 41,
+            "count": 2
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.mean-median-mode/L1/golden/3/open",
+    "generator": "statistics.mean-median-mode",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 2,
+    "format": "open",
+    "topic": "statistics.descriptive",
+    "tags": [
+      "mean",
+      "median",
+      "mode",
+      "statistics"
+    ],
+    "curriculum": [
+      "US.CCSS.6.SP.B.5"
+    ],
+    "prompt": {
+      "key": "mmm.prompt.2",
+      "params": {
+        "data": "30, 28, 38, 1, 24, 2, 31, 30"
+      }
+    },
+    "params": {
+      "kind": "even",
+      "data": [
+        30,
+        28,
+        38,
+        1,
+        24,
+        2,
+        31,
+        30
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "mmm.part.mean"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 23,
+              "den": 1
+            },
+            "display": "23",
+            "math": "23",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.median"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 29,
+              "den": 1
+            },
+            "display": "29",
+            "math": "29",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "mmm.part.mode"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 30,
+              "den": 1
+            },
+            "display": "30",
+            "math": "30",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.mmm"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "central.step.mean",
+          "params": {
+            "n": 8
+          }
+        },
+        "math": "\\bar{x}=\\frac{30+28+38+1+24+2+31+30}{8}=\\frac{184}{8}=23"
+      },
+      {
+        "message": {
+          "key": "central.step.sort"
+        },
+        "math": "1,\\ 2,\\ 24,\\ 28,\\ 30,\\ 30,\\ 31,\\ 38"
+      },
+      {
+        "message": {
+          "key": "central.step.median.even",
+          "params": {
+            "a": 4,
+            "b": 5
+          }
+        },
+        "math": "\\tilde{x}=\\frac{28+30}{2}=29"
+      },
+      {
+        "message": {
+          "key": "central.step.mode",
+          "params": {
+            "value": 30,
+            "count": 2
+          }
+        }
+      }
+    ]
+  }
+]

@@ -1,11 +1,11 @@
-import { generate, LEVELS } from "@exammaker/core";
+import { answerItems, generate, levelsOf } from "@exammaker/core";
 import type { ExerciseDefinition, ExerciseInstance, TaxonomyArea } from "@exammaker/core";
 import type { Catalog } from "@exammaker/i18n";
 import { messageRefs } from "./index.js";
 
 /**
  * Fingerprints say whether a generator's visible output changed. One generator's fingerprint hashes the instances
- * the browser checks open (seed "e2e", every level) plus a few more seeds, as JSON and as rendered text in every
+ * the browser checks open (seed "e2e", every level and format) plus a few more seeds, as JSON and as rendered text in every
  * locale. Equal fingerprints mean the same exercises, worded the same way, so a browser check that passed before
  * would see exactly what it saw then (as long as the app's own code did not change).
  */
@@ -26,17 +26,18 @@ export function hash53(s: string): string {
 
 /** Everything a reader sees of an instance in one locale. */
 function rendered(inst: ExerciseInstance, catalog: Catalog, locale: string): string[] {
-  const shown = [...(inst.answer.kind === "multi" ? [] : [inst.answer]), ...inst.distractors];
+  const shown = [...answerItems(inst.answer), ...inst.distractors];
   return [...messageRefs(inst).map((m) => catalog.t(m, locale)), ...shown.map((x) => catalog.display(x, locale))];
 }
 
 export function fingerprint(def: ExerciseDefinition, catalog: Catalog, locales: readonly string[]): string {
   const parts: unknown[] = [];
-  for (const level of LEVELS)
-    for (const seed of FINGERPRINT_SEEDS) {
-      const inst = generate(def, { seed, level });
-      parts.push(inst, ...locales.map((l) => rendered(inst, catalog, l)));
-    }
+  for (const format of def.formats)
+    for (const level of levelsOf(def))
+      for (const seed of FINGERPRINT_SEEDS) {
+        const inst = generate(def, { seed, level, format });
+        parts.push(inst, ...locales.map((l) => rendered(inst, catalog, l)));
+      }
   return hash53(JSON.stringify(parts));
 }
 
