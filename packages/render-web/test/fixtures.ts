@@ -1,11 +1,15 @@
 /**
- * The pack's generators for the UI tests, plus one with a single level: no exercise in the pack has only one
- * level any more, but the app must still handle it (the level picker is then disabled). The metric-prefixes
- * exercise stands in for it, cut to its first level, so its id, taxonomy entry and messages stay real.
+ * The pack's generators for the UI tests, with two cut down: no exercise in the pack has only one or two levels
+ * any more, but the app must still handle any count from 1 to 5 (with one level the picker is disabled). The
+ * metric-prefixes exercise stands in for a single level and mean-median-mode for two, each cut to its first
+ * levels, so ids, taxonomy entries and messages stay real.
  */
-import type { ExerciseDefinition } from "@exammaker/core";
+import type { ExerciseDefinition, LevelCount } from "@exammaker/core";
 import { generators as packGenerators } from "../src/app/setup.js";
 
 export const SINGLE_LEVEL_ID = "measurement.metric-prefixes";
+export const TWO_LEVEL_ID = "statistics.mean-median-mode";
 
-export const generators: ExerciseDefinition[] = packGenerators.map((g) => (g.id === SINGLE_LEVEL_ID ? { ...g, levels: 1 } : g));
+const CUT: Record<string, LevelCount> = { [SINGLE_LEVEL_ID]: 1, [TWO_LEVEL_ID]: 2 };
+
+export const generators: ExerciseDefinition[] = packGenerators.map((g) => (CUT[g.id] ? { ...g, levels: CUT[g.id]! } : g));
