@@ -24,7 +24,7 @@ import {
 import { buildCatalog, defaultState, locales, uiLocales } from "../src/app/setup.js";
 import { generators } from "./fixtures.js";
 
-const defaults: PracticeState = { generator: "combinatorics.combinations", level: 0, format: "choice", seed: "1", locale: "en" };
+const defaults: PracticeState = { generator: "combinatorics.combinations", level: 0, format: "open", seed: "1", locale: "en" };
 const constraints = { generators, locales };
 const catalog = buildCatalog();
 

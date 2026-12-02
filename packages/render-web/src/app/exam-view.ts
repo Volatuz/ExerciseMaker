@@ -75,7 +75,7 @@ export function examView(ctx: ExamViewContext): HTMLElement[] {
 
   function buildAddPanel() {
     if (!defs.has(pick.generator)) pick.generator = firstGenerator(ctx.tree, ctx.tree[0]?.id ?? "") ?? ctx.generators[0]?.id ?? "";
-    // Keep the picked level and answer type where this exercise has them (levels and formats differ per exercise).
+    // Keep the picked level where this exercise has it, and an answer type it supports (levels and formats differ per exercise).
     const def = defs.get(pick.generator);
     if (def) Object.assign(pick, fitToGenerator(def, pick.level, pick.format));
     const here = locate(ctx.tree, pick.generator) ?? { area: ctx.tree[0]?.id ?? "", subtopic: ctx.tree[0]?.subtopics[0]?.id ?? "" };
@@ -118,16 +118,21 @@ export function examView(ctx: ExamViewContext): HTMLElement[] {
       buildAddPanel();
       addPanel.querySelector<HTMLElement>(`#${focusId}`)?.focus();
     };
+    /** Another exercise starts in its own default answer type (the one that fits it best); the level is kept where it exists. */
+    const choose = (generator: string) => {
+      if (generator !== pick.generator) pick.format = defs.get(generator)?.formats[0] ?? pick.format;
+      pick.generator = generator;
+    };
     areaSel.addEventListener("change", () => {
-      pick.generator = firstGenerator(ctx.tree, areaSel.value) ?? pick.generator;
+      choose(firstGenerator(ctx.tree, areaSel.value) ?? pick.generator);
       rebuild("x-area");
     });
     subSel.addEventListener("change", () => {
-      pick.generator = firstGenerator(ctx.tree, areaSel.value, subSel.value) ?? pick.generator;
+      choose(firstGenerator(ctx.tree, areaSel.value, subSel.value) ?? pick.generator);
       rebuild("x-subtopic");
     });
     genSel.addEventListener("change", () => {
-      pick.generator = genSel.value;
+      choose(genSel.value);
       // Its own levels and answer types.
       rebuild("x-gen");
     });

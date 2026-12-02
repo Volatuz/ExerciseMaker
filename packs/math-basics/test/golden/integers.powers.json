@@ -1,13 +1,13 @@
 [
   {
     "schemaVersion": 2,
-    "id": "integers.powers/L0/golden/1",
+    "id": "integers.powers/L0/golden/1/open",
     "generator": "integers.powers",
     "seed": "golden",
     "index": 1,
     "level": 0,
     "levels": 3,
-    "format": "choice",
+    "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -79,13 +79,13 @@
   },
   {
     "schemaVersion": 2,
-    "id": "integers.powers/L0/golden/2",
+    "id": "integers.powers/L0/golden/2/open",
     "generator": "integers.powers",
     "seed": "golden",
     "index": 2,
     "level": 0,
     "levels": 3,
-    "format": "choice",
+    "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -160,13 +160,13 @@
   },
   {
     "schemaVersion": 2,
-    "id": "integers.powers/L0/golden/3",
+    "id": "integers.powers/L0/golden/3/open",
     "generator": "integers.powers",
     "seed": "golden",
     "index": 3,
     "level": 0,
     "levels": 3,
-    "format": "choice",
+    "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -238,13 +238,13 @@
   },
   {
     "schemaVersion": 2,
-    "id": "integers.powers/L1/golden/1",
+    "id": "integers.powers/L1/golden/1/open",
     "generator": "integers.powers",
     "seed": "golden",
     "index": 1,
     "level": 1,
     "levels": 3,
-    "format": "choice",
+    "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -318,13 +318,13 @@
   },
   {
     "schemaVersion": 2,
-    "id": "integers.powers/L1/golden/2",
+    "id": "integers.powers/L1/golden/2/open",
     "generator": "integers.powers",
     "seed": "golden",
     "index": 2,
     "level": 1,
     "levels": 3,
-    "format": "choice",
+    "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -399,13 +399,13 @@
   },
   {
     "schemaVersion": 2,
-    "id": "integers.powers/L1/golden/3",
+    "id": "integers.powers/L1/golden/3/open",
     "generator": "integers.powers",
     "seed": "golden",
     "index": 3,
     "level": 1,
     "levels": 3,
-    "format": "choice",
+    "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -479,13 +479,13 @@
   },
   {
     "schemaVersion": 2,
-    "id": "integers.powers/L2/golden/1",
+    "id": "integers.powers/L2/golden/1/open",
     "generator": "integers.powers",
     "seed": "golden",
     "index": 1,
     "level": 2,
     "levels": 3,
-    "format": "choice",
+    "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -562,13 +562,13 @@
   },
   {
     "schemaVersion": 2,
-    "id": "integers.powers/L2/golden/2",
+    "id": "integers.powers/L2/golden/2/open",
     "generator": "integers.powers",
     "seed": "golden",
     "index": 2,
     "level": 2,
     "levels": 3,
-    "format": "choice",
+    "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -645,13 +645,13 @@
   },
   {
     "schemaVersion": 2,
-    "id": "integers.powers/L2/golden/3",
+    "id": "integers.powers/L2/golden/3/open",
     "generator": "integers.powers",
     "seed": "golden",
     "index": 3,
     "level": 2,
     "levels": 3,
-    "format": "choice",
+    "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -723,6 +723,421 @@
           "key": "pow.step.evaluate"
         },
         "math": "=256"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.powers/L0/golden/1/match",
+    "generator": "integers.powers",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "match",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "powers",
+      "exponents"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.1"
+    ],
+    "prompt": {
+      "key": "pow.match.prompt.3"
+    },
+    "params": {
+      "kind": "match",
+      "powers": [
+        "4^4",
+        "3^3",
+        "3^5",
+        "3^4"
+      ],
+      "values": [
+        27,
+        256,
+        81,
+        15,
+        243
+      ],
+      "decoy": "power-times-exponent"
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "4^4",
+          "math": "4^{4}"
+        },
+        {
+          "display": "3^3",
+          "math": "3^{3}"
+        },
+        {
+          "display": "3^5",
+          "math": "3^{5}"
+        },
+        {
+          "display": "3^4",
+          "math": "3^{4}"
+        }
+      ],
+      "right": [
+        {
+          "display": "27",
+          "math": "27"
+        },
+        {
+          "display": "256",
+          "math": "256"
+        },
+        {
+          "display": "81",
+          "math": "81"
+        },
+        {
+          "display": "15",
+          "math": "15"
+        },
+        {
+          "display": "243",
+          "math": "243"
+        }
+      ],
+      "pairs": [
+        1,
+        0,
+        4,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pow"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pow.step.repeated",
+          "params": {
+            "a": 4,
+            "n": 4
+          }
+        },
+        "math": "4^{4}=256"
+      },
+      {
+        "message": {
+          "key": "pow.step.repeated",
+          "params": {
+            "a": 3,
+            "n": 3
+          }
+        },
+        "math": "3^{3}=27"
+      },
+      {
+        "message": {
+          "key": "pow.step.repeated",
+          "params": {
+            "a": 3,
+            "n": 5
+          }
+        },
+        "math": "3^{5}=243"
+      },
+      {
+        "message": {
+          "key": "pow.step.repeated",
+          "params": {
+            "a": 3,
+            "n": 4
+          }
+        },
+        "math": "3^{4}=81"
+      },
+      {
+        "message": {
+          "key": "pow.match.step.decoy",
+          "params": {
+            "value": "15"
+          }
+        },
+        "math": "15"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.powers/L1/golden/1/match",
+    "generator": "integers.powers",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "match",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "powers",
+      "exponents"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.1"
+    ],
+    "prompt": {
+      "key": "pow.match.prompt.3"
+    },
+    "params": {
+      "kind": "match",
+      "powers": [
+        "(-5)^2",
+        "(-2)^2",
+        "(-3)^2",
+        "(2)^0"
+      ],
+      "values": [
+        9,
+        25,
+        1,
+        4,
+        -25
+      ],
+      "decoy": "power-sign"
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "(−5)^2",
+          "math": "(-5)^{2}"
+        },
+        {
+          "display": "(−2)^2",
+          "math": "(-2)^{2}"
+        },
+        {
+          "display": "(−3)^2",
+          "math": "(-3)^{2}"
+        },
+        {
+          "display": "(2)^0",
+          "math": "2^{0}"
+        }
+      ],
+      "right": [
+        {
+          "display": "9",
+          "math": "9"
+        },
+        {
+          "display": "25",
+          "math": "25"
+        },
+        {
+          "display": "1",
+          "math": "1"
+        },
+        {
+          "display": "4",
+          "math": "4"
+        },
+        {
+          "display": "−25",
+          "math": "-25"
+        }
+      ],
+      "pairs": [
+        1,
+        3,
+        0,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pow"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pow.step.negative-base",
+          "params": {
+            "n": 2
+          }
+        },
+        "math": "(-5)^{2}=25"
+      },
+      {
+        "message": {
+          "key": "pow.step.negative-base",
+          "params": {
+            "n": 2
+          }
+        },
+        "math": "(-2)^{2}=4"
+      },
+      {
+        "message": {
+          "key": "pow.step.negative-base",
+          "params": {
+            "n": 2
+          }
+        },
+        "math": "(-3)^{2}=9"
+      },
+      {
+        "message": {
+          "key": "pow.step.zero"
+        },
+        "math": "2^{0}=1"
+      },
+      {
+        "message": {
+          "key": "pow.match.step.decoy",
+          "params": {
+            "value": "−25"
+          }
+        },
+        "math": "-25"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.powers/L2/golden/1/match",
+    "generator": "integers.powers",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "match",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "powers",
+      "exponents"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1",
+      "US.CCSS.8.EE.A.1"
+    ],
+    "prompt": {
+      "key": "pow.match.prompt.2"
+    },
+    "params": {
+      "kind": "match",
+      "powers": [
+        "2^8*2^2/2^8",
+        "2^2*2^6/2^8",
+        "(2^3)^3",
+        "(4^2)^2"
+      ],
+      "values": [
+        4,
+        256,
+        1,
+        512,
+        64
+      ],
+      "decoy": "power-off-by-one"
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "2^8 × 2^2 ÷ 2^8",
+          "math": "2^{8}\\times 2^{2}\\div 2^{8}"
+        },
+        {
+          "display": "2^2 × 2^6 ÷ 2^8",
+          "math": "2^{2}\\times 2^{6}\\div 2^{8}"
+        },
+        {
+          "display": "(2^3)^3",
+          "math": "\\left(2^{3}\\right)^{3}"
+        },
+        {
+          "display": "(4^2)^2",
+          "math": "\\left(4^{2}\\right)^{2}"
+        }
+      ],
+      "right": [
+        {
+          "display": "4",
+          "math": "4"
+        },
+        {
+          "display": "256",
+          "math": "256"
+        },
+        {
+          "display": "1",
+          "math": "1"
+        },
+        {
+          "display": "512",
+          "math": "512"
+        },
+        {
+          "display": "64",
+          "math": "64"
+        }
+      ],
+      "pairs": [
+        0,
+        2,
+        3,
+        1
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pow"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pow.step.same-base"
+        },
+        "math": "2^{8}\\times 2^{2}\\div 2^{8}=4"
+      },
+      {
+        "message": {
+          "key": "pow.step.same-base"
+        },
+        "math": "2^{2}\\times 2^{6}\\div 2^{8}=1"
+      },
+      {
+        "message": {
+          "key": "pow.step.power-of-power"
+        },
+        "math": "\\left(2^{3}\\right)^{3}=512"
+      },
+      {
+        "message": {
+          "key": "pow.step.power-of-power"
+        },
+        "math": "\\left(4^{2}\\right)^{2}=256"
+      },
+      {
+        "message": {
+          "key": "pow.match.step.decoy",
+          "params": {
+            "value": "64"
+          }
+        },
+        "math": "64"
       }
     ]
   }

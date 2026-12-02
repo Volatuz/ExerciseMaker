@@ -2,8 +2,8 @@
  * Integers: addition and subtraction, multiplication and division, order of operations, absolute value,
  * ordering, powers, exact roots and logarithms. Every answer is an integer.
  */
-import { defineExercise, rational, STANDARD_FORMATS } from "@exammaker/core";
-import type { Rational, Rng, SolutionStep } from "@exammaker/core";
+import { defineExercise, OPEN_FIRST, rational, STANDARD_FORMATS } from "@exammaker/core";
+import type { InstanceBody, Rational, Rng, SolutionStep } from "@exammaker/core";
 import { type Cand, R, cand, distinctInts, finish, int, intTex, orderBody, orderSteps, variant } from "./kit.js";
 
 const { add, sub, mul, div } = rational;
@@ -30,7 +30,7 @@ export const integerAddSubtract = defineExercise({
   description:
     "Add and subtract integers. Level 0: two terms; level 1: three terms with subtraction of negatives; level 2: four terms with a parenthesised group.",
   levels: 3,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     const op = (): Op => (rng.chance(0.5) ? "+" : "-");
     if (level < 2) {
@@ -103,7 +103,7 @@ export const integerMultiplyDivide = defineExercise({
   description:
     "Multiply and divide integers with the rule of signs. Level 0: one product or exact quotient; level 1: three numbers; level 2: four numbers worked left to right.",
   levels: 3,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     const n = level + 2;
     const pickNum = () => {
@@ -330,7 +330,7 @@ export const integerOrderOfOperations = defineExercise({
   description:
     "Combined operations with integers. Level 0: products or quotients with a sum; level 1: negatives and parentheses; level 2: powers and the sign of -a².",
   levels: 3,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     const built = rng.pick(OO_TEMPLATES[level]!)(rng);
     if (!built || built.value.den !== 1) return null;
@@ -452,7 +452,7 @@ export const integerAbsoluteValue = defineExercise({
   description:
     "Evaluate expressions with absolute value. Level 0: sums and differences of absolute values; level 1: an operation inside the bars; level 2: products, quotients and order of operations inside the bars.",
   levels: 3,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     const built = rng.pick(ABS_TEMPLATES[level]!)(rng);
     if (!built || built.value.den !== 1) return null;
@@ -482,7 +482,7 @@ export const integerCompare = defineExercise({
   description:
     "Order integers. Levels 0 and 1: pick the greatest or least of four integers (level 1 adds negatives with large absolute value); level 2: the number in a given position after ordering five integers. In the order format: put the four (level 2: five) integers in order, from least to greatest or the other way round.",
   levels: 3,
-  formats: [...STANDARD_FORMATS, "order"],
+  formats: ["order", ...STANDARD_FORMATS],
   generate({ rng, level, format }) {
     const lim = level === 0 ? 10 : level === 1 ? 60 : 99;
     const n = level === 2 ? 5 : 4;
@@ -545,6 +545,119 @@ export const integerCompare = defineExercise({
 // ---------------------------------------------------------------------------------------------
 // integers.powers
 
+interface PowerDraw {
+  tex: string;
+  ascii: string;
+  value: number;
+  wrong: Cand[];
+  steps: SolutionStep[];
+  kind: string;
+}
+
+/** One power expression of the level, with its value, the modelled mistakes and the worked steps; null to redraw. */
+function drawPower(rng: Rng, level: number): PowerDraw | null {
+  let tex: string, ascii: string, value: number, wrong: Cand[], steps: SolutionStep[], kind: string;
+  if (level === 0) {
+    kind = "basic";
+    const a = rng.int(2, 10), n = rng.int(2, a <= 3 ? 6 : a <= 5 ? 4 : 3);
+    value = a ** n;
+    tex = `${a}^{${n}}`;
+    ascii = `${a}^${n}`;
+    wrong = [cand(a * n, "power-times-exponent"), cand(a ** (n - 1), "power-off-by-one"), cand(n ** a, "power-swapped"), cand(a ** (n + 1), "power-off-by-one")];
+    steps = [{ message: { key: "pow.step.repeated", params: { a, n } }, math: `${Array(n).fill(a).join("\\times ")}=${value}` }];
+  } else if (level === 1) {
+    const a = rng.int(2, 6), n = rng.int(2, a <= 3 ? 5 : 3);
+    const zero = rng.chance(0.2);
+    if (zero) {
+      kind = "zero";
+      const base = rng.chance(0.5) ? a : -a;
+      value = 1;
+      tex = `${intTex(base)}^{0}`;
+      ascii = `(${base})^0`;
+      wrong = [cand(0, "zero-exponent"), cand(base, "zero-exponent"), cand(-1, "power-sign")];
+      steps = [{ message: { key: "pow.step.zero" }, math: `${tex}=1` }];
+    } else if (rng.chance(0.5)) {
+      kind = "negative-base";
+      value = (-a) ** n;
+      tex = `(-${a})^{${n}}`;
+      ascii = `(-${a})^${n}`;
+      wrong = [cand(-value, "power-sign"), cand(-a * n, "power-times-exponent"), cand((-a) ** (n - 1), "power-off-by-one")];
+      steps = [{ message: { key: "pow.step.negative-base", params: { n } }, math: `${Array(n).fill(`(-${a})`).join("\\times ")}=${value}` }];
+    } else {
+      kind = "minus-power";
+      value = -(a ** n);
+      tex = `-${a}^{${n}}`;
+      ascii = `-(${a}^${n})`;
+      wrong = [cand(a ** n, "power-sign"), cand(-a * n, "power-times-exponent"), cand(-(a ** (n - 1)), "power-off-by-one")];
+      steps = [{ message: { key: "pow.step.minus-power", params: { a, n } }, math: `-(${Array(n).fill(a).join("\\times ")})=${value}` }];
+    }
+  } else {
+    const a = rng.int(2, 5);
+    if (rng.chance(0.5)) {
+      kind = "product-quotient";
+      const m = rng.int(2, 8), k = rng.int(2, 6), e = rng.int(0, a === 2 ? 6 : 3), p = m + k - e;
+      if (p < 1) return null;
+      value = a ** e;
+      tex = `${a}^{${m}}\\times ${a}^{${k}}\\div ${a}^{${p}}`;
+      ascii = `${a}^${m}*${a}^${k}/${a}^${p}`;
+      const mk = m * k - p;
+      wrong = [cand(mk >= 0 && mk <= 12 ? a ** mk : a ** (e + 1), mk >= 0 && mk <= 12 ? "power-multiplied-exponents" : "power-off-by-one"), cand(a * e, "power-times-exponent"), cand(e, "power-exponent-only")];
+      steps = [
+        { message: { key: "pow.step.same-base" }, math: `${a}^{${m}+${k}-${p}}=${a}^{${e}}` },
+        { message: { key: e === 0 ? "pow.step.zero" : "pow.step.evaluate" }, math: `${a}^{${e}}=${value}` },
+      ];
+    } else {
+      kind = "power-of-power";
+      const m = rng.int(2, 3), k = rng.int(2, 3);
+      if (a ** (m * k) > 100000) return null;
+      value = a ** (m * k);
+      tex = `\\left(${a}^{${m}}\\right)^{${k}}`;
+      ascii = `(${a}^${m})^${k}`;
+      wrong = [cand(a ** (m + k), "power-added-exponents"), cand(a * m * k, "power-times-exponent"), cand(a ** (m * k - 1), "power-off-by-one")];
+      steps = [
+        { message: { key: "pow.step.power-of-power" }, math: `${a}^{${m}\\times ${k}}=${a}^{${m * k}}` },
+        { message: { key: "pow.step.evaluate" }, math: `=${value}` },
+      ];
+    }
+  }
+  return { tex, ascii, value, wrong, steps, kind };
+}
+
+/** Plain-text power for a matching item: "2^5", "(−3)^4", "−2^4". */
+const powerText = (ascii: string) => ascii.replace(/^-\((\d+\^\d+)\)$/, "-$1").replace(/-/g, "−").replace(/\*/g, " × ").replace(/\//g, " ÷ ");
+
+/**
+ * Match four powers of the level with their values; the fifth value is a typical mistake (a × n, a sign slip…)
+ * made on one of them, and equals none of the four.
+ */
+function matchPowers(rng: Rng, level: number): InstanceBody | null {
+  const draws: PowerDraw[] = [];
+  for (let t = 0; t < 60 && draws.length < 4; t++) {
+    const d = drawPower(rng, level);
+    if (d && !draws.some((x) => x.value === d.value || x.ascii === d.ascii)) draws.push(d);
+  }
+  if (draws.length < 4) return null;
+  const decoys = draws.flatMap((d) => d.wrong.filter((w) => w.value.den === 1 && !draws.some((x) => x.value === w.value.num)).map((w) => ({ value: w.value.num, errorType: w.errorType })));
+  if (!decoys.length) return null;
+  const decoy = rng.pick(decoys);
+  const values = rng.shuffle([...draws.map((d) => d.value), decoy.value]);
+  const pairs = draws.map((d) => values.indexOf(d.value));
+  if (pairs.every((k, i) => k === i)) return null;
+  return {
+    prompt: variant(rng, "pow.match.prompt", 3),
+    params: { kind: "match", powers: draws.map((d) => d.ascii), values, decoy: decoy.errorType },
+    answer: {
+      kind: "match",
+      left: draws.map((d) => ({ display: powerText(d.ascii), math: d.tex })),
+      right: values.map((v) => ({ display: int(v), math: String(v) })),
+      pairs,
+    },
+    distractors: [],
+    hints: { general: { key: "hint.pow" } },
+    solution: [...draws.map((d) => ({ message: d.steps[0]!.message, math: `${d.tex}=${d.value}` })), { message: { key: "pow.match.step.decoy", params: { value: int(decoy.value) } }, math: String(decoy.value) }],
+  };
+}
+
 export const integerPowers = defineExercise({
   id: "integers.powers",
   topic: "arithmetic.integers",
@@ -553,72 +666,12 @@ export const integerPowers = defineExercise({
   description:
     "Powers of integers. Level 0: positive bases; level 1: negative bases, -aⁿ versus (-a)ⁿ and zero exponents; level 2: product, quotient and power-of-a-power rules.",
   levels: 3,
-  formats: STANDARD_FORMATS,
-  generate({ rng, level }) {
-    let tex: string, ascii: string, value: number, wrong: Cand[], steps: SolutionStep[], kind: string;
-    if (level === 0) {
-      kind = "basic";
-      const a = rng.int(2, 10), n = rng.int(2, a <= 3 ? 6 : a <= 5 ? 4 : 3);
-      value = a ** n;
-      tex = `${a}^{${n}}`;
-      ascii = `${a}^${n}`;
-      wrong = [cand(a * n, "power-times-exponent"), cand(a ** (n - 1), "power-off-by-one"), cand(n ** a, "power-swapped"), cand(a ** (n + 1), "power-off-by-one")];
-      steps = [{ message: { key: "pow.step.repeated", params: { a, n } }, math: `${Array(n).fill(a).join("\\times ")}=${value}` }];
-    } else if (level === 1) {
-      const a = rng.int(2, 6), n = rng.int(2, a <= 3 ? 5 : 3);
-      const zero = rng.chance(0.2);
-      if (zero) {
-        kind = "zero";
-        const base = rng.chance(0.5) ? a : -a;
-        value = 1;
-        tex = `${intTex(base)}^{0}`;
-        ascii = `(${base})^0`;
-        wrong = [cand(0, "zero-exponent"), cand(base, "zero-exponent"), cand(-1, "power-sign")];
-        steps = [{ message: { key: "pow.step.zero" }, math: `${tex}=1` }];
-      } else if (rng.chance(0.5)) {
-        kind = "negative-base";
-        value = (-a) ** n;
-        tex = `(-${a})^{${n}}`;
-        ascii = `(-${a})^${n}`;
-        wrong = [cand(-value, "power-sign"), cand(-a * n, "power-times-exponent"), cand((-a) ** (n - 1), "power-off-by-one")];
-        steps = [{ message: { key: "pow.step.negative-base", params: { n } }, math: `${Array(n).fill(`(-${a})`).join("\\times ")}=${value}` }];
-      } else {
-        kind = "minus-power";
-        value = -(a ** n);
-        tex = `-${a}^{${n}}`;
-        ascii = `-(${a}^${n})`;
-        wrong = [cand(a ** n, "power-sign"), cand(-a * n, "power-times-exponent"), cand(-(a ** (n - 1)), "power-off-by-one")];
-        steps = [{ message: { key: "pow.step.minus-power", params: { a, n } }, math: `-(${Array(n).fill(a).join("\\times ")})=${value}` }];
-      }
-    } else {
-      const a = rng.int(2, 5);
-      if (rng.chance(0.5)) {
-        kind = "product-quotient";
-        const m = rng.int(2, 8), k = rng.int(2, 6), e = rng.int(0, a === 2 ? 6 : 3), p = m + k - e;
-        if (p < 1) return null;
-        value = a ** e;
-        tex = `${a}^{${m}}\\times ${a}^{${k}}\\div ${a}^{${p}}`;
-        ascii = `${a}^${m}*${a}^${k}/${a}^${p}`;
-        const mk = m * k - p;
-        wrong = [cand(mk >= 0 && mk <= 12 ? a ** mk : a ** (e + 1), mk >= 0 && mk <= 12 ? "power-multiplied-exponents" : "power-off-by-one"), cand(a * e, "power-times-exponent"), cand(e, "power-exponent-only")];
-        steps = [
-          { message: { key: "pow.step.same-base" }, math: `${a}^{${m}+${k}-${p}}=${a}^{${e}}` },
-          { message: { key: e === 0 ? "pow.step.zero" : "pow.step.evaluate" }, math: `${a}^{${e}}=${value}` },
-        ];
-      } else {
-        kind = "power-of-power";
-        const m = rng.int(2, 3), k = rng.int(2, 3);
-        if (a ** (m * k) > 100000) return null;
-        value = a ** (m * k);
-        tex = `\\left(${a}^{${m}}\\right)^{${k}}`;
-        ascii = `(${a}^${m})^${k}`;
-        wrong = [cand(a ** (m + k), "power-added-exponents"), cand(a * m * k, "power-times-exponent"), cand(a ** (m * k - 1), "power-off-by-one")];
-        steps = [
-          { message: { key: "pow.step.power-of-power" }, math: `${a}^{${m}\\times ${k}}=${a}^{${m * k}}` },
-          { message: { key: "pow.step.evaluate" }, math: `=${value}` },
-        ];
-      }
-    }
+  formats: [...OPEN_FIRST, "match"],
+  generate({ rng, level, format }) {
+    if (format === "match") return matchPowers(rng, level);
+    const d = drawPower(rng, level);
+    if (!d) return null;
+    const { tex, ascii, value, wrong, steps, kind } = d;
     return finish(rng, {
       prompt: CALC(rng),
       math: tex,
@@ -647,7 +700,7 @@ export const integerRoots = defineExercise({
   description:
     "Exact roots of integers. Level 0: square roots of perfect squares; level 1: cube and fourth roots, with negative radicands for odd indices; level 2: sums and products of roots.",
   levels: 3,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     let tex: string, ascii: string, value: number, wrong: Cand[], steps: SolutionStep[], kind: string;
     if (level === 0) {
@@ -716,7 +769,7 @@ export const integerLogarithms = defineExercise({
   description:
     "Logarithms with integer results. Level 0: bases 2, 3 and 10; level 1: bases up to 9, including log of 1 and of the base; level 2: negative results, an unknown base, and sums of logarithms.",
   levels: 3,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     let tex: string, ascii: string, value: number, wrong: Cand[], steps: SolutionStep[], kind: string;
     let prompt = CALC(rng);

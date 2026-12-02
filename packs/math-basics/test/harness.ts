@@ -26,7 +26,10 @@ export interface Case {
   minDistinct: number[];
   /** Same, for a format whose questions differ from the default format's (default: minDistinct). */
   formatMinDistinct?: Partial<Record<ResponseFormat, number[]>>;
-  /** Values of params[kindParam] each level must reach, exactly, in the default format. `all` = the union over the levels. */
+  /**
+   * Values of params[kindParam] each level must reach, exactly, in the shared question of choice and open answers (or,
+   * without those, in the default format). `all` = the union over the levels.
+   */
   kinds?: Partial<Record<Level, string[]>> | { all: string[] };
   /** Default "kind". */
   kindParam?: string;
@@ -105,7 +108,8 @@ export function testGenerators(cases: Case[]): void {
 
     if (kinds) {
       it("reaches exactly the expected kinds", () => {
-        const seen = (level: Level) => new Set(report.byLevel[level]!.map((i) => String(i.params[kindParam])));
+        const format = def.formats.find((f) => f === "choice" || f === "open") ?? def.formats[0]!;
+        const seen = (level: Level) => new Set(report.byFormat[format]![level]!.map((i) => String(i.params[kindParam])));
         if ("all" in kinds) {
           const union = new Set(levels.flatMap((l) => [...seen(l)]));
           expect([...union].sort()).toEqual([...kinds.all].sort());

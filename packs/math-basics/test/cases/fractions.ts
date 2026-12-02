@@ -11,12 +11,13 @@ import {
   fractionWordProblems,
 } from "../../src/index.js";
 import type { Case } from "../harness.js";
-import { compareOracle, equivalentOracle, fractionWordOracle, mixedOracle, simplifyOracle } from "../oracles/arithmetic.js";
+import { compareOracle, equivalentOracle, fractionWordOracle, mixedOracle } from "../oracles/arithmetic.js";
+import { simplifySelectOracle } from "../oracles/formats.js";
 import { exprOracle } from "../oracles/exact.js";
 
 export const fractionCases: Case[] = [
   { def: fractionEquivalent, oracle: equivalentOracle, minDistinct: [300, 600, 900], kinds: { 0: ["amplify"], 1: ["simplify"], 2: ["via-simplest"] } },
-  { def: fractionSimplify, oracle: simplifyOracle, minDistinct: [100, 400, 1000] },
+  { def: fractionSimplify, oracle: simplifySelectOracle, minDistinct: [100, 400, 1000] },
   { def: fractionCompare, oracle: compareOracle, minDistinct: [800, 1800, 1900], kinds: { 0: ["greatest", "least"], 1: ["greatest", "least"], 2: ["greatest", "least"] } },
   { def: fractionMixedNumbers, oracle: mixedOracle, minDistinct: [150, 150, 800], kinds: { 0: ["to-improper"], 1: ["to-mixed"], 2: ["to-improper", "to-mixed"] } },
   { def: fractionAddSubtract, oracle: exprOracle, minDistinct: [500, 1000, 1800] },

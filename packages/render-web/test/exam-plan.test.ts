@@ -9,7 +9,8 @@ import { generators } from "./fixtures.js";
 
 const ids = generators.map((g) => g.id);
 const [A, B, C] = ids as [string, string, string];
-const row = (generator: string, level: 0 | 1 | 2 | 3 | 4, count: number, format: ResponseFormat = "choice"): ExamItem => ({ generator, level, format, count });
+/** A row in the exercise's default answer type unless another is given. */
+const row = (generator: string, level: 0 | 1 | 2 | 3 | 4, count: number, format?: ResponseFormat): ExamItem => ({ generator, level, format: format ?? generators.find((g) => g.id === generator)?.formats[0] ?? "choice", count });
 const five = generators.find((g) => g.levels === 5)!;
 const single = generators.find((g) => g.levels === 1)!;
 
@@ -23,8 +24,8 @@ describe("exam plan rows", () => {
     expect(r.rows).toEqual([row(A, 0, 7), row(B, 1, 2), row(A, 1, 1)]);
     expect(r).toMatchObject({ added: 4, index: 0 });
     // Another answer type is another row.
-    r = addRow(r.rows, row(A, 0, 2, "open"));
-    expect(r.rows).toEqual([row(A, 0, 7), row(B, 1, 2), row(A, 1, 1), row(A, 0, 2, "open")]);
+    r = addRow(r.rows, row(A, 0, 2, "true-false"));
+    expect(r.rows).toEqual([row(A, 0, 7), row(B, 1, 2), row(A, 1, 1), row(A, 0, 2, "true-false")]);
   });
 
   it("never passes MAX_ITEM_COUNT per row, MAX_QUESTIONS in total or MAX_ROWS rows", () => {
@@ -56,9 +57,9 @@ describe("exam plan rows", () => {
   });
 
   it("setFormat changes a row, or merges it into a row that already has that level and format", () => {
-    expect(setFormat([row(A, 0, 2), row(B, 0, 1)], 0, "open")).toEqual({ rows: [row(A, 0, 2, "open"), row(B, 0, 1)], index: 0 });
-    expect(setFormat([row(A, 0, 2, "open"), row(B, 0, 1), row(A, 0, 3)], 2, "open")).toEqual({ rows: [row(A, 0, 5, "open"), row(B, 0, 1)], index: 0 });
-    expect(setFormat([row(A, 0, 2), row(B, 0, 1)], 0, "choice")).toEqual({ rows: [row(A, 0, 2), row(B, 0, 1)], index: 0 });
+    expect(setFormat([row(A, 0, 2), row(B, 0, 1)], 0, "true-false")).toEqual({ rows: [row(A, 0, 2, "true-false"), row(B, 0, 1)], index: 0 });
+    expect(setFormat([row(A, 0, 2, "true-false"), row(B, 0, 1), row(A, 0, 3)], 2, "true-false")).toEqual({ rows: [row(A, 0, 5, "true-false"), row(B, 0, 1)], index: 0 });
+    expect(setFormat([row(A, 0, 2), row(B, 0, 1)], 0, row(A, 0, 2).format)).toEqual({ rows: [row(A, 0, 2), row(B, 0, 1)], index: 0 });
     // Same format, other level: no merge.
     expect(setFormat([row(A, 0, 2), row(A, 1, 1, "open")], 0, "open").rows).toHaveLength(2);
   });
@@ -90,7 +91,7 @@ describe("exam plan in the URL hash", () => {
   });
 
   it("drops invalid rows, merges repeats and clamps counts", () => {
-    const hash = `#view=exam&q=${A}_1_3&q=nope.x_0_1&q=${A}_7_1&q=${B}_0_0&q=${A}_1_2_choice&q=${C}_2_999&q=garbage&q=${A}_0_1_match&q=${single.id}_1_1&seed=%20%20`;
+    const hash = `#view=exam&q=${A}_1_3&q=nope.x_0_1&q=${A}_7_1&q=${B}_0_0&q=${A}_1_2_${row(A, 0, 1).format}&q=${C}_2_999&q=garbage&q=${A}_0_1_match&q=${single.id}_1_1&seed=%20%20`;
     expect(parsePlan(hash, emptyPlan(), c)).toEqual({ rows: [row(A, 1, 5), row(C, 2, MAX_ITEM_COUNT)], seed: "1", title: "", key: true });
   });
 

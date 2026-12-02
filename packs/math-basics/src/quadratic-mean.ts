@@ -1,4 +1,4 @@
-import { defineExercise, STANDARD_FORMATS } from "@exammaker/core";
+import { defineExercise, OPEN_FIRST } from "@exammaker/core";
 import type { Level, Rng } from "@exammaker/core";
 import { allEqual, arithmeticMean, drawValues, meanBody } from "./means-common.js";
 import type { MeanCandidate } from "./means-common.js";
@@ -72,6 +72,6 @@ export const quadraticMean = defineExercise({
   description:
     "Quadratic (root mean square) mean of a data set. Level 0: two or three whole numbers whose mean of squares is a perfect square, so the answer is an exact integer; level 1: three or four values, rounded to two decimals; level 2: five or six values, some with one decimal place, rounded to two decimals.",
   levels: 3,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate,
 });

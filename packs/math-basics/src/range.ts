@@ -1,4 +1,4 @@
-import { defineExercise, pickRationalDistractors, rat, STANDARD_FORMATS } from "@exammaker/core";
+import { defineExercise, OPEN_FIRST, pickRationalDistractors, rat } from "@exammaker/core";
 import type { InstanceBody, RationalCandidate, SolutionStep } from "@exammaker/core";
 
 type Kind = "basic" | "temps" | "greater" | "smaller";
@@ -24,7 +24,7 @@ export const range = defineExercise({
   description:
     "Range (largest minus smallest value) of a data set. Level 0: five or six positive values; level 1: temperatures with negative values; level 2: also find an unknown extreme value from the range.",
   levels: 3,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     const kind = rng.pick(KINDS_BY_LEVEL[level] as Kind[]);
     const n = level === 0 ? rng.int(5, 6) : rng.int(6, 7);

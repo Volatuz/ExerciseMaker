@@ -66,7 +66,7 @@ describe("no untranslated literal text in es", () => {
 
 describe("decimal comma in es", () => {
   // No generator on this branch emits decimals yet, so build one instance by hand on top of a real one.
-  const base = generate(pack.generators[0]!, { seed: "dec", level: 0 });
+  const base = generate(pack.generators[0]!, { seed: "dec", level: 0, format: "choice" });
   const inst = {
     ...base,
     math: "\bar{x}=\frac{7}{2}=3.5",

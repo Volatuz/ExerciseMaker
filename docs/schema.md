@@ -26,7 +26,9 @@ This page is a stub; a generated JSON Schema is planned for M1.
 A generator declares how many levels it has (`levels`, 1 to 5) and the formats it supports (`formats`, the first
 being its default). `choice`, `open` and `true-false` (`STANDARD_FORMATS`) ask the same question from the same
 seed: the renderer builds the options from the answer and its distractors, and the true/false claim is the answer
-or one distractor (true about half of the time). The other formats have answers of their own:
+or one distractor (true about half of the time). `OPEN_FIRST` is the same three with the typed answer first, the
+default for calculations. The web app opens each exercise in its default format and keeps a format the student picks
+while they stay on that exercise. The other formats have answers of their own:
 
 | Format | Answer kinds | The student… |
 | --- | --- | --- |

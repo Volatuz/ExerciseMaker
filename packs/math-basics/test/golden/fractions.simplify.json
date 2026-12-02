@@ -1,13 +1,13 @@
 [
   {
     "schemaVersion": 2,
-    "id": "fractions.simplify/L0/golden/1",
+    "id": "fractions.simplify/L0/golden/1/open",
     "generator": "fractions.simplify",
     "seed": "golden",
     "index": 1,
     "level": 0,
     "levels": 3,
-    "format": "choice",
+    "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
       "fractions",
@@ -91,13 +91,13 @@
   },
   {
     "schemaVersion": 2,
-    "id": "fractions.simplify/L0/golden/2",
+    "id": "fractions.simplify/L0/golden/2/open",
     "generator": "fractions.simplify",
     "seed": "golden",
     "index": 2,
     "level": 0,
     "levels": 3,
-    "format": "choice",
+    "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
       "fractions",
@@ -181,13 +181,13 @@
   },
   {
     "schemaVersion": 2,
-    "id": "fractions.simplify/L0/golden/3",
+    "id": "fractions.simplify/L0/golden/3/open",
     "generator": "fractions.simplify",
     "seed": "golden",
     "index": 3,
     "level": 0,
     "levels": 3,
-    "format": "choice",
+    "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
       "fractions",
@@ -271,13 +271,13 @@
   },
   {
     "schemaVersion": 2,
-    "id": "fractions.simplify/L1/golden/1",
+    "id": "fractions.simplify/L1/golden/1/open",
     "generator": "fractions.simplify",
     "seed": "golden",
     "index": 1,
     "level": 1,
     "levels": 3,
-    "format": "choice",
+    "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
       "fractions",
@@ -361,13 +361,13 @@
   },
   {
     "schemaVersion": 2,
-    "id": "fractions.simplify/L1/golden/2",
+    "id": "fractions.simplify/L1/golden/2/open",
     "generator": "fractions.simplify",
     "seed": "golden",
     "index": 2,
     "level": 1,
     "levels": 3,
-    "format": "choice",
+    "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
       "fractions",
@@ -451,13 +451,13 @@
   },
   {
     "schemaVersion": 2,
-    "id": "fractions.simplify/L1/golden/3",
+    "id": "fractions.simplify/L1/golden/3/open",
     "generator": "fractions.simplify",
     "seed": "golden",
     "index": 3,
     "level": 1,
     "levels": 3,
-    "format": "choice",
+    "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
       "fractions",
@@ -541,13 +541,13 @@
   },
   {
     "schemaVersion": 2,
-    "id": "fractions.simplify/L2/golden/1",
+    "id": "fractions.simplify/L2/golden/1/open",
     "generator": "fractions.simplify",
     "seed": "golden",
     "index": 1,
     "level": 2,
     "levels": 3,
-    "format": "choice",
+    "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
       "fractions",
@@ -631,13 +631,13 @@
   },
   {
     "schemaVersion": 2,
-    "id": "fractions.simplify/L2/golden/2",
+    "id": "fractions.simplify/L2/golden/2/open",
     "generator": "fractions.simplify",
     "seed": "golden",
     "index": 2,
     "level": 2,
     "levels": 3,
-    "format": "choice",
+    "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
       "fractions",
@@ -721,13 +721,13 @@
   },
   {
     "schemaVersion": 2,
-    "id": "fractions.simplify/L2/golden/3",
+    "id": "fractions.simplify/L2/golden/3/open",
     "generator": "fractions.simplify",
     "seed": "golden",
     "index": 3,
     "level": 2,
     "levels": 3,
-    "format": "choice",
+    "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
       "fractions",
@@ -806,6 +806,484 @@
           }
         },
         "math": "\\frac{143\\div 13}{130\\div 13}=\\frac{11}{10}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.simplify/L0/golden/1/multi-select",
+    "generator": "fractions.simplify",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "simplification",
+      "gcd"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.lowest.prompt.2"
+    },
+    "params": {
+      "kind": "select",
+      "options": [
+        [
+          5,
+          14
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          9,
+          14
+        ]
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "5/14",
+          "math": "\\frac{5}{14}",
+          "correct": true
+        },
+        {
+          "display": "3/15",
+          "math": "\\frac{3}{15}",
+          "correct": false,
+          "errorType": "frac-odd-reducible"
+        },
+        {
+          "display": "3/14",
+          "math": "\\frac{3}{14}",
+          "correct": true
+        },
+        {
+          "display": "16/18",
+          "math": "\\frac{16}{18}",
+          "correct": false,
+          "errorType": "frac-common-factor"
+        },
+        {
+          "display": "9/14",
+          "math": "\\frac{9}{14}",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.lowest"
+      },
+      "frac-odd-reducible": {
+        "key": "hint.frac-odd-reducible"
+      },
+      "frac-common-factor": {
+        "key": "hint.frac-common-factor"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.lowest.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "frac.lowest.step.yes",
+          "params": {
+            "f": "5/14"
+          }
+        },
+        "math": "\\gcd(5, 14)=1"
+      },
+      {
+        "message": {
+          "key": "frac.lowest.step.no",
+          "params": {
+            "f": "3/15",
+            "g": 3
+          }
+        },
+        "math": "\\gcd(3, 15)=3,\\ \\frac{3}{15}=\\frac{1}{5}"
+      },
+      {
+        "message": {
+          "key": "frac.lowest.step.yes",
+          "params": {
+            "f": "3/14"
+          }
+        },
+        "math": "\\gcd(3, 14)=1"
+      },
+      {
+        "message": {
+          "key": "frac.lowest.step.no",
+          "params": {
+            "f": "16/18",
+            "g": 2
+          }
+        },
+        "math": "\\gcd(16, 18)=2,\\ \\frac{16}{18}=\\frac{8}{9}"
+      },
+      {
+        "message": {
+          "key": "frac.lowest.step.yes",
+          "params": {
+            "f": "9/14"
+          }
+        },
+        "math": "\\gcd(9, 14)=1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.simplify/L1/golden/1/multi-select",
+    "generator": "fractions.simplify",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "simplification",
+      "gcd"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.lowest.prompt.1"
+    },
+    "params": {
+      "kind": "select",
+      "options": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          8,
+          21
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          12,
+          37
+        ]
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "2/4",
+          "math": "\\frac{2}{4}",
+          "correct": false,
+          "errorType": "frac-prime-numerator"
+        },
+        {
+          "display": "3/6",
+          "math": "\\frac{3}{6}",
+          "correct": false,
+          "errorType": "frac-prime-numerator"
+        },
+        {
+          "display": "3/15",
+          "math": "\\frac{3}{15}",
+          "correct": false,
+          "errorType": "frac-odd-reducible"
+        },
+        {
+          "display": "8/21",
+          "math": "\\frac{8}{21}",
+          "correct": true
+        },
+        {
+          "display": "6/13",
+          "math": "\\frac{6}{13}",
+          "correct": true
+        },
+        {
+          "display": "12/37",
+          "math": "\\frac{12}{37}",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.lowest"
+      },
+      "frac-prime-numerator": {
+        "key": "hint.frac-prime-numerator"
+      },
+      "frac-odd-reducible": {
+        "key": "hint.frac-odd-reducible"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.lowest.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "frac.lowest.step.no",
+          "params": {
+            "f": "2/4",
+            "g": 2
+          }
+        },
+        "math": "\\gcd(2, 4)=2,\\ \\frac{2}{4}=\\frac{1}{2}"
+      },
+      {
+        "message": {
+          "key": "frac.lowest.step.no",
+          "params": {
+            "f": "3/6",
+            "g": 3
+          }
+        },
+        "math": "\\gcd(3, 6)=3,\\ \\frac{3}{6}=\\frac{1}{2}"
+      },
+      {
+        "message": {
+          "key": "frac.lowest.step.no",
+          "params": {
+            "f": "3/15",
+            "g": 3
+          }
+        },
+        "math": "\\gcd(3, 15)=3,\\ \\frac{3}{15}=\\frac{1}{5}"
+      },
+      {
+        "message": {
+          "key": "frac.lowest.step.yes",
+          "params": {
+            "f": "8/21"
+          }
+        },
+        "math": "\\gcd(8, 21)=1"
+      },
+      {
+        "message": {
+          "key": "frac.lowest.step.yes",
+          "params": {
+            "f": "6/13"
+          }
+        },
+        "math": "\\gcd(6, 13)=1"
+      },
+      {
+        "message": {
+          "key": "frac.lowest.step.yes",
+          "params": {
+            "f": "12/37"
+          }
+        },
+        "math": "\\gcd(12, 37)=1"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.simplify/L2/golden/1/multi-select",
+    "generator": "fractions.simplify",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "simplification",
+      "gcd"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.lowest.prompt.1"
+    },
+    "params": {
+      "kind": "select",
+      "options": [
+        [
+          63,
+          51
+        ],
+        [
+          42,
+          58
+        ],
+        [
+          71,
+          44
+        ],
+        [
+          55,
+          41
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          12,
+          7
+        ]
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "63/51",
+          "math": "\\frac{63}{51}",
+          "correct": false,
+          "errorType": "frac-odd-reducible"
+        },
+        {
+          "display": "42/58",
+          "math": "\\frac{42}{58}",
+          "correct": false,
+          "errorType": "frac-common-factor"
+        },
+        {
+          "display": "71/44",
+          "math": "\\frac{71}{44}",
+          "correct": true
+        },
+        {
+          "display": "55/41",
+          "math": "\\frac{55}{41}",
+          "correct": true
+        },
+        {
+          "display": "2/4",
+          "math": "\\frac{2}{4}",
+          "correct": false,
+          "errorType": "frac-prime-numerator"
+        },
+        {
+          "display": "12/7",
+          "math": "\\frac{12}{7}",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.lowest"
+      },
+      "frac-odd-reducible": {
+        "key": "hint.frac-odd-reducible"
+      },
+      "frac-common-factor": {
+        "key": "hint.frac-common-factor"
+      },
+      "frac-prime-numerator": {
+        "key": "hint.frac-prime-numerator"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.lowest.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "frac.lowest.step.no",
+          "params": {
+            "f": "63/51",
+            "g": 3
+          }
+        },
+        "math": "\\gcd(63, 51)=3,\\ \\frac{63}{51}=\\frac{21}{17}"
+      },
+      {
+        "message": {
+          "key": "frac.lowest.step.no",
+          "params": {
+            "f": "42/58",
+            "g": 2
+          }
+        },
+        "math": "\\gcd(42, 58)=2,\\ \\frac{42}{58}=\\frac{21}{29}"
+      },
+      {
+        "message": {
+          "key": "frac.lowest.step.yes",
+          "params": {
+            "f": "71/44"
+          }
+        },
+        "math": "\\gcd(71, 44)=1"
+      },
+      {
+        "message": {
+          "key": "frac.lowest.step.yes",
+          "params": {
+            "f": "55/41"
+          }
+        },
+        "math": "\\gcd(55, 41)=1"
+      },
+      {
+        "message": {
+          "key": "frac.lowest.step.no",
+          "params": {
+            "f": "2/4",
+            "g": 2
+          }
+        },
+        "math": "\\gcd(2, 4)=2,\\ \\frac{2}{4}=\\frac{1}{2}"
+      },
+      {
+        "message": {
+          "key": "frac.lowest.step.yes",
+          "params": {
+            "f": "12/7"
+          }
+        },
+        "math": "\\gcd(12, 7)=1"
       }
     ]
   }

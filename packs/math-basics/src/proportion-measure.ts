@@ -1,7 +1,7 @@
 /**
  * One-step equations, rule of three (direct, inverse, compound) and length conversions (metric and imperial).
  */
-import { defineExercise, rational, STANDARD_FORMATS } from "@exammaker/core";
+import { defineExercise, OPEN_FIRST, rational, STANDARD_FORMATS } from "@exammaker/core";
 import type { InstanceBody, Rational, Rng, SolutionStep } from "@exammaker/core";
 import { type Cand, type Fmt, R, cand, decAscii, decLatex, decText, finish, fracAscii, keepPlaces, nearby, placesOf, show, showLatex, variant } from "./kit.js";
 
@@ -25,7 +25,7 @@ export const oneStepEquations = defineExercise({
   description:
     "One-step equations x + a = b, x − a = b, a·x = b and x/a = b. Level 0: whole numbers; level 1: integers; level 2: decimals and fractions.",
   levels: 3,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     let kind = rng.pick<EqKind>(["add", "sub", "mul", "div"]);
     const v = rng.pick(VARIABLES);
@@ -108,7 +108,7 @@ export const ruleOfThreeDirect = defineExercise({
   description:
     "Direct rule of three. Level 0: the new quantity is a multiple of the given one; level 1: any whole-number case; level 2: answers with decimals.",
   levels: 3,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     const a = rng.int(2, 12);
     const c = level === 0 ? a * rng.int(2, 6) : rng.int(2, 30);
@@ -142,7 +142,7 @@ export const ruleOfThreeInverse = defineExercise({
   description:
     "Inverse rule of three (more of one quantity, less of the other). Level 0: one quantity is a multiple of the other; level 1: any whole-number case; level 2: answers with decimals.",
   levels: 3,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     const a = rng.int(2, 12), b = rng.int(2, 30);
     const k = a * b;
@@ -177,7 +177,7 @@ export const ruleOfThreeCompound = defineExercise({
   description:
     "Compound rule of three with three quantities. Level 0: both relations direct; level 1: one direct and one inverse; level 2: both inverse.",
   levels: 3,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     const kind = level === 0 ? "direct-direct" : level === 1 ? "direct-inverse" : "inverse-inverse";
     const r = rng.int(2, 9);
