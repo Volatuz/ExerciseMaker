@@ -1,0 +1,2322 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L0/golden/1/multi-select",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.select.prompt.2",
+      "params": {
+        "n": "32"
+      }
+    },
+    "params": {
+      "kind": "select",
+      "n": 32,
+      "numbers": [
+        17,
+        96,
+        4,
+        64,
+        3,
+        2,
+        8
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "17",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "96",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        },
+        {
+          "display": "4",
+          "correct": true
+        },
+        {
+          "display": "64",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        },
+        {
+          "display": "3",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "2",
+          "correct": true
+        },
+        {
+          "display": "8",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      },
+      "divs-near": {
+        "key": "hint.divs-near"
+      },
+      "divs-multiple-confusion": {
+        "key": "hint.divs-multiple-confusion"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.pairs",
+          "params": {
+            "n": "32"
+          }
+        },
+        "math": "32=1\\cdot 32,\\quad 32=2\\cdot 16,\\quad 32=4\\cdot 8"
+      },
+      {
+        "message": {
+          "key": "divs.step.list"
+        },
+        "math": "D(32)=\\{1,2,4,8,16,32\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L0/golden/2/multi-select",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.select.prompt.2",
+      "params": {
+        "n": "36"
+      }
+    },
+    "params": {
+      "kind": "select",
+      "n": 36,
+      "numbers": [
+        6,
+        5,
+        4,
+        9,
+        19,
+        24,
+        108
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "6",
+          "correct": true
+        },
+        {
+          "display": "5",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "4",
+          "correct": true
+        },
+        {
+          "display": "9",
+          "correct": true
+        },
+        {
+          "display": "19",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "24",
+          "correct": false,
+          "errorType": "divs-shares-factor"
+        },
+        {
+          "display": "108",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      },
+      "divs-near": {
+        "key": "hint.divs-near"
+      },
+      "divs-shares-factor": {
+        "key": "hint.divs-shares-factor"
+      },
+      "divs-multiple-confusion": {
+        "key": "hint.divs-multiple-confusion"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.pairs",
+          "params": {
+            "n": "36"
+          }
+        },
+        "math": "36=1\\cdot 36,\\quad 36=2\\cdot 18,\\quad 36=3\\cdot 12,\\quad 36=4\\cdot 9,\\quad 36=6\\cdot 6"
+      },
+      {
+        "message": {
+          "key": "divs.step.list"
+        },
+        "math": "D(36)=\\{1,2,3,4,6,9,12,18,36\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L0/golden/3/multi-select",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.select.prompt.1",
+      "params": {
+        "n": "32"
+      }
+    },
+    "params": {
+      "kind": "select",
+      "n": 32,
+      "numbers": [
+        64,
+        4,
+        2,
+        15,
+        96,
+        8,
+        12
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "64",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        },
+        {
+          "display": "4",
+          "correct": true
+        },
+        {
+          "display": "2",
+          "correct": true
+        },
+        {
+          "display": "15",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "96",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        },
+        {
+          "display": "8",
+          "correct": true
+        },
+        {
+          "display": "12",
+          "correct": false,
+          "errorType": "divs-shares-factor"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      },
+      "divs-multiple-confusion": {
+        "key": "hint.divs-multiple-confusion"
+      },
+      "divs-near": {
+        "key": "hint.divs-near"
+      },
+      "divs-shares-factor": {
+        "key": "hint.divs-shares-factor"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.pairs",
+          "params": {
+            "n": "32"
+          }
+        },
+        "math": "32=1\\cdot 32,\\quad 32=2\\cdot 16,\\quad 32=4\\cdot 8"
+      },
+      {
+        "message": {
+          "key": "divs.step.list"
+        },
+        "math": "D(32)=\\{1,2,4,8,16,32\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L1/golden/1/multi-select",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.select.prompt.2",
+      "params": {
+        "n": "78"
+      }
+    },
+    "params": {
+      "kind": "select",
+      "n": 78,
+      "numbers": [
+        42,
+        4,
+        234,
+        39,
+        14,
+        26,
+        13
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "42",
+          "correct": false,
+          "errorType": "divs-shares-factor"
+        },
+        {
+          "display": "4",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "234",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        },
+        {
+          "display": "39",
+          "correct": true
+        },
+        {
+          "display": "14",
+          "correct": false,
+          "errorType": "divs-shares-factor"
+        },
+        {
+          "display": "26",
+          "correct": true
+        },
+        {
+          "display": "13",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      },
+      "divs-shares-factor": {
+        "key": "hint.divs-shares-factor"
+      },
+      "divs-near": {
+        "key": "hint.divs-near"
+      },
+      "divs-multiple-confusion": {
+        "key": "hint.divs-multiple-confusion"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.pairs",
+          "params": {
+            "n": "78"
+          }
+        },
+        "math": "78=1\\cdot 78,\\quad 78=2\\cdot 39,\\quad 78=3\\cdot 26,\\quad 78=6\\cdot 13"
+      },
+      {
+        "message": {
+          "key": "divs.step.list"
+        },
+        "math": "D(78)=\\{1,2,3,6,13,26,39,78\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L1/golden/2/multi-select",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.select.prompt.2",
+      "params": {
+        "n": "75"
+      }
+    },
+    "params": {
+      "kind": "select",
+      "n": 75,
+      "numbers": [
+        15,
+        26,
+        225,
+        150,
+        25,
+        5,
+        3
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "15",
+          "correct": true
+        },
+        {
+          "display": "26",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "225",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        },
+        {
+          "display": "150",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        },
+        {
+          "display": "25",
+          "correct": true
+        },
+        {
+          "display": "5",
+          "correct": true
+        },
+        {
+          "display": "3",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      },
+      "divs-near": {
+        "key": "hint.divs-near"
+      },
+      "divs-multiple-confusion": {
+        "key": "hint.divs-multiple-confusion"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.pairs",
+          "params": {
+            "n": "75"
+          }
+        },
+        "math": "75=1\\cdot 75,\\quad 75=3\\cdot 25,\\quad 75=5\\cdot 15"
+      },
+      {
+        "message": {
+          "key": "divs.step.list"
+        },
+        "math": "D(75)=\\{1,3,5,15,25,75\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L1/golden/3/multi-select",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.select.prompt.3",
+      "params": {
+        "n": "44"
+      }
+    },
+    "params": {
+      "kind": "select",
+      "n": 44,
+      "numbers": [
+        3,
+        12,
+        2,
+        20,
+        11,
+        4,
+        88
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "3",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "12",
+          "correct": false,
+          "errorType": "divs-shares-factor"
+        },
+        {
+          "display": "2",
+          "correct": true
+        },
+        {
+          "display": "20",
+          "correct": false,
+          "errorType": "divs-shares-factor"
+        },
+        {
+          "display": "11",
+          "correct": true
+        },
+        {
+          "display": "4",
+          "correct": true
+        },
+        {
+          "display": "88",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      },
+      "divs-near": {
+        "key": "hint.divs-near"
+      },
+      "divs-shares-factor": {
+        "key": "hint.divs-shares-factor"
+      },
+      "divs-multiple-confusion": {
+        "key": "hint.divs-multiple-confusion"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.pairs",
+          "params": {
+            "n": "44"
+          }
+        },
+        "math": "44=1\\cdot 44,\\quad 44=2\\cdot 22,\\quad 44=4\\cdot 11"
+      },
+      {
+        "message": {
+          "key": "divs.step.list"
+        },
+        "math": "D(44)=\\{1,2,4,11,22,44\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L2/golden/1/multi-select",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.select.prompt.3",
+      "params": {
+        "n": "176"
+      }
+    },
+    "params": {
+      "kind": "select",
+      "n": 176,
+      "numbers": [
+        22,
+        10,
+        56,
+        11,
+        44,
+        9,
+        352
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "22",
+          "correct": true
+        },
+        {
+          "display": "10",
+          "correct": false,
+          "errorType": "divs-shares-factor"
+        },
+        {
+          "display": "56",
+          "correct": false,
+          "errorType": "divs-shares-factor"
+        },
+        {
+          "display": "11",
+          "correct": true
+        },
+        {
+          "display": "44",
+          "correct": true
+        },
+        {
+          "display": "9",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "352",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      },
+      "divs-shares-factor": {
+        "key": "hint.divs-shares-factor"
+      },
+      "divs-near": {
+        "key": "hint.divs-near"
+      },
+      "divs-multiple-confusion": {
+        "key": "hint.divs-multiple-confusion"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.pairs",
+          "params": {
+            "n": "176"
+          }
+        },
+        "math": "176=1\\cdot 176,\\quad 176=2\\cdot 88,\\quad 176=4\\cdot 44,\\quad 176=8\\cdot 22,\\quad 176=11\\cdot 16"
+      },
+      {
+        "message": {
+          "key": "divs.step.list"
+        },
+        "math": "D(176)=\\{1,2,4,8,11,16,22,44,88,176\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L2/golden/2/multi-select",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.select.prompt.3",
+      "params": {
+        "n": "198"
+      }
+    },
+    "params": {
+      "kind": "select",
+      "n": 198,
+      "numbers": [
+        594,
+        98,
+        9,
+        33,
+        396,
+        30,
+        18
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "594",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        },
+        {
+          "display": "98",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "9",
+          "correct": true
+        },
+        {
+          "display": "33",
+          "correct": true
+        },
+        {
+          "display": "396",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        },
+        {
+          "display": "30",
+          "correct": false,
+          "errorType": "divs-shares-factor"
+        },
+        {
+          "display": "18",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      },
+      "divs-multiple-confusion": {
+        "key": "hint.divs-multiple-confusion"
+      },
+      "divs-near": {
+        "key": "hint.divs-near"
+      },
+      "divs-shares-factor": {
+        "key": "hint.divs-shares-factor"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.pairs",
+          "params": {
+            "n": "198"
+          }
+        },
+        "math": "198=1\\cdot 198,\\quad 198=2\\cdot 99,\\quad 198=3\\cdot 66,\\quad 198=6\\cdot 33,\\quad 198=9\\cdot 22,\\quad 198=11\\cdot 18"
+      },
+      {
+        "message": {
+          "key": "divs.step.list"
+        },
+        "math": "D(198)=\\{1,2,3,6,9,11,18,22,33,66,99,198\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L2/golden/3/multi-select",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.select.prompt.2",
+      "params": {
+        "n": "400"
+      }
+    },
+    "params": {
+      "kind": "select",
+      "n": 400,
+      "numbers": [
+        10,
+        100,
+        1200,
+        19,
+        4,
+        39,
+        120
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "10",
+          "correct": true
+        },
+        {
+          "display": "100",
+          "correct": true
+        },
+        {
+          "display": "1200",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        },
+        {
+          "display": "19",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "4",
+          "correct": true
+        },
+        {
+          "display": "39",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "120",
+          "correct": false,
+          "errorType": "divs-shares-factor"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      },
+      "divs-multiple-confusion": {
+        "key": "hint.divs-multiple-confusion"
+      },
+      "divs-near": {
+        "key": "hint.divs-near"
+      },
+      "divs-shares-factor": {
+        "key": "hint.divs-shares-factor"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.pairs",
+          "params": {
+            "n": "400"
+          }
+        },
+        "math": "400=1\\cdot 400,\\quad 400=2\\cdot 200,\\quad 400=4\\cdot 100,\\quad 400=5\\cdot 80,\\quad 400=8\\cdot 50,\\quad 400=10\\cdot 40,\\quad 400=16\\cdot 25,\\quad 400=20\\cdot 20"
+      },
+      {
+        "message": {
+          "key": "divs.step.list"
+        },
+        "math": "D(400)=\\{1,2,4,5,8,10,16,20,25,40,50,80,100,200,400\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L3/golden/1/multi-select",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.select.prompt.1",
+      "params": {
+        "n": "1300"
+      }
+    },
+    "params": {
+      "kind": "select",
+      "n": 1300,
+      "numbers": [
+        2600,
+        65,
+        49,
+        52,
+        200,
+        25,
+        130
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "2600",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        },
+        {
+          "display": "65",
+          "correct": true
+        },
+        {
+          "display": "49",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "52",
+          "correct": true
+        },
+        {
+          "display": "200",
+          "correct": false,
+          "errorType": "divs-shares-factor"
+        },
+        {
+          "display": "25",
+          "correct": true
+        },
+        {
+          "display": "130",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      },
+      "divs-multiple-confusion": {
+        "key": "hint.divs-multiple-confusion"
+      },
+      "divs-near": {
+        "key": "hint.divs-near"
+      },
+      "divs-shares-factor": {
+        "key": "hint.divs-shares-factor"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.pairs",
+          "params": {
+            "n": "1300"
+          }
+        },
+        "math": "1300=1\\cdot 1300,\\quad 1300=2\\cdot 650,\\quad 1300=4\\cdot 325,\\quad 1300=5\\cdot 260,\\quad 1300=10\\cdot 130,\\quad 1300=13\\cdot 100,\\quad 1300=20\\cdot 65,\\quad 1300=25\\cdot 52,\\quad 1300=26\\cdot 50"
+      },
+      {
+        "message": {
+          "key": "divs.step.list"
+        },
+        "math": "D(1300)=\\{1,2,4,5,10,13,20,25,26,50,52,65,100,130,260,325,650,1300\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L3/golden/2/multi-select",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.select.prompt.1",
+      "params": {
+        "n": "1008"
+      }
+    },
+    "params": {
+      "kind": "select",
+      "n": 1008,
+      "numbers": [
+        13,
+        252,
+        28,
+        9,
+        2016,
+        57,
+        3024
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "13",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "252",
+          "correct": true
+        },
+        {
+          "display": "28",
+          "correct": true
+        },
+        {
+          "display": "9",
+          "correct": true
+        },
+        {
+          "display": "2016",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        },
+        {
+          "display": "57",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "3024",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      },
+      "divs-near": {
+        "key": "hint.divs-near"
+      },
+      "divs-multiple-confusion": {
+        "key": "hint.divs-multiple-confusion"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.pairs",
+          "params": {
+            "n": "1008"
+          }
+        },
+        "math": "1008=1\\cdot 1008,\\quad 1008=2\\cdot 504,\\quad 1008=3\\cdot 336,\\quad 1008=4\\cdot 252,\\quad 1008=6\\cdot 168,\\quad 1008=7\\cdot 144,\\quad 1008=8\\cdot 126,\\quad 1008=9\\cdot 112,\\quad 1008=12\\cdot 84,\\quad 1008=14\\cdot 72,\\quad 1008=16\\cdot 63,\\quad 1008=18\\cdot 56,\\quad 1008=21\\cdot 48,\\quad 1008=24\\cdot 42,\\quad 1008=28\\cdot 36"
+      },
+      {
+        "message": {
+          "key": "divs.step.list"
+        },
+        "math": "D(1008)=\\{1,2,3,4,6,7,8,9,12,14,16,18,21,24,28,36,42,48,56,63,72,84,112,126,144,168,252,336,504,1008\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L3/golden/3/multi-select",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.select.prompt.3",
+      "params": {
+        "n": "1485"
+      }
+    },
+    "params": {
+      "kind": "select",
+      "n": 1485,
+      "numbers": [
+        25,
+        2970,
+        296,
+        4455,
+        9,
+        11,
+        33
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "25",
+          "correct": false,
+          "errorType": "divs-shares-factor"
+        },
+        {
+          "display": "2970",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        },
+        {
+          "display": "296",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "4455",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        },
+        {
+          "display": "9",
+          "correct": true
+        },
+        {
+          "display": "11",
+          "correct": true
+        },
+        {
+          "display": "33",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      },
+      "divs-shares-factor": {
+        "key": "hint.divs-shares-factor"
+      },
+      "divs-multiple-confusion": {
+        "key": "hint.divs-multiple-confusion"
+      },
+      "divs-near": {
+        "key": "hint.divs-near"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.pairs",
+          "params": {
+            "n": "1485"
+          }
+        },
+        "math": "1485=1\\cdot 1485,\\quad 1485=3\\cdot 495,\\quad 1485=5\\cdot 297,\\quad 1485=9\\cdot 165,\\quad 1485=11\\cdot 135,\\quad 1485=15\\cdot 99,\\quad 1485=27\\cdot 55,\\quad 1485=33\\cdot 45"
+      },
+      {
+        "message": {
+          "key": "divs.step.list"
+        },
+        "math": "D(1485)=\\{1,3,5,9,11,15,27,33,45,55,99,135,165,297,495,1485\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L4/golden/1/multi-select",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.select.prompt.3",
+      "params": {
+        "n": "3474"
+      }
+    },
+    "params": {
+      "kind": "select",
+      "n": 3474,
+      "numbers": [
+        1158,
+        1737,
+        1159,
+        192,
+        18,
+        6948,
+        10422
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "1158",
+          "correct": true
+        },
+        {
+          "display": "1737",
+          "correct": true
+        },
+        {
+          "display": "1159",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "192",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "18",
+          "correct": true
+        },
+        {
+          "display": "6948",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        },
+        {
+          "display": "10422",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      },
+      "divs-near": {
+        "key": "hint.divs-near"
+      },
+      "divs-multiple-confusion": {
+        "key": "hint.divs-multiple-confusion"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.pairs",
+          "params": {
+            "n": "3474"
+          }
+        },
+        "math": "3474=1\\cdot 3474,\\quad 3474=2\\cdot 1737,\\quad 3474=3\\cdot 1158,\\quad 3474=6\\cdot 579,\\quad 3474=9\\cdot 386,\\quad 3474=18\\cdot 193"
+      },
+      {
+        "message": {
+          "key": "divs.step.list"
+        },
+        "math": "D(3474)=\\{1,2,3,6,9,18,193,386,579,1158,1737,3474\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L4/golden/2/multi-select",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.select.prompt.1",
+      "params": {
+        "n": "8091"
+      }
+    },
+    "params": {
+      "kind": "select",
+      "n": 8091,
+      "numbers": [
+        93,
+        1305,
+        16182,
+        4495,
+        87,
+        8,
+        31
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "93",
+          "correct": true
+        },
+        {
+          "display": "1305",
+          "correct": false,
+          "errorType": "divs-shares-factor"
+        },
+        {
+          "display": "16182",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        },
+        {
+          "display": "4495",
+          "correct": false,
+          "errorType": "divs-shares-factor"
+        },
+        {
+          "display": "87",
+          "correct": true
+        },
+        {
+          "display": "8",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "31",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      },
+      "divs-shares-factor": {
+        "key": "hint.divs-shares-factor"
+      },
+      "divs-multiple-confusion": {
+        "key": "hint.divs-multiple-confusion"
+      },
+      "divs-near": {
+        "key": "hint.divs-near"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.pairs",
+          "params": {
+            "n": "8091"
+          }
+        },
+        "math": "8091=1\\cdot 8091,\\quad 8091=3\\cdot 2697,\\quad 8091=9\\cdot 899,\\quad 8091=29\\cdot 279,\\quad 8091=31\\cdot 261,\\quad 8091=87\\cdot 93"
+      },
+      {
+        "message": {
+          "key": "divs.step.list"
+        },
+        "math": "D(8091)=\\{1,3,9,29,31,87,93,261,279,899,2697,8091\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L4/golden/3/multi-select",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.select.prompt.1",
+      "params": {
+        "n": "4960"
+      }
+    },
+    "params": {
+      "kind": "select",
+      "n": 4960,
+      "numbers": [
+        16,
+        2480,
+        4,
+        621,
+        70,
+        10,
+        9920
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "16",
+          "correct": true
+        },
+        {
+          "display": "2480",
+          "correct": true
+        },
+        {
+          "display": "4",
+          "correct": true
+        },
+        {
+          "display": "621",
+          "correct": false,
+          "errorType": "divs-near"
+        },
+        {
+          "display": "70",
+          "correct": false,
+          "errorType": "divs-shares-factor"
+        },
+        {
+          "display": "10",
+          "correct": true
+        },
+        {
+          "display": "9920",
+          "correct": false,
+          "errorType": "divs-multiple-confusion"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      },
+      "divs-near": {
+        "key": "hint.divs-near"
+      },
+      "divs-shares-factor": {
+        "key": "hint.divs-shares-factor"
+      },
+      "divs-multiple-confusion": {
+        "key": "hint.divs-multiple-confusion"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.pairs",
+          "params": {
+            "n": "4960"
+          }
+        },
+        "math": "4960=1\\cdot 4960,\\quad 4960=2\\cdot 2480,\\quad 4960=4\\cdot 1240,\\quad 4960=5\\cdot 992,\\quad 4960=8\\cdot 620,\\quad 4960=10\\cdot 496,\\quad 4960=16\\cdot 310,\\quad 4960=20\\cdot 248,\\quad 4960=31\\cdot 160,\\quad 4960=32\\cdot 155,\\quad 4960=40\\cdot 124,\\quad 4960=62\\cdot 80"
+      },
+      {
+        "message": {
+          "key": "divs.step.list"
+        },
+        "math": "D(4960)=\\{1,2,4,5,8,10,16,20,31,32,40,62,80,124,155,160,248,310,496,620,992,1240,2480,4960\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L0/golden/1/match",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "match",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.match.prompt.2"
+    },
+    "params": {
+      "kind": "match",
+      "numbers": [
+        26,
+        20,
+        16,
+        22
+      ],
+      "divisors": [
+        13,
+        11,
+        7,
+        8,
+        10
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "26"
+        },
+        {
+          "display": "20"
+        },
+        {
+          "display": "16"
+        },
+        {
+          "display": "22"
+        }
+      ],
+      "right": [
+        {
+          "display": "13"
+        },
+        {
+          "display": "11"
+        },
+        {
+          "display": "7"
+        },
+        {
+          "display": "8"
+        },
+        {
+          "display": "10"
+        }
+      ],
+      "pairs": [
+        0,
+        4,
+        3,
+        1
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "13",
+            "n": "26"
+          }
+        },
+        "math": "26=13\\cdot 2"
+      },
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "10",
+            "n": "20"
+          }
+        },
+        "math": "20=10\\cdot 2"
+      },
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "8",
+            "n": "16"
+          }
+        },
+        "math": "16=8\\cdot 2"
+      },
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "11",
+            "n": "22"
+          }
+        },
+        "math": "22=11\\cdot 2"
+      },
+      {
+        "message": {
+          "key": "divs.step.decoy",
+          "params": {
+            "d": "7"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L1/golden/1/match",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "match",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.match.prompt.2"
+    },
+    "params": {
+      "kind": "match",
+      "numbers": [
+        63,
+        68,
+        28,
+        69
+      ],
+      "divisors": [
+        14,
+        17,
+        22,
+        23,
+        9
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "63"
+        },
+        {
+          "display": "68"
+        },
+        {
+          "display": "28"
+        },
+        {
+          "display": "69"
+        }
+      ],
+      "right": [
+        {
+          "display": "14"
+        },
+        {
+          "display": "17"
+        },
+        {
+          "display": "22"
+        },
+        {
+          "display": "23"
+        },
+        {
+          "display": "9"
+        }
+      ],
+      "pairs": [
+        4,
+        1,
+        0,
+        3
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "9",
+            "n": "63"
+          }
+        },
+        "math": "63=9\\cdot 7"
+      },
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "17",
+            "n": "68"
+          }
+        },
+        "math": "68=17\\cdot 4"
+      },
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "14",
+            "n": "28"
+          }
+        },
+        "math": "28=14\\cdot 2"
+      },
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "23",
+            "n": "69"
+          }
+        },
+        "math": "69=23\\cdot 3"
+      },
+      {
+        "message": {
+          "key": "divs.step.decoy",
+          "params": {
+            "d": "22"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L2/golden/1/match",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "match",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.match.prompt.3"
+    },
+    "params": {
+      "kind": "match",
+      "numbers": [
+        320,
+        237,
+        92,
+        129
+      ],
+      "divisors": [
+        23,
+        56,
+        43,
+        8,
+        79
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "320"
+        },
+        {
+          "display": "237"
+        },
+        {
+          "display": "92"
+        },
+        {
+          "display": "129"
+        }
+      ],
+      "right": [
+        {
+          "display": "23"
+        },
+        {
+          "display": "56"
+        },
+        {
+          "display": "43"
+        },
+        {
+          "display": "8"
+        },
+        {
+          "display": "79"
+        }
+      ],
+      "pairs": [
+        3,
+        4,
+        0,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "8",
+            "n": "320"
+          }
+        },
+        "math": "320=8\\cdot 40"
+      },
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "79",
+            "n": "237"
+          }
+        },
+        "math": "237=79\\cdot 3"
+      },
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "23",
+            "n": "92"
+          }
+        },
+        "math": "92=23\\cdot 4"
+      },
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "43",
+            "n": "129"
+          }
+        },
+        "math": "129=43\\cdot 3"
+      },
+      {
+        "message": {
+          "key": "divs.step.decoy",
+          "params": {
+            "d": "56"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L3/golden/1/match",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "match",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.match.prompt.3"
+    },
+    "params": {
+      "kind": "match",
+      "numbers": [
+        652,
+        1264,
+        1281,
+        670
+      ],
+      "divisors": [
+        134,
+        277,
+        326,
+        16,
+        61
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "652"
+        },
+        {
+          "display": "1264"
+        },
+        {
+          "display": "1281"
+        },
+        {
+          "display": "670"
+        }
+      ],
+      "right": [
+        {
+          "display": "134"
+        },
+        {
+          "display": "277"
+        },
+        {
+          "display": "326"
+        },
+        {
+          "display": "16"
+        },
+        {
+          "display": "61"
+        }
+      ],
+      "pairs": [
+        2,
+        3,
+        4,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "326",
+            "n": "652"
+          }
+        },
+        "math": "652=326\\cdot 2"
+      },
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "16",
+            "n": "1264"
+          }
+        },
+        "math": "1264=16\\cdot 79"
+      },
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "61",
+            "n": "1281"
+          }
+        },
+        "math": "1281=61\\cdot 21"
+      },
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "134",
+            "n": "670"
+          }
+        },
+        "math": "670=134\\cdot 5"
+      },
+      {
+        "message": {
+          "key": "divs.step.decoy",
+          "params": {
+            "d": "277"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.divisors/L4/golden/1/match",
+    "generator": "integers.divisors",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "match",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "divisors",
+      "factors",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "divs.match.prompt.3"
+    },
+    "params": {
+      "kind": "match",
+      "numbers": [
+        5735,
+        2898,
+        3776,
+        7896
+      ],
+      "divisors": [
+        329,
+        1733,
+        64,
+        414,
+        5
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "5735"
+        },
+        {
+          "display": "2898"
+        },
+        {
+          "display": "3776"
+        },
+        {
+          "display": "7896"
+        }
+      ],
+      "right": [
+        {
+          "display": "329"
+        },
+        {
+          "display": "1733"
+        },
+        {
+          "display": "64"
+        },
+        {
+          "display": "414"
+        },
+        {
+          "display": "5"
+        }
+      ],
+      "pairs": [
+        4,
+        3,
+        2,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.divs"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "5",
+            "n": "5735"
+          }
+        },
+        "math": "5735=5\\cdot 1147"
+      },
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "414",
+            "n": "2898"
+          }
+        },
+        "math": "2898=414\\cdot 7"
+      },
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "64",
+            "n": "3776"
+          }
+        },
+        "math": "3776=64\\cdot 59"
+      },
+      {
+        "message": {
+          "key": "divs.step.is",
+          "params": {
+            "d": "329",
+            "n": "7896"
+          }
+        },
+        "math": "7896=329\\cdot 24"
+      },
+      {
+        "message": {
+          "key": "divs.step.decoy",
+          "params": {
+            "d": "1733"
+          }
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,2019 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L0/golden/1/open",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.next.prompt.2",
+      "params": {
+        "n": "27"
+      }
+    },
+    "params": {
+      "kind": "next",
+      "n": 27
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 29,
+        "den": 1
+      },
+      "display": "29",
+      "math": "29",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "23",
+        "math": "23",
+        "errorType": "prime-wrong-direction"
+      },
+      {
+        "display": "31",
+        "math": "31",
+        "errorType": "prime-skipped"
+      },
+      {
+        "display": "30",
+        "math": "30",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-wrong-direction": {
+        "key": "hint.prime-wrong-direction"
+      },
+      "prime-skipped": {
+        "key": "hint.prime-skipped"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.skip"
+        },
+        "math": "28=2\\cdot 14"
+      },
+      {
+        "message": {
+          "key": "prime.step.found",
+          "params": {
+            "p": "29",
+            "r": 5,
+            "r1": 6
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L0/golden/2/open",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.previous.prompt.1",
+      "params": {
+        "n": "7"
+      }
+    },
+    "params": {
+      "kind": "previous",
+      "n": 7
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 1
+      },
+      "display": "5",
+      "math": "5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "prime-wrong-direction"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "prime-skipped"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "prime-included-start"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-wrong-direction": {
+        "key": "hint.prime-wrong-direction"
+      },
+      "prime-skipped": {
+        "key": "hint.prime-skipped"
+      },
+      "prime-included-start": {
+        "key": "hint.prime-included-start"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.skip"
+        },
+        "math": "6=2\\cdot 3"
+      },
+      {
+        "message": {
+          "key": "prime.step.found",
+          "params": {
+            "p": "5",
+            "r": 2,
+            "r1": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L0/golden/3/open",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.next.prompt.3",
+      "params": {
+        "n": "3"
+      }
+    },
+    "params": {
+      "kind": "next",
+      "n": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 1
+      },
+      "display": "5",
+      "math": "5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "prime-included-start"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "prime-skipped"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "prime-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-included-start": {
+        "key": "hint.prime-included-start"
+      },
+      "prime-skipped": {
+        "key": "hint.prime-skipped"
+      },
+      "prime-wrong-direction": {
+        "key": "hint.prime-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.skip"
+        },
+        "math": "4=2\\cdot 2"
+      },
+      {
+        "message": {
+          "key": "prime.step.found",
+          "params": {
+            "p": "5",
+            "r": 2,
+            "r1": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L1/golden/1/open",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.next.prompt.2",
+      "params": {
+        "n": "65"
+      }
+    },
+    "params": {
+      "kind": "next",
+      "n": 65
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 67,
+        "den": 1
+      },
+      "display": "67",
+      "math": "67",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "61",
+        "math": "61",
+        "errorType": "prime-wrong-direction"
+      },
+      {
+        "display": "71",
+        "math": "71",
+        "errorType": "prime-skipped"
+      },
+      {
+        "display": "134",
+        "math": "134",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-wrong-direction": {
+        "key": "hint.prime-wrong-direction"
+      },
+      "prime-skipped": {
+        "key": "hint.prime-skipped"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.skip"
+        },
+        "math": "66=2\\cdot 33"
+      },
+      {
+        "message": {
+          "key": "prime.step.found",
+          "params": {
+            "p": "67",
+            "r": 8,
+            "r1": 9
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L1/golden/2/open",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.next.prompt.2",
+      "params": {
+        "n": "37"
+      }
+    },
+    "params": {
+      "kind": "next",
+      "n": 37
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 41,
+        "den": 1
+      },
+      "display": "41",
+      "math": "41",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "31",
+        "math": "31",
+        "errorType": "prime-wrong-direction"
+      },
+      {
+        "display": "39",
+        "math": "39",
+        "errorType": "prime-odd-composite"
+      },
+      {
+        "display": "43",
+        "math": "43",
+        "errorType": "prime-skipped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-wrong-direction": {
+        "key": "hint.prime-wrong-direction"
+      },
+      "prime-odd-composite": {
+        "key": "hint.prime-odd-composite"
+      },
+      "prime-skipped": {
+        "key": "hint.prime-skipped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.skip"
+        },
+        "math": "38=2\\cdot 19,\\quad 39=3\\cdot 13,\\quad 40=2\\cdot 20"
+      },
+      {
+        "message": {
+          "key": "prime.step.found",
+          "params": {
+            "p": "41",
+            "r": 6,
+            "r1": 7
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L1/golden/3/open",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.next.prompt.3",
+      "params": {
+        "n": "89"
+      }
+    },
+    "params": {
+      "kind": "next",
+      "n": 89
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 97,
+        "den": 1
+      },
+      "display": "97",
+      "math": "97",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "101",
+        "math": "101",
+        "errorType": "prime-skipped"
+      },
+      {
+        "display": "89",
+        "math": "89",
+        "errorType": "prime-included-start"
+      },
+      {
+        "display": "93",
+        "math": "93",
+        "errorType": "prime-odd-composite"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-skipped": {
+        "key": "hint.prime-skipped"
+      },
+      "prime-included-start": {
+        "key": "hint.prime-included-start"
+      },
+      "prime-odd-composite": {
+        "key": "hint.prime-odd-composite"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.skip"
+        },
+        "math": "90=2\\cdot 45,\\quad 91=7\\cdot 13,\\quad 92=2\\cdot 46,\\quad 93=3\\cdot 31,\\quad 94=2\\cdot 47,\\quad 95=5\\cdot 19,\\quad 96=2\\cdot 48"
+      },
+      {
+        "message": {
+          "key": "prime.step.found",
+          "params": {
+            "p": "97",
+            "r": 9,
+            "r1": 10
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L2/golden/1/open",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.next.prompt.1",
+      "params": {
+        "n": "297"
+      }
+    },
+    "params": {
+      "kind": "next",
+      "n": 297
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 307,
+        "den": 1
+      },
+      "display": "307",
+      "math": "307",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "311",
+        "math": "311",
+        "errorType": "prime-skipped"
+      },
+      {
+        "display": "293",
+        "math": "293",
+        "errorType": "prime-wrong-direction"
+      },
+      {
+        "display": "303",
+        "math": "303",
+        "errorType": "prime-odd-composite"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-skipped": {
+        "key": "hint.prime-skipped"
+      },
+      "prime-wrong-direction": {
+        "key": "hint.prime-wrong-direction"
+      },
+      "prime-odd-composite": {
+        "key": "hint.prime-odd-composite"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.skip"
+        },
+        "math": "298=2\\cdot 149,\\quad 299=13\\cdot 23,\\quad 300=2\\cdot 150,\\quad 301=7\\cdot 43,\\quad 302=2\\cdot 151,\\quad 303=3\\cdot 101,\\quad 304=2\\cdot 152,\\quad 305=5\\cdot 61,\\ \\dots"
+      },
+      {
+        "message": {
+          "key": "prime.step.found",
+          "params": {
+            "p": "307",
+            "r": 17,
+            "r1": 18
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L2/golden/2/open",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.previous.prompt.3",
+      "params": {
+        "n": "397"
+      }
+    },
+    "params": {
+      "kind": "previous",
+      "n": 397
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 389,
+        "den": 1
+      },
+      "display": "389",
+      "math": "389",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "397",
+        "math": "397",
+        "errorType": "prime-included-start"
+      },
+      {
+        "display": "401",
+        "math": "401",
+        "errorType": "prime-wrong-direction"
+      },
+      {
+        "display": "383",
+        "math": "383",
+        "errorType": "prime-skipped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-included-start": {
+        "key": "hint.prime-included-start"
+      },
+      "prime-wrong-direction": {
+        "key": "hint.prime-wrong-direction"
+      },
+      "prime-skipped": {
+        "key": "hint.prime-skipped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.skip"
+        },
+        "math": "396=2\\cdot 198,\\quad 395=5\\cdot 79,\\quad 394=2\\cdot 197,\\quad 393=3\\cdot 131,\\quad 392=2\\cdot 196,\\quad 391=17\\cdot 23,\\quad 390=2\\cdot 195"
+      },
+      {
+        "message": {
+          "key": "prime.step.found",
+          "params": {
+            "p": "389",
+            "r": 19,
+            "r1": 20
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L2/golden/3/open",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.next.prompt.3",
+      "params": {
+        "n": "284"
+      }
+    },
+    "params": {
+      "kind": "next",
+      "n": 284
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 293,
+        "den": 1
+      },
+      "display": "293",
+      "math": "293",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "291",
+        "math": "291",
+        "errorType": "prime-odd-composite"
+      },
+      {
+        "display": "307",
+        "math": "307",
+        "errorType": "prime-skipped"
+      },
+      {
+        "display": "283",
+        "math": "283",
+        "errorType": "prime-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-odd-composite": {
+        "key": "hint.prime-odd-composite"
+      },
+      "prime-skipped": {
+        "key": "hint.prime-skipped"
+      },
+      "prime-wrong-direction": {
+        "key": "hint.prime-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.skip"
+        },
+        "math": "285=3\\cdot 95,\\quad 286=2\\cdot 143,\\quad 287=7\\cdot 41,\\quad 288=2\\cdot 144,\\quad 289=17\\cdot 17,\\quad 290=2\\cdot 145,\\quad 291=3\\cdot 97,\\quad 292=2\\cdot 146"
+      },
+      {
+        "message": {
+          "key": "prime.step.found",
+          "params": {
+            "p": "293",
+            "r": 17,
+            "r1": 18
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L3/golden/1/open",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.previous.prompt.3",
+      "params": {
+        "n": "1804"
+      }
+    },
+    "params": {
+      "kind": "previous",
+      "n": 1804
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1801,
+        "den": 1
+      },
+      "display": "1801",
+      "math": "1801",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1803",
+        "math": "1803",
+        "errorType": "prime-odd-composite"
+      },
+      {
+        "display": "1811",
+        "math": "1811",
+        "errorType": "prime-wrong-direction"
+      },
+      {
+        "display": "1789",
+        "math": "1789",
+        "errorType": "prime-skipped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-odd-composite": {
+        "key": "hint.prime-odd-composite"
+      },
+      "prime-wrong-direction": {
+        "key": "hint.prime-wrong-direction"
+      },
+      "prime-skipped": {
+        "key": "hint.prime-skipped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.skip"
+        },
+        "math": "1803=3\\cdot 601,\\quad 1802=2\\cdot 901"
+      },
+      {
+        "message": {
+          "key": "prime.step.found",
+          "params": {
+            "p": "1801",
+            "r": 42,
+            "r1": 43
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L3/golden/2/open",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.next.prompt.1",
+      "params": {
+        "n": "1305"
+      }
+    },
+    "params": {
+      "kind": "next",
+      "n": 1305
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1307,
+        "den": 1
+      },
+      "display": "1307",
+      "math": "1307",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1319",
+        "math": "1319",
+        "errorType": "prime-skipped"
+      },
+      {
+        "display": "1303",
+        "math": "1303",
+        "errorType": "prime-wrong-direction"
+      },
+      {
+        "display": "1305",
+        "math": "1305",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-skipped": {
+        "key": "hint.prime-skipped"
+      },
+      "prime-wrong-direction": {
+        "key": "hint.prime-wrong-direction"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.skip"
+        },
+        "math": "1306=2\\cdot 653"
+      },
+      {
+        "message": {
+          "key": "prime.step.found",
+          "params": {
+            "p": "1307",
+            "r": 36,
+            "r1": 37
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L3/golden/3/open",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.next.prompt.1",
+      "params": {
+        "n": "1521"
+      }
+    },
+    "params": {
+      "kind": "next",
+      "n": 1521
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1523,
+        "den": 1
+      },
+      "display": "1523",
+      "math": "1523",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1511",
+        "math": "1511",
+        "errorType": "prime-wrong-direction"
+      },
+      {
+        "display": "1531",
+        "math": "1531",
+        "errorType": "prime-skipped"
+      },
+      {
+        "display": "1513",
+        "math": "1513",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-wrong-direction": {
+        "key": "hint.prime-wrong-direction"
+      },
+      "prime-skipped": {
+        "key": "hint.prime-skipped"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.skip"
+        },
+        "math": "1522=2\\cdot 761"
+      },
+      {
+        "message": {
+          "key": "prime.step.found",
+          "params": {
+            "p": "1523",
+            "r": 39,
+            "r1": 40
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L4/golden/1/open",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.previous.prompt.3",
+      "params": {
+        "n": "6852"
+      }
+    },
+    "params": {
+      "kind": "previous",
+      "n": 6852
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6841,
+        "den": 1
+      },
+      "display": "6841",
+      "math": "6841",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "6833",
+        "math": "6833",
+        "errorType": "prime-skipped"
+      },
+      {
+        "display": "6843",
+        "math": "6843",
+        "errorType": "prime-odd-composite"
+      },
+      {
+        "display": "6857",
+        "math": "6857",
+        "errorType": "prime-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-skipped": {
+        "key": "hint.prime-skipped"
+      },
+      "prime-odd-composite": {
+        "key": "hint.prime-odd-composite"
+      },
+      "prime-wrong-direction": {
+        "key": "hint.prime-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.skip"
+        },
+        "math": "6851=13\\cdot 527,\\quad 6850=2\\cdot 3425,\\quad 6849=3\\cdot 2283,\\quad 6848=2\\cdot 3424,\\quad 6847=41\\cdot 167,\\quad 6846=2\\cdot 3423,\\quad 6845=5\\cdot 1369,\\quad 6844=2\\cdot 3422,\\ \\dots"
+      },
+      {
+        "message": {
+          "key": "prime.step.found",
+          "params": {
+            "p": "6841",
+            "r": 82,
+            "r1": 83
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L4/golden/2/open",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.next.prompt.1",
+      "params": {
+        "n": "7570"
+      }
+    },
+    "params": {
+      "kind": "next",
+      "n": 7570
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7573,
+        "den": 1
+      },
+      "display": "7573",
+      "math": "7573",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "7571",
+        "math": "7571",
+        "errorType": "prime-odd-composite"
+      },
+      {
+        "display": "7561",
+        "math": "7561",
+        "errorType": "prime-wrong-direction"
+      },
+      {
+        "display": "7577",
+        "math": "7577",
+        "errorType": "prime-skipped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-odd-composite": {
+        "key": "hint.prime-odd-composite"
+      },
+      "prime-wrong-direction": {
+        "key": "hint.prime-wrong-direction"
+      },
+      "prime-skipped": {
+        "key": "hint.prime-skipped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.skip"
+        },
+        "math": "7571=67\\cdot 113,\\quad 7572=2\\cdot 3786"
+      },
+      {
+        "message": {
+          "key": "prime.step.found",
+          "params": {
+            "p": "7573",
+            "r": 87,
+            "r1": 88
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L4/golden/3/open",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.next.prompt.3",
+      "params": {
+        "n": "2122"
+      }
+    },
+    "params": {
+      "kind": "next",
+      "n": 2122
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2129,
+        "den": 1
+      },
+      "display": "2129",
+      "math": "2129",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2113",
+        "math": "2113",
+        "errorType": "prime-wrong-direction"
+      },
+      {
+        "display": "2131",
+        "math": "2131",
+        "errorType": "prime-skipped"
+      },
+      {
+        "display": "2123",
+        "math": "2123",
+        "errorType": "prime-odd-composite"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-wrong-direction": {
+        "key": "hint.prime-wrong-direction"
+      },
+      "prime-skipped": {
+        "key": "hint.prime-skipped"
+      },
+      "prime-odd-composite": {
+        "key": "hint.prime-odd-composite"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.skip"
+        },
+        "math": "2123=11\\cdot 193,\\quad 2124=2\\cdot 1062,\\quad 2125=5\\cdot 425,\\quad 2126=2\\cdot 1063,\\quad 2127=3\\cdot 709,\\quad 2128=2\\cdot 1064"
+      },
+      {
+        "message": {
+          "key": "prime.step.found",
+          "params": {
+            "p": "2129",
+            "r": 46,
+            "r1": 47
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L0/golden/1/multi-select",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.select.prompt.2"
+    },
+    "params": {
+      "kind": "select",
+      "numbers": [
+        27,
+        13,
+        23,
+        21,
+        25,
+        17
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "27",
+          "correct": false,
+          "errorType": "prime-odd-composite"
+        },
+        {
+          "display": "13",
+          "correct": true
+        },
+        {
+          "display": "23",
+          "correct": true
+        },
+        {
+          "display": "21",
+          "correct": false,
+          "errorType": "prime-odd-composite"
+        },
+        {
+          "display": "25",
+          "correct": false,
+          "errorType": "prime-odd-composite"
+        },
+        {
+          "display": "17",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-odd-composite": {
+        "key": "hint.prime-odd-composite"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.not",
+          "params": {
+            "m": "27"
+          }
+        },
+        "math": "27=3\\cdot 9"
+      },
+      {
+        "message": {
+          "key": "prime.step.is",
+          "params": {
+            "p": "13",
+            "r": 3,
+            "r1": 4
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "prime.step.is",
+          "params": {
+            "p": "23",
+            "r": 4,
+            "r1": 5
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "prime.step.not",
+          "params": {
+            "m": "21"
+          }
+        },
+        "math": "21=3\\cdot 7"
+      },
+      {
+        "message": {
+          "key": "prime.step.not",
+          "params": {
+            "m": "25"
+          }
+        },
+        "math": "25=5\\cdot 5"
+      },
+      {
+        "message": {
+          "key": "prime.step.is",
+          "params": {
+            "p": "17",
+            "r": 4,
+            "r1": 5
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L1/golden/1/multi-select",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.select.prompt.2"
+    },
+    "params": {
+      "kind": "select",
+      "numbers": [
+        39,
+        81,
+        91,
+        37,
+        31,
+        51
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "39",
+          "correct": false,
+          "errorType": "prime-odd-composite"
+        },
+        {
+          "display": "81",
+          "correct": false,
+          "errorType": "prime-odd-composite"
+        },
+        {
+          "display": "91",
+          "correct": false,
+          "errorType": "prime-looks-prime"
+        },
+        {
+          "display": "37",
+          "correct": true
+        },
+        {
+          "display": "31",
+          "correct": true
+        },
+        {
+          "display": "51",
+          "correct": false,
+          "errorType": "prime-odd-composite"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-odd-composite": {
+        "key": "hint.prime-odd-composite"
+      },
+      "prime-looks-prime": {
+        "key": "hint.prime-looks-prime"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.not",
+          "params": {
+            "m": "39"
+          }
+        },
+        "math": "39=3\\cdot 13"
+      },
+      {
+        "message": {
+          "key": "prime.step.not",
+          "params": {
+            "m": "81"
+          }
+        },
+        "math": "81=3\\cdot 27"
+      },
+      {
+        "message": {
+          "key": "prime.step.not",
+          "params": {
+            "m": "91"
+          }
+        },
+        "math": "91=7\\cdot 13"
+      },
+      {
+        "message": {
+          "key": "prime.step.is",
+          "params": {
+            "p": "37",
+            "r": 6,
+            "r1": 7
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "prime.step.is",
+          "params": {
+            "p": "31",
+            "r": 5,
+            "r1": 6
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "prime.step.not",
+          "params": {
+            "m": "51"
+          }
+        },
+        "math": "51=3\\cdot 17"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L2/golden/1/multi-select",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.select.prompt.3"
+    },
+    "params": {
+      "kind": "select",
+      "numbers": [
+        205,
+        311,
+        365,
+        187,
+        179,
+        327
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "205",
+          "correct": false,
+          "errorType": "prime-odd-composite"
+        },
+        {
+          "display": "311",
+          "correct": true
+        },
+        {
+          "display": "365",
+          "correct": false,
+          "errorType": "prime-odd-composite"
+        },
+        {
+          "display": "187",
+          "correct": false,
+          "errorType": "prime-looks-prime"
+        },
+        {
+          "display": "179",
+          "correct": true
+        },
+        {
+          "display": "327",
+          "correct": false,
+          "errorType": "prime-odd-composite"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-odd-composite": {
+        "key": "hint.prime-odd-composite"
+      },
+      "prime-looks-prime": {
+        "key": "hint.prime-looks-prime"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.not",
+          "params": {
+            "m": "205"
+          }
+        },
+        "math": "205=5\\cdot 41"
+      },
+      {
+        "message": {
+          "key": "prime.step.is",
+          "params": {
+            "p": "311",
+            "r": 17,
+            "r1": 18
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "prime.step.not",
+          "params": {
+            "m": "365"
+          }
+        },
+        "math": "365=5\\cdot 73"
+      },
+      {
+        "message": {
+          "key": "prime.step.not",
+          "params": {
+            "m": "187"
+          }
+        },
+        "math": "187=11\\cdot 17"
+      },
+      {
+        "message": {
+          "key": "prime.step.is",
+          "params": {
+            "p": "179",
+            "r": 13,
+            "r1": 14
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "prime.step.not",
+          "params": {
+            "m": "327"
+          }
+        },
+        "math": "327=3\\cdot 109"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L3/golden/1/multi-select",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.select.prompt.3"
+    },
+    "params": {
+      "kind": "select",
+      "numbers": [
+        1741,
+        875,
+        1917,
+        1529,
+        457,
+        1669
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "1741",
+          "correct": true
+        },
+        {
+          "display": "875",
+          "correct": false,
+          "errorType": "prime-odd-composite"
+        },
+        {
+          "display": "1917",
+          "correct": false,
+          "errorType": "prime-odd-composite"
+        },
+        {
+          "display": "1529",
+          "correct": false,
+          "errorType": "prime-looks-prime"
+        },
+        {
+          "display": "457",
+          "correct": true
+        },
+        {
+          "display": "1669",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-odd-composite": {
+        "key": "hint.prime-odd-composite"
+      },
+      "prime-looks-prime": {
+        "key": "hint.prime-looks-prime"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.is",
+          "params": {
+            "p": "1741",
+            "r": 41,
+            "r1": 42
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "prime.step.not",
+          "params": {
+            "m": "875"
+          }
+        },
+        "math": "875=5\\cdot 175"
+      },
+      {
+        "message": {
+          "key": "prime.step.not",
+          "params": {
+            "m": "1917"
+          }
+        },
+        "math": "1917=3\\cdot 639"
+      },
+      {
+        "message": {
+          "key": "prime.step.not",
+          "params": {
+            "m": "1529"
+          }
+        },
+        "math": "1529=11\\cdot 139"
+      },
+      {
+        "message": {
+          "key": "prime.step.is",
+          "params": {
+            "p": "457",
+            "r": 21,
+            "r1": 22
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "prime.step.is",
+          "params": {
+            "p": "1669",
+            "r": 40,
+            "r1": 41
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.primes/L4/golden/1/multi-select",
+    "generator": "integers.primes",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.4.OA.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "prime.select.prompt.3"
+    },
+    "params": {
+      "kind": "select",
+      "numbers": [
+        3489,
+        2667,
+        5441,
+        9241,
+        2461,
+        5737
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "3489",
+          "correct": false,
+          "errorType": "prime-odd-composite"
+        },
+        {
+          "display": "2667",
+          "correct": false,
+          "errorType": "prime-odd-composite"
+        },
+        {
+          "display": "5441",
+          "correct": true
+        },
+        {
+          "display": "9241",
+          "correct": true
+        },
+        {
+          "display": "2461",
+          "correct": false,
+          "errorType": "prime-looks-prime"
+        },
+        {
+          "display": "5737",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.prime"
+      },
+      "prime-odd-composite": {
+        "key": "hint.prime-odd-composite"
+      },
+      "prime-looks-prime": {
+        "key": "hint.prime-looks-prime"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "prime.step.not",
+          "params": {
+            "m": "3489"
+          }
+        },
+        "math": "3489=3\\cdot 1163"
+      },
+      {
+        "message": {
+          "key": "prime.step.not",
+          "params": {
+            "m": "2667"
+          }
+        },
+        "math": "2667=3\\cdot 889"
+      },
+      {
+        "message": {
+          "key": "prime.step.is",
+          "params": {
+            "p": "5441",
+            "r": 73,
+            "r1": 74
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "prime.step.is",
+          "params": {
+            "p": "9241",
+            "r": 96,
+            "r1": 97
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "prime.step.not",
+          "params": {
+            "m": "2461"
+          }
+        },
+        "math": "2461=23\\cdot 107"
+      },
+      {
+        "message": {
+          "key": "prime.step.is",
+          "params": {
+            "p": "5737",
+            "r": 75,
+            "r1": 76
+          }
+        }
+      }
+    ]
+  }
+]

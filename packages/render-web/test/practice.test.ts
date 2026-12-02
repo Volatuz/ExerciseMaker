@@ -40,7 +40,7 @@ describe("choicesFor", () => {
           const cs = choicesFor(inst);
           expect(cs.filter((c) => c.correct)).toHaveLength(1);
           expect(cs).toHaveLength(inst.distractors.length + 1);
-          for (const d of inst.distractors) expect(cs).toContainEqual({ text: d.display, ...(d.math !== undefined && { math: d.math }), correct: false, errorType: d.errorType });
+          for (const d of inst.distractors) expect(cs).toContainEqual({ text: d.display, ...(d.math !== undefined && { math: d.math }), ...(d.displayMessage && { displayMessage: d.displayMessage }), correct: false, errorType: d.errorType });
           expect(choicesFor(inst)).toEqual(cs);
         }
   });

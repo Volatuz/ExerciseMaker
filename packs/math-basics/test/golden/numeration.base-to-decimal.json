@@ -1,0 +1,1347 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "numeration.base-to-decimal/L0/golden/1/open",
+    "generator": "numeration.base-to-decimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "bases",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "base.read.prompt.1",
+      "params": {
+        "b": 3
+      }
+    },
+    "math": "211_{3}",
+    "params": {
+      "kind": "digits",
+      "digits": "211",
+      "base": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 22,
+        "den": 1
+      },
+      "display": "22",
+      "math": "22",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "base-dropped-place"
+      },
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "base-reversed-digits"
+      },
+      {
+        "display": "211",
+        "math": "211",
+        "errorType": "base-read-as-decimal"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.base.read"
+      },
+      "base-dropped-place": {
+        "key": "hint.base-dropped-place"
+      },
+      "base-reversed-digits": {
+        "key": "hint.base-reversed-digits"
+      },
+      "base-read-as-decimal": {
+        "key": "hint.base-read-as-decimal"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "base.step.places",
+          "params": {
+            "b": 3
+          }
+        },
+        "math": "211_{3}=2\\cdot 3^{2}+1\\cdot 3^{1}+1\\cdot 3^{0}"
+      },
+      {
+        "message": {
+          "key": "base.step.add"
+        },
+        "math": "18+3+1=22"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.base-to-decimal/L0/golden/2/open",
+    "generator": "numeration.base-to-decimal",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "bases",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "base.read.prompt.1",
+      "params": {
+        "b": 3
+      }
+    },
+    "math": "221_{3}",
+    "params": {
+      "kind": "digits",
+      "digits": "221",
+      "base": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 25,
+        "den": 1
+      },
+      "display": "25",
+      "math": "25",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "base-dropped-place"
+      },
+      {
+        "display": "75",
+        "math": "75",
+        "errorType": "base-place-from-one"
+      },
+      {
+        "display": "221",
+        "math": "221",
+        "errorType": "base-read-as-decimal"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.base.read"
+      },
+      "base-dropped-place": {
+        "key": "hint.base-dropped-place"
+      },
+      "base-place-from-one": {
+        "key": "hint.base-place-from-one"
+      },
+      "base-read-as-decimal": {
+        "key": "hint.base-read-as-decimal"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "base.step.places",
+          "params": {
+            "b": 3
+          }
+        },
+        "math": "221_{3}=2\\cdot 3^{2}+2\\cdot 3^{1}+1\\cdot 3^{0}"
+      },
+      {
+        "message": {
+          "key": "base.step.add"
+        },
+        "math": "18+6+1=25"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.base-to-decimal/L0/golden/3/open",
+    "generator": "numeration.base-to-decimal",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "bases",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "base.read.prompt.3",
+      "params": {
+        "b": 5
+      }
+    },
+    "math": "220_{5}",
+    "params": {
+      "kind": "digits",
+      "digits": "220",
+      "base": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 60,
+        "den": 1
+      },
+      "display": "60",
+      "math": "60",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "base-reversed-digits"
+      },
+      {
+        "display": "220",
+        "math": "220",
+        "errorType": "base-read-as-decimal"
+      },
+      {
+        "display": "300",
+        "math": "300",
+        "errorType": "base-place-from-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.base.read"
+      },
+      "base-reversed-digits": {
+        "key": "hint.base-reversed-digits"
+      },
+      "base-read-as-decimal": {
+        "key": "hint.base-read-as-decimal"
+      },
+      "base-place-from-one": {
+        "key": "hint.base-place-from-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "base.step.places",
+          "params": {
+            "b": 5
+          }
+        },
+        "math": "220_{5}=2\\cdot 5^{2}+2\\cdot 5^{1}"
+      },
+      {
+        "message": {
+          "key": "base.step.add"
+        },
+        "math": "50+10=60"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.base-to-decimal/L1/golden/1/open",
+    "generator": "numeration.base-to-decimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "bases",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "base.read.prompt.3",
+      "params": {
+        "b": 7
+      }
+    },
+    "math": "550_{7}",
+    "params": {
+      "kind": "digits",
+      "digits": "550",
+      "base": 7
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 280,
+        "den": 1
+      },
+      "display": "280",
+      "math": "280",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1960",
+        "math": "1960",
+        "errorType": "base-place-from-one"
+      },
+      {
+        "display": "550",
+        "math": "550",
+        "errorType": "base-read-as-decimal"
+      },
+      {
+        "display": "40",
+        "math": "40",
+        "errorType": "base-reversed-digits"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.base.read"
+      },
+      "base-place-from-one": {
+        "key": "hint.base-place-from-one"
+      },
+      "base-read-as-decimal": {
+        "key": "hint.base-read-as-decimal"
+      },
+      "base-reversed-digits": {
+        "key": "hint.base-reversed-digits"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "base.step.places",
+          "params": {
+            "b": 7
+          }
+        },
+        "math": "550_{7}=5\\cdot 7^{2}+5\\cdot 7^{1}"
+      },
+      {
+        "message": {
+          "key": "base.step.add"
+        },
+        "math": "245+35=280"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.base-to-decimal/L1/golden/2/open",
+    "generator": "numeration.base-to-decimal",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "bases",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "base.read.prompt.2",
+      "params": {
+        "b": 6
+      }
+    },
+    "math": "224_{6}",
+    "params": {
+      "kind": "digits",
+      "digits": "224",
+      "base": 6
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 88,
+        "den": 1
+      },
+      "display": "88",
+      "math": "88",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "158",
+        "math": "158",
+        "errorType": "base-reversed-digits"
+      },
+      {
+        "display": "224",
+        "math": "224",
+        "errorType": "base-read-as-decimal"
+      },
+      {
+        "display": "528",
+        "math": "528",
+        "errorType": "base-place-from-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.base.read"
+      },
+      "base-reversed-digits": {
+        "key": "hint.base-reversed-digits"
+      },
+      "base-read-as-decimal": {
+        "key": "hint.base-read-as-decimal"
+      },
+      "base-place-from-one": {
+        "key": "hint.base-place-from-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "base.step.places",
+          "params": {
+            "b": 6
+          }
+        },
+        "math": "224_{6}=2\\cdot 6^{2}+2\\cdot 6^{1}+4\\cdot 6^{0}"
+      },
+      {
+        "message": {
+          "key": "base.step.add"
+        },
+        "math": "72+12+4=88"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.base-to-decimal/L1/golden/3/open",
+    "generator": "numeration.base-to-decimal",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "bases",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "base.read.prompt.2",
+      "params": {
+        "b": 8
+      }
+    },
+    "math": "713_{8}",
+    "params": {
+      "kind": "digits",
+      "digits": "713",
+      "base": 8
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 459,
+        "den": 1
+      },
+      "display": "459",
+      "math": "459",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "57",
+        "math": "57",
+        "errorType": "base-dropped-place"
+      },
+      {
+        "display": "207",
+        "math": "207",
+        "errorType": "base-reversed-digits"
+      },
+      {
+        "display": "3672",
+        "math": "3672",
+        "errorType": "base-place-from-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.base.read"
+      },
+      "base-dropped-place": {
+        "key": "hint.base-dropped-place"
+      },
+      "base-reversed-digits": {
+        "key": "hint.base-reversed-digits"
+      },
+      "base-place-from-one": {
+        "key": "hint.base-place-from-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "base.step.places",
+          "params": {
+            "b": 8
+          }
+        },
+        "math": "713_{8}=7\\cdot 8^{2}+1\\cdot 8^{1}+3\\cdot 8^{0}"
+      },
+      {
+        "message": {
+          "key": "base.step.add"
+        },
+        "math": "448+8+3=459"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.base-to-decimal/L2/golden/1/open",
+    "generator": "numeration.base-to-decimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "bases",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "base.read.prompt.2",
+      "params": {
+        "b": 3
+      }
+    },
+    "math": "21112_{3}",
+    "params": {
+      "kind": "digits",
+      "digits": "21112",
+      "base": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 203,
+        "den": 1
+      },
+      "display": "203",
+      "math": "203",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "609",
+        "math": "609",
+        "errorType": "base-place-from-one"
+      },
+      {
+        "display": "67",
+        "math": "67",
+        "errorType": "base-dropped-place"
+      },
+      {
+        "display": "21112",
+        "math": "21112",
+        "errorType": "base-read-as-decimal"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.base.read"
+      },
+      "base-place-from-one": {
+        "key": "hint.base-place-from-one"
+      },
+      "base-dropped-place": {
+        "key": "hint.base-dropped-place"
+      },
+      "base-read-as-decimal": {
+        "key": "hint.base-read-as-decimal"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "base.step.places",
+          "params": {
+            "b": 3
+          }
+        },
+        "math": "21112_{3}=2\\cdot 3^{4}+1\\cdot 3^{3}+1\\cdot 3^{2}+1\\cdot 3^{1}+2\\cdot 3^{0}"
+      },
+      {
+        "message": {
+          "key": "base.step.add"
+        },
+        "math": "162+27+9+3+2=203"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.base-to-decimal/L2/golden/2/open",
+    "generator": "numeration.base-to-decimal",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "bases",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "base.read.prompt.2",
+      "params": {
+        "b": 3
+      }
+    },
+    "math": "1100_{3}",
+    "params": {
+      "kind": "digits",
+      "digits": "1100",
+      "base": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 36,
+        "den": 1
+      },
+      "display": "36",
+      "math": "36",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1100",
+        "math": "1100",
+        "errorType": "base-read-as-decimal"
+      },
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "base-dropped-place"
+      },
+      {
+        "display": "108",
+        "math": "108",
+        "errorType": "base-place-from-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.base.read"
+      },
+      "base-read-as-decimal": {
+        "key": "hint.base-read-as-decimal"
+      },
+      "base-dropped-place": {
+        "key": "hint.base-dropped-place"
+      },
+      "base-place-from-one": {
+        "key": "hint.base-place-from-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "base.step.places",
+          "params": {
+            "b": 3
+          }
+        },
+        "math": "1100_{3}=1\\cdot 3^{3}+1\\cdot 3^{2}"
+      },
+      {
+        "message": {
+          "key": "base.step.add"
+        },
+        "math": "27+9=36"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.base-to-decimal/L2/golden/3/open",
+    "generator": "numeration.base-to-decimal",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "bases",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "base.read.prompt.1",
+      "params": {
+        "b": 3
+      }
+    },
+    "math": "2102_{3}",
+    "params": {
+      "kind": "digits",
+      "digits": "2102",
+      "base": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 65,
+        "den": 1
+      },
+      "display": "65",
+      "math": "65",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "195",
+        "math": "195",
+        "errorType": "base-place-from-one"
+      },
+      {
+        "display": "59",
+        "math": "59",
+        "errorType": "base-reversed-digits"
+      },
+      {
+        "display": "2102",
+        "math": "2102",
+        "errorType": "base-read-as-decimal"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.base.read"
+      },
+      "base-place-from-one": {
+        "key": "hint.base-place-from-one"
+      },
+      "base-reversed-digits": {
+        "key": "hint.base-reversed-digits"
+      },
+      "base-read-as-decimal": {
+        "key": "hint.base-read-as-decimal"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "base.step.places",
+          "params": {
+            "b": 3
+          }
+        },
+        "math": "2102_{3}=2\\cdot 3^{3}+1\\cdot 3^{2}+2\\cdot 3^{0}"
+      },
+      {
+        "message": {
+          "key": "base.step.add"
+        },
+        "math": "54+9+2=65"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.base-to-decimal/L3/golden/1/open",
+    "generator": "numeration.base-to-decimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "bases",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "base.read.prompt.1",
+      "params": {
+        "b": 16
+      }
+    },
+    "math": "F534_{16}",
+    "params": {
+      "kind": "hex",
+      "digits": "F534",
+      "base": 16
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 62772,
+        "den": 1
+      },
+      "display": "62772",
+      "math": "62772",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3923",
+        "math": "3923",
+        "errorType": "base-dropped-place"
+      },
+      {
+        "display": "17247",
+        "math": "17247",
+        "errorType": "base-reversed-digits"
+      },
+      {
+        "display": "1004352",
+        "math": "1004352",
+        "errorType": "base-place-from-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.base.read"
+      },
+      "base-dropped-place": {
+        "key": "hint.base-dropped-place"
+      },
+      "base-reversed-digits": {
+        "key": "hint.base-reversed-digits"
+      },
+      "base-place-from-one": {
+        "key": "hint.base-place-from-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "base.step.letters"
+        }
+      },
+      {
+        "message": {
+          "key": "base.step.places",
+          "params": {
+            "b": 16
+          }
+        },
+        "math": "F534_{16}=15\\cdot 16^{3}+5\\cdot 16^{2}+3\\cdot 16^{1}+4\\cdot 16^{0}"
+      },
+      {
+        "message": {
+          "key": "base.step.add"
+        },
+        "math": "61440+1280+48+4=62772"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.base-to-decimal/L3/golden/2/open",
+    "generator": "numeration.base-to-decimal",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "bases",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "base.read.prompt.1",
+      "params": {
+        "b": 8
+      }
+    },
+    "math": "41501_{8}",
+    "params": {
+      "kind": "digits",
+      "digits": "41501",
+      "base": 8
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 17217,
+        "den": 1
+      },
+      "display": "17217",
+      "math": "17217",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "41501",
+        "math": "41501",
+        "errorType": "base-read-as-decimal"
+      },
+      {
+        "display": "4428",
+        "math": "4428",
+        "errorType": "base-reversed-digits"
+      },
+      {
+        "display": "137736",
+        "math": "137736",
+        "errorType": "base-place-from-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.base.read"
+      },
+      "base-read-as-decimal": {
+        "key": "hint.base-read-as-decimal"
+      },
+      "base-reversed-digits": {
+        "key": "hint.base-reversed-digits"
+      },
+      "base-place-from-one": {
+        "key": "hint.base-place-from-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "base.step.places",
+          "params": {
+            "b": 8
+          }
+        },
+        "math": "41501_{8}=4\\cdot 8^{4}+1\\cdot 8^{3}+5\\cdot 8^{2}+1\\cdot 8^{0}"
+      },
+      {
+        "message": {
+          "key": "base.step.add"
+        },
+        "math": "16384+512+320+1=17217"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.base-to-decimal/L3/golden/3/open",
+    "generator": "numeration.base-to-decimal",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "bases",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "base.read.prompt.3",
+      "params": {
+        "b": 9
+      }
+    },
+    "math": "108_{9}",
+    "params": {
+      "kind": "digits",
+      "digits": "108",
+      "base": 9
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 89,
+        "den": 1
+      },
+      "display": "89",
+      "math": "89",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "649",
+        "math": "649",
+        "errorType": "base-reversed-digits"
+      },
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "base-dropped-place"
+      },
+      {
+        "display": "108",
+        "math": "108",
+        "errorType": "base-read-as-decimal"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.base.read"
+      },
+      "base-reversed-digits": {
+        "key": "hint.base-reversed-digits"
+      },
+      "base-dropped-place": {
+        "key": "hint.base-dropped-place"
+      },
+      "base-read-as-decimal": {
+        "key": "hint.base-read-as-decimal"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "base.step.places",
+          "params": {
+            "b": 9
+          }
+        },
+        "math": "108_{9}=1\\cdot 9^{2}+8\\cdot 9^{0}"
+      },
+      {
+        "message": {
+          "key": "base.step.add"
+        },
+        "math": "81+8=89"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.base-to-decimal/L4/golden/1/open",
+    "generator": "numeration.base-to-decimal",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "bases",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "base.read.prompt.1",
+      "params": {
+        "b": 12
+      }
+    },
+    "math": "25B43_{12}",
+    "params": {
+      "kind": "letters",
+      "digits": "25B43",
+      "base": 12
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 51747,
+        "den": 1
+      },
+      "display": "51747",
+      "math": "51747",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "51891",
+        "math": "51891",
+        "errorType": "base-letter-value"
+      },
+      {
+        "display": "4312",
+        "math": "4312",
+        "errorType": "base-dropped-place"
+      },
+      {
+        "display": "620964",
+        "math": "620964",
+        "errorType": "base-place-from-one"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.base.read"
+      },
+      "base-letter-value": {
+        "key": "hint.base-letter-value"
+      },
+      "base-dropped-place": {
+        "key": "hint.base-dropped-place"
+      },
+      "base-place-from-one": {
+        "key": "hint.base-place-from-one"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "base.step.letters"
+        }
+      },
+      {
+        "message": {
+          "key": "base.step.places",
+          "params": {
+            "b": 12
+          }
+        },
+        "math": "25B43_{12}=2\\cdot 12^{4}+5\\cdot 12^{3}+11\\cdot 12^{2}+4\\cdot 12^{1}+3\\cdot 12^{0}"
+      },
+      {
+        "message": {
+          "key": "base.step.add"
+        },
+        "math": "41472+8640+1584+48+3=51747"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.base-to-decimal/L4/golden/2/open",
+    "generator": "numeration.base-to-decimal",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "bases",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "base.read.prompt.2",
+      "params": {
+        "b": 9
+      }
+    },
+    "math": "78443_{9}",
+    "params": {
+      "kind": "digits",
+      "digits": "78443",
+      "base": 9
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 52122,
+        "den": 1
+      },
+      "display": "52122",
+      "math": "52122",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "469098",
+        "math": "469098",
+        "errorType": "base-place-from-one"
+      },
+      {
+        "display": "23002",
+        "math": "23002",
+        "errorType": "base-reversed-digits"
+      },
+      {
+        "display": "78443",
+        "math": "78443",
+        "errorType": "base-read-as-decimal"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.base.read"
+      },
+      "base-place-from-one": {
+        "key": "hint.base-place-from-one"
+      },
+      "base-reversed-digits": {
+        "key": "hint.base-reversed-digits"
+      },
+      "base-read-as-decimal": {
+        "key": "hint.base-read-as-decimal"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "base.step.places",
+          "params": {
+            "b": 9
+          }
+        },
+        "math": "78443_{9}=7\\cdot 9^{4}+8\\cdot 9^{3}+4\\cdot 9^{2}+4\\cdot 9^{1}+3\\cdot 9^{0}"
+      },
+      {
+        "message": {
+          "key": "base.step.add"
+        },
+        "math": "45927+5832+324+36+3=52122"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.base-to-decimal/L4/golden/3/open",
+    "generator": "numeration.base-to-decimal",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "bases",
+      "numeral-systems",
+      "place-value"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "base.read.prompt.4",
+      "params": {
+        "b": 8
+      }
+    },
+    "math": "243337_{8}",
+    "params": {
+      "kind": "digits",
+      "digits": "243337",
+      "base": 8
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 83679,
+        "den": 1
+      },
+      "display": "83679",
+      "math": "83679",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "10459",
+        "math": "10459",
+        "errorType": "base-dropped-place"
+      },
+      {
+        "display": "243337",
+        "math": "243337",
+        "errorType": "base-read-as-decimal"
+      },
+      {
+        "display": "243426",
+        "math": "243426",
+        "errorType": "base-reversed-digits"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.base.read"
+      },
+      "base-dropped-place": {
+        "key": "hint.base-dropped-place"
+      },
+      "base-read-as-decimal": {
+        "key": "hint.base-read-as-decimal"
+      },
+      "base-reversed-digits": {
+        "key": "hint.base-reversed-digits"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "base.step.places",
+          "params": {
+            "b": 8
+          }
+        },
+        "math": "243337_{8}=2\\cdot 8^{5}+4\\cdot 8^{4}+3\\cdot 8^{3}+3\\cdot 8^{2}+3\\cdot 8^{1}+7\\cdot 8^{0}"
+      },
+      {
+        "message": {
+          "key": "base.step.add"
+        },
+        "math": "65536+16384+1536+192+24+7=83679"
+      }
+    ]
+  }
+]

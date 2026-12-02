@@ -7,7 +7,9 @@
 //   - code the browser runs for every exercise changed: the app and the packages it uses (packages/, except
 //     the CLI, the test tooling and test folders), scripts/, the workspace and lock files, or the web workflow
 //     (a change to the app's texts that only adds or renames exercise names checks just those exercises);
-//   - the picker tree or its labels changed.
+//   - the picker tree or its labels changed, except when it only gained exercises: new ones added at the end of a
+//     subtopic, or new subtopics or areas, with every existing entry keeping its place and its labels. Then only
+//     the new exercises (and any whose fingerprint changed) are checked.
 // Otherwise only the exercises whose fingerprint (packages/verify/src/fingerprint.ts) differs from the one
 // committed at the base, or that are new, are checked. The others show exactly what they showed at the base,
 // where they were already checked, so they are listed as skipped.
@@ -24,6 +26,7 @@ const arg = (name) => {
 };
 const FINGERPRINTS = "packs/math-basics/test/fingerprints.json";
 const LAYOUT_KEY = "(pickers)";
+const TREE_KEY = "(pickers-tree)";
 const NAME_PREFIX = "ui.generatorName.";
 
 const git = (...args) => execFileSync("git", args, { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
@@ -45,7 +48,31 @@ export function isShared(file) {
 }
 
 const current = JSON.parse(execFileSync(resolve("node_modules/.bin/tsx"), ["packs/math-basics/test/print-fingerprints.ts"], { encoding: "utf8" }));
-const ids = Object.keys(current).filter((k) => k !== LAYOUT_KEY);
+const ids = Object.keys(current).filter((k) => !k.startsWith("("));
+
+/** `xs` with only the items also in `ys`, in their order. */
+const within = (xs, ys) => xs.filter((x) => ys.includes(x));
+
+/**
+ * Null if the picker tree `now` only adds to `was` (each area, subtopic and exercise of `was` is still there, with the
+ * same labels, in the same order, and the exercises of a subtopic only gained new ones at the end); else why not.
+ */
+export function onlyAdditions(was, now) {
+  const areaIds = now.map((a) => a.area);
+  if (JSON.stringify(within(areaIds, was.map((a) => a.area))) !== JSON.stringify(was.map((a) => a.area))) return "areas were removed or reordered";
+  for (const oldArea of was) {
+    const area = now.find((a) => a.area === oldArea.area);
+    if (area.label !== oldArea.label) return `the label of area ${area.area} changed`;
+    const subIds = area.subtopics.map((s) => s.id), oldSubIds = oldArea.subtopics.map((s) => s.id);
+    if (JSON.stringify(within(subIds, oldSubIds)) !== JSON.stringify(oldSubIds)) return `subtopics of ${area.area} were removed or reordered`;
+    for (const oldSub of oldArea.subtopics) {
+      const sub = area.subtopics.find((s) => s.id === oldSub.id);
+      if (sub.label !== oldSub.label) return `the label of ${area.area}/${sub.id} changed`;
+      if (JSON.stringify(sub.generators.slice(0, oldSub.generators.length)) !== JSON.stringify(oldSub.generators)) return `exercises of ${area.area}/${sub.id} were removed or reordered`;
+    }
+  }
+  return null;
+}
 
 function decide() {
   const base = arg("base");
@@ -72,7 +99,11 @@ function decide() {
   const before = tryGit("show", `${mb}:${FINGERPRINTS}`);
   if (before === null) return all(`${short} has no ${FINGERPRINTS}`, mb);
   const old = JSON.parse(before);
-  if (old[LAYOUT_KEY] !== current[LAYOUT_KEY]) return all(`the exercise pickers changed since ${short}`, mb);
+  if (old[LAYOUT_KEY] !== current[LAYOUT_KEY]) {
+    if (!old[TREE_KEY]) return all(`the exercise pickers changed since ${short}`, mb);
+    const why = onlyAdditions(JSON.parse(old[TREE_KEY]), JSON.parse(current[TREE_KEY]));
+    if (why) return all(`the exercise pickers changed since ${short}: ${why}`, mb);
+  }
   const check = ids.filter((id) => old[id] !== current[id] || renamed.has(id));
   return { all: false, reason: `${check.length} exercise(s) changed or new since ${short}`, base: mb, check, skipped: ids.filter((id) => !check.includes(id)) };
 }

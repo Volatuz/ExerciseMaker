@@ -1,0 +1,1408 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "integers.gcd/L0/golden/1/open",
+    "generator": "integers.gcd",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "gcd",
+      "greatest-common-divisor",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "gcd.prompt.2.2",
+      "params": {
+        "a": "14",
+        "b": "21"
+      }
+    },
+    "params": {
+      "kind": "two",
+      "numbers": [
+        14,
+        21
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7,
+        "den": 1
+      },
+      "display": "7",
+      "math": "7",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "gcd-smallest-number"
+      },
+      {
+        "display": "42",
+        "math": "42",
+        "errorType": "gcd-gave-lcm"
+      },
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.gcd"
+      },
+      "gcd-smallest-number": {
+        "key": "hint.gcd-smallest-number"
+      },
+      "gcd-gave-lcm": {
+        "key": "hint.gcd-gave-lcm"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "gcd.step.factor"
+        },
+        "math": "14=2\\cdot 7,\\quad 21=3\\cdot 7"
+      },
+      {
+        "message": {
+          "key": "gcd.step.common",
+          "params": {
+            "g": 7
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.gcd/L0/golden/2/open",
+    "generator": "integers.gcd",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "gcd",
+      "greatest-common-divisor",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "gcd.prompt.2.2",
+      "params": {
+        "a": "40",
+        "b": "56"
+      }
+    },
+    "params": {
+      "kind": "two",
+      "numbers": [
+        40,
+        56
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 1
+      },
+      "display": "8",
+      "math": "8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "280",
+        "math": "280",
+        "errorType": "gcd-gave-lcm"
+      },
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "gcd-difference"
+      },
+      {
+        "display": "40",
+        "math": "40",
+        "errorType": "gcd-smallest-number"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.gcd"
+      },
+      "gcd-gave-lcm": {
+        "key": "hint.gcd-gave-lcm"
+      },
+      "gcd-difference": {
+        "key": "hint.gcd-difference"
+      },
+      "gcd-smallest-number": {
+        "key": "hint.gcd-smallest-number"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "gcd.step.factor"
+        },
+        "math": "40=2^{3}\\cdot 5,\\quad 56=2^{3}\\cdot 7"
+      },
+      {
+        "message": {
+          "key": "gcd.step.common",
+          "params": {
+            "g": 8
+          }
+        },
+        "math": "2^{3}=8"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.gcd/L0/golden/3/open",
+    "generator": "integers.gcd",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "gcd",
+      "greatest-common-divisor",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "gcd.prompt.2.3",
+      "params": {
+        "a": "35",
+        "b": "25"
+      }
+    },
+    "params": {
+      "kind": "two",
+      "numbers": [
+        35,
+        25
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 1
+      },
+      "display": "5",
+      "math": "5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "175",
+        "math": "175",
+        "errorType": "gcd-gave-lcm"
+      },
+      {
+        "display": "25",
+        "math": "25",
+        "errorType": "gcd-smallest-number"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "gcd-difference"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.gcd"
+      },
+      "gcd-gave-lcm": {
+        "key": "hint.gcd-gave-lcm"
+      },
+      "gcd-smallest-number": {
+        "key": "hint.gcd-smallest-number"
+      },
+      "gcd-difference": {
+        "key": "hint.gcd-difference"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "gcd.step.factor"
+        },
+        "math": "35=5\\cdot 7,\\quad 25=5^{2}"
+      },
+      {
+        "message": {
+          "key": "gcd.step.common",
+          "params": {
+            "g": 5
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.gcd/L1/golden/1/open",
+    "generator": "integers.gcd",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "gcd",
+      "greatest-common-divisor",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "gcd.prompt.2.1",
+      "params": {
+        "a": "90",
+        "b": "60"
+      }
+    },
+    "params": {
+      "kind": "two",
+      "numbers": [
+        90,
+        60
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 30,
+        "den": 1
+      },
+      "display": "30",
+      "math": "30",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "180",
+        "math": "180",
+        "errorType": "gcd-gave-lcm"
+      },
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "gcd-not-greatest"
+      },
+      {
+        "display": "60",
+        "math": "60",
+        "errorType": "gcd-smallest-number"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.gcd"
+      },
+      "gcd-gave-lcm": {
+        "key": "hint.gcd-gave-lcm"
+      },
+      "gcd-not-greatest": {
+        "key": "hint.gcd-not-greatest"
+      },
+      "gcd-smallest-number": {
+        "key": "hint.gcd-smallest-number"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "gcd.step.factor"
+        },
+        "math": "90=2\\cdot 3^{2}\\cdot 5,\\quad 60=2^{2}\\cdot 3\\cdot 5"
+      },
+      {
+        "message": {
+          "key": "gcd.step.common",
+          "params": {
+            "g": 30
+          }
+        },
+        "math": "2\\cdot 3\\cdot 5=30"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.gcd/L1/golden/2/open",
+    "generator": "integers.gcd",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "gcd",
+      "greatest-common-divisor",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "gcd.prompt.2.3",
+      "params": {
+        "a": "176",
+        "b": "154"
+      }
+    },
+    "params": {
+      "kind": "two",
+      "numbers": [
+        176,
+        154
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 22,
+        "den": 1
+      },
+      "display": "22",
+      "math": "22",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "gcd-not-greatest"
+      },
+      {
+        "display": "1232",
+        "math": "1232",
+        "errorType": "gcd-gave-lcm"
+      },
+      {
+        "display": "154",
+        "math": "154",
+        "errorType": "gcd-smallest-number"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.gcd"
+      },
+      "gcd-not-greatest": {
+        "key": "hint.gcd-not-greatest"
+      },
+      "gcd-gave-lcm": {
+        "key": "hint.gcd-gave-lcm"
+      },
+      "gcd-smallest-number": {
+        "key": "hint.gcd-smallest-number"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "gcd.step.factor"
+        },
+        "math": "176=2^{4}\\cdot 11,\\quad 154=2\\cdot 7\\cdot 11"
+      },
+      {
+        "message": {
+          "key": "gcd.step.common",
+          "params": {
+            "g": 22
+          }
+        },
+        "math": "2\\cdot 11=22"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.gcd/L1/golden/3/open",
+    "generator": "integers.gcd",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "gcd",
+      "greatest-common-divisor",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "gcd.prompt.2.3",
+      "params": {
+        "a": "161",
+        "b": "46"
+      }
+    },
+    "params": {
+      "kind": "two",
+      "numbers": [
+        161,
+        46
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 23,
+        "den": 1
+      },
+      "display": "23",
+      "math": "23",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "115",
+        "math": "115",
+        "errorType": "gcd-difference"
+      },
+      {
+        "display": "322",
+        "math": "322",
+        "errorType": "gcd-gave-lcm"
+      },
+      {
+        "display": "46",
+        "math": "46",
+        "errorType": "gcd-smallest-number"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.gcd"
+      },
+      "gcd-difference": {
+        "key": "hint.gcd-difference"
+      },
+      "gcd-gave-lcm": {
+        "key": "hint.gcd-gave-lcm"
+      },
+      "gcd-smallest-number": {
+        "key": "hint.gcd-smallest-number"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "gcd.step.factor"
+        },
+        "math": "161=7\\cdot 23,\\quad 46=2\\cdot 23"
+      },
+      {
+        "message": {
+          "key": "gcd.step.common",
+          "params": {
+            "g": 23
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.gcd/L2/golden/1/open",
+    "generator": "integers.gcd",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "gcd",
+      "greatest-common-divisor",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "gcd.word.groups.prompt",
+      "params": {
+        "a": "24",
+        "b": "18"
+      }
+    },
+    "params": {
+      "kind": "word",
+      "numbers": [
+        24,
+        18
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 1
+      },
+      "display": "6",
+      "math": "6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "72",
+        "math": "72",
+        "errorType": "gcd-gave-lcm"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "gcd-not-greatest"
+      },
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "gcd-smallest-number"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.gcd"
+      },
+      "gcd-gave-lcm": {
+        "key": "hint.gcd-gave-lcm"
+      },
+      "gcd-not-greatest": {
+        "key": "hint.gcd-not-greatest"
+      },
+      "gcd-smallest-number": {
+        "key": "hint.gcd-smallest-number"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "gcd.step.factor"
+        },
+        "math": "24=2^{3}\\cdot 3,\\quad 18=2\\cdot 3^{2}"
+      },
+      {
+        "message": {
+          "key": "gcd.step.common",
+          "params": {
+            "g": 6
+          }
+        },
+        "math": "2\\cdot 3=6"
+      },
+      {
+        "message": {
+          "key": "gcd.word.groups.answer",
+          "params": {
+            "g": 6
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.gcd/L2/golden/2/open",
+    "generator": "integers.gcd",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "gcd",
+      "greatest-common-divisor",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "gcd.word.ribbons.prompt",
+      "params": {
+        "a": "88",
+        "b": "32"
+      }
+    },
+    "params": {
+      "kind": "word",
+      "numbers": [
+        88,
+        32
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 1
+      },
+      "display": "8",
+      "math": "8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "32",
+        "math": "32",
+        "errorType": "gcd-smallest-number"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "gcd-not-greatest"
+      },
+      {
+        "display": "352",
+        "math": "352",
+        "errorType": "gcd-gave-lcm"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.gcd"
+      },
+      "gcd-smallest-number": {
+        "key": "hint.gcd-smallest-number"
+      },
+      "gcd-not-greatest": {
+        "key": "hint.gcd-not-greatest"
+      },
+      "gcd-gave-lcm": {
+        "key": "hint.gcd-gave-lcm"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "gcd.step.factor"
+        },
+        "math": "88=2^{3}\\cdot 11,\\quad 32=2^{5}"
+      },
+      {
+        "message": {
+          "key": "gcd.step.common",
+          "params": {
+            "g": 8
+          }
+        },
+        "math": "2^{3}=8"
+      },
+      {
+        "message": {
+          "key": "gcd.word.ribbons.answer",
+          "params": {
+            "g": 8
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.gcd/L2/golden/3/open",
+    "generator": "integers.gcd",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "gcd",
+      "greatest-common-divisor",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "gcd.word.tiles.prompt",
+      "params": {
+        "a": "22",
+        "b": "99"
+      }
+    },
+    "params": {
+      "kind": "word",
+      "numbers": [
+        22,
+        99
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 11,
+        "den": 1
+      },
+      "display": "11",
+      "math": "11",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "77",
+        "math": "77",
+        "errorType": "gcd-difference"
+      },
+      {
+        "display": "22",
+        "math": "22",
+        "errorType": "gcd-smallest-number"
+      },
+      {
+        "display": "198",
+        "math": "198",
+        "errorType": "gcd-gave-lcm"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.gcd"
+      },
+      "gcd-difference": {
+        "key": "hint.gcd-difference"
+      },
+      "gcd-smallest-number": {
+        "key": "hint.gcd-smallest-number"
+      },
+      "gcd-gave-lcm": {
+        "key": "hint.gcd-gave-lcm"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "gcd.step.factor"
+        },
+        "math": "22=2\\cdot 11,\\quad 99=3^{2}\\cdot 11"
+      },
+      {
+        "message": {
+          "key": "gcd.step.common",
+          "params": {
+            "g": 11
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "gcd.word.tiles.answer",
+          "params": {
+            "g": 11
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.gcd/L3/golden/1/open",
+    "generator": "integers.gcd",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "gcd",
+      "greatest-common-divisor",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "gcd.prompt.3.3",
+      "params": {
+        "a": "378",
+        "b": "588",
+        "c": "630"
+      }
+    },
+    "params": {
+      "kind": "three",
+      "numbers": [
+        378,
+        588,
+        630
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 42,
+        "den": 1
+      },
+      "display": "42",
+      "math": "42",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "gcd-not-greatest"
+      },
+      {
+        "display": "21",
+        "math": "21",
+        "errorType": "gcd-not-greatest"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "gcd-not-greatest"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.gcd"
+      },
+      "gcd-not-greatest": {
+        "key": "hint.gcd-not-greatest"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "gcd.step.factor"
+        },
+        "math": "378=2\\cdot 3^{3}\\cdot 7,\\quad 588=2^{2}\\cdot 3\\cdot 7^{2},\\quad 630=2\\cdot 3^{2}\\cdot 5\\cdot 7"
+      },
+      {
+        "message": {
+          "key": "gcd.step.common",
+          "params": {
+            "g": 42
+          }
+        },
+        "math": "2\\cdot 3\\cdot 7=42"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.gcd/L3/golden/2/open",
+    "generator": "integers.gcd",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "gcd",
+      "greatest-common-divisor",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "gcd.prompt.3.1",
+      "params": {
+        "a": "448",
+        "b": "416",
+        "c": "384"
+      }
+    },
+    "params": {
+      "kind": "three",
+      "numbers": [
+        448,
+        416,
+        384
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 32,
+        "den": 1
+      },
+      "display": "32",
+      "math": "32",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "gcd-not-greatest"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "gcd-not-greatest"
+      },
+      {
+        "display": "34944",
+        "math": "34944",
+        "errorType": "gcd-gave-lcm"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.gcd"
+      },
+      "gcd-not-greatest": {
+        "key": "hint.gcd-not-greatest"
+      },
+      "gcd-gave-lcm": {
+        "key": "hint.gcd-gave-lcm"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "gcd.step.factor"
+        },
+        "math": "448=2^{6}\\cdot 7,\\quad 416=2^{5}\\cdot 13,\\quad 384=2^{7}\\cdot 3"
+      },
+      {
+        "message": {
+          "key": "gcd.step.common",
+          "params": {
+            "g": 32
+          }
+        },
+        "math": "2^{5}=32"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.gcd/L3/golden/3/open",
+    "generator": "integers.gcd",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "gcd",
+      "greatest-common-divisor",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "gcd.prompt.3.2",
+      "params": {
+        "a": "308",
+        "b": "220",
+        "c": "66"
+      }
+    },
+    "params": {
+      "kind": "three",
+      "numbers": [
+        308,
+        220,
+        66
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 22,
+        "den": 1
+      },
+      "display": "22",
+      "math": "22",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "gcd-not-greatest"
+      },
+      {
+        "display": "4620",
+        "math": "4620",
+        "errorType": "gcd-gave-lcm"
+      },
+      {
+        "display": "66",
+        "math": "66",
+        "errorType": "gcd-smallest-number"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.gcd"
+      },
+      "gcd-not-greatest": {
+        "key": "hint.gcd-not-greatest"
+      },
+      "gcd-gave-lcm": {
+        "key": "hint.gcd-gave-lcm"
+      },
+      "gcd-smallest-number": {
+        "key": "hint.gcd-smallest-number"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "gcd.step.factor"
+        },
+        "math": "308=2^{2}\\cdot 7\\cdot 11,\\quad 220=2^{2}\\cdot 5\\cdot 11,\\quad 66=2\\cdot 3\\cdot 11"
+      },
+      {
+        "message": {
+          "key": "gcd.step.common",
+          "params": {
+            "g": 22
+          }
+        },
+        "math": "2\\cdot 11=22"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.gcd/L4/golden/1/open",
+    "generator": "integers.gcd",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "gcd",
+      "greatest-common-divisor",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "gcd.prompt.2.2",
+      "params": {
+        "a": "2304",
+        "b": "3240"
+      }
+    },
+    "params": {
+      "kind": "two",
+      "numbers": [
+        2304,
+        3240
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 72,
+        "den": 1
+      },
+      "display": "72",
+      "math": "72",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "gcd-not-greatest"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "gcd-not-greatest"
+      },
+      {
+        "display": "2304",
+        "math": "2304",
+        "errorType": "gcd-smallest-number"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.gcd"
+      },
+      "gcd-not-greatest": {
+        "key": "hint.gcd-not-greatest"
+      },
+      "gcd-smallest-number": {
+        "key": "hint.gcd-smallest-number"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "gcd.step.factor"
+        },
+        "math": "2304=2^{8}\\cdot 3^{2},\\quad 3240=2^{3}\\cdot 3^{4}\\cdot 5"
+      },
+      {
+        "message": {
+          "key": "gcd.step.common",
+          "params": {
+            "g": 72
+          }
+        },
+        "math": "2^{3}\\cdot 3^{2}=72"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.gcd/L4/golden/2/open",
+    "generator": "integers.gcd",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "gcd",
+      "greatest-common-divisor",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "gcd.prompt.2.3",
+      "params": {
+        "a": "4130",
+        "b": "1610"
+      }
+    },
+    "params": {
+      "kind": "two",
+      "numbers": [
+        4130,
+        1610
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 70,
+        "den": 1
+      },
+      "display": "70",
+      "math": "70",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "gcd-not-greatest"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "gcd-not-greatest"
+      },
+      {
+        "display": "2520",
+        "math": "2520",
+        "errorType": "gcd-difference"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.gcd"
+      },
+      "gcd-not-greatest": {
+        "key": "hint.gcd-not-greatest"
+      },
+      "gcd-difference": {
+        "key": "hint.gcd-difference"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "gcd.step.factor"
+        },
+        "math": "4130=2\\cdot 5\\cdot 7\\cdot 59,\\quad 1610=2\\cdot 5\\cdot 7\\cdot 23"
+      },
+      {
+        "message": {
+          "key": "gcd.step.common",
+          "params": {
+            "g": 70
+          }
+        },
+        "math": "2\\cdot 5\\cdot 7=70"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.gcd/L4/golden/3/open",
+    "generator": "integers.gcd",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "gcd",
+      "greatest-common-divisor",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "gcd.prompt.2.3",
+      "params": {
+        "a": "8967",
+        "b": "10065"
+      }
+    },
+    "params": {
+      "kind": "two",
+      "numbers": [
+        8967,
+        10065
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 183,
+        "den": 1
+      },
+      "display": "183",
+      "math": "183",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "gcd-not-greatest"
+      },
+      {
+        "display": "1098",
+        "math": "1098",
+        "errorType": "gcd-difference"
+      },
+      {
+        "display": "8967",
+        "math": "8967",
+        "errorType": "gcd-smallest-number"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.gcd"
+      },
+      "gcd-not-greatest": {
+        "key": "hint.gcd-not-greatest"
+      },
+      "gcd-difference": {
+        "key": "hint.gcd-difference"
+      },
+      "gcd-smallest-number": {
+        "key": "hint.gcd-smallest-number"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "gcd.step.factor"
+        },
+        "math": "8967=3\\cdot 7^{2}\\cdot 61,\\quad 10065=3\\cdot 5\\cdot 11\\cdot 61"
+      },
+      {
+        "message": {
+          "key": "gcd.step.common",
+          "params": {
+            "g": 183
+          }
+        },
+        "math": "3\\cdot 61=183"
+      }
+    ]
+  }
+]

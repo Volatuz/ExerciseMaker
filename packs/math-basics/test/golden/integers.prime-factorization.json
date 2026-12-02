@@ -1,0 +1,2986 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L0/golden/1/open",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.open.prompt.2",
+      "params": {
+        "n": "72",
+        "primes": "2, 3, 5"
+      }
+    },
+    "math": "72=2^{a}\\cdot 3^{b}\\cdot 5^{c}",
+    "params": {
+      "kind": "exponents",
+      "n": 72,
+      "primes": [
+        2,
+        3,
+        5
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 2
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3,
+              "den": 1
+            },
+            "display": "3",
+            "math": "3",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 3
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 5
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "72\\div 2=36,\\quad 36\\div 2=18,\\quad 18\\div 2=9,\\quad 9\\div 3=3,\\quad 3\\div 3=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "72=2^{3}\\cdot 3^{2}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L0/golden/2/open",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.open.prompt.2",
+      "params": {
+        "n": "12",
+        "primes": "2, 3, 5"
+      }
+    },
+    "math": "12=2^{a}\\cdot 3^{b}\\cdot 5^{c}",
+    "params": {
+      "kind": "exponents",
+      "n": 12,
+      "primes": [
+        2,
+        3,
+        5
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 2
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 3
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 5
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "12\\div 2=6,\\quad 6\\div 2=3,\\quad 3\\div 3=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "12=2^{2}\\cdot 3"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L0/golden/3/open",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.open.prompt.3",
+      "params": {
+        "n": "50",
+        "primes": "2, 3, 5"
+      }
+    },
+    "math": "50=2^{a}\\cdot 3^{b}\\cdot 5^{c}",
+    "params": {
+      "kind": "exponents",
+      "n": 50,
+      "primes": [
+        2,
+        3,
+        5
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 2
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 3
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 5
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "50\\div 2=25,\\quad 25\\div 5=5,\\quad 5\\div 5=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "50=2\\cdot 5^{2}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L1/golden/1/open",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.open.prompt.1",
+      "params": {
+        "n": "315",
+        "primes": "2, 3, 5, 7"
+      }
+    },
+    "math": "315=2^{a}\\cdot 3^{b}\\cdot 5^{c}\\cdot 7^{d}",
+    "params": {
+      "kind": "exponents",
+      "n": 315,
+      "primes": [
+        2,
+        3,
+        5,
+        7
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 2
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 3
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 5
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 7
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "315\\div 3=105,\\quad 105\\div 3=35,\\quad 35\\div 5=7,\\quad 7\\div 7=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "315=3^{2}\\cdot 5\\cdot 7"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L1/golden/2/open",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.open.prompt.3",
+      "params": {
+        "n": "168",
+        "primes": "2, 3, 5, 7"
+      }
+    },
+    "math": "168=2^{a}\\cdot 3^{b}\\cdot 5^{c}\\cdot 7^{d}",
+    "params": {
+      "kind": "exponents",
+      "n": 168,
+      "primes": [
+        2,
+        3,
+        5,
+        7
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 2
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3,
+              "den": 1
+            },
+            "display": "3",
+            "math": "3",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 3
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 5
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 7
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "168\\div 2=84,\\quad 84\\div 2=42,\\quad 42\\div 2=21,\\quad 21\\div 3=7,\\quad 7\\div 7=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "168=2^{3}\\cdot 3\\cdot 7"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L1/golden/3/open",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.open.prompt.2",
+      "params": {
+        "n": "252",
+        "primes": "2, 3, 5, 7"
+      }
+    },
+    "math": "252=2^{a}\\cdot 3^{b}\\cdot 5^{c}\\cdot 7^{d}",
+    "params": {
+      "kind": "exponents",
+      "n": 252,
+      "primes": [
+        2,
+        3,
+        5,
+        7
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 2
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 3
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 5
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 7
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "252\\div 2=126,\\quad 126\\div 2=63,\\quad 63\\div 3=21,\\quad 21\\div 3=7,\\quad 7\\div 7=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "252=2^{2}\\cdot 3^{2}\\cdot 7"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L2/golden/1/open",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.open.prompt.1",
+      "params": {
+        "n": "588",
+        "primes": "2, 3, 5, 7"
+      }
+    },
+    "math": "588=2^{a}\\cdot 3^{b}\\cdot 5^{c}\\cdot 7^{d}",
+    "params": {
+      "kind": "exponents",
+      "n": 588,
+      "primes": [
+        2,
+        3,
+        5,
+        7
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 2
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 3
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 5
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 7
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "588\\div 2=294,\\quad 294\\div 2=147,\\quad 147\\div 3=49,\\quad 49\\div 7=7,\\quad 7\\div 7=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "588=2^{2}\\cdot 3\\cdot 7^{2}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L2/golden/2/open",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.open.prompt.1",
+      "params": {
+        "n": "1470",
+        "primes": "2, 3, 5, 7"
+      }
+    },
+    "math": "1470=2^{a}\\cdot 3^{b}\\cdot 5^{c}\\cdot 7^{d}",
+    "params": {
+      "kind": "exponents",
+      "n": 1470,
+      "primes": [
+        2,
+        3,
+        5,
+        7
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 2
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 3
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 5
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 7
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "1470\\div 2=735,\\quad 735\\div 3=245,\\quad 245\\div 5=49,\\quad 49\\div 7=7,\\quad 7\\div 7=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "1470=2\\cdot 3\\cdot 5\\cdot 7^{2}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L2/golden/3/open",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.open.prompt.3",
+      "params": {
+        "n": "540",
+        "primes": "2, 3, 5, 7"
+      }
+    },
+    "math": "540=2^{a}\\cdot 3^{b}\\cdot 5^{c}\\cdot 7^{d}",
+    "params": {
+      "kind": "exponents",
+      "n": 540,
+      "primes": [
+        2,
+        3,
+        5,
+        7
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 2
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 3
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3,
+              "den": 1
+            },
+            "display": "3",
+            "math": "3",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 5
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 7
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "540\\div 2=270,\\quad 270\\div 2=135,\\quad 135\\div 3=45,\\quad 45\\div 3=15,\\quad 15\\div 3=5,\\quad 5\\div 5=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "540=2^{2}\\cdot 3^{3}\\cdot 5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L3/golden/1/open",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.open.prompt.1",
+      "params": {
+        "n": "8820",
+        "primes": "2, 3, 5, 7, 11"
+      }
+    },
+    "math": "8820=2^{a}\\cdot 3^{b}\\cdot 5^{c}\\cdot 7^{d}\\cdot 11^{e}",
+    "params": {
+      "kind": "exponents",
+      "n": 8820,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 2
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 3
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 5
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 7
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 11
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "8820\\div 2=4410,\\quad 4410\\div 2=2205,\\quad 2205\\div 3=735,\\quad 735\\div 3=245,\\quad 245\\div 5=49,\\quad 49\\div 7=7,\\quad 7\\div 7=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "8820=2^{2}\\cdot 3^{2}\\cdot 5\\cdot 7^{2}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L3/golden/2/open",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.open.prompt.2",
+      "params": {
+        "n": "2016",
+        "primes": "2, 3, 5, 7, 11"
+      }
+    },
+    "math": "2016=2^{a}\\cdot 3^{b}\\cdot 5^{c}\\cdot 7^{d}\\cdot 11^{e}",
+    "params": {
+      "kind": "exponents",
+      "n": 2016,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 2
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5,
+              "den": 1
+            },
+            "display": "5",
+            "math": "5",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 3
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 5
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 7
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 11
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "2016\\div 2=1008,\\quad 1008\\div 2=504,\\quad 504\\div 2=252,\\quad 252\\div 2=126,\\quad 126\\div 2=63,\\quad 63\\div 3=21,\\quad 21\\div 3=7,\\quad 7\\div 7=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "2016=2^{5}\\cdot 3^{2}\\cdot 7"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L3/golden/3/open",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.open.prompt.2",
+      "params": {
+        "n": "6930",
+        "primes": "2, 3, 5, 7, 11"
+      }
+    },
+    "math": "6930=2^{a}\\cdot 3^{b}\\cdot 5^{c}\\cdot 7^{d}\\cdot 11^{e}",
+    "params": {
+      "kind": "exponents",
+      "n": 6930,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 2
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 3
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 5
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 7
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 11
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "6930\\div 2=3465,\\quad 3465\\div 3=1155,\\quad 1155\\div 3=385,\\quad 385\\div 5=77,\\quad 77\\div 7=11,\\quad 11\\div 11=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "6930=2\\cdot 3^{2}\\cdot 5\\cdot 7\\cdot 11"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L4/golden/1/open",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.open.prompt.2",
+      "params": {
+        "n": "26400",
+        "primes": "2, 3, 5, 7, 11, 13"
+      }
+    },
+    "math": "26400=2^{a}\\cdot 3^{b}\\cdot 5^{c}\\cdot 7^{d}\\cdot 11^{e}\\cdot 13^{f}",
+    "params": {
+      "kind": "exponents",
+      "n": 26400,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 2
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5,
+              "den": 1
+            },
+            "display": "5",
+            "math": "5",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 3
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 5
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 7
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 11
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 13
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "26400\\div 2=13200,\\quad 13200\\div 2=6600,\\quad 6600\\div 2=3300,\\quad 3300\\div 2=1650,\\quad 1650\\div 2=825,\\ \\dots,\\ 55\\div 5=11,\\quad 11\\div 11=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "26400=2^{5}\\cdot 3\\cdot 5^{2}\\cdot 11"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L4/golden/2/open",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.open.prompt.1",
+      "params": {
+        "n": "104247",
+        "primes": "2, 3, 5, 7, 11, 13"
+      }
+    },
+    "math": "104247=2^{a}\\cdot 3^{b}\\cdot 5^{c}\\cdot 7^{d}\\cdot 11^{e}\\cdot 13^{f}",
+    "params": {
+      "kind": "exponents",
+      "n": 104247,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 2
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 3
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 6,
+              "den": 1
+            },
+            "display": "6",
+            "math": "6",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 5
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 7
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 11
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 13
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "104247\\div 3=34749,\\quad 34749\\div 3=11583,\\quad 11583\\div 3=3861,\\quad 3861\\div 3=1287,\\quad 1287\\div 3=429,\\quad 429\\div 3=143,\\quad 143\\div 11=13,\\quad 13\\div 13=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "104247=3^{6}\\cdot 11\\cdot 13"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L4/golden/3/open",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.open.prompt.3",
+      "params": {
+        "n": "105600",
+        "primes": "2, 3, 5, 7, 11, 13"
+      }
+    },
+    "math": "105600=2^{a}\\cdot 3^{b}\\cdot 5^{c}\\cdot 7^{d}\\cdot 11^{e}\\cdot 13^{f}",
+    "params": {
+      "kind": "exponents",
+      "n": 105600,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13
+      ]
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 2
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 7,
+              "den": 1
+            },
+            "display": "7",
+            "math": "7",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 3
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 5
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 7
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 11
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "pf.part.exponent",
+            "params": {
+              "p": 13
+            }
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "105600\\div 2=52800,\\quad 52800\\div 2=26400,\\quad 26400\\div 2=13200,\\quad 13200\\div 2=6600,\\quad 6600\\div 2=3300,\\ \\dots,\\ 55\\div 5=11,\\quad 11\\div 11=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "105600=2^{7}\\cdot 3\\cdot 5^{2}\\cdot 11"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L0/golden/1",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.choice.prompt.3",
+      "params": {
+        "n": "72"
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "n": 72
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "2³ · 3²",
+      "display": "2³ · 3²",
+      "math": "2^{3}\\cdot 3^{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "2⁴ · 3²",
+        "math": "2^{4}\\cdot 3^{2}",
+        "errorType": "pf-exponent-off"
+      },
+      {
+        "display": "2³ · 3",
+        "math": "2^{3}\\cdot 3",
+        "errorType": "pf-missing-factor"
+      },
+      {
+        "display": "2³ · 9",
+        "math": "2^{3}\\cdot 9",
+        "errorType": "pf-composite-factor"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      },
+      "pf-exponent-off": {
+        "key": "hint.pf-exponent-off"
+      },
+      "pf-missing-factor": {
+        "key": "hint.pf-missing-factor"
+      },
+      "pf-composite-factor": {
+        "key": "hint.pf-composite-factor"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "72\\div 2=36,\\quad 36\\div 2=18,\\quad 18\\div 2=9,\\quad 9\\div 3=3,\\quad 3\\div 3=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "72=2^{3}\\cdot 3^{2}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L1/golden/1",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.choice.prompt.2",
+      "params": {
+        "n": "315"
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "n": 315
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "3² · 5 · 7",
+      "display": "3² · 5 · 7",
+      "math": "3^{2}\\cdot 5\\cdot 7",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "2³ · 5 · 7",
+        "math": "2^{3}\\cdot 5\\cdot 7",
+        "errorType": "pf-base-exponent-swapped"
+      },
+      {
+        "display": "9 · 5 · 7",
+        "math": "9\\cdot 5\\cdot 7",
+        "errorType": "pf-composite-factor"
+      },
+      {
+        "display": "3² · 5 · 7²",
+        "math": "3^{2}\\cdot 5\\cdot 7^{2}",
+        "errorType": "pf-exponent-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      },
+      "pf-base-exponent-swapped": {
+        "key": "hint.pf-base-exponent-swapped"
+      },
+      "pf-composite-factor": {
+        "key": "hint.pf-composite-factor"
+      },
+      "pf-exponent-off": {
+        "key": "hint.pf-exponent-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "315\\div 3=105,\\quad 105\\div 3=35,\\quad 35\\div 5=7,\\quad 7\\div 7=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "315=3^{2}\\cdot 5\\cdot 7"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L2/golden/1",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.choice.prompt.1",
+      "params": {
+        "n": "588"
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "n": 588
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "2² · 3 · 7²",
+      "display": "2² · 3 · 7²",
+      "math": "2^{2}\\cdot 3\\cdot 7^{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "4 · 3 · 7²",
+        "math": "4\\cdot 3\\cdot 7^{2}",
+        "errorType": "pf-composite-factor"
+      },
+      {
+        "display": "2³ · 3 · 7²",
+        "math": "2^{3}\\cdot 3\\cdot 7^{2}",
+        "errorType": "pf-exponent-off"
+      },
+      {
+        "display": "2² · 7²",
+        "math": "2^{2}\\cdot 7^{2}",
+        "errorType": "pf-missing-factor"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      },
+      "pf-composite-factor": {
+        "key": "hint.pf-composite-factor"
+      },
+      "pf-exponent-off": {
+        "key": "hint.pf-exponent-off"
+      },
+      "pf-missing-factor": {
+        "key": "hint.pf-missing-factor"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "588\\div 2=294,\\quad 294\\div 2=147,\\quad 147\\div 3=49,\\quad 49\\div 7=7,\\quad 7\\div 7=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "588=2^{2}\\cdot 3\\cdot 7^{2}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L3/golden/1",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.choice.prompt.3",
+      "params": {
+        "n": "8820"
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "n": 8820
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "2² · 3² · 5 · 7²",
+      "display": "2² · 3² · 5 · 7²",
+      "math": "2^{2}\\cdot 3^{2}\\cdot 5\\cdot 7^{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "2² · 3² · 5 · 7³",
+        "math": "2^{2}\\cdot 3^{2}\\cdot 5\\cdot 7^{3}",
+        "errorType": "pf-exponent-off"
+      },
+      {
+        "display": "4 · 3² · 5 · 7²",
+        "math": "4\\cdot 3^{2}\\cdot 5\\cdot 7^{2}",
+        "errorType": "pf-composite-factor"
+      },
+      {
+        "display": "2² · 3² · 7²",
+        "math": "2^{2}\\cdot 3^{2}\\cdot 7^{2}",
+        "errorType": "pf-missing-factor"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      },
+      "pf-exponent-off": {
+        "key": "hint.pf-exponent-off"
+      },
+      "pf-composite-factor": {
+        "key": "hint.pf-composite-factor"
+      },
+      "pf-missing-factor": {
+        "key": "hint.pf-missing-factor"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "8820\\div 2=4410,\\quad 4410\\div 2=2205,\\quad 2205\\div 3=735,\\quad 735\\div 3=245,\\quad 245\\div 5=49,\\quad 49\\div 7=7,\\quad 7\\div 7=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "8820=2^{2}\\cdot 3^{2}\\cdot 5\\cdot 7^{2}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L4/golden/1",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.choice.prompt.1",
+      "params": {
+        "n": "26400"
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "n": 26400
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "2⁵ · 3 · 5² · 11",
+      "display": "2⁵ · 3 · 5² · 11",
+      "math": "2^{5}\\cdot 3\\cdot 5^{2}\\cdot 11",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "2⁵ · 3 · 5²",
+        "math": "2^{5}\\cdot 3\\cdot 5^{2}",
+        "errorType": "pf-missing-factor"
+      },
+      {
+        "display": "2³ · 4 · 3 · 5² · 11",
+        "math": "2^{3}\\cdot 4\\cdot 3\\cdot 5^{2}\\cdot 11",
+        "errorType": "pf-composite-factor"
+      },
+      {
+        "display": "2⁵ · 3 · 5² · 11²",
+        "math": "2^{5}\\cdot 3\\cdot 5^{2}\\cdot 11^{2}",
+        "errorType": "pf-exponent-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      },
+      "pf-missing-factor": {
+        "key": "hint.pf-missing-factor"
+      },
+      "pf-composite-factor": {
+        "key": "hint.pf-composite-factor"
+      },
+      "pf-exponent-off": {
+        "key": "hint.pf-exponent-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "26400\\div 2=13200,\\quad 13200\\div 2=6600,\\quad 6600\\div 2=3300,\\quad 3300\\div 2=1650,\\quad 1650\\div 2=825,\\ \\dots,\\ 55\\div 5=11,\\quad 11\\div 11=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "26400=2^{5}\\cdot 3\\cdot 5^{2}\\cdot 11"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L0/golden/1/true-false",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.choice.prompt.3",
+      "params": {
+        "n": "72"
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "n": 72
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "2³ · 3²",
+      "display": "2³ · 3²",
+      "math": "2^{3}\\cdot 3^{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "2⁴ · 3²",
+        "math": "2^{4}\\cdot 3^{2}",
+        "errorType": "pf-exponent-off"
+      },
+      {
+        "display": "2³ · 3",
+        "math": "2^{3}\\cdot 3",
+        "errorType": "pf-missing-factor"
+      },
+      {
+        "display": "2³ · 9",
+        "math": "2^{3}\\cdot 9",
+        "errorType": "pf-composite-factor"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      },
+      "pf-exponent-off": {
+        "key": "hint.pf-exponent-off"
+      },
+      "pf-missing-factor": {
+        "key": "hint.pf-missing-factor"
+      },
+      "pf-composite-factor": {
+        "key": "hint.pf-composite-factor"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "72\\div 2=36,\\quad 36\\div 2=18,\\quad 18\\div 2=9,\\quad 9\\div 3=3,\\quad 3\\div 3=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "72=2^{3}\\cdot 3^{2}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L1/golden/1/true-false",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.choice.prompt.2",
+      "params": {
+        "n": "315"
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "n": 315
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "3² · 5 · 7",
+      "display": "3² · 5 · 7",
+      "math": "3^{2}\\cdot 5\\cdot 7",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "2³ · 5 · 7",
+        "math": "2^{3}\\cdot 5\\cdot 7",
+        "errorType": "pf-base-exponent-swapped"
+      },
+      {
+        "display": "9 · 5 · 7",
+        "math": "9\\cdot 5\\cdot 7",
+        "errorType": "pf-composite-factor"
+      },
+      {
+        "display": "3² · 5 · 7²",
+        "math": "3^{2}\\cdot 5\\cdot 7^{2}",
+        "errorType": "pf-exponent-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      },
+      "pf-base-exponent-swapped": {
+        "key": "hint.pf-base-exponent-swapped"
+      },
+      "pf-composite-factor": {
+        "key": "hint.pf-composite-factor"
+      },
+      "pf-exponent-off": {
+        "key": "hint.pf-exponent-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "315\\div 3=105,\\quad 105\\div 3=35,\\quad 35\\div 5=7,\\quad 7\\div 7=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "315=3^{2}\\cdot 5\\cdot 7"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L2/golden/1/true-false",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.choice.prompt.1",
+      "params": {
+        "n": "588"
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "n": 588
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "2² · 3 · 7²",
+      "display": "2² · 3 · 7²",
+      "math": "2^{2}\\cdot 3\\cdot 7^{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "4 · 3 · 7²",
+        "math": "4\\cdot 3\\cdot 7^{2}",
+        "errorType": "pf-composite-factor"
+      },
+      {
+        "display": "2³ · 3 · 7²",
+        "math": "2^{3}\\cdot 3\\cdot 7^{2}",
+        "errorType": "pf-exponent-off"
+      },
+      {
+        "display": "2² · 7²",
+        "math": "2^{2}\\cdot 7^{2}",
+        "errorType": "pf-missing-factor"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      },
+      "pf-composite-factor": {
+        "key": "hint.pf-composite-factor"
+      },
+      "pf-exponent-off": {
+        "key": "hint.pf-exponent-off"
+      },
+      "pf-missing-factor": {
+        "key": "hint.pf-missing-factor"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "588\\div 2=294,\\quad 294\\div 2=147,\\quad 147\\div 3=49,\\quad 49\\div 7=7,\\quad 7\\div 7=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "588=2^{2}\\cdot 3\\cdot 7^{2}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L3/golden/1/true-false",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.choice.prompt.3",
+      "params": {
+        "n": "8820"
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "n": 8820
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "2² · 3² · 5 · 7²",
+      "display": "2² · 3² · 5 · 7²",
+      "math": "2^{2}\\cdot 3^{2}\\cdot 5\\cdot 7^{2}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "2² · 3² · 5 · 7³",
+        "math": "2^{2}\\cdot 3^{2}\\cdot 5\\cdot 7^{3}",
+        "errorType": "pf-exponent-off"
+      },
+      {
+        "display": "4 · 3² · 5 · 7²",
+        "math": "4\\cdot 3^{2}\\cdot 5\\cdot 7^{2}",
+        "errorType": "pf-composite-factor"
+      },
+      {
+        "display": "2² · 3² · 7²",
+        "math": "2^{2}\\cdot 3^{2}\\cdot 7^{2}",
+        "errorType": "pf-missing-factor"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      },
+      "pf-exponent-off": {
+        "key": "hint.pf-exponent-off"
+      },
+      "pf-composite-factor": {
+        "key": "hint.pf-composite-factor"
+      },
+      "pf-missing-factor": {
+        "key": "hint.pf-missing-factor"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "8820\\div 2=4410,\\quad 4410\\div 2=2205,\\quad 2205\\div 3=735,\\quad 735\\div 3=245,\\quad 245\\div 5=49,\\quad 49\\div 7=7,\\quad 7\\div 7=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "8820=2^{2}\\cdot 3^{2}\\cdot 5\\cdot 7^{2}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.prime-factorization/L4/golden/1/true-false",
+    "generator": "integers.prime-factorization",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "primes",
+      "prime-factorization",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "pf.choice.prompt.1",
+      "params": {
+        "n": "26400"
+      }
+    },
+    "params": {
+      "kind": "choice",
+      "n": 26400
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "2⁵ · 3 · 5² · 11",
+      "display": "2⁵ · 3 · 5² · 11",
+      "math": "2^{5}\\cdot 3\\cdot 5^{2}\\cdot 11",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "2⁵ · 3 · 5²",
+        "math": "2^{5}\\cdot 3\\cdot 5^{2}",
+        "errorType": "pf-missing-factor"
+      },
+      {
+        "display": "2³ · 4 · 3 · 5² · 11",
+        "math": "2^{3}\\cdot 4\\cdot 3\\cdot 5^{2}\\cdot 11",
+        "errorType": "pf-composite-factor"
+      },
+      {
+        "display": "2⁵ · 3 · 5² · 11²",
+        "math": "2^{5}\\cdot 3\\cdot 5^{2}\\cdot 11^{2}",
+        "errorType": "pf-exponent-off"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pf"
+      },
+      "pf-missing-factor": {
+        "key": "hint.pf-missing-factor"
+      },
+      "pf-composite-factor": {
+        "key": "hint.pf-composite-factor"
+      },
+      "pf-exponent-off": {
+        "key": "hint.pf-exponent-off"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pf.step.divide"
+        },
+        "math": "26400\\div 2=13200,\\quad 13200\\div 2=6600,\\quad 6600\\div 2=3300,\\quad 3300\\div 2=1650,\\quad 1650\\div 2=825,\\ \\dots,\\ 55\\div 5=11,\\quad 11\\div 11=1"
+      },
+      {
+        "message": {
+          "key": "pf.step.result"
+        },
+        "math": "26400=2^{5}\\cdot 3\\cdot 5^{2}\\cdot 11"
+      }
+    ]
+  }
+]

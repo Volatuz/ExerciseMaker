@@ -1,0 +1,1610 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "numeration.arabic-to-roman/L0/golden/1/open",
+    "generator": "numeration.arabic-to-roman",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.write.prompt.4",
+      "params": {
+        "n": "38"
+      }
+    },
+    "params": {
+      "kind": "standard",
+      "n": 38
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "XXXVIII"
+      ],
+      "display": "XXXVIII",
+      "displayMessage": {
+        "key": "roman.numeral",
+        "params": {
+          "r": "XXXVIII"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "XXX",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "XXX"
+          }
+        },
+        "errorType": "roman-missing-place"
+      },
+      {
+        "display": "XLVIII",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "XLVIII"
+          }
+        },
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "XLIII",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "XLIII"
+          }
+        },
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.write"
+      },
+      "roman-missing-place": {
+        "key": "hint.roman-missing-place"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.split"
+        },
+        "math": "38=30+8"
+      },
+      {
+        "message": {
+          "key": "roman.step.each"
+        },
+        "math": "30=\\mathrm{XXX},\\quad 8=\\mathrm{VIII}"
+      },
+      {
+        "message": {
+          "key": "roman.step.join"
+        },
+        "math": "38=\\mathrm{XXXVIII}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.arabic-to-roman/L0/golden/2/open",
+    "generator": "numeration.arabic-to-roman",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.write.prompt.3",
+      "params": {
+        "n": "27"
+      }
+    },
+    "params": {
+      "kind": "standard",
+      "n": 27
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "XXVII"
+      ],
+      "display": "XXVII",
+      "displayMessage": {
+        "key": "roman.numeral",
+        "params": {
+          "r": "XXVII"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "XX",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "XX"
+          }
+        },
+        "errorType": "roman-missing-place"
+      },
+      {
+        "display": "XXII",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "XXII"
+          }
+        },
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "CXXVII",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "CXXVII"
+          }
+        },
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.write"
+      },
+      "roman-missing-place": {
+        "key": "hint.roman-missing-place"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.split"
+        },
+        "math": "27=20+7"
+      },
+      {
+        "message": {
+          "key": "roman.step.each"
+        },
+        "math": "20=\\mathrm{XX},\\quad 7=\\mathrm{VII}"
+      },
+      {
+        "message": {
+          "key": "roman.step.join"
+        },
+        "math": "27=\\mathrm{XXVII}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.arabic-to-roman/L0/golden/3/open",
+    "generator": "numeration.arabic-to-roman",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.write.prompt.1",
+      "params": {
+        "n": "5"
+      }
+    },
+    "params": {
+      "kind": "standard",
+      "n": 5
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "V"
+      ],
+      "display": "V",
+      "displayMessage": {
+        "key": "roman.numeral",
+        "params": {
+          "r": "V"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "X",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "X"
+          }
+        },
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "IV",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "IV"
+          }
+        },
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "XV",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "XV"
+          }
+        },
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.write"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.split"
+        },
+        "math": "5=5"
+      },
+      {
+        "message": {
+          "key": "roman.step.each"
+        },
+        "math": "5=\\mathrm{V}"
+      },
+      {
+        "message": {
+          "key": "roman.step.join"
+        },
+        "math": "5=\\mathrm{V}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.arabic-to-roman/L1/golden/1/open",
+    "generator": "numeration.arabic-to-roman",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.write.prompt.2",
+      "params": {
+        "n": "393"
+      }
+    },
+    "params": {
+      "kind": "standard",
+      "n": 393
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "CCCXCIII"
+      ],
+      "display": "CCCXCIII",
+      "displayMessage": {
+        "key": "roman.numeral",
+        "params": {
+          "r": "CCCXCIII"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "CCCCXIII",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "CCCCXIII"
+          }
+        },
+        "errorType": "roman-reversed-pair"
+      },
+      {
+        "display": "CCCLXXXXIII",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "CCCLXXXXIII"
+          }
+        },
+        "errorType": "roman-repeated-four"
+      },
+      {
+        "display": "CCCIII",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "CCCIII"
+          }
+        },
+        "errorType": "roman-missing-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.write"
+      },
+      "roman-reversed-pair": {
+        "key": "hint.roman-reversed-pair"
+      },
+      "roman-repeated-four": {
+        "key": "hint.roman-repeated-four"
+      },
+      "roman-missing-place": {
+        "key": "hint.roman-missing-place"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.split"
+        },
+        "math": "393=300+90+3"
+      },
+      {
+        "message": {
+          "key": "roman.step.each"
+        },
+        "math": "300=\\mathrm{CCC},\\quad 90=\\mathrm{XC},\\quad 3=\\mathrm{III}"
+      },
+      {
+        "message": {
+          "key": "roman.step.join"
+        },
+        "math": "393=\\mathrm{CCCXCIII}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.arabic-to-roman/L1/golden/2/open",
+    "generator": "numeration.arabic-to-roman",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.write.prompt.4",
+      "params": {
+        "n": "399"
+      }
+    },
+    "params": {
+      "kind": "pairs",
+      "n": 399
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "CCCXCIX"
+      ],
+      "display": "CCCXCIX",
+      "displayMessage": {
+        "key": "roman.numeral",
+        "params": {
+          "r": "CCCXCIX"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "CCCIC",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "CCCIC"
+          }
+        },
+        "errorType": "roman-illegal-subtraction"
+      },
+      {
+        "display": "CCCXCXI",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "CCCXCXI"
+          }
+        },
+        "errorType": "roman-reversed-pair"
+      },
+      {
+        "display": "CCCIX",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "CCCIX"
+          }
+        },
+        "errorType": "roman-missing-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.write"
+      },
+      "roman-illegal-subtraction": {
+        "key": "hint.roman-illegal-subtraction"
+      },
+      "roman-reversed-pair": {
+        "key": "hint.roman-reversed-pair"
+      },
+      "roman-missing-place": {
+        "key": "hint.roman-missing-place"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.split"
+        },
+        "math": "399=300+90+9"
+      },
+      {
+        "message": {
+          "key": "roman.step.each"
+        },
+        "math": "300=\\mathrm{CCC},\\quad 90=\\mathrm{XC},\\quad 9=\\mathrm{IX}"
+      },
+      {
+        "message": {
+          "key": "roman.step.join"
+        },
+        "math": "399=\\mathrm{CCCXCIX}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.arabic-to-roman/L1/golden/3/open",
+    "generator": "numeration.arabic-to-roman",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.write.prompt.3",
+      "params": {
+        "n": "169"
+      }
+    },
+    "params": {
+      "kind": "standard",
+      "n": 169
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "CLXIX"
+      ],
+      "display": "CLXIX",
+      "displayMessage": {
+        "key": "roman.numeral",
+        "params": {
+          "r": "CLXIX"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "CLXXI",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "CLXXI"
+          }
+        },
+        "errorType": "roman-reversed-pair"
+      },
+      {
+        "display": "CLXVIIII",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "CLXVIIII"
+          }
+        },
+        "errorType": "roman-repeated-four"
+      },
+      {
+        "display": "CLX",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "CLX"
+          }
+        },
+        "errorType": "roman-missing-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.write"
+      },
+      "roman-reversed-pair": {
+        "key": "hint.roman-reversed-pair"
+      },
+      "roman-repeated-four": {
+        "key": "hint.roman-repeated-four"
+      },
+      "roman-missing-place": {
+        "key": "hint.roman-missing-place"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.split"
+        },
+        "math": "169=100+60+9"
+      },
+      {
+        "message": {
+          "key": "roman.step.each"
+        },
+        "math": "100=\\mathrm{C},\\quad 60=\\mathrm{LX},\\quad 9=\\mathrm{IX}"
+      },
+      {
+        "message": {
+          "key": "roman.step.join"
+        },
+        "math": "169=\\mathrm{CLXIX}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.arabic-to-roman/L2/golden/1/open",
+    "generator": "numeration.arabic-to-roman",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.write.prompt.2",
+      "params": {
+        "n": "540"
+      }
+    },
+    "params": {
+      "kind": "standard",
+      "n": 540
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "DXL"
+      ],
+      "display": "DXL",
+      "displayMessage": {
+        "key": "roman.numeral",
+        "params": {
+          "r": "DXL"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "DLX",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "DLX"
+          }
+        },
+        "errorType": "roman-reversed-pair"
+      },
+      {
+        "display": "D",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "D"
+          }
+        },
+        "errorType": "roman-missing-place"
+      },
+      {
+        "display": "DXXXX",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "DXXXX"
+          }
+        },
+        "errorType": "roman-repeated-four"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.write"
+      },
+      "roman-reversed-pair": {
+        "key": "hint.roman-reversed-pair"
+      },
+      "roman-missing-place": {
+        "key": "hint.roman-missing-place"
+      },
+      "roman-repeated-four": {
+        "key": "hint.roman-repeated-four"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.split"
+        },
+        "math": "540=500+40"
+      },
+      {
+        "message": {
+          "key": "roman.step.each"
+        },
+        "math": "500=\\mathrm{D},\\quad 40=\\mathrm{XL}"
+      },
+      {
+        "message": {
+          "key": "roman.step.join"
+        },
+        "math": "540=\\mathrm{DXL}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.arabic-to-roman/L2/golden/2/open",
+    "generator": "numeration.arabic-to-roman",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.write.prompt.3",
+      "params": {
+        "n": "740"
+      }
+    },
+    "params": {
+      "kind": "standard",
+      "n": 740
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "DCCXL"
+      ],
+      "display": "DCCXL",
+      "displayMessage": {
+        "key": "roman.numeral",
+        "params": {
+          "r": "DCCXL"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "DCCLX",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "DCCLX"
+          }
+        },
+        "errorType": "roman-reversed-pair"
+      },
+      {
+        "display": "DCCXXXX",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "DCCXXXX"
+          }
+        },
+        "errorType": "roman-repeated-four"
+      },
+      {
+        "display": "DCC",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "DCC"
+          }
+        },
+        "errorType": "roman-missing-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.write"
+      },
+      "roman-reversed-pair": {
+        "key": "hint.roman-reversed-pair"
+      },
+      "roman-repeated-four": {
+        "key": "hint.roman-repeated-four"
+      },
+      "roman-missing-place": {
+        "key": "hint.roman-missing-place"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.split"
+        },
+        "math": "740=700+40"
+      },
+      {
+        "message": {
+          "key": "roman.step.each"
+        },
+        "math": "700=\\mathrm{DCC},\\quad 40=\\mathrm{XL}"
+      },
+      {
+        "message": {
+          "key": "roman.step.join"
+        },
+        "math": "740=\\mathrm{DCCXL}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.arabic-to-roman/L2/golden/3/open",
+    "generator": "numeration.arabic-to-roman",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.write.prompt.3",
+      "params": {
+        "n": "991"
+      }
+    },
+    "params": {
+      "kind": "pairs",
+      "n": 991
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "CMXCI"
+      ],
+      "display": "CMXCI",
+      "displayMessage": {
+        "key": "roman.numeral",
+        "params": {
+          "r": "CMXCI"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "DCCCCLXXXXI",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "DCCCCLXXXXI"
+          }
+        },
+        "errorType": "roman-repeated-four"
+      },
+      {
+        "display": "CMXC",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "CMXC"
+          }
+        },
+        "errorType": "roman-missing-place"
+      },
+      {
+        "display": "CMCXI",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "CMCXI"
+          }
+        },
+        "errorType": "roman-reversed-pair"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.write"
+      },
+      "roman-repeated-four": {
+        "key": "hint.roman-repeated-four"
+      },
+      "roman-missing-place": {
+        "key": "hint.roman-missing-place"
+      },
+      "roman-reversed-pair": {
+        "key": "hint.roman-reversed-pair"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.split"
+        },
+        "math": "991=900+90+1"
+      },
+      {
+        "message": {
+          "key": "roman.step.each"
+        },
+        "math": "900=\\mathrm{CM},\\quad 90=\\mathrm{XC},\\quad 1=\\mathrm{I}"
+      },
+      {
+        "message": {
+          "key": "roman.step.join"
+        },
+        "math": "991=\\mathrm{CMXCI}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.arabic-to-roman/L3/golden/1/open",
+    "generator": "numeration.arabic-to-roman",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.write.prompt.1",
+      "params": {
+        "n": "2959"
+      }
+    },
+    "params": {
+      "kind": "pairs",
+      "n": 2959
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "MMCMLIX"
+      ],
+      "display": "MMCMLIX",
+      "displayMessage": {
+        "key": "roman.numeral",
+        "params": {
+          "r": "MMCMLIX"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "MMMCLIX",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "MMMCLIX"
+          }
+        },
+        "errorType": "roman-reversed-pair"
+      },
+      {
+        "display": "MMCML",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "MMCML"
+          }
+        },
+        "errorType": "roman-missing-place"
+      },
+      {
+        "display": "MMDCCCCLVIIII",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "MMDCCCCLVIIII"
+          }
+        },
+        "errorType": "roman-repeated-four"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.write"
+      },
+      "roman-reversed-pair": {
+        "key": "hint.roman-reversed-pair"
+      },
+      "roman-missing-place": {
+        "key": "hint.roman-missing-place"
+      },
+      "roman-repeated-four": {
+        "key": "hint.roman-repeated-four"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.split"
+        },
+        "math": "2959=2000+900+50+9"
+      },
+      {
+        "message": {
+          "key": "roman.step.each"
+        },
+        "math": "2000=\\mathrm{MM},\\quad 900=\\mathrm{CM},\\quad 50=\\mathrm{L},\\quad 9=\\mathrm{IX}"
+      },
+      {
+        "message": {
+          "key": "roman.step.join"
+        },
+        "math": "2959=\\mathrm{MMCMLIX}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.arabic-to-roman/L3/golden/2/open",
+    "generator": "numeration.arabic-to-roman",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.write.prompt.3",
+      "params": {
+        "n": "2144"
+      }
+    },
+    "params": {
+      "kind": "pairs",
+      "n": 2144
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "MMCXLIV"
+      ],
+      "display": "MMCXLIV",
+      "displayMessage": {
+        "key": "roman.numeral",
+        "params": {
+          "r": "MMCXLIV"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "MMCXL",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "MMCXL"
+          }
+        },
+        "errorType": "roman-missing-place"
+      },
+      {
+        "display": "MMCXXXXIIII",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "MMCXXXXIIII"
+          }
+        },
+        "errorType": "roman-repeated-four"
+      },
+      {
+        "display": "MMCXLVI",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "MMCXLVI"
+          }
+        },
+        "errorType": "roman-reversed-pair"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.write"
+      },
+      "roman-missing-place": {
+        "key": "hint.roman-missing-place"
+      },
+      "roman-repeated-four": {
+        "key": "hint.roman-repeated-four"
+      },
+      "roman-reversed-pair": {
+        "key": "hint.roman-reversed-pair"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.split"
+        },
+        "math": "2144=2000+100+40+4"
+      },
+      {
+        "message": {
+          "key": "roman.step.each"
+        },
+        "math": "2000=\\mathrm{MM},\\quad 100=\\mathrm{C},\\quad 40=\\mathrm{XL},\\quad 4=\\mathrm{IV}"
+      },
+      {
+        "message": {
+          "key": "roman.step.join"
+        },
+        "math": "2144=\\mathrm{MMCXLIV}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.arabic-to-roman/L3/golden/3/open",
+    "generator": "numeration.arabic-to-roman",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.write.prompt.4",
+      "params": {
+        "n": "1489"
+      }
+    },
+    "params": {
+      "kind": "pairs",
+      "n": 1489
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "MCDLXXXIX"
+      ],
+      "display": "MCDLXXXIX",
+      "displayMessage": {
+        "key": "roman.numeral",
+        "params": {
+          "r": "MCDLXXXIX"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "MCDLXXX",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "MCDLXXX"
+          }
+        },
+        "errorType": "roman-missing-place"
+      },
+      {
+        "display": "MCDLXXXXI",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "MCDLXXXXI"
+          }
+        },
+        "errorType": "roman-reversed-pair"
+      },
+      {
+        "display": "MCCCCLXXXVIIII",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "MCCCCLXXXVIIII"
+          }
+        },
+        "errorType": "roman-repeated-four"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.write"
+      },
+      "roman-missing-place": {
+        "key": "hint.roman-missing-place"
+      },
+      "roman-reversed-pair": {
+        "key": "hint.roman-reversed-pair"
+      },
+      "roman-repeated-four": {
+        "key": "hint.roman-repeated-four"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.split"
+        },
+        "math": "1489=1000+400+80+9"
+      },
+      {
+        "message": {
+          "key": "roman.step.each"
+        },
+        "math": "1000=\\mathrm{M},\\quad 400=\\mathrm{CD},\\quad 80=\\mathrm{LXXX},\\quad 9=\\mathrm{IX}"
+      },
+      {
+        "message": {
+          "key": "roman.step.join"
+        },
+        "math": "1489=\\mathrm{MCDLXXXIX}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.arabic-to-roman/L4/golden/1/open",
+    "generator": "numeration.arabic-to-roman",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.write.prompt.4",
+      "params": {
+        "n": "3498"
+      }
+    },
+    "params": {
+      "kind": "pairs",
+      "n": 3498
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "MMMCDXCVIII"
+      ],
+      "display": "MMMCDXCVIII",
+      "displayMessage": {
+        "key": "roman.numeral",
+        "params": {
+          "r": "MMMCDXCVIII"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "MMMCDVIII",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "MMMCDVIII"
+          }
+        },
+        "errorType": "roman-missing-place"
+      },
+      {
+        "display": "MMMDCXCVIII",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "MMMDCXCVIII"
+          }
+        },
+        "errorType": "roman-reversed-pair"
+      },
+      {
+        "display": "MMMCCCCLXXXXVIII",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "MMMCCCCLXXXXVIII"
+          }
+        },
+        "errorType": "roman-repeated-four"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.write"
+      },
+      "roman-missing-place": {
+        "key": "hint.roman-missing-place"
+      },
+      "roman-reversed-pair": {
+        "key": "hint.roman-reversed-pair"
+      },
+      "roman-repeated-four": {
+        "key": "hint.roman-repeated-four"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.split"
+        },
+        "math": "3498=3000+400+90+8"
+      },
+      {
+        "message": {
+          "key": "roman.step.each"
+        },
+        "math": "3000=\\mathrm{MMM},\\quad 400=\\mathrm{CD},\\quad 90=\\mathrm{XC},\\quad 8=\\mathrm{VIII}"
+      },
+      {
+        "message": {
+          "key": "roman.step.join"
+        },
+        "math": "3498=\\mathrm{MMMCDXCVIII}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.arabic-to-roman/L4/golden/2/open",
+    "generator": "numeration.arabic-to-roman",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.write.prompt.3",
+      "params": {
+        "n": "1998"
+      }
+    },
+    "params": {
+      "kind": "pairs",
+      "n": 1998
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "MCMXCVIII"
+      ],
+      "display": "MCMXCVIII",
+      "displayMessage": {
+        "key": "roman.numeral",
+        "params": {
+          "r": "MCMXCVIII"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "MDCCCCLXXXXVIII",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "MDCCCCLXXXXVIII"
+          }
+        },
+        "errorType": "roman-repeated-four"
+      },
+      {
+        "display": "MMCXCVIII",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "MMCXCVIII"
+          }
+        },
+        "errorType": "roman-reversed-pair"
+      },
+      {
+        "display": "MCMVIII",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "MCMVIII"
+          }
+        },
+        "errorType": "roman-missing-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.write"
+      },
+      "roman-repeated-four": {
+        "key": "hint.roman-repeated-four"
+      },
+      "roman-reversed-pair": {
+        "key": "hint.roman-reversed-pair"
+      },
+      "roman-missing-place": {
+        "key": "hint.roman-missing-place"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.split"
+        },
+        "math": "1998=1000+900+90+8"
+      },
+      {
+        "message": {
+          "key": "roman.step.each"
+        },
+        "math": "1000=\\mathrm{M},\\quad 900=\\mathrm{CM},\\quad 90=\\mathrm{XC},\\quad 8=\\mathrm{VIII}"
+      },
+      {
+        "message": {
+          "key": "roman.step.join"
+        },
+        "math": "1998=\\mathrm{MCMXCVIII}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "numeration.arabic-to-roman/L4/golden/3/open",
+    "generator": "numeration.arabic-to-roman",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.numeral-systems",
+    "tags": [
+      "roman-numerals",
+      "numeral-systems",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "roman.write.prompt.2",
+      "params": {
+        "n": "3344"
+      }
+    },
+    "params": {
+      "kind": "pairs",
+      "n": 3344
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "MMMCCCXLIV"
+      ],
+      "display": "MMMCCCXLIV",
+      "displayMessage": {
+        "key": "roman.numeral",
+        "params": {
+          "r": "MMMCCCXLIV"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "MMMCCCXLVI",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "MMMCCCXLVI"
+          }
+        },
+        "errorType": "roman-reversed-pair"
+      },
+      {
+        "display": "MMMCCCXXXXIIII",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "MMMCCCXXXXIIII"
+          }
+        },
+        "errorType": "roman-repeated-four"
+      },
+      {
+        "display": "MMMCCCIV",
+        "displayMessage": {
+          "key": "roman.numeral",
+          "params": {
+            "r": "MMMCCCIV"
+          }
+        },
+        "errorType": "roman-missing-place"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.roman.write"
+      },
+      "roman-reversed-pair": {
+        "key": "hint.roman-reversed-pair"
+      },
+      "roman-repeated-four": {
+        "key": "hint.roman-repeated-four"
+      },
+      "roman-missing-place": {
+        "key": "hint.roman-missing-place"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "roman.step.split"
+        },
+        "math": "3344=3000+300+40+4"
+      },
+      {
+        "message": {
+          "key": "roman.step.each"
+        },
+        "math": "3000=\\mathrm{MMM},\\quad 300=\\mathrm{CCC},\\quad 40=\\mathrm{XL},\\quad 4=\\mathrm{IV}"
+      },
+      {
+        "message": {
+          "key": "roman.step.join"
+        },
+        "math": "3344=\\mathrm{MMMCCCXLIV}"
+      }
+    ]
+  }
+]

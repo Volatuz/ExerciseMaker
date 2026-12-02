@@ -43,10 +43,16 @@ export function fingerprint(def: ExerciseDefinition, catalog: Catalog, locales: 
 
 /** Key for the pack-wide entry: where generators sit in the pickers and the labels shown there. */
 export const LAYOUT_KEY = "(pickers)";
+/**
+ * Key for the picker tree itself, as JSON: each area and subtopic with a hash of its labels and its generator ids.
+ * When LAYOUT_KEY changed, scripts/changed-generators.mjs reads it to tell a tree that only gained exercises (new
+ * ones appended to a subtopic, new subtopics or areas) from one where existing entries moved or were relabelled.
+ */
+export const TREE_KEY = "(pickers-tree)";
 
 /**
- * Fingerprints of every generator of a pack, sorted by id, plus one entry for the picker layout (taxonomy and its
- * labels), whose change means every exercise should be re-checked.
+ * Fingerprints of every generator of a pack, sorted by id, plus two entries for the picker layout (taxonomy and its
+ * labels): a hash, and the tree it was computed from (see TREE_KEY).
  */
 export function packFingerprints(
   pack: { generators: readonly ExerciseDefinition[]; taxonomy: readonly TaxonomyArea[] },
@@ -56,7 +62,13 @@ export function packFingerprints(
   const labels = locales.map((l) =>
     pack.taxonomy.map((a) => [catalog.t({ key: `taxonomy.area.${a.id}` }, l), a.subtopics.map((s) => [catalog.t({ key: `taxonomy.subtopic.${a.id}.${s.id}` }, l), s.generators])]),
   );
-  const out: Record<string, string> = { [LAYOUT_KEY]: hash53(JSON.stringify(labels)) };
+  const label = (key: string) => hash53(JSON.stringify(locales.map((l) => catalog.t({ key }, l))));
+  const tree = pack.taxonomy.map((a) => ({
+    area: a.id,
+    label: label(`taxonomy.area.${a.id}`),
+    subtopics: a.subtopics.map((s) => ({ id: s.id, label: label(`taxonomy.subtopic.${a.id}.${s.id}`), generators: s.generators })),
+  }));
+  const out: Record<string, string> = { [LAYOUT_KEY]: hash53(JSON.stringify(labels)), [TREE_KEY]: JSON.stringify(tree) };
   for (const def of [...pack.generators].sort((a, b) => a.id.localeCompare(b.id))) out[def.id] = fingerprint(def, catalog, locales);
   return out;
 }

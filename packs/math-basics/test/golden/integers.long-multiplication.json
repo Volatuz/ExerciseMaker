@@ -1,0 +1,1244 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "integers.long-multiplication/L0/golden/1/open",
+    "generator": "integers.long-multiplication",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.whole-numbers",
+    "tags": [
+      "whole-numbers",
+      "multiplication",
+      "long-multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.5",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "98\\times 2",
+    "params": {
+      "kind": "2x1",
+      "a": 98,
+      "b": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 196,
+        "den": 1
+      },
+      "display": "196",
+      "math": "196",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "106",
+        "math": "106",
+        "errorType": "mult-partial-digit"
+      },
+      {
+        "display": "186",
+        "math": "186",
+        "errorType": "mult-no-carry"
+      },
+      {
+        "display": "195",
+        "math": "195",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lmul"
+      },
+      "mult-partial-digit": {
+        "key": "hint.mult-partial-digit"
+      },
+      "mult-no-carry": {
+        "key": "hint.mult-no-carry"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lmul.step.single"
+        },
+        "math": "98\\times 2=196"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.long-multiplication/L0/golden/2/open",
+    "generator": "integers.long-multiplication",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.whole-numbers",
+    "tags": [
+      "whole-numbers",
+      "multiplication",
+      "long-multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.5",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "28\\times 6",
+    "params": {
+      "kind": "2x1",
+      "a": 28,
+      "b": 6
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 168,
+        "den": 1
+      },
+      "display": "168",
+      "math": "168",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "128",
+        "math": "128",
+        "errorType": "mult-no-carry"
+      },
+      {
+        "display": "68",
+        "math": "68",
+        "errorType": "mult-partial-digit"
+      },
+      {
+        "display": "178",
+        "math": "178",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lmul"
+      },
+      "mult-no-carry": {
+        "key": "hint.mult-no-carry"
+      },
+      "mult-partial-digit": {
+        "key": "hint.mult-partial-digit"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lmul.step.single"
+        },
+        "math": "28\\times 6=168"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.long-multiplication/L0/golden/3/open",
+    "generator": "integers.long-multiplication",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.whole-numbers",
+    "tags": [
+      "whole-numbers",
+      "multiplication",
+      "long-multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.5",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "84\\times 5",
+    "params": {
+      "kind": "2x1",
+      "a": 84,
+      "b": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 420,
+        "den": 1
+      },
+      "display": "420",
+      "math": "420",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "100",
+        "math": "100",
+        "errorType": "mult-partial-digit"
+      },
+      {
+        "display": "400",
+        "math": "400",
+        "errorType": "mult-no-carry"
+      },
+      {
+        "display": "418",
+        "math": "418",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lmul"
+      },
+      "mult-partial-digit": {
+        "key": "hint.mult-partial-digit"
+      },
+      "mult-no-carry": {
+        "key": "hint.mult-no-carry"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lmul.step.single"
+        },
+        "math": "84\\times 5=420"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.long-multiplication/L1/golden/1/open",
+    "generator": "integers.long-multiplication",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.whole-numbers",
+    "tags": [
+      "whole-numbers",
+      "multiplication",
+      "long-multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.5",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "46\\times 34",
+    "params": {
+      "kind": "2x2",
+      "a": 46,
+      "b": 34
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1564,
+        "den": 1
+      },
+      "display": "1564",
+      "math": "1564",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1444",
+        "math": "1444",
+        "errorType": "mult-no-carry"
+      },
+      {
+        "display": "184",
+        "math": "184",
+        "errorType": "mult-missing-partial"
+      },
+      {
+        "display": "322",
+        "math": "322",
+        "errorType": "mult-not-shifted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lmul"
+      },
+      "mult-no-carry": {
+        "key": "hint.mult-no-carry"
+      },
+      "mult-missing-partial": {
+        "key": "hint.mult-missing-partial"
+      },
+      "mult-not-shifted": {
+        "key": "hint.mult-not-shifted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lmul.step.partials"
+        },
+        "math": "46\\times 4=184,\\quad 46\\times 30=1380"
+      },
+      {
+        "message": {
+          "key": "lmul.step.add"
+        },
+        "math": "184+1380=1564"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.long-multiplication/L1/golden/2/open",
+    "generator": "integers.long-multiplication",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.whole-numbers",
+    "tags": [
+      "whole-numbers",
+      "multiplication",
+      "long-multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.5",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "47\\times 62",
+    "params": {
+      "kind": "2x2",
+      "a": 47,
+      "b": 62
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2914,
+        "den": 1
+      },
+      "display": "2914",
+      "math": "2914",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "376",
+        "math": "376",
+        "errorType": "mult-not-shifted"
+      },
+      {
+        "display": "2504",
+        "math": "2504",
+        "errorType": "mult-no-carry"
+      },
+      {
+        "display": "2820",
+        "math": "2820",
+        "errorType": "mult-missing-partial"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lmul"
+      },
+      "mult-not-shifted": {
+        "key": "hint.mult-not-shifted"
+      },
+      "mult-no-carry": {
+        "key": "hint.mult-no-carry"
+      },
+      "mult-missing-partial": {
+        "key": "hint.mult-missing-partial"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lmul.step.partials"
+        },
+        "math": "47\\times 2=94,\\quad 47\\times 60=2820"
+      },
+      {
+        "message": {
+          "key": "lmul.step.add"
+        },
+        "math": "94+2820=2914"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.long-multiplication/L1/golden/3/open",
+    "generator": "integers.long-multiplication",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.whole-numbers",
+    "tags": [
+      "whole-numbers",
+      "multiplication",
+      "long-multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.5",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "85\\times 54",
+    "params": {
+      "kind": "2x2",
+      "a": 85,
+      "b": 54
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4590,
+        "den": 1
+      },
+      "display": "4590",
+      "math": "4590",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "42840",
+        "math": "42840",
+        "errorType": "mult-shifted-twice"
+      },
+      {
+        "display": "765",
+        "math": "765",
+        "errorType": "mult-not-shifted"
+      },
+      {
+        "display": "4370",
+        "math": "4370",
+        "errorType": "mult-no-carry"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lmul"
+      },
+      "mult-shifted-twice": {
+        "key": "hint.mult-shifted-twice"
+      },
+      "mult-not-shifted": {
+        "key": "hint.mult-not-shifted"
+      },
+      "mult-no-carry": {
+        "key": "hint.mult-no-carry"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lmul.step.partials"
+        },
+        "math": "85\\times 4=340,\\quad 85\\times 50=4250"
+      },
+      {
+        "message": {
+          "key": "lmul.step.add"
+        },
+        "math": "340+4250=4590"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.long-multiplication/L2/golden/1/open",
+    "generator": "integers.long-multiplication",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.whole-numbers",
+    "tags": [
+      "whole-numbers",
+      "multiplication",
+      "long-multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.5",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "655\\times 99",
+    "params": {
+      "kind": "3x2",
+      "a": 655,
+      "b": 99
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 64845,
+        "den": 1
+      },
+      "display": "64845",
+      "math": "64845",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "11790",
+        "math": "11790",
+        "errorType": "mult-not-shifted"
+      },
+      {
+        "display": "5895",
+        "math": "5895",
+        "errorType": "mult-missing-partial"
+      },
+      {
+        "display": "595395",
+        "math": "595395",
+        "errorType": "mult-shifted-twice"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lmul"
+      },
+      "mult-not-shifted": {
+        "key": "hint.mult-not-shifted"
+      },
+      "mult-missing-partial": {
+        "key": "hint.mult-missing-partial"
+      },
+      "mult-shifted-twice": {
+        "key": "hint.mult-shifted-twice"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lmul.step.partials"
+        },
+        "math": "655\\times 9=5895,\\quad 655\\times 90=58950"
+      },
+      {
+        "message": {
+          "key": "lmul.step.add"
+        },
+        "math": "5895+58950=64845"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.long-multiplication/L2/golden/2/open",
+    "generator": "integers.long-multiplication",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.whole-numbers",
+    "tags": [
+      "whole-numbers",
+      "multiplication",
+      "long-multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.5",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "892\\times 31",
+    "params": {
+      "kind": "3x2",
+      "a": 892,
+      "b": 31
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 27652,
+        "den": 1
+      },
+      "display": "27652",
+      "math": "27652",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "268492",
+        "math": "268492",
+        "errorType": "mult-shifted-twice"
+      },
+      {
+        "display": "25652",
+        "math": "25652",
+        "errorType": "mult-no-carry"
+      },
+      {
+        "display": "26760",
+        "math": "26760",
+        "errorType": "mult-missing-partial"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lmul"
+      },
+      "mult-shifted-twice": {
+        "key": "hint.mult-shifted-twice"
+      },
+      "mult-no-carry": {
+        "key": "hint.mult-no-carry"
+      },
+      "mult-missing-partial": {
+        "key": "hint.mult-missing-partial"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lmul.step.partials"
+        },
+        "math": "892\\times 1=892,\\quad 892\\times 30=26760"
+      },
+      {
+        "message": {
+          "key": "lmul.step.add"
+        },
+        "math": "892+26760=27652"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.long-multiplication/L2/golden/3/open",
+    "generator": "integers.long-multiplication",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.whole-numbers",
+    "tags": [
+      "whole-numbers",
+      "multiplication",
+      "long-multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.5",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "126\\times 54",
+    "params": {
+      "kind": "3x2",
+      "a": 126,
+      "b": 54
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6804,
+        "den": 1
+      },
+      "display": "6804",
+      "math": "6804",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "63504",
+        "math": "63504",
+        "errorType": "mult-shifted-twice"
+      },
+      {
+        "display": "6300",
+        "math": "6300",
+        "errorType": "mult-missing-partial"
+      },
+      {
+        "display": "5484",
+        "math": "5484",
+        "errorType": "mult-no-carry"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lmul"
+      },
+      "mult-shifted-twice": {
+        "key": "hint.mult-shifted-twice"
+      },
+      "mult-missing-partial": {
+        "key": "hint.mult-missing-partial"
+      },
+      "mult-no-carry": {
+        "key": "hint.mult-no-carry"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lmul.step.partials"
+        },
+        "math": "126\\times 4=504,\\quad 126\\times 50=6300"
+      },
+      {
+        "message": {
+          "key": "lmul.step.add"
+        },
+        "math": "504+6300=6804"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.long-multiplication/L3/golden/1/open",
+    "generator": "integers.long-multiplication",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.whole-numbers",
+    "tags": [
+      "whole-numbers",
+      "multiplication",
+      "long-multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.5",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "325\\times 402",
+    "params": {
+      "kind": "3x3",
+      "a": 325,
+      "b": 402
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 130650,
+        "den": 1
+      },
+      "display": "130650",
+      "math": "130650",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1300650",
+        "math": "1300650",
+        "errorType": "mult-shifted-twice"
+      },
+      {
+        "display": "1950",
+        "math": "1950",
+        "errorType": "mult-not-shifted"
+      },
+      {
+        "display": "128640",
+        "math": "128640",
+        "errorType": "mult-no-carry"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lmul"
+      },
+      "mult-shifted-twice": {
+        "key": "hint.mult-shifted-twice"
+      },
+      "mult-not-shifted": {
+        "key": "hint.mult-not-shifted"
+      },
+      "mult-no-carry": {
+        "key": "hint.mult-no-carry"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lmul.step.partials"
+        },
+        "math": "325\\times 2=650,\\quad 325\\times 0=0,\\quad 325\\times 400=130000"
+      },
+      {
+        "message": {
+          "key": "lmul.step.add"
+        },
+        "math": "650+0+130000=130650"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.long-multiplication/L3/golden/2/open",
+    "generator": "integers.long-multiplication",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.whole-numbers",
+    "tags": [
+      "whole-numbers",
+      "multiplication",
+      "long-multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.5",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "468\\times 404",
+    "params": {
+      "kind": "3x3",
+      "a": 468,
+      "b": 404
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 189072,
+        "den": 1
+      },
+      "display": "189072",
+      "math": "189072",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3744",
+        "math": "3744",
+        "errorType": "mult-not-shifted"
+      },
+      {
+        "display": "1873872",
+        "math": "1873872",
+        "errorType": "mult-shifted-twice"
+      },
+      {
+        "display": "165842",
+        "math": "165842",
+        "errorType": "mult-no-carry"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lmul"
+      },
+      "mult-not-shifted": {
+        "key": "hint.mult-not-shifted"
+      },
+      "mult-shifted-twice": {
+        "key": "hint.mult-shifted-twice"
+      },
+      "mult-no-carry": {
+        "key": "hint.mult-no-carry"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lmul.step.partials"
+        },
+        "math": "468\\times 4=1872,\\quad 468\\times 0=0,\\quad 468\\times 400=187200"
+      },
+      {
+        "message": {
+          "key": "lmul.step.add"
+        },
+        "math": "1872+0+187200=189072"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.long-multiplication/L3/golden/3/open",
+    "generator": "integers.long-multiplication",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.whole-numbers",
+    "tags": [
+      "whole-numbers",
+      "multiplication",
+      "long-multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.5",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "684\\times 405",
+    "params": {
+      "kind": "3x3",
+      "a": 684,
+      "b": 405
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 277020,
+        "den": 1
+      },
+      "display": "277020",
+      "math": "277020",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3420",
+        "math": "3420",
+        "errorType": "mult-missing-partial"
+      },
+      {
+        "display": "245600",
+        "math": "245600",
+        "errorType": "mult-no-carry"
+      },
+      {
+        "display": "2739420",
+        "math": "2739420",
+        "errorType": "mult-shifted-twice"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lmul"
+      },
+      "mult-missing-partial": {
+        "key": "hint.mult-missing-partial"
+      },
+      "mult-no-carry": {
+        "key": "hint.mult-no-carry"
+      },
+      "mult-shifted-twice": {
+        "key": "hint.mult-shifted-twice"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lmul.step.partials"
+        },
+        "math": "684\\times 5=3420,\\quad 684\\times 0=0,\\quad 684\\times 400=273600"
+      },
+      {
+        "message": {
+          "key": "lmul.step.add"
+        },
+        "math": "3420+0+273600=277020"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.long-multiplication/L4/golden/1/open",
+    "generator": "integers.long-multiplication",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.whole-numbers",
+    "tags": [
+      "whole-numbers",
+      "multiplication",
+      "long-multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.5",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "9481\\times 368",
+    "params": {
+      "kind": "4x3",
+      "a": 9481,
+      "b": 368
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3489008,
+        "den": 1
+      },
+      "display": "3489008",
+      "math": "3489008",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "34207448",
+        "math": "34207448",
+        "errorType": "mult-shifted-twice"
+      },
+      {
+        "display": "161177",
+        "math": "161177",
+        "errorType": "mult-not-shifted"
+      },
+      {
+        "display": "3341408",
+        "math": "3341408",
+        "errorType": "mult-no-carry"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lmul"
+      },
+      "mult-shifted-twice": {
+        "key": "hint.mult-shifted-twice"
+      },
+      "mult-not-shifted": {
+        "key": "hint.mult-not-shifted"
+      },
+      "mult-no-carry": {
+        "key": "hint.mult-no-carry"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lmul.step.partials"
+        },
+        "math": "9481\\times 8=75848,\\quad 9481\\times 60=568860,\\quad 9481\\times 300=2844300"
+      },
+      {
+        "message": {
+          "key": "lmul.step.add"
+        },
+        "math": "75848+568860+2844300=3489008"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.long-multiplication/L4/golden/2/open",
+    "generator": "integers.long-multiplication",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.whole-numbers",
+    "tags": [
+      "whole-numbers",
+      "multiplication",
+      "long-multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.5",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "63753\\times 137",
+    "params": {
+      "kind": "5x3",
+      "a": 63753,
+      "b": 137
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8734161,
+        "den": 1
+      },
+      "display": "8734161",
+      "math": "8734161",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "8688841",
+        "math": "8688841",
+        "errorType": "mult-no-carry"
+      },
+      {
+        "display": "83325171",
+        "math": "83325171",
+        "errorType": "mult-shifted-twice"
+      },
+      {
+        "display": "701283",
+        "math": "701283",
+        "errorType": "mult-not-shifted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lmul"
+      },
+      "mult-no-carry": {
+        "key": "hint.mult-no-carry"
+      },
+      "mult-shifted-twice": {
+        "key": "hint.mult-shifted-twice"
+      },
+      "mult-not-shifted": {
+        "key": "hint.mult-not-shifted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lmul.step.partials"
+        },
+        "math": "63753\\times 7=446271,\\quad 63753\\times 30=1912590,\\quad 63753\\times 100=6375300"
+      },
+      {
+        "message": {
+          "key": "lmul.step.add"
+        },
+        "math": "446271+1912590+6375300=8734161"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.long-multiplication/L4/golden/3/open",
+    "generator": "integers.long-multiplication",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.whole-numbers",
+    "tags": [
+      "whole-numbers",
+      "multiplication",
+      "long-multiplication"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NBT.B.5",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "3937\\times 185",
+    "params": {
+      "kind": "4x3",
+      "a": 3937,
+      "b": 185
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 728345,
+        "den": 1
+      },
+      "display": "728345",
+      "math": "728345",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "651715",
+        "math": "651715",
+        "errorType": "mult-no-carry"
+      },
+      {
+        "display": "55118",
+        "math": "55118",
+        "errorType": "mult-not-shifted"
+      },
+      {
+        "display": "334645",
+        "math": "334645",
+        "errorType": "mult-missing-partial"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lmul"
+      },
+      "mult-no-carry": {
+        "key": "hint.mult-no-carry"
+      },
+      "mult-not-shifted": {
+        "key": "hint.mult-not-shifted"
+      },
+      "mult-missing-partial": {
+        "key": "hint.mult-missing-partial"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lmul.step.partials"
+        },
+        "math": "3937\\times 5=19685,\\quad 3937\\times 80=314960,\\quad 3937\\times 100=393700"
+      },
+      {
+        "message": {
+          "key": "lmul.step.add"
+        },
+        "math": "19685+314960+393700=728345"
+      }
+    ]
+  }
+]

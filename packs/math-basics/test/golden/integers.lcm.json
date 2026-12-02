@@ -1,0 +1,1430 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "integers.lcm/L0/golden/1/open",
+    "generator": "integers.lcm",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "lcm",
+      "least-common-multiple",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "lcm.prompt.2.1",
+      "params": {
+        "a": "9",
+        "b": "6"
+      }
+    },
+    "params": {
+      "kind": "two",
+      "numbers": [
+        9,
+        6
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 18,
+        "den": 1
+      },
+      "display": "18",
+      "math": "18",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "lcm-gave-gcd"
+      },
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "lcm-sum"
+      },
+      {
+        "display": "36",
+        "math": "36",
+        "errorType": "lcm-not-least"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lcm"
+      },
+      "lcm-gave-gcd": {
+        "key": "hint.lcm-gave-gcd"
+      },
+      "lcm-sum": {
+        "key": "hint.lcm-sum"
+      },
+      "lcm-not-least": {
+        "key": "hint.lcm-not-least"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lcm.step.factor"
+        },
+        "math": "9=3^{2},\\quad 6=2\\cdot 3"
+      },
+      {
+        "message": {
+          "key": "lcm.step.all"
+        },
+        "math": "2\\cdot 3^{2}=18"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.lcm/L0/golden/2/open",
+    "generator": "integers.lcm",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "lcm",
+      "least-common-multiple",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "lcm.prompt.2.2",
+      "params": {
+        "a": "6",
+        "b": "4"
+      }
+    },
+    "params": {
+      "kind": "two",
+      "numbers": [
+        6,
+        4
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 12,
+        "den": 1
+      },
+      "display": "12",
+      "math": "12",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "24",
+        "math": "24",
+        "errorType": "lcm-not-least"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "lcm-gave-gcd"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "lcm-sum"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lcm"
+      },
+      "lcm-not-least": {
+        "key": "hint.lcm-not-least"
+      },
+      "lcm-gave-gcd": {
+        "key": "hint.lcm-gave-gcd"
+      },
+      "lcm-sum": {
+        "key": "hint.lcm-sum"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lcm.step.factor"
+        },
+        "math": "6=2\\cdot 3,\\quad 4=2^{2}"
+      },
+      {
+        "message": {
+          "key": "lcm.step.all"
+        },
+        "math": "2^{2}\\cdot 3=12"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.lcm/L0/golden/3/open",
+    "generator": "integers.lcm",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "lcm",
+      "least-common-multiple",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "lcm.prompt.2.2",
+      "params": {
+        "a": "12",
+        "b": "10"
+      }
+    },
+    "params": {
+      "kind": "two",
+      "numbers": [
+        12,
+        10
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 60,
+        "den": 1
+      },
+      "display": "60",
+      "math": "60",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "120",
+        "math": "120",
+        "errorType": "lcm-not-least"
+      },
+      {
+        "display": "22",
+        "math": "22",
+        "errorType": "lcm-sum"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "lcm-gave-gcd"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lcm"
+      },
+      "lcm-not-least": {
+        "key": "hint.lcm-not-least"
+      },
+      "lcm-sum": {
+        "key": "hint.lcm-sum"
+      },
+      "lcm-gave-gcd": {
+        "key": "hint.lcm-gave-gcd"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lcm.step.factor"
+        },
+        "math": "12=2^{2}\\cdot 3,\\quad 10=2\\cdot 5"
+      },
+      {
+        "message": {
+          "key": "lcm.step.all"
+        },
+        "math": "2^{2}\\cdot 3\\cdot 5=60"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.lcm/L1/golden/1/open",
+    "generator": "integers.lcm",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "lcm",
+      "least-common-multiple",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "lcm.word.bells.prompt",
+      "params": {
+        "a": "36",
+        "b": "8"
+      }
+    },
+    "params": {
+      "kind": "word",
+      "numbers": [
+        36,
+        8
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 72,
+        "den": 1
+      },
+      "display": "72",
+      "math": "72",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "288",
+        "math": "288",
+        "errorType": "lcm-product"
+      },
+      {
+        "display": "144",
+        "math": "144",
+        "errorType": "lcm-not-least"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "lcm-gave-gcd"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lcm"
+      },
+      "lcm-product": {
+        "key": "hint.lcm-product"
+      },
+      "lcm-not-least": {
+        "key": "hint.lcm-not-least"
+      },
+      "lcm-gave-gcd": {
+        "key": "hint.lcm-gave-gcd"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lcm.step.factor"
+        },
+        "math": "36=2^{2}\\cdot 3^{2},\\quad 8=2^{3}"
+      },
+      {
+        "message": {
+          "key": "lcm.step.all"
+        },
+        "math": "2^{3}\\cdot 3^{2}=72"
+      },
+      {
+        "message": {
+          "key": "lcm.word.bells.answer",
+          "params": {
+            "l": "72"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.lcm/L1/golden/2/open",
+    "generator": "integers.lcm",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "lcm",
+      "least-common-multiple",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "lcm.word.lights.prompt",
+      "params": {
+        "a": "10",
+        "b": "45"
+      }
+    },
+    "params": {
+      "kind": "word",
+      "numbers": [
+        10,
+        45
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 90,
+        "den": 1
+      },
+      "display": "90",
+      "math": "90",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "lcm-gave-gcd"
+      },
+      {
+        "display": "180",
+        "math": "180",
+        "errorType": "lcm-not-least"
+      },
+      {
+        "display": "55",
+        "math": "55",
+        "errorType": "lcm-sum"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lcm"
+      },
+      "lcm-gave-gcd": {
+        "key": "hint.lcm-gave-gcd"
+      },
+      "lcm-not-least": {
+        "key": "hint.lcm-not-least"
+      },
+      "lcm-sum": {
+        "key": "hint.lcm-sum"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lcm.step.factor"
+        },
+        "math": "10=2\\cdot 5,\\quad 45=3^{2}\\cdot 5"
+      },
+      {
+        "message": {
+          "key": "lcm.step.all"
+        },
+        "math": "2\\cdot 3^{2}\\cdot 5=90"
+      },
+      {
+        "message": {
+          "key": "lcm.word.lights.answer",
+          "params": {
+            "l": "90"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.lcm/L1/golden/3/open",
+    "generator": "integers.lcm",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "lcm",
+      "least-common-multiple",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "lcm.word.bells.prompt",
+      "params": {
+        "a": "42",
+        "b": "30"
+      }
+    },
+    "params": {
+      "kind": "word",
+      "numbers": [
+        42,
+        30
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 210,
+        "den": 1
+      },
+      "display": "210",
+      "math": "210",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "420",
+        "math": "420",
+        "errorType": "lcm-not-least"
+      },
+      {
+        "display": "1260",
+        "math": "1260",
+        "errorType": "lcm-product"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "lcm-gave-gcd"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lcm"
+      },
+      "lcm-not-least": {
+        "key": "hint.lcm-not-least"
+      },
+      "lcm-product": {
+        "key": "hint.lcm-product"
+      },
+      "lcm-gave-gcd": {
+        "key": "hint.lcm-gave-gcd"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lcm.step.factor"
+        },
+        "math": "42=2\\cdot 3\\cdot 7,\\quad 30=2\\cdot 3\\cdot 5"
+      },
+      {
+        "message": {
+          "key": "lcm.step.all"
+        },
+        "math": "2\\cdot 3\\cdot 5\\cdot 7=210"
+      },
+      {
+        "message": {
+          "key": "lcm.word.bells.answer",
+          "params": {
+            "l": "210"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.lcm/L2/golden/1/open",
+    "generator": "integers.lcm",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "lcm",
+      "least-common-multiple",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "lcm.word.buses.prompt",
+      "params": {
+        "a": "56",
+        "b": "35"
+      }
+    },
+    "params": {
+      "kind": "word",
+      "numbers": [
+        56,
+        35
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 280,
+        "den": 1
+      },
+      "display": "280",
+      "math": "280",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1960",
+        "math": "1960",
+        "errorType": "lcm-product"
+      },
+      {
+        "display": "560",
+        "math": "560",
+        "errorType": "lcm-not-least"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "lcm-gave-gcd"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lcm"
+      },
+      "lcm-product": {
+        "key": "hint.lcm-product"
+      },
+      "lcm-not-least": {
+        "key": "hint.lcm-not-least"
+      },
+      "lcm-gave-gcd": {
+        "key": "hint.lcm-gave-gcd"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lcm.step.factor"
+        },
+        "math": "56=2^{3}\\cdot 7,\\quad 35=5\\cdot 7"
+      },
+      {
+        "message": {
+          "key": "lcm.step.all"
+        },
+        "math": "2^{3}\\cdot 5\\cdot 7=280"
+      },
+      {
+        "message": {
+          "key": "lcm.word.buses.answer",
+          "params": {
+            "l": "280"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.lcm/L2/golden/2/open",
+    "generator": "integers.lcm",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "lcm",
+      "least-common-multiple",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "lcm.word.buses.prompt",
+      "params": {
+        "a": "33",
+        "b": "110"
+      }
+    },
+    "params": {
+      "kind": "word",
+      "numbers": [
+        33,
+        110
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 330,
+        "den": 1
+      },
+      "display": "330",
+      "math": "330",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3630",
+        "math": "3630",
+        "errorType": "lcm-product"
+      },
+      {
+        "display": "143",
+        "math": "143",
+        "errorType": "lcm-sum"
+      },
+      {
+        "display": "660",
+        "math": "660",
+        "errorType": "lcm-not-least"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lcm"
+      },
+      "lcm-product": {
+        "key": "hint.lcm-product"
+      },
+      "lcm-sum": {
+        "key": "hint.lcm-sum"
+      },
+      "lcm-not-least": {
+        "key": "hint.lcm-not-least"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lcm.step.factor"
+        },
+        "math": "33=3\\cdot 11,\\quad 110=2\\cdot 5\\cdot 11"
+      },
+      {
+        "message": {
+          "key": "lcm.step.all"
+        },
+        "math": "2\\cdot 3\\cdot 5\\cdot 11=330"
+      },
+      {
+        "message": {
+          "key": "lcm.word.buses.answer",
+          "params": {
+            "l": "330"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.lcm/L2/golden/3/open",
+    "generator": "integers.lcm",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "lcm",
+      "least-common-multiple",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "lcm.word.training.prompt",
+      "params": {
+        "a": "20",
+        "b": "90"
+      }
+    },
+    "params": {
+      "kind": "word",
+      "numbers": [
+        20,
+        90
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 180,
+        "den": 1
+      },
+      "display": "180",
+      "math": "180",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1800",
+        "math": "1800",
+        "errorType": "lcm-product"
+      },
+      {
+        "display": "360",
+        "math": "360",
+        "errorType": "lcm-not-least"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "lcm-gave-gcd"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lcm"
+      },
+      "lcm-product": {
+        "key": "hint.lcm-product"
+      },
+      "lcm-not-least": {
+        "key": "hint.lcm-not-least"
+      },
+      "lcm-gave-gcd": {
+        "key": "hint.lcm-gave-gcd"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lcm.step.factor"
+        },
+        "math": "20=2^{2}\\cdot 5,\\quad 90=2\\cdot 3^{2}\\cdot 5"
+      },
+      {
+        "message": {
+          "key": "lcm.step.all"
+        },
+        "math": "2^{2}\\cdot 3^{2}\\cdot 5=180"
+      },
+      {
+        "message": {
+          "key": "lcm.word.training.answer",
+          "params": {
+            "l": "180"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.lcm/L3/golden/1/open",
+    "generator": "integers.lcm",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "lcm",
+      "least-common-multiple",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "lcm.word3.bells.prompt",
+      "params": {
+        "a": "18",
+        "b": "16",
+        "c": "12"
+      }
+    },
+    "params": {
+      "kind": "word",
+      "numbers": [
+        18,
+        16,
+        12
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 144,
+        "den": 1
+      },
+      "display": "144",
+      "math": "144",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "288",
+        "math": "288",
+        "errorType": "lcm-not-least"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "lcm-gave-gcd"
+      },
+      {
+        "display": "3456",
+        "math": "3456",
+        "errorType": "lcm-product"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lcm"
+      },
+      "lcm-not-least": {
+        "key": "hint.lcm-not-least"
+      },
+      "lcm-gave-gcd": {
+        "key": "hint.lcm-gave-gcd"
+      },
+      "lcm-product": {
+        "key": "hint.lcm-product"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lcm.step.factor"
+        },
+        "math": "18=2\\cdot 3^{2},\\quad 16=2^{4},\\quad 12=2^{2}\\cdot 3"
+      },
+      {
+        "message": {
+          "key": "lcm.step.all"
+        },
+        "math": "2^{4}\\cdot 3^{2}=144"
+      },
+      {
+        "message": {
+          "key": "lcm.word.bells.answer",
+          "params": {
+            "l": "144"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.lcm/L3/golden/2/open",
+    "generator": "integers.lcm",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "lcm",
+      "least-common-multiple",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "lcm.word3.training.prompt",
+      "params": {
+        "a": "6",
+        "b": "27",
+        "c": "21"
+      }
+    },
+    "params": {
+      "kind": "word",
+      "numbers": [
+        6,
+        27,
+        21
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 378,
+        "den": 1
+      },
+      "display": "378",
+      "math": "378",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "lcm-gave-gcd"
+      },
+      {
+        "display": "756",
+        "math": "756",
+        "errorType": "lcm-not-least"
+      },
+      {
+        "display": "54",
+        "math": "54",
+        "errorType": "lcm-sum"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lcm"
+      },
+      "lcm-gave-gcd": {
+        "key": "hint.lcm-gave-gcd"
+      },
+      "lcm-not-least": {
+        "key": "hint.lcm-not-least"
+      },
+      "lcm-sum": {
+        "key": "hint.lcm-sum"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lcm.step.factor"
+        },
+        "math": "6=2\\cdot 3,\\quad 27=3^{3},\\quad 21=3\\cdot 7"
+      },
+      {
+        "message": {
+          "key": "lcm.step.all"
+        },
+        "math": "2\\cdot 3^{3}\\cdot 7=378"
+      },
+      {
+        "message": {
+          "key": "lcm.word.training.answer",
+          "params": {
+            "l": "378"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.lcm/L3/golden/3/open",
+    "generator": "integers.lcm",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "lcm",
+      "least-common-multiple",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "lcm.word3.training.prompt",
+      "params": {
+        "a": "12",
+        "b": "8",
+        "c": "10"
+      }
+    },
+    "params": {
+      "kind": "word",
+      "numbers": [
+        12,
+        8,
+        10
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 120,
+        "den": 1
+      },
+      "display": "120",
+      "math": "120",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "240",
+        "math": "240",
+        "errorType": "lcm-not-least"
+      },
+      {
+        "display": "960",
+        "math": "960",
+        "errorType": "lcm-product"
+      },
+      {
+        "display": "30",
+        "math": "30",
+        "errorType": "lcm-sum"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lcm"
+      },
+      "lcm-not-least": {
+        "key": "hint.lcm-not-least"
+      },
+      "lcm-product": {
+        "key": "hint.lcm-product"
+      },
+      "lcm-sum": {
+        "key": "hint.lcm-sum"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lcm.step.factor"
+        },
+        "math": "12=2^{2}\\cdot 3,\\quad 8=2^{3},\\quad 10=2\\cdot 5"
+      },
+      {
+        "message": {
+          "key": "lcm.step.all"
+        },
+        "math": "2^{3}\\cdot 3\\cdot 5=120"
+      },
+      {
+        "message": {
+          "key": "lcm.word.training.answer",
+          "params": {
+            "l": "120"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.lcm/L4/golden/1/open",
+    "generator": "integers.lcm",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "lcm",
+      "least-common-multiple",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "lcm.prompt.2.2",
+      "params": {
+        "a": "104",
+        "b": "160"
+      }
+    },
+    "params": {
+      "kind": "two",
+      "numbers": [
+        104,
+        160
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2080,
+        "den": 1
+      },
+      "display": "2080",
+      "math": "2080",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "16640",
+        "math": "16640",
+        "errorType": "lcm-product"
+      },
+      {
+        "display": "4160",
+        "math": "4160",
+        "errorType": "lcm-not-least"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "lcm-gave-gcd"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lcm"
+      },
+      "lcm-product": {
+        "key": "hint.lcm-product"
+      },
+      "lcm-not-least": {
+        "key": "hint.lcm-not-least"
+      },
+      "lcm-gave-gcd": {
+        "key": "hint.lcm-gave-gcd"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lcm.step.factor"
+        },
+        "math": "104=2^{3}\\cdot 13,\\quad 160=2^{5}\\cdot 5"
+      },
+      {
+        "message": {
+          "key": "lcm.step.all"
+        },
+        "math": "2^{5}\\cdot 5\\cdot 13=2080"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.lcm/L4/golden/2/open",
+    "generator": "integers.lcm",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "lcm",
+      "least-common-multiple",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "lcm.prompt.2.3",
+      "params": {
+        "a": "297",
+        "b": "154"
+      }
+    },
+    "params": {
+      "kind": "two",
+      "numbers": [
+        297,
+        154
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4158,
+        "den": 1
+      },
+      "display": "4158",
+      "math": "4158",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "lcm-gave-gcd"
+      },
+      {
+        "display": "45738",
+        "math": "45738",
+        "errorType": "lcm-product"
+      },
+      {
+        "display": "8316",
+        "math": "8316",
+        "errorType": "lcm-not-least"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lcm"
+      },
+      "lcm-gave-gcd": {
+        "key": "hint.lcm-gave-gcd"
+      },
+      "lcm-product": {
+        "key": "hint.lcm-product"
+      },
+      "lcm-not-least": {
+        "key": "hint.lcm-not-least"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lcm.step.factor"
+        },
+        "math": "297=3^{3}\\cdot 11,\\quad 154=2\\cdot 7\\cdot 11"
+      },
+      {
+        "message": {
+          "key": "lcm.step.all"
+        },
+        "math": "2\\cdot 3^{3}\\cdot 7\\cdot 11=4158"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.lcm/L4/golden/3/open",
+    "generator": "integers.lcm",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.number-theory",
+    "tags": [
+      "lcm",
+      "least-common-multiple",
+      "number-theory",
+      "whole-numbers"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.B.4",
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "lcm.prompt.2.3",
+      "params": {
+        "a": "351",
+        "b": "1131"
+      }
+    },
+    "params": {
+      "kind": "two",
+      "numbers": [
+        351,
+        1131
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 10179,
+        "den": 1
+      },
+      "display": "10179",
+      "math": "10179",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "39",
+        "math": "39",
+        "errorType": "lcm-gave-gcd"
+      },
+      {
+        "display": "396981",
+        "math": "396981",
+        "errorType": "lcm-product"
+      },
+      {
+        "display": "20358",
+        "math": "20358",
+        "errorType": "lcm-not-least"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.lcm"
+      },
+      "lcm-gave-gcd": {
+        "key": "hint.lcm-gave-gcd"
+      },
+      "lcm-product": {
+        "key": "hint.lcm-product"
+      },
+      "lcm-not-least": {
+        "key": "hint.lcm-not-least"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "lcm.step.factor"
+        },
+        "math": "351=3^{3}\\cdot 13,\\quad 1131=3\\cdot 13\\cdot 29"
+      },
+      {
+        "message": {
+          "key": "lcm.step.all"
+        },
+        "math": "3^{3}\\cdot 13\\cdot 29=10179"
+      }
+    ]
+  }
+]

@@ -19,10 +19,12 @@ import { geometryMeasures } from "./geometry-measures.js";
 import { divisibility } from "./divisibility.js";
 import { meanMedianMode } from "./mean-median-mode.js";
 import { metricPrefixes } from "./metric-prefixes.js";
+import { numeration } from "./numeration.js";
+import { numberTheory } from "./number-theory.js";
 
 export const pack = {
   id: "math-basics",
-  generators: [combinations, linearEquations, slopeTwoPoints, geometricMean, harmonicMean, quadraticMean, centralTendency, meanMedianMode, range, probability, permutations, ...integers, ...divisibility, ...fractions, ...decimals, ...proportionMeasure, metricPrefixes, ...geometryMeasures] as ExerciseDefinition[],
+  generators: [combinations, linearEquations, slopeTwoPoints, geometricMean, harmonicMean, quadraticMean, centralTendency, meanMedianMode, range, probability, permutations, ...integers, ...divisibility, ...fractions, ...decimals, ...proportionMeasure, metricPrefixes, ...geometryMeasures, ...numeration, ...numberTheory] as ExerciseDefinition[],
   locales,
   taxonomy,
 };
@@ -34,4 +36,6 @@ export * from "./fractions.js";
 export * from "./decimals.js";
 export * from "./proportion-measure.js";
 export * from "./geometry-measures.js";
+export * from "./numeration.js";
+export * from "./number-theory.js";
 export { localeParts } from "./locales.js";
