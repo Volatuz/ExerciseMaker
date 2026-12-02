@@ -1,0 +1,1104 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "sets.comprehension-to-extension/L0/golden/1",
+    "generator": "sets.comprehension-to-extension",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "choice",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "extension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.c2e.choice.even.3",
+      "params": {
+        "cond": "17 < x < 27"
+      }
+    },
+    "params": {
+      "kind": "even",
+      "elements": [
+        18,
+        20,
+        22,
+        24,
+        26
+      ],
+      "infinite": false
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{18, 20, 22, 24, 26}",
+      "display": "{18, 20, 22, 24, 26}",
+      "math": "\\{18, 20, 22, 24, 26\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{19, 21, 23, 25}",
+        "math": "\\{19, 21, 23, 25\\}",
+        "errorType": "set-property"
+      },
+      {
+        "display": "{18, 20, 22, 24}",
+        "math": "\\{18, 20, 22, 24\\}",
+        "errorType": "set-boundary"
+      },
+      {
+        "display": "{18, 20, 22, 24, …}",
+        "math": "\\{18, 20, 22, 24, \\ldots\\}",
+        "errorType": "set-finite-infinite"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-property": {
+        "key": "hint.set-property"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      },
+      "set-finite-infinite": {
+        "key": "hint.set-finite-infinite"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.find.even",
+          "params": {
+            "cond": "17 < x < 27"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.list"
+        },
+        "math": "A = \\{18, 20, 22, 24, 26\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.comprehension-to-extension/L0/golden/2",
+    "generator": "sets.comprehension-to-extension",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 3,
+    "format": "choice",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "extension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.c2e.choice.even.3",
+      "params": {
+        "cond": "10 < x < 20"
+      }
+    },
+    "params": {
+      "kind": "even",
+      "elements": [
+        12,
+        14,
+        16,
+        18
+      ],
+      "infinite": false
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{12, 14, 16, 18}",
+      "display": "{12, 14, 16, 18}",
+      "math": "\\{12, 14, 16, 18\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{14, 16, 18}",
+        "math": "\\{14, 16, 18\\}",
+        "errorType": "set-boundary"
+      },
+      {
+        "display": "{11, 13, 15, 17, 19}",
+        "math": "\\{11, 13, 15, 17, 19\\}",
+        "errorType": "set-property"
+      },
+      {
+        "display": "{12, 14, 16, 18, …}",
+        "math": "\\{12, 14, 16, 18, \\ldots\\}",
+        "errorType": "set-finite-infinite"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      },
+      "set-property": {
+        "key": "hint.set-property"
+      },
+      "set-finite-infinite": {
+        "key": "hint.set-finite-infinite"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.find.even",
+          "params": {
+            "cond": "10 < x < 20"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.list"
+        },
+        "math": "A = \\{12, 14, 16, 18\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.comprehension-to-extension/L0/golden/3",
+    "generator": "sets.comprehension-to-extension",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 3,
+    "format": "choice",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "extension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.c2e.choice.nat.1",
+      "params": {
+        "cond": "1 < x < 7"
+      }
+    },
+    "params": {
+      "kind": "nat",
+      "elements": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "infinite": false
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{2, 3, 4, 5, 6}",
+      "display": "{2, 3, 4, 5, 6}",
+      "math": "\\{2, 3, 4, 5, 6\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{3, 4, 5, 6}",
+        "math": "\\{3, 4, 5, 6\\}",
+        "errorType": "set-boundary"
+      },
+      {
+        "display": "{2, 4, 6}",
+        "math": "\\{2, 4, 6\\}",
+        "errorType": "set-property"
+      },
+      {
+        "display": "{2, 3, 4, 5, …}",
+        "math": "\\{2, 3, 4, 5, \\ldots\\}",
+        "errorType": "set-finite-infinite"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      },
+      "set-property": {
+        "key": "hint.set-property"
+      },
+      "set-finite-infinite": {
+        "key": "hint.set-finite-infinite"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.find.nat",
+          "params": {
+            "cond": "1 < x < 7"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.list"
+        },
+        "math": "A = \\{2, 3, 4, 5, 6\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.comprehension-to-extension/L1/golden/1",
+    "generator": "sets.comprehension-to-extension",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "choice",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "extension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.c2e.choice.even.2",
+      "params": {
+        "cond": "61 < x < 71"
+      }
+    },
+    "params": {
+      "kind": "even",
+      "elements": [
+        62,
+        64,
+        66,
+        68,
+        70
+      ],
+      "infinite": false
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{62, 64, 66, 68, 70}",
+      "display": "{62, 64, 66, 68, 70}",
+      "math": "\\{62, 64, 66, 68, 70\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{63, 65, 67, 69}",
+        "math": "\\{63, 65, 67, 69\\}",
+        "errorType": "set-property"
+      },
+      {
+        "display": "{62, 64, 66, 68}",
+        "math": "\\{62, 64, 66, 68\\}",
+        "errorType": "set-boundary"
+      },
+      {
+        "display": "{62, 64, 66, 68, …}",
+        "math": "\\{62, 64, 66, 68, \\ldots\\}",
+        "errorType": "set-finite-infinite"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-property": {
+        "key": "hint.set-property"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      },
+      "set-finite-infinite": {
+        "key": "hint.set-finite-infinite"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.find.even",
+          "params": {
+            "cond": "61 < x < 71"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.list"
+        },
+        "math": "A = \\{62, 64, 66, 68, 70\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.comprehension-to-extension/L1/golden/2",
+    "generator": "sets.comprehension-to-extension",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 3,
+    "format": "choice",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "extension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.c2e.choice.odd.2",
+      "params": {
+        "cond": "42 < x < 52"
+      }
+    },
+    "params": {
+      "kind": "odd",
+      "elements": [
+        43,
+        45,
+        47,
+        49,
+        51
+      ],
+      "infinite": false
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{43, 45, 47, 49, 51}",
+      "display": "{43, 45, 47, 49, 51}",
+      "math": "\\{43, 45, 47, 49, 51\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{43, 45, 47, 49}",
+        "math": "\\{43, 45, 47, 49\\}",
+        "errorType": "set-boundary"
+      },
+      {
+        "display": "{43, 44, 45, 46, 47, 48, 49, 50, 51}",
+        "math": "\\{43, 44, 45, 46, 47, 48, 49, 50, 51\\}",
+        "errorType": "set-property"
+      },
+      {
+        "display": "{43, 45, 47, 49, …}",
+        "math": "\\{43, 45, 47, 49, \\ldots\\}",
+        "errorType": "set-finite-infinite"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      },
+      "set-property": {
+        "key": "hint.set-property"
+      },
+      "set-finite-infinite": {
+        "key": "hint.set-finite-infinite"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.find.odd",
+          "params": {
+            "cond": "42 < x < 52"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.list"
+        },
+        "math": "A = \\{43, 45, 47, 49, 51\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.comprehension-to-extension/L1/golden/3",
+    "generator": "sets.comprehension-to-extension",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 3,
+    "format": "choice",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "extension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.c2e.choice.prime.3",
+      "params": {
+        "cond": "11 < x < 25"
+      }
+    },
+    "params": {
+      "kind": "prime",
+      "elements": [
+        13,
+        17,
+        19,
+        23
+      ],
+      "infinite": false
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{13, 17, 19, 23}",
+      "display": "{13, 17, 19, 23}",
+      "math": "\\{13, 17, 19, 23\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{13, 15, 17, 19, 21, 23}",
+        "math": "\\{13, 15, 17, 19, 21, 23\\}",
+        "errorType": "set-prime-odd"
+      },
+      {
+        "display": "{13, 17, 19, 23, …}",
+        "math": "\\{13, 17, 19, 23, \\ldots\\}",
+        "errorType": "set-finite-infinite"
+      },
+      {
+        "display": "{11, 13, 17, 19, 23}",
+        "math": "\\{11, 13, 17, 19, 23\\}",
+        "errorType": "set-boundary"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-prime-odd": {
+        "key": "hint.set-prime-odd"
+      },
+      "set-finite-infinite": {
+        "key": "hint.set-finite-infinite"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.find.prime",
+          "params": {
+            "cond": "11 < x < 25"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.list"
+        },
+        "math": "A = \\{13, 17, 19, 23\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.comprehension-to-extension/L2/golden/1",
+    "generator": "sets.comprehension-to-extension",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "choice",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "extension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.c2e.choice.digit.1",
+      "params": {
+        "k": "298289"
+      }
+    },
+    "params": {
+      "kind": "digit",
+      "elements": [
+        2,
+        8,
+        9
+      ],
+      "infinite": false
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{2, 8, 9}",
+      "display": "{2, 8, 9}",
+      "math": "\\{2, 8, 9\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{2, 3, 4, 5, 6, 7, 8, 9}",
+        "math": "\\{2, 3, 4, 5, 6, 7, 8, 9\\}",
+        "errorType": "set-property"
+      },
+      {
+        "display": "{3, 4, 5, 6, 7, 8}",
+        "math": "\\{3, 4, 5, 6, 7, 8\\}",
+        "errorType": "set-boundary"
+      },
+      {
+        "display": "{1, 2, 8, 9}",
+        "math": "\\{1, 2, 8, 9\\}",
+        "errorType": "set-digit-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-property": {
+        "key": "hint.set-property"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      },
+      "set-digit-misread": {
+        "key": "hint.set-digit-misread"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.find.digit",
+          "params": {
+            "k": "298289"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.list"
+        },
+        "math": "A = \\{2, 8, 9\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.comprehension-to-extension/L2/golden/2",
+    "generator": "sets.comprehension-to-extension",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 3,
+    "format": "choice",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "extension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.c2e.choice.prime.2",
+      "params": {
+        "cond": "138 < x < 162"
+      }
+    },
+    "params": {
+      "kind": "prime",
+      "elements": [
+        139,
+        149,
+        151,
+        157
+      ],
+      "infinite": false
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{139, 149, 151, 157}",
+      "display": "{139, 149, 151, 157}",
+      "math": "\\{139, 149, 151, 157\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{139, 149, 151, 157, …}",
+        "math": "\\{139, 149, 151, 157, \\ldots\\}",
+        "errorType": "set-finite-infinite"
+      },
+      {
+        "display": "{139, 141, 143, 145, 147, 149, 151, 153, 155, 157, 159, 161}",
+        "math": "\\{139, 141, 143, 145, 147, 149, 151, 153, 155, 157, 159, 161\\}",
+        "errorType": "set-prime-odd"
+      },
+      {
+        "display": "{149, 151, 157}",
+        "math": "\\{149, 151, 157\\}",
+        "errorType": "set-boundary"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-finite-infinite": {
+        "key": "hint.set-finite-infinite"
+      },
+      "set-prime-odd": {
+        "key": "hint.set-prime-odd"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.find.prime",
+          "params": {
+            "cond": "138 < x < 162"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.list"
+        },
+        "math": "A = \\{139, 149, 151, 157\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.comprehension-to-extension/L2/golden/3",
+    "generator": "sets.comprehension-to-extension",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 3,
+    "format": "choice",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "extension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.c2e.choice.prime.3",
+      "params": {
+        "cond": "40 < x < 63"
+      }
+    },
+    "params": {
+      "kind": "prime",
+      "elements": [
+        41,
+        43,
+        47,
+        53,
+        59,
+        61
+      ],
+      "infinite": false
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{41, 43, 47, 53, 59, 61}",
+      "display": "{41, 43, 47, 53, 59, 61}",
+      "math": "\\{41, 43, 47, 53, 59, 61\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{41, 43, 47, 53, …}",
+        "math": "\\{41, 43, 47, 53, \\ldots\\}",
+        "errorType": "set-finite-infinite"
+      },
+      {
+        "display": "{41, 43, 45, 47, 49, 51, 53, 55, 57, 59, 61}",
+        "math": "\\{41, 43, 45, 47, 49, 51, 53, 55, 57, 59, 61\\}",
+        "errorType": "set-prime-odd"
+      },
+      {
+        "display": "{43, 47, 53, 59, 61}",
+        "math": "\\{43, 47, 53, 59, 61\\}",
+        "errorType": "set-boundary"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-finite-infinite": {
+        "key": "hint.set-finite-infinite"
+      },
+      "set-prime-odd": {
+        "key": "hint.set-prime-odd"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.find.prime",
+          "params": {
+            "cond": "40 < x < 63"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.list"
+        },
+        "math": "A = \\{41, 43, 47, 53, 59, 61\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.comprehension-to-extension/L0/golden/1/multi-select",
+    "generator": "sets.comprehension-to-extension",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "extension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.c2e.select.even.3",
+      "params": {
+        "cond": "17 < x < 27"
+      }
+    },
+    "params": {
+      "kind": "even",
+      "numbers": [
+        23,
+        28,
+        26,
+        24,
+        22,
+        20,
+        25
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "23",
+          "correct": false,
+          "errorType": "set-property"
+        },
+        {
+          "display": "28",
+          "correct": false,
+          "errorType": "set-boundary"
+        },
+        {
+          "display": "26",
+          "correct": true
+        },
+        {
+          "display": "24",
+          "correct": true
+        },
+        {
+          "display": "22",
+          "correct": true
+        },
+        {
+          "display": "20",
+          "correct": true
+        },
+        {
+          "display": "25",
+          "correct": false,
+          "errorType": "set-property"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-property": {
+        "key": "hint.set-property"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.find.even",
+          "params": {
+            "cond": "17 < x < 27"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.list"
+        },
+        "math": "A = \\{18, 20, 22, 24, 26\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.comprehension-to-extension/L1/golden/1/multi-select",
+    "generator": "sets.comprehension-to-extension",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "extension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.c2e.select.even.2",
+      "params": {
+        "cond": "61 < x < 71"
+      }
+    },
+    "params": {
+      "kind": "even",
+      "numbers": [
+        65,
+        69,
+        70,
+        62,
+        64,
+        68,
+        72,
+        76
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "65",
+          "correct": false,
+          "errorType": "set-property"
+        },
+        {
+          "display": "69",
+          "correct": false,
+          "errorType": "set-property"
+        },
+        {
+          "display": "70",
+          "correct": true
+        },
+        {
+          "display": "62",
+          "correct": true
+        },
+        {
+          "display": "64",
+          "correct": true
+        },
+        {
+          "display": "68",
+          "correct": true
+        },
+        {
+          "display": "72",
+          "correct": false,
+          "errorType": "set-boundary"
+        },
+        {
+          "display": "76",
+          "correct": false,
+          "errorType": "set-finite-infinite"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-property": {
+        "key": "hint.set-property"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      },
+      "set-finite-infinite": {
+        "key": "hint.set-finite-infinite"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.find.even",
+          "params": {
+            "cond": "61 < x < 71"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.list"
+        },
+        "math": "A = \\{62, 64, 66, 68, 70\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.comprehension-to-extension/L2/golden/1/multi-select",
+    "generator": "sets.comprehension-to-extension",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "extension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.c2e.select.digit.2",
+      "params": {
+        "k": "298289"
+      }
+    },
+    "params": {
+      "kind": "digit",
+      "numbers": [
+        1,
+        8,
+        2,
+        3
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "1",
+          "correct": false,
+          "errorType": "set-digit-misread"
+        },
+        {
+          "display": "8",
+          "correct": true
+        },
+        {
+          "display": "2",
+          "correct": true
+        },
+        {
+          "display": "3",
+          "correct": false,
+          "errorType": "set-boundary"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-digit-misread": {
+        "key": "hint.set-digit-misread"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.find.digit",
+          "params": {
+            "k": "298289"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.list"
+        },
+        "math": "A = \\{2, 8, 9\\}"
+      }
+    ]
+  }
+]

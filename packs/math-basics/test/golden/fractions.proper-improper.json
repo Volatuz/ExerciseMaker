@@ -1,0 +1,1322 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "fractions.proper-improper/L0/golden/1/multi-select",
+    "generator": "fractions.proper-improper",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "proper-fractions",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.kind.select.proper.1"
+    },
+    "params": {
+      "kind": "proper",
+      "fractions": [
+        "2/7",
+        "9/5",
+        "7/10",
+        "4/6",
+        "10/7"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "2/7",
+          "math": "\\frac{2}{7}",
+          "correct": true
+        },
+        {
+          "display": "9/5",
+          "math": "\\frac{9}{5}",
+          "correct": false,
+          "errorType": "frac-kind-close"
+        },
+        {
+          "display": "7/10",
+          "math": "\\frac{7}{10}",
+          "correct": true
+        },
+        {
+          "display": "4/6",
+          "math": "\\frac{4}{6}",
+          "correct": true
+        },
+        {
+          "display": "10/7",
+          "math": "\\frac{10}{7}",
+          "correct": false,
+          "errorType": "frac-kind-inverted"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.kind"
+      },
+      "frac-kind-close": {
+        "key": "hint.frac-kind-close"
+      },
+      "frac-kind-inverted": {
+        "key": "hint.frac-kind-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.kind.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "frac.kind.step.proper"
+        },
+        "math": "\\frac{2}{7},\\quad \\frac{7}{10},\\quad \\frac{4}{6}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.proper-improper/L0/golden/2/multi-select",
+    "generator": "fractions.proper-improper",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "proper-fractions",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.kind.select.proper.1"
+    },
+    "params": {
+      "kind": "proper",
+      "fractions": [
+        "6/5",
+        "5/10",
+        "2/6",
+        "5/6",
+        "3/2"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "6/5",
+          "math": "\\frac{6}{5}",
+          "correct": false,
+          "errorType": "frac-kind-inverted"
+        },
+        {
+          "display": "5/10",
+          "math": "\\frac{5}{10}",
+          "correct": true
+        },
+        {
+          "display": "2/6",
+          "math": "\\frac{2}{6}",
+          "correct": true
+        },
+        {
+          "display": "5/6",
+          "math": "\\frac{5}{6}",
+          "correct": true
+        },
+        {
+          "display": "3/2",
+          "math": "\\frac{3}{2}",
+          "correct": false,
+          "errorType": "frac-kind-close"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.kind"
+      },
+      "frac-kind-inverted": {
+        "key": "hint.frac-kind-inverted"
+      },
+      "frac-kind-close": {
+        "key": "hint.frac-kind-close"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.kind.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "frac.kind.step.proper"
+        },
+        "math": "\\frac{5}{10},\\quad \\frac{2}{6},\\quad \\frac{5}{6}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.proper-improper/L0/golden/3/multi-select",
+    "generator": "fractions.proper-improper",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "proper-fractions",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.kind.select.improper.1"
+    },
+    "params": {
+      "kind": "improper",
+      "fractions": [
+        "2/3",
+        "10/8",
+        "3/2",
+        "2/7",
+        "7/10"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "2/3",
+          "math": "\\frac{2}{3}",
+          "correct": false,
+          "errorType": "frac-kind-inverted"
+        },
+        {
+          "display": "10/8",
+          "math": "\\frac{10}{8}",
+          "correct": true
+        },
+        {
+          "display": "3/2",
+          "math": "\\frac{3}{2}",
+          "correct": true
+        },
+        {
+          "display": "2/7",
+          "math": "\\frac{2}{7}",
+          "correct": false,
+          "errorType": "frac-kind-close"
+        },
+        {
+          "display": "7/10",
+          "math": "\\frac{7}{10}",
+          "correct": false,
+          "errorType": "frac-kind-close"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.kind"
+      },
+      "frac-kind-inverted": {
+        "key": "hint.frac-kind-inverted"
+      },
+      "frac-kind-close": {
+        "key": "hint.frac-kind-close"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.kind.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "frac.kind.step.improper"
+        },
+        "math": "\\frac{10}{8},\\quad \\frac{3}{2}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.proper-improper/L1/golden/1/multi-select",
+    "generator": "fractions.proper-improper",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "proper-fractions",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.kind.select.proper.3"
+    },
+    "params": {
+      "kind": "proper",
+      "fractions": [
+        "13/15",
+        "28/27",
+        "14/13",
+        "10/11",
+        "15/13",
+        "18/21"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "13/15",
+          "math": "\\frac{13}{15}",
+          "correct": true
+        },
+        {
+          "display": "28/27",
+          "math": "\\frac{28}{27}",
+          "correct": false,
+          "errorType": "frac-kind-close"
+        },
+        {
+          "display": "14/13",
+          "math": "\\frac{14}{13}",
+          "correct": false,
+          "errorType": "frac-kind-close"
+        },
+        {
+          "display": "10/11",
+          "math": "\\frac{10}{11}",
+          "correct": true
+        },
+        {
+          "display": "15/13",
+          "math": "\\frac{15}{13}",
+          "correct": false,
+          "errorType": "frac-kind-inverted"
+        },
+        {
+          "display": "18/21",
+          "math": "\\frac{18}{21}",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.kind"
+      },
+      "frac-kind-close": {
+        "key": "hint.frac-kind-close"
+      },
+      "frac-kind-inverted": {
+        "key": "hint.frac-kind-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.kind.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "frac.kind.step.proper"
+        },
+        "math": "\\frac{13}{15},\\quad \\frac{10}{11},\\quad \\frac{18}{21}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.proper-improper/L1/golden/2/multi-select",
+    "generator": "fractions.proper-improper",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "proper-fractions",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.kind.select.proper.2"
+    },
+    "params": {
+      "kind": "proper",
+      "fractions": [
+        "33/30",
+        "14/15",
+        "15/14",
+        "33/32",
+        "12/13",
+        "32/33"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "33/30",
+          "math": "\\frac{33}{30}",
+          "correct": false,
+          "errorType": "frac-kind-close"
+        },
+        {
+          "display": "14/15",
+          "math": "\\frac{14}{15}",
+          "correct": true
+        },
+        {
+          "display": "15/14",
+          "math": "\\frac{15}{14}",
+          "correct": false,
+          "errorType": "frac-kind-close"
+        },
+        {
+          "display": "33/32",
+          "math": "\\frac{33}{32}",
+          "correct": false,
+          "errorType": "frac-kind-inverted"
+        },
+        {
+          "display": "12/13",
+          "math": "\\frac{12}{13}",
+          "correct": true
+        },
+        {
+          "display": "32/33",
+          "math": "\\frac{32}{33}",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.kind"
+      },
+      "frac-kind-close": {
+        "key": "hint.frac-kind-close"
+      },
+      "frac-kind-inverted": {
+        "key": "hint.frac-kind-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.kind.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "frac.kind.step.proper"
+        },
+        "math": "\\frac{14}{15},\\quad \\frac{12}{13},\\quad \\frac{32}{33}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.proper-improper/L1/golden/3/multi-select",
+    "generator": "fractions.proper-improper",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "proper-fractions",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.kind.select.proper.3"
+    },
+    "params": {
+      "kind": "proper",
+      "fractions": [
+        "42/39",
+        "12/15",
+        "25/28",
+        "32/30",
+        "15/12",
+        "21/24"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "42/39",
+          "math": "\\frac{42}{39}",
+          "correct": false,
+          "errorType": "frac-kind-close"
+        },
+        {
+          "display": "12/15",
+          "math": "\\frac{12}{15}",
+          "correct": true
+        },
+        {
+          "display": "25/28",
+          "math": "\\frac{25}{28}",
+          "correct": true
+        },
+        {
+          "display": "32/30",
+          "math": "\\frac{32}{30}",
+          "correct": false,
+          "errorType": "frac-kind-close"
+        },
+        {
+          "display": "15/12",
+          "math": "\\frac{15}{12}",
+          "correct": false,
+          "errorType": "frac-kind-inverted"
+        },
+        {
+          "display": "21/24",
+          "math": "\\frac{21}{24}",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.kind"
+      },
+      "frac-kind-close": {
+        "key": "hint.frac-kind-close"
+      },
+      "frac-kind-inverted": {
+        "key": "hint.frac-kind-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.kind.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "frac.kind.step.proper"
+        },
+        "math": "\\frac{12}{15},\\quad \\frac{25}{28},\\quad \\frac{21}{24}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.proper-improper/L2/golden/1/multi-select",
+    "generator": "fractions.proper-improper",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "proper-fractions",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.kind.select.improper.1"
+    },
+    "params": {
+      "kind": "improper",
+      "fractions": [
+        "555/556",
+        "305/307",
+        "125/123",
+        "556/555",
+        "110/109",
+        "214/216"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "555/556",
+          "math": "\\frac{555}{556}",
+          "correct": false,
+          "errorType": "frac-kind-inverted"
+        },
+        {
+          "display": "305/307",
+          "math": "\\frac{305}{307}",
+          "correct": false,
+          "errorType": "frac-kind-close"
+        },
+        {
+          "display": "125/123",
+          "math": "\\frac{125}{123}",
+          "correct": true
+        },
+        {
+          "display": "556/555",
+          "math": "\\frac{556}{555}",
+          "correct": true
+        },
+        {
+          "display": "110/109",
+          "math": "\\frac{110}{109}",
+          "correct": true
+        },
+        {
+          "display": "214/216",
+          "math": "\\frac{214}{216}",
+          "correct": false,
+          "errorType": "frac-kind-close"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.kind"
+      },
+      "frac-kind-inverted": {
+        "key": "hint.frac-kind-inverted"
+      },
+      "frac-kind-close": {
+        "key": "hint.frac-kind-close"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.kind.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "frac.kind.step.improper"
+        },
+        "math": "\\frac{125}{123},\\quad \\frac{556}{555},\\quad \\frac{110}{109}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.proper-improper/L2/golden/2/multi-select",
+    "generator": "fractions.proper-improper",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "proper-fractions",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.kind.select.proper.2"
+    },
+    "params": {
+      "kind": "proper",
+      "fractions": [
+        "575/577",
+        "691/689",
+        "934/932",
+        "577/575",
+        "733/732",
+        "655/657"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "575/577",
+          "math": "\\frac{575}{577}",
+          "correct": true
+        },
+        {
+          "display": "691/689",
+          "math": "\\frac{691}{689}",
+          "correct": false,
+          "errorType": "frac-kind-close"
+        },
+        {
+          "display": "934/932",
+          "math": "\\frac{934}{932}",
+          "correct": false,
+          "errorType": "frac-kind-close"
+        },
+        {
+          "display": "577/575",
+          "math": "\\frac{577}{575}",
+          "correct": false,
+          "errorType": "frac-kind-inverted"
+        },
+        {
+          "display": "733/732",
+          "math": "\\frac{733}{732}",
+          "correct": false,
+          "errorType": "frac-kind-close"
+        },
+        {
+          "display": "655/657",
+          "math": "\\frac{655}{657}",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.kind"
+      },
+      "frac-kind-close": {
+        "key": "hint.frac-kind-close"
+      },
+      "frac-kind-inverted": {
+        "key": "hint.frac-kind-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.kind.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "frac.kind.step.proper"
+        },
+        "math": "\\frac{575}{577},\\quad \\frac{655}{657}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.proper-improper/L2/golden/3/multi-select",
+    "generator": "fractions.proper-improper",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "proper-fractions",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.kind.select.improper.3"
+    },
+    "params": {
+      "kind": "improper",
+      "fractions": [
+        "308/309",
+        "257/258",
+        "611/613",
+        "787/786",
+        "761/760",
+        "786/787"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "308/309",
+          "math": "\\frac{308}{309}",
+          "correct": false,
+          "errorType": "frac-kind-close"
+        },
+        {
+          "display": "257/258",
+          "math": "\\frac{257}{258}",
+          "correct": false,
+          "errorType": "frac-kind-close"
+        },
+        {
+          "display": "611/613",
+          "math": "\\frac{611}{613}",
+          "correct": false,
+          "errorType": "frac-kind-close"
+        },
+        {
+          "display": "787/786",
+          "math": "\\frac{787}{786}",
+          "correct": true
+        },
+        {
+          "display": "761/760",
+          "math": "\\frac{761}{760}",
+          "correct": true
+        },
+        {
+          "display": "786/787",
+          "math": "\\frac{786}{787}",
+          "correct": false,
+          "errorType": "frac-kind-inverted"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.kind"
+      },
+      "frac-kind-close": {
+        "key": "hint.frac-kind-close"
+      },
+      "frac-kind-inverted": {
+        "key": "hint.frac-kind-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.kind.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "frac.kind.step.improper"
+        },
+        "math": "\\frac{787}{786},\\quad \\frac{761}{760}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.proper-improper/L0/golden/1",
+    "generator": "fractions.proper-improper",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "choice",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "proper-fractions",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.kind.choice.proper.2"
+    },
+    "params": {
+      "kind": "proper",
+      "fractions": [
+        "1/8",
+        "8/1",
+        "6/4",
+        "11/9"
+      ]
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "1/8",
+      "display": "1/8",
+      "math": "\\frac{1}{8}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "8/1",
+        "math": "\\frac{8}{1}",
+        "errorType": "frac-kind-inverted"
+      },
+      {
+        "display": "6/4",
+        "math": "\\frac{6}{4}",
+        "errorType": "frac-kind-close"
+      },
+      {
+        "display": "11/9",
+        "math": "\\frac{11}{9}",
+        "errorType": "frac-kind-close"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.kind"
+      },
+      "frac-kind-inverted": {
+        "key": "hint.frac-kind-inverted"
+      },
+      "frac-kind-close": {
+        "key": "hint.frac-kind-close"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.kind.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "frac.kind.step.proper"
+        },
+        "math": "\\frac{1}{8}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.proper-improper/L1/golden/1",
+    "generator": "fractions.proper-improper",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "choice",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "proper-fractions",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.kind.choice.proper.1"
+    },
+    "params": {
+      "kind": "proper",
+      "fractions": [
+        "23/25",
+        "25/23",
+        "36/35",
+        "27/26"
+      ]
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "23/25",
+      "display": "23/25",
+      "math": "\\frac{23}{25}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "25/23",
+        "math": "\\frac{25}{23}",
+        "errorType": "frac-kind-inverted"
+      },
+      {
+        "display": "36/35",
+        "math": "\\frac{36}{35}",
+        "errorType": "frac-kind-close"
+      },
+      {
+        "display": "27/26",
+        "math": "\\frac{27}{26}",
+        "errorType": "frac-kind-close"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.kind"
+      },
+      "frac-kind-inverted": {
+        "key": "hint.frac-kind-inverted"
+      },
+      "frac-kind-close": {
+        "key": "hint.frac-kind-close"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.kind.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "frac.kind.step.proper"
+        },
+        "math": "\\frac{23}{25}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.proper-improper/L2/golden/1",
+    "generator": "fractions.proper-improper",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "choice",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "proper-fractions",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.kind.choice.improper.2"
+    },
+    "params": {
+      "kind": "improper",
+      "fractions": [
+        "585/584",
+        "584/585",
+        "567/569",
+        "111/112"
+      ]
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "585/584",
+      "display": "585/584",
+      "math": "\\frac{585}{584}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "584/585",
+        "math": "\\frac{584}{585}",
+        "errorType": "frac-kind-inverted"
+      },
+      {
+        "display": "567/569",
+        "math": "\\frac{567}{569}",
+        "errorType": "frac-kind-close"
+      },
+      {
+        "display": "111/112",
+        "math": "\\frac{111}{112}",
+        "errorType": "frac-kind-close"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.kind"
+      },
+      "frac-kind-inverted": {
+        "key": "hint.frac-kind-inverted"
+      },
+      "frac-kind-close": {
+        "key": "hint.frac-kind-close"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.kind.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "frac.kind.step.improper"
+        },
+        "math": "\\frac{585}{584}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.proper-improper/L0/golden/1/true-false",
+    "generator": "fractions.proper-improper",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "true-false",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "proper-fractions",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.kind.choice.proper.2"
+    },
+    "params": {
+      "kind": "proper",
+      "fractions": [
+        "1/8",
+        "8/1",
+        "6/4",
+        "11/9"
+      ]
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "1/8",
+      "display": "1/8",
+      "math": "\\frac{1}{8}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "8/1",
+        "math": "\\frac{8}{1}",
+        "errorType": "frac-kind-inverted"
+      },
+      {
+        "display": "6/4",
+        "math": "\\frac{6}{4}",
+        "errorType": "frac-kind-close"
+      },
+      {
+        "display": "11/9",
+        "math": "\\frac{11}{9}",
+        "errorType": "frac-kind-close"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.kind"
+      },
+      "frac-kind-inverted": {
+        "key": "hint.frac-kind-inverted"
+      },
+      "frac-kind-close": {
+        "key": "hint.frac-kind-close"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.kind.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "frac.kind.step.proper"
+        },
+        "math": "\\frac{1}{8}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.proper-improper/L1/golden/1/true-false",
+    "generator": "fractions.proper-improper",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "true-false",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "proper-fractions",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.kind.choice.proper.1"
+    },
+    "params": {
+      "kind": "proper",
+      "fractions": [
+        "23/25",
+        "25/23",
+        "36/35",
+        "27/26"
+      ]
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "23/25",
+      "display": "23/25",
+      "math": "\\frac{23}{25}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "25/23",
+        "math": "\\frac{25}{23}",
+        "errorType": "frac-kind-inverted"
+      },
+      {
+        "display": "36/35",
+        "math": "\\frac{36}{35}",
+        "errorType": "frac-kind-close"
+      },
+      {
+        "display": "27/26",
+        "math": "\\frac{27}{26}",
+        "errorType": "frac-kind-close"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.kind"
+      },
+      "frac-kind-inverted": {
+        "key": "hint.frac-kind-inverted"
+      },
+      "frac-kind-close": {
+        "key": "hint.frac-kind-close"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.kind.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "frac.kind.step.proper"
+        },
+        "math": "\\frac{23}{25}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.proper-improper/L2/golden/1/true-false",
+    "generator": "fractions.proper-improper",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "true-false",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "proper-fractions",
+      "improper-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.kind.choice.improper.2"
+    },
+    "params": {
+      "kind": "improper",
+      "fractions": [
+        "585/584",
+        "584/585",
+        "567/569",
+        "111/112"
+      ]
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "585/584",
+      "display": "585/584",
+      "math": "\\frac{585}{584}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "584/585",
+        "math": "\\frac{584}{585}",
+        "errorType": "frac-kind-inverted"
+      },
+      {
+        "display": "567/569",
+        "math": "\\frac{567}{569}",
+        "errorType": "frac-kind-close"
+      },
+      {
+        "display": "111/112",
+        "math": "\\frac{111}{112}",
+        "errorType": "frac-kind-close"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.kind"
+      },
+      "frac-kind-inverted": {
+        "key": "hint.frac-kind-inverted"
+      },
+      "frac-kind-close": {
+        "key": "hint.frac-kind-close"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.kind.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "frac.kind.step.improper"
+        },
+        "math": "\\frac{585}{584}"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1789 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "sets.cardinality/L0/golden/1/match",
+    "generator": "sets.cardinality",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "match",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "empty-set",
+      "unit-set",
+      "finite-set",
+      "infinite-set"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.class.match.3"
+    },
+    "params": {
+      "kind": "match",
+      "sets": [
+        "{x | odd, x > 28}",
+        "{x | nat, 13 < x < 19}",
+        "{x | nat, x + 17 = 21}",
+        "{x | nat, 29 < x < 30}"
+      ],
+      "classes": [
+        "infinite",
+        "finite",
+        "unit",
+        "empty"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "{x | odd, x > 28}",
+          "displayMessage": {
+            "key": "set.desc.odd",
+            "params": {
+              "cond": "x > 28"
+            }
+          }
+        },
+        {
+          "display": "{x | nat, 13 < x < 19}",
+          "displayMessage": {
+            "key": "set.desc.nat",
+            "params": {
+              "cond": "13 < x < 19"
+            }
+          }
+        },
+        {
+          "display": "{x | nat, x + 17 = 21}",
+          "displayMessage": {
+            "key": "set.desc.nat",
+            "params": {
+              "cond": "x + 17 = 21"
+            }
+          }
+        },
+        {
+          "display": "{x | nat, 29 < x < 30}",
+          "displayMessage": {
+            "key": "set.desc.nat",
+            "params": {
+              "cond": "29 < x < 30"
+            }
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "empty",
+          "displayMessage": {
+            "key": "set.class.empty"
+          }
+        },
+        {
+          "display": "unit",
+          "displayMessage": {
+            "key": "set.class.unit"
+          }
+        },
+        {
+          "display": "finite",
+          "displayMessage": {
+            "key": "set.class.finite"
+          }
+        },
+        {
+          "display": "infinite",
+          "displayMessage": {
+            "key": "set.class.infinite"
+          }
+        }
+      ],
+      "pairs": [
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.class"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.class.odd",
+          "params": {
+            "cond": "x > 28",
+            "cls": "infinite"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.nat",
+          "params": {
+            "cond": "13 < x < 19",
+            "cls": "finite"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.nat",
+          "params": {
+            "cond": "x + 17 = 21",
+            "cls": "unit"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.nat",
+          "params": {
+            "cond": "29 < x < 30",
+            "cls": "empty"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.cardinality/L0/golden/2/match",
+    "generator": "sets.cardinality",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 3,
+    "format": "match",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "empty-set",
+      "unit-set",
+      "finite-set",
+      "infinite-set"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.class.match.1"
+    },
+    "params": {
+      "kind": "match",
+      "sets": [
+        "{x | odd, x > 16}",
+        "{x | nat, x + 6 = 14}",
+        "{x | nat, 4 < x < 14}",
+        "{x | nat, x + 15 = 10}"
+      ],
+      "classes": [
+        "infinite",
+        "unit",
+        "finite",
+        "empty"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "{x | odd, x > 16}",
+          "displayMessage": {
+            "key": "set.desc.odd",
+            "params": {
+              "cond": "x > 16"
+            }
+          }
+        },
+        {
+          "display": "{x | nat, x + 6 = 14}",
+          "displayMessage": {
+            "key": "set.desc.nat",
+            "params": {
+              "cond": "x + 6 = 14"
+            }
+          }
+        },
+        {
+          "display": "{x | nat, 4 < x < 14}",
+          "displayMessage": {
+            "key": "set.desc.nat",
+            "params": {
+              "cond": "4 < x < 14"
+            }
+          }
+        },
+        {
+          "display": "{x | nat, x + 15 = 10}",
+          "displayMessage": {
+            "key": "set.desc.nat",
+            "params": {
+              "cond": "x + 15 = 10"
+            }
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "empty",
+          "displayMessage": {
+            "key": "set.class.empty"
+          }
+        },
+        {
+          "display": "unit",
+          "displayMessage": {
+            "key": "set.class.unit"
+          }
+        },
+        {
+          "display": "finite",
+          "displayMessage": {
+            "key": "set.class.finite"
+          }
+        },
+        {
+          "display": "infinite",
+          "displayMessage": {
+            "key": "set.class.infinite"
+          }
+        }
+      ],
+      "pairs": [
+        3,
+        1,
+        2,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.class"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.class.odd",
+          "params": {
+            "cond": "x > 16",
+            "cls": "infinite"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.nat",
+          "params": {
+            "cond": "x + 6 = 14",
+            "cls": "unit"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.nat",
+          "params": {
+            "cond": "4 < x < 14",
+            "cls": "finite"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.nat",
+          "params": {
+            "cond": "x + 15 = 10",
+            "cls": "empty"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.cardinality/L0/golden/3/match",
+    "generator": "sets.cardinality",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 3,
+    "format": "match",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "empty-set",
+      "unit-set",
+      "finite-set",
+      "infinite-set"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.class.match.3"
+    },
+    "params": {
+      "kind": "match",
+      "sets": [
+        "{x | nat, x + 17 = 27}",
+        "{x | nat, 18 < x < 25}",
+        "{x | even, x ≥ 43}",
+        "{x | nat, 32 < x < 33}"
+      ],
+      "classes": [
+        "unit",
+        "finite",
+        "infinite",
+        "empty"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "{x | nat, x + 17 = 27}",
+          "displayMessage": {
+            "key": "set.desc.nat",
+            "params": {
+              "cond": "x + 17 = 27"
+            }
+          }
+        },
+        {
+          "display": "{x | nat, 18 < x < 25}",
+          "displayMessage": {
+            "key": "set.desc.nat",
+            "params": {
+              "cond": "18 < x < 25"
+            }
+          }
+        },
+        {
+          "display": "{x | even, x ≥ 43}",
+          "displayMessage": {
+            "key": "set.desc.even",
+            "params": {
+              "cond": "x ≥ 43"
+            }
+          }
+        },
+        {
+          "display": "{x | nat, 32 < x < 33}",
+          "displayMessage": {
+            "key": "set.desc.nat",
+            "params": {
+              "cond": "32 < x < 33"
+            }
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "empty",
+          "displayMessage": {
+            "key": "set.class.empty"
+          }
+        },
+        {
+          "display": "unit",
+          "displayMessage": {
+            "key": "set.class.unit"
+          }
+        },
+        {
+          "display": "finite",
+          "displayMessage": {
+            "key": "set.class.finite"
+          }
+        },
+        {
+          "display": "infinite",
+          "displayMessage": {
+            "key": "set.class.infinite"
+          }
+        }
+      ],
+      "pairs": [
+        1,
+        2,
+        3,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.class"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.class.nat",
+          "params": {
+            "cond": "x + 17 = 27",
+            "cls": "unit"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.nat",
+          "params": {
+            "cond": "18 < x < 25",
+            "cls": "finite"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.even",
+          "params": {
+            "cond": "x ≥ 43",
+            "cls": "infinite"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.nat",
+          "params": {
+            "cond": "32 < x < 33",
+            "cls": "empty"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.cardinality/L1/golden/1/match",
+    "generator": "sets.cardinality",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "match",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "empty-set",
+      "unit-set",
+      "finite-set",
+      "infinite-set"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.class.match.2"
+    },
+    "params": {
+      "kind": "match",
+      "sets": [
+        "{x | multiple 8, 5 < x < 45}",
+        "{x | odd, x > 12}",
+        "{x | evenprime}",
+        "{x | prime, 67 < x < 71}"
+      ],
+      "classes": [
+        "finite",
+        "infinite",
+        "unit",
+        "empty"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "{x | multiple 8, 5 < x < 45}",
+          "displayMessage": {
+            "key": "set.desc.multiple",
+            "params": {
+              "cond": "5 < x < 45",
+              "k": "8"
+            }
+          }
+        },
+        {
+          "display": "{x | odd, x > 12}",
+          "displayMessage": {
+            "key": "set.desc.odd",
+            "params": {
+              "cond": "x > 12"
+            }
+          }
+        },
+        {
+          "display": "{x | evenprime}",
+          "displayMessage": {
+            "key": "set.desc.evenprime",
+            "params": {}
+          }
+        },
+        {
+          "display": "{x | prime, 67 < x < 71}",
+          "displayMessage": {
+            "key": "set.desc.prime",
+            "params": {
+              "cond": "67 < x < 71"
+            }
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "empty",
+          "displayMessage": {
+            "key": "set.class.empty"
+          }
+        },
+        {
+          "display": "unit",
+          "displayMessage": {
+            "key": "set.class.unit"
+          }
+        },
+        {
+          "display": "finite",
+          "displayMessage": {
+            "key": "set.class.finite"
+          }
+        },
+        {
+          "display": "infinite",
+          "displayMessage": {
+            "key": "set.class.infinite"
+          }
+        }
+      ],
+      "pairs": [
+        2,
+        3,
+        1,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.class"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.class.multiple",
+          "params": {
+            "cond": "5 < x < 45",
+            "k": "8",
+            "cls": "finite"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.odd",
+          "params": {
+            "cond": "x > 12",
+            "cls": "infinite"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.evenprime",
+          "params": {
+            "cls": "unit"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.prime",
+          "params": {
+            "cond": "67 < x < 71",
+            "cls": "empty"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.cardinality/L1/golden/2/match",
+    "generator": "sets.cardinality",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 3,
+    "format": "match",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "empty-set",
+      "unit-set",
+      "finite-set",
+      "infinite-set"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.class.match.2"
+    },
+    "params": {
+      "kind": "match",
+      "sets": [
+        "{x | multiple 15, 76 < x < 166}",
+        "{x | square, 74 ≤ x ≤ 94}",
+        "{x | multiple 5, x > 23}",
+        "{x | multiple 12, 60 < x < 72}"
+      ],
+      "classes": [
+        "finite",
+        "unit",
+        "infinite",
+        "empty"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "{x | multiple 15, 76 < x < 166}",
+          "displayMessage": {
+            "key": "set.desc.multiple",
+            "params": {
+              "cond": "76 < x < 166",
+              "k": "15"
+            }
+          }
+        },
+        {
+          "display": "{x | square, 74 ≤ x ≤ 94}",
+          "displayMessage": {
+            "key": "set.desc.square",
+            "params": {
+              "cond": "74 ≤ x ≤ 94"
+            }
+          }
+        },
+        {
+          "display": "{x | multiple 5, x > 23}",
+          "displayMessage": {
+            "key": "set.desc.multiple",
+            "params": {
+              "cond": "x > 23",
+              "k": "5"
+            }
+          }
+        },
+        {
+          "display": "{x | multiple 12, 60 < x < 72}",
+          "displayMessage": {
+            "key": "set.desc.multiple",
+            "params": {
+              "cond": "60 < x < 72",
+              "k": "12"
+            }
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "empty",
+          "displayMessage": {
+            "key": "set.class.empty"
+          }
+        },
+        {
+          "display": "unit",
+          "displayMessage": {
+            "key": "set.class.unit"
+          }
+        },
+        {
+          "display": "finite",
+          "displayMessage": {
+            "key": "set.class.finite"
+          }
+        },
+        {
+          "display": "infinite",
+          "displayMessage": {
+            "key": "set.class.infinite"
+          }
+        }
+      ],
+      "pairs": [
+        2,
+        1,
+        3,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.class"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.class.multiple",
+          "params": {
+            "cond": "76 < x < 166",
+            "k": "15",
+            "cls": "finite"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.square",
+          "params": {
+            "cond": "74 ≤ x ≤ 94",
+            "cls": "unit"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.multiple",
+          "params": {
+            "cond": "x > 23",
+            "k": "5",
+            "cls": "infinite"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.multiple",
+          "params": {
+            "cond": "60 < x < 72",
+            "k": "12",
+            "cls": "empty"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.cardinality/L1/golden/3/match",
+    "generator": "sets.cardinality",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 3,
+    "format": "match",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "empty-set",
+      "unit-set",
+      "finite-set",
+      "infinite-set"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.class.match.1"
+    },
+    "params": {
+      "kind": "match",
+      "sets": [
+        "{x | multiple 7, x > 16}",
+        "{x | evenprime}",
+        "{x | prime, 37 < x < 41}",
+        "{x | divisor 18}"
+      ],
+      "classes": [
+        "infinite",
+        "unit",
+        "empty",
+        "finite"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "{x | multiple 7, x > 16}",
+          "displayMessage": {
+            "key": "set.desc.multiple",
+            "params": {
+              "cond": "x > 16",
+              "k": "7"
+            }
+          }
+        },
+        {
+          "display": "{x | evenprime}",
+          "displayMessage": {
+            "key": "set.desc.evenprime",
+            "params": {}
+          }
+        },
+        {
+          "display": "{x | prime, 37 < x < 41}",
+          "displayMessage": {
+            "key": "set.desc.prime",
+            "params": {
+              "cond": "37 < x < 41"
+            }
+          }
+        },
+        {
+          "display": "{x | divisor 18}",
+          "displayMessage": {
+            "key": "set.desc.divisor",
+            "params": {
+              "k": "18"
+            }
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "empty",
+          "displayMessage": {
+            "key": "set.class.empty"
+          }
+        },
+        {
+          "display": "unit",
+          "displayMessage": {
+            "key": "set.class.unit"
+          }
+        },
+        {
+          "display": "finite",
+          "displayMessage": {
+            "key": "set.class.finite"
+          }
+        },
+        {
+          "display": "infinite",
+          "displayMessage": {
+            "key": "set.class.infinite"
+          }
+        }
+      ],
+      "pairs": [
+        3,
+        1,
+        0,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.class"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.class.multiple",
+          "params": {
+            "cond": "x > 16",
+            "k": "7",
+            "cls": "infinite"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.evenprime",
+          "params": {
+            "cls": "unit"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.prime",
+          "params": {
+            "cond": "37 < x < 41",
+            "cls": "empty"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.divisor",
+          "params": {
+            "k": "18",
+            "cls": "finite"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.cardinality/L2/golden/1/match",
+    "generator": "sets.cardinality",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "match",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "empty-set",
+      "unit-set",
+      "finite-set",
+      "infinite-set"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.class.match.3"
+    },
+    "params": {
+      "kind": "match",
+      "sets": [
+        "{x | multiple 21, 132 ≤ x ≤ 152}",
+        "{x | prime, 307 < x < 311}",
+        "{x | prime, x < 140}",
+        "{x | square, x ≥ 3804}"
+      ],
+      "classes": [
+        "unit",
+        "empty",
+        "finite",
+        "infinite"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "{x | multiple 21, 132 ≤ x ≤ 152}",
+          "displayMessage": {
+            "key": "set.desc.multiple",
+            "params": {
+              "cond": "132 ≤ x ≤ 152",
+              "k": "21"
+            }
+          }
+        },
+        {
+          "display": "{x | prime, 307 < x < 311}",
+          "displayMessage": {
+            "key": "set.desc.prime",
+            "params": {
+              "cond": "307 < x < 311"
+            }
+          }
+        },
+        {
+          "display": "{x | prime, x < 140}",
+          "displayMessage": {
+            "key": "set.desc.prime",
+            "params": {
+              "cond": "x < 140"
+            }
+          }
+        },
+        {
+          "display": "{x | square, x ≥ 3804}",
+          "displayMessage": {
+            "key": "set.desc.square",
+            "params": {
+              "cond": "x ≥ 3804"
+            }
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "empty",
+          "displayMessage": {
+            "key": "set.class.empty"
+          }
+        },
+        {
+          "display": "unit",
+          "displayMessage": {
+            "key": "set.class.unit"
+          }
+        },
+        {
+          "display": "finite",
+          "displayMessage": {
+            "key": "set.class.finite"
+          }
+        },
+        {
+          "display": "infinite",
+          "displayMessage": {
+            "key": "set.class.infinite"
+          }
+        }
+      ],
+      "pairs": [
+        1,
+        0,
+        2,
+        3
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.class"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.class.multiple",
+          "params": {
+            "cond": "132 ≤ x ≤ 152",
+            "k": "21",
+            "cls": "unit"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.prime",
+          "params": {
+            "cond": "307 < x < 311",
+            "cls": "empty"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.prime",
+          "params": {
+            "cond": "x < 140",
+            "cls": "finite"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.square",
+          "params": {
+            "cond": "x ≥ 3804",
+            "cls": "infinite"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.cardinality/L2/golden/2/match",
+    "generator": "sets.cardinality",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 3,
+    "format": "match",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "empty-set",
+      "unit-set",
+      "finite-set",
+      "infinite-set"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.class.match.3"
+    },
+    "params": {
+      "kind": "match",
+      "sets": [
+        "{x | multiple 5, 26 ≤ x ≤ 171}",
+        "{x | nat, 164 < x < 165}",
+        "{x | square, x ≥ 1539}",
+        "{x | divisor 1}"
+      ],
+      "classes": [
+        "finite",
+        "empty",
+        "infinite",
+        "unit"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "{x | multiple 5, 26 ≤ x ≤ 171}",
+          "displayMessage": {
+            "key": "set.desc.multiple",
+            "params": {
+              "cond": "26 ≤ x ≤ 171",
+              "k": "5"
+            }
+          }
+        },
+        {
+          "display": "{x | nat, 164 < x < 165}",
+          "displayMessage": {
+            "key": "set.desc.nat",
+            "params": {
+              "cond": "164 < x < 165"
+            }
+          }
+        },
+        {
+          "display": "{x | square, x ≥ 1539}",
+          "displayMessage": {
+            "key": "set.desc.square",
+            "params": {
+              "cond": "x ≥ 1539"
+            }
+          }
+        },
+        {
+          "display": "{x | divisor 1}",
+          "displayMessage": {
+            "key": "set.desc.divisor",
+            "params": {
+              "k": "1"
+            }
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "empty",
+          "displayMessage": {
+            "key": "set.class.empty"
+          }
+        },
+        {
+          "display": "unit",
+          "displayMessage": {
+            "key": "set.class.unit"
+          }
+        },
+        {
+          "display": "finite",
+          "displayMessage": {
+            "key": "set.class.finite"
+          }
+        },
+        {
+          "display": "infinite",
+          "displayMessage": {
+            "key": "set.class.infinite"
+          }
+        }
+      ],
+      "pairs": [
+        2,
+        0,
+        3,
+        1
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.class"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.class.multiple",
+          "params": {
+            "cond": "26 ≤ x ≤ 171",
+            "k": "5",
+            "cls": "finite"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.nat",
+          "params": {
+            "cond": "164 < x < 165",
+            "cls": "empty"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.square",
+          "params": {
+            "cond": "x ≥ 1539",
+            "cls": "infinite"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.divisor",
+          "params": {
+            "k": "1",
+            "cls": "unit"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.cardinality/L2/golden/3/match",
+    "generator": "sets.cardinality",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 3,
+    "format": "match",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "empty-set",
+      "unit-set",
+      "finite-set",
+      "infinite-set"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.class.match.2"
+    },
+    "params": {
+      "kind": "match",
+      "sets": [
+        "{x | divisor 1}",
+        "{x | multiple 6, x > 6558}",
+        "{x | multiple 14, 85 ≤ x ≤ 97}",
+        "{x | even, 3 ≤ x ≤ 6000}"
+      ],
+      "classes": [
+        "unit",
+        "infinite",
+        "empty",
+        "finite"
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "{x | divisor 1}",
+          "displayMessage": {
+            "key": "set.desc.divisor",
+            "params": {
+              "k": "1"
+            }
+          }
+        },
+        {
+          "display": "{x | multiple 6, x > 6558}",
+          "displayMessage": {
+            "key": "set.desc.multiple",
+            "params": {
+              "cond": "x > 6558",
+              "k": "6"
+            }
+          }
+        },
+        {
+          "display": "{x | multiple 14, 85 ≤ x ≤ 97}",
+          "displayMessage": {
+            "key": "set.desc.multiple",
+            "params": {
+              "cond": "85 ≤ x ≤ 97",
+              "k": "14"
+            }
+          }
+        },
+        {
+          "display": "{x | even, 3 ≤ x ≤ 6000}",
+          "displayMessage": {
+            "key": "set.desc.even",
+            "params": {
+              "cond": "3 ≤ x ≤ 6000"
+            }
+          }
+        }
+      ],
+      "right": [
+        {
+          "display": "empty",
+          "displayMessage": {
+            "key": "set.class.empty"
+          }
+        },
+        {
+          "display": "unit",
+          "displayMessage": {
+            "key": "set.class.unit"
+          }
+        },
+        {
+          "display": "finite",
+          "displayMessage": {
+            "key": "set.class.finite"
+          }
+        },
+        {
+          "display": "infinite",
+          "displayMessage": {
+            "key": "set.class.infinite"
+          }
+        }
+      ],
+      "pairs": [
+        1,
+        3,
+        0,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.class"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.class.divisor",
+          "params": {
+            "k": "1",
+            "cls": "unit"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.multiple",
+          "params": {
+            "cond": "x > 6558",
+            "k": "6",
+            "cls": "infinite"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.multiple",
+          "params": {
+            "cond": "85 ≤ x ≤ 97",
+            "k": "14",
+            "cls": "empty"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.class.even",
+          "params": {
+            "cond": "3 ≤ x ≤ 6000",
+            "cls": "finite"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.cardinality/L0/golden/1/multi-select",
+    "generator": "sets.cardinality",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "empty-set",
+      "unit-set",
+      "finite-set",
+      "infinite-set"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.class.select.infinite.2"
+    },
+    "params": {
+      "kind": "infinite",
+      "sets": [
+        "{x | nat, x + 10 = 11}",
+        "{x | odd, x > 50}",
+        "{x | even, 29 < x < 38}",
+        "{x | odd, x ≥ 9}",
+        "{x | nat, 42 < x < 43}"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "{x | nat, x + 10 = 11}",
+          "displayMessage": {
+            "key": "set.desc.nat",
+            "params": {
+              "cond": "x + 10 = 11"
+            }
+          },
+          "correct": false,
+          "errorType": "set-is-unit"
+        },
+        {
+          "display": "{x | odd, x > 50}",
+          "displayMessage": {
+            "key": "set.desc.odd",
+            "params": {
+              "cond": "x > 50"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "{x | even, 29 < x < 38}",
+          "displayMessage": {
+            "key": "set.desc.even",
+            "params": {
+              "cond": "29 < x < 38"
+            }
+          },
+          "correct": false,
+          "errorType": "set-is-finite"
+        },
+        {
+          "display": "{x | odd, x ≥ 9}",
+          "displayMessage": {
+            "key": "set.desc.odd",
+            "params": {
+              "cond": "x ≥ 9"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "{x | nat, 42 < x < 43}",
+          "displayMessage": {
+            "key": "set.desc.nat",
+            "params": {
+              "cond": "42 < x < 43"
+            }
+          },
+          "correct": false,
+          "errorType": "set-is-empty"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.class"
+      },
+      "set-is-unit": {
+        "key": "hint.set-is-unit"
+      },
+      "set-is-finite": {
+        "key": "hint.set-is-finite"
+      },
+      "set-is-empty": {
+        "key": "hint.set-is-empty"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.which.infinite"
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.cardinality/L1/golden/1/multi-select",
+    "generator": "sets.cardinality",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "empty-set",
+      "unit-set",
+      "finite-set",
+      "infinite-set"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.class.select.infinite.2"
+    },
+    "params": {
+      "kind": "infinite",
+      "sets": [
+        "{x | multiple 12, 27 ≤ x ≤ 75}",
+        "{x | square, x > 5}",
+        "{x | multiple 15, x > 18}",
+        "{x | multiple 10, 60 < x < 70}",
+        "{x | multiple 11, 55 < x < 66}",
+        "{x | square, 13 ≤ x ≤ 21}"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "{x | multiple 12, 27 ≤ x ≤ 75}",
+          "displayMessage": {
+            "key": "set.desc.multiple",
+            "params": {
+              "cond": "27 ≤ x ≤ 75",
+              "k": "12"
+            }
+          },
+          "correct": false,
+          "errorType": "set-is-finite"
+        },
+        {
+          "display": "{x | square, x > 5}",
+          "displayMessage": {
+            "key": "set.desc.square",
+            "params": {
+              "cond": "x > 5"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "{x | multiple 15, x > 18}",
+          "displayMessage": {
+            "key": "set.desc.multiple",
+            "params": {
+              "cond": "x > 18",
+              "k": "15"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "{x | multiple 10, 60 < x < 70}",
+          "displayMessage": {
+            "key": "set.desc.multiple",
+            "params": {
+              "cond": "60 < x < 70",
+              "k": "10"
+            }
+          },
+          "correct": false,
+          "errorType": "set-is-empty"
+        },
+        {
+          "display": "{x | multiple 11, 55 < x < 66}",
+          "displayMessage": {
+            "key": "set.desc.multiple",
+            "params": {
+              "cond": "55 < x < 66",
+              "k": "11"
+            }
+          },
+          "correct": false,
+          "errorType": "set-is-empty"
+        },
+        {
+          "display": "{x | square, 13 ≤ x ≤ 21}",
+          "displayMessage": {
+            "key": "set.desc.square",
+            "params": {
+              "cond": "13 ≤ x ≤ 21"
+            }
+          },
+          "correct": false,
+          "errorType": "set-is-unit"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.class"
+      },
+      "set-is-finite": {
+        "key": "hint.set-is-finite"
+      },
+      "set-is-empty": {
+        "key": "hint.set-is-empty"
+      },
+      "set-is-unit": {
+        "key": "hint.set-is-unit"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.which.infinite"
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.cardinality/L2/golden/1/multi-select",
+    "generator": "sets.cardinality",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "empty-set",
+      "unit-set",
+      "finite-set",
+      "infinite-set"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.class.select.infinite.1"
+    },
+    "params": {
+      "kind": "infinite",
+      "sets": [
+        "{x | multiple 21, 64 ≤ x ≤ 83}",
+        "{x | prime, 257 < x < 263}",
+        "{x | prime, 78 < x < 82}",
+        "{x | square, x > 9540}",
+        "{x | square, x > 3039}",
+        "{x | digit 231083}"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "{x | multiple 21, 64 ≤ x ≤ 83}",
+          "displayMessage": {
+            "key": "set.desc.multiple",
+            "params": {
+              "cond": "64 ≤ x ≤ 83",
+              "k": "21"
+            }
+          },
+          "correct": false,
+          "errorType": "set-is-empty"
+        },
+        {
+          "display": "{x | prime, 257 < x < 263}",
+          "displayMessage": {
+            "key": "set.desc.prime",
+            "params": {
+              "cond": "257 < x < 263"
+            }
+          },
+          "correct": false,
+          "errorType": "set-is-empty"
+        },
+        {
+          "display": "{x | prime, 78 < x < 82}",
+          "displayMessage": {
+            "key": "set.desc.prime",
+            "params": {
+              "cond": "78 < x < 82"
+            }
+          },
+          "correct": false,
+          "errorType": "set-is-unit"
+        },
+        {
+          "display": "{x | square, x > 9540}",
+          "displayMessage": {
+            "key": "set.desc.square",
+            "params": {
+              "cond": "x > 9540"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "{x | square, x > 3039}",
+          "displayMessage": {
+            "key": "set.desc.square",
+            "params": {
+              "cond": "x > 3039"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "{x | digit 231083}",
+          "displayMessage": {
+            "key": "set.desc.digit",
+            "params": {
+              "k": "231083"
+            }
+          },
+          "correct": false,
+          "errorType": "set-is-finite"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.class"
+      },
+      "set-is-empty": {
+        "key": "hint.set-is-empty"
+      },
+      "set-is-unit": {
+        "key": "hint.set-is-unit"
+      },
+      "set-is-finite": {
+        "key": "hint.set-is-finite"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.which.infinite"
+        }
+      }
+    ]
+  }
+]

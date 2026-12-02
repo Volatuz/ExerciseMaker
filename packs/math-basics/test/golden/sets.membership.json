@@ -1,0 +1,1177 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "sets.membership/L0/golden/1/multi-select",
+    "generator": "sets.membership",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.relations",
+    "tags": [
+      "sets",
+      "membership",
+      "element-of"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.member.select.1"
+    },
+    "math": "A = \\{2, 9, 11, 12, 14, 18, 22\\}",
+    "params": {
+      "sets": {
+        "A": [
+          2,
+          9,
+          11,
+          12,
+          14,
+          18,
+          22
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "22 ∈ A",
+          "math": "22 \\in A",
+          "correct": true
+        },
+        {
+          "display": "11 ∈ A",
+          "math": "11 \\in A",
+          "correct": true
+        },
+        {
+          "display": "2 ∈ A",
+          "math": "2 \\in A",
+          "correct": true
+        },
+        {
+          "display": "2 ∉ A",
+          "math": "2 \\notin A",
+          "correct": false,
+          "errorType": "set-is-member"
+        },
+        {
+          "display": "18 ∉ A",
+          "math": "18 \\notin A",
+          "correct": false,
+          "errorType": "set-is-member"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.member"
+      },
+      "set-is-member": {
+        "key": "hint.set-is-member"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.member"
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "22 \\in A"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "11 \\in A"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "2 \\in A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "2 \\notin A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "18 \\notin A"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.membership/L0/golden/2/multi-select",
+    "generator": "sets.membership",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.relations",
+    "tags": [
+      "sets",
+      "membership",
+      "element-of"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.member.select.3"
+    },
+    "math": "A = \\{2, 8, 11, 15, 17, 21, 29\\}",
+    "params": {
+      "sets": {
+        "A": [
+          2,
+          8,
+          11,
+          15,
+          17,
+          21,
+          29
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "8 ∉ A",
+          "math": "8 \\notin A",
+          "correct": false,
+          "errorType": "set-is-member"
+        },
+        {
+          "display": "28 ∈ A",
+          "math": "28 \\in A",
+          "correct": false,
+          "errorType": "set-not-member"
+        },
+        {
+          "display": "28 ∉ A",
+          "math": "28 \\notin A",
+          "correct": true
+        },
+        {
+          "display": "29 ∈ A",
+          "math": "29 \\in A",
+          "correct": true
+        },
+        {
+          "display": "2 ∈ A",
+          "math": "2 \\in A",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.member"
+      },
+      "set-is-member": {
+        "key": "hint.set-is-member"
+      },
+      "set-not-member": {
+        "key": "hint.set-not-member"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.member"
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "8 \\notin A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "28 \\in A"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "28 \\notin A"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "29 \\in A"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "2 \\in A"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.membership/L0/golden/3/multi-select",
+    "generator": "sets.membership",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.relations",
+    "tags": [
+      "sets",
+      "membership",
+      "element-of"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.member.select.1"
+    },
+    "math": "A = \\{5, 13, 18, 19, 24\\}",
+    "params": {
+      "sets": {
+        "A": [
+          5,
+          13,
+          18,
+          19,
+          24
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "19 ∉ A",
+          "math": "19 \\notin A",
+          "correct": false,
+          "errorType": "set-is-member"
+        },
+        {
+          "display": "19 ∈ A",
+          "math": "19 \\in A",
+          "correct": true
+        },
+        {
+          "display": "24 ∈ A",
+          "math": "24 \\in A",
+          "correct": true
+        },
+        {
+          "display": "13 ∈ A",
+          "math": "13 \\in A",
+          "correct": true
+        },
+        {
+          "display": "30 ∈ A",
+          "math": "30 \\in A",
+          "correct": false,
+          "errorType": "set-not-member"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.member"
+      },
+      "set-is-member": {
+        "key": "hint.set-is-member"
+      },
+      "set-not-member": {
+        "key": "hint.set-not-member"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.member"
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "19 \\notin A"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "19 \\in A"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "24 \\in A"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "13 \\in A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "30 \\in A"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.membership/L1/golden/1/multi-select",
+    "generator": "sets.membership",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.relations",
+    "tags": [
+      "sets",
+      "membership",
+      "element-of"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.member.select.1"
+    },
+    "math": "A = \\{21, 23, 25, 34, 41\\},\\quad B = \\{21, 33, 34, 46, 48, 50\\}",
+    "params": {
+      "sets": {
+        "A": [
+          21,
+          23,
+          25,
+          34,
+          41
+        ],
+        "B": [
+          21,
+          33,
+          34,
+          46,
+          48,
+          50
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "34 ∈ B",
+          "math": "34 \\in B",
+          "correct": true
+        },
+        {
+          "display": "46 ∈ B",
+          "math": "46 \\in B",
+          "correct": true
+        },
+        {
+          "display": "25 ∉ A",
+          "math": "25 \\notin A",
+          "correct": false,
+          "errorType": "set-is-member"
+        },
+        {
+          "display": "34 ∈ A",
+          "math": "34 \\in A",
+          "correct": true
+        },
+        {
+          "display": "50 ∉ B",
+          "math": "50 \\notin B",
+          "correct": false,
+          "errorType": "set-is-member"
+        },
+        {
+          "display": "41 ∈ B",
+          "math": "41 \\in B",
+          "correct": false,
+          "errorType": "set-other-set"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.member"
+      },
+      "set-is-member": {
+        "key": "hint.set-is-member"
+      },
+      "set-other-set": {
+        "key": "hint.set-other-set"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.member"
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "34 \\in B"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "46 \\in B"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "25 \\notin A"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "34 \\in A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "50 \\notin B"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "41 \\in B"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.membership/L1/golden/2/multi-select",
+    "generator": "sets.membership",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.relations",
+    "tags": [
+      "sets",
+      "membership",
+      "element-of"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.member.select.3"
+    },
+    "math": "A = \\{8, 9, 16, 18, 25, 45\\},\\quad B = \\{9, 22, 23, 25, 28\\}",
+    "params": {
+      "sets": {
+        "A": [
+          8,
+          9,
+          16,
+          18,
+          25,
+          45
+        ],
+        "B": [
+          9,
+          22,
+          23,
+          25,
+          28
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "9 ∉ B",
+          "math": "9 \\notin B",
+          "correct": false,
+          "errorType": "set-is-member"
+        },
+        {
+          "display": "22 ∉ A",
+          "math": "22 \\notin A",
+          "correct": true
+        },
+        {
+          "display": "22 ∈ A",
+          "math": "22 \\in A",
+          "correct": false,
+          "errorType": "set-other-set"
+        },
+        {
+          "display": "8 ∉ B",
+          "math": "8 \\notin B",
+          "correct": true
+        },
+        {
+          "display": "42 ∈ B",
+          "math": "42 \\in B",
+          "correct": false,
+          "errorType": "set-not-member"
+        },
+        {
+          "display": "45 ∈ A",
+          "math": "45 \\in A",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.member"
+      },
+      "set-is-member": {
+        "key": "hint.set-is-member"
+      },
+      "set-other-set": {
+        "key": "hint.set-other-set"
+      },
+      "set-not-member": {
+        "key": "hint.set-not-member"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.member"
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "9 \\notin B"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "22 \\notin A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "22 \\in A"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "8 \\notin B"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "42 \\in B"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "45 \\in A"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.membership/L1/golden/3/multi-select",
+    "generator": "sets.membership",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.relations",
+    "tags": [
+      "sets",
+      "membership",
+      "element-of"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.member.select.2"
+    },
+    "math": "A = \\{4, 10, 15, 29, 41, 46\\},\\quad B = \\{15, 17, 24, 29, 35, 42, 46\\}",
+    "params": {
+      "sets": {
+        "A": [
+          4,
+          10,
+          15,
+          29,
+          41,
+          46
+        ],
+        "B": [
+          15,
+          17,
+          24,
+          29,
+          35,
+          42,
+          46
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "42 ∈ B",
+          "math": "42 \\in B",
+          "correct": true
+        },
+        {
+          "display": "2 ∉ A",
+          "math": "2 \\notin A",
+          "correct": true
+        },
+        {
+          "display": "17 ∈ A",
+          "math": "17 \\in A",
+          "correct": false,
+          "errorType": "set-other-set"
+        },
+        {
+          "display": "42 ∈ A",
+          "math": "42 \\in A",
+          "correct": false,
+          "errorType": "set-other-set"
+        },
+        {
+          "display": "41 ∉ A",
+          "math": "41 \\notin A",
+          "correct": false,
+          "errorType": "set-is-member"
+        },
+        {
+          "display": "41 ∈ A",
+          "math": "41 \\in A",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.member"
+      },
+      "set-other-set": {
+        "key": "hint.set-other-set"
+      },
+      "set-is-member": {
+        "key": "hint.set-is-member"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.member"
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "42 \\in B"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "2 \\notin A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "17 \\in A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "42 \\in A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "41 \\notin A"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "41 \\in A"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.membership/L2/golden/1/multi-select",
+    "generator": "sets.membership",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.relations",
+    "tags": [
+      "sets",
+      "membership",
+      "element-of"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.member.select.1"
+    },
+    "math": "A = \\{3, 7, 14, 16, 31, 36, 48\\},\\quad B = \\{14, 16, 30, 36, 39, 49\\}",
+    "params": {
+      "sets": {
+        "A": [
+          3,
+          7,
+          14,
+          16,
+          31,
+          36,
+          48
+        ],
+        "B": [
+          14,
+          16,
+          30,
+          36,
+          39,
+          49
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "23 ∉ A",
+          "math": "23 \\notin A",
+          "correct": true
+        },
+        {
+          "display": "23 ∈ A",
+          "math": "23 \\in A",
+          "correct": false,
+          "errorType": "set-not-member"
+        },
+        {
+          "display": "14 ∉ A",
+          "math": "14 \\notin A",
+          "correct": false,
+          "errorType": "set-is-member"
+        },
+        {
+          "display": "{23} ∈ A",
+          "math": "\\{23\\} \\in A",
+          "correct": false,
+          "errorType": "set-element-vs-subset"
+        },
+        {
+          "display": "48 ∉ A ∩ B",
+          "math": "48 \\notin A \\cap B",
+          "correct": true
+        },
+        {
+          "display": "28 ∉ A ∩ B",
+          "math": "28 \\notin A \\cap B",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.member"
+      },
+      "set-not-member": {
+        "key": "hint.set-not-member"
+      },
+      "set-is-member": {
+        "key": "hint.set-is-member"
+      },
+      "set-element-vs-subset": {
+        "key": "hint.set-element-vs-subset"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.member"
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "23 \\notin A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "23 \\in A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "14 \\notin A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "\\{23\\} \\in A"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "48 \\notin A \\cap B"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "28 \\notin A \\cap B"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.membership/L2/golden/2/multi-select",
+    "generator": "sets.membership",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.relations",
+    "tags": [
+      "sets",
+      "membership",
+      "element-of"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.member.select.1"
+    },
+    "math": "A = \\{2, 18, 31, 32, 35\\},\\quad B = \\{18, 28, 29, 31, 32, 47\\}",
+    "params": {
+      "sets": {
+        "A": [
+          2,
+          18,
+          31,
+          32,
+          35
+        ],
+        "B": [
+          18,
+          28,
+          29,
+          31,
+          32,
+          47
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "47 ∉ A",
+          "math": "47 \\notin A",
+          "correct": true
+        },
+        {
+          "display": "47 ∈ A",
+          "math": "47 \\in A",
+          "correct": false,
+          "errorType": "set-other-set"
+        },
+        {
+          "display": "47 ∉ A ∪ B",
+          "math": "47 \\notin A \\cup B",
+          "correct": false,
+          "errorType": "set-union"
+        },
+        {
+          "display": "{32} ∈ A",
+          "math": "\\{32\\} \\in A",
+          "correct": false,
+          "errorType": "set-element-vs-subset"
+        },
+        {
+          "display": "33 ∉ A − B",
+          "math": "33 \\notin A - B",
+          "correct": true
+        },
+        {
+          "display": "18 ∉ A − B",
+          "math": "18 \\notin A - B",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.member"
+      },
+      "set-other-set": {
+        "key": "hint.set-other-set"
+      },
+      "set-union": {
+        "key": "hint.set-union"
+      },
+      "set-element-vs-subset": {
+        "key": "hint.set-element-vs-subset"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.member"
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "47 \\notin A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "47 \\in A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "47 \\notin A \\cup B"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "\\{32\\} \\in A"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "33 \\notin A - B"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "18 \\notin A - B"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.membership/L2/golden/3/multi-select",
+    "generator": "sets.membership",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.relations",
+    "tags": [
+      "sets",
+      "membership",
+      "element-of"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.member.select.3"
+    },
+    "math": "A = \\{20, 23, 30, 43, 45, 48, 49\\},\\quad B = \\{23, 24, 30, 32, 45, 49\\}",
+    "params": {
+      "sets": {
+        "A": [
+          20,
+          23,
+          30,
+          43,
+          45,
+          48,
+          49
+        ],
+        "B": [
+          23,
+          24,
+          30,
+          32,
+          45,
+          49
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "45 ∉ A ∩ B",
+          "math": "45 \\notin A \\cap B",
+          "correct": false,
+          "errorType": "set-intersection"
+        },
+        {
+          "display": "12 ∉ A",
+          "math": "12 \\notin A",
+          "correct": true
+        },
+        {
+          "display": "45 ∈ A ∪ B",
+          "math": "45 \\in A \\cup B",
+          "correct": true
+        },
+        {
+          "display": "34 ∈ A − B",
+          "math": "34 \\in A - B",
+          "correct": false,
+          "errorType": "set-difference"
+        },
+        {
+          "display": "43 ∈ A ∩ B",
+          "math": "43 \\in A \\cap B",
+          "correct": false,
+          "errorType": "set-intersection"
+        },
+        {
+          "display": "{24} ⊂ A",
+          "math": "\\{24\\} \\subset A",
+          "correct": false,
+          "errorType": "set-not-member"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.member"
+      },
+      "set-intersection": {
+        "key": "hint.set-intersection"
+      },
+      "set-difference": {
+        "key": "hint.set-difference"
+      },
+      "set-not-member": {
+        "key": "hint.set-not-member"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.member"
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "45 \\notin A \\cap B"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "12 \\notin A"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "45 \\in A \\cup B"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "34 \\in A - B"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "43 \\in A \\cap B"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "\\{24\\} \\subset A"
+      }
+    ]
+  }
+]

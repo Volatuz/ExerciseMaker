@@ -13,6 +13,14 @@ export const taxonomy: TaxonomyArea[] = [
     ],
   },
   {
+    id: "sets",
+    subtopics: [
+      { id: "notation", generators: ["sets.extension-to-comprehension", "sets.comprehension-to-extension", "sets.cardinality"] },
+      { id: "relations", generators: ["sets.membership", "sets.inclusion"] },
+      { id: "operations", generators: ["sets.operations", "sets.venn-problems"] },
+    ],
+  },
+  {
     id: "integers",
     subtopics: [
       { id: "operations", generators: ["integers.add-subtract", "integers.multiply-divide", "integers.order-of-operations", "integers.long-multiplication"] },
@@ -25,7 +33,7 @@ export const taxonomy: TaxonomyArea[] = [
   {
     id: "fractions",
     subtopics: [
-      { id: "concepts", generators: ["fractions.equivalent", "fractions.simplify", "fractions.compare", "fractions.mixed-numbers"] },
+      { id: "concepts", generators: ["fractions.equivalent", "fractions.simplify", "fractions.compare", "fractions.mixed-numbers", "fractions.proper-improper", "fractions.like-unlike"] },
       { id: "operations", generators: ["fractions.add-subtract", "fractions.multiply", "fractions.divide", "fractions.powers-roots", "fractions.order-of-operations"] },
       { id: "problems", generators: ["fractions.word-problems"] },
     ],

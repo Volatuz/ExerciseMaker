@@ -1,0 +1,1404 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "fractions.like-unlike/L0/golden/1/multi-select",
+    "generator": "fractions.like-unlike",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "like-fractions",
+      "homogeneous-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.like.select.1"
+    },
+    "math": "\\frac{2}{6}",
+    "params": {
+      "kind": "select",
+      "given": "2/6",
+      "fractions": [
+        "2/7",
+        "4/6",
+        "10/3",
+        "6/6",
+        "7/2"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "2/7",
+          "math": "\\frac{2}{7}",
+          "correct": false,
+          "errorType": "frac-like-same-numerator"
+        },
+        {
+          "display": "4/6",
+          "math": "\\frac{4}{6}",
+          "correct": true
+        },
+        {
+          "display": "10/3",
+          "math": "\\frac{10}{3}",
+          "correct": false,
+          "errorType": "frac-like-other"
+        },
+        {
+          "display": "6/6",
+          "math": "\\frac{6}{6}",
+          "correct": true
+        },
+        {
+          "display": "7/2",
+          "math": "\\frac{7}{2}",
+          "correct": false,
+          "errorType": "frac-like-other"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.like"
+      },
+      "frac-like-same-numerator": {
+        "key": "hint.frac-like-same-numerator"
+      },
+      "frac-like-other": {
+        "key": "hint.frac-like-other"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.like.step.rule",
+          "params": {
+            "d": 6
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.like.step.right"
+        },
+        "math": "\\frac{4}{6},\\quad \\frac{6}{6}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.like-unlike/L0/golden/2/multi-select",
+    "generator": "fractions.like-unlike",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "like-fractions",
+      "homogeneous-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.like.select.3"
+    },
+    "math": "\\frac{10}{9}",
+    "params": {
+      "kind": "select",
+      "given": "10/9",
+      "fractions": [
+        "12/9",
+        "7/9",
+        "1/9",
+        "11/3",
+        "10/4"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "12/9",
+          "math": "\\frac{12}{9}",
+          "correct": true
+        },
+        {
+          "display": "7/9",
+          "math": "\\frac{7}{9}",
+          "correct": true
+        },
+        {
+          "display": "1/9",
+          "math": "\\frac{1}{9}",
+          "correct": true
+        },
+        {
+          "display": "11/3",
+          "math": "\\frac{11}{3}",
+          "correct": false,
+          "errorType": "frac-like-other"
+        },
+        {
+          "display": "10/4",
+          "math": "\\frac{10}{4}",
+          "correct": false,
+          "errorType": "frac-like-same-numerator"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.like"
+      },
+      "frac-like-other": {
+        "key": "hint.frac-like-other"
+      },
+      "frac-like-same-numerator": {
+        "key": "hint.frac-like-same-numerator"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.like.step.rule",
+          "params": {
+            "d": 9
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.like.step.right"
+        },
+        "math": "\\frac{12}{9},\\quad \\frac{7}{9},\\quad \\frac{1}{9}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.like-unlike/L0/golden/3/multi-select",
+    "generator": "fractions.like-unlike",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "like-fractions",
+      "homogeneous-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.like.select.1"
+    },
+    "math": "\\frac{2}{4}",
+    "params": {
+      "kind": "select",
+      "given": "2/4",
+      "fractions": [
+        "5/4",
+        "10/3",
+        "11/4",
+        "3/11",
+        "9/4"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "5/4",
+          "math": "\\frac{5}{4}",
+          "correct": true
+        },
+        {
+          "display": "10/3",
+          "math": "\\frac{10}{3}",
+          "correct": false,
+          "errorType": "frac-like-other"
+        },
+        {
+          "display": "11/4",
+          "math": "\\frac{11}{4}",
+          "correct": true
+        },
+        {
+          "display": "3/11",
+          "math": "\\frac{3}{11}",
+          "correct": false,
+          "errorType": "frac-like-other"
+        },
+        {
+          "display": "9/4",
+          "math": "\\frac{9}{4}",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.like"
+      },
+      "frac-like-other": {
+        "key": "hint.frac-like-other"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.like.step.rule",
+          "params": {
+            "d": 4
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.like.step.right"
+        },
+        "math": "\\frac{5}{4},\\quad \\frac{11}{4},\\quad \\frac{9}{4}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.like-unlike/L1/golden/1/multi-select",
+    "generator": "fractions.like-unlike",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "like-fractions",
+      "homogeneous-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.like.select.1"
+    },
+    "math": "\\frac{22}{28}",
+    "params": {
+      "kind": "select",
+      "given": "22/28",
+      "fractions": [
+        "2/28",
+        "8/28",
+        "1/19",
+        "22/22",
+        "44/56",
+        "23/16"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "2/28",
+          "math": "\\frac{2}{28}",
+          "correct": true
+        },
+        {
+          "display": "8/28",
+          "math": "\\frac{8}{28}",
+          "correct": true
+        },
+        {
+          "display": "1/19",
+          "math": "\\frac{1}{19}",
+          "correct": false,
+          "errorType": "frac-like-other"
+        },
+        {
+          "display": "22/22",
+          "math": "\\frac{22}{22}",
+          "correct": false,
+          "errorType": "frac-like-same-numerator"
+        },
+        {
+          "display": "44/56",
+          "math": "\\frac{44}{56}",
+          "correct": false,
+          "errorType": "frac-like-equivalent"
+        },
+        {
+          "display": "23/16",
+          "math": "\\frac{23}{16}",
+          "correct": false,
+          "errorType": "frac-like-other"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.like"
+      },
+      "frac-like-other": {
+        "key": "hint.frac-like-other"
+      },
+      "frac-like-same-numerator": {
+        "key": "hint.frac-like-same-numerator"
+      },
+      "frac-like-equivalent": {
+        "key": "hint.frac-like-equivalent"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.like.step.rule",
+          "params": {
+            "d": 28
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.like.step.right"
+        },
+        "math": "\\frac{2}{28},\\quad \\frac{8}{28}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.like-unlike/L1/golden/2/multi-select",
+    "generator": "fractions.like-unlike",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "like-fractions",
+      "homogeneous-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.like.select.1"
+    },
+    "math": "\\frac{39}{16}",
+    "params": {
+      "kind": "select",
+      "given": "39/16",
+      "fractions": [
+        "33/16",
+        "78/32",
+        "39/26",
+        "12/16",
+        "33/36",
+        "1/12"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "33/16",
+          "math": "\\frac{33}{16}",
+          "correct": true
+        },
+        {
+          "display": "78/32",
+          "math": "\\frac{78}{32}",
+          "correct": false,
+          "errorType": "frac-like-equivalent"
+        },
+        {
+          "display": "39/26",
+          "math": "\\frac{39}{26}",
+          "correct": false,
+          "errorType": "frac-like-same-numerator"
+        },
+        {
+          "display": "12/16",
+          "math": "\\frac{12}{16}",
+          "correct": true
+        },
+        {
+          "display": "33/36",
+          "math": "\\frac{33}{36}",
+          "correct": false,
+          "errorType": "frac-like-other"
+        },
+        {
+          "display": "1/12",
+          "math": "\\frac{1}{12}",
+          "correct": false,
+          "errorType": "frac-like-other"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.like"
+      },
+      "frac-like-equivalent": {
+        "key": "hint.frac-like-equivalent"
+      },
+      "frac-like-same-numerator": {
+        "key": "hint.frac-like-same-numerator"
+      },
+      "frac-like-other": {
+        "key": "hint.frac-like-other"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.like.step.rule",
+          "params": {
+            "d": 16
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.like.step.right"
+        },
+        "math": "\\frac{33}{16},\\quad \\frac{12}{16}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.like-unlike/L1/golden/3/multi-select",
+    "generator": "fractions.like-unlike",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "like-fractions",
+      "homogeneous-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.like.select.3"
+    },
+    "math": "\\frac{35}{15}",
+    "params": {
+      "kind": "select",
+      "given": "35/15",
+      "fractions": [
+        "35/20",
+        "34/26",
+        "16/15",
+        "26/15",
+        "15/15",
+        "17/24"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "35/20",
+          "math": "\\frac{35}{20}",
+          "correct": false,
+          "errorType": "frac-like-same-numerator"
+        },
+        {
+          "display": "34/26",
+          "math": "\\frac{34}{26}",
+          "correct": false,
+          "errorType": "frac-like-other"
+        },
+        {
+          "display": "16/15",
+          "math": "\\frac{16}{15}",
+          "correct": true
+        },
+        {
+          "display": "26/15",
+          "math": "\\frac{26}{15}",
+          "correct": true
+        },
+        {
+          "display": "15/15",
+          "math": "\\frac{15}{15}",
+          "correct": true
+        },
+        {
+          "display": "17/24",
+          "math": "\\frac{17}{24}",
+          "correct": false,
+          "errorType": "frac-like-other"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.like"
+      },
+      "frac-like-same-numerator": {
+        "key": "hint.frac-like-same-numerator"
+      },
+      "frac-like-other": {
+        "key": "hint.frac-like-other"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.like.step.rule",
+          "params": {
+            "d": 15
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.like.step.right"
+        },
+        "math": "\\frac{16}{15},\\quad \\frac{26}{15},\\quad \\frac{15}{15}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.like-unlike/L2/golden/1/multi-select",
+    "generator": "fractions.like-unlike",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "like-fractions",
+      "homogeneous-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.like.select.2"
+    },
+    "math": "\\frac{5}{50}",
+    "params": {
+      "kind": "select",
+      "given": "5/50",
+      "fractions": [
+        "21/50",
+        "18/50",
+        "68/50",
+        "5/35",
+        "5/39",
+        "26/38"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "21/50",
+          "math": "\\frac{21}{50}",
+          "correct": true
+        },
+        {
+          "display": "18/50",
+          "math": "\\frac{18}{50}",
+          "correct": true
+        },
+        {
+          "display": "68/50",
+          "math": "\\frac{68}{50}",
+          "correct": true
+        },
+        {
+          "display": "5/35",
+          "math": "\\frac{5}{35}",
+          "correct": false,
+          "errorType": "frac-like-same-numerator"
+        },
+        {
+          "display": "5/39",
+          "math": "\\frac{5}{39}",
+          "correct": false,
+          "errorType": "frac-like-same-numerator"
+        },
+        {
+          "display": "26/38",
+          "math": "\\frac{26}{38}",
+          "correct": false,
+          "errorType": "frac-like-other"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.like"
+      },
+      "frac-like-same-numerator": {
+        "key": "hint.frac-like-same-numerator"
+      },
+      "frac-like-other": {
+        "key": "hint.frac-like-other"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.like.step.rule",
+          "params": {
+            "d": 50
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.like.step.right"
+        },
+        "math": "\\frac{21}{50},\\quad \\frac{18}{50},\\quad \\frac{68}{50}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.like-unlike/L2/golden/2/multi-select",
+    "generator": "fractions.like-unlike",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "like-fractions",
+      "homogeneous-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.like.select.1"
+    },
+    "math": "\\frac{6}{36}",
+    "params": {
+      "kind": "select",
+      "given": "6/36",
+      "fractions": [
+        "38/36",
+        "57/36",
+        "74/54",
+        "6/12",
+        "13/36",
+        "77/28"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "38/36",
+          "math": "\\frac{38}{36}",
+          "correct": true
+        },
+        {
+          "display": "57/36",
+          "math": "\\frac{57}{36}",
+          "correct": true
+        },
+        {
+          "display": "74/54",
+          "math": "\\frac{74}{54}",
+          "correct": false,
+          "errorType": "frac-like-other"
+        },
+        {
+          "display": "6/12",
+          "math": "\\frac{6}{12}",
+          "correct": false,
+          "errorType": "frac-like-same-numerator"
+        },
+        {
+          "display": "13/36",
+          "math": "\\frac{13}{36}",
+          "correct": true
+        },
+        {
+          "display": "77/28",
+          "math": "\\frac{77}{28}",
+          "correct": false,
+          "errorType": "frac-like-other"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.like"
+      },
+      "frac-like-other": {
+        "key": "hint.frac-like-other"
+      },
+      "frac-like-same-numerator": {
+        "key": "hint.frac-like-same-numerator"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.like.step.rule",
+          "params": {
+            "d": 36
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.like.step.right"
+        },
+        "math": "\\frac{38}{36},\\quad \\frac{57}{36},\\quad \\frac{13}{36}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.like-unlike/L2/golden/3/multi-select",
+    "generator": "fractions.like-unlike",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "like-fractions",
+      "homogeneous-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.like.select.1"
+    },
+    "math": "\\frac{11}{26}",
+    "params": {
+      "kind": "select",
+      "given": "11/26",
+      "fractions": [
+        "63/38",
+        "16/45",
+        "58/26",
+        "33/78",
+        "11/47",
+        "37/26"
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "63/38",
+          "math": "\\frac{63}{38}",
+          "correct": false,
+          "errorType": "frac-like-other"
+        },
+        {
+          "display": "16/45",
+          "math": "\\frac{16}{45}",
+          "correct": false,
+          "errorType": "frac-like-other"
+        },
+        {
+          "display": "58/26",
+          "math": "\\frac{58}{26}",
+          "correct": true
+        },
+        {
+          "display": "33/78",
+          "math": "\\frac{33}{78}",
+          "correct": false,
+          "errorType": "frac-like-equivalent"
+        },
+        {
+          "display": "11/47",
+          "math": "\\frac{11}{47}",
+          "correct": false,
+          "errorType": "frac-like-same-numerator"
+        },
+        {
+          "display": "37/26",
+          "math": "\\frac{37}{26}",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.like"
+      },
+      "frac-like-other": {
+        "key": "hint.frac-like-other"
+      },
+      "frac-like-equivalent": {
+        "key": "hint.frac-like-equivalent"
+      },
+      "frac-like-same-numerator": {
+        "key": "hint.frac-like-same-numerator"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.like.step.rule",
+          "params": {
+            "d": 26
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.like.step.right"
+        },
+        "math": "\\frac{58}{26},\\quad \\frac{37}{26}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.like-unlike/L0/golden/1",
+    "generator": "fractions.like-unlike",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "choice",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "like-fractions",
+      "homogeneous-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.like.choice.3"
+    },
+    "math": "\\frac{2}{6}",
+    "params": {
+      "kind": "choice",
+      "given": "2/6",
+      "fractions": [
+        "4/6",
+        "2/8",
+        "7/2",
+        "2/7"
+      ]
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "4/6",
+      "display": "4/6",
+      "math": "\\frac{4}{6}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "2/8",
+        "math": "\\frac{2}{8}",
+        "errorType": "frac-like-same-numerator"
+      },
+      {
+        "display": "7/2",
+        "math": "\\frac{7}{2}",
+        "errorType": "frac-like-other"
+      },
+      {
+        "display": "2/7",
+        "math": "\\frac{2}{7}",
+        "errorType": "frac-like-same-numerator"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.like"
+      },
+      "frac-like-same-numerator": {
+        "key": "hint.frac-like-same-numerator"
+      },
+      "frac-like-other": {
+        "key": "hint.frac-like-other"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.like.step.rule",
+          "params": {
+            "d": 6
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.like.step.one"
+        },
+        "math": "\\frac{4}{6}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.like-unlike/L1/golden/1",
+    "generator": "fractions.like-unlike",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "choice",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "like-fractions",
+      "homogeneous-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.like.choice.1"
+    },
+    "math": "\\frac{22}{28}",
+    "params": {
+      "kind": "choice",
+      "given": "22/28",
+      "fractions": [
+        "19/28",
+        "22/9",
+        "23/16",
+        "1/19"
+      ]
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "19/28",
+      "display": "19/28",
+      "math": "\\frac{19}{28}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "22/9",
+        "math": "\\frac{22}{9}",
+        "errorType": "frac-like-same-numerator"
+      },
+      {
+        "display": "23/16",
+        "math": "\\frac{23}{16}",
+        "errorType": "frac-like-other"
+      },
+      {
+        "display": "1/19",
+        "math": "\\frac{1}{19}",
+        "errorType": "frac-like-other"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.like"
+      },
+      "frac-like-same-numerator": {
+        "key": "hint.frac-like-same-numerator"
+      },
+      "frac-like-other": {
+        "key": "hint.frac-like-other"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.like.step.rule",
+          "params": {
+            "d": 28
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.like.step.one"
+        },
+        "math": "\\frac{19}{28}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.like-unlike/L2/golden/1",
+    "generator": "fractions.like-unlike",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "choice",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "like-fractions",
+      "homogeneous-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.like.choice.3"
+    },
+    "math": "\\frac{5}{50}",
+    "params": {
+      "kind": "choice",
+      "given": "5/50",
+      "fractions": [
+        "52/50",
+        "18/23",
+        "5/35",
+        "5/39"
+      ]
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "52/50",
+      "display": "52/50",
+      "math": "\\frac{52}{50}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "18/23",
+        "math": "\\frac{18}{23}",
+        "errorType": "frac-like-other"
+      },
+      {
+        "display": "5/35",
+        "math": "\\frac{5}{35}",
+        "errorType": "frac-like-same-numerator"
+      },
+      {
+        "display": "5/39",
+        "math": "\\frac{5}{39}",
+        "errorType": "frac-like-same-numerator"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.like"
+      },
+      "frac-like-other": {
+        "key": "hint.frac-like-other"
+      },
+      "frac-like-same-numerator": {
+        "key": "hint.frac-like-same-numerator"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.like.step.rule",
+          "params": {
+            "d": 50
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.like.step.one"
+        },
+        "math": "\\frac{52}{50}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.like-unlike/L0/golden/1/true-false",
+    "generator": "fractions.like-unlike",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "true-false",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "like-fractions",
+      "homogeneous-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.like.choice.3"
+    },
+    "math": "\\frac{2}{6}",
+    "params": {
+      "kind": "choice",
+      "given": "2/6",
+      "fractions": [
+        "4/6",
+        "2/8",
+        "7/2",
+        "2/7"
+      ]
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "4/6",
+      "display": "4/6",
+      "math": "\\frac{4}{6}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "2/8",
+        "math": "\\frac{2}{8}",
+        "errorType": "frac-like-same-numerator"
+      },
+      {
+        "display": "7/2",
+        "math": "\\frac{7}{2}",
+        "errorType": "frac-like-other"
+      },
+      {
+        "display": "2/7",
+        "math": "\\frac{2}{7}",
+        "errorType": "frac-like-same-numerator"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.like"
+      },
+      "frac-like-same-numerator": {
+        "key": "hint.frac-like-same-numerator"
+      },
+      "frac-like-other": {
+        "key": "hint.frac-like-other"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.like.step.rule",
+          "params": {
+            "d": 6
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.like.step.one"
+        },
+        "math": "\\frac{4}{6}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.like-unlike/L1/golden/1/true-false",
+    "generator": "fractions.like-unlike",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "true-false",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "like-fractions",
+      "homogeneous-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.like.choice.1"
+    },
+    "math": "\\frac{22}{28}",
+    "params": {
+      "kind": "choice",
+      "given": "22/28",
+      "fractions": [
+        "19/28",
+        "22/9",
+        "23/16",
+        "1/19"
+      ]
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "19/28",
+      "display": "19/28",
+      "math": "\\frac{19}{28}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "22/9",
+        "math": "\\frac{22}{9}",
+        "errorType": "frac-like-same-numerator"
+      },
+      {
+        "display": "23/16",
+        "math": "\\frac{23}{16}",
+        "errorType": "frac-like-other"
+      },
+      {
+        "display": "1/19",
+        "math": "\\frac{1}{19}",
+        "errorType": "frac-like-other"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.like"
+      },
+      "frac-like-same-numerator": {
+        "key": "hint.frac-like-same-numerator"
+      },
+      "frac-like-other": {
+        "key": "hint.frac-like-other"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.like.step.rule",
+          "params": {
+            "d": 28
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.like.step.one"
+        },
+        "math": "\\frac{19}{28}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.like-unlike/L2/golden/1/true-false",
+    "generator": "fractions.like-unlike",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "true-false",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "like-fractions",
+      "homogeneous-fractions"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "frac.like.choice.3"
+    },
+    "math": "\\frac{5}{50}",
+    "params": {
+      "kind": "choice",
+      "given": "5/50",
+      "fractions": [
+        "52/50",
+        "18/23",
+        "5/35",
+        "5/39"
+      ]
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "52/50",
+      "display": "52/50",
+      "math": "\\frac{52}{50}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "18/23",
+        "math": "\\frac{18}{23}",
+        "errorType": "frac-like-other"
+      },
+      {
+        "display": "5/35",
+        "math": "\\frac{5}{35}",
+        "errorType": "frac-like-same-numerator"
+      },
+      {
+        "display": "5/39",
+        "math": "\\frac{5}{39}",
+        "errorType": "frac-like-same-numerator"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.like"
+      },
+      "frac-like-other": {
+        "key": "hint.frac-like-other"
+      },
+      "frac-like-same-numerator": {
+        "key": "hint.frac-like-same-numerator"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.like.step.rule",
+          "params": {
+            "d": 50
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "frac.like.step.one"
+        },
+        "math": "\\frac{52}{50}"
+      }
+    ]
+  }
+]
