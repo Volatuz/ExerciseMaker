@@ -131,14 +131,33 @@ export interface Point {
   y: number;
 }
 
+/**
+ * Labels (`label`, `text`) are language-neutral: letters naming points or figures ("A", "B′"). Anything worded
+ * goes in the alt text or the prompt.
+ */
 export type FigureElement =
-  | { type: "line"; through: [Point, Point]; role?: string }
+  | { type: "line"; through: [Point, Point]; role?: string; dashed?: boolean }
   | { type: "segment"; from: Point; to: Point; role?: string; dashed?: boolean }
-  | { type: "point"; at: Point; label?: string; role?: string };
+  | { type: "point"; at: Point; label?: string; role?: string }
+  /** A closed polygon, lightly filled. */
+  | { type: "polygon"; points: Point[]; role?: string; dashed?: boolean }
+  /** An arrow from `from` to `to` (a translation vector). */
+  | { type: "arrow"; from: Point; to: Point; role?: string }
+  /**
+   * An angle mark: the arc of radius `radius` (in figure units) around `center`, counterclockwise from direction
+   * `from` to direction `to` (degrees, 0 = to the right). A 90° mark is drawn as a small square.
+   */
+  | { type: "arc"; center: Point; radius: number; from: number; to: number; role?: string }
+  /** A protractor (half circle above `center`) with a degree scale both ways: 0 on the right inside, 0 on the left outside. */
+  | { type: "protractor"; center: Point; radius: number }
+  /** A short language-neutral text (a letter) placed at a point. */
+  | { type: "text"; at: Point; text: string; role?: string };
 
 export interface FigureSpec {
-  kind: "cartesian";
+  /** cartesian: grid, axes and tick labels. plain: only the elements, at the same scale on both axes. */
+  kind: "cartesian" | "plain";
   viewport: { xMin: number; xMax: number; yMin: number; yMax: number };
+  /** Grid spacing (cartesian only; ignored by plain figures). */
   gridStep: number;
   /** Alt text for accessibility. */
   alt: MessageRef;

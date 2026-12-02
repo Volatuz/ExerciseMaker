@@ -1,0 +1,1447 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-classify/L0/golden/1/multi-select",
+    "generator": "geometry.angle-classify",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "classification",
+      "acute",
+      "obtuse"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.G.A.1"
+    ],
+    "prompt": {
+      "key": "ang.select.3",
+      "params": {
+        "type": "right"
+      }
+    },
+    "params": {
+      "kind": "right",
+      "angles": [
+        130,
+        90,
+        110,
+        80,
+        100
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "130°",
+          "math": "130^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "90°",
+          "math": "90^\\circ",
+          "correct": true
+        },
+        {
+          "display": "110°",
+          "math": "110^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "80°",
+          "math": "80^\\circ",
+          "correct": false,
+          "errorType": "ang-is-acute"
+        },
+        {
+          "display": "100°",
+          "math": "100^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.ang"
+      },
+      "ang-is-obtuse": {
+        "key": "hint.ang-is-obtuse"
+      },
+      "ang-is-acute": {
+        "key": "hint.ang-is-acute"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ang.step.ranges.0"
+        }
+      },
+      {
+        "message": {
+          "key": "ang.step.selected",
+          "params": {
+            "type": "right"
+          }
+        },
+        "math": "90^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-classify/L0/golden/2/multi-select",
+    "generator": "geometry.angle-classify",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "classification",
+      "acute",
+      "obtuse"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.G.A.1"
+    ],
+    "prompt": {
+      "key": "ang.select.1",
+      "params": {
+        "type": "obtuse"
+      }
+    },
+    "params": {
+      "kind": "obtuse",
+      "angles": [
+        90,
+        40,
+        160,
+        100,
+        20
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "90°",
+          "math": "90^\\circ",
+          "correct": false,
+          "errorType": "ang-is-right"
+        },
+        {
+          "display": "40°",
+          "math": "40^\\circ",
+          "correct": false,
+          "errorType": "ang-is-acute"
+        },
+        {
+          "display": "160°",
+          "math": "160^\\circ",
+          "correct": true
+        },
+        {
+          "display": "100°",
+          "math": "100^\\circ",
+          "correct": true
+        },
+        {
+          "display": "20°",
+          "math": "20^\\circ",
+          "correct": false,
+          "errorType": "ang-is-acute"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.ang"
+      },
+      "ang-is-right": {
+        "key": "hint.ang-is-right"
+      },
+      "ang-is-acute": {
+        "key": "hint.ang-is-acute"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ang.step.ranges.0"
+        }
+      },
+      {
+        "message": {
+          "key": "ang.step.selected",
+          "params": {
+            "type": "obtuse"
+          }
+        },
+        "math": "160^\\circ,\\ 100^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-classify/L0/golden/3/multi-select",
+    "generator": "geometry.angle-classify",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "classification",
+      "acute",
+      "obtuse"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.G.A.1"
+    ],
+    "prompt": {
+      "key": "ang.select.3",
+      "params": {
+        "type": "acute"
+      }
+    },
+    "params": {
+      "kind": "acute",
+      "angles": [
+        155,
+        145,
+        165,
+        20,
+        90
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "155°",
+          "math": "155^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "145°",
+          "math": "145^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "165°",
+          "math": "165^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "20°",
+          "math": "20^\\circ",
+          "correct": true
+        },
+        {
+          "display": "90°",
+          "math": "90^\\circ",
+          "correct": false,
+          "errorType": "ang-is-right"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.ang"
+      },
+      "ang-is-obtuse": {
+        "key": "hint.ang-is-obtuse"
+      },
+      "ang-is-right": {
+        "key": "hint.ang-is-right"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ang.step.ranges.0"
+        }
+      },
+      {
+        "message": {
+          "key": "ang.step.selected",
+          "params": {
+            "type": "acute"
+          }
+        },
+        "math": "20^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-classify/L1/golden/1/multi-select",
+    "generator": "geometry.angle-classify",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "classification",
+      "acute",
+      "obtuse"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.G.A.1"
+    ],
+    "prompt": {
+      "key": "ang.select.3",
+      "params": {
+        "type": "acute"
+      }
+    },
+    "params": {
+      "kind": "acute",
+      "angles": [
+        90,
+        177,
+        175,
+        176,
+        5,
+        180
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "90°",
+          "math": "90^\\circ",
+          "correct": false,
+          "errorType": "ang-is-right"
+        },
+        {
+          "display": "177°",
+          "math": "177^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "175°",
+          "math": "175^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "176°",
+          "math": "176^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "5°",
+          "math": "5^\\circ",
+          "correct": true
+        },
+        {
+          "display": "180°",
+          "math": "180^\\circ",
+          "correct": false,
+          "errorType": "ang-is-straight"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.ang"
+      },
+      "ang-is-right": {
+        "key": "hint.ang-is-right"
+      },
+      "ang-is-obtuse": {
+        "key": "hint.ang-is-obtuse"
+      },
+      "ang-is-straight": {
+        "key": "hint.ang-is-straight"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ang.step.ranges.1"
+        }
+      },
+      {
+        "message": {
+          "key": "ang.step.selected",
+          "params": {
+            "type": "acute"
+          }
+        },
+        "math": "5^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-classify/L1/golden/2/multi-select",
+    "generator": "geometry.angle-classify",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "classification",
+      "acute",
+      "obtuse"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.G.A.1"
+    ],
+    "prompt": {
+      "key": "ang.select.1",
+      "params": {
+        "type": "straight"
+      }
+    },
+    "params": {
+      "kind": "straight",
+      "angles": [
+        135,
+        90,
+        147,
+        6,
+        179,
+        180
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "135°",
+          "math": "135^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "90°",
+          "math": "90^\\circ",
+          "correct": false,
+          "errorType": "ang-is-right"
+        },
+        {
+          "display": "147°",
+          "math": "147^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "6°",
+          "math": "6^\\circ",
+          "correct": false,
+          "errorType": "ang-is-acute"
+        },
+        {
+          "display": "179°",
+          "math": "179^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "180°",
+          "math": "180^\\circ",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.ang"
+      },
+      "ang-is-obtuse": {
+        "key": "hint.ang-is-obtuse"
+      },
+      "ang-is-right": {
+        "key": "hint.ang-is-right"
+      },
+      "ang-is-acute": {
+        "key": "hint.ang-is-acute"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ang.step.ranges.1"
+        }
+      },
+      {
+        "message": {
+          "key": "ang.step.selected",
+          "params": {
+            "type": "straight"
+          }
+        },
+        "math": "180^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-classify/L1/golden/3/multi-select",
+    "generator": "geometry.angle-classify",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "classification",
+      "acute",
+      "obtuse"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.G.A.1"
+    ],
+    "prompt": {
+      "key": "ang.select.1",
+      "params": {
+        "type": "acute"
+      }
+    },
+    "params": {
+      "kind": "acute",
+      "angles": [
+        96,
+        151,
+        108,
+        176,
+        85,
+        180
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "96°",
+          "math": "96^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "151°",
+          "math": "151^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "108°",
+          "math": "108^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "176°",
+          "math": "176^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "85°",
+          "math": "85^\\circ",
+          "correct": true
+        },
+        {
+          "display": "180°",
+          "math": "180^\\circ",
+          "correct": false,
+          "errorType": "ang-is-straight"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.ang"
+      },
+      "ang-is-obtuse": {
+        "key": "hint.ang-is-obtuse"
+      },
+      "ang-is-straight": {
+        "key": "hint.ang-is-straight"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ang.step.ranges.1"
+        }
+      },
+      {
+        "message": {
+          "key": "ang.step.selected",
+          "params": {
+            "type": "acute"
+          }
+        },
+        "math": "85^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-classify/L2/golden/1/multi-select",
+    "generator": "geometry.angle-classify",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "classification",
+      "acute",
+      "obtuse"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.G.A.1"
+    ],
+    "prompt": {
+      "key": "ang.select.1",
+      "params": {
+        "type": "straight"
+      }
+    },
+    "params": {
+      "kind": "straight",
+      "angles": [
+        360,
+        148,
+        90,
+        180,
+        93,
+        180
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "360°",
+          "math": "360^\\circ",
+          "correct": false,
+          "errorType": "ang-is-full"
+        },
+        {
+          "display": "148°",
+          "math": "148^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "90°",
+          "math": "90^\\circ",
+          "correct": false,
+          "errorType": "ang-is-right"
+        },
+        {
+          "display": "180°",
+          "math": "180^\\circ",
+          "correct": true
+        },
+        {
+          "display": "93°",
+          "math": "93^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "1/2 turn",
+          "displayMessage": {
+            "key": "ang.turn",
+            "params": {
+              "n": 1,
+              "d": 2
+            }
+          },
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.ang"
+      },
+      "ang-is-full": {
+        "key": "hint.ang-is-full"
+      },
+      "ang-is-obtuse": {
+        "key": "hint.ang-is-obtuse"
+      },
+      "ang-is-right": {
+        "key": "hint.ang-is-right"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ang.step.ranges.2"
+        }
+      },
+      {
+        "message": {
+          "key": "ang.step.turn",
+          "params": {
+            "n": 1,
+            "d": 2,
+            "type": "straight",
+            "deg": 180
+          }
+        },
+        "math": "\\frac{1}{2}\\cdot 360^\\circ=180^\\circ"
+      },
+      {
+        "message": {
+          "key": "ang.step.selected",
+          "params": {
+            "type": "straight"
+          }
+        },
+        "math": "180^\\circ,\\ 180^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-classify/L2/golden/2/multi-select",
+    "generator": "geometry.angle-classify",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "classification",
+      "acute",
+      "obtuse"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.G.A.1"
+    ],
+    "prompt": {
+      "key": "ang.select.2",
+      "params": {
+        "type": "straight"
+      }
+    },
+    "params": {
+      "kind": "straight",
+      "angles": [
+        180,
+        106,
+        360,
+        120,
+        91,
+        180
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "180°",
+          "math": "180^\\circ",
+          "correct": true
+        },
+        {
+          "display": "106°",
+          "math": "106^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "1 turn",
+          "displayMessage": {
+            "key": "ang.turn",
+            "params": {
+              "n": 1,
+              "d": 1
+            }
+          },
+          "correct": false,
+          "errorType": "ang-is-full"
+        },
+        {
+          "display": "1/3 turn",
+          "displayMessage": {
+            "key": "ang.turn",
+            "params": {
+              "n": 1,
+              "d": 3
+            }
+          },
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "91°",
+          "math": "91^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "1/2 turn",
+          "displayMessage": {
+            "key": "ang.turn",
+            "params": {
+              "n": 1,
+              "d": 2
+            }
+          },
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.ang"
+      },
+      "ang-is-obtuse": {
+        "key": "hint.ang-is-obtuse"
+      },
+      "ang-is-full": {
+        "key": "hint.ang-is-full"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ang.step.ranges.2"
+        }
+      },
+      {
+        "message": {
+          "key": "ang.step.turn",
+          "params": {
+            "n": 1,
+            "d": 2,
+            "type": "straight",
+            "deg": 180
+          }
+        },
+        "math": "\\frac{1}{2}\\cdot 360^\\circ=180^\\circ"
+      },
+      {
+        "message": {
+          "key": "ang.step.selected",
+          "params": {
+            "type": "straight"
+          }
+        },
+        "math": "180^\\circ,\\ 180^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-classify/L2/golden/3/multi-select",
+    "generator": "geometry.angle-classify",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "classification",
+      "acute",
+      "obtuse"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.G.A.1"
+    ],
+    "prompt": {
+      "key": "ang.select.1",
+      "params": {
+        "type": "reflex"
+      }
+    },
+    "params": {
+      "kind": "reflex",
+      "angles": [
+        359,
+        180,
+        93,
+        270,
+        85,
+        94
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "359°",
+          "math": "359^\\circ",
+          "correct": true
+        },
+        {
+          "display": "1/2 turn",
+          "displayMessage": {
+            "key": "ang.turn",
+            "params": {
+              "n": 1,
+              "d": 2
+            }
+          },
+          "correct": false,
+          "errorType": "ang-is-straight"
+        },
+        {
+          "display": "93°",
+          "math": "93^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        },
+        {
+          "display": "3/4 turn",
+          "displayMessage": {
+            "key": "ang.turn",
+            "params": {
+              "n": 3,
+              "d": 4
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "85°",
+          "math": "85^\\circ",
+          "correct": false,
+          "errorType": "ang-is-acute"
+        },
+        {
+          "display": "94°",
+          "math": "94^\\circ",
+          "correct": false,
+          "errorType": "ang-is-obtuse"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.ang"
+      },
+      "ang-is-straight": {
+        "key": "hint.ang-is-straight"
+      },
+      "ang-is-obtuse": {
+        "key": "hint.ang-is-obtuse"
+      },
+      "ang-is-acute": {
+        "key": "hint.ang-is-acute"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ang.step.ranges.2"
+        }
+      },
+      {
+        "message": {
+          "key": "ang.step.turn",
+          "params": {
+            "n": 3,
+            "d": 4,
+            "type": "reflex",
+            "deg": 270
+          }
+        },
+        "math": "\\frac{3}{4}\\cdot 360^\\circ=270^\\circ"
+      },
+      {
+        "message": {
+          "key": "ang.step.selected",
+          "params": {
+            "type": "reflex"
+          }
+        },
+        "math": "359^\\circ,\\ 270^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-classify/L0/golden/1/match",
+    "generator": "geometry.angle-classify",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "match",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "classification",
+      "acute",
+      "obtuse"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.G.A.1"
+    ],
+    "prompt": {
+      "key": "ang.match.2"
+    },
+    "params": {
+      "kind": "match",
+      "angles": [
+        170,
+        45,
+        90
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "170°",
+          "math": "170^\\circ"
+        },
+        {
+          "display": "45°",
+          "math": "45^\\circ"
+        },
+        {
+          "display": "90°",
+          "math": "90^\\circ"
+        }
+      ],
+      "right": [
+        {
+          "display": "right",
+          "displayMessage": {
+            "key": "ang.type.right"
+          }
+        },
+        {
+          "display": "straight",
+          "displayMessage": {
+            "key": "ang.type.straight"
+          }
+        },
+        {
+          "display": "obtuse",
+          "displayMessage": {
+            "key": "ang.type.obtuse"
+          }
+        },
+        {
+          "display": "acute",
+          "displayMessage": {
+            "key": "ang.type.acute"
+          }
+        }
+      ],
+      "pairs": [
+        2,
+        3,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.ang"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ang.step.ranges.0"
+        }
+      },
+      {
+        "message": {
+          "key": "ang.step.is",
+          "params": {
+            "type": "obtuse"
+          }
+        },
+        "math": "170^\\circ"
+      },
+      {
+        "message": {
+          "key": "ang.step.is",
+          "params": {
+            "type": "acute"
+          }
+        },
+        "math": "45^\\circ"
+      },
+      {
+        "message": {
+          "key": "ang.step.is",
+          "params": {
+            "type": "right"
+          }
+        },
+        "math": "90^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-classify/L1/golden/1/match",
+    "generator": "geometry.angle-classify",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "match",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "classification",
+      "acute",
+      "obtuse"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.G.A.1"
+    ],
+    "prompt": {
+      "key": "ang.match.2"
+    },
+    "params": {
+      "kind": "match",
+      "angles": [
+        90,
+        141,
+        180,
+        2
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "90°",
+          "math": "90^\\circ"
+        },
+        {
+          "display": "141°",
+          "math": "141^\\circ"
+        },
+        {
+          "display": "180°",
+          "math": "180^\\circ"
+        },
+        {
+          "display": "2°",
+          "math": "2^\\circ"
+        }
+      ],
+      "right": [
+        {
+          "display": "straight",
+          "displayMessage": {
+            "key": "ang.type.straight"
+          }
+        },
+        {
+          "display": "right",
+          "displayMessage": {
+            "key": "ang.type.right"
+          }
+        },
+        {
+          "display": "reflex",
+          "displayMessage": {
+            "key": "ang.type.reflex"
+          }
+        },
+        {
+          "display": "obtuse",
+          "displayMessage": {
+            "key": "ang.type.obtuse"
+          }
+        },
+        {
+          "display": "acute",
+          "displayMessage": {
+            "key": "ang.type.acute"
+          }
+        }
+      ],
+      "pairs": [
+        1,
+        3,
+        0,
+        4
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.ang"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ang.step.ranges.1"
+        }
+      },
+      {
+        "message": {
+          "key": "ang.step.is",
+          "params": {
+            "type": "right"
+          }
+        },
+        "math": "90^\\circ"
+      },
+      {
+        "message": {
+          "key": "ang.step.is",
+          "params": {
+            "type": "obtuse"
+          }
+        },
+        "math": "141^\\circ"
+      },
+      {
+        "message": {
+          "key": "ang.step.is",
+          "params": {
+            "type": "straight"
+          }
+        },
+        "math": "180^\\circ"
+      },
+      {
+        "message": {
+          "key": "ang.step.is",
+          "params": {
+            "type": "acute"
+          }
+        },
+        "math": "2^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-classify/L2/golden/1/match",
+    "generator": "geometry.angle-classify",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "match",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "classification",
+      "acute",
+      "obtuse"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.G.A.1"
+    ],
+    "prompt": {
+      "key": "ang.match.1"
+    },
+    "params": {
+      "kind": "match",
+      "angles": [
+        315,
+        6,
+        360,
+        93,
+        90
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "7/8 turn",
+          "displayMessage": {
+            "key": "ang.turn",
+            "params": {
+              "n": 7,
+              "d": 8
+            }
+          }
+        },
+        {
+          "display": "6°",
+          "math": "6^\\circ"
+        },
+        {
+          "display": "360°",
+          "math": "360^\\circ"
+        },
+        {
+          "display": "93°",
+          "math": "93^\\circ"
+        },
+        {
+          "display": "90°",
+          "math": "90^\\circ"
+        }
+      ],
+      "right": [
+        {
+          "display": "acute",
+          "displayMessage": {
+            "key": "ang.type.acute"
+          }
+        },
+        {
+          "display": "obtuse",
+          "displayMessage": {
+            "key": "ang.type.obtuse"
+          }
+        },
+        {
+          "display": "right",
+          "displayMessage": {
+            "key": "ang.type.right"
+          }
+        },
+        {
+          "display": "full",
+          "displayMessage": {
+            "key": "ang.type.full"
+          }
+        },
+        {
+          "display": "straight",
+          "displayMessage": {
+            "key": "ang.type.straight"
+          }
+        },
+        {
+          "display": "reflex",
+          "displayMessage": {
+            "key": "ang.type.reflex"
+          }
+        }
+      ],
+      "pairs": [
+        5,
+        0,
+        3,
+        1,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.ang"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ang.step.ranges.2"
+        }
+      },
+      {
+        "message": {
+          "key": "ang.step.turn",
+          "params": {
+            "n": 7,
+            "d": 8,
+            "type": "reflex",
+            "deg": 315
+          }
+        },
+        "math": "\\frac{7}{8}\\cdot 360^\\circ=315^\\circ"
+      },
+      {
+        "message": {
+          "key": "ang.step.is",
+          "params": {
+            "type": "acute"
+          }
+        },
+        "math": "6^\\circ"
+      },
+      {
+        "message": {
+          "key": "ang.step.is",
+          "params": {
+            "type": "full"
+          }
+        },
+        "math": "360^\\circ"
+      },
+      {
+        "message": {
+          "key": "ang.step.is",
+          "params": {
+            "type": "obtuse"
+          }
+        },
+        "math": "93^\\circ"
+      },
+      {
+        "message": {
+          "key": "ang.step.is",
+          "params": {
+            "type": "right"
+          }
+        },
+        "math": "90^\\circ"
+      }
+    ]
+  }
+]

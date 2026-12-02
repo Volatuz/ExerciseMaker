@@ -1,0 +1,4572 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L0/golden/1/open",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.point.1",
+      "params": {
+        "name": "P",
+        "image": "P′",
+        "mirror": "xaxis",
+        "line": ""
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -7,
+        "xMax": 7,
+        "yMin": -7,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.point",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -7,
+              "y": 0
+            },
+            {
+              "x": 7,
+              "y": 0
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": 6
+          },
+          "label": "P",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "axis-point",
+      "point": [
+        5,
+        6
+      ],
+      "mirrors": [
+        [
+          "y",
+          0
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.axis-y",
+          "params": {
+            "k": 0
+          }
+        },
+        "math": "(5,\\,6)\\;\\to\\;(5,\\,-6)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "P′"
+          }
+        },
+        "math": "P'(5,\\,-6)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5,
+              "den": 1
+            },
+            "display": "5",
+            "math": "5",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -6,
+              "den": 1
+            },
+            "display": "−6",
+            "math": "-6",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.refl.axis-point"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L0/golden/2/open",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.point.1",
+      "params": {
+        "name": "P",
+        "image": "P′",
+        "mirror": "xaxis",
+        "line": ""
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -7,
+        "xMax": 7,
+        "yMin": -7,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.point",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -7,
+              "y": 0
+            },
+            {
+              "x": 7,
+              "y": 0
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": 1
+          },
+          "label": "P",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "axis-point",
+      "point": [
+        4,
+        1
+      ],
+      "mirrors": [
+        [
+          "y",
+          0
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.axis-y",
+          "params": {
+            "k": 0
+          }
+        },
+        "math": "(4,\\,1)\\;\\to\\;(4,\\,-1)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "P′"
+          }
+        },
+        "math": "P'(4,\\,-1)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 4,
+              "den": 1
+            },
+            "display": "4",
+            "math": "4",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -1,
+              "den": 1
+            },
+            "display": "−1",
+            "math": "-1",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.refl.axis-point"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L0/golden/3/open",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.point.1",
+      "params": {
+        "name": "P",
+        "image": "P′",
+        "mirror": "yaxis",
+        "line": ""
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -7,
+        "xMax": 7,
+        "yMin": -7,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.point",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": 0,
+              "y": -7
+            },
+            {
+              "x": 0,
+              "y": 7
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 1,
+            "y": 5
+          },
+          "label": "P",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "axis-point",
+      "point": [
+        1,
+        5
+      ],
+      "mirrors": [
+        [
+          "x",
+          0
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.axis-x",
+          "params": {
+            "k": 0
+          }
+        },
+        "math": "(1,\\,5)\\;\\to\\;(-1,\\,5)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "P′"
+          }
+        },
+        "math": "P'(-1,\\,5)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -1,
+              "den": 1
+            },
+            "display": "−1",
+            "math": "-1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5,
+              "den": 1
+            },
+            "display": "5",
+            "math": "5",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.refl.axis-point"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L1/golden/1/open",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.shape.2",
+      "params": {
+        "name": "A",
+        "image": "A′",
+        "mirror": "yaxis",
+        "line": ""
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -7,
+        "xMax": 7,
+        "yMin": -7,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": 0,
+              "y": -7
+            },
+            {
+              "x": 0,
+              "y": 7
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -4,
+              "y": 1
+            },
+            {
+              "x": -6,
+              "y": 1
+            },
+            {
+              "x": -4,
+              "y": -3
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": 1
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -6,
+            "y": 1
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": -3
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "axis-shape",
+      "point": [
+        -4,
+        1
+      ],
+      "mirrors": [
+        [
+          "x",
+          0
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.axis-x",
+          "params": {
+            "k": 0
+          }
+        },
+        "math": "(-4,\\,1)\\;\\to\\;(4,\\,1)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "A'(4,\\,1)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 4,
+              "den": 1
+            },
+            "display": "4",
+            "math": "4",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.refl.axis-shape"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L1/golden/2/open",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.shape.1",
+      "params": {
+        "name": "B",
+        "image": "B′",
+        "mirror": "yaxis",
+        "line": ""
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -7,
+        "xMax": 7,
+        "yMin": -7,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "B"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": 0,
+              "y": -7
+            },
+            {
+              "x": 0,
+              "y": 7
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2,
+              "y": 0
+            },
+            {
+              "x": 4,
+              "y": -3
+            },
+            {
+              "x": 6,
+              "y": 1
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 2,
+            "y": 0
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": -3
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 1
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "axis-shape",
+      "point": [
+        4,
+        -3
+      ],
+      "mirrors": [
+        [
+          "x",
+          0
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.axis-x",
+          "params": {
+            "k": 0
+          }
+        },
+        "math": "(4,\\,-3)\\;\\to\\;(-4,\\,-3)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "B′"
+          }
+        },
+        "math": "B'(-4,\\,-3)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -4,
+              "den": 1
+            },
+            "display": "−4",
+            "math": "-4",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -3,
+              "den": 1
+            },
+            "display": "−3",
+            "math": "-3",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.refl.axis-shape"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L1/golden/3/open",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.shape.3",
+      "params": {
+        "name": "C",
+        "image": "C′",
+        "mirror": "yaxis",
+        "line": ""
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -7,
+        "xMax": 7,
+        "yMin": -7,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": 0,
+              "y": -7
+            },
+            {
+              "x": 0,
+              "y": 7
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": -3
+            },
+            {
+              "x": 3,
+              "y": 2
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 0
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": -3
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 2
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "axis-shape",
+      "point": [
+        3,
+        2
+      ],
+      "mirrors": [
+        [
+          "x",
+          0
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.axis-x",
+          "params": {
+            "k": 0
+          }
+        },
+        "math": "(3,\\,2)\\;\\to\\;(-3,\\,2)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "C′"
+          }
+        },
+        "math": "C'(-3,\\,2)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -3,
+              "den": 1
+            },
+            "display": "−3",
+            "math": "-3",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.refl.axis-shape"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L2/golden/1/open",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.shape.2",
+      "params": {
+        "name": "C",
+        "image": "C′",
+        "mirror": "line",
+        "line": "y = 1"
+      }
+    },
+    "math": "y=1",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -10,
+              "y": 1
+            },
+            {
+              "x": 10,
+              "y": 1
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 4,
+              "y": 7
+            },
+            {
+              "x": 5,
+              "y": 2
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 7,
+            "y": 6
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": 7
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": 2
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "line",
+      "point": [
+        5,
+        2
+      ],
+      "mirrors": [
+        [
+          "y",
+          1
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.line-y",
+          "params": {
+            "k": 1
+          }
+        },
+        "math": "(5,\\,2)\\;\\to\\;(5,\\,0)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "C′"
+          }
+        },
+        "math": "C'(5,\\,0)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5,
+              "den": 1
+            },
+            "display": "5",
+            "math": "5",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.refl.line"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L2/golden/2/open",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.shape.2",
+      "params": {
+        "name": "A",
+        "image": "A′",
+        "mirror": "line",
+        "line": "x = −4"
+      }
+    },
+    "math": "x=-4",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -4,
+              "y": -10
+            },
+            {
+              "x": -4,
+              "y": 10
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1,
+              "y": -7
+            },
+            {
+              "x": 0,
+              "y": -3
+            },
+            {
+              "x": -2,
+              "y": -3
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 1,
+            "y": -7
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": -3
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -2,
+            "y": -3
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "line",
+      "point": [
+        1,
+        -7
+      ],
+      "mirrors": [
+        [
+          "x",
+          -4
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.line-x",
+          "params": {
+            "k": -4
+          }
+        },
+        "math": "(1,\\,-7)\\;\\to\\;(-9,\\,-7)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "A'(-9,\\,-7)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -9,
+              "den": 1
+            },
+            "display": "−9",
+            "math": "-9",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -7,
+              "den": 1
+            },
+            "display": "−7",
+            "math": "-7",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.refl.line"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L2/golden/3/open",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.shape.1",
+      "params": {
+        "name": "C",
+        "image": "C′",
+        "mirror": "line",
+        "line": "y = 2"
+      }
+    },
+    "math": "y=2",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -10,
+              "y": 2
+            },
+            {
+              "x": 10,
+              "y": 2
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6,
+              "y": -1
+            },
+            {
+              "x": 7,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": 1
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": -1
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 7,
+            "y": 1
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": 1
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "line",
+      "point": [
+        4,
+        1
+      ],
+      "mirrors": [
+        [
+          "y",
+          2
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.line-y",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "(4,\\,1)\\;\\to\\;(4,\\,3)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "C′"
+          }
+        },
+        "math": "C'(4,\\,3)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 4,
+              "den": 1
+            },
+            "display": "4",
+            "math": "4",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3,
+              "den": 1
+            },
+            "display": "3",
+            "math": "3",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.refl.line"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L3/golden/1/open",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.shape.3",
+      "params": {
+        "name": "B",
+        "image": "B′",
+        "mirror": "line",
+        "line": "y = x"
+      }
+    },
+    "math": "y=x",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "B"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -10,
+              "y": -10
+            },
+            {
+              "x": 10,
+              "y": 10
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5,
+              "y": -2
+            },
+            {
+              "x": 1,
+              "y": -3
+            },
+            {
+              "x": 4,
+              "y": -5
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": -2
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 1,
+            "y": -3
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": -5
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "diagonal",
+      "point": [
+        1,
+        -3
+      ],
+      "mirrors": [
+        [
+          "diag",
+          1
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.diag",
+          "params": {
+            "k": 1
+          }
+        },
+        "math": "(1,\\,-3)\\;\\to\\;(-3,\\,1)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "B′"
+          }
+        },
+        "math": "B'(-3,\\,1)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -3,
+              "den": 1
+            },
+            "display": "−3",
+            "math": "-3",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.refl.diagonal"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L3/golden/2/open",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.shape.1",
+      "params": {
+        "name": "C",
+        "image": "C′",
+        "mirror": "line",
+        "line": "y = x"
+      }
+    },
+    "math": "y=x",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -10,
+              "y": -10
+            },
+            {
+              "x": 10,
+              "y": 10
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": -2
+            },
+            {
+              "x": 5,
+              "y": -2
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 7,
+            "y": 0
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": -2
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": -2
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "diagonal",
+      "point": [
+        5,
+        -2
+      ],
+      "mirrors": [
+        [
+          "diag",
+          1
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.diag",
+          "params": {
+            "k": 1
+          }
+        },
+        "math": "(5,\\,-2)\\;\\to\\;(-2,\\,5)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "C′"
+          }
+        },
+        "math": "C'(-2,\\,5)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -2,
+              "den": 1
+            },
+            "display": "−2",
+            "math": "-2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5,
+              "den": 1
+            },
+            "display": "5",
+            "math": "5",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.refl.diagonal"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L3/golden/3/open",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.shape.1",
+      "params": {
+        "name": "A",
+        "image": "A′",
+        "mirror": "line",
+        "line": "y = x"
+      }
+    },
+    "math": "y=x",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -10,
+              "y": -10
+            },
+            {
+              "x": 10,
+              "y": 10
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4,
+              "y": -1
+            },
+            {
+              "x": 7,
+              "y": -3
+            },
+            {
+              "x": 6,
+              "y": 3
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": -1
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 7,
+            "y": -3
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 3
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "diagonal",
+      "point": [
+        4,
+        -1
+      ],
+      "mirrors": [
+        [
+          "diag",
+          1
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.diag",
+          "params": {
+            "k": 1
+          }
+        },
+        "math": "(4,\\,-1)\\;\\to\\;(-1,\\,4)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "A'(-1,\\,4)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -1,
+              "den": 1
+            },
+            "display": "−1",
+            "math": "-1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 4,
+              "den": 1
+            },
+            "display": "4",
+            "math": "4",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.refl.diagonal"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L4/golden/1/open",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.double.2",
+      "params": {
+        "name": "C",
+        "image": "C″",
+        "line1": "x = 0",
+        "line2": "y = 2"
+      }
+    },
+    "math": "x=0,\\quad y=2",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": 0,
+              "y": -10
+            },
+            {
+              "x": 0,
+              "y": 10
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -10,
+              "y": 2
+            },
+            {
+              "x": 10,
+              "y": 2
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 3,
+              "y": 6
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 1,
+            "y": 5
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 1
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 6
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "double",
+      "point": [
+        3,
+        6
+      ],
+      "mirrors": [
+        [
+          "x",
+          0
+        ],
+        [
+          "y",
+          2
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.axis-x",
+          "params": {
+            "k": 0
+          }
+        },
+        "math": "(3,\\,6)\\;\\to\\;(-3,\\,6)"
+      },
+      {
+        "message": {
+          "key": "refl.step.line-y",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "(-3,\\,6)\\;\\to\\;(-3,\\,-2)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "C″"
+          }
+        },
+        "math": "C''(-3,\\,-2)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -3,
+              "den": 1
+            },
+            "display": "−3",
+            "math": "-3",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -2,
+              "den": 1
+            },
+            "display": "−2",
+            "math": "-2",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.refl.double"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L4/golden/2/open",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.double.3",
+      "params": {
+        "name": "C",
+        "image": "C″",
+        "line1": "y = −2",
+        "line2": "x = 3"
+      }
+    },
+    "math": "y=-2,\\quad x=3",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -10,
+              "y": -2
+            },
+            {
+              "x": 10,
+              "y": -2
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": 3,
+              "y": -10
+            },
+            {
+              "x": 3,
+              "y": 10
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": -3
+            },
+            {
+              "x": 2,
+              "y": 2
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 1,
+            "y": -3
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 2,
+            "y": 2
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "double",
+      "point": [
+        2,
+        2
+      ],
+      "mirrors": [
+        [
+          "y",
+          -2
+        ],
+        [
+          "x",
+          3
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.line-y",
+          "params": {
+            "k": -2
+          }
+        },
+        "math": "(2,\\,2)\\;\\to\\;(2,\\,-6)"
+      },
+      {
+        "message": {
+          "key": "refl.step.line-x",
+          "params": {
+            "k": 3
+          }
+        },
+        "math": "(2,\\,-6)\\;\\to\\;(4,\\,-6)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "C″"
+          }
+        },
+        "math": "C''(4,\\,-6)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 4,
+              "den": 1
+            },
+            "display": "4",
+            "math": "4",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -6,
+              "den": 1
+            },
+            "display": "−6",
+            "math": "-6",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.refl.double"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L4/golden/3/open",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.double.2",
+      "params": {
+        "name": "A",
+        "image": "A″",
+        "line1": "x = −1",
+        "line2": "y = −1"
+      }
+    },
+    "math": "x=-1,\\quad y=-1",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -1,
+              "y": -10
+            },
+            {
+              "x": -1,
+              "y": 10
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -10,
+              "y": -1
+            },
+            {
+              "x": 10,
+              "y": -1
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6,
+              "y": 2
+            },
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 5
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 2
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 7,
+            "y": 6
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": 5
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "double",
+      "point": [
+        6,
+        2
+      ],
+      "mirrors": [
+        [
+          "x",
+          -1
+        ],
+        [
+          "y",
+          -1
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.line-x",
+          "params": {
+            "k": -1
+          }
+        },
+        "math": "(6,\\,2)\\;\\to\\;(-8,\\,2)"
+      },
+      {
+        "message": {
+          "key": "refl.step.line-y",
+          "params": {
+            "k": -1
+          }
+        },
+        "math": "(-8,\\,2)\\;\\to\\;(-8,\\,-4)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "A″"
+          }
+        },
+        "math": "A''(-8,\\,-4)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -8,
+              "den": 1
+            },
+            "display": "−8",
+            "math": "-8",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -4,
+              "den": 1
+            },
+            "display": "−4",
+            "math": "-4",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.refl.double"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L0/golden/1",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.point.1",
+      "params": {
+        "name": "P",
+        "image": "P′",
+        "mirror": "xaxis",
+        "line": ""
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -7,
+        "xMax": 7,
+        "yMin": -7,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.point",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -7,
+              "y": 0
+            },
+            {
+              "x": 7,
+              "y": 0
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": 6
+          },
+          "label": "P",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "axis-point",
+      "point": [
+        5,
+        6
+      ],
+      "mirrors": [
+        [
+          "y",
+          0
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.axis-y",
+          "params": {
+            "k": 0
+          }
+        },
+        "math": "(5,\\,6)\\;\\to\\;(5,\\,-6)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "P′"
+          }
+        },
+        "math": "P'(5,\\,-6)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(5, −6)",
+      "display": "(5, −6)",
+      "math": "(5,\\,-6)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(−5, 6)",
+        "math": "(-5,\\,6)",
+        "errorType": "refl-wrong-axis"
+      },
+      {
+        "display": "(6, 5)",
+        "math": "(6,\\,5)",
+        "errorType": "refl-swapped"
+      },
+      {
+        "display": "(−5, −6)",
+        "math": "(-5,\\,-6)",
+        "errorType": "refl-both-signs"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.refl.axis-point"
+      },
+      "refl-wrong-axis": {
+        "key": "hint.refl-wrong-axis"
+      },
+      "refl-swapped": {
+        "key": "hint.refl-swapped"
+      },
+      "refl-both-signs": {
+        "key": "hint.refl-both-signs"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L1/golden/1",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.shape.2",
+      "params": {
+        "name": "A",
+        "image": "A′",
+        "mirror": "yaxis",
+        "line": ""
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -7,
+        "xMax": 7,
+        "yMin": -7,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": 0,
+              "y": -7
+            },
+            {
+              "x": 0,
+              "y": 7
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -4,
+              "y": 1
+            },
+            {
+              "x": -6,
+              "y": 1
+            },
+            {
+              "x": -4,
+              "y": -3
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": 1
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -6,
+            "y": 1
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": -3
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "axis-shape",
+      "point": [
+        -4,
+        1
+      ],
+      "mirrors": [
+        [
+          "x",
+          0
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.axis-x",
+          "params": {
+            "k": 0
+          }
+        },
+        "math": "(-4,\\,1)\\;\\to\\;(4,\\,1)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "A'(4,\\,1)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(4, 1)",
+      "display": "(4, 1)",
+      "math": "(4,\\,1)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(−4, −1)",
+        "math": "(-4,\\,-1)",
+        "errorType": "refl-wrong-axis"
+      },
+      {
+        "display": "(−1, 4)",
+        "math": "(-1,\\,4)",
+        "errorType": "refl-swapped"
+      },
+      {
+        "display": "(4, −1)",
+        "math": "(4,\\,-1)",
+        "errorType": "refl-both-signs"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.refl.axis-shape"
+      },
+      "refl-wrong-axis": {
+        "key": "hint.refl-wrong-axis"
+      },
+      "refl-swapped": {
+        "key": "hint.refl-swapped"
+      },
+      "refl-both-signs": {
+        "key": "hint.refl-both-signs"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L2/golden/1",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.shape.2",
+      "params": {
+        "name": "C",
+        "image": "C′",
+        "mirror": "line",
+        "line": "y = 1"
+      }
+    },
+    "math": "y=1",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -10,
+              "y": 1
+            },
+            {
+              "x": 10,
+              "y": 1
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 4,
+              "y": 7
+            },
+            {
+              "x": 5,
+              "y": 2
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 7,
+            "y": 6
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": 7
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": 2
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "line",
+      "point": [
+        5,
+        2
+      ],
+      "mirrors": [
+        [
+          "y",
+          1
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.line-y",
+          "params": {
+            "k": 1
+          }
+        },
+        "math": "(5,\\,2)\\;\\to\\;(5,\\,0)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "C′"
+          }
+        },
+        "math": "C'(5,\\,0)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(5, 0)",
+      "display": "(5, 0)",
+      "math": "(5,\\,0)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(5, 1)",
+        "math": "(5,\\,1)",
+        "errorType": "refl-miscount"
+      },
+      {
+        "display": "(5, −2)",
+        "math": "(5,\\,-2)",
+        "errorType": "refl-across-axis"
+      },
+      {
+        "display": "(−3, 2)",
+        "math": "(-3,\\,2)",
+        "errorType": "refl-wrong-axis"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.refl.line"
+      },
+      "refl-miscount": {
+        "key": "hint.refl-miscount"
+      },
+      "refl-across-axis": {
+        "key": "hint.refl-across-axis"
+      },
+      "refl-wrong-axis": {
+        "key": "hint.refl-wrong-axis"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L3/golden/1",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.shape.3",
+      "params": {
+        "name": "B",
+        "image": "B′",
+        "mirror": "line",
+        "line": "y = x"
+      }
+    },
+    "math": "y=x",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "B"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -10,
+              "y": -10
+            },
+            {
+              "x": 10,
+              "y": 10
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5,
+              "y": -2
+            },
+            {
+              "x": 1,
+              "y": -3
+            },
+            {
+              "x": 4,
+              "y": -5
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": -2
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 1,
+            "y": -3
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": -5
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "diagonal",
+      "point": [
+        1,
+        -3
+      ],
+      "mirrors": [
+        [
+          "diag",
+          1
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.diag",
+          "params": {
+            "k": 1
+          }
+        },
+        "math": "(1,\\,-3)\\;\\to\\;(-3,\\,1)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "B′"
+          }
+        },
+        "math": "B'(-3,\\,1)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−3, 1)",
+      "display": "(−3, 1)",
+      "math": "(-3,\\,1)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(3, −1)",
+        "math": "(3,\\,-1)",
+        "errorType": "refl-other-diagonal"
+      },
+      {
+        "display": "(1, 3)",
+        "math": "(1,\\,3)",
+        "errorType": "refl-wrong-axis"
+      },
+      {
+        "display": "(−1, 3)",
+        "math": "(-1,\\,3)",
+        "errorType": "refl-both-signs"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.refl.diagonal"
+      },
+      "refl-other-diagonal": {
+        "key": "hint.refl-other-diagonal"
+      },
+      "refl-wrong-axis": {
+        "key": "hint.refl-wrong-axis"
+      },
+      "refl-both-signs": {
+        "key": "hint.refl-both-signs"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L4/golden/1",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.double.2",
+      "params": {
+        "name": "C",
+        "image": "C″",
+        "line1": "x = 0",
+        "line2": "y = 2"
+      }
+    },
+    "math": "x=0,\\quad y=2",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": 0,
+              "y": -10
+            },
+            {
+              "x": 0,
+              "y": 10
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -10,
+              "y": 2
+            },
+            {
+              "x": 10,
+              "y": 2
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 3,
+              "y": 6
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 1,
+            "y": 5
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 1
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 6
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "double",
+      "point": [
+        3,
+        6
+      ],
+      "mirrors": [
+        [
+          "x",
+          0
+        ],
+        [
+          "y",
+          2
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.axis-x",
+          "params": {
+            "k": 0
+          }
+        },
+        "math": "(3,\\,6)\\;\\to\\;(-3,\\,6)"
+      },
+      {
+        "message": {
+          "key": "refl.step.line-y",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "(-3,\\,6)\\;\\to\\;(-3,\\,-2)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "C″"
+          }
+        },
+        "math": "C''(-3,\\,-2)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−3, −2)",
+      "display": "(−3, −2)",
+      "math": "(-3,\\,-2)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(−3, 6)",
+        "math": "(-3,\\,6)",
+        "errorType": "refl-only-one"
+      },
+      {
+        "display": "(−3, −4)",
+        "math": "(-3,\\,-4)",
+        "errorType": "refl-not-doubled"
+      },
+      {
+        "display": "(−3, −6)",
+        "math": "(-3,\\,-6)",
+        "errorType": "refl-across-axes"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.refl.double"
+      },
+      "refl-only-one": {
+        "key": "hint.refl-only-one"
+      },
+      "refl-not-doubled": {
+        "key": "hint.refl-not-doubled"
+      },
+      "refl-across-axes": {
+        "key": "hint.refl-across-axes"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L0/golden/1/true-false",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.point.1",
+      "params": {
+        "name": "P",
+        "image": "P′",
+        "mirror": "xaxis",
+        "line": ""
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -7,
+        "xMax": 7,
+        "yMin": -7,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.point",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -7,
+              "y": 0
+            },
+            {
+              "x": 7,
+              "y": 0
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": 6
+          },
+          "label": "P",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "axis-point",
+      "point": [
+        5,
+        6
+      ],
+      "mirrors": [
+        [
+          "y",
+          0
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.axis-y",
+          "params": {
+            "k": 0
+          }
+        },
+        "math": "(5,\\,6)\\;\\to\\;(5,\\,-6)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "P′"
+          }
+        },
+        "math": "P'(5,\\,-6)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(5, −6)",
+      "display": "(5, −6)",
+      "math": "(5,\\,-6)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(−5, 6)",
+        "math": "(-5,\\,6)",
+        "errorType": "refl-wrong-axis"
+      },
+      {
+        "display": "(6, 5)",
+        "math": "(6,\\,5)",
+        "errorType": "refl-swapped"
+      },
+      {
+        "display": "(−5, −6)",
+        "math": "(-5,\\,-6)",
+        "errorType": "refl-both-signs"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.refl.axis-point"
+      },
+      "refl-wrong-axis": {
+        "key": "hint.refl-wrong-axis"
+      },
+      "refl-swapped": {
+        "key": "hint.refl-swapped"
+      },
+      "refl-both-signs": {
+        "key": "hint.refl-both-signs"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L1/golden/1/true-false",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.shape.2",
+      "params": {
+        "name": "A",
+        "image": "A′",
+        "mirror": "yaxis",
+        "line": ""
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -7,
+        "xMax": 7,
+        "yMin": -7,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": 0,
+              "y": -7
+            },
+            {
+              "x": 0,
+              "y": 7
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -4,
+              "y": 1
+            },
+            {
+              "x": -6,
+              "y": 1
+            },
+            {
+              "x": -4,
+              "y": -3
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": 1
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -6,
+            "y": 1
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": -3
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "axis-shape",
+      "point": [
+        -4,
+        1
+      ],
+      "mirrors": [
+        [
+          "x",
+          0
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.axis-x",
+          "params": {
+            "k": 0
+          }
+        },
+        "math": "(-4,\\,1)\\;\\to\\;(4,\\,1)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "A'(4,\\,1)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(4, 1)",
+      "display": "(4, 1)",
+      "math": "(4,\\,1)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(−4, −1)",
+        "math": "(-4,\\,-1)",
+        "errorType": "refl-wrong-axis"
+      },
+      {
+        "display": "(−1, 4)",
+        "math": "(-1,\\,4)",
+        "errorType": "refl-swapped"
+      },
+      {
+        "display": "(4, −1)",
+        "math": "(4,\\,-1)",
+        "errorType": "refl-both-signs"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.refl.axis-shape"
+      },
+      "refl-wrong-axis": {
+        "key": "hint.refl-wrong-axis"
+      },
+      "refl-swapped": {
+        "key": "hint.refl-swapped"
+      },
+      "refl-both-signs": {
+        "key": "hint.refl-both-signs"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L2/golden/1/true-false",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.shape.2",
+      "params": {
+        "name": "C",
+        "image": "C′",
+        "mirror": "line",
+        "line": "y = 1"
+      }
+    },
+    "math": "y=1",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -10,
+              "y": 1
+            },
+            {
+              "x": 10,
+              "y": 1
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7,
+              "y": 6
+            },
+            {
+              "x": 4,
+              "y": 7
+            },
+            {
+              "x": 5,
+              "y": 2
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 7,
+            "y": 6
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": 7
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": 2
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "line",
+      "point": [
+        5,
+        2
+      ],
+      "mirrors": [
+        [
+          "y",
+          1
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.line-y",
+          "params": {
+            "k": 1
+          }
+        },
+        "math": "(5,\\,2)\\;\\to\\;(5,\\,0)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "C′"
+          }
+        },
+        "math": "C'(5,\\,0)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(5, 0)",
+      "display": "(5, 0)",
+      "math": "(5,\\,0)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(5, 1)",
+        "math": "(5,\\,1)",
+        "errorType": "refl-miscount"
+      },
+      {
+        "display": "(5, −2)",
+        "math": "(5,\\,-2)",
+        "errorType": "refl-across-axis"
+      },
+      {
+        "display": "(−3, 2)",
+        "math": "(-3,\\,2)",
+        "errorType": "refl-wrong-axis"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.refl.line"
+      },
+      "refl-miscount": {
+        "key": "hint.refl-miscount"
+      },
+      "refl-across-axis": {
+        "key": "hint.refl-across-axis"
+      },
+      "refl-wrong-axis": {
+        "key": "hint.refl-wrong-axis"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L3/golden/1/true-false",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.shape.3",
+      "params": {
+        "name": "B",
+        "image": "B′",
+        "mirror": "line",
+        "line": "y = x"
+      }
+    },
+    "math": "y=x",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "B"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -10,
+              "y": -10
+            },
+            {
+              "x": 10,
+              "y": 10
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5,
+              "y": -2
+            },
+            {
+              "x": 1,
+              "y": -3
+            },
+            {
+              "x": 4,
+              "y": -5
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": -2
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 1,
+            "y": -3
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": -5
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "diagonal",
+      "point": [
+        1,
+        -3
+      ],
+      "mirrors": [
+        [
+          "diag",
+          1
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.diag",
+          "params": {
+            "k": 1
+          }
+        },
+        "math": "(1,\\,-3)\\;\\to\\;(-3,\\,1)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "B′"
+          }
+        },
+        "math": "B'(-3,\\,1)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−3, 1)",
+      "display": "(−3, 1)",
+      "math": "(-3,\\,1)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(3, −1)",
+        "math": "(3,\\,-1)",
+        "errorType": "refl-other-diagonal"
+      },
+      {
+        "display": "(1, 3)",
+        "math": "(1,\\,3)",
+        "errorType": "refl-wrong-axis"
+      },
+      {
+        "display": "(−1, 3)",
+        "math": "(-1,\\,3)",
+        "errorType": "refl-both-signs"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.refl.diagonal"
+      },
+      "refl-other-diagonal": {
+        "key": "hint.refl-other-diagonal"
+      },
+      "refl-wrong-axis": {
+        "key": "hint.refl-wrong-axis"
+      },
+      "refl-both-signs": {
+        "key": "hint.refl-both-signs"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.reflection/L4/golden/1/true-false",
+    "generator": "geometry.reflection",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.transformations",
+    "tags": [
+      "reflection",
+      "symmetry",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.B",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "refl.double.2",
+      "params": {
+        "name": "C",
+        "image": "C″",
+        "line1": "x = 0",
+        "line2": "y = 2"
+      }
+    },
+    "math": "x=0,\\quad y=2",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "refl.alt.shape",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": 0,
+              "y": -10
+            },
+            {
+              "x": 0,
+              "y": 10
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "line",
+          "through": [
+            {
+              "x": -10,
+              "y": 2
+            },
+            {
+              "x": 10,
+              "y": 2
+            }
+          ],
+          "role": "mirror",
+          "dashed": true
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1,
+              "y": 5
+            },
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 3,
+              "y": 6
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 1,
+            "y": 5
+          },
+          "label": "A",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 1
+          },
+          "label": "B",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 6
+          },
+          "label": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "double",
+      "point": [
+        3,
+        6
+      ],
+      "mirrors": [
+        [
+          "x",
+          0
+        ],
+        [
+          "y",
+          2
+        ]
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "refl.step.axis-x",
+          "params": {
+            "k": 0
+          }
+        },
+        "math": "(3,\\,6)\\;\\to\\;(-3,\\,6)"
+      },
+      {
+        "message": {
+          "key": "refl.step.line-y",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "(-3,\\,6)\\;\\to\\;(-3,\\,-2)"
+      },
+      {
+        "message": {
+          "key": "refl.step.answer",
+          "params": {
+            "image": "C″"
+          }
+        },
+        "math": "C''(-3,\\,-2)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−3, −2)",
+      "display": "(−3, −2)",
+      "math": "(-3,\\,-2)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(−3, 6)",
+        "math": "(-3,\\,6)",
+        "errorType": "refl-only-one"
+      },
+      {
+        "display": "(−3, −4)",
+        "math": "(-3,\\,-4)",
+        "errorType": "refl-not-doubled"
+      },
+      {
+        "display": "(−3, −6)",
+        "math": "(-3,\\,-6)",
+        "errorType": "refl-across-axes"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.refl.double"
+      },
+      "refl-only-one": {
+        "key": "hint.refl-only-one"
+      },
+      "refl-not-doubled": {
+        "key": "hint.refl-not-doubled"
+      },
+      "refl-across-axes": {
+        "key": "hint.refl-across-axes"
+      }
+    }
+  }
+]
