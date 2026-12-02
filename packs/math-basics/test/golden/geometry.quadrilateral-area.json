@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.area",
     "tags": [
@@ -91,7 +91,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.area",
     "tags": [
@@ -174,7 +174,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.area",
     "tags": [
@@ -254,7 +254,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.area",
     "tags": [
@@ -341,7 +341,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.area",
     "tags": [
@@ -428,7 +428,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.area",
     "tags": [
@@ -515,7 +515,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.area",
     "tags": [
@@ -600,7 +600,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.area",
     "tags": [
@@ -687,7 +687,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.area",
     "tags": [
@@ -764,6 +764,520 @@
           "key": "quad.step.trapezoid"
         },
         "math": "A=\\frac{(B+b)\\times h}{2}=\\frac{(30+15)\\times 16}{2}=360"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.quadrilateral-area/L3/golden/1/open",
+    "generator": "geometry.quadrilateral-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "quadrilateral",
+      "square",
+      "rectangle",
+      "parallelogram",
+      "rhombus",
+      "trapezoid"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "quad.prompt.parallelogram.1",
+      "params": {
+        "b": "11.3",
+        "h": "2.3",
+        "s": "3.2",
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "parallelogram",
+      "b": "11.3",
+      "h": "2.3",
+      "s": "3.2"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2599,
+        "den": 100
+      },
+      "display": "25.99",
+      "math": "25.99",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12.995",
+        "math": "12.995",
+        "errorType": "area-halved"
+      },
+      {
+        "display": "36.16",
+        "math": "36.16",
+        "errorType": "area-used-slanted-side"
+      },
+      {
+        "display": "29",
+        "math": "29",
+        "errorType": "area-perimeter-confusion"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.quad"
+      },
+      "area-halved": {
+        "key": "hint.area-halved"
+      },
+      "area-used-slanted-side": {
+        "key": "hint.area-used-slanted-side"
+      },
+      "area-perimeter-confusion": {
+        "key": "hint.area-perimeter-confusion"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "quad.step.parallelogram"
+        },
+        "math": "A=b\\times h=11.3\\times 2.3=25.99"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.quadrilateral-area/L3/golden/2/open",
+    "generator": "geometry.quadrilateral-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "quadrilateral",
+      "square",
+      "rectangle",
+      "parallelogram",
+      "rhombus",
+      "trapezoid"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "quad.prompt.rectangle.1",
+      "params": {
+        "b": "12.1",
+        "h": "13.3",
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "rectangle",
+      "b": "12.1",
+      "h": "13.3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 16093,
+        "den": 100
+      },
+      "display": "160.93",
+      "math": "160.93",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "80.465",
+        "math": "80.465",
+        "errorType": "area-halved"
+      },
+      {
+        "display": "50.8",
+        "math": "50.8",
+        "errorType": "area-perimeter-confusion"
+      },
+      {
+        "display": "25.4",
+        "math": "25.4",
+        "errorType": "area-added"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.quad"
+      },
+      "area-halved": {
+        "key": "hint.area-halved"
+      },
+      "area-perimeter-confusion": {
+        "key": "hint.area-perimeter-confusion"
+      },
+      "area-added": {
+        "key": "hint.area-added"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "quad.step.rectangle"
+        },
+        "math": "A=b\\times h=12.1\\times 13.3=160.93"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.quadrilateral-area/L3/golden/3/open",
+    "generator": "geometry.quadrilateral-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "quadrilateral",
+      "square",
+      "rectangle",
+      "parallelogram",
+      "rhombus",
+      "trapezoid"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "quad.prompt.rectangle.1",
+      "params": {
+        "b": "14.7",
+        "h": "6.9",
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "rectangle",
+      "b": "14.7",
+      "h": "6.9"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 10143,
+        "den": 100
+      },
+      "display": "101.43",
+      "math": "101.43",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "50.715",
+        "math": "50.715",
+        "errorType": "area-halved"
+      },
+      {
+        "display": "21.6",
+        "math": "21.6",
+        "errorType": "area-added"
+      },
+      {
+        "display": "43.2",
+        "math": "43.2",
+        "errorType": "area-perimeter-confusion"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.quad"
+      },
+      "area-halved": {
+        "key": "hint.area-halved"
+      },
+      "area-added": {
+        "key": "hint.area-added"
+      },
+      "area-perimeter-confusion": {
+        "key": "hint.area-perimeter-confusion"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "quad.step.rectangle"
+        },
+        "math": "A=b\\times h=14.7\\times 6.9=101.43"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.quadrilateral-area/L4/golden/1/open",
+    "generator": "geometry.quadrilateral-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "quadrilateral",
+      "square",
+      "rectangle",
+      "parallelogram",
+      "rhombus",
+      "trapezoid"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "quad.prompt.trapezoid.3",
+      "params": {
+        "B": "16.07",
+        "b": "1.8",
+        "h": "15.93",
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "trapezoid",
+      "B": "16.07",
+      "b": "1.8",
+      "h": "15.93"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2846691,
+        "den": 20000
+      },
+      "display": "142.33455",
+      "math": "142.33455",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "230.39559",
+        "math": "230.39559",
+        "errorType": "area-multiplied-bases"
+      },
+      {
+        "display": "284.6691",
+        "math": "284.6691",
+        "errorType": "area-forgot-half"
+      },
+      {
+        "display": "255.9951",
+        "math": "255.9951",
+        "errorType": "area-one-base"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.quad"
+      },
+      "area-multiplied-bases": {
+        "key": "hint.area-multiplied-bases"
+      },
+      "area-forgot-half": {
+        "key": "hint.area-forgot-half"
+      },
+      "area-one-base": {
+        "key": "hint.area-one-base"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "quad.step.trapezoid"
+        },
+        "math": "A=\\frac{(B+b)\\times h}{2}=\\frac{(16.07+1.8)\\times 15.93}{2}=142.33455"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.quadrilateral-area/L4/golden/2/open",
+    "generator": "geometry.quadrilateral-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "quadrilateral",
+      "square",
+      "rectangle",
+      "parallelogram",
+      "rhombus",
+      "trapezoid"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "quad.prompt.rectangle.2",
+      "params": {
+        "b": "15.42",
+        "h": "5.27",
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "rectangle",
+      "b": "15.42",
+      "h": "5.27"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 406317,
+        "den": 5000
+      },
+      "display": "81.2634",
+      "math": "81.2634",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "20.69",
+        "math": "20.69",
+        "errorType": "area-added"
+      },
+      {
+        "display": "41.38",
+        "math": "41.38",
+        "errorType": "area-perimeter-confusion"
+      },
+      {
+        "display": "40.6317",
+        "math": "40.6317",
+        "errorType": "area-halved"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.quad"
+      },
+      "area-added": {
+        "key": "hint.area-added"
+      },
+      "area-perimeter-confusion": {
+        "key": "hint.area-perimeter-confusion"
+      },
+      "area-halved": {
+        "key": "hint.area-halved"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "quad.step.rectangle"
+        },
+        "math": "A=b\\times h=15.42\\times 5.27=81.2634"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.quadrilateral-area/L4/golden/3/open",
+    "generator": "geometry.quadrilateral-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "quadrilateral",
+      "square",
+      "rectangle",
+      "parallelogram",
+      "rhombus",
+      "trapezoid"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "quad.prompt.rhombus.1",
+      "params": {
+        "D": "25.05",
+        "d": "11.55",
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "rhombus",
+      "D": "25.05",
+      "d": "11.55"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 115731,
+        "den": 800
+      },
+      "display": "144.66375",
+      "math": "144.66375",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "72.331875",
+        "math": "72.331875",
+        "errorType": "area-halved-twice"
+      },
+      {
+        "display": "18.3",
+        "math": "18.3",
+        "errorType": "area-added"
+      },
+      {
+        "display": "289.3275",
+        "math": "289.3275",
+        "errorType": "area-forgot-half"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.quad"
+      },
+      "area-halved-twice": {
+        "key": "hint.area-halved-twice"
+      },
+      "area-added": {
+        "key": "hint.area-added"
+      },
+      "area-forgot-half": {
+        "key": "hint.area-forgot-half"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "quad.step.rhombus"
+        },
+        "math": "A=\\frac{D\\times d}{2}=\\frac{25.05\\times 11.55}{2}=144.66375"
       }
     ]
   }

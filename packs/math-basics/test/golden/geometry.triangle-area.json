@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.area",
     "tags": [
@@ -86,7 +86,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.area",
     "tags": [
@@ -166,7 +166,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.area",
     "tags": [
@@ -246,7 +246,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.area",
     "tags": [
@@ -326,7 +326,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.area",
     "tags": [
@@ -406,7 +406,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.area",
     "tags": [
@@ -486,7 +486,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.area",
     "tags": [
@@ -572,7 +572,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.area",
     "tags": [
@@ -658,7 +658,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "geometry.area",
     "tags": [
@@ -734,6 +734,492 @@
           "key": "tri.step.solve"
         },
         "math": "b=\\frac{2\\times 80}{16}=10"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-area/L3/golden/1/open",
+    "generator": "geometry.triangle-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "triangle"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "tri.prompt.base-height.2",
+      "params": {
+        "b": "17.2",
+        "h": "9.2",
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "base-height",
+      "b": "17.2",
+      "h": "9.2"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1978,
+        "den": 25
+      },
+      "display": "79.12",
+      "math": "79.12",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "13.2",
+        "math": "13.2",
+        "errorType": "area-added"
+      },
+      {
+        "display": "158.24",
+        "math": "158.24",
+        "errorType": "area-forgot-half"
+      },
+      {
+        "display": "26.4",
+        "math": "26.4",
+        "errorType": "area-perimeter-confusion"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.triangle"
+      },
+      "area-added": {
+        "key": "hint.area-added"
+      },
+      "area-forgot-half": {
+        "key": "hint.area-forgot-half"
+      },
+      "area-perimeter-confusion": {
+        "key": "hint.area-perimeter-confusion"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.formula"
+        },
+        "math": "A=\\frac{b\\times h}{2}=\\frac{17.2\\times 9.2}{2}=79.12"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-area/L3/golden/2/open",
+    "generator": "geometry.triangle-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "triangle"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "tri.prompt.base-height.2",
+      "params": {
+        "b": "34.9",
+        "h": "17.1",
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "base-height",
+      "b": "34.9",
+      "h": "17.1"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 59679,
+        "den": 200
+      },
+      "display": "298.395",
+      "math": "298.395",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "596.79",
+        "math": "596.79",
+        "errorType": "area-forgot-half"
+      },
+      {
+        "display": "52",
+        "math": "52",
+        "errorType": "area-perimeter-confusion"
+      },
+      {
+        "display": "149.1975",
+        "math": "149.1975",
+        "errorType": "area-halved-twice"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.triangle"
+      },
+      "area-forgot-half": {
+        "key": "hint.area-forgot-half"
+      },
+      "area-perimeter-confusion": {
+        "key": "hint.area-perimeter-confusion"
+      },
+      "area-halved-twice": {
+        "key": "hint.area-halved-twice"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.formula"
+        },
+        "math": "A=\\frac{b\\times h}{2}=\\frac{34.9\\times 17.1}{2}=298.395"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-area/L3/golden/3/open",
+    "generator": "geometry.triangle-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "triangle"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "tri.prompt.base-height.1",
+      "params": {
+        "b": "13.1",
+        "h": "17.7",
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "base-height",
+      "b": "13.1",
+      "h": "17.7"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 23187,
+        "den": 200
+      },
+      "display": "115.935",
+      "math": "115.935",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "30.8",
+        "math": "30.8",
+        "errorType": "area-perimeter-confusion"
+      },
+      {
+        "display": "15.4",
+        "math": "15.4",
+        "errorType": "area-added"
+      },
+      {
+        "display": "231.87",
+        "math": "231.87",
+        "errorType": "area-forgot-half"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.triangle"
+      },
+      "area-perimeter-confusion": {
+        "key": "hint.area-perimeter-confusion"
+      },
+      "area-added": {
+        "key": "hint.area-added"
+      },
+      "area-forgot-half": {
+        "key": "hint.area-forgot-half"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.formula"
+        },
+        "math": "A=\\frac{b\\times h}{2}=\\frac{13.1\\times 17.7}{2}=115.935"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-area/L4/golden/1/open",
+    "generator": "geometry.triangle-area",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "triangle"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "tri.prompt.find-height.1",
+      "params": {
+        "area": "484.946",
+        "known": "36.19",
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "find-height",
+      "area": "484.946",
+      "known": "36.19"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 134,
+        "den": 5
+      },
+      "display": "26.8",
+      "math": "26.8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "448.756",
+        "math": "448.756",
+        "errorType": "area-subtracted"
+      },
+      {
+        "display": "13.4",
+        "math": "13.4",
+        "errorType": "area-forgot-double"
+      },
+      {
+        "display": "17550.19574",
+        "math": "17550.19574",
+        "errorType": "area-multiplied"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.triangle"
+      },
+      "area-subtracted": {
+        "key": "hint.area-subtracted"
+      },
+      "area-forgot-double": {
+        "key": "hint.area-forgot-double"
+      },
+      "area-multiplied": {
+        "key": "hint.area-multiplied"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.formula"
+        },
+        "math": "484.946=\\frac{36.19\\times h}{2}"
+      },
+      {
+        "message": {
+          "key": "tri.step.solve"
+        },
+        "math": "h=\\frac{2\\times 484.946}{36.19}=26.8"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-area/L4/golden/2/open",
+    "generator": "geometry.triangle-area",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "triangle"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "tri.prompt.base-height.3",
+      "params": {
+        "b": "8.31",
+        "h": "7.1",
+        "unit": "m"
+      }
+    },
+    "params": {
+      "kind": "base-height",
+      "b": "8.31",
+      "h": "7.1"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 59001,
+        "den": 2000
+      },
+      "display": "29.5005",
+      "math": "29.5005",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "59.001",
+        "math": "59.001",
+        "errorType": "area-forgot-half"
+      },
+      {
+        "display": "15.41",
+        "math": "15.41",
+        "errorType": "area-perimeter-confusion"
+      },
+      {
+        "display": "14.75025",
+        "math": "14.75025",
+        "errorType": "area-halved-twice"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.triangle"
+      },
+      "area-forgot-half": {
+        "key": "hint.area-forgot-half"
+      },
+      "area-perimeter-confusion": {
+        "key": "hint.area-perimeter-confusion"
+      },
+      "area-halved-twice": {
+        "key": "hint.area-halved-twice"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.formula"
+        },
+        "math": "A=\\frac{b\\times h}{2}=\\frac{8.31\\times 7.1}{2}=29.5005"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.triangle-area/L4/golden/3/open",
+    "generator": "geometry.triangle-area",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.area",
+    "tags": [
+      "area",
+      "triangle"
+    ],
+    "curriculum": [
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "tri.prompt.base-height.1",
+      "params": {
+        "b": "7.05",
+        "h": "5.2",
+        "unit": "cm"
+      }
+    },
+    "params": {
+      "kind": "base-height",
+      "b": "7.05",
+      "h": "5.2"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1833,
+        "den": 100
+      },
+      "display": "18.33",
+      "math": "18.33",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "6.125",
+        "math": "6.125",
+        "errorType": "area-added"
+      },
+      {
+        "display": "12.25",
+        "math": "12.25",
+        "errorType": "area-perimeter-confusion"
+      },
+      {
+        "display": "36.66",
+        "math": "36.66",
+        "errorType": "area-forgot-half"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.area.triangle"
+      },
+      "area-added": {
+        "key": "hint.area-added"
+      },
+      "area-perimeter-confusion": {
+        "key": "hint.area-perimeter-confusion"
+      },
+      "area-forgot-half": {
+        "key": "hint.area-forgot-half"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tri.step.formula"
+        },
+        "math": "A=\\frac{b\\times h}{2}=\\frac{7.05\\times 5.2}{2}=18.33"
       }
     ]
   }

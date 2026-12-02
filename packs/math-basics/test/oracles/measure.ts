@@ -66,17 +66,46 @@ export const imperialOracle: Oracle = (inst) => {
   return `unknown kind ${String(p.kind)}`;
 };
 
+/**
+ * A square root asked rounded to `places` decimals: the root must be irrational (exact roots belong to the lower
+ * levels), the answer A must satisfy (A − h)² < S < (A + h)² with h half a unit in the last place, it must be
+ * written with exactly `places` decimals, accepted within one unit, and every distractor must lie outside that.
+ */
+function roundedRoot(inst: Parameters<Oracle>[0], S: Q, places: number): string | null {
+  let exact = true;
+  try {
+    qroot(S, 2);
+  } catch {
+    exact = false;
+  }
+  if (exact) return `the root of ${S} is exact; rounded levels need an irrational one`;
+  const A = answerQ(inst), unit = Q.of(10 ** places), h = Q.of(`1/${2 * 10 ** places}`);
+  if (A.mul(unit).d !== 1n) return `answer ${A} has more than ${places} decimals`;
+  const lo = A.sub(h), hi = A.add(h);
+  if (!(lo.mul(lo).lt(S) && S.lt(hi.mul(hi)))) return `${A} is not √${S} rounded to ${places} decimals`;
+  const ans = inst.answer as { display: string; equivalence?: string; tolerance?: number };
+  if (ans.display.split(".")[1]?.length !== places) return `answer ${ans.display} is not written with ${places} decimals`;
+  if (ans.equivalence !== "decimal" || ans.tolerance !== 10 ** -places) return "a rounded answer needs decimal equivalence within one unit";
+  for (const d of inst.distractors) if (Q.of(d.display.replace("−", "-")).sub(A).abs().lt(Q.of(`2/${10 ** places}`))) return `distractor ${d.display} is too close to ${A}`;
+  return null;
+}
+
 export const pythagoreanOracle: Oracle = (inst) => {
   const p = inst.params as P;
   const a = q(p.a);
-  if (p.b !== undefined) return same(inst, qroot(a.mul(a).add(q(p.b).mul(q(p.b))), 2));
-  return same(inst, qroot(q(p.c).mul(q(p.c)).sub(a.mul(a)), 2));
+  const S = p.b !== undefined ? a.mul(a).add(q(p.b).mul(q(p.b))) : q(p.c).mul(q(p.c)).sub(a.mul(a));
+  if ((p.places !== undefined) !== inst.level >= 3) return "only levels 3 and 4 round";
+  if (p.places !== undefined) return roundedRoot(inst, S, Number(p.places));
+  return same(inst, qroot(S, 2));
 };
 
 export const distanceOracle: Oracle = (inst) => {
-  const { a, b } = inst.params as { a: [number, number]; b: [number, number] };
+  const { a, b, places } = inst.params as { a: [number, number]; b: [number, number]; places?: number };
   const dx = q(b[0] - a[0]), dy = q(b[1] - a[1]);
-  return same(inst, qroot(dx.mul(dx).add(dy.mul(dy)), 2));
+  const S = dx.mul(dx).add(dy.mul(dy));
+  if ((places !== undefined) !== inst.level >= 3) return "only levels 3 and 4 round";
+  if (places !== undefined) return roundedRoot(inst, S, places);
+  return same(inst, qroot(S, 2));
 };
 
 const half = Q.of("0.5");
