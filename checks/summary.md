@@ -1,4 +1,4 @@
-### ✅ All browser checks passed: 50 exercises × 2 languages × 3 levels (300 views).
+### ✅ All browser checks passed: 54 exercises × their levels and answer types × 2 languages (980 views).
 
-Every exercise was checked (shared code changed since e42e80a: package.json, packages/core/src/index.ts, packages/core/src/messages.ts, packages/i18n/src/index.ts, packages/render-web/locales/en.json, …).
+Every exercise was checked (shared code changed since 412cf7e: packages/core/src/define.ts, packages/core/src/exam.ts, packages/core/src/match.ts, packages/core/src/messages.ts, packages/core/src/types.ts, …).
 
