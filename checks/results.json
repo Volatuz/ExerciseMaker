@@ -3,1728 +3,1547 @@
   "problems": [],
   "rows": [
     {
-      "id": "geometry.angle-pairs",
+      "id": "proportionality.ratios",
       "format": "open",
       "locale": "en",
       "level": "0",
-      "prompt": "What is the measure of the angle marked x? Give it in degrees.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "prompt": "Write this ratio in its simplest form.",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "geometry.angle-pairs",
+      "id": "proportionality.ratios",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "What value of x makes the two ratios equal?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.ratios",
       "format": "open",
       "locale": "en",
       "level": "2",
-      "prompt": "What is the measure of the angle marked x? Give it in degrees.",
+      "prompt": "Solve the proportion for x.",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "geometry.angle-pairs",
+      "id": "proportionality.ratios",
       "format": "open",
       "locale": "en",
       "level": "3",
-      "prompt": "What is the complement of the supplement of 173.5°? Give it in degrees.",
+      "prompt": "In a class the ratio of boys to girls is 2:9. There are 30 boys. How many girls are there?",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "geometry.angle-pairs",
+      "id": "proportionality.ratios",
       "format": "open",
       "locale": "en",
       "level": "4",
-      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "prompt": "Express this ratio in lowest terms, with whole numbers.",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "geometry.angle-pairs",
+      "id": "proportionality.ratios",
       "format": "open",
       "locale": "es",
       "level": "0",
-      "prompt": "¿Cuánto mide el ángulo marcado x? Dalo en grados.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "prompt": "Escribe esta razón en su forma más simple.",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "geometry.angle-pairs",
+      "id": "proportionality.ratios",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Qué valor de x hace que las dos razones sean iguales?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.ratios",
       "format": "open",
       "locale": "es",
       "level": "2",
-      "prompt": "¿Cuánto mide el ángulo marcado x? Dalo en grados.",
+      "prompt": "Resuelve la proporción para x.",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "geometry.angle-pairs",
+      "id": "proportionality.ratios",
       "format": "open",
       "locale": "es",
       "level": "3",
-      "prompt": "¿Cuál es el complemento del suplemento de 173,5°? Dalo en grados.",
+      "prompt": "En un curso la razón entre niños y niñas es 2:9. Hay 30 niños. ¿Cuántas niñas hay?",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "geometry.angle-pairs",
+      "id": "proportionality.ratios",
       "format": "open",
       "locale": "es",
       "level": "4",
-      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "prompt": "Expresa esta razón en su mínima expresión, con números enteros.",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "geometry.angle-pairs",
+      "id": "proportionality.ratios",
       "format": "choice",
       "locale": "en",
       "level": "0",
-      "prompt": "What is the measure of the angle marked x? Give it in degrees.",
-      "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Use the angles marked in the figure to find x, in degrees.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "What is the measure of the angle marked x? Give it in degrees.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "choice",
-      "locale": "en",
-      "level": "3",
-      "prompt": "What is the complement of the supplement of 173.5°? Give it in degrees.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "choice",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Use the angles marked in the figure to find x, in degrees.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuánto mide el ángulo marcado x? Dalo en grados.",
-      "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuánto mide el ángulo marcado x? Dalo en grados.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "choice",
-      "locale": "es",
-      "level": "3",
-      "prompt": "¿Cuál es el complemento del suplemento de 173,5°? Dalo en grados.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "choice",
-      "locale": "es",
-      "level": "4",
-      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "true-false",
-      "locale": "en",
-      "level": "0",
-      "prompt": "What is the measure of the angle marked x? Give it in degrees.",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "true-false",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Use the angles marked in the figure to find x, in degrees.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "true-false",
-      "locale": "en",
-      "level": "2",
-      "prompt": "What is the measure of the angle marked x? Give it in degrees.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "true-false",
-      "locale": "en",
-      "level": "3",
-      "prompt": "What is the complement of the supplement of 173.5°? Give it in degrees.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "true-false",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Use the angles marked in the figure to find x, in degrees.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "true-false",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuánto mide el ángulo marcado x? Dalo en grados.",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "true-false",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "true-false",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuánto mide el ángulo marcado x? Dalo en grados.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "true-false",
-      "locale": "es",
-      "level": "3",
-      "prompt": "¿Cuál es el complemento del suplemento de 173,5°? Dalo en grados.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.angle-pairs",
-      "format": "true-false",
-      "locale": "es",
-      "level": "4",
-      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Lines r and s are parallel, and the figure is drawn to scale. Find the measure of angle x, in degrees.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "The lines r and s are parallel. Use the angles marked to find x, in degrees.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "r ∥ s. What is the measure of the angle marked x, in degrees?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "open",
-      "locale": "en",
-      "level": "3",
-      "prompt": "r ∥ s. What is the measure of the angle marked x, in degrees?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "open",
-      "locale": "en",
-      "level": "4",
-      "prompt": "r ∥ s. What is the measure of the angle marked x, in degrees?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Las rectas r y s son paralelas y la figura está a escala. Halla la medida del ángulo x, en grados.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Las rectas r y s son paralelas. Usa los ángulos marcados para hallar x, en grados.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "r ∥ s. ¿Cuánto mide el ángulo marcado x, en grados?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "open",
-      "locale": "es",
-      "level": "3",
-      "prompt": "r ∥ s. ¿Cuánto mide el ángulo marcado x, en grados?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "open",
-      "locale": "es",
-      "level": "4",
-      "prompt": "r ∥ s. ¿Cuánto mide el ángulo marcado x, en grados?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Lines r and s are parallel, and the figure is drawn to scale. Find the measure of angle x, in degrees.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "The lines r and s are parallel. Use the angles marked to find x, in degrees.",
+      "prompt": "Write this ratio in its simplest form.",
       "tries": 4,
       "steps": 2
     },
     {
-      "id": "geometry.parallel-transversal",
+      "id": "proportionality.ratios",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "What value of x makes the two ratios equal?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.ratios",
       "format": "choice",
       "locale": "en",
       "level": "2",
-      "prompt": "r ∥ s. What is the measure of the angle marked x, in degrees?",
-      "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "choice",
-      "locale": "en",
-      "level": "3",
-      "prompt": "r ∥ s. What is the measure of the angle marked x, in degrees?",
-      "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "choice",
-      "locale": "en",
-      "level": "4",
-      "prompt": "r ∥ s. What is the measure of the angle marked x, in degrees?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Las rectas r y s son paralelas y la figura está a escala. Halla la medida del ángulo x, en grados.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Las rectas r y s son paralelas. Usa los ángulos marcados para hallar x, en grados.",
+      "prompt": "Solve the proportion for x.",
       "tries": 4,
       "steps": 2
     },
     {
-      "id": "geometry.parallel-transversal",
+      "id": "proportionality.ratios",
       "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "r ∥ s. ¿Cuánto mide el ángulo marcado x, en grados?",
+      "locale": "en",
+      "level": "3",
+      "prompt": "In a class the ratio of boys to girls is 2:9. There are 30 boys. How many girls are there?",
       "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "choice",
-      "locale": "es",
-      "level": "3",
-      "prompt": "r ∥ s. ¿Cuánto mide el ángulo marcado x, en grados?",
-      "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "choice",
-      "locale": "es",
-      "level": "4",
-      "prompt": "r ∥ s. ¿Cuánto mide el ángulo marcado x, en grados?",
-      "tries": 1,
       "steps": 2
     },
     {
-      "id": "geometry.parallel-transversal",
-      "format": "true-false",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Lines r and s are parallel, and the figure is drawn to scale. Find the measure of angle x, in degrees.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "true-false",
-      "locale": "en",
-      "level": "1",
-      "prompt": "The lines r and s are parallel. Use the angles marked to find x, in degrees.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "true-false",
-      "locale": "en",
-      "level": "2",
-      "prompt": "r ∥ s. What is the measure of the angle marked x, in degrees?",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "true-false",
-      "locale": "en",
-      "level": "3",
-      "prompt": "r ∥ s. What is the measure of the angle marked x, in degrees?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "true-false",
-      "locale": "en",
-      "level": "4",
-      "prompt": "r ∥ s. What is the measure of the angle marked x, in degrees?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "true-false",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Las rectas r y s son paralelas y la figura está a escala. Halla la medida del ángulo x, en grados.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "true-false",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Las rectas r y s son paralelas. Usa los ángulos marcados para hallar x, en grados.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "true-false",
-      "locale": "es",
-      "level": "2",
-      "prompt": "r ∥ s. ¿Cuánto mide el ángulo marcado x, en grados?",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "true-false",
-      "locale": "es",
-      "level": "3",
-      "prompt": "r ∥ s. ¿Cuánto mide el ángulo marcado x, en grados?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.parallel-transversal",
-      "format": "true-false",
-      "locale": "es",
-      "level": "4",
-      "prompt": "r ∥ s. ¿Cuánto mide el ángulo marcado x, en grados?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.interior-angles",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Use the angles marked in the figure to find x, in degrees.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.interior-angles",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Use the angles marked in the figure to find x, in degrees.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.interior-angles",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Use the angles marked in the figure to find x, in degrees.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.interior-angles",
-      "format": "open",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Use the angles marked in the figure to find x, in degrees.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.interior-angles",
-      "format": "open",
-      "locale": "en",
-      "level": "4",
-      "prompt": "What is the measure of one interior angle of a regular 30-sided polygon, in degrees?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.interior-angles",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.interior-angles",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.interior-angles",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.interior-angles",
-      "format": "open",
-      "locale": "es",
-      "level": "3",
-      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.interior-angles",
-      "format": "open",
-      "locale": "es",
-      "level": "4",
-      "prompt": "¿Cuánto mide un ángulo interior de un polígono regular de 30 lados, en grados?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.interior-angles",
+      "id": "proportionality.ratios",
       "format": "choice",
       "locale": "en",
-      "level": "0",
-      "prompt": "Use the angles marked in the figure to find x, in degrees.",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "geometry.interior-angles",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Use the angles marked in the figure to find x, in degrees.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.interior-angles",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "level": "4",
+      "prompt": "Express this ratio in lowest terms, with whole numbers.",
       "tries": 4,
       "steps": 2
     },
     {
-      "id": "geometry.interior-angles",
-      "format": "choice",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Use the angles marked in the figure to find x, in degrees.",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "geometry.interior-angles",
-      "format": "choice",
-      "locale": "en",
-      "level": "4",
-      "prompt": "What is the measure of one interior angle of a regular 30-sided polygon, in degrees?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.interior-angles",
+      "id": "proportionality.ratios",
       "format": "choice",
       "locale": "es",
       "level": "0",
-      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "geometry.interior-angles",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.interior-angles",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "prompt": "Escribe esta razón en su forma más simple.",
       "tries": 4,
       "steps": 2
     },
     {
-      "id": "geometry.interior-angles",
+      "id": "proportionality.ratios",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Qué valor de x hace que las dos razones sean iguales?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.ratios",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Resuelve la proporción para x.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.ratios",
       "format": "choice",
       "locale": "es",
       "level": "3",
-      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "prompt": "En un curso la razón entre niños y niñas es 2:9. Hay 30 niños. ¿Cuántas niñas hay?",
       "tries": 3,
       "steps": 2
     },
     {
-      "id": "geometry.interior-angles",
+      "id": "proportionality.ratios",
       "format": "choice",
       "locale": "es",
       "level": "4",
-      "prompt": "¿Cuánto mide un ángulo interior de un polígono regular de 30 lados, en grados?",
+      "prompt": "Expresa esta razón en su mínima expresión, con números enteros.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.ratios",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Write this ratio in its simplest form.",
       "tries": 1,
       "steps": 2
     },
     {
-      "id": "geometry.interior-angles",
-      "format": "true-false",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Use the angles marked in the figure to find x, in degrees.",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "geometry.interior-angles",
+      "id": "proportionality.ratios",
       "format": "true-false",
       "locale": "en",
       "level": "1",
-      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "prompt": "What value of x makes the two ratios equal?",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "geometry.interior-angles",
+      "id": "proportionality.ratios",
       "format": "true-false",
       "locale": "en",
       "level": "2",
-      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "prompt": "Solve the proportion for x.",
       "tries": 1,
       "steps": 2
     },
     {
-      "id": "geometry.interior-angles",
+      "id": "proportionality.ratios",
       "format": "true-false",
       "locale": "en",
       "level": "3",
-      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "prompt": "In a class the ratio of boys to girls is 2:9. There are 30 boys. How many girls are there?",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "geometry.interior-angles",
+      "id": "proportionality.ratios",
       "format": "true-false",
       "locale": "en",
       "level": "4",
-      "prompt": "What is the measure of one interior angle of a regular 30-sided polygon, in degrees?",
+      "prompt": "Express this ratio in lowest terms, with whole numbers.",
       "tries": 1,
       "steps": 2
     },
     {
-      "id": "geometry.interior-angles",
+      "id": "proportionality.ratios",
       "format": "true-false",
       "locale": "es",
       "level": "0",
-      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "prompt": "Escribe esta razón en su forma más simple.",
       "tries": 1,
-      "steps": 1
+      "steps": 2
     },
     {
-      "id": "geometry.interior-angles",
+      "id": "proportionality.ratios",
       "format": "true-false",
       "locale": "es",
       "level": "1",
-      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "prompt": "¿Qué valor de x hace que las dos razones sean iguales?",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "geometry.interior-angles",
+      "id": "proportionality.ratios",
       "format": "true-false",
       "locale": "es",
       "level": "2",
-      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "prompt": "Resuelve la proporción para x.",
       "tries": 1,
       "steps": 2
     },
     {
-      "id": "geometry.interior-angles",
+      "id": "proportionality.ratios",
       "format": "true-false",
       "locale": "es",
       "level": "3",
-      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "prompt": "En un curso la razón entre niños y niñas es 2:9. Hay 30 niños. ¿Cuántas niñas hay?",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "geometry.interior-angles",
+      "id": "proportionality.ratios",
       "format": "true-false",
       "locale": "es",
       "level": "4",
-      "prompt": "¿Cuánto mide un ángulo interior de un polígono regular de 30 lados, en grados?",
+      "prompt": "Expresa esta razón en su mínima expresión, con números enteros.",
       "tries": 1,
       "steps": 2
     },
     {
-      "id": "geometry.triangle-classify",
-      "format": "multi-select",
+      "id": "proportionality.scale",
+      "format": "open",
       "locale": "en",
       "level": "0",
-      "prompt": "Select all the scalene triangles. The lengths of the sides are in cm.",
+      "prompt": "A plan is drawn at scale 1:500. A room is 6 cm long on the plan. What is its real length in metres?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Two towns are 63 km apart. How far apart are they, in centimetres, on a map at scale 1:50,000?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A plan shows 10.5 m as 21 cm. What number n gives the scale 1 : n?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "At scale 1:200,000, how many kilometres does a length of 20.4 cm on the map represent?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A plot of land appears on a plan at scale 1:200 as a rectangle of 15.4 cm by 14.5 cm. What is its real area in m²?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un plano está dibujado a escala 1:500. Una habitación mide 6 cm de largo en el plano. ¿Cuál es su largo real en metros?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Dos pueblos están a 63 km de distancia. ¿A cuántos centímetros están en un mapa a escala 1:50.000?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Un plano muestra 10,5 m como 21 cm. ¿Qué número n da la escala 1 : n?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "A escala 1:200.000, ¿cuántos kilómetros representa una longitud de 20,4 cm en el mapa?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Un lote aparece en un plano a escala 1:200 como un rectángulo de 15,4 cm por 14,5 cm. ¿Cuál es su área real en m²?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A plan is drawn at scale 1:500. A room is 6 cm long on the plan. What is its real length in metres?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Two towns are 63 km apart. How far apart are they, in centimetres, on a map at scale 1:50,000?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A plan shows 10.5 m as 21 cm. What number n gives the scale 1 : n?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "At scale 1:200,000, how many kilometres does a length of 20.4 cm on the map represent?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A plot of land appears on a plan at scale 1:200 as a rectangle of 15.4 cm by 14.5 cm. What is its real area in m²?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un plano está dibujado a escala 1:500. Una habitación mide 6 cm de largo en el plano. ¿Cuál es su largo real en metros?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Dos pueblos están a 63 km de distancia. ¿A cuántos centímetros están en un mapa a escala 1:50.000?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Un plano muestra 10,5 m como 21 cm. ¿Qué número n da la escala 1 : n?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "A escala 1:200.000, ¿cuántos kilómetros representa una longitud de 20,4 cm en el mapa?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Un lote aparece en un plano a escala 1:200 como un rectángulo de 15,4 cm por 14,5 cm. ¿Cuál es su área real en m²?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A plan is drawn at scale 1:500. A room is 6 cm long on the plan. What is its real length in metres?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Two towns are 63 km apart. How far apart are they, in centimetres, on a map at scale 1:50,000?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A plan shows 10.5 m as 21 cm. What number n gives the scale 1 : n?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "At scale 1:200,000, how many kilometres does a length of 20.4 cm on the map represent?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A plot of land appears on a plan at scale 1:200 as a rectangle of 15.4 cm by 14.5 cm. What is its real area in m²?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un plano está dibujado a escala 1:500. Una habitación mide 6 cm de largo en el plano. ¿Cuál es su largo real en metros?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Dos pueblos están a 63 km de distancia. ¿A cuántos centímetros están en un mapa a escala 1:50.000?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Un plano muestra 10,5 m como 21 cm. ¿Qué número n da la escala 1 : n?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "A escala 1:200.000, ¿cuántos kilómetros representa una longitud de 20,4 cm en el mapa?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.scale",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Un lote aparece en un plano a escala 1:200 como un rectángulo de 15,4 cm por 14,5 cm. ¿Cuál es su área real en m²?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.sharing",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Divide $204 between 2 siblings in the ratio 8:9. How much does the one whose part of the ratio is 8 receive?",
       "tries": 2,
       "steps": 3
     },
     {
-      "id": "geometry.triangle-classify",
-      "format": "multi-select",
+      "id": "proportionality.sharing",
+      "format": "open",
       "locale": "en",
       "level": "1",
-      "prompt": "Which of these triangles are obtuse? Each one is given by its three angles.",
+      "prompt": "$357 is shared in the ratio 9:7:1. How much money corresponds to the part 9?",
       "tries": 2,
       "steps": 3
     },
     {
-      "id": "geometry.triangle-classify",
-      "format": "multi-select",
+      "id": "proportionality.sharing",
+      "format": "open",
       "locale": "en",
       "level": "2",
-      "prompt": "Select all the isosceles triangles. For each one you know two of its angles.",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "geometry.triangle-classify",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Which of these sets of three lengths (in cm) can be the sides of a triangle? Tick all of them.",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "geometry.triangle-classify",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Two angles of each triangle are given. Which triangles are obtuse and isosceles?",
-      "tries": 2,
-      "steps": 6
-    },
-    {
-      "id": "geometry.triangle-classify",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Selecciona todos los triángulos escalenos. Los lados están en cm.",
+      "prompt": "A profit of $156,000 is shared in proportion to the investments of 3 partners: 24; 8; 20 million pesos. How much goes to the one who invested 24 million?",
       "tries": 2,
       "steps": 3
     },
     {
-      "id": "geometry.triangle-classify",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Cuáles de estos triángulos son obtusángulos? Cada uno está dado por sus tres ángulos.",
+      "id": "proportionality.sharing",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "2 players share a bonus of $900,000 in inverse proportion to the fouls they made: 8; 10. How much does the player with 8 fouls get?",
       "tries": 2,
       "steps": 3
     },
     {
-      "id": "geometry.triangle-classify",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Selecciona todos los triángulos isósceles. De cada uno conoces dos de sus ángulos.",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "geometry.triangle-classify",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "3",
-      "prompt": "¿Cuáles de estos grupos de tres medidas (en cm) pueden ser los lados de un triángulo? Márcalos todos.",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "geometry.triangle-classify",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "4",
-      "prompt": "De cada triángulo se dan dos ángulos. ¿Cuáles triángulos son obtusángulos y isósceles?",
-      "tries": 2,
-      "steps": 6
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "How many axes of symmetry does this figure have?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "How many different lines can you fold this figure along so that the two halves match exactly?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "How many axes of symmetry does the whole figure have, counting the marks (dots or shading)?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "open",
-      "locale": "en",
-      "level": "3",
-      "prompt": "How many different lines can you fold this figure along so that the two halves match exactly?",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
+      "id": "proportionality.sharing",
       "format": "open",
       "locale": "en",
       "level": "4",
-      "prompt": "Count the lines of symmetry of the figure, marks included: the reflection must also match the marks. How many are there?",
+      "prompt": "A prize of $5,475,000 is shared among 3 students in inverse proportion to their absences: 6; 9; 11. How much does the student with 11 absences receive?",
       "tries": 2,
-      "steps": 1
+      "steps": 3
     },
     {
-      "id": "geometry.symmetry-axes",
+      "id": "proportionality.sharing",
       "format": "open",
       "locale": "es",
       "level": "0",
-      "prompt": "¿Cuántos ejes de simetría tiene esta figura?",
+      "prompt": "Reparte $204 entre 2 hermanos en la razón 8:9. ¿Cuánto recibe aquel cuya parte en la razón es 8?",
       "tries": 2,
-      "steps": 1
+      "steps": 3
     },
     {
-      "id": "geometry.symmetry-axes",
+      "id": "proportionality.sharing",
       "format": "open",
       "locale": "es",
       "level": "1",
-      "prompt": "¿Por cuántas rectas distintas se puede doblar esta figura de modo que las dos mitades coincidan exactamente?",
+      "prompt": "Se reparten $357 en la razón 9:7:1. ¿Cuánto dinero le corresponde a la parte 9?",
       "tries": 2,
-      "steps": 1
+      "steps": 3
     },
     {
-      "id": "geometry.symmetry-axes",
+      "id": "proportionality.sharing",
       "format": "open",
       "locale": "es",
       "level": "2",
-      "prompt": "¿Cuántos ejes de simetría tiene la figura completa, contando las marcas (puntos o sombreado)?",
+      "prompt": "Una ganancia de $156.000 se reparte en proporción a las inversiones de 3 socios: 24; 8; 20 millones de pesos. ¿Cuánto le toca al que invirtió 24 millones?",
       "tries": 2,
-      "steps": 1
+      "steps": 3
     },
     {
-      "id": "geometry.symmetry-axes",
+      "id": "proportionality.sharing",
       "format": "open",
       "locale": "es",
       "level": "3",
-      "prompt": "¿Por cuántas rectas distintas se puede doblar esta figura de modo que las dos mitades coincidan exactamente?",
-      "tries": 1,
-      "steps": 1
+      "prompt": "2 jugadores se reparten una bonificación de $900.000 en proporción inversa a las faltas que cometieron: 8; 10. ¿Cuánto recibe el jugador que cometió 8 faltas?",
+      "tries": 2,
+      "steps": 3
     },
     {
-      "id": "geometry.symmetry-axes",
+      "id": "proportionality.sharing",
       "format": "open",
       "locale": "es",
       "level": "4",
-      "prompt": "Cuenta los ejes de simetría de la figura con sus marcas: la reflexión también debe hacer coincidir las marcas. ¿Cuántos hay?",
+      "prompt": "Un premio de $5.475.000 se reparte entre 3 estudiantes en proporción inversa a sus fallas: 6; 9; 11. ¿Cuánto recibe el estudiante que tiene 11 fallas?",
       "tries": 2,
-      "steps": 1
+      "steps": 3
     },
     {
-      "id": "geometry.symmetry-axes",
+      "id": "proportionality.sharing",
       "format": "choice",
       "locale": "en",
       "level": "0",
-      "prompt": "How many axes of symmetry does this figure have?",
+      "prompt": "Divide $204 between 2 siblings in the ratio 8:9. How much does the one whose part of the ratio is 8 receive?",
       "tries": 3,
-      "steps": 1
+      "steps": 3
     },
     {
-      "id": "geometry.symmetry-axes",
+      "id": "proportionality.sharing",
       "format": "choice",
       "locale": "en",
       "level": "1",
-      "prompt": "How many different lines can you fold this figure along so that the two halves match exactly?",
+      "prompt": "$357 is shared in the ratio 9:7:1. How much money corresponds to the part 9?",
       "tries": 2,
-      "steps": 1
+      "steps": 3
     },
     {
-      "id": "geometry.symmetry-axes",
+      "id": "proportionality.sharing",
       "format": "choice",
       "locale": "en",
       "level": "2",
-      "prompt": "How many axes of symmetry does the whole figure have, counting the marks (dots or shading)?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "choice",
-      "locale": "en",
-      "level": "3",
-      "prompt": "How many different lines can you fold this figure along so that the two halves match exactly?",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "choice",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Count the lines of symmetry of the figure, marks included: the reflection must also match the marks. How many are there?",
-      "tries": 4,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuántos ejes de simetría tiene esta figura?",
+      "prompt": "A profit of $156,000 is shared in proportion to the investments of 3 partners: 24; 8; 20 million pesos. How much goes to the one who invested 24 million?",
       "tries": 3,
-      "steps": 1
+      "steps": 3
     },
     {
-      "id": "geometry.symmetry-axes",
+      "id": "proportionality.sharing",
       "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Por cuántas rectas distintas se puede doblar esta figura de modo que las dos mitades coincidan exactamente?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuántos ejes de simetría tiene la figura completa, contando las marcas (puntos o sombreado)?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "choice",
-      "locale": "es",
-      "level": "3",
-      "prompt": "¿Por cuántas rectas distintas se puede doblar esta figura de modo que las dos mitades coincidan exactamente?",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "choice",
-      "locale": "es",
-      "level": "4",
-      "prompt": "Cuenta los ejes de simetría de la figura con sus marcas: la reflexión también debe hacer coincidir las marcas. ¿Cuántos hay?",
-      "tries": 4,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "true-false",
-      "locale": "en",
-      "level": "0",
-      "prompt": "How many axes of symmetry does this figure have?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "true-false",
-      "locale": "en",
-      "level": "1",
-      "prompt": "How many different lines can you fold this figure along so that the two halves match exactly?",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "true-false",
-      "locale": "en",
-      "level": "2",
-      "prompt": "How many axes of symmetry does the whole figure have, counting the marks (dots or shading)?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "true-false",
       "locale": "en",
       "level": "3",
-      "prompt": "How many different lines can you fold this figure along so that the two halves match exactly?",
+      "prompt": "2 players share a bonus of $900,000 in inverse proportion to the fouls they made: 8; 10. How much does the player with 8 fouls get?",
       "tries": 1,
-      "steps": 1
+      "steps": 3
     },
     {
-      "id": "geometry.symmetry-axes",
-      "format": "true-false",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Count the lines of symmetry of the figure, marks included: the reflection must also match the marks. How many are there?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "true-false",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuántos ejes de simetría tiene esta figura?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "true-false",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Por cuántas rectas distintas se puede doblar esta figura de modo que las dos mitades coincidan exactamente?",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "true-false",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuántos ejes de simetría tiene la figura completa, contando las marcas (puntos o sombreado)?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "true-false",
-      "locale": "es",
-      "level": "3",
-      "prompt": "¿Por cuántas rectas distintas se puede doblar esta figura de modo que las dos mitades coincidan exactamente?",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "geometry.symmetry-axes",
-      "format": "true-false",
-      "locale": "es",
-      "level": "4",
-      "prompt": "Cuenta los ejes de simetría de la figura con sus marcas: la reflexión también debe hacer coincidir las marcas. ¿Cuántos hay?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.scale-factor",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "The two figures have the same shape: the right one is a scaled copy of the left one. How long is x, in cm?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.scale-factor",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "The two figures have the same shape: the right one is a scaled copy of the left one. How long is x, in m?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.scale-factor",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "A figure was scaled with factor 2.5, and the copy has a perimeter of 200 cm. What was the perimeter of the original, in cm?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.scale-factor",
-      "format": "open",
-      "locale": "en",
-      "level": "3",
-      "prompt": "A figure was scaled with factor 4, and the copy has an area of 160 m². What was the area of the original, in m²?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.scale-factor",
-      "format": "open",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Two figures have the same shape; their areas are 84 cm² (the original) and 525 cm² (the copy). Find the scale factor.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.scale-factor",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Las dos figuras tienen la misma forma: la de la derecha es una copia a escala de la de la izquierda. ¿Cuánto mide x, en cm?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.scale-factor",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Las dos figuras tienen la misma forma: la de la derecha es una copia a escala de la de la izquierda. ¿Cuánto mide x, en m?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.scale-factor",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Una figura se escaló con factor 2,5 y la copia tiene un perímetro de 200 cm. ¿Cuál era el perímetro de la original, en cm?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.scale-factor",
-      "format": "open",
-      "locale": "es",
-      "level": "3",
-      "prompt": "Una figura se escaló con factor 4 y la copia tiene un área de 160 m². ¿Cuál era el área de la original, en m²?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.scale-factor",
-      "format": "open",
-      "locale": "es",
-      "level": "4",
-      "prompt": "Dos figuras tienen la misma forma; sus áreas son 84 cm² (la original) y 525 cm² (la copia). Halla el factor de escala.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.scale-factor",
+      "id": "proportionality.sharing",
       "format": "choice",
       "locale": "en",
-      "level": "0",
-      "prompt": "The two figures have the same shape: the right one is a scaled copy of the left one. How long is x, in cm?",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "geometry.scale-factor",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "The two figures have the same shape: the right one is a scaled copy of the left one. How long is x, in m?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.scale-factor",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "A figure was scaled with factor 2.5, and the copy has a perimeter of 200 cm. What was the perimeter of the original, in cm?",
+      "level": "4",
+      "prompt": "A prize of $5,475,000 is shared among 3 students in inverse proportion to their absences: 6; 9; 11. How much does the student with 11 absences receive?",
       "tries": 3,
-      "steps": 1
+      "steps": 3
     },
     {
-      "id": "geometry.scale-factor",
-      "format": "choice",
-      "locale": "en",
-      "level": "3",
-      "prompt": "A figure was scaled with factor 4, and the copy has an area of 160 m². What was the area of the original, in m²?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.scale-factor",
-      "format": "choice",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Two figures have the same shape; their areas are 84 cm² (the original) and 525 cm² (the copy). Find the scale factor.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.scale-factor",
+      "id": "proportionality.sharing",
       "format": "choice",
       "locale": "es",
       "level": "0",
-      "prompt": "Las dos figuras tienen la misma forma: la de la derecha es una copia a escala de la de la izquierda. ¿Cuánto mide x, en cm?",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "geometry.scale-factor",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Las dos figuras tienen la misma forma: la de la derecha es una copia a escala de la de la izquierda. ¿Cuánto mide x, en m?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.scale-factor",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Una figura se escaló con factor 2,5 y la copia tiene un perímetro de 200 cm. ¿Cuál era el perímetro de la original, en cm?",
+      "prompt": "Reparte $204 entre 2 hermanos en la razón 8:9. ¿Cuánto recibe aquel cuya parte en la razón es 8?",
       "tries": 3,
-      "steps": 1
+      "steps": 3
     },
     {
-      "id": "geometry.scale-factor",
+      "id": "proportionality.sharing",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Se reparten $357 en la razón 9:7:1. ¿Cuánto dinero le corresponde a la parte 9?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "proportionality.sharing",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Una ganancia de $156.000 se reparte en proporción a las inversiones de 3 socios: 24; 8; 20 millones de pesos. ¿Cuánto le toca al que invirtió 24 millones?",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "proportionality.sharing",
       "format": "choice",
       "locale": "es",
       "level": "3",
-      "prompt": "Una figura se escaló con factor 4 y la copia tiene un área de 160 m². ¿Cuál era el área de la original, en m²?",
+      "prompt": "2 jugadores se reparten una bonificación de $900.000 en proporción inversa a las faltas que cometieron: 8; 10. ¿Cuánto recibe el jugador que cometió 8 faltas?",
       "tries": 1,
-      "steps": 2
+      "steps": 3
     },
     {
-      "id": "geometry.scale-factor",
+      "id": "proportionality.sharing",
       "format": "choice",
       "locale": "es",
       "level": "4",
-      "prompt": "Dos figuras tienen la misma forma; sus áreas son 84 cm² (la original) y 525 cm² (la copia). Halla el factor de escala.",
-      "tries": 2,
-      "steps": 2
+      "prompt": "Un premio de $5.475.000 se reparte entre 3 estudiantes en proporción inversa a sus fallas: 6; 9; 11. ¿Cuánto recibe el estudiante que tiene 11 fallas?",
+      "tries": 3,
+      "steps": 3
     },
     {
-      "id": "geometry.scale-factor",
+      "id": "proportionality.sharing",
       "format": "true-false",
       "locale": "en",
       "level": "0",
-      "prompt": "The two figures have the same shape: the right one is a scaled copy of the left one. How long is x, in cm?",
-      "tries": 2,
-      "steps": 2
+      "prompt": "Divide $204 between 2 siblings in the ratio 8:9. How much does the one whose part of the ratio is 8 receive?",
+      "tries": 1,
+      "steps": 3
     },
     {
-      "id": "geometry.scale-factor",
+      "id": "proportionality.sharing",
       "format": "true-false",
       "locale": "en",
       "level": "1",
-      "prompt": "The two figures have the same shape: the right one is a scaled copy of the left one. How long is x, in m?",
-      "tries": 1,
-      "steps": 2
+      "prompt": "$357 is shared in the ratio 9:7:1. How much money corresponds to the part 9?",
+      "tries": 2,
+      "steps": 3
     },
     {
-      "id": "geometry.scale-factor",
+      "id": "proportionality.sharing",
       "format": "true-false",
       "locale": "en",
       "level": "2",
-      "prompt": "A figure was scaled with factor 2.5, and the copy has a perimeter of 200 cm. What was the perimeter of the original, in cm?",
-      "tries": 2,
-      "steps": 1
+      "prompt": "A profit of $156,000 is shared in proportion to the investments of 3 partners: 24; 8; 20 million pesos. How much goes to the one who invested 24 million?",
+      "tries": 1,
+      "steps": 3
     },
     {
-      "id": "geometry.scale-factor",
+      "id": "proportionality.sharing",
       "format": "true-false",
       "locale": "en",
       "level": "3",
-      "prompt": "A figure was scaled with factor 4, and the copy has an area of 160 m². What was the area of the original, in m²?",
-      "tries": 1,
-      "steps": 2
+      "prompt": "2 players share a bonus of $900,000 in inverse proportion to the fouls they made: 8; 10. How much does the player with 8 fouls get?",
+      "tries": 2,
+      "steps": 3
     },
     {
-      "id": "geometry.scale-factor",
+      "id": "proportionality.sharing",
       "format": "true-false",
       "locale": "en",
       "level": "4",
-      "prompt": "Two figures have the same shape; their areas are 84 cm² (the original) and 525 cm² (the copy). Find the scale factor.",
-      "tries": 2,
-      "steps": 2
+      "prompt": "A prize of $5,475,000 is shared among 3 students in inverse proportion to their absences: 6; 9; 11. How much does the student with 11 absences receive?",
+      "tries": 1,
+      "steps": 3
     },
     {
-      "id": "geometry.scale-factor",
+      "id": "proportionality.sharing",
       "format": "true-false",
       "locale": "es",
       "level": "0",
-      "prompt": "Las dos figuras tienen la misma forma: la de la derecha es una copia a escala de la de la izquierda. ¿Cuánto mide x, en cm?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.scale-factor",
-      "format": "true-false",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Las dos figuras tienen la misma forma: la de la derecha es una copia a escala de la de la izquierda. ¿Cuánto mide x, en m?",
+      "prompt": "Reparte $204 entre 2 hermanos en la razón 8:9. ¿Cuánto recibe aquel cuya parte en la razón es 8?",
       "tries": 1,
-      "steps": 2
+      "steps": 3
     },
     {
-      "id": "geometry.scale-factor",
+      "id": "proportionality.sharing",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Se reparten $357 en la razón 9:7:1. ¿Cuánto dinero le corresponde a la parte 9?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "proportionality.sharing",
       "format": "true-false",
       "locale": "es",
       "level": "2",
-      "prompt": "Una figura se escaló con factor 2,5 y la copia tiene un perímetro de 200 cm. ¿Cuál era el perímetro de la original, en cm?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.scale-factor",
-      "format": "true-false",
-      "locale": "es",
-      "level": "3",
-      "prompt": "Una figura se escaló con factor 4 y la copia tiene un área de 160 m². ¿Cuál era el área de la original, en m²?",
+      "prompt": "Una ganancia de $156.000 se reparte en proporción a las inversiones de 3 socios: 24; 8; 20 millones de pesos. ¿Cuánto le toca al que invirtió 24 millones?",
       "tries": 1,
-      "steps": 2
+      "steps": 3
     },
     {
-      "id": "geometry.scale-factor",
+      "id": "proportionality.sharing",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "2 jugadores se reparten una bonificación de $900.000 en proporción inversa a las faltas que cometieron: 8; 10. ¿Cuánto recibe el jugador que cometió 8 faltas?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "proportionality.sharing",
       "format": "true-false",
       "locale": "es",
       "level": "4",
-      "prompt": "Dos figuras tienen la misma forma; sus áreas son 84 cm² (la original) y 525 cm² (la copia). Halla el factor de escala.",
-      "tries": 2,
-      "steps": 2
+      "prompt": "Un premio de $5.475.000 se reparte entre 3 estudiantes en proporción inversa a sus fallas: 6; 9; 11. ¿Cuánto recibe el estudiante que tiene 11 fallas?",
+      "tries": 1,
+      "steps": 3
     },
     {
-      "id": "geometry.solids-euler",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "How many vertices does this pentagonal pyramid have? Count the hidden ones (dashed) too.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.solids-euler",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Find the number of faces of a pentagonal prism.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.solids-euler",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "A polyhedron has 14 faces and 9 vertices. How many edges does it have?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.solids-euler",
-      "format": "open",
-      "locale": "en",
-      "level": "3",
-      "prompt": "The base of a prism is a regular polygon, and the prism has 27 edges in all. How many sides does its base have?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.solids-euler",
-      "format": "open",
-      "locale": "en",
-      "level": "4",
-      "prompt": "The faces of a polyhedron are one hendecagon and 11 triangles. Find its number of edges.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.solids-euler",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuántos vértices tiene la pirámide pentagonal de la figura? Cuenta también los elementos ocultos (punteados).",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.solids-euler",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Halla el número de caras de un prisma pentagonal.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.solids-euler",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Un poliedro tiene 14 caras y 9 vértices. ¿Cuántas aristas tiene?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.solids-euler",
-      "format": "open",
-      "locale": "es",
-      "level": "3",
-      "prompt": "La base de un prisma es un polígono regular, y en total tiene 27 aristas. ¿Cuántos lados tiene su base?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.solids-euler",
-      "format": "open",
-      "locale": "es",
-      "level": "4",
-      "prompt": "Las caras de un poliedro son un endecágono y 11 triángulos. Halla su número de aristas.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.solids-euler",
+      "id": "proportionality.variation-type",
       "format": "choice",
       "locale": "en",
       "level": "0",
-      "prompt": "How many vertices does this pentagonal pyramid have? Count the hidden ones (dashed) too.",
+      "prompt": "Look at the table. What kind of relation is there between x and y?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Decide whether the table shows direct proportion, inverse proportion or neither, with its constant.",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Is y directly proportional to x, inversely proportional, or neither? Choose the right description.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Decide whether the table shows direct proportion, inverse proportion or neither, with its constant.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Look at the points on the graph. What kind of relation is there between x and y?",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Observa la tabla. ¿Qué tipo de relación hay entre x y y?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Decide si la tabla muestra una proporcionalidad directa, una inversa o ninguna, con su constante.",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿y es directamente proporcional a x, inversamente proporcional, o ninguna de las dos? Elige la descripción correcta.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Decide si la tabla muestra una proporcionalidad directa, una inversa o ninguna, con su constante.",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Observa los puntos de la gráfica. ¿Qué tipo de relación hay entre x y y?",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Look at the table. What kind of relation is there between x and y?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Decide whether the table shows direct proportion, inverse proportion or neither, with its constant.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Is y directly proportional to x, inversely proportional, or neither? Choose the right description.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Decide whether the table shows direct proportion, inverse proportion or neither, with its constant.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Look at the points on the graph. What kind of relation is there between x and y?",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Observa la tabla. ¿Qué tipo de relación hay entre x y y?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Decide si la tabla muestra una proporcionalidad directa, una inversa o ninguna, con su constante.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿y es directamente proporcional a x, inversamente proporcional, o ninguna de las dos? Elige la descripción correcta.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Decide si la tabla muestra una proporcionalidad directa, una inversa o ninguna, con su constante.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "proportionality.variation-type",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Observa los puntos de la gráfica. ¿Qué tipo de relación hay entre x y y?",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "proportionality.simple-interest",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A loan of $4,350,000 has a simple interest rate of 2% per year. What is the interest after 2 years?",
       "tries": 2,
       "steps": 1
     },
     {
-      "id": "geometry.solids-euler",
+      "id": "proportionality.simple-interest",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "A loan of $4,900,000 is taken at a simple interest of 12% per year for 5 years. How much must be paid back in total?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.simple-interest",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "What simple interest do $5,400,000 earn in 7 months at 19% per year?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.simple-interest",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "For how many years does a loan of $4,500,000 at 4% yearly simple interest produce $1,440,000 of interest?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.simple-interest",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Find the capital that, at 3% simple interest per year, earns $351,000 in 6 years.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.simple-interest",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un préstamo de $4.350.000 tiene un interés simple del 2 % anual. ¿Cuál es el interés después de 2 años?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.simple-interest",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Se toma un préstamo de $4.900.000 a un interés simple del 12 % anual durante 5 años. ¿Cuánto hay que pagar en total?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.simple-interest",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Qué interés simple producen $5.400.000 en 7 meses al 19 % anual?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.simple-interest",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿En cuántos años un préstamo de $4.500.000 al 4 % de interés simple anual produce $1.440.000 de interés?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.simple-interest",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Halla el capital que, al 3 % de interés simple anual, produce $351.000 en 6 años.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.simple-interest",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A loan of $4,350,000 has a simple interest rate of 2% per year. What is the interest after 2 years?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.simple-interest",
       "format": "choice",
       "locale": "en",
       "level": "1",
-      "prompt": "Find the number of faces of a pentagonal prism.",
+      "prompt": "A loan of $4,900,000 is taken at a simple interest of 12% per year for 5 years. How much must be paid back in total?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.simple-interest",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "What simple interest do $5,400,000 earn in 7 months at 19% per year?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.simple-interest",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "For how many years does a loan of $4,500,000 at 4% yearly simple interest produce $1,440,000 of interest?",
       "tries": 4,
       "steps": 1
     },
     {
-      "id": "geometry.solids-euler",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "A polyhedron has 14 faces and 9 vertices. How many edges does it have?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.solids-euler",
-      "format": "choice",
-      "locale": "en",
-      "level": "3",
-      "prompt": "The base of a prism is a regular polygon, and the prism has 27 edges in all. How many sides does its base have?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.solids-euler",
+      "id": "proportionality.simple-interest",
       "format": "choice",
       "locale": "en",
       "level": "4",
-      "prompt": "The faces of a polyhedron are one hendecagon and 11 triangles. Find its number of edges.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.solids-euler",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuántos vértices tiene la pirámide pentagonal de la figura? Cuenta también los elementos ocultos (punteados).",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.solids-euler",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Halla el número de caras de un prisma pentagonal.",
+      "prompt": "Find the capital that, at 3% simple interest per year, earns $351,000 in 6 years.",
       "tries": 4,
       "steps": 1
     },
     {
-      "id": "geometry.solids-euler",
+      "id": "proportionality.simple-interest",
       "format": "choice",
       "locale": "es",
-      "level": "2",
-      "prompt": "Un poliedro tiene 14 caras y 9 vértices. ¿Cuántas aristas tiene?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.solids-euler",
-      "format": "choice",
-      "locale": "es",
-      "level": "3",
-      "prompt": "La base de un prisma es un polígono regular, y en total tiene 27 aristas. ¿Cuántos lados tiene su base?",
+      "level": "0",
+      "prompt": "Un préstamo de $4.350.000 tiene un interés simple del 2 % anual. ¿Cuál es el interés después de 2 años?",
       "tries": 2,
       "steps": 1
     },
     {
-      "id": "geometry.solids-euler",
+      "id": "proportionality.simple-interest",
       "format": "choice",
       "locale": "es",
-      "level": "4",
-      "prompt": "Las caras de un poliedro son un endecágono y 11 triángulos. Halla su número de aristas.",
-      "tries": 1,
+      "level": "1",
+      "prompt": "Se toma un préstamo de $4.900.000 a un interés simple del 12 % anual durante 5 años. ¿Cuánto hay que pagar en total?",
+      "tries": 2,
       "steps": 2
     },
     {
-      "id": "geometry.solids-euler",
+      "id": "proportionality.simple-interest",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Qué interés simple producen $5.400.000 en 7 meses al 19 % anual?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.simple-interest",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿En cuántos años un préstamo de $4.500.000 al 4 % de interés simple anual produce $1.440.000 de interés?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.simple-interest",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Halla el capital que, al 3 % de interés simple anual, produce $351.000 en 6 años.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.simple-interest",
       "format": "true-false",
       "locale": "en",
       "level": "0",
-      "prompt": "How many vertices does this pentagonal pyramid have? Count the hidden ones (dashed) too.",
+      "prompt": "A loan of $4,350,000 has a simple interest rate of 2% per year. What is the interest after 2 years?",
       "tries": 2,
       "steps": 1
     },
     {
-      "id": "geometry.solids-euler",
+      "id": "proportionality.simple-interest",
       "format": "true-false",
       "locale": "en",
       "level": "1",
-      "prompt": "Find the number of faces of a pentagonal prism.",
+      "prompt": "A loan of $4,900,000 is taken at a simple interest of 12% per year for 5 years. How much must be paid back in total?",
       "tries": 1,
-      "steps": 1
+      "steps": 2
     },
     {
-      "id": "geometry.solids-euler",
+      "id": "proportionality.simple-interest",
       "format": "true-false",
       "locale": "en",
       "level": "2",
-      "prompt": "A polyhedron has 14 faces and 9 vertices. How many edges does it have?",
+      "prompt": "What simple interest do $5,400,000 earn in 7 months at 19% per year?",
       "tries": 2,
-      "steps": 2
+      "steps": 1
     },
     {
-      "id": "geometry.solids-euler",
+      "id": "proportionality.simple-interest",
       "format": "true-false",
       "locale": "en",
       "level": "3",
-      "prompt": "The base of a prism is a regular polygon, and the prism has 27 edges in all. How many sides does its base have?",
+      "prompt": "For how many years does a loan of $4,500,000 at 4% yearly simple interest produce $1,440,000 of interest?",
       "tries": 1,
       "steps": 1
     },
     {
-      "id": "geometry.solids-euler",
+      "id": "proportionality.simple-interest",
       "format": "true-false",
       "locale": "en",
       "level": "4",
-      "prompt": "The faces of a polyhedron are one hendecagon and 11 triangles. Find its number of edges.",
+      "prompt": "Find the capital that, at 3% simple interest per year, earns $351,000 in 6 years.",
       "tries": 2,
-      "steps": 2
+      "steps": 1
     },
     {
-      "id": "geometry.solids-euler",
+      "id": "proportionality.simple-interest",
       "format": "true-false",
       "locale": "es",
       "level": "0",
-      "prompt": "¿Cuántos vértices tiene la pirámide pentagonal de la figura? Cuenta también los elementos ocultos (punteados).",
+      "prompt": "Un préstamo de $4.350.000 tiene un interés simple del 2 % anual. ¿Cuál es el interés después de 2 años?",
       "tries": 2,
       "steps": 1
     },
     {
-      "id": "geometry.solids-euler",
+      "id": "proportionality.simple-interest",
       "format": "true-false",
       "locale": "es",
       "level": "1",
-      "prompt": "Halla el número de caras de un prisma pentagonal.",
+      "prompt": "Se toma un préstamo de $4.900.000 a un interés simple del 12 % anual durante 5 años. ¿Cuánto hay que pagar en total?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.simple-interest",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Qué interés simple producen $5.400.000 en 7 meses al 19 % anual?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.simple-interest",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿En cuántos años un préstamo de $4.500.000 al 4 % de interés simple anual produce $1.440.000 de interés?",
       "tries": 1,
       "steps": 1
     },
     {
-      "id": "geometry.solids-euler",
+      "id": "proportionality.simple-interest",
       "format": "true-false",
       "locale": "es",
-      "level": "2",
-      "prompt": "Un poliedro tiene 14 caras y 9 vértices. ¿Cuántas aristas tiene?",
+      "level": "4",
+      "prompt": "Halla el capital que, al 3 % de interés simple anual, produce $351.000 en 6 años.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A town grew from 340 to 442 inhabitants. By what percentage did its population increase?",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "geometry.solids-euler",
+      "id": "proportionality.percent-change",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The price of a phone went down from $600 to $420. By what percentage did it decrease?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A village went from 400 to 250 inhabitants. By what percentage did its population decrease?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "A population shrinks 30% one year and shrinks 10% the next. What is the total percentage change over the two years? (Negative for a decrease.)",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A town went from 64 to 35 inhabitants. By what percentage did it shrink? Round to one decimal place.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un pueblo pasó de 340 a 442 habitantes. ¿En qué porcentaje aumentó su población?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "El precio de un celular bajó de $600 a $420. ¿En qué porcentaje disminuyó?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Una vereda pasó de 400 a 250 habitantes. ¿En qué porcentaje disminuyó su población?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Una población disminuye un 30 % un año y disminuye un 10 % al año siguiente. ¿Cuál es el cambio porcentual total en los dos años? (Negativo si es una disminución.)",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Un pueblo pasó de 64 a 35 habitantes. ¿En qué porcentaje disminuyó? Redondea a una cifra decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A town grew from 340 to 442 inhabitants. By what percentage did its population increase?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The price of a phone went down from $600 to $420. By what percentage did it decrease?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A village went from 400 to 250 inhabitants. By what percentage did its population decrease?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "A population shrinks 30% one year and shrinks 10% the next. What is the total percentage change over the two years? (Negative for a decrease.)",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A town went from 64 to 35 inhabitants. By what percentage did it shrink? Round to one decimal place.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un pueblo pasó de 340 a 442 habitantes. ¿En qué porcentaje aumentó su población?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "El precio de un celular bajó de $600 a $420. ¿En qué porcentaje disminuyó?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Una vereda pasó de 400 a 250 habitantes. ¿En qué porcentaje disminuyó su población?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Una población disminuye un 30 % un año y disminuye un 10 % al año siguiente. ¿Cuál es el cambio porcentual total en los dos años? (Negativo si es una disminución.)",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Un pueblo pasó de 64 a 35 habitantes. ¿En qué porcentaje disminuyó? Redondea a una cifra decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A town grew from 340 to 442 inhabitants. By what percentage did its population increase?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The price of a phone went down from $600 to $420. By what percentage did it decrease?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A village went from 400 to 250 inhabitants. By what percentage did its population decrease?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "A population shrinks 30% one year and shrinks 10% the next. What is the total percentage change over the two years? (Negative for a decrease.)",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A town went from 64 to 35 inhabitants. By what percentage did it shrink? Round to one decimal place.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un pueblo pasó de 340 a 442 habitantes. ¿En qué porcentaje aumentó su población?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "El precio de un celular bajó de $600 a $420. ¿En qué porcentaje disminuyó?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Una vereda pasó de 400 a 250 habitantes. ¿En qué porcentaje disminuyó su población?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-change",
       "format": "true-false",
       "locale": "es",
       "level": "3",
-      "prompt": "La base de un prisma es un polígono regular, y en total tiene 27 aristas. ¿Cuántos lados tiene su base?",
-      "tries": 1,
-      "steps": 1
+      "prompt": "Una población disminuye un 30 % un año y disminuye un 10 % al año siguiente. ¿Cuál es el cambio porcentual total en los dos años? (Negativo si es una disminución.)",
+      "tries": 2,
+      "steps": 2
     },
     {
-      "id": "geometry.solids-euler",
+      "id": "proportionality.percent-change",
       "format": "true-false",
       "locale": "es",
       "level": "4",
-      "prompt": "Las caras de un poliedro son un endecágono y 11 triángulos. Halla su número de aristas.",
-      "tries": 2,
+      "prompt": "Un pueblo pasó de 64 a 35 habitantes. ¿En qué porcentaje disminuyó? Redondea a una cifra decimal.",
+      "tries": 1,
       "steps": 2
     }
   ],
   "scope": {
     "all": false,
-    "reason": "7 exercise(s) changed or new since 4a1fb62",
-    "base": "4a1fb62e47fa8e384c84f690364c198758adb32d",
+    "reason": "6 exercise(s) changed or new since 9a6366f",
+    "base": "9a6366fceb524f87f3d7017dc3d286b186e9cd37",
     "check": [
-      "geometry.angle-pairs",
-      "geometry.interior-angles",
-      "geometry.parallel-transversal",
-      "geometry.scale-factor",
-      "geometry.solids-euler",
-      "geometry.symmetry-axes",
-      "geometry.triangle-classify"
+      "proportionality.percent-change",
+      "proportionality.ratios",
+      "proportionality.scale",
+      "proportionality.sharing",
+      "proportionality.simple-interest",
+      "proportionality.variation-type"
     ],
     "skipped": [
       "numeration.roman-to-arabic",
@@ -1796,22 +1615,12 @@
       "proportionality.direct",
       "proportionality.inverse",
       "proportionality.compound",
-      "proportionality.ratios",
-      "proportionality.scale",
-      "proportionality.sharing",
-      "proportionality.variation-type",
       "proportionality.fraction-percent",
       "proportionality.percent-problems",
-      "proportionality.simple-interest",
-      "proportionality.percent-change",
       "measurement.metric-length",
       "measurement.imperial-length",
       "measurement.castilla-length",
       "measurement.metric-prefixes",
-      "measurement.area-units",
-      "measurement.volume-capacity",
-      "measurement.mass",
-      "measurement.time-sexagesimal",
       "geometry.coordinates",
       "geometry.angle-measure",
       "geometry.angle-classify",
@@ -1824,10 +1633,6 @@
       "geometry.pythagorean",
       "geometry.triangle-area",
       "geometry.quadrilateral-area",
-      "geometry.composite-area",
-      "geometry.regular-polygon-area",
-      "geometry.prism-volume",
-      "geometry.prism-surface",
       "geometry.circle-area",
       "geometry.circumference",
       "geometry.slope-two-points",
