@@ -267,8 +267,8 @@ export const fractionCompare = defineExercise({
   tags: ["fractions", "order", "comparison"],
   curriculum: ["US.CCSS.4.NF.A.2"],
   description:
-    "Pick the greatest or least of four fractions. Level 0: same denominator or same numerator; level 1: different denominators; level 2: negative and improper fractions. In the order format: put the four fractions in order, from least to greatest or the other way round.",
-  levels: 3,
+    "Pick the greatest or least of four fractions. Level 0: same denominator or same numerator; level 1: different denominators; level 2: negative and improper fractions; level 3: close fractions (within 0.08 of each other) with denominators from 11 to 40; level 4: close fractions with denominators up to 60, improper and negative. In the order format: put the four fractions in order, from least to greatest or the other way round.",
+  levels: 5,
   formats: ["order", ...STANDARD_FORMATS],
   generate({ rng, level, format }) {
     const kind = rng.chance(0.5) ? "greatest" : "least";
@@ -285,6 +285,21 @@ export const fractionCompare = defineExercise({
         const f = form === "same-den" ? { num: other, den: fixed } : { num: fixed, den: other };
         if (!fs.some((x) => x.num === f.num && x.den === f.den)) fs.push(f);
       }
+    } else if (level >= 3) {
+      // Close fractions: all within 0.08 of a simple target such as 2/3, with two-digit denominators.
+      form = level === 3 ? "close" : "close-signed";
+      const target = R(rng.int(1, level === 3 ? 8 : 20), rng.int(2, 9));
+      const t = target.num / target.den;
+      if (t >= (level === 3 ? 1 : 2.5)) return null;
+      for (let tries = 0; tries < 80 && fs.length < 4; tries++) {
+        const d = rng.int(11, level === 3 ? 40 : 60);
+        const n = Math.round(t * d) + rng.int(-1, 1);
+        if (n <= 0 || gcd(n, d) !== 1 || Math.abs(n / d - t) > 0.08) continue;
+        tryAdd(level === 4 && rng.chance(0.4) ? { num: -n, den: d } : { num: n, den: d });
+      }
+      if (level === 4 && !fs.some((f) => f.num < 0)) return null;
+      // Four decimal places must tell them apart, for the worked solution.
+      if (new Set(fs.map((f) => (f.num / f.den).toFixed(4))).size < fs.length) return null;
     } else {
       form = level === 1 ? "different" : "signed";
       for (let t = 0; t < 60 && fs.length < 4; t++) {
@@ -310,9 +325,11 @@ export const fractionCompare = defineExercise({
       candidates.push(c);
     }
     const commonDen = fs.reduce((l, f) => lcm(l, f.den), 1);
-    if (commonDen > 120) return null;
-    const firstStep: SolutionStep =
-      form === "same-den"
+    const close = level >= 3;
+    if (commonDen > 120 && !close) return null;
+    const firstStep: SolutionStep = close
+      ? { message: { key: "cmp.frac.step.decimal" }, math: fs.map((f) => `${ratLatex(f)}\\approx ${(f.num / f.den).toFixed(4)}`).join(",\\quad ") }
+      : form === "same-den"
         ? { message: { key: "cmp.frac.step.same-den" } }
         : form === "same-num"
           ? { message: { key: "cmp.frac.step.same-num" } }
@@ -421,21 +438,32 @@ const chainTex = (xs: Rational[], ops: FOp[]) => xs.map((x, i) => (i === 0 ? rat
 const chainAscii = (xs: Rational[], ops: FOp[]) => xs.map((x, i) => (i === 0 ? `(${fracAscii(x)})` : `${ops[i - 1]}(${fracAscii(x)})`)).join("");
 const chainValue = (xs: Rational[], ops: FOp[]) => ops.reduce((acc, o, i) => fop(acc, o, xs[i + 1]!), xs[0]!);
 
+const ADD_DENS: Record<number, number[]> = { 3: [6, 8, 9, 10, 12, 15, 16, 18, 20, 24], 4: [12, 14, 15, 18, 20, 21, 24, 28, 30, 36, 40, 45] };
+
 export const fractionAddSubtract = defineExercise({
   id: "fractions.add-subtract",
   topic: "arithmetic.fractions",
   tags: ["fractions", "addition", "subtraction", "common-denominator"],
   curriculum: ["US.CCSS.5.NF.A.1"],
   description:
-    "Add and subtract fractions. Level 0: same denominator; level 1: different denominators; level 2: three fractions, some negative.",
-  levels: 3,
+    "Add and subtract fractions. Level 0: same denominator; level 1: different denominators; level 2: three fractions, some negative; level 3: three fractions with denominators such as 9, 15 and 24 (common denominator from 36 to 360), improper and negative; level 4: four such fractions with denominators up to 45 (common denominator up to 720).",
+  levels: 5,
   formats: OPEN_FIRST,
   generate({ rng, level }) {
-    const n = level === 2 ? 3 : 2;
+    const n = level === 2 || level === 3 ? 3 : level === 4 ? 4 : 2;
     const xs: Rational[] = [];
     if (level === 0) {
       const d = rng.int(3, 12);
       for (let i = 0; i < n; i++) xs.push({ num: rng.int(1, d - 1), den: d });
+    } else if (level >= 3) {
+      // Denominators whose least common multiple takes work (18 and 24 → 72), improper fractions, some negative.
+      for (let i = 0; i < n; i++) {
+        const d = rng.pick(ADD_DENS[level]!);
+        let m = rng.int(1, 2 * d - 1);
+        while (gcd(m, d) !== 1) m = rng.int(1, 2 * d - 1);
+        xs.push(rng.chance(0.35) ? { num: -m, den: d } : { num: m, den: d });
+      }
+      if (new Set(xs.map((x) => x.den)).size < n - 1) return null;
     } else {
       for (let i = 0; i < n; i++) {
         const f = proper(rng, 2, level === 1 ? 12 : 10);
@@ -449,7 +477,8 @@ export const fractionAddSubtract = defineExercise({
     if (value.num === 0) return null;
     if (level < 2 && value.num < 0 && rng.chance(0.7)) return null; // mostly non-negative results below level 2
     const L = xs.reduce((l, x) => lcm(l, x.den), 1);
-    if (L > 120) return null;
+    if (L > (level === 3 ? 360 : level === 4 ? 720 : 120)) return null;
+    if (level >= 3 && L < 36) return null;
     const scaled = xs.map((x) => (x.num * L) / x.den);
     const top = ops.reduce((acc, o, i) => (o === "+" ? acc + scaled[i + 1]! : acc - scaled[i + 1]!), scaled[0]!);
     // Mistakes
@@ -482,16 +511,56 @@ export const fractionAddSubtract = defineExercise({
   },
 });
 
+/**
+ * Levels 3 and 4 of fractions.multiply: two (level 3) or three (level 4) fractions with terms up to 60 that share
+ * factors across (14/45 × 27/28), so simplifying before multiplying saves large products. Some are negative.
+ */
+function multiplyCancelling(rng: Rng, level: number): InstanceBody | null {
+  const n = level === 3 ? 2 : 3;
+  const xs: Rational[] = [];
+  for (let i = 0; i < n; i++) {
+    const hi = level === 3 ? 45 : 60, d = rng.int(4, hi);
+    let m = rng.int(2, hi);
+    while (gcd(m, d) !== 1) m = rng.int(2, hi);
+    xs.push(rng.chance(level === 3 ? 0.3 : 0.4) ? { num: -m, den: d } : { num: m, den: d });
+  }
+  const ops: FOp[] = Array(n - 1).fill("*");
+  const value = chainValue(xs, ops);
+  const numProd = xs.reduce((p, x) => p * x.num, 1), denProd = xs.reduce((p, x) => p * x.den, 1);
+  const g = gcd(numProd, denProd);
+  if (g < (level === 3 ? 12 : 30) || value.den > 200 || Math.abs(value.num) > 400 || value.den === 1) return null;
+  const candidates = some([
+    cand(R(xs[0]!.num * xs[1]!.den, xs[0]!.den * xs[1]!.num), "frac-cross-multiplied"),
+    cand(R(xs.reduce((s2, x) => s2 + x.num, 0), xs.reduce((s2, x) => s2 + x.den, 0)), "frac-added-across"),
+    cand(neg(value), "frac-sign"),
+    cand(div(xs[0]!, xs[1]!), "frac-divided-instead"),
+  ]);
+  return finish(rng, {
+    prompt: CALC(rng),
+    math: chainTex(xs, ops),
+    params: { kind: "cancel", expr: chainAscii(xs, ops) },
+    answer: value,
+    fmt: "frac",
+    candidates,
+    solution: [
+      { message: { key: "frac.mul.step.cancel", params: { g } } },
+      { message: { key: "frac.mul.step.multiply" }, math: `\\frac{${xs.map((x) => (x.num < 0 ? `(${x.num})` : x.num)).join("\\times ")}}{${xs.map((x) => x.den).join("\\times ")}}=${ratLatex(value)}` },
+    ],
+    hint: "hint.frac.mul",
+  });
+}
+
 export const fractionMultiply = defineExercise({
   id: "fractions.multiply",
   topic: "arithmetic.fractions",
   tags: ["fractions", "multiplication"],
   curriculum: ["US.CCSS.5.NF.B.4"],
   description:
-    "Multiply fractions. Level 0: two proper fractions; level 1: a fraction times an integer, or with a negative factor; level 2: three factors.",
-  levels: 3,
+    "Multiply fractions. Level 0: two proper fractions; level 1: a fraction times an integer, or with a negative factor; level 2: three factors; level 3: two fractions with terms up to 45 that simplify across before multiplying; level 4: three such fractions with terms up to 60, some negative.",
+  levels: 5,
   formats: OPEN_FIRST,
   generate({ rng, level }) {
+    if (level >= 3) return multiplyCancelling(rng, level);
     const n = level === 2 ? 3 : 2;
     const xs: Rational[] = [];
     for (let i = 0; i < n; i++) {
@@ -766,14 +835,106 @@ const FOO: Record<number, ((rng: Rng) => FBuilt | null)[]> = {
   ],
 };
 
+const FPa = (x: string) => `\\left(${x}\\right)`;
+const FBr = (x: string) => `\\left[${x}\\right]`;
+const FBc = (x: string) => `\\left\\{${x}\\right\\}`;
+/** A proper fraction, negative with probability p. */
+const signedProper = (rng: Rng, dHi: number, p: number): Rational | null => {
+  const f = proper(rng, 2, dHi);
+  return f && rng.chance(p) ? neg(f) : f;
+};
+
+// Level 3: parentheses inside square brackets. Level 4: ( ) inside [ ] inside { }, with a square.
+FOO[3] = [
+  (rng) => {
+    const [a, b, c, d, e] = [signedProper(rng, 6, 0.3), signedProper(rng, 6, 0.3), proper(rng, 2, 6), proper(rng, 2, 6), signedProper(rng, 6, 0.3)];
+    if (!a || !b || !c || !d || !e || eq(c, d)) return null;
+    const cd = sub(c, d), br = mul(b, cd), value = add(sub(a, br), e);
+    return {
+      tex: `${ratLatex(a)}-${FBr(`${ratLatex(b)}\\times ${FPa(`${fr(c)}-${fr(d)}`)}`)}+${fracTex(e)}`,
+      ascii: `(${fracAscii(a)})-((${fracAscii(b)})*((${fracAscii(c)})-(${fracAscii(d)})))+(${fracAscii(e)})`,
+      value,
+      wrong: [cand(add(sub(sub(a, mul(b, c)), d), e), "ignored-parentheses"), cand(add(mul(sub(a, b), cd), e), "precedence")],
+      steps: [
+        { message: { key: "oo.step.parentheses" }, math: `${ratLatex(a)}-${FBr(`${ratLatex(b)}\\times ${fracTex(cd)}`)}+${fracTex(e)}` },
+        { message: { key: "oo.step.brackets" }, math: `${ratLatex(a)}-${fracTex(br)}+${fracTex(e)}` },
+      ],
+    };
+  },
+  (rng) => {
+    const [a, b, c, d, e] = [proper(rng, 2, 6), proper(rng, 2, 6), proper(rng, 2, 6), proper(rng, 2, 6), signedProper(rng, 6, 0.4)];
+    if (!a || !b || !c || !d || !e) return null;
+    const ab = add(a, b), q = div(ab, c), br = sub(q, d), value = mul(br, e);
+    if (br.num === 0 || eq(c, d)) return null;
+    return {
+      tex: `${FBr(`${FPa(`${fr(a)}+${fr(b)}`)}\\div ${fr(c)}-${fr(d)}`)}\\times ${fracTex(e)}`,
+      ascii: `(((${fracAscii(a)})+(${fracAscii(b)}))/(${fracAscii(c)})-(${fracAscii(d)}))*(${fracAscii(e)})`,
+      value,
+      wrong: [cand(sub(add(a, div(b, c)), mul(d, e)), "ignored-parentheses"), cand(mul(div(ab, sub(c, d)), e), "precedence")],
+      steps: [
+        { message: { key: "oo.step.parentheses" }, math: `${FBr(`${ratLatex(ab)}\\div ${fr(c)}-${fr(d)}`)}\\times ${fracTex(e)}` },
+        { message: { key: "oo.step.brackets" }, math: `${FBr(`${ratLatex(q)}-${fr(d)}`)}\\times ${fracTex(e)}=${fracTex(br)}\\times ${fracTex(e)}` },
+      ],
+    };
+  },
+];
+
+FOO[4] = [
+  (rng) => {
+    const [a, b, c, d, e] = [signedProper(rng, 8, 0.3), proper(rng, 2, 8), proper(rng, 2, 6), proper(rng, 2, 6), signedProper(rng, 8, 0.4)];
+    if (!a || !b || !c || !d || !e || eq(c, d)) return null;
+    const cd = sub(c, d), sq = mul(cd, cd), br = add(sq, e), brace = mul(b, br), value = sub(a, brace);
+    return {
+      tex: `${ratLatex(a)}-${FBc(`${fr(b)}\\times ${FBr(`${FPa(`${fr(c)}-${fr(d)}`)}^{2}+${fracTex(e)}`)}`)}`,
+      ascii: `(${fracAscii(a)})-((${fracAscii(b)})*(((${fracAscii(c)})-(${fracAscii(d)}))^2+(${fracAscii(e)})))`,
+      value,
+      wrong: [
+        cand(sub(a, mul(b, add(sub(mul(c, c), mul(d, d)), e))), "power-of-difference"),
+        cand(add(sub(a, mul(b, sq)), mul(b, e)), "int-distribute-minus"),
+        cand(sub(a, mul(b, add(mul(cd, R(2)), e))), "power-times-exponent"),
+      ],
+      steps: [
+        { message: { key: "oo.step.parentheses" }, math: `${ratLatex(a)}-${FBc(`${fr(b)}\\times ${FBr(`${FPa(ratLatex(cd))}^{2}+${fracTex(e)}`)}`)}` },
+        { message: { key: "oo.step.power" }, math: `${ratLatex(a)}-${FBc(`${fr(b)}\\times ${FBr(`${ratLatex(sq)}+${fracTex(e)}`)}`)}` },
+        { message: { key: "oo.step.brackets" }, math: `${ratLatex(a)}-${FBc(`${fr(b)}\\times ${fracTex(br)}`)}` },
+        { message: { key: "oo.step.braces" }, math: `${ratLatex(a)}-${fracTex(brace)}` },
+      ],
+    };
+  },
+  (rng) => {
+    const [a, b, c, d, e] = [proper(rng, 2, 6), signedProper(rng, 6, 0.4), proper(rng, 2, 8), proper(rng, 2, 8), signedProper(rng, 8, 0.4)];
+    if (!a || !b || !c || !d || !e) return null;
+    const ab = add(a, b), sq = mul(ab, ab), de = sub(d, e), br = sub(c, de);
+    if (ab.num === 0 || br.num === 0) return null;
+    const value = div(sq, br);
+    const slip = sub(sub(c, d), e);
+    return {
+      tex: `${FBc(`${FPa(`${fr(a)}+${fracTex(b)}`)}^{2}\\div ${FBr(`${fr(c)}-${FPa(`${fr(d)}-${fracTex(e)}`)}`)}`)}`,
+      ascii: `(((${fracAscii(a)})+(${fracAscii(b)}))^2)/((${fracAscii(c)})-((${fracAscii(d)})-(${fracAscii(e)})))`,
+      value,
+      wrong: [
+        cand(div(add(mul(a, a), mul(b, b)), br), "power-of-difference"),
+        ...(slip.num !== 0 ? [cand(div(sq, slip), "int-distribute-minus")] : []),
+        cand(div(mul(ab, R(2)), br), "power-times-exponent"),
+      ],
+      steps: [
+        { message: { key: "oo.step.parentheses" }, math: `${FBc(`${FPa(ratLatex(ab))}^{2}\\div ${FBr(`${fr(c)}-${fracTex(de)}`)}`)}` },
+        { message: { key: "oo.step.power" }, math: `${FBc(`${ratLatex(sq)}\\div ${FBr(`${fr(c)}-${fracTex(de)}`)}`)}` },
+        { message: { key: "oo.step.brackets" }, math: `${FBc(`${ratLatex(sq)}\\div ${fracTex(br)}`)}` },
+        { message: { key: "oo.step.braces" }, math: `=${ratLatex(value)}` },
+      ],
+    };
+  },
+];
+
 export const fractionOrderOfOperations = defineExercise({
   id: "fractions.order-of-operations",
   topic: "arithmetic.fractions",
   tags: ["fractions", "order-of-operations"],
   curriculum: ["US.CCSS.6.EE.A.1"],
   description:
-    "Combined operations with fractions. Level 0: a product or quotient with a sum or difference; level 1: parentheses; level 2: powers and two pairs of parentheses.",
-  levels: 3,
+    "Combined operations with fractions. Level 0: a product or quotient with a sum or difference; level 1: parentheses; level 2: powers and two pairs of parentheses; level 3: parentheses inside square brackets; level 4: ( ) inside [ ] inside { }, with a square.",
+  levels: 5,
   formats: OPEN_FIRST,
   generate({ rng, level }) {
     const b = rng.pick(FOO[level]!)(rng);
@@ -787,7 +948,7 @@ export const fractionOrderOfOperations = defineExercise({
       candidates: [...b.wrong, cand(neg(b.value), "int-sign-of-result")],
       // The last step may already end with the result.
       solution: b.steps.at(-1)?.math?.endsWith(`=${ratLatex(b.value)}`) ? b.steps : [...b.steps, { message: { key: "oo.step.result" }, math: `=${ratLatex(b.value)}` }],
-      hint: "hint.oo",
+      hint: level >= 3 ? "hint.grouping" : "hint.oo",
     });
   },
 });

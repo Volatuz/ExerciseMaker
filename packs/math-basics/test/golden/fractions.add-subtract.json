@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -82,7 +82,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -158,7 +158,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -234,7 +234,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -319,7 +319,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -404,7 +404,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -489,7 +489,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -571,7 +571,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -656,7 +656,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -731,6 +731,516 @@
           "key": "frac.add.step.combine"
         },
         "math": "\\frac{43}{42}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.add-subtract/L3/golden/1/open",
+    "generator": "fractions.add-subtract",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "addition",
+      "subtraction",
+      "common-denominator"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "\\frac{13}{10}-\\frac{29}{16}-\\frac{22}{15}",
+    "params": {
+      "expr": "(13/10)-(29/16)-(22/15)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -95,
+        "den": 48
+      },
+      "display": "−95/48",
+      "math": "-\\frac{95}{48}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−19/1200",
+        "math": "-\\frac{19}{1200}",
+        "errorType": "frac-kept-numerators"
+      },
+      {
+        "display": "−19/120",
+        "math": "-\\frac{19}{120}",
+        "errorType": "frac-kept-numerators"
+      },
+      {
+        "display": "1099/240",
+        "math": "\\frac{1099}{240}",
+        "errorType": "frac-wrong-op"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.add"
+      },
+      "frac-kept-numerators": {
+        "key": "hint.frac-kept-numerators"
+      },
+      "frac-wrong-op": {
+        "key": "hint.frac-wrong-op"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.add.step.lcd",
+          "params": {
+            "d": 240
+          }
+        },
+        "math": "\\frac{312}{240}-\\frac{435}{240}-\\frac{352}{240}"
+      },
+      {
+        "message": {
+          "key": "frac.add.step.combine"
+        },
+        "math": "-\\frac{475}{240}"
+      },
+      {
+        "message": {
+          "key": "frac.step.simplify"
+        },
+        "math": "-\\frac{475}{240}=-\\frac{95}{48}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.add-subtract/L3/golden/2/open",
+    "generator": "fractions.add-subtract",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "addition",
+      "subtraction",
+      "common-denominator"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "\\frac{11}{6}+\\left(-\\frac{19}{10}\\right)-\\frac{13}{18}",
+    "params": {
+      "expr": "(11/6)+(-19/10)-(13/18)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -71,
+        "den": 90
+      },
+      "display": "−71/90",
+      "math": "-\\frac{71}{90}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "21/2",
+        "math": "\\frac{21}{2}",
+        "errorType": "frac-added-across"
+      },
+      {
+        "display": "401/90",
+        "math": "\\frac{401}{90}",
+        "errorType": "frac-wrong-op"
+      },
+      {
+        "display": "−7/360",
+        "math": "-\\frac{7}{360}",
+        "errorType": "frac-kept-numerators"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.add"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      },
+      "frac-wrong-op": {
+        "key": "hint.frac-wrong-op"
+      },
+      "frac-kept-numerators": {
+        "key": "hint.frac-kept-numerators"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.add.step.lcd",
+          "params": {
+            "d": 90
+          }
+        },
+        "math": "\\frac{165}{90}+\\left(-\\frac{171}{90}\\right)-\\frac{65}{90}"
+      },
+      {
+        "message": {
+          "key": "frac.add.step.combine"
+        },
+        "math": "-\\frac{71}{90}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.add-subtract/L3/golden/3/open",
+    "generator": "fractions.add-subtract",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "addition",
+      "subtraction",
+      "common-denominator"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.4"
+    },
+    "math": "\\frac{16}{15}-\\frac{19}{12}+\\left(-\\frac{31}{18}\\right)",
+    "params": {
+      "expr": "(16/15)-(19/12)+(-31/18)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -403,
+        "den": 180
+      },
+      "display": "−403/180",
+      "math": "-\\frac{403}{180}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−34/21",
+        "math": "-\\frac{34}{21}",
+        "errorType": "frac-added-across"
+      },
+      {
+        "display": "−17/1620",
+        "math": "-\\frac{17}{1620}",
+        "errorType": "frac-kept-numerators"
+      },
+      {
+        "display": "−17/90",
+        "math": "-\\frac{17}{90}",
+        "errorType": "frac-kept-numerators"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.add"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      },
+      "frac-kept-numerators": {
+        "key": "hint.frac-kept-numerators"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.add.step.lcd",
+          "params": {
+            "d": 180
+          }
+        },
+        "math": "\\frac{192}{180}-\\frac{285}{180}+\\left(-\\frac{310}{180}\\right)"
+      },
+      {
+        "message": {
+          "key": "frac.add.step.combine"
+        },
+        "math": "-\\frac{403}{180}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.add-subtract/L4/golden/1/open",
+    "generator": "fractions.add-subtract",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "addition",
+      "subtraction",
+      "common-denominator"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\frac{19}{12}+\\frac{25}{36}+\\frac{1}{15}+\\frac{3}{40}",
+    "params": {
+      "expr": "(19/12)+(25/36)+(1/15)+(3/40)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 871,
+        "den": 360
+      },
+      "display": "871/360",
+      "math": "\\frac{871}{360}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "269/360",
+        "math": "\\frac{269}{360}",
+        "errorType": "frac-wrong-op"
+      },
+      {
+        "display": "1/5400",
+        "math": "\\frac{1}{5400}",
+        "errorType": "frac-kept-numerators"
+      },
+      {
+        "display": "2/15",
+        "math": "\\frac{2}{15}",
+        "errorType": "frac-kept-numerators"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.add"
+      },
+      "frac-wrong-op": {
+        "key": "hint.frac-wrong-op"
+      },
+      "frac-kept-numerators": {
+        "key": "hint.frac-kept-numerators"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.add.step.lcd",
+          "params": {
+            "d": 360
+          }
+        },
+        "math": "\\frac{570}{360}+\\frac{250}{360}+\\frac{24}{360}+\\frac{27}{360}"
+      },
+      {
+        "message": {
+          "key": "frac.add.step.combine"
+        },
+        "math": "\\frac{871}{360}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.add-subtract/L4/golden/2/open",
+    "generator": "fractions.add-subtract",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "addition",
+      "subtraction",
+      "common-denominator"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "-\\frac{5}{14}-\\left(-\\frac{29}{21}\\right)-\\frac{32}{45}-\\left(-\\frac{17}{45}\\right)",
+    "params": {
+      "expr": "(-5/14)-(-29/21)-(32/45)-(-17/45)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 29,
+        "den": 42
+      },
+      "display": "29/42",
+      "math": "\\frac{29}{42}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1/70",
+        "math": "\\frac{1}{70}",
+        "errorType": "frac-kept-numerators"
+      },
+      {
+        "display": "1/66150",
+        "math": "\\frac{1}{66150}",
+        "errorType": "frac-kept-numerators"
+      },
+      {
+        "display": "−59/42",
+        "math": "-\\frac{59}{42}",
+        "errorType": "frac-wrong-op"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.add"
+      },
+      "frac-kept-numerators": {
+        "key": "hint.frac-kept-numerators"
+      },
+      "frac-wrong-op": {
+        "key": "hint.frac-wrong-op"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.add.step.lcd",
+          "params": {
+            "d": 630
+          }
+        },
+        "math": "-\\frac{225}{630}-\\left(-\\frac{870}{630}\\right)-\\frac{448}{630}-\\left(-\\frac{238}{630}\\right)"
+      },
+      {
+        "message": {
+          "key": "frac.add.step.combine"
+        },
+        "math": "\\frac{435}{630}"
+      },
+      {
+        "message": {
+          "key": "frac.step.simplify"
+        },
+        "math": "\\frac{435}{630}=\\frac{29}{42}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.add-subtract/L4/golden/3/open",
+    "generator": "fractions.add-subtract",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "addition",
+      "subtraction",
+      "common-denominator"
+    ],
+    "curriculum": [
+      "US.CCSS.5.NF.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "-\\frac{17}{15}+\\frac{7}{12}-\\frac{73}{40}-\\frac{11}{45}",
+    "params": {
+      "expr": "(-17/15)+(7/12)-(73/40)-(11/45)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -943,
+        "den": 360
+      },
+      "display": "−943/360",
+      "math": "-\\frac{943}{360}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "127/360",
+        "math": "\\frac{127}{360}",
+        "errorType": "frac-wrong-op"
+      },
+      {
+        "display": "−47/162000",
+        "math": "-\\frac{47}{162000}",
+        "errorType": "frac-kept-numerators"
+      },
+      {
+        "display": "47/29",
+        "math": "\\frac{47}{29}",
+        "errorType": "frac-added-across"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.add"
+      },
+      "frac-wrong-op": {
+        "key": "hint.frac-wrong-op"
+      },
+      "frac-kept-numerators": {
+        "key": "hint.frac-kept-numerators"
+      },
+      "frac-added-across": {
+        "key": "hint.frac-added-across"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.add.step.lcd",
+          "params": {
+            "d": 360
+          }
+        },
+        "math": "-\\frac{408}{360}+\\frac{210}{360}-\\frac{657}{360}-\\frac{88}{360}"
+      },
+      {
+        "message": {
+          "key": "frac.add.step.combine"
+        },
+        "math": "-\\frac{943}{360}"
       }
     ]
   }

@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -86,7 +86,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -166,7 +166,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -246,7 +246,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -326,7 +326,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -406,7 +406,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -486,7 +486,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -566,7 +566,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -646,7 +646,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "arithmetic.fractions",
     "tags": [
@@ -722,6 +722,546 @@
           "key": "oo.step.result"
         },
         "math": "=-\\frac{47}{63}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.order-of-operations/L3/golden/1/open",
+    "generator": "fractions.order-of-operations",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "order-of-operations"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\frac{3}{5}-\\left[\\frac{5}{6}\\times \\left(\\frac{1}{5}-\\frac{3}{4}\\right)\\right]+\\frac{1}{2}",
+    "params": {
+      "expr": "(3/5)-((5/6)*((1/5)-(3/4)))+(1/2)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 187,
+        "den": 120
+      },
+      "display": "187/120",
+      "math": "\\frac{187}{120}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "377/600",
+        "math": "\\frac{377}{600}",
+        "errorType": "precedence"
+      },
+      {
+        "display": "11/60",
+        "math": "\\frac{11}{60}",
+        "errorType": "ignored-parentheses"
+      },
+      {
+        "display": "−187/120",
+        "math": "-\\frac{187}{120}",
+        "errorType": "int-sign-of-result"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.grouping"
+      },
+      "precedence": {
+        "key": "hint.precedence"
+      },
+      "ignored-parentheses": {
+        "key": "hint.ignored-parentheses"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.parentheses"
+        },
+        "math": "\\frac{3}{5}-\\left[\\frac{5}{6}\\times \\left(-\\frac{11}{20}\\right)\\right]+\\frac{1}{2}"
+      },
+      {
+        "message": {
+          "key": "oo.step.brackets"
+        },
+        "math": "\\frac{3}{5}-\\left(-\\frac{11}{24}\\right)+\\frac{1}{2}"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=\\frac{187}{120}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.order-of-operations/L3/golden/2/open",
+    "generator": "fractions.order-of-operations",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "order-of-operations"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\left[\\left(\\frac{1}{2}+\\frac{1}{2}\\right)\\div \\frac{3}{5}-\\frac{1}{2}\\right]\\times \\left(-\\frac{3}{4}\\right)",
+    "params": {
+      "expr": "(((1/2)+(1/2))/(3/5)-(1/2))*(-3/4)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -7,
+        "den": 8
+      },
+      "display": "−7/8",
+      "math": "-\\frac{7}{8}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−15/2",
+        "math": "-\\frac{15}{2}",
+        "errorType": "precedence"
+      },
+      {
+        "display": "41/24",
+        "math": "\\frac{41}{24}",
+        "errorType": "ignored-parentheses"
+      },
+      {
+        "display": "7/8",
+        "math": "\\frac{7}{8}",
+        "errorType": "int-sign-of-result"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.grouping"
+      },
+      "precedence": {
+        "key": "hint.precedence"
+      },
+      "ignored-parentheses": {
+        "key": "hint.ignored-parentheses"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.parentheses"
+        },
+        "math": "\\left[1\\div \\frac{3}{5}-\\frac{1}{2}\\right]\\times \\left(-\\frac{3}{4}\\right)"
+      },
+      {
+        "message": {
+          "key": "oo.step.brackets"
+        },
+        "math": "\\left[\\frac{5}{3}-\\frac{1}{2}\\right]\\times \\left(-\\frac{3}{4}\\right)=\\frac{7}{6}\\times \\left(-\\frac{3}{4}\\right)"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=-\\frac{7}{8}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.order-of-operations/L3/golden/3/open",
+    "generator": "fractions.order-of-operations",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "order-of-operations"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.1"
+    },
+    "math": "\\left[\\left(\\frac{3}{5}+\\frac{1}{3}\\right)\\div \\frac{5}{6}-\\frac{4}{5}\\right]\\times \\left(-\\frac{5}{6}\\right)",
+    "params": {
+      "expr": "(((3/5)+(1/3))/(5/6)-(4/5))*(-5/6)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -4,
+        "den": 15
+      },
+      "display": "−4/15",
+      "math": "-\\frac{4}{15}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−70/3",
+        "math": "-\\frac{70}{3}",
+        "errorType": "precedence"
+      },
+      {
+        "display": "5/3",
+        "math": "\\frac{5}{3}",
+        "errorType": "ignored-parentheses"
+      },
+      {
+        "display": "4/15",
+        "math": "\\frac{4}{15}",
+        "errorType": "int-sign-of-result"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.grouping"
+      },
+      "precedence": {
+        "key": "hint.precedence"
+      },
+      "ignored-parentheses": {
+        "key": "hint.ignored-parentheses"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.parentheses"
+        },
+        "math": "\\left[\\frac{14}{15}\\div \\frac{5}{6}-\\frac{4}{5}\\right]\\times \\left(-\\frac{5}{6}\\right)"
+      },
+      {
+        "message": {
+          "key": "oo.step.brackets"
+        },
+        "math": "\\left[\\frac{28}{25}-\\frac{4}{5}\\right]\\times \\left(-\\frac{5}{6}\\right)=\\frac{8}{25}\\times \\left(-\\frac{5}{6}\\right)"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=-\\frac{4}{15}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.order-of-operations/L4/golden/1/open",
+    "generator": "fractions.order-of-operations",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "order-of-operations"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.2"
+    },
+    "math": "\\left\\{\\left(\\frac{1}{5}+\\left(-\\frac{1}{2}\\right)\\right)^{2}\\div \\left[\\frac{3}{4}-\\left(\\frac{3}{7}-\\left(-\\frac{1}{4}\\right)\\right)\\right]\\right\\}",
+    "params": {
+      "expr": "(((1/5)+(-1/2))^2)/((3/4)-((3/7)-(-1/4)))"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 63,
+        "den": 50
+      },
+      "display": "63/50",
+      "math": "\\frac{63}{50}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−63/50",
+        "math": "-\\frac{63}{50}",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "63/400",
+        "math": "\\frac{63}{400}",
+        "errorType": "int-distribute-minus"
+      },
+      {
+        "display": "−42/5",
+        "math": "-\\frac{42}{5}",
+        "errorType": "power-times-exponent"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.grouping"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "int-distribute-minus": {
+        "key": "hint.int-distribute-minus"
+      },
+      "power-times-exponent": {
+        "key": "hint.power-times-exponent"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.parentheses"
+        },
+        "math": "\\left\\{\\left(-\\frac{3}{10}\\right)^{2}\\div \\left[\\frac{3}{4}-\\frac{19}{28}\\right]\\right\\}"
+      },
+      {
+        "message": {
+          "key": "oo.step.power"
+        },
+        "math": "\\left\\{\\frac{9}{100}\\div \\left[\\frac{3}{4}-\\frac{19}{28}\\right]\\right\\}"
+      },
+      {
+        "message": {
+          "key": "oo.step.brackets"
+        },
+        "math": "\\left\\{\\frac{9}{100}\\div \\frac{1}{14}\\right\\}"
+      },
+      {
+        "message": {
+          "key": "oo.step.braces"
+        },
+        "math": "=\\frac{63}{50}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.order-of-operations/L4/golden/2/open",
+    "generator": "fractions.order-of-operations",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "order-of-operations"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "-\\frac{3}{8}-\\left\\{\\frac{1}{2}\\times \\left[\\left(\\frac{1}{5}-\\frac{1}{2}\\right)^{2}+\\left(-\\frac{3}{4}\\right)\\right]\\right\\}",
+    "params": {
+      "expr": "(-3/8)-((1/2)*(((1/5)-(1/2))^2+(-3/4)))"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -9,
+        "den": 200
+      },
+      "display": "−9/200",
+      "math": "-\\frac{9}{200}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3/10",
+        "math": "\\frac{3}{10}",
+        "errorType": "power-times-exponent"
+      },
+      {
+        "display": "9/200",
+        "math": "\\frac{9}{200}",
+        "errorType": "int-sign-of-result"
+      },
+      {
+        "display": "21/200",
+        "math": "\\frac{21}{200}",
+        "errorType": "power-of-difference"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.grouping"
+      },
+      "power-times-exponent": {
+        "key": "hint.power-times-exponent"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      },
+      "power-of-difference": {
+        "key": "hint.power-of-difference"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.parentheses"
+        },
+        "math": "-\\frac{3}{8}-\\left\\{\\frac{1}{2}\\times \\left[\\left(-\\frac{3}{10}\\right)^{2}+\\left(-\\frac{3}{4}\\right)\\right]\\right\\}"
+      },
+      {
+        "message": {
+          "key": "oo.step.power"
+        },
+        "math": "-\\frac{3}{8}-\\left\\{\\frac{1}{2}\\times \\left[\\frac{9}{100}+\\left(-\\frac{3}{4}\\right)\\right]\\right\\}"
+      },
+      {
+        "message": {
+          "key": "oo.step.brackets"
+        },
+        "math": "-\\frac{3}{8}-\\left\\{\\frac{1}{2}\\times \\left(-\\frac{33}{50}\\right)\\right\\}"
+      },
+      {
+        "message": {
+          "key": "oo.step.braces"
+        },
+        "math": "-\\frac{3}{8}-\\left(-\\frac{33}{100}\\right)"
+      },
+      {
+        "message": {
+          "key": "oo.step.result"
+        },
+        "math": "=-\\frac{9}{200}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.order-of-operations/L4/golden/3/open",
+    "generator": "fractions.order-of-operations",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "order-of-operations"
+    ],
+    "curriculum": [
+      "US.CCSS.6.EE.A.1"
+    ],
+    "prompt": {
+      "key": "calc.prompt.3"
+    },
+    "math": "\\left\\{\\left(\\frac{3}{5}+\\left(-\\frac{2}{5}\\right)\\right)^{2}\\div \\left[\\frac{3}{7}-\\left(\\frac{7}{8}-\\left(-\\frac{3}{7}\\right)\\right)\\right]\\right\\}",
+    "params": {
+      "expr": "(((3/5)+(-2/5))^2)/((3/7)-((7/8)-(-3/7)))"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -8,
+        "den": 175
+      },
+      "display": "−8/175",
+      "math": "-\\frac{8}{175}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−104/175",
+        "math": "-\\frac{104}{175}",
+        "errorType": "power-of-difference"
+      },
+      {
+        "display": "−56/25",
+        "math": "-\\frac{56}{25}",
+        "errorType": "int-distribute-minus"
+      },
+      {
+        "display": "8/175",
+        "math": "\\frac{8}{175}",
+        "errorType": "int-sign-of-result"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.grouping"
+      },
+      "power-of-difference": {
+        "key": "hint.power-of-difference"
+      },
+      "int-distribute-minus": {
+        "key": "hint.int-distribute-minus"
+      },
+      "int-sign-of-result": {
+        "key": "hint.int-sign-of-result"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "oo.step.parentheses"
+        },
+        "math": "\\left\\{\\left(\\frac{1}{5}\\right)^{2}\\div \\left[\\frac{3}{7}-\\frac{73}{56}\\right]\\right\\}"
+      },
+      {
+        "message": {
+          "key": "oo.step.power"
+        },
+        "math": "\\left\\{\\frac{1}{25}\\div \\left[\\frac{3}{7}-\\frac{73}{56}\\right]\\right\\}"
+      },
+      {
+        "message": {
+          "key": "oo.step.brackets"
+        },
+        "math": "\\left\\{\\frac{1}{25}\\div \\left(-\\frac{7}{8}\\right)\\right\\}"
+      },
+      {
+        "message": {
+          "key": "oo.step.braces"
+        },
+        "math": "=-\\frac{8}{175}"
       }
     ]
   }
