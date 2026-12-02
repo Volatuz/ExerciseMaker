@@ -1,0 +1,1933 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.variation-type/L0/golden/1",
+    "generator": "proportionality.variation-type",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "choice",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "direct-proportion",
+      "inverse-proportion",
+      "constant-of-proportionality",
+      "tables",
+      "graphs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PVA",
+      "US.CCSS.7.RP.A.2.A",
+      "US.CCSS.7.RP.A.2.B"
+    ],
+    "prompt": {
+      "key": "vtype.table.1"
+    },
+    "math": "\\begin{array}{c|cccc}x&4&7&8&9\\\\\\hline y&48&84&96&108\\end{array}",
+    "params": {
+      "kind": "direct",
+      "xs": [
+        4,
+        7,
+        8,
+        9
+      ],
+      "ys": [
+        "48",
+        "84",
+        "96",
+        "108"
+      ]
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "direct, k = 12"
+      ],
+      "display": "direct, k = 12",
+      "displayMessage": {
+        "key": "vtype.opt.direct",
+        "params": {
+          "k": "12"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "direct, k = 1/12",
+        "displayMessage": {
+          "key": "vtype.opt.direct",
+          "params": {
+            "k": "1/12"
+          }
+        },
+        "errorType": "vtype-inverted-constant"
+      },
+      {
+        "display": "inverse, k = 192",
+        "displayMessage": {
+          "key": "vtype.opt.inverse",
+          "params": {
+            "k": "192"
+          }
+        },
+        "errorType": "vtype-wrong-kind"
+      },
+      {
+        "display": "neither",
+        "displayMessage": {
+          "key": "vtype.opt.neither",
+          "params": {}
+        },
+        "errorType": "vtype-missed-constant"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vtype"
+      },
+      "vtype-inverted-constant": {
+        "key": "hint.vtype-inverted-constant"
+      },
+      "vtype-wrong-kind": {
+        "key": "hint.vtype-wrong-kind"
+      },
+      "vtype-missed-constant": {
+        "key": "hint.vtype-missed-constant"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vtype.step.ratios-same"
+        },
+        "math": "\\frac{48}{4}=12,\\ \\frac{84}{7}=12,\\ \\frac{96}{8}=12,\\ \\frac{108}{9}=12"
+      },
+      {
+        "message": {
+          "key": "vtype.step.direct",
+          "params": {
+            "k": "12"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.variation-type/L0/golden/2",
+    "generator": "proportionality.variation-type",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "choice",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "direct-proportion",
+      "inverse-proportion",
+      "constant-of-proportionality",
+      "tables",
+      "graphs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PVA",
+      "US.CCSS.7.RP.A.2.A",
+      "US.CCSS.7.RP.A.2.B"
+    ],
+    "prompt": {
+      "key": "vtype.table.3"
+    },
+    "math": "\\begin{array}{c|cccc}x&1&2&5&8\\\\\\hline y&3&6&15&24\\end{array}",
+    "params": {
+      "kind": "direct",
+      "xs": [
+        1,
+        2,
+        5,
+        8
+      ],
+      "ys": [
+        "3",
+        "6",
+        "15",
+        "24"
+      ]
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "direct, k = 3"
+      ],
+      "display": "direct, k = 3",
+      "displayMessage": {
+        "key": "vtype.opt.direct",
+        "params": {
+          "k": "3"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "direct, k = 1/3",
+        "displayMessage": {
+          "key": "vtype.opt.direct",
+          "params": {
+            "k": "1/3"
+          }
+        },
+        "errorType": "vtype-inverted-constant"
+      },
+      {
+        "display": "inverse, k = 3",
+        "displayMessage": {
+          "key": "vtype.opt.inverse",
+          "params": {
+            "k": "3"
+          }
+        },
+        "errorType": "vtype-wrong-kind"
+      },
+      {
+        "display": "neither",
+        "displayMessage": {
+          "key": "vtype.opt.neither",
+          "params": {}
+        },
+        "errorType": "vtype-missed-constant"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vtype"
+      },
+      "vtype-inverted-constant": {
+        "key": "hint.vtype-inverted-constant"
+      },
+      "vtype-wrong-kind": {
+        "key": "hint.vtype-wrong-kind"
+      },
+      "vtype-missed-constant": {
+        "key": "hint.vtype-missed-constant"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vtype.step.ratios-same"
+        },
+        "math": "\\frac{3}{1}=3,\\ \\frac{6}{2}=3,\\ \\frac{15}{5}=3,\\ \\frac{24}{8}=3"
+      },
+      {
+        "message": {
+          "key": "vtype.step.direct",
+          "params": {
+            "k": "3"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.variation-type/L0/golden/3",
+    "generator": "proportionality.variation-type",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "choice",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "direct-proportion",
+      "inverse-proportion",
+      "constant-of-proportionality",
+      "tables",
+      "graphs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PVA",
+      "US.CCSS.7.RP.A.2.A",
+      "US.CCSS.7.RP.A.2.B"
+    ],
+    "prompt": {
+      "key": "vtype.table.1"
+    },
+    "math": "\\begin{array}{c|ccccc}x&4&6&7&9&11\\\\\\hline y&12&18&21&27&33\\end{array}",
+    "params": {
+      "kind": "direct",
+      "xs": [
+        4,
+        6,
+        7,
+        9,
+        11
+      ],
+      "ys": [
+        "12",
+        "18",
+        "21",
+        "27",
+        "33"
+      ]
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "direct, k = 3"
+      ],
+      "display": "direct, k = 3",
+      "displayMessage": {
+        "key": "vtype.opt.direct",
+        "params": {
+          "k": "3"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "direct, k = 1/3",
+        "displayMessage": {
+          "key": "vtype.opt.direct",
+          "params": {
+            "k": "1/3"
+          }
+        },
+        "errorType": "vtype-inverted-constant"
+      },
+      {
+        "display": "inverse, k = 48",
+        "displayMessage": {
+          "key": "vtype.opt.inverse",
+          "params": {
+            "k": "48"
+          }
+        },
+        "errorType": "vtype-wrong-kind"
+      },
+      {
+        "display": "neither",
+        "displayMessage": {
+          "key": "vtype.opt.neither",
+          "params": {}
+        },
+        "errorType": "vtype-missed-constant"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vtype"
+      },
+      "vtype-inverted-constant": {
+        "key": "hint.vtype-inverted-constant"
+      },
+      "vtype-wrong-kind": {
+        "key": "hint.vtype-wrong-kind"
+      },
+      "vtype-missed-constant": {
+        "key": "hint.vtype-missed-constant"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vtype.step.ratios-same"
+        },
+        "math": "\\frac{12}{4}=3,\\ \\frac{18}{6}=3,\\ \\frac{21}{7}=3,\\ \\frac{27}{9}=3,\\ \\frac{33}{11}=3"
+      },
+      {
+        "message": {
+          "key": "vtype.step.direct",
+          "params": {
+            "k": "3"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.variation-type/L1/golden/1",
+    "generator": "proportionality.variation-type",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "direct-proportion",
+      "inverse-proportion",
+      "constant-of-proportionality",
+      "tables",
+      "graphs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PVA",
+      "US.CCSS.7.RP.A.2.A",
+      "US.CCSS.7.RP.A.2.B"
+    ],
+    "prompt": {
+      "key": "vtype.table.3"
+    },
+    "math": "\\begin{array}{c|ccccc}x&1&4&6&8&24\\\\\\hline y&24&6&4&3&1\\end{array}",
+    "params": {
+      "kind": "inverse",
+      "xs": [
+        1,
+        4,
+        6,
+        8,
+        24
+      ],
+      "ys": [
+        "24",
+        "6",
+        "4",
+        "3",
+        "1"
+      ]
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "inverse, k = 24"
+      ],
+      "display": "inverse, k = 24",
+      "displayMessage": {
+        "key": "vtype.opt.inverse",
+        "params": {
+          "k": "24"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "direct, k = 24",
+        "displayMessage": {
+          "key": "vtype.opt.direct",
+          "params": {
+            "k": "24"
+          }
+        },
+        "errorType": "vtype-wrong-kind"
+      },
+      {
+        "display": "inverse, k = 1/24",
+        "displayMessage": {
+          "key": "vtype.opt.inverse",
+          "params": {
+            "k": "1/24"
+          }
+        },
+        "errorType": "vtype-inverted-constant"
+      },
+      {
+        "display": "neither",
+        "displayMessage": {
+          "key": "vtype.opt.neither",
+          "params": {}
+        },
+        "errorType": "vtype-missed-constant"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vtype"
+      },
+      "vtype-wrong-kind": {
+        "key": "hint.vtype-wrong-kind"
+      },
+      "vtype-inverted-constant": {
+        "key": "hint.vtype-inverted-constant"
+      },
+      "vtype-missed-constant": {
+        "key": "hint.vtype-missed-constant"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vtype.step.ratios-differ"
+        },
+        "math": "\\frac{24}{1}=24,\\ \\frac{6}{4}=1.5,\\ \\frac{4}{6}=\\frac{2}{3},\\ \\frac{3}{8}=0.375,\\ \\frac{1}{24}=\\frac{1}{24}"
+      },
+      {
+        "message": {
+          "key": "vtype.step.products-same"
+        },
+        "math": "1\\cdot 24=24,\\ 4\\cdot 6=24,\\ 6\\cdot 4=24,\\ 8\\cdot 3=24,\\ 24\\cdot 1=24"
+      },
+      {
+        "message": {
+          "key": "vtype.step.inverse",
+          "params": {
+            "k": "24"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.variation-type/L1/golden/2",
+    "generator": "proportionality.variation-type",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "direct-proportion",
+      "inverse-proportion",
+      "constant-of-proportionality",
+      "tables",
+      "graphs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PVA",
+      "US.CCSS.7.RP.A.2.A",
+      "US.CCSS.7.RP.A.2.B"
+    ],
+    "prompt": {
+      "key": "vtype.table.2"
+    },
+    "math": "\\begin{array}{c|cccc}x&2&5&15&20\\\\\\hline y&30&12&4&3\\end{array}",
+    "params": {
+      "kind": "inverse",
+      "xs": [
+        2,
+        5,
+        15,
+        20
+      ],
+      "ys": [
+        "30",
+        "12",
+        "4",
+        "3"
+      ]
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "inverse, k = 60"
+      ],
+      "display": "inverse, k = 60",
+      "displayMessage": {
+        "key": "vtype.opt.inverse",
+        "params": {
+          "k": "60"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "direct, k = 15",
+        "displayMessage": {
+          "key": "vtype.opt.direct",
+          "params": {
+            "k": "15"
+          }
+        },
+        "errorType": "vtype-wrong-kind"
+      },
+      {
+        "display": "inverse, k = 1/60",
+        "displayMessage": {
+          "key": "vtype.opt.inverse",
+          "params": {
+            "k": "1/60"
+          }
+        },
+        "errorType": "vtype-inverted-constant"
+      },
+      {
+        "display": "neither",
+        "displayMessage": {
+          "key": "vtype.opt.neither",
+          "params": {}
+        },
+        "errorType": "vtype-missed-constant"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vtype"
+      },
+      "vtype-wrong-kind": {
+        "key": "hint.vtype-wrong-kind"
+      },
+      "vtype-inverted-constant": {
+        "key": "hint.vtype-inverted-constant"
+      },
+      "vtype-missed-constant": {
+        "key": "hint.vtype-missed-constant"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vtype.step.ratios-differ"
+        },
+        "math": "\\frac{30}{2}=15,\\ \\frac{12}{5}=2.4,\\ \\frac{4}{15}=\\frac{4}{15},\\ \\frac{3}{20}=0.15"
+      },
+      {
+        "message": {
+          "key": "vtype.step.products-same"
+        },
+        "math": "2\\cdot 30=60,\\ 5\\cdot 12=60,\\ 15\\cdot 4=60,\\ 20\\cdot 3=60"
+      },
+      {
+        "message": {
+          "key": "vtype.step.inverse",
+          "params": {
+            "k": "60"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.variation-type/L1/golden/3",
+    "generator": "proportionality.variation-type",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "direct-proportion",
+      "inverse-proportion",
+      "constant-of-proportionality",
+      "tables",
+      "graphs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PVA",
+      "US.CCSS.7.RP.A.2.A",
+      "US.CCSS.7.RP.A.2.B"
+    ],
+    "prompt": {
+      "key": "vtype.table.2"
+    },
+    "math": "\\begin{array}{c|cccc}x&2&6&8&15\\\\\\hline y&60&20&15&8\\end{array}",
+    "params": {
+      "kind": "inverse",
+      "xs": [
+        2,
+        6,
+        8,
+        15
+      ],
+      "ys": [
+        "60",
+        "20",
+        "15",
+        "8"
+      ]
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "inverse, k = 120"
+      ],
+      "display": "inverse, k = 120",
+      "displayMessage": {
+        "key": "vtype.opt.inverse",
+        "params": {
+          "k": "120"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "direct, k = 30",
+        "displayMessage": {
+          "key": "vtype.opt.direct",
+          "params": {
+            "k": "30"
+          }
+        },
+        "errorType": "vtype-wrong-kind"
+      },
+      {
+        "display": "inverse, k = 1/120",
+        "displayMessage": {
+          "key": "vtype.opt.inverse",
+          "params": {
+            "k": "1/120"
+          }
+        },
+        "errorType": "vtype-inverted-constant"
+      },
+      {
+        "display": "neither",
+        "displayMessage": {
+          "key": "vtype.opt.neither",
+          "params": {}
+        },
+        "errorType": "vtype-missed-constant"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vtype"
+      },
+      "vtype-wrong-kind": {
+        "key": "hint.vtype-wrong-kind"
+      },
+      "vtype-inverted-constant": {
+        "key": "hint.vtype-inverted-constant"
+      },
+      "vtype-missed-constant": {
+        "key": "hint.vtype-missed-constant"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vtype.step.ratios-differ"
+        },
+        "math": "\\frac{60}{2}=30,\\ \\frac{20}{6}=\\frac{10}{3},\\ \\frac{15}{8}=1.875,\\ \\frac{8}{15}=\\frac{8}{15}"
+      },
+      {
+        "message": {
+          "key": "vtype.step.products-same"
+        },
+        "math": "2\\cdot 60=120,\\ 6\\cdot 20=120,\\ 8\\cdot 15=120,\\ 15\\cdot 8=120"
+      },
+      {
+        "message": {
+          "key": "vtype.step.inverse",
+          "params": {
+            "k": "120"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.variation-type/L2/golden/1",
+    "generator": "proportionality.variation-type",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "choice",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "direct-proportion",
+      "inverse-proportion",
+      "constant-of-proportionality",
+      "tables",
+      "graphs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PVA",
+      "US.CCSS.7.RP.A.2.A",
+      "US.CCSS.7.RP.A.2.B"
+    ],
+    "prompt": {
+      "key": "vtype.table.3"
+    },
+    "math": "\\begin{array}{c|cccc}x&6&8&9&12\\\\\\hline y&12&16&18&24\\end{array}",
+    "params": {
+      "kind": "direct",
+      "xs": [
+        6,
+        8,
+        9,
+        12
+      ],
+      "ys": [
+        "12",
+        "16",
+        "18",
+        "24"
+      ]
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "direct, k = 2"
+      ],
+      "display": "direct, k = 2",
+      "displayMessage": {
+        "key": "vtype.opt.direct",
+        "params": {
+          "k": "2"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "direct, k = 1/2",
+        "displayMessage": {
+          "key": "vtype.opt.direct",
+          "params": {
+            "k": "0.5"
+          }
+        },
+        "errorType": "vtype-inverted-constant"
+      },
+      {
+        "display": "inverse, k = 72",
+        "displayMessage": {
+          "key": "vtype.opt.inverse",
+          "params": {
+            "k": "72"
+          }
+        },
+        "errorType": "vtype-wrong-kind"
+      },
+      {
+        "display": "neither",
+        "displayMessage": {
+          "key": "vtype.opt.neither",
+          "params": {}
+        },
+        "errorType": "vtype-missed-constant"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vtype"
+      },
+      "vtype-inverted-constant": {
+        "key": "hint.vtype-inverted-constant"
+      },
+      "vtype-wrong-kind": {
+        "key": "hint.vtype-wrong-kind"
+      },
+      "vtype-missed-constant": {
+        "key": "hint.vtype-missed-constant"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vtype.step.ratios-same"
+        },
+        "math": "\\frac{12}{6}=2,\\ \\frac{16}{8}=2,\\ \\frac{18}{9}=2,\\ \\frac{24}{12}=2"
+      },
+      {
+        "message": {
+          "key": "vtype.step.direct",
+          "params": {
+            "k": "2"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.variation-type/L2/golden/2",
+    "generator": "proportionality.variation-type",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "choice",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "direct-proportion",
+      "inverse-proportion",
+      "constant-of-proportionality",
+      "tables",
+      "graphs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PVA",
+      "US.CCSS.7.RP.A.2.A",
+      "US.CCSS.7.RP.A.2.B"
+    ],
+    "prompt": {
+      "key": "vtype.table.3"
+    },
+    "math": "\\begin{array}{c|cccc}x&2&3&4&24\\\\\\hline y&12&8&6&1\\end{array}",
+    "params": {
+      "kind": "inverse",
+      "xs": [
+        2,
+        3,
+        4,
+        24
+      ],
+      "ys": [
+        "12",
+        "8",
+        "6",
+        "1"
+      ]
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "inverse, k = 24"
+      ],
+      "display": "inverse, k = 24",
+      "displayMessage": {
+        "key": "vtype.opt.inverse",
+        "params": {
+          "k": "24"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "direct, k = 6",
+        "displayMessage": {
+          "key": "vtype.opt.direct",
+          "params": {
+            "k": "6"
+          }
+        },
+        "errorType": "vtype-wrong-kind"
+      },
+      {
+        "display": "inverse, k = 1/24",
+        "displayMessage": {
+          "key": "vtype.opt.inverse",
+          "params": {
+            "k": "1/24"
+          }
+        },
+        "errorType": "vtype-inverted-constant"
+      },
+      {
+        "display": "neither",
+        "displayMessage": {
+          "key": "vtype.opt.neither",
+          "params": {}
+        },
+        "errorType": "vtype-missed-constant"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vtype"
+      },
+      "vtype-wrong-kind": {
+        "key": "hint.vtype-wrong-kind"
+      },
+      "vtype-inverted-constant": {
+        "key": "hint.vtype-inverted-constant"
+      },
+      "vtype-missed-constant": {
+        "key": "hint.vtype-missed-constant"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vtype.step.ratios-differ"
+        },
+        "math": "\\frac{12}{2}=6,\\ \\frac{8}{3}=\\frac{8}{3},\\ \\frac{6}{4}=1.5,\\ \\frac{1}{24}=\\frac{1}{24}"
+      },
+      {
+        "message": {
+          "key": "vtype.step.products-same"
+        },
+        "math": "2\\cdot 12=24,\\ 3\\cdot 8=24,\\ 4\\cdot 6=24,\\ 24\\cdot 1=24"
+      },
+      {
+        "message": {
+          "key": "vtype.step.inverse",
+          "params": {
+            "k": "24"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.variation-type/L2/golden/3",
+    "generator": "proportionality.variation-type",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "choice",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "direct-proportion",
+      "inverse-proportion",
+      "constant-of-proportionality",
+      "tables",
+      "graphs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PVA",
+      "US.CCSS.7.RP.A.2.A",
+      "US.CCSS.7.RP.A.2.B"
+    ],
+    "prompt": {
+      "key": "vtype.table.3"
+    },
+    "math": "\\begin{array}{c|cccc}x&1&3&5&6\\\\\\hline y&24&22&20&19\\end{array}",
+    "params": {
+      "kind": "neither-constant-sum",
+      "xs": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "ys": [
+        "24",
+        "22",
+        "20",
+        "19"
+      ]
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "neither"
+      ],
+      "display": "neither",
+      "displayMessage": {
+        "key": "vtype.opt.neither",
+        "params": {}
+      }
+    },
+    "distractors": [
+      {
+        "display": "inverse, k = 24",
+        "displayMessage": {
+          "key": "vtype.opt.inverse",
+          "params": {
+            "k": "24"
+          }
+        },
+        "errorType": "vtype-trap-inverse"
+      },
+      {
+        "display": "direct, k = 19/6",
+        "displayMessage": {
+          "key": "vtype.opt.direct",
+          "params": {
+            "k": "19/6"
+          }
+        },
+        "errorType": "vtype-trap-direct"
+      },
+      {
+        "display": "direct, k = 24",
+        "displayMessage": {
+          "key": "vtype.opt.direct",
+          "params": {
+            "k": "24"
+          }
+        },
+        "errorType": "vtype-trap-direct"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vtype"
+      },
+      "vtype-trap-inverse": {
+        "key": "hint.vtype-trap-inverse"
+      },
+      "vtype-trap-direct": {
+        "key": "hint.vtype-trap-direct"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vtype.step.ratios-differ"
+        },
+        "math": "\\frac{24}{1}=24,\\ \\frac{22}{3}=\\frac{22}{3},\\ \\frac{20}{5}=4,\\ \\frac{19}{6}=\\frac{19}{6}"
+      },
+      {
+        "message": {
+          "key": "vtype.step.products-differ"
+        },
+        "math": "1\\cdot 24=24,\\ 3\\cdot 22=66,\\ 5\\cdot 20=100,\\ 6\\cdot 19=114"
+      },
+      {
+        "message": {
+          "key": "vtype.step.neither",
+          "params": {}
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.variation-type/L3/golden/1",
+    "generator": "proportionality.variation-type",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "direct-proportion",
+      "inverse-proportion",
+      "constant-of-proportionality",
+      "tables",
+      "graphs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PVA",
+      "US.CCSS.7.RP.A.2.A",
+      "US.CCSS.7.RP.A.2.B"
+    ],
+    "prompt": {
+      "key": "vtype.table.1"
+    },
+    "math": "\\begin{array}{c|ccccc}x&1&3&6&8&10\\\\\\hline y&1.2&3.6&7.2&9.6&12\\end{array}",
+    "params": {
+      "kind": "direct",
+      "xs": [
+        1,
+        3,
+        6,
+        8,
+        10
+      ],
+      "ys": [
+        "1.2",
+        "3.6",
+        "7.2",
+        "9.6",
+        "12"
+      ]
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "direct, k = 6/5"
+      ],
+      "display": "direct, k = 6/5",
+      "displayMessage": {
+        "key": "vtype.opt.direct",
+        "params": {
+          "k": "1.2"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "direct, k = 5/6",
+        "displayMessage": {
+          "key": "vtype.opt.direct",
+          "params": {
+            "k": "5/6"
+          }
+        },
+        "errorType": "vtype-inverted-constant"
+      },
+      {
+        "display": "inverse, k = 6/5",
+        "displayMessage": {
+          "key": "vtype.opt.inverse",
+          "params": {
+            "k": "1.2"
+          }
+        },
+        "errorType": "vtype-wrong-kind"
+      },
+      {
+        "display": "neither",
+        "displayMessage": {
+          "key": "vtype.opt.neither",
+          "params": {}
+        },
+        "errorType": "vtype-missed-constant"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vtype"
+      },
+      "vtype-inverted-constant": {
+        "key": "hint.vtype-inverted-constant"
+      },
+      "vtype-wrong-kind": {
+        "key": "hint.vtype-wrong-kind"
+      },
+      "vtype-missed-constant": {
+        "key": "hint.vtype-missed-constant"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vtype.step.ratios-same"
+        },
+        "math": "\\frac{1.2}{1}=1.2,\\ \\frac{3.6}{3}=1.2,\\ \\frac{7.2}{6}=1.2,\\ \\frac{9.6}{8}=1.2,\\ \\frac{12}{10}=1.2"
+      },
+      {
+        "message": {
+          "key": "vtype.step.direct",
+          "params": {
+            "k": "1.2"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.variation-type/L3/golden/2",
+    "generator": "proportionality.variation-type",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "direct-proportion",
+      "inverse-proportion",
+      "constant-of-proportionality",
+      "tables",
+      "graphs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PVA",
+      "US.CCSS.7.RP.A.2.A",
+      "US.CCSS.7.RP.A.2.B"
+    ],
+    "prompt": {
+      "key": "vtype.table.1"
+    },
+    "math": "\\begin{array}{c|ccccc}x&1&2&4&6&12\\\\\\hline y&3&1.5&0.75&0.5&0.25\\end{array}",
+    "params": {
+      "kind": "inverse",
+      "xs": [
+        1,
+        2,
+        4,
+        6,
+        12
+      ],
+      "ys": [
+        "3",
+        "1.5",
+        "0.75",
+        "0.5",
+        "0.25"
+      ]
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "inverse, k = 3"
+      ],
+      "display": "inverse, k = 3",
+      "displayMessage": {
+        "key": "vtype.opt.inverse",
+        "params": {
+          "k": "3"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "direct, k = 3",
+        "displayMessage": {
+          "key": "vtype.opt.direct",
+          "params": {
+            "k": "3"
+          }
+        },
+        "errorType": "vtype-wrong-kind"
+      },
+      {
+        "display": "inverse, k = 1/3",
+        "displayMessage": {
+          "key": "vtype.opt.inverse",
+          "params": {
+            "k": "1/3"
+          }
+        },
+        "errorType": "vtype-inverted-constant"
+      },
+      {
+        "display": "neither",
+        "displayMessage": {
+          "key": "vtype.opt.neither",
+          "params": {}
+        },
+        "errorType": "vtype-missed-constant"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vtype"
+      },
+      "vtype-wrong-kind": {
+        "key": "hint.vtype-wrong-kind"
+      },
+      "vtype-inverted-constant": {
+        "key": "hint.vtype-inverted-constant"
+      },
+      "vtype-missed-constant": {
+        "key": "hint.vtype-missed-constant"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vtype.step.ratios-differ"
+        },
+        "math": "\\frac{3}{1}=3,\\ \\frac{1.5}{2}=0.75,\\ \\frac{0.75}{4}=0.1875,\\ \\frac{0.5}{6}=\\frac{1}{12},\\ \\frac{0.25}{12}=\\frac{1}{48}"
+      },
+      {
+        "message": {
+          "key": "vtype.step.products-same"
+        },
+        "math": "1\\cdot 3=3,\\ 2\\cdot 1.5=3,\\ 4\\cdot 0.75=3,\\ 6\\cdot 0.5=3,\\ 12\\cdot 0.25=3"
+      },
+      {
+        "message": {
+          "key": "vtype.step.inverse",
+          "params": {
+            "k": "3"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.variation-type/L3/golden/3",
+    "generator": "proportionality.variation-type",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "direct-proportion",
+      "inverse-proportion",
+      "constant-of-proportionality",
+      "tables",
+      "graphs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PVA",
+      "US.CCSS.7.RP.A.2.A",
+      "US.CCSS.7.RP.A.2.B"
+    ],
+    "prompt": {
+      "key": "vtype.table.3"
+    },
+    "math": "\\begin{array}{c|ccccc}x&2&8&9&11&12\\\\\\hline y&12&6&5&3&2\\end{array}",
+    "params": {
+      "kind": "neither-constant-sum",
+      "xs": [
+        2,
+        8,
+        9,
+        11,
+        12
+      ],
+      "ys": [
+        "12",
+        "6",
+        "5",
+        "3",
+        "2"
+      ]
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "neither"
+      ],
+      "display": "neither",
+      "displayMessage": {
+        "key": "vtype.opt.neither",
+        "params": {}
+      }
+    },
+    "distractors": [
+      {
+        "display": "inverse, k = 24",
+        "displayMessage": {
+          "key": "vtype.opt.inverse",
+          "params": {
+            "k": "24"
+          }
+        },
+        "errorType": "vtype-trap-inverse"
+      },
+      {
+        "display": "direct, k = 1/6",
+        "displayMessage": {
+          "key": "vtype.opt.direct",
+          "params": {
+            "k": "1/6"
+          }
+        },
+        "errorType": "vtype-trap-direct"
+      },
+      {
+        "display": "direct, k = 6",
+        "displayMessage": {
+          "key": "vtype.opt.direct",
+          "params": {
+            "k": "6"
+          }
+        },
+        "errorType": "vtype-trap-direct"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vtype"
+      },
+      "vtype-trap-inverse": {
+        "key": "hint.vtype-trap-inverse"
+      },
+      "vtype-trap-direct": {
+        "key": "hint.vtype-trap-direct"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vtype.step.ratios-differ"
+        },
+        "math": "\\frac{12}{2}=6,\\ \\frac{6}{8}=0.75,\\ \\frac{5}{9}=\\frac{5}{9},\\ \\frac{3}{11}=\\frac{3}{11},\\ \\frac{2}{12}=\\frac{1}{6}"
+      },
+      {
+        "message": {
+          "key": "vtype.step.products-differ"
+        },
+        "math": "2\\cdot 12=24,\\ 8\\cdot 6=48,\\ 9\\cdot 5=45,\\ 11\\cdot 3=33,\\ 12\\cdot 2=24"
+      },
+      {
+        "message": {
+          "key": "vtype.step.neither",
+          "params": {}
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.variation-type/L4/golden/1",
+    "generator": "proportionality.variation-type",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "direct-proportion",
+      "inverse-proportion",
+      "constant-of-proportionality",
+      "tables",
+      "graphs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PVA",
+      "US.CCSS.7.RP.A.2.A",
+      "US.CCSS.7.RP.A.2.B"
+    ],
+    "prompt": {
+      "key": "vtype.graph.2"
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 20
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "vtype.alt"
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 1,
+            "y": 8
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 2,
+            "y": 10
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 12
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 18
+          },
+          "role": "a"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 6
+          },
+          "to": {
+            "x": 6,
+            "y": 18
+          },
+          "role": "a",
+          "dashed": true
+        }
+      ]
+    },
+    "params": {
+      "kind": "neither-linear",
+      "xs": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "ys": [
+        "8",
+        "10",
+        "12",
+        "18"
+      ]
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "neither"
+      ],
+      "display": "neither",
+      "displayMessage": {
+        "key": "vtype.opt.neither",
+        "params": {}
+      }
+    },
+    "distractors": [
+      {
+        "display": "direct, k = 8",
+        "displayMessage": {
+          "key": "vtype.opt.direct",
+          "params": {
+            "k": "8"
+          }
+        },
+        "errorType": "vtype-trap-direct"
+      },
+      {
+        "display": "direct, k = 3",
+        "displayMessage": {
+          "key": "vtype.opt.direct",
+          "params": {
+            "k": "3"
+          }
+        },
+        "errorType": "vtype-trap-direct"
+      },
+      {
+        "display": "inverse, k = 8",
+        "displayMessage": {
+          "key": "vtype.opt.inverse",
+          "params": {
+            "k": "8"
+          }
+        },
+        "errorType": "vtype-trap-inverse"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vtype"
+      },
+      "vtype-trap-direct": {
+        "key": "hint.vtype-trap-direct"
+      },
+      "vtype-trap-inverse": {
+        "key": "hint.vtype-trap-inverse"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vtype.step.ratios-differ"
+        },
+        "math": "\\frac{8}{1}=8,\\ \\frac{10}{2}=5,\\ \\frac{12}{3}=4,\\ \\frac{18}{6}=3"
+      },
+      {
+        "message": {
+          "key": "vtype.step.products-differ"
+        },
+        "math": "1\\cdot 8=8,\\ 2\\cdot 10=20,\\ 3\\cdot 12=36,\\ 6\\cdot 18=108"
+      },
+      {
+        "message": {
+          "key": "vtype.step.neither",
+          "params": {}
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.variation-type/L4/golden/2",
+    "generator": "proportionality.variation-type",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "direct-proportion",
+      "inverse-proportion",
+      "constant-of-proportionality",
+      "tables",
+      "graphs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PVA",
+      "US.CCSS.7.RP.A.2.A",
+      "US.CCSS.7.RP.A.2.B"
+    ],
+    "prompt": {
+      "key": "vtype.graph.1"
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 14
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "vtype.alt"
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 1,
+            "y": 12
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 2,
+            "y": 6
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 4
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 2
+          },
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "inverse",
+      "xs": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "ys": [
+        "12",
+        "6",
+        "4",
+        "2"
+      ]
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "inverse, k = 12"
+      ],
+      "display": "inverse, k = 12",
+      "displayMessage": {
+        "key": "vtype.opt.inverse",
+        "params": {
+          "k": "12"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "direct, k = 12",
+        "displayMessage": {
+          "key": "vtype.opt.direct",
+          "params": {
+            "k": "12"
+          }
+        },
+        "errorType": "vtype-wrong-kind"
+      },
+      {
+        "display": "inverse, k = 1/12",
+        "displayMessage": {
+          "key": "vtype.opt.inverse",
+          "params": {
+            "k": "1/12"
+          }
+        },
+        "errorType": "vtype-inverted-constant"
+      },
+      {
+        "display": "neither",
+        "displayMessage": {
+          "key": "vtype.opt.neither",
+          "params": {}
+        },
+        "errorType": "vtype-missed-constant"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vtype"
+      },
+      "vtype-wrong-kind": {
+        "key": "hint.vtype-wrong-kind"
+      },
+      "vtype-inverted-constant": {
+        "key": "hint.vtype-inverted-constant"
+      },
+      "vtype-missed-constant": {
+        "key": "hint.vtype-missed-constant"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vtype.step.ratios-differ"
+        },
+        "math": "\\frac{12}{1}=12,\\ \\frac{6}{2}=3,\\ \\frac{4}{3}=\\frac{4}{3},\\ \\frac{2}{6}=\\frac{1}{3}"
+      },
+      {
+        "message": {
+          "key": "vtype.step.products-same"
+        },
+        "math": "1\\cdot 12=12,\\ 2\\cdot 6=12,\\ 3\\cdot 4=12,\\ 6\\cdot 2=12"
+      },
+      {
+        "message": {
+          "key": "vtype.step.inverse",
+          "params": {
+            "k": "12"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.variation-type/L4/golden/3",
+    "generator": "proportionality.variation-type",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "direct-proportion",
+      "inverse-proportion",
+      "constant-of-proportionality",
+      "tables",
+      "graphs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PVA",
+      "US.CCSS.7.RP.A.2.A",
+      "US.CCSS.7.RP.A.2.B"
+    ],
+    "prompt": {
+      "key": "vtype.graph.3"
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "vtype.alt"
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 2,
+            "y": 6
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 4
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": 3
+          },
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 2
+          },
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "inverse",
+      "xs": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "ys": [
+        "6",
+        "4",
+        "3",
+        "2"
+      ]
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "inverse, k = 12"
+      ],
+      "display": "inverse, k = 12",
+      "displayMessage": {
+        "key": "vtype.opt.inverse",
+        "params": {
+          "k": "12"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "direct, k = 3",
+        "displayMessage": {
+          "key": "vtype.opt.direct",
+          "params": {
+            "k": "3"
+          }
+        },
+        "errorType": "vtype-wrong-kind"
+      },
+      {
+        "display": "inverse, k = 1/12",
+        "displayMessage": {
+          "key": "vtype.opt.inverse",
+          "params": {
+            "k": "1/12"
+          }
+        },
+        "errorType": "vtype-inverted-constant"
+      },
+      {
+        "display": "neither",
+        "displayMessage": {
+          "key": "vtype.opt.neither",
+          "params": {}
+        },
+        "errorType": "vtype-missed-constant"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.vtype"
+      },
+      "vtype-wrong-kind": {
+        "key": "hint.vtype-wrong-kind"
+      },
+      "vtype-inverted-constant": {
+        "key": "hint.vtype-inverted-constant"
+      },
+      "vtype-missed-constant": {
+        "key": "hint.vtype-missed-constant"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "vtype.step.ratios-differ"
+        },
+        "math": "\\frac{6}{2}=3,\\ \\frac{4}{3}=\\frac{4}{3},\\ \\frac{3}{4}=0.75,\\ \\frac{2}{6}=\\frac{1}{3}"
+      },
+      {
+        "message": {
+          "key": "vtype.step.products-same"
+        },
+        "math": "2\\cdot 6=12,\\ 3\\cdot 4=12,\\ 4\\cdot 3=12,\\ 6\\cdot 2=12"
+      },
+      {
+        "message": {
+          "key": "vtype.step.inverse",
+          "params": {
+            "k": "12"
+          }
+        }
+      }
+    ]
+  }
+]

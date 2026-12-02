@@ -1,0 +1,1297 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.simple-interest/L0/golden/1/open",
+    "generator": "proportionality.simple-interest",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "simple-interest",
+      "percent",
+      "money",
+      "financial-math"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "int.interest.3",
+      "params": {
+        "C": 2900000,
+        "r": 2,
+        "t": 4
+      }
+    },
+    "params": {
+      "kind": "interest",
+      "C": 2900000,
+      "r": 2,
+      "t": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 232000,
+        "den": 1
+      },
+      "display": "232000",
+      "math": "232000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3132000",
+        "math": "3132000",
+        "errorType": "int-amount-not-interest"
+      },
+      {
+        "display": "239053",
+        "math": "239053",
+        "errorType": "int-compound"
+      },
+      {
+        "display": "23200000",
+        "math": "23200000",
+        "errorType": "int-forgot-100"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.interest"
+      },
+      "int-amount-not-interest": {
+        "key": "hint.int-amount-not-interest"
+      },
+      "int-compound": {
+        "key": "hint.int-compound"
+      },
+      "int-forgot-100": {
+        "key": "hint.int-forgot-100"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.step.formula"
+        },
+        "math": "I=\\frac{2900000\\cdot 2\\cdot 4}{100}=232000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.simple-interest/L0/golden/2/open",
+    "generator": "proportionality.simple-interest",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "simple-interest",
+      "percent",
+      "money",
+      "financial-math"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "int.interest.1",
+      "params": {
+        "C": 5850000,
+        "r": 10,
+        "t": 1
+      }
+    },
+    "params": {
+      "kind": "interest",
+      "C": 5850000,
+      "r": 10,
+      "t": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 585000,
+        "den": 1
+      },
+      "display": "585000",
+      "math": "585000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "6435000",
+        "math": "6435000",
+        "errorType": "int-amount-not-interest"
+      },
+      {
+        "display": "58500000",
+        "math": "58500000",
+        "errorType": "int-forgot-100"
+      },
+      {
+        "display": "587000",
+        "math": "587000",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.interest"
+      },
+      "int-amount-not-interest": {
+        "key": "hint.int-amount-not-interest"
+      },
+      "int-forgot-100": {
+        "key": "hint.int-forgot-100"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.step.formula"
+        },
+        "math": "I=\\frac{5850000\\cdot 10\\cdot 1}{100}=585000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.simple-interest/L0/golden/3/open",
+    "generator": "proportionality.simple-interest",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "simple-interest",
+      "percent",
+      "money",
+      "financial-math"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "int.interest.2",
+      "params": {
+        "C": 5100000,
+        "r": 6,
+        "t": 4
+      }
+    },
+    "params": {
+      "kind": "interest",
+      "C": 5100000,
+      "r": 6,
+      "t": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1224000,
+        "den": 1
+      },
+      "display": "1224000",
+      "math": "1224000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "122400000",
+        "math": "122400000",
+        "errorType": "int-forgot-100"
+      },
+      {
+        "display": "1338632",
+        "math": "1338632",
+        "errorType": "int-compound"
+      },
+      {
+        "display": "306000",
+        "math": "306000",
+        "errorType": "int-forgot-time"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.interest"
+      },
+      "int-forgot-100": {
+        "key": "hint.int-forgot-100"
+      },
+      "int-compound": {
+        "key": "hint.int-compound"
+      },
+      "int-forgot-time": {
+        "key": "hint.int-forgot-time"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.step.formula"
+        },
+        "math": "I=\\frac{5100000\\cdot 6\\cdot 4}{100}=1224000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.simple-interest/L1/golden/1/open",
+    "generator": "proportionality.simple-interest",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "simple-interest",
+      "percent",
+      "money",
+      "financial-math"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "int.amount.2",
+      "params": {
+        "C": 2050000,
+        "r": 3,
+        "t": 5
+      }
+    },
+    "params": {
+      "kind": "amount",
+      "C": 2050000,
+      "r": 3,
+      "t": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2357500,
+        "den": 1
+      },
+      "display": "2357500",
+      "math": "2357500",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "61500",
+        "math": "61500",
+        "errorType": "int-forgot-time"
+      },
+      {
+        "display": "30750000",
+        "math": "30750000",
+        "errorType": "int-forgot-100"
+      },
+      {
+        "display": "2376512",
+        "math": "2376512",
+        "errorType": "int-compound"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.amount"
+      },
+      "int-forgot-time": {
+        "key": "hint.int-forgot-time"
+      },
+      "int-forgot-100": {
+        "key": "hint.int-forgot-100"
+      },
+      "int-compound": {
+        "key": "hint.int-compound"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.step.formula"
+        },
+        "math": "I=\\frac{2050000\\cdot 3\\cdot 5}{100}=307500"
+      },
+      {
+        "message": {
+          "key": "int.step.amount"
+        },
+        "math": "2050000+307500=2357500"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.simple-interest/L1/golden/2/open",
+    "generator": "proportionality.simple-interest",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "simple-interest",
+      "percent",
+      "money",
+      "financial-math"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "int.amount.1",
+      "params": {
+        "C": 3700000,
+        "r": 13,
+        "t": 5
+      }
+    },
+    "params": {
+      "kind": "amount",
+      "C": 3700000,
+      "r": 13,
+      "t": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6105000,
+        "den": 1
+      },
+      "display": "6105000",
+      "math": "6105000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "6817010",
+        "math": "6817010",
+        "errorType": "int-compound"
+      },
+      {
+        "display": "481000",
+        "math": "481000",
+        "errorType": "int-forgot-time"
+      },
+      {
+        "display": "240500000",
+        "math": "240500000",
+        "errorType": "int-forgot-100"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.amount"
+      },
+      "int-compound": {
+        "key": "hint.int-compound"
+      },
+      "int-forgot-time": {
+        "key": "hint.int-forgot-time"
+      },
+      "int-forgot-100": {
+        "key": "hint.int-forgot-100"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.step.formula"
+        },
+        "math": "I=\\frac{3700000\\cdot 13\\cdot 5}{100}=2405000"
+      },
+      {
+        "message": {
+          "key": "int.step.amount"
+        },
+        "math": "3700000+2405000=6105000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.simple-interest/L1/golden/3/open",
+    "generator": "proportionality.simple-interest",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "simple-interest",
+      "percent",
+      "money",
+      "financial-math"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "int.amount.1",
+      "params": {
+        "C": 600000,
+        "r": 3,
+        "t": 5
+      }
+    },
+    "params": {
+      "kind": "amount",
+      "C": 600000,
+      "r": 3,
+      "t": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 690000,
+        "den": 1
+      },
+      "display": "690000",
+      "math": "690000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "18000",
+        "math": "18000",
+        "errorType": "int-forgot-time"
+      },
+      {
+        "display": "695564",
+        "math": "695564",
+        "errorType": "int-compound"
+      },
+      {
+        "display": "9000000",
+        "math": "9000000",
+        "errorType": "int-forgot-100"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.amount"
+      },
+      "int-forgot-time": {
+        "key": "hint.int-forgot-time"
+      },
+      "int-compound": {
+        "key": "hint.int-compound"
+      },
+      "int-forgot-100": {
+        "key": "hint.int-forgot-100"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.step.formula"
+        },
+        "math": "I=\\frac{600000\\cdot 3\\cdot 5}{100}=90000"
+      },
+      {
+        "message": {
+          "key": "int.step.amount"
+        },
+        "math": "600000+90000=690000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.simple-interest/L2/golden/1/open",
+    "generator": "proportionality.simple-interest",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "simple-interest",
+      "percent",
+      "money",
+      "financial-math"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "int.monthly-rate.3",
+      "params": {
+        "C": 1850000,
+        "r": 1,
+        "m": 11
+      }
+    },
+    "params": {
+      "kind": "monthly-rate",
+      "C": 1850000,
+      "r": 1,
+      "m": 11
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 203500,
+        "den": 1
+      },
+      "display": "203500",
+      "math": "203500",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "18500",
+        "math": "18500",
+        "errorType": "int-forgot-time"
+      },
+      {
+        "display": "2053500",
+        "math": "2053500",
+        "errorType": "int-amount-not-interest"
+      },
+      {
+        "display": "203600",
+        "math": "203600",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.monthly-rate"
+      },
+      "int-forgot-time": {
+        "key": "hint.int-forgot-time"
+      },
+      "int-amount-not-interest": {
+        "key": "hint.int-amount-not-interest"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.step.monthly"
+        },
+        "math": "I=\\frac{1850000\\cdot 1\\cdot 11}{100}=203500"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.simple-interest/L2/golden/2/open",
+    "generator": "proportionality.simple-interest",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "simple-interest",
+      "percent",
+      "money",
+      "financial-math"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "int.monthly-rate.2",
+      "params": {
+        "C": 2100000,
+        "r": 1,
+        "m": 2
+      }
+    },
+    "params": {
+      "kind": "monthly-rate",
+      "C": 2100000,
+      "r": 1,
+      "m": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 42000,
+        "den": 1
+      },
+      "display": "42000",
+      "math": "42000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "21000",
+        "math": "21000",
+        "errorType": "int-forgot-time"
+      },
+      {
+        "display": "3500",
+        "math": "3500",
+        "errorType": "int-divided-by-12"
+      },
+      {
+        "display": "2142000",
+        "math": "2142000",
+        "errorType": "int-amount-not-interest"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.monthly-rate"
+      },
+      "int-forgot-time": {
+        "key": "hint.int-forgot-time"
+      },
+      "int-divided-by-12": {
+        "key": "hint.int-divided-by-12"
+      },
+      "int-amount-not-interest": {
+        "key": "hint.int-amount-not-interest"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.step.monthly"
+        },
+        "math": "I=\\frac{2100000\\cdot 1\\cdot 2}{100}=42000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.simple-interest/L2/golden/3/open",
+    "generator": "proportionality.simple-interest",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "simple-interest",
+      "percent",
+      "money",
+      "financial-math"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "int.months.2",
+      "params": {
+        "C": 3150000,
+        "r": 11,
+        "m": 11
+      }
+    },
+    "params": {
+      "kind": "months",
+      "C": 3150000,
+      "r": 11,
+      "m": 11
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 317625,
+        "den": 1
+      },
+      "display": "317625",
+      "math": "317625",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "346500",
+        "math": "346500",
+        "errorType": "int-forgot-time"
+      },
+      {
+        "display": "3811500",
+        "math": "3811500",
+        "errorType": "int-months-as-years"
+      },
+      {
+        "display": "3467625",
+        "math": "3467625",
+        "errorType": "int-amount-not-interest"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.months"
+      },
+      "int-forgot-time": {
+        "key": "hint.int-forgot-time"
+      },
+      "int-months-as-years": {
+        "key": "hint.int-months-as-years"
+      },
+      "int-amount-not-interest": {
+        "key": "hint.int-amount-not-interest"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.step.months",
+          "params": {
+            "m": 11
+          }
+        },
+        "math": "I=\\frac{3150000\\cdot 11\\cdot 11}{100\\cdot 12}=317625"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.simple-interest/L3/golden/1/open",
+    "generator": "proportionality.simple-interest",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "simple-interest",
+      "percent",
+      "money",
+      "financial-math"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "int.find-rate.1",
+      "params": {
+        "C": 400000,
+        "I": 64000,
+        "t": 2
+      }
+    },
+    "params": {
+      "kind": "find-rate",
+      "C": 400000,
+      "I": 64000,
+      "t": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 1
+      },
+      "display": "8",
+      "math": "8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "int-forgot-time"
+      },
+      {
+        "display": "0.08",
+        "math": "0.08",
+        "errorType": "int-forgot-100"
+      },
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.find-rate"
+      },
+      "int-forgot-time": {
+        "key": "hint.int-forgot-time"
+      },
+      "int-forgot-100": {
+        "key": "hint.int-forgot-100"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.step.find-rate"
+        },
+        "math": "r=\\frac{100\\cdot 64000}{400000\\cdot 2}=8"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.simple-interest/L3/golden/2/open",
+    "generator": "proportionality.simple-interest",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "simple-interest",
+      "percent",
+      "money",
+      "financial-math"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "int.find-rate.2",
+      "params": {
+        "C": 1500000,
+        "I": 540000,
+        "t": 4
+      }
+    },
+    "params": {
+      "kind": "find-rate",
+      "C": 1500000,
+      "I": 540000,
+      "t": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 9,
+        "den": 1
+      },
+      "display": "9",
+      "math": "9",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.09",
+        "math": "0.09",
+        "errorType": "int-forgot-100"
+      },
+      {
+        "display": "36",
+        "math": "36",
+        "errorType": "int-forgot-time"
+      },
+      {
+        "display": "0.75",
+        "math": "0.75",
+        "errorType": "int-months-as-years"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.find-rate"
+      },
+      "int-forgot-100": {
+        "key": "hint.int-forgot-100"
+      },
+      "int-forgot-time": {
+        "key": "hint.int-forgot-time"
+      },
+      "int-months-as-years": {
+        "key": "hint.int-months-as-years"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.step.find-rate"
+        },
+        "math": "r=\\frac{100\\cdot 540000}{1500000\\cdot 4}=9"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.simple-interest/L3/golden/3/open",
+    "generator": "proportionality.simple-interest",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "simple-interest",
+      "percent",
+      "money",
+      "financial-math"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "int.find-time.1",
+      "params": {
+        "C": 5100000,
+        "I": 2754000,
+        "r": 18
+      }
+    },
+    "params": {
+      "kind": "find-time",
+      "C": 5100000,
+      "I": 2754000,
+      "r": 18
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3,
+        "den": 1
+      },
+      "display": "3",
+      "math": "3",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "54",
+        "math": "54",
+        "errorType": "int-forgot-rate"
+      },
+      {
+        "display": "36",
+        "math": "36",
+        "errorType": "int-months-as-years"
+      },
+      {
+        "display": "0.03",
+        "math": "0.03",
+        "errorType": "int-forgot-100"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.find-time"
+      },
+      "int-forgot-rate": {
+        "key": "hint.int-forgot-rate"
+      },
+      "int-months-as-years": {
+        "key": "hint.int-months-as-years"
+      },
+      "int-forgot-100": {
+        "key": "hint.int-forgot-100"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.step.find-time"
+        },
+        "math": "t=\\frac{100\\cdot 2754000}{5100000\\cdot 18}=3"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.simple-interest/L4/golden/1/open",
+    "generator": "proportionality.simple-interest",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "simple-interest",
+      "percent",
+      "money",
+      "financial-math"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "int.capital-from-amount.2",
+      "params": {
+        "M": 2641000,
+        "r": "13",
+        "t": 3,
+        "unit": "year"
+      }
+    },
+    "params": {
+      "kind": "capital-from-amount",
+      "M": 2641000,
+      "r": "13",
+      "t": 3,
+      "unit": "year"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1900000,
+        "den": 1
+      },
+      "display": "1900000",
+      "math": "1900000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2641000",
+        "math": "2641000",
+        "errorType": "int-stopped-early"
+      },
+      {
+        "display": "1611010",
+        "math": "1611010",
+        "errorType": "int-interest-of-final"
+      },
+      {
+        "display": "2400000",
+        "math": "2400000",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.capital-from-amount"
+      },
+      "int-stopped-early": {
+        "key": "hint.int-stopped-early"
+      },
+      "int-interest-of-final": {
+        "key": "hint.int-interest-of-final"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.step.factor",
+          "params": {
+            "r": "13",
+            "t": 3
+          }
+        },
+        "math": "2641000\\div\\left(1+\\frac{13\\cdot 3}{100}\\right)=2641000\\div 1.39=1900000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.simple-interest/L4/golden/2/open",
+    "generator": "proportionality.simple-interest",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "simple-interest",
+      "percent",
+      "money",
+      "financial-math"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "int.capital-from-interest.2",
+      "params": {
+        "I": 108000,
+        "r": "1.2",
+        "t": 4,
+        "unit": "month"
+      }
+    },
+    "params": {
+      "kind": "capital-from-interest",
+      "I": 108000,
+      "r": "1.2",
+      "t": 4,
+      "unit": "month"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2250000,
+        "den": 1
+      },
+      "display": "2250000",
+      "math": "2250000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "113184",
+        "math": "113184",
+        "errorType": "int-wrong-direction"
+      },
+      {
+        "display": "22500",
+        "math": "22500",
+        "errorType": "int-forgot-100"
+      },
+      {
+        "display": "9000000",
+        "math": "9000000",
+        "errorType": "int-forgot-time"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.capital-from-interest"
+      },
+      "int-wrong-direction": {
+        "key": "hint.int-wrong-direction"
+      },
+      "int-forgot-100": {
+        "key": "hint.int-forgot-100"
+      },
+      "int-forgot-time": {
+        "key": "hint.int-forgot-time"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.step.find-capital"
+        },
+        "math": "C=\\frac{100\\cdot 108000}{1.2\\cdot 4}=2250000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.simple-interest/L4/golden/3/open",
+    "generator": "proportionality.simple-interest",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "simple-interest",
+      "percent",
+      "money",
+      "financial-math"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "int.capital-from-amount.3",
+      "params": {
+        "M": 1904000,
+        "r": "19",
+        "t": 1,
+        "unit": "year"
+      }
+    },
+    "params": {
+      "kind": "capital-from-amount",
+      "M": 1904000,
+      "r": "19",
+      "t": 1,
+      "unit": "year"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1600000,
+        "den": 1
+      },
+      "display": "1600000",
+      "math": "1600000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1542240",
+        "math": "1542240",
+        "errorType": "int-interest-of-final"
+      },
+      {
+        "display": "1904000",
+        "math": "1904000",
+        "errorType": "int-stopped-early"
+      },
+      {
+        "display": "2100000",
+        "math": "2100000",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.int.capital-from-amount"
+      },
+      "int-interest-of-final": {
+        "key": "hint.int-interest-of-final"
+      },
+      "int-stopped-early": {
+        "key": "hint.int-stopped-early"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "int.step.factor",
+          "params": {
+            "r": "19",
+            "t": 1
+          }
+        },
+        "math": "1904000\\div\\left(1+\\frac{19\\cdot 1}{100}\\right)=1904000\\div 1.19=1600000"
+      }
+    ]
+  }
+]

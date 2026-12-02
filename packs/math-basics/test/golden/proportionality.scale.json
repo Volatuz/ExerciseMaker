@@ -1,0 +1,1370 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.scale/L0/golden/1/open",
+    "generator": "proportionality.scale",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "scale",
+      "maps",
+      "plans",
+      "proportionality",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PGE",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "scale.plan-to-real.3",
+      "params": {
+        "n": 250,
+        "cm": 12
+      }
+    },
+    "params": {
+      "kind": "plan-to-real",
+      "n": 250,
+      "cm": 12
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 30,
+        "den": 1
+      },
+      "display": "30",
+      "math": "30",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.048",
+        "math": "0.048",
+        "errorType": "scale-divided"
+      },
+      {
+        "display": "3000",
+        "math": "3000",
+        "errorType": "scale-no-unit-change"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "scale-wrong-unit"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.scale.plan-to-real"
+      },
+      "scale-divided": {
+        "key": "hint.scale-divided"
+      },
+      "scale-no-unit-change": {
+        "key": "hint.scale-no-unit-change"
+      },
+      "scale-wrong-unit": {
+        "key": "hint.scale-wrong-unit"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "scale.step.times",
+          "params": {
+            "n": 250
+          }
+        },
+        "math": "12\\cdot 250=3000\\text{ cm}"
+      },
+      {
+        "message": {
+          "key": "scale.step.cm-to-m"
+        },
+        "math": "3000\\text{ cm}=30\\text{ m}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.scale/L0/golden/2/open",
+    "generator": "proportionality.scale",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "scale",
+      "maps",
+      "plans",
+      "proportionality",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PGE",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "scale.plan-to-real.1",
+      "params": {
+        "n": 200,
+        "cm": 9
+      }
+    },
+    "params": {
+      "kind": "plan-to-real",
+      "n": 200,
+      "cm": 9
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 18,
+        "den": 1
+      },
+      "display": "18",
+      "math": "18",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1.8",
+        "math": "1.8",
+        "errorType": "scale-wrong-unit"
+      },
+      {
+        "display": "0.045",
+        "math": "0.045",
+        "errorType": "scale-divided"
+      },
+      {
+        "display": "1800",
+        "math": "1800",
+        "errorType": "scale-no-unit-change"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.scale.plan-to-real"
+      },
+      "scale-wrong-unit": {
+        "key": "hint.scale-wrong-unit"
+      },
+      "scale-divided": {
+        "key": "hint.scale-divided"
+      },
+      "scale-no-unit-change": {
+        "key": "hint.scale-no-unit-change"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "scale.step.times",
+          "params": {
+            "n": 200
+          }
+        },
+        "math": "9\\cdot 200=1800\\text{ cm}"
+      },
+      {
+        "message": {
+          "key": "scale.step.cm-to-m"
+        },
+        "math": "1800\\text{ cm}=18\\text{ m}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.scale/L0/golden/3/open",
+    "generator": "proportionality.scale",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "scale",
+      "maps",
+      "plans",
+      "proportionality",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PGE",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "scale.plan-to-real.2",
+      "params": {
+        "n": 200,
+        "cm": 14
+      }
+    },
+    "params": {
+      "kind": "plan-to-real",
+      "n": 200,
+      "cm": 14
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 28,
+        "den": 1
+      },
+      "display": "28",
+      "math": "28",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2.8",
+        "math": "2.8",
+        "errorType": "scale-wrong-unit"
+      },
+      {
+        "display": "2800",
+        "math": "2800",
+        "errorType": "scale-no-unit-change"
+      },
+      {
+        "display": "0.07",
+        "math": "0.07",
+        "errorType": "scale-divided"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.scale.plan-to-real"
+      },
+      "scale-wrong-unit": {
+        "key": "hint.scale-wrong-unit"
+      },
+      "scale-no-unit-change": {
+        "key": "hint.scale-no-unit-change"
+      },
+      "scale-divided": {
+        "key": "hint.scale-divided"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "scale.step.times",
+          "params": {
+            "n": 200
+          }
+        },
+        "math": "14\\cdot 200=2800\\text{ cm}"
+      },
+      {
+        "message": {
+          "key": "scale.step.cm-to-m"
+        },
+        "math": "2800\\text{ cm}=28\\text{ m}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.scale/L1/golden/1/open",
+    "generator": "proportionality.scale",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "scale",
+      "maps",
+      "plans",
+      "proportionality",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PGE",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "scale.real-to-map.3",
+      "params": {
+        "n": 500000,
+        "km": 340
+      }
+    },
+    "params": {
+      "kind": "real-to-map",
+      "n": 500000,
+      "km": 340
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 68,
+        "den": 1
+      },
+      "display": "68",
+      "math": "68",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.068",
+        "math": "0.068",
+        "errorType": "scale-wrong-unit"
+      },
+      {
+        "display": "1700",
+        "math": "1700",
+        "errorType": "scale-multiplied"
+      },
+      {
+        "display": "0.68",
+        "math": "0.68",
+        "errorType": "scale-wrong-unit"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.scale.real-to-map"
+      },
+      "scale-wrong-unit": {
+        "key": "hint.scale-wrong-unit"
+      },
+      "scale-multiplied": {
+        "key": "hint.scale-multiplied"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "scale.step.km-to-cm"
+        },
+        "math": "340\\text{ km}=34000000\\text{ cm}"
+      },
+      {
+        "message": {
+          "key": "scale.step.divide",
+          "params": {
+            "n": 500000
+          }
+        },
+        "math": "34000000\\div 500000=68\\text{ cm}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.scale/L1/golden/2/open",
+    "generator": "proportionality.scale",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "scale",
+      "maps",
+      "plans",
+      "proportionality",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PGE",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "scale.real-to-map.3",
+      "params": {
+        "n": 250000,
+        "km": 47
+      }
+    },
+    "params": {
+      "kind": "real-to-map",
+      "n": 250000,
+      "km": 47
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 94,
+        "den": 5
+      },
+      "display": "18.8",
+      "math": "18.8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.0188",
+        "math": "0.0188",
+        "errorType": "scale-wrong-unit"
+      },
+      {
+        "display": "117.5",
+        "math": "117.5",
+        "errorType": "scale-multiplied"
+      },
+      {
+        "display": "0.188",
+        "math": "0.188",
+        "errorType": "scale-wrong-unit"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.scale.real-to-map"
+      },
+      "scale-wrong-unit": {
+        "key": "hint.scale-wrong-unit"
+      },
+      "scale-multiplied": {
+        "key": "hint.scale-multiplied"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "scale.step.km-to-cm"
+        },
+        "math": "47\\text{ km}=4700000\\text{ cm}"
+      },
+      {
+        "message": {
+          "key": "scale.step.divide",
+          "params": {
+            "n": 250000
+          }
+        },
+        "math": "4700000\\div 250000=18.8\\text{ cm}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.scale/L1/golden/3/open",
+    "generator": "proportionality.scale",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "scale",
+      "maps",
+      "plans",
+      "proportionality",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PGE",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "scale.real-to-map.3",
+      "params": {
+        "n": 1000000,
+        "km": 55
+      }
+    },
+    "params": {
+      "kind": "real-to-map",
+      "n": 1000000,
+      "km": 55
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 11,
+        "den": 2
+      },
+      "display": "5.5",
+      "math": "5.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.055",
+        "math": "0.055",
+        "errorType": "scale-wrong-unit"
+      },
+      {
+        "display": "550",
+        "math": "550",
+        "errorType": "scale-multiplied"
+      },
+      {
+        "display": "0.0055",
+        "math": "0.0055",
+        "errorType": "scale-wrong-unit"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.scale.real-to-map"
+      },
+      "scale-wrong-unit": {
+        "key": "hint.scale-wrong-unit"
+      },
+      "scale-multiplied": {
+        "key": "hint.scale-multiplied"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "scale.step.km-to-cm"
+        },
+        "math": "55\\text{ km}=5500000\\text{ cm}"
+      },
+      {
+        "message": {
+          "key": "scale.step.divide",
+          "params": {
+            "n": 1000000
+          }
+        },
+        "math": "5500000\\div 1000000=5.5\\text{ cm}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.scale/L2/golden/1/open",
+    "generator": "proportionality.scale",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "scale",
+      "maps",
+      "plans",
+      "proportionality",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PGE",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "scale.find.plan.3",
+      "params": {
+        "cm": 19,
+        "real": "19"
+      }
+    },
+    "params": {
+      "kind": "find-scale-plan",
+      "cm": 19,
+      "real": "19"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 100,
+        "den": 1
+      },
+      "display": "100",
+      "math": "100",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "19",
+        "math": "19",
+        "errorType": "scale-divided"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "scale-wrong-unit"
+      },
+      {
+        "display": "1000",
+        "math": "1000",
+        "errorType": "scale-wrong-unit"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.scale.find-scale-plan"
+      },
+      "scale-divided": {
+        "key": "hint.scale-divided"
+      },
+      "scale-wrong-unit": {
+        "key": "hint.scale-wrong-unit"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "scale.step.m-to-cm"
+        },
+        "math": "19\\text{ m}=1900\\text{ cm}"
+      },
+      {
+        "message": {
+          "key": "scale.step.find"
+        },
+        "math": "1900\\div 19=100\\quad\\Rightarrow\\quad 1:100"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.scale/L2/golden/2/open",
+    "generator": "proportionality.scale",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "scale",
+      "maps",
+      "plans",
+      "proportionality",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PGE",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "scale.find.plan.3",
+      "params": {
+        "cm": 9,
+        "real": "22.5"
+      }
+    },
+    "params": {
+      "kind": "find-scale-plan",
+      "cm": 9,
+      "real": "22.5"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 250,
+        "den": 1
+      },
+      "display": "250",
+      "math": "250",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2.5",
+        "math": "2.5",
+        "errorType": "scale-no-unit-change"
+      },
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "scale-divided"
+      },
+      {
+        "display": "25",
+        "math": "25",
+        "errorType": "scale-wrong-unit"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.scale.find-scale-plan"
+      },
+      "scale-no-unit-change": {
+        "key": "hint.scale-no-unit-change"
+      },
+      "scale-divided": {
+        "key": "hint.scale-divided"
+      },
+      "scale-wrong-unit": {
+        "key": "hint.scale-wrong-unit"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "scale.step.m-to-cm"
+        },
+        "math": "22.5\\text{ m}=2250\\text{ cm}"
+      },
+      {
+        "message": {
+          "key": "scale.step.find"
+        },
+        "math": "2250\\div 9=250\\quad\\Rightarrow\\quad 1:250"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.scale/L2/golden/3/open",
+    "generator": "proportionality.scale",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "scale",
+      "maps",
+      "plans",
+      "proportionality",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PGE",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "scale.find.map.1",
+      "params": {
+        "cm": 17,
+        "real": "8.5"
+      }
+    },
+    "params": {
+      "kind": "find-scale-map",
+      "cm": 17,
+      "real": "8.5"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 50000,
+        "den": 1
+      },
+      "display": "50000",
+      "math": "50000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.5",
+        "math": "0.5",
+        "errorType": "scale-no-unit-change"
+      },
+      {
+        "display": "17",
+        "math": "17",
+        "errorType": "scale-divided"
+      },
+      {
+        "display": "5000",
+        "math": "5000",
+        "errorType": "scale-wrong-unit"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.scale.find-scale-map"
+      },
+      "scale-no-unit-change": {
+        "key": "hint.scale-no-unit-change"
+      },
+      "scale-divided": {
+        "key": "hint.scale-divided"
+      },
+      "scale-wrong-unit": {
+        "key": "hint.scale-wrong-unit"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "scale.step.km-to-cm"
+        },
+        "math": "8.5\\text{ km}=850000\\text{ cm}"
+      },
+      {
+        "message": {
+          "key": "scale.step.find"
+        },
+        "math": "850000\\div 17=50000\\quad\\Rightarrow\\quad 1:50000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.scale/L3/golden/1/open",
+    "generator": "proportionality.scale",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "scale",
+      "maps",
+      "plans",
+      "proportionality",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PGE",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "scale.map-to-real.3",
+      "params": {
+        "n": 75000,
+        "cm": "21.5"
+      }
+    },
+    "params": {
+      "kind": "map-to-real-km",
+      "n": 75000,
+      "cm": "21.5"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 129,
+        "den": 8
+      },
+      "display": "16.125",
+      "math": "16.125",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "161.25",
+        "math": "161.25",
+        "errorType": "scale-wrong-unit"
+      },
+      {
+        "display": "1612500",
+        "math": "1612500",
+        "errorType": "scale-no-unit-change"
+      },
+      {
+        "display": "1612.5",
+        "math": "1612.5",
+        "errorType": "scale-wrong-unit"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.scale.map-to-real-km"
+      },
+      "scale-wrong-unit": {
+        "key": "hint.scale-wrong-unit"
+      },
+      "scale-no-unit-change": {
+        "key": "hint.scale-no-unit-change"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "scale.step.times",
+          "params": {
+            "n": 75000
+          }
+        },
+        "math": "21.5\\cdot 75000=1612500\\text{ cm}"
+      },
+      {
+        "message": {
+          "key": "scale.step.cm-to-km"
+        },
+        "math": "1612500\\text{ cm}=16.125\\text{ km}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.scale/L3/golden/2/open",
+    "generator": "proportionality.scale",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "scale",
+      "maps",
+      "plans",
+      "proportionality",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PGE",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "scale.map-to-real.3",
+      "params": {
+        "n": 50000,
+        "cm": "5.9"
+      }
+    },
+    "params": {
+      "kind": "map-to-real-km",
+      "n": 50000,
+      "cm": "5.9"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 59,
+        "den": 20
+      },
+      "display": "2.95",
+      "math": "2.95",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "29.5",
+        "math": "29.5",
+        "errorType": "scale-wrong-unit"
+      },
+      {
+        "display": "0.000118",
+        "math": "0.000118",
+        "errorType": "scale-divided"
+      },
+      {
+        "display": "295",
+        "math": "295",
+        "errorType": "scale-wrong-unit"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.scale.map-to-real-km"
+      },
+      "scale-wrong-unit": {
+        "key": "hint.scale-wrong-unit"
+      },
+      "scale-divided": {
+        "key": "hint.scale-divided"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "scale.step.times",
+          "params": {
+            "n": 50000
+          }
+        },
+        "math": "5.9\\cdot 50000=295000\\text{ cm}"
+      },
+      {
+        "message": {
+          "key": "scale.step.cm-to-km"
+        },
+        "math": "295000\\text{ cm}=2.95\\text{ km}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.scale/L3/golden/3/open",
+    "generator": "proportionality.scale",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "scale",
+      "maps",
+      "plans",
+      "proportionality",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PGE",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "scale.map-to-real.2",
+      "params": {
+        "n": 125000,
+        "cm": "7.86"
+      }
+    },
+    "params": {
+      "kind": "map-to-real-km",
+      "n": 125000,
+      "cm": "7.86"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 393,
+        "den": 40
+      },
+      "display": "9.825",
+      "math": "9.825",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "982500",
+        "math": "982500",
+        "errorType": "scale-no-unit-change"
+      },
+      {
+        "display": "982.5",
+        "math": "982.5",
+        "errorType": "scale-wrong-unit"
+      },
+      {
+        "display": "98.25",
+        "math": "98.25",
+        "errorType": "scale-wrong-unit"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.scale.map-to-real-km"
+      },
+      "scale-no-unit-change": {
+        "key": "hint.scale-no-unit-change"
+      },
+      "scale-wrong-unit": {
+        "key": "hint.scale-wrong-unit"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "scale.step.times",
+          "params": {
+            "n": 125000
+          }
+        },
+        "math": "7.86\\cdot 125000=982500\\text{ cm}"
+      },
+      {
+        "message": {
+          "key": "scale.step.cm-to-km"
+        },
+        "math": "982500\\text{ cm}=9.825\\text{ km}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.scale/L4/golden/1/open",
+    "generator": "proportionality.scale",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "scale",
+      "maps",
+      "plans",
+      "proportionality",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PGE",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "scale.area.1",
+      "params": {
+        "n": 50,
+        "a": "9.4",
+        "b": "4.7"
+      }
+    },
+    "params": {
+      "kind": "real-area",
+      "n": 50,
+      "a": "9.4",
+      "b": "4.7"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2209,
+        "den": 200
+      },
+      "display": "11.045",
+      "math": "11.045",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.2209",
+        "math": "0.2209",
+        "errorType": "scale-area-linear"
+      },
+      {
+        "display": "110450",
+        "math": "110450",
+        "errorType": "scale-no-unit-change"
+      },
+      {
+        "display": "22.09",
+        "math": "22.09",
+        "errorType": "scale-area-linear"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.scale.real-area"
+      },
+      "scale-area-linear": {
+        "key": "hint.scale-area-linear"
+      },
+      "scale-no-unit-change": {
+        "key": "hint.scale-no-unit-change"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "scale.step.real-sides",
+          "params": {
+            "n": 50
+          }
+        },
+        "math": "9.4\\cdot 50=470\\text{ cm}=4.7\\text{ m},\\quad 4.7\\cdot 50=235\\text{ cm}=2.35\\text{ m}"
+      },
+      {
+        "message": {
+          "key": "scale.step.area"
+        },
+        "math": "4.7\\cdot 2.35=11.045\\text{ m}^2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.scale/L4/golden/2/open",
+    "generator": "proportionality.scale",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "scale",
+      "maps",
+      "plans",
+      "proportionality",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PGE",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "scale.rescale.1",
+      "params": {
+        "n1": 50000,
+        "n2": 250000,
+        "cm": "10.9"
+      }
+    },
+    "params": {
+      "kind": "rescale",
+      "n1": 50000,
+      "n2": 250000,
+      "cm": "10.9"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 109,
+        "den": 50
+      },
+      "display": "2.18",
+      "math": "2.18",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "54.5",
+        "math": "54.5",
+        "errorType": "scale-inverted"
+      },
+      {
+        "display": "5.45",
+        "math": "5.45",
+        "errorType": "scale-real-not-map"
+      },
+      {
+        "display": "10.9",
+        "math": "10.9",
+        "errorType": "scale-same"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.scale.rescale"
+      },
+      "scale-inverted": {
+        "key": "hint.scale-inverted"
+      },
+      "scale-real-not-map": {
+        "key": "hint.scale-real-not-map"
+      },
+      "scale-same": {
+        "key": "hint.scale-same"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "scale.step.times",
+          "params": {
+            "n": 50000
+          }
+        },
+        "math": "10.9\\cdot 50000=545000\\text{ cm}"
+      },
+      {
+        "message": {
+          "key": "scale.step.divide",
+          "params": {
+            "n": 250000
+          }
+        },
+        "math": "545000\\div 250000=2.18\\text{ cm}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.scale/L4/golden/3/open",
+    "generator": "proportionality.scale",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "scale",
+      "maps",
+      "plans",
+      "proportionality",
+      "unit-conversion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PGE",
+      "US.CCSS.7.G.A.1"
+    ],
+    "prompt": {
+      "key": "scale.area.2",
+      "params": {
+        "n": 250,
+        "a": "17.6",
+        "b": "14"
+      }
+    },
+    "params": {
+      "kind": "real-area",
+      "n": 250,
+      "a": "17.6",
+      "b": "14"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1540,
+        "den": 1
+      },
+      "display": "1540",
+      "math": "1540",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "616",
+        "math": "616",
+        "errorType": "scale-area-linear"
+      },
+      {
+        "display": "6.16",
+        "math": "6.16",
+        "errorType": "scale-area-linear"
+      },
+      {
+        "display": "158",
+        "math": "158",
+        "errorType": "scale-perimeter"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.scale.real-area"
+      },
+      "scale-area-linear": {
+        "key": "hint.scale-area-linear"
+      },
+      "scale-perimeter": {
+        "key": "hint.scale-perimeter"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "scale.step.real-sides",
+          "params": {
+            "n": 250
+          }
+        },
+        "math": "17.6\\cdot 250=4400\\text{ cm}=44\\text{ m},\\quad 14\\cdot 250=3500\\text{ cm}=35\\text{ m}"
+      },
+      {
+        "message": {
+          "key": "scale.step.area"
+        },
+        "math": "44\\cdot 35=1540\\text{ m}^2"
+      }
+    ]
+  }
+]

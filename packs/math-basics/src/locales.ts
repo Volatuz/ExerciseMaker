@@ -33,6 +33,8 @@ import graphsEn from "../locales/parts/graphs.en.json";
 import graphsEs from "../locales/parts/graphs.es.json";
 import numbersExtraEn from "../locales/parts/numbers-extra.en.json";
 import numbersExtraEs from "../locales/parts/numbers-extra.es.json";
+import ratiosEn from "../locales/parts/ratios.en.json";
+import ratiosEs from "../locales/parts/ratios.es.json";
 import extraEn from "../locales/parts/grade67-extra.en.json";
 import extraEs from "../locales/parts/grade67-extra.es.json";
 
@@ -40,8 +42,8 @@ type Messages = Record<string, string>;
 
 /** Every catalog file, by language and part name. */
 export const localeParts: Record<string, Record<string, Messages>> = {
-  en: { base: en, common: commonEn, integers: integersEn, fractions: fractionsEn, decimals: decimalsEn, "proportion-measure": proportionMeasureEn, geometry: geometryEn, numeration: numerationEn, "number-theory": numberTheoryEn, "fraction-types": fractionTypesEn, sets: setsEn, "grade7-applied": grade7AppliedEn, "geometry-figures": geometryFiguresEn, graphs: graphsEn, "grade67-extra": extraEn, "numbers-extra": numbersExtraEn },
-  es: { base: es, common: commonEs, integers: integersEs, fractions: fractionsEs, decimals: decimalsEs, "proportion-measure": proportionMeasureEs, geometry: geometryEs, numeration: numerationEs, "number-theory": numberTheoryEs, "fraction-types": fractionTypesEs, sets: setsEs, "grade7-applied": grade7AppliedEs, "geometry-figures": geometryFiguresEs, graphs: graphsEs, "grade67-extra": extraEs, "numbers-extra": numbersExtraEs },
+  en: { base: en, common: commonEn, integers: integersEn, fractions: fractionsEn, decimals: decimalsEn, "proportion-measure": proportionMeasureEn, geometry: geometryEn, numeration: numerationEn, "number-theory": numberTheoryEn, "fraction-types": fractionTypesEn, sets: setsEn, "grade7-applied": grade7AppliedEn, "geometry-figures": geometryFiguresEn, graphs: graphsEn, "grade67-extra": extraEn, "numbers-extra": numbersExtraEn, ratios: ratiosEn },
+  es: { base: es, common: commonEs, integers: integersEs, fractions: fractionsEs, decimals: decimalsEs, "proportion-measure": proportionMeasureEs, geometry: geometryEs, numeration: numerationEs, "number-theory": numberTheoryEs, "fraction-types": fractionTypesEs, sets: setsEs, "grade7-applied": grade7AppliedEs, "geometry-figures": geometryFiguresEs, graphs: graphsEs, "grade67-extra": extraEs, "numbers-extra": numbersExtraEs, ratios: ratiosEs },
 };
 
 export const locales: Record<string, Messages> = Object.fromEntries(
