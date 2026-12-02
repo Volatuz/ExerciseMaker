@@ -1,6 +1,705 @@
 [
   {
     "schemaVersion": 2,
+    "id": "integers.compare/L0/golden/1/order",
+    "generator": "integers.compare",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "order",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order",
+      "number-line"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.asc.3"
+    },
+    "params": {
+      "kind": "order",
+      "direction": "asc",
+      "numbers": [
+        10,
+        -9,
+        -6,
+        -10
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "10",
+          "math": "10"
+        },
+        {
+          "display": "−9",
+          "math": "-9"
+        },
+        {
+          "display": "−6",
+          "math": "-6"
+        },
+        {
+          "display": "−10",
+          "math": "-10"
+        }
+      ],
+      "order": [
+        3,
+        1,
+        2,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.int"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.int.step.order"
+        },
+        "math": "-10<-9<-6<10"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.compare/L0/golden/2/order",
+    "generator": "integers.compare",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 3,
+    "format": "order",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order",
+      "number-line"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.desc.2"
+    },
+    "params": {
+      "kind": "order",
+      "direction": "desc",
+      "numbers": [
+        4,
+        -5,
+        -9,
+        1
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "4",
+          "math": "4"
+        },
+        {
+          "display": "−5",
+          "math": "-5"
+        },
+        {
+          "display": "−9",
+          "math": "-9"
+        },
+        {
+          "display": "1",
+          "math": "1"
+        }
+      ],
+      "order": [
+        0,
+        3,
+        1,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.int"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.int.step.order"
+        },
+        "math": "-9<-5<1<4"
+      },
+      {
+        "message": {
+          "key": "cmp.step.reverse"
+        },
+        "math": "4>1>-5>-9"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.compare/L0/golden/3/order",
+    "generator": "integers.compare",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 3,
+    "format": "order",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order",
+      "number-line"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.desc.1"
+    },
+    "params": {
+      "kind": "order",
+      "direction": "desc",
+      "numbers": [
+        -8,
+        7,
+        -4,
+        -1
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "−8",
+          "math": "-8"
+        },
+        {
+          "display": "7",
+          "math": "7"
+        },
+        {
+          "display": "−4",
+          "math": "-4"
+        },
+        {
+          "display": "−1",
+          "math": "-1"
+        }
+      ],
+      "order": [
+        1,
+        3,
+        2,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.int"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.int.step.order"
+        },
+        "math": "-8<-4<-1<7"
+      },
+      {
+        "message": {
+          "key": "cmp.step.reverse"
+        },
+        "math": "7>-1>-4>-8"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.compare/L1/golden/1/order",
+    "generator": "integers.compare",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "order",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order",
+      "number-line"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.asc.3"
+    },
+    "params": {
+      "kind": "order",
+      "direction": "asc",
+      "numbers": [
+        51,
+        58,
+        -4,
+        -7
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "51",
+          "math": "51"
+        },
+        {
+          "display": "58",
+          "math": "58"
+        },
+        {
+          "display": "−4",
+          "math": "-4"
+        },
+        {
+          "display": "−7",
+          "math": "-7"
+        }
+      ],
+      "order": [
+        3,
+        2,
+        0,
+        1
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.int"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.int.step.order"
+        },
+        "math": "-7<-4<51<58"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.compare/L1/golden/2/order",
+    "generator": "integers.compare",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 3,
+    "format": "order",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order",
+      "number-line"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.asc.1"
+    },
+    "params": {
+      "kind": "order",
+      "direction": "asc",
+      "numbers": [
+        -37,
+        46,
+        -33,
+        -56
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "−37",
+          "math": "-37"
+        },
+        {
+          "display": "46",
+          "math": "46"
+        },
+        {
+          "display": "−33",
+          "math": "-33"
+        },
+        {
+          "display": "−56",
+          "math": "-56"
+        }
+      ],
+      "order": [
+        3,
+        0,
+        2,
+        1
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.int"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.int.step.order"
+        },
+        "math": "-56<-37<-33<46"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.compare/L1/golden/3/order",
+    "generator": "integers.compare",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 3,
+    "format": "order",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order",
+      "number-line"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.desc.1"
+    },
+    "params": {
+      "kind": "order",
+      "direction": "desc",
+      "numbers": [
+        37,
+        -29,
+        -7,
+        -43
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "37",
+          "math": "37"
+        },
+        {
+          "display": "−29",
+          "math": "-29"
+        },
+        {
+          "display": "−7",
+          "math": "-7"
+        },
+        {
+          "display": "−43",
+          "math": "-43"
+        }
+      ],
+      "order": [
+        0,
+        2,
+        1,
+        3
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.int"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.int.step.order"
+        },
+        "math": "-43<-29<-7<37"
+      },
+      {
+        "message": {
+          "key": "cmp.step.reverse"
+        },
+        "math": "37>-7>-29>-43"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.compare/L2/golden/1/order",
+    "generator": "integers.compare",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "order",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order",
+      "number-line"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.asc.1"
+    },
+    "params": {
+      "kind": "order",
+      "direction": "asc",
+      "numbers": [
+        16,
+        -96,
+        78,
+        -34,
+        36
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "16",
+          "math": "16"
+        },
+        {
+          "display": "−96",
+          "math": "-96"
+        },
+        {
+          "display": "78",
+          "math": "78"
+        },
+        {
+          "display": "−34",
+          "math": "-34"
+        },
+        {
+          "display": "36",
+          "math": "36"
+        }
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        4,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.int"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.int.step.order"
+        },
+        "math": "-96<-34<16<36<78"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.compare/L2/golden/2/order",
+    "generator": "integers.compare",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 3,
+    "format": "order",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order",
+      "number-line"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.asc.1"
+    },
+    "params": {
+      "kind": "order",
+      "direction": "asc",
+      "numbers": [
+        81,
+        -93,
+        79,
+        27,
+        -50
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "81",
+          "math": "81"
+        },
+        {
+          "display": "−93",
+          "math": "-93"
+        },
+        {
+          "display": "79",
+          "math": "79"
+        },
+        {
+          "display": "27",
+          "math": "27"
+        },
+        {
+          "display": "−50",
+          "math": "-50"
+        }
+      ],
+      "order": [
+        1,
+        4,
+        3,
+        2,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.int"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.int.step.order"
+        },
+        "math": "-93<-50<27<79<81"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.compare/L2/golden/3/order",
+    "generator": "integers.compare",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 3,
+    "format": "order",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order",
+      "number-line"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.desc.1"
+    },
+    "params": {
+      "kind": "order",
+      "direction": "desc",
+      "numbers": [
+        -80,
+        91,
+        -71,
+        77,
+        -36
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "−80",
+          "math": "-80"
+        },
+        {
+          "display": "91",
+          "math": "91"
+        },
+        {
+          "display": "−71",
+          "math": "-71"
+        },
+        {
+          "display": "77",
+          "math": "77"
+        },
+        {
+          "display": "−36",
+          "math": "-36"
+        }
+      ],
+      "order": [
+        1,
+        3,
+        4,
+        2,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.int"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.int.step.order"
+        },
+        "math": "-80<-71<-36<77<91"
+      },
+      {
+        "message": {
+          "key": "cmp.step.reverse"
+        },
+        "math": "91>77>-36>-71>-80"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
     "id": "integers.compare/L0/golden/1",
     "generator": "integers.compare",
     "seed": "golden",
@@ -91,192 +790,6 @@
   },
   {
     "schemaVersion": 2,
-    "id": "integers.compare/L0/golden/2",
-    "generator": "integers.compare",
-    "seed": "golden",
-    "index": 2,
-    "level": 0,
-    "levels": 3,
-    "format": "choice",
-    "topic": "arithmetic.integers",
-    "tags": [
-      "integers",
-      "order",
-      "number-line"
-    ],
-    "curriculum": [
-      "US.CCSS.6.NS.C.7"
-    ],
-    "prompt": {
-      "key": "cmp.int.prompt.least.2",
-      "params": {
-        "list": "4, −5, −9, 1"
-      }
-    },
-    "math": "4,\\quad -5,\\quad -9,\\quad 1",
-    "params": {
-      "kind": "least",
-      "numbers": [
-        4,
-        -5,
-        -9,
-        1
-      ]
-    },
-    "answer": {
-      "kind": "rational",
-      "value": {
-        "num": -9,
-        "den": 1
-      },
-      "display": "−9",
-      "math": "-9",
-      "equivalence": "value"
-    },
-    "distractors": [
-      {
-        "display": "−5",
-        "math": "-5",
-        "errorType": "int-compare-misread"
-      },
-      {
-        "display": "4",
-        "math": "4",
-        "errorType": "int-reversed-order"
-      },
-      {
-        "display": "1",
-        "math": "1",
-        "errorType": "int-abs-compare"
-      }
-    ],
-    "hints": {
-      "general": {
-        "key": "hint.cmp.int"
-      },
-      "int-compare-misread": {
-        "key": "hint.int-compare-misread"
-      },
-      "int-reversed-order": {
-        "key": "hint.int-reversed-order"
-      },
-      "int-abs-compare": {
-        "key": "hint.int-abs-compare"
-      }
-    },
-    "solution": [
-      {
-        "message": {
-          "key": "cmp.int.step.order"
-        },
-        "math": "-9<-5<1<4"
-      },
-      {
-        "message": {
-          "key": "cmp.step.least",
-          "params": {
-            "k": 0
-          }
-        },
-        "math": "-9"
-      }
-    ]
-  },
-  {
-    "schemaVersion": 2,
-    "id": "integers.compare/L0/golden/3",
-    "generator": "integers.compare",
-    "seed": "golden",
-    "index": 3,
-    "level": 0,
-    "levels": 3,
-    "format": "choice",
-    "topic": "arithmetic.integers",
-    "tags": [
-      "integers",
-      "order",
-      "number-line"
-    ],
-    "curriculum": [
-      "US.CCSS.6.NS.C.7"
-    ],
-    "prompt": {
-      "key": "cmp.int.prompt.least.1",
-      "params": {
-        "list": "−8, 7, −4, −1"
-      }
-    },
-    "math": "-8,\\quad 7,\\quad -4,\\quad -1",
-    "params": {
-      "kind": "least",
-      "numbers": [
-        -8,
-        7,
-        -4,
-        -1
-      ]
-    },
-    "answer": {
-      "kind": "rational",
-      "value": {
-        "num": -8,
-        "den": 1
-      },
-      "display": "−8",
-      "math": "-8",
-      "equivalence": "value"
-    },
-    "distractors": [
-      {
-        "display": "−1",
-        "math": "-1",
-        "errorType": "int-abs-compare"
-      },
-      {
-        "display": "−4",
-        "math": "-4",
-        "errorType": "int-compare-misread"
-      },
-      {
-        "display": "7",
-        "math": "7",
-        "errorType": "int-reversed-order"
-      }
-    ],
-    "hints": {
-      "general": {
-        "key": "hint.cmp.int"
-      },
-      "int-abs-compare": {
-        "key": "hint.int-abs-compare"
-      },
-      "int-compare-misread": {
-        "key": "hint.int-compare-misread"
-      },
-      "int-reversed-order": {
-        "key": "hint.int-reversed-order"
-      }
-    },
-    "solution": [
-      {
-        "message": {
-          "key": "cmp.int.step.order"
-        },
-        "math": "-8<-4<-1<7"
-      },
-      {
-        "message": {
-          "key": "cmp.step.least",
-          "params": {
-            "k": 0
-          }
-        },
-        "math": "-8"
-      }
-    ]
-  },
-  {
-    "schemaVersion": 2,
     "id": "integers.compare/L1/golden/1",
     "generator": "integers.compare",
     "seed": "golden",
@@ -362,189 +875,6 @@
           }
         },
         "math": "45"
-      }
-    ]
-  },
-  {
-    "schemaVersion": 2,
-    "id": "integers.compare/L1/golden/2",
-    "generator": "integers.compare",
-    "seed": "golden",
-    "index": 2,
-    "level": 1,
-    "levels": 3,
-    "format": "choice",
-    "topic": "arithmetic.integers",
-    "tags": [
-      "integers",
-      "order",
-      "number-line"
-    ],
-    "curriculum": [
-      "US.CCSS.6.NS.C.7"
-    ],
-    "prompt": {
-      "key": "cmp.int.prompt.greatest.1",
-      "params": {
-        "list": "−37, 46, −33, −56"
-      }
-    },
-    "math": "-37,\\quad 46,\\quad -33,\\quad -56",
-    "params": {
-      "kind": "greatest",
-      "numbers": [
-        -37,
-        46,
-        -33,
-        -56
-      ]
-    },
-    "answer": {
-      "kind": "rational",
-      "value": {
-        "num": 46,
-        "den": 1
-      },
-      "display": "46",
-      "math": "46",
-      "equivalence": "value"
-    },
-    "distractors": [
-      {
-        "display": "−33",
-        "math": "-33",
-        "errorType": "int-compare-misread"
-      },
-      {
-        "display": "−56",
-        "math": "-56",
-        "errorType": "int-reversed-order"
-      },
-      {
-        "display": "−37",
-        "math": "-37",
-        "errorType": "int-compare-misread"
-      }
-    ],
-    "hints": {
-      "general": {
-        "key": "hint.cmp.int"
-      },
-      "int-compare-misread": {
-        "key": "hint.int-compare-misread"
-      },
-      "int-reversed-order": {
-        "key": "hint.int-reversed-order"
-      }
-    },
-    "solution": [
-      {
-        "message": {
-          "key": "cmp.int.step.order"
-        },
-        "math": "-56<-37<-33<46"
-      },
-      {
-        "message": {
-          "key": "cmp.step.greatest",
-          "params": {
-            "k": 0
-          }
-        },
-        "math": "46"
-      }
-    ]
-  },
-  {
-    "schemaVersion": 2,
-    "id": "integers.compare/L1/golden/3",
-    "generator": "integers.compare",
-    "seed": "golden",
-    "index": 3,
-    "level": 1,
-    "levels": 3,
-    "format": "choice",
-    "topic": "arithmetic.integers",
-    "tags": [
-      "integers",
-      "order",
-      "number-line"
-    ],
-    "curriculum": [
-      "US.CCSS.6.NS.C.7"
-    ],
-    "prompt": {
-      "key": "cmp.int.prompt.least.1",
-      "params": {
-        "list": "37, −29, −7, −43"
-      }
-    },
-    "math": "37,\\quad -29,\\quad -7,\\quad -43",
-    "params": {
-      "kind": "least",
-      "numbers": [
-        37,
-        -29,
-        -7,
-        -43
-      ]
-    },
-    "answer": {
-      "kind": "rational",
-      "value": {
-        "num": -43,
-        "den": 1
-      },
-      "display": "−43",
-      "math": "-43",
-      "equivalence": "value"
-    },
-    "distractors": [
-      {
-        "display": "−29",
-        "math": "-29",
-        "errorType": "int-compare-misread"
-      },
-      {
-        "display": "37",
-        "math": "37",
-        "errorType": "int-reversed-order"
-      },
-      {
-        "display": "−7",
-        "math": "-7",
-        "errorType": "int-abs-compare"
-      }
-    ],
-    "hints": {
-      "general": {
-        "key": "hint.cmp.int"
-      },
-      "int-compare-misread": {
-        "key": "hint.int-compare-misread"
-      },
-      "int-reversed-order": {
-        "key": "hint.int-reversed-order"
-      },
-      "int-abs-compare": {
-        "key": "hint.int-abs-compare"
-      }
-    },
-    "solution": [
-      {
-        "message": {
-          "key": "cmp.int.step.order"
-        },
-        "math": "-43<-29<-7<37"
-      },
-      {
-        "message": {
-          "key": "cmp.step.least",
-          "params": {
-            "k": 0
-          }
-        },
-        "math": "-43"
       }
     ]
   },
@@ -643,199 +973,13 @@
   },
   {
     "schemaVersion": 2,
-    "id": "integers.compare/L2/golden/2",
-    "generator": "integers.compare",
-    "seed": "golden",
-    "index": 2,
-    "level": 2,
-    "levels": 3,
-    "format": "choice",
-    "topic": "arithmetic.integers",
-    "tags": [
-      "integers",
-      "order",
-      "number-line"
-    ],
-    "curriculum": [
-      "US.CCSS.6.NS.C.7"
-    ],
-    "prompt": {
-      "key": "cmp.int.prompt.position.1",
-      "params": {
-        "list": "81, −93, 79, 27, −50",
-        "k": 2
-      }
-    },
-    "math": "81,\\quad -93,\\quad 79,\\quad 27,\\quad -50",
-    "params": {
-      "kind": "position",
-      "numbers": [
-        81,
-        -93,
-        79,
-        27,
-        -50
-      ],
-      "k": 2
-    },
-    "answer": {
-      "kind": "rational",
-      "value": {
-        "num": -50,
-        "den": 1
-      },
-      "display": "−50",
-      "math": "-50",
-      "equivalence": "value"
-    },
-    "distractors": [
-      {
-        "display": "79",
-        "math": "79",
-        "errorType": "int-reversed-order"
-      },
-      {
-        "display": "−93",
-        "math": "-93",
-        "errorType": "int-compare-misread"
-      },
-      {
-        "display": "81",
-        "math": "81",
-        "errorType": "int-compare-misread"
-      }
-    ],
-    "hints": {
-      "general": {
-        "key": "hint.cmp.int"
-      },
-      "int-reversed-order": {
-        "key": "hint.int-reversed-order"
-      },
-      "int-compare-misread": {
-        "key": "hint.int-compare-misread"
-      }
-    },
-    "solution": [
-      {
-        "message": {
-          "key": "cmp.int.step.order"
-        },
-        "math": "-93<-50<27<79<81"
-      },
-      {
-        "message": {
-          "key": "cmp.step.position",
-          "params": {
-            "k": 2
-          }
-        },
-        "math": "-50"
-      }
-    ]
-  },
-  {
-    "schemaVersion": 2,
-    "id": "integers.compare/L2/golden/3",
-    "generator": "integers.compare",
-    "seed": "golden",
-    "index": 3,
-    "level": 2,
-    "levels": 3,
-    "format": "choice",
-    "topic": "arithmetic.integers",
-    "tags": [
-      "integers",
-      "order",
-      "number-line"
-    ],
-    "curriculum": [
-      "US.CCSS.6.NS.C.7"
-    ],
-    "prompt": {
-      "key": "cmp.int.prompt.position.1",
-      "params": {
-        "list": "−80, 91, −71, 77, −36",
-        "k": 3
-      }
-    },
-    "math": "-80,\\quad 91,\\quad -71,\\quad 77,\\quad -36",
-    "params": {
-      "kind": "position",
-      "numbers": [
-        -80,
-        91,
-        -71,
-        77,
-        -36
-      ],
-      "k": 3
-    },
-    "answer": {
-      "kind": "rational",
-      "value": {
-        "num": -36,
-        "den": 1
-      },
-      "display": "−36",
-      "math": "-36",
-      "equivalence": "value"
-    },
-    "distractors": [
-      {
-        "display": "−80",
-        "math": "-80",
-        "errorType": "int-compare-misread"
-      },
-      {
-        "display": "77",
-        "math": "77",
-        "errorType": "int-abs-compare"
-      },
-      {
-        "display": "91",
-        "math": "91",
-        "errorType": "int-compare-misread"
-      }
-    ],
-    "hints": {
-      "general": {
-        "key": "hint.cmp.int"
-      },
-      "int-compare-misread": {
-        "key": "hint.int-compare-misread"
-      },
-      "int-abs-compare": {
-        "key": "hint.int-abs-compare"
-      }
-    },
-    "solution": [
-      {
-        "message": {
-          "key": "cmp.int.step.order"
-        },
-        "math": "-80<-71<-36<77<91"
-      },
-      {
-        "message": {
-          "key": "cmp.step.position",
-          "params": {
-            "k": 3
-          }
-        },
-        "math": "-36"
-      }
-    ]
-  },
-  {
-    "schemaVersion": 2,
-    "id": "integers.compare/L0/golden/1/order",
+    "id": "integers.compare/L0/golden/1/open",
     "generator": "integers.compare",
     "seed": "golden",
     "index": 1,
     "level": 0,
     "levels": 3,
-    "format": "order",
+    "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -846,11 +990,14 @@
       "US.CCSS.6.NS.C.7"
     ],
     "prompt": {
-      "key": "cmp.order.prompt.asc.3"
+      "key": "cmp.int.prompt.greatest.3",
+      "params": {
+        "list": "10, −9, −6, −10"
+      }
     },
+    "math": "10,\\quad -9,\\quad -6,\\quad -10",
     "params": {
-      "kind": "order",
-      "direction": "asc",
+      "kind": "greatest",
       "numbers": [
         10,
         -9,
@@ -859,36 +1006,41 @@
       ]
     },
     "answer": {
-      "kind": "order",
-      "items": [
-        {
-          "display": "10",
-          "math": "10"
-        },
-        {
-          "display": "−9",
-          "math": "-9"
-        },
-        {
-          "display": "−6",
-          "math": "-6"
-        },
-        {
-          "display": "−10",
-          "math": "-10"
-        }
-      ],
-      "order": [
-        3,
-        1,
-        2,
-        0
-      ]
+      "kind": "rational",
+      "value": {
+        "num": 10,
+        "den": 1
+      },
+      "display": "10",
+      "math": "10",
+      "equivalence": "value"
     },
-    "distractors": [],
+    "distractors": [
+      {
+        "display": "−9",
+        "math": "-9",
+        "errorType": "int-compare-misread"
+      },
+      {
+        "display": "−10",
+        "math": "-10",
+        "errorType": "int-reversed-order"
+      },
+      {
+        "display": "−6",
+        "math": "-6",
+        "errorType": "int-compare-misread"
+      }
+    ],
     "hints": {
       "general": {
         "key": "hint.cmp.int"
+      },
+      "int-compare-misread": {
+        "key": "hint.int-compare-misread"
+      },
+      "int-reversed-order": {
+        "key": "hint.int-reversed-order"
       }
     },
     "solution": [
@@ -897,18 +1049,27 @@
           "key": "cmp.int.step.order"
         },
         "math": "-10<-9<-6<10"
+      },
+      {
+        "message": {
+          "key": "cmp.step.greatest",
+          "params": {
+            "k": 0
+          }
+        },
+        "math": "10"
       }
     ]
   },
   {
     "schemaVersion": 2,
-    "id": "integers.compare/L1/golden/1/order",
+    "id": "integers.compare/L1/golden/1/open",
     "generator": "integers.compare",
     "seed": "golden",
     "index": 1,
     "level": 1,
     "levels": 3,
-    "format": "order",
+    "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -919,49 +1080,57 @@
       "US.CCSS.6.NS.C.7"
     ],
     "prompt": {
-      "key": "cmp.order.prompt.asc.3"
+      "key": "cmp.int.prompt.greatest.3",
+      "params": {
+        "list": "−56, 45, −6, −27"
+      }
     },
+    "math": "-56,\\quad 45,\\quad -6,\\quad -27",
     "params": {
-      "kind": "order",
-      "direction": "asc",
+      "kind": "greatest",
       "numbers": [
-        51,
-        58,
-        -4,
-        -7
+        -56,
+        45,
+        -6,
+        -27
       ]
     },
     "answer": {
-      "kind": "order",
-      "items": [
-        {
-          "display": "51",
-          "math": "51"
-        },
-        {
-          "display": "58",
-          "math": "58"
-        },
-        {
-          "display": "−4",
-          "math": "-4"
-        },
-        {
-          "display": "−7",
-          "math": "-7"
-        }
-      ],
-      "order": [
-        3,
-        2,
-        0,
-        1
-      ]
+      "kind": "rational",
+      "value": {
+        "num": 45,
+        "den": 1
+      },
+      "display": "45",
+      "math": "45",
+      "equivalence": "value"
     },
-    "distractors": [],
+    "distractors": [
+      {
+        "display": "−27",
+        "math": "-27",
+        "errorType": "int-compare-misread"
+      },
+      {
+        "display": "−6",
+        "math": "-6",
+        "errorType": "int-compare-misread"
+      },
+      {
+        "display": "−56",
+        "math": "-56",
+        "errorType": "int-reversed-order"
+      }
+    ],
     "hints": {
       "general": {
         "key": "hint.cmp.int"
+      },
+      "int-compare-misread": {
+        "key": "hint.int-compare-misread"
+      },
+      "int-reversed-order": {
+        "key": "hint.int-reversed-order"
       }
     },
     "solution": [
@@ -969,19 +1138,28 @@
         "message": {
           "key": "cmp.int.step.order"
         },
-        "math": "-7<-4<51<58"
+        "math": "-56<-27<-6<45"
+      },
+      {
+        "message": {
+          "key": "cmp.step.greatest",
+          "params": {
+            "k": 0
+          }
+        },
+        "math": "45"
       }
     ]
   },
   {
     "schemaVersion": 2,
-    "id": "integers.compare/L2/golden/1/order",
+    "id": "integers.compare/L2/golden/1/open",
     "generator": "integers.compare",
     "seed": "golden",
     "index": 1,
     "level": 2,
     "levels": 3,
-    "format": "order",
+    "format": "open",
     "topic": "arithmetic.integers",
     "tags": [
       "integers",
@@ -992,55 +1170,60 @@
       "US.CCSS.6.NS.C.7"
     ],
     "prompt": {
-      "key": "cmp.order.prompt.asc.1"
+      "key": "cmp.int.prompt.position.1",
+      "params": {
+        "list": "16, −96, 78, −34, 36",
+        "k": 2
+      }
     },
+    "math": "16,\\quad -96,\\quad 78,\\quad -34,\\quad 36",
     "params": {
-      "kind": "order",
-      "direction": "asc",
+      "kind": "position",
       "numbers": [
         16,
         -96,
         78,
         -34,
         36
-      ]
+      ],
+      "k": 2
     },
     "answer": {
-      "kind": "order",
-      "items": [
-        {
-          "display": "16",
-          "math": "16"
-        },
-        {
-          "display": "−96",
-          "math": "-96"
-        },
-        {
-          "display": "78",
-          "math": "78"
-        },
-        {
-          "display": "−34",
-          "math": "-34"
-        },
-        {
-          "display": "36",
-          "math": "36"
-        }
-      ],
-      "order": [
-        1,
-        3,
-        0,
-        4,
-        2
-      ]
+      "kind": "rational",
+      "value": {
+        "num": -34,
+        "den": 1
+      },
+      "display": "−34",
+      "math": "-34",
+      "equivalence": "value"
     },
-    "distractors": [],
+    "distractors": [
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "int-compare-misread"
+      },
+      {
+        "display": "−96",
+        "math": "-96",
+        "errorType": "int-compare-misread"
+      },
+      {
+        "display": "36",
+        "math": "36",
+        "errorType": "int-reversed-order"
+      }
+    ],
     "hints": {
       "general": {
         "key": "hint.cmp.int"
+      },
+      "int-compare-misread": {
+        "key": "hint.int-compare-misread"
+      },
+      "int-reversed-order": {
+        "key": "hint.int-reversed-order"
       }
     },
     "solution": [
@@ -1049,6 +1232,288 @@
           "key": "cmp.int.step.order"
         },
         "math": "-96<-34<16<36<78"
+      },
+      {
+        "message": {
+          "key": "cmp.step.position",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "-34"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.compare/L0/golden/1/true-false",
+    "generator": "integers.compare",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "true-false",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order",
+      "number-line"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "cmp.int.prompt.greatest.3",
+      "params": {
+        "list": "10, −9, −6, −10"
+      }
+    },
+    "math": "10,\\quad -9,\\quad -6,\\quad -10",
+    "params": {
+      "kind": "greatest",
+      "numbers": [
+        10,
+        -9,
+        -6,
+        -10
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 10,
+        "den": 1
+      },
+      "display": "10",
+      "math": "10",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−9",
+        "math": "-9",
+        "errorType": "int-compare-misread"
+      },
+      {
+        "display": "−10",
+        "math": "-10",
+        "errorType": "int-reversed-order"
+      },
+      {
+        "display": "−6",
+        "math": "-6",
+        "errorType": "int-compare-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.int"
+      },
+      "int-compare-misread": {
+        "key": "hint.int-compare-misread"
+      },
+      "int-reversed-order": {
+        "key": "hint.int-reversed-order"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.int.step.order"
+        },
+        "math": "-10<-9<-6<10"
+      },
+      {
+        "message": {
+          "key": "cmp.step.greatest",
+          "params": {
+            "k": 0
+          }
+        },
+        "math": "10"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.compare/L1/golden/1/true-false",
+    "generator": "integers.compare",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "true-false",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order",
+      "number-line"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "cmp.int.prompt.greatest.3",
+      "params": {
+        "list": "−56, 45, −6, −27"
+      }
+    },
+    "math": "-56,\\quad 45,\\quad -6,\\quad -27",
+    "params": {
+      "kind": "greatest",
+      "numbers": [
+        -56,
+        45,
+        -6,
+        -27
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 45,
+        "den": 1
+      },
+      "display": "45",
+      "math": "45",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−27",
+        "math": "-27",
+        "errorType": "int-compare-misread"
+      },
+      {
+        "display": "−6",
+        "math": "-6",
+        "errorType": "int-compare-misread"
+      },
+      {
+        "display": "−56",
+        "math": "-56",
+        "errorType": "int-reversed-order"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.int"
+      },
+      "int-compare-misread": {
+        "key": "hint.int-compare-misread"
+      },
+      "int-reversed-order": {
+        "key": "hint.int-reversed-order"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.int.step.order"
+        },
+        "math": "-56<-27<-6<45"
+      },
+      {
+        "message": {
+          "key": "cmp.step.greatest",
+          "params": {
+            "k": 0
+          }
+        },
+        "math": "45"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.compare/L2/golden/1/true-false",
+    "generator": "integers.compare",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "true-false",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "order",
+      "number-line"
+    ],
+    "curriculum": [
+      "US.CCSS.6.NS.C.7"
+    ],
+    "prompt": {
+      "key": "cmp.int.prompt.position.1",
+      "params": {
+        "list": "16, −96, 78, −34, 36",
+        "k": 2
+      }
+    },
+    "math": "16,\\quad -96,\\quad 78,\\quad -34,\\quad 36",
+    "params": {
+      "kind": "position",
+      "numbers": [
+        16,
+        -96,
+        78,
+        -34,
+        36
+      ],
+      "k": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -34,
+        "den": 1
+      },
+      "display": "−34",
+      "math": "-34",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "int-compare-misread"
+      },
+      {
+        "display": "−96",
+        "math": "-96",
+        "errorType": "int-compare-misread"
+      },
+      {
+        "display": "36",
+        "math": "36",
+        "errorType": "int-reversed-order"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cmp.int"
+      },
+      "int-compare-misread": {
+        "key": "hint.int-compare-misread"
+      },
+      "int-reversed-order": {
+        "key": "hint.int-reversed-order"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cmp.int.step.order"
+        },
+        "math": "-96<-34<16<36<78"
+      },
+      {
+        "message": {
+          "key": "cmp.step.position",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "-34"
       }
     ]
   }

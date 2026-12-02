@@ -23,7 +23,7 @@ import {
 } from "../src/index.js";
 import { buildCatalog, defaultState, generators, locales, uiLocales } from "../src/app/setup.js";
 
-const defaults: PracticeState = { generator: "combinatorics.combinations", level: 0, format: "choice", seed: "1", locale: "en" };
+const defaults: PracticeState = { generator: "combinatorics.combinations", level: 0, format: "open", seed: "1", locale: "en" };
 const constraints = { generators, locales };
 const catalog = buildCatalog();
 

@@ -100,8 +100,9 @@ describe("practice app", () => {
     const level = $<HTMLSelectElement>("#level");
     level.value = "2";
     level.dispatchEvent(new Event("change"));
-    expect(app.getState()).toEqual({ ...start, generator: "algebra.one-step-equations", level: 2 });
-    expect(app.current()).toEqual(generate(generators.find((g) => g.id === "algebra.one-step-equations")!, { seed: "7", level: 2 }));
+    // Another exercise opens in its own default answer type.
+    expect(app.getState()).toEqual({ ...start, generator: "algebra.one-step-equations", level: 2, format: "open" });
+    expect(app.current()).toEqual(generate(generators.find((g) => g.id === "algebra.one-step-equations")!, { seed: "7", level: 2, format: "open" }));
     expect(root.querySelector(".eq code.tex")).not.toBeNull();
   });
 
@@ -271,7 +272,7 @@ describe("review fixes", () => {
     const area = root.querySelector<HTMLSelectElement>("#area")!;
     area.value = "statistics";
     area.dispatchEvent(new Event("change"));
-    expect(app.getState()).toEqual({ ...start, generator: "statistics.central-tendency" });
+    expect(app.getState()).toEqual({ ...start, generator: "statistics.central-tendency", format: "open" });
     expect(root.querySelector<HTMLSelectElement>("#gen")!.value).toBe("statistics.central-tendency");
     expect(root.querySelector<HTMLSelectElement>("#subtopic")!.value).toBe("central-tendency");
   });

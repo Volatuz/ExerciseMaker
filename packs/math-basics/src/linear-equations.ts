@@ -1,4 +1,4 @@
-import { defineExercise, pickRationalDistractors, rat, ratLatex, ratText, STANDARD_FORMATS } from "@exammaker/core";
+import { defineExercise, OPEN_FIRST, pickRationalDistractors, rat, ratLatex, ratText } from "@exammaker/core";
 import type { GeneratorContext, InstanceBody, RationalCandidate, Rational, Rng } from "@exammaker/core";
 import { type Expr, add, div, linear, mul, num, sub, term, toAscii, toLatex, variable } from "./expr.js";
 
@@ -192,7 +192,7 @@ export const linearEquations = defineExercise({
   description:
     "Solve a linear equation in one unknown. Level 0: two-step with natural numbers; level 1: negatives, parentheses, unknown on both sides; level 2: distribution plus unknowns on both sides, and fractions. Solutions are always integers.",
   levels: 3,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate: build,
 });
 
