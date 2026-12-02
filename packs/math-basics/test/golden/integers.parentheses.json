@@ -1,0 +1,2587 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L0/golden/1",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.place.2",
+      "params": {
+        "target": 64
+      }
+    },
+    "math": "6\\times 4+8\\times 2=64",
+    "params": {
+      "kind": "place",
+      "nums": [
+        6,
+        4,
+        8,
+        2
+      ],
+      "ops": "*+*",
+      "target": 64
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "(6 × 4 + 8) × 2",
+      "display": "(6 × 4 + 8) × 2",
+      "math": "\\left(6\\times 4+8\\right)\\times 2",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "6 × 4 + 8 × 2",
+        "math": "6\\times 4+8\\times 2",
+        "errorType": "paren-none"
+      },
+      {
+        "display": "6 × (4 + 8) × 2",
+        "math": "6\\times \\left(4+8\\right)\\times 2",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "6 × (4 + 8 × 2)",
+        "math": "6\\times \\left(4+8\\times 2\\right)",
+        "errorType": "paren-wrong-group"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      },
+      "paren-none": {
+        "key": "hint.paren-none"
+      },
+      "paren-wrong-group": {
+        "key": "hint.paren-wrong-group"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.try",
+          "params": {
+            "target": 64
+          }
+        },
+        "math": "\\left(6\\times 4+8\\right)\\times 2"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=32\\times 2"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=64"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L0/golden/2",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.place.2",
+      "params": {
+        "target": 108
+      }
+    },
+    "math": "2\\times 4+4\\times 9=108",
+    "params": {
+      "kind": "place",
+      "nums": [
+        2,
+        4,
+        4,
+        9
+      ],
+      "ops": "*+*",
+      "target": 108
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "(2 × 4 + 4) × 9",
+      "display": "(2 × 4 + 4) × 9",
+      "math": "\\left(2\\times 4+4\\right)\\times 9",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "2 × (4 + 4) × 9",
+        "math": "2\\times \\left(4+4\\right)\\times 9",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "(2 × 4) + 4 × 9",
+        "math": "\\left(2\\times 4\\right)+4\\times 9",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "2 × (4 + 4 × 9)",
+        "math": "2\\times \\left(4+4\\times 9\\right)",
+        "errorType": "paren-wrong-group"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      },
+      "paren-wrong-group": {
+        "key": "hint.paren-wrong-group"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.try",
+          "params": {
+            "target": 108
+          }
+        },
+        "math": "\\left(2\\times 4+4\\right)\\times 9"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=12\\times 9"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=108"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L0/golden/3",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.place.1",
+      "params": {
+        "target": 275
+      }
+    },
+    "math": "5\\times 2+9\\times 5=275",
+    "params": {
+      "kind": "place",
+      "nums": [
+        5,
+        2,
+        9,
+        5
+      ],
+      "ops": "*+*",
+      "target": 275
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "5 × (2 + 9) × 5",
+      "display": "5 × (2 + 9) × 5",
+      "math": "5\\times \\left(2+9\\right)\\times 5",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(5 × 2 + 9) × 5",
+        "math": "\\left(5\\times 2+9\\right)\\times 5",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "(5 × 2) + 9 × 5",
+        "math": "\\left(5\\times 2\\right)+9\\times 5",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "5 × (2 + 9 × 5)",
+        "math": "5\\times \\left(2+9\\times 5\\right)",
+        "errorType": "paren-wrong-group"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      },
+      "paren-wrong-group": {
+        "key": "hint.paren-wrong-group"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.try",
+          "params": {
+            "target": 275
+          }
+        },
+        "math": "5\\times \\left(2+9\\right)\\times 5"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=5\\times 11\\times 5"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=275"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L1/golden/1",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.place.1",
+      "params": {
+        "target": 132
+      }
+    },
+    "math": "12\\times 11-3-3=132",
+    "params": {
+      "kind": "place",
+      "nums": [
+        12,
+        11,
+        3,
+        3
+      ],
+      "ops": "*--",
+      "target": 132
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "12 × 11 − (3 − 3)",
+      "display": "12 × 11 − (3 − 3)",
+      "math": "12\\times 11-\\left(3-3\\right)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "12 × 11 − 3 − 3",
+        "math": "12\\times 11-3-3",
+        "errorType": "paren-none"
+      },
+      {
+        "display": "12 × (11 − 3) − 3",
+        "math": "12\\times \\left(11-3\\right)-3",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "12 × (11 − 3 − 3)",
+        "math": "12\\times \\left(11-3-3\\right)",
+        "errorType": "paren-wrong-group"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      },
+      "paren-none": {
+        "key": "hint.paren-none"
+      },
+      "paren-wrong-group": {
+        "key": "hint.paren-wrong-group"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.try",
+          "params": {
+            "target": 132
+          }
+        },
+        "math": "12\\times 11-\\left(3-3\\right)"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=12\\times 11-0"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=132"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L1/golden/2",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.place.2",
+      "params": {
+        "target": 34
+      }
+    },
+    "math": "6\\times 9-9+11=34",
+    "params": {
+      "kind": "place",
+      "nums": [
+        6,
+        9,
+        9,
+        11
+      ],
+      "ops": "*-+",
+      "target": 34
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "6 × 9 − (9 + 11)",
+      "display": "6 × 9 − (9 + 11)",
+      "math": "6\\times 9-\\left(9+11\\right)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(6 × 9 − 9) + 11",
+        "math": "\\left(6\\times 9-9\\right)+11",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "6 × (9 − 9) + 11",
+        "math": "6\\times \\left(9-9\\right)+11",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "6 × (9 − 9 + 11)",
+        "math": "6\\times \\left(9-9+11\\right)",
+        "errorType": "paren-wrong-group"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      },
+      "paren-wrong-group": {
+        "key": "hint.paren-wrong-group"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.try",
+          "params": {
+            "target": 34
+          }
+        },
+        "math": "6\\times 9-\\left(9+11\\right)"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=6\\times 9-20"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=34"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L1/golden/3",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.place.1",
+      "params": {
+        "target": 60
+      }
+    },
+    "math": "3\\times 11-3\\times 2=60",
+    "params": {
+      "kind": "place",
+      "nums": [
+        3,
+        11,
+        3,
+        2
+      ],
+      "ops": "*-*",
+      "target": 60
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "(3 × 11 − 3) × 2",
+      "display": "(3 × 11 − 3) × 2",
+      "math": "\\left(3\\times 11-3\\right)\\times 2",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "3 × 11 − 3 × 2",
+        "math": "3\\times 11-3\\times 2",
+        "errorType": "paren-none"
+      },
+      {
+        "display": "3 × (11 − 3 × 2)",
+        "math": "3\\times \\left(11-3\\times 2\\right)",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "3 × (11 − 3) × 2",
+        "math": "3\\times \\left(11-3\\right)\\times 2",
+        "errorType": "paren-wrong-group"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      },
+      "paren-none": {
+        "key": "hint.paren-none"
+      },
+      "paren-wrong-group": {
+        "key": "hint.paren-wrong-group"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.try",
+          "params": {
+            "target": 60
+          }
+        },
+        "math": "\\left(3\\times 11-3\\right)\\times 2"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=30\\times 2"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=60"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L2/golden/1",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.place.1",
+      "params": {
+        "target": 300
+      }
+    },
+    "math": "12\\times 20+10\\div 2=300",
+    "params": {
+      "kind": "place",
+      "nums": [
+        12,
+        20,
+        10,
+        2
+      ],
+      "ops": "*+/",
+      "target": 300
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "12 × (20 + 10 ÷ 2)",
+      "display": "12 × (20 + 10 ÷ 2)",
+      "math": "12\\times \\left(20+10\\div 2\\right)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "12 × 20 + 10 ÷ 2",
+        "math": "12\\times 20+10\\div 2",
+        "errorType": "paren-none"
+      },
+      {
+        "display": "12 × (20 + 10) ÷ 2",
+        "math": "12\\times \\left(20+10\\right)\\div 2",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "(12 × 20 + 10) ÷ 2",
+        "math": "\\left(12\\times 20+10\\right)\\div 2",
+        "errorType": "paren-wrong-group"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      },
+      "paren-none": {
+        "key": "hint.paren-none"
+      },
+      "paren-wrong-group": {
+        "key": "hint.paren-wrong-group"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.try",
+          "params": {
+            "target": 300
+          }
+        },
+        "math": "12\\times \\left(20+10\\div 2\\right)"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=12\\times 25"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=300"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L2/golden/2",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.place.3",
+      "params": {
+        "target": 72
+      }
+    },
+    "math": "6\\times 7+10\\div 2=72",
+    "params": {
+      "kind": "place",
+      "nums": [
+        6,
+        7,
+        10,
+        2
+      ],
+      "ops": "*+/",
+      "target": 72
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "6 × (7 + 10 ÷ 2)",
+      "display": "6 × (7 + 10 ÷ 2)",
+      "math": "6\\times \\left(7+10\\div 2\\right)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(6 × 7) + 10 ÷ 2",
+        "math": "\\left(6\\times 7\\right)+10\\div 2",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "6 × (7 + 10) ÷ 2",
+        "math": "6\\times \\left(7+10\\right)\\div 2",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "(6 × 7 + 10) ÷ 2",
+        "math": "\\left(6\\times 7+10\\right)\\div 2",
+        "errorType": "paren-wrong-group"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      },
+      "paren-wrong-group": {
+        "key": "hint.paren-wrong-group"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.try",
+          "params": {
+            "target": 72
+          }
+        },
+        "math": "6\\times \\left(7+10\\div 2\\right)"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=6\\times 12"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=72"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L2/golden/3",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.place.2",
+      "params": {
+        "target": 82
+      }
+    },
+    "math": "16\\times 10+4\\div 2=82",
+    "params": {
+      "kind": "place",
+      "nums": [
+        16,
+        10,
+        4,
+        2
+      ],
+      "ops": "*+/",
+      "target": 82
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "(16 × 10 + 4) ÷ 2",
+      "display": "(16 × 10 + 4) ÷ 2",
+      "math": "\\left(16\\times 10+4\\right)\\div 2",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(16 × 10) + 4 ÷ 2",
+        "math": "\\left(16\\times 10\\right)+4\\div 2",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "16 × (10 + 4) ÷ 2",
+        "math": "16\\times \\left(10+4\\right)\\div 2",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "16 × (10 + 4 ÷ 2)",
+        "math": "16\\times \\left(10+4\\div 2\\right)",
+        "errorType": "paren-wrong-group"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      },
+      "paren-wrong-group": {
+        "key": "hint.paren-wrong-group"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.try",
+          "params": {
+            "target": 82
+          }
+        },
+        "math": "\\left(16\\times 10+4\\right)\\div 2"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=164\\div 2"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=82"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L3/golden/1",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.place.2",
+      "params": {
+        "target": 434
+      }
+    },
+    "math": "2+2+14\\times 3\\times 9=434",
+    "params": {
+      "kind": "place",
+      "nums": [
+        2,
+        2,
+        14,
+        3,
+        9
+      ],
+      "ops": "++**",
+      "target": 434
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "2 + (2 + 14) × 3 × 9",
+      "display": "2 + (2 + 14) × 3 × 9",
+      "math": "2+\\left(2+14\\right)\\times 3\\times 9",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(2 + 2 + 14 × 3) × 9",
+        "math": "\\left(2+2+14\\times 3\\right)\\times 9",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "(2 + 2) + 14 × 3 × 9",
+        "math": "\\left(2+2\\right)+14\\times 3\\times 9",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "(2 + 2 + 14) × 3 × 9",
+        "math": "\\left(2+2+14\\right)\\times 3\\times 9",
+        "errorType": "paren-wrong-group"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      },
+      "paren-wrong-group": {
+        "key": "hint.paren-wrong-group"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.try",
+          "params": {
+            "target": 434
+          }
+        },
+        "math": "2+\\left(2+14\\right)\\times 3\\times 9"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=2+16\\times 3\\times 9"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=434"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L3/golden/2",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.place.3",
+      "params": {
+        "target": 273
+      }
+    },
+    "math": "10\\times 11+13+2+13=273",
+    "params": {
+      "kind": "place",
+      "nums": [
+        10,
+        11,
+        13,
+        2,
+        13
+      ],
+      "ops": "*+++",
+      "target": 273
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "10 × (11 + 13 + 2) + 13",
+      "display": "10 × (11 + 13 + 2) + 13",
+      "math": "10\\times \\left(11+13+2\\right)+13",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "10 × 11 + 13 + 2 + 13",
+        "math": "10\\times 11+13+2+13",
+        "errorType": "paren-none"
+      },
+      {
+        "display": "10 × (11 + 13) + 2 + 13",
+        "math": "10\\times \\left(11+13\\right)+2+13",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "10 × (11 + 13 + 2 + 13)",
+        "math": "10\\times \\left(11+13+2+13\\right)",
+        "errorType": "paren-wrong-group"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      },
+      "paren-none": {
+        "key": "hint.paren-none"
+      },
+      "paren-wrong-group": {
+        "key": "hint.paren-wrong-group"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.try",
+          "params": {
+            "target": 273
+          }
+        },
+        "math": "10\\times \\left(11+13+2\\right)+13"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=10\\times 26+13"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=273"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L3/golden/3",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.place.3",
+      "params": {
+        "target": 72
+      }
+    },
+    "math": "2\\times 2\\times 13-6+11=72",
+    "params": {
+      "kind": "place",
+      "nums": [
+        2,
+        2,
+        13,
+        6,
+        11
+      ],
+      "ops": "**-+",
+      "target": 72
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "2 × 2 × (13 − 6 + 11)",
+      "display": "2 × 2 × (13 − 6 + 11)",
+      "math": "2\\times 2\\times \\left(13-6+11\\right)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "2 × 2 × 13 − 6 + 11",
+        "math": "2\\times 2\\times 13-6+11",
+        "errorType": "paren-none"
+      },
+      {
+        "display": "2 × 2 × (13 − 6) + 11",
+        "math": "2\\times 2\\times \\left(13-6\\right)+11",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "2 × 2 × 13 − (6 + 11)",
+        "math": "2\\times 2\\times 13-\\left(6+11\\right)",
+        "errorType": "paren-wrong-group"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      },
+      "paren-none": {
+        "key": "hint.paren-none"
+      },
+      "paren-wrong-group": {
+        "key": "hint.paren-wrong-group"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.try",
+          "params": {
+            "target": 72
+          }
+        },
+        "math": "2\\times 2\\times \\left(13-6+11\\right)"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=2\\times 2\\times 18"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=72"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L4/golden/1",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.place.nested.1",
+      "params": {
+        "target": 94
+      }
+    },
+    "math": "10\\times 8+7\\times 8-6=94",
+    "params": {
+      "kind": "place",
+      "nums": [
+        10,
+        8,
+        7,
+        8,
+        6
+      ],
+      "ops": "*+*-",
+      "target": 94
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "10 × 8 + [7 × (8 − 6)]",
+      "display": "10 × 8 + [7 × (8 − 6)]",
+      "math": "10\\times 8+\\left[7\\times \\left(8-6\\right)\\right]",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "10 × 8 + 7 × 8 − 6",
+        "math": "10\\times 8+7\\times 8-6",
+        "errorType": "paren-none"
+      },
+      {
+        "display": "10 × [8 + 7 × (8 − 6)]",
+        "math": "10\\times \\left[8+7\\times \\left(8-6\\right)\\right]",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "10 × [(8 + 7) × 8] − 6",
+        "math": "10\\times \\left[\\left(8+7\\right)\\times 8\\right]-6",
+        "errorType": "paren-wrong-group"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      },
+      "paren-none": {
+        "key": "hint.paren-none"
+      },
+      "paren-wrong-group": {
+        "key": "hint.paren-wrong-group"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.try",
+          "params": {
+            "target": 94
+          }
+        },
+        "math": "10\\times 8+\\left[7\\times \\left(8-6\\right)\\right]"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=10\\times 8+\\left[7\\times 2\\right]"
+      },
+      {
+        "message": {
+          "key": "paren.step.outer"
+        },
+        "math": "=10\\times 8+14"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=94"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L4/golden/2",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.place.nested.2",
+      "params": {
+        "target": 954
+      }
+    },
+    "math": "8+9\\times 9+6\\times 6=954",
+    "params": {
+      "kind": "place",
+      "nums": [
+        8,
+        9,
+        9,
+        6,
+        6
+      ],
+      "ops": "+*+*",
+      "target": 954
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "[(8 + 9) × 9 + 6] × 6",
+      "display": "[(8 + 9) × 9 + 6] × 6",
+      "math": "\\left[\\left(8+9\\right)\\times 9+6\\right]\\times 6",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "8 + [(9 × 9) + 6 × 6]",
+        "math": "8+\\left[\\left(9\\times 9\\right)+6\\times 6\\right]",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "8 + 9 × [9 + (6 × 6)]",
+        "math": "8+9\\times \\left[9+\\left(6\\times 6\\right)\\right]",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "[8 + (9 × 9 + 6)] × 6",
+        "math": "\\left[8+\\left(9\\times 9+6\\right)\\right]\\times 6",
+        "errorType": "paren-wrong-group"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      },
+      "paren-wrong-group": {
+        "key": "hint.paren-wrong-group"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.try",
+          "params": {
+            "target": 954
+          }
+        },
+        "math": "\\left[\\left(8+9\\right)\\times 9+6\\right]\\times 6"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=\\left[17\\times 9+6\\right]\\times 6"
+      },
+      {
+        "message": {
+          "key": "paren.step.outer"
+        },
+        "math": "=159\\times 6"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=954"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L4/golden/3",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.place.nested.2",
+      "params": {
+        "target": 177
+      }
+    },
+    "math": "9+12\\times 7+5\\times 6=177",
+    "params": {
+      "kind": "place",
+      "nums": [
+        9,
+        12,
+        7,
+        5,
+        6
+      ],
+      "ops": "+*+*",
+      "target": 177
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "[(9 + 12) × 7] + 5 × 6",
+      "display": "[(9 + 12) × 7] + 5 × 6",
+      "math": "\\left[\\left(9+12\\right)\\times 7\\right]+5\\times 6",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "9 + 12 × 7 + 5 × 6",
+        "math": "9+12\\times 7+5\\times 6",
+        "errorType": "paren-none"
+      },
+      {
+        "display": "9 + 12 × [7 + (5 × 6)]",
+        "math": "9+12\\times \\left[7+\\left(5\\times 6\\right)\\right]",
+        "errorType": "paren-wrong-group"
+      },
+      {
+        "display": "9 + [(12 × 7 + 5) × 6]",
+        "math": "9+\\left[\\left(12\\times 7+5\\right)\\times 6\\right]",
+        "errorType": "paren-wrong-group"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      },
+      "paren-none": {
+        "key": "hint.paren-none"
+      },
+      "paren-wrong-group": {
+        "key": "hint.paren-wrong-group"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.try",
+          "params": {
+            "target": 177
+          }
+        },
+        "math": "\\left[\\left(9+12\\right)\\times 7\\right]+5\\times 6"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=\\left[21\\times 7\\right]+5\\times 6"
+      },
+      {
+        "message": {
+          "key": "paren.step.outer"
+        },
+        "math": "=147+5\\times 6"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=177"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L0/golden/1/open",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.max.2"
+    },
+    "math": "8\\times 9+2\\times 3",
+    "params": {
+      "kind": "largest",
+      "nums": [
+        8,
+        9,
+        2,
+        3
+      ],
+      "ops": "*+*"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 264,
+        "den": 1
+      },
+      "display": "264",
+      "math": "264",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "78",
+        "math": "78",
+        "errorType": "paren-not-largest"
+      },
+      {
+        "display": "222",
+        "math": "222",
+        "errorType": "paren-not-largest"
+      },
+      {
+        "display": "120",
+        "math": "120",
+        "errorType": "paren-not-largest"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren.max"
+      },
+      "paren-not-largest": {
+        "key": "hint.paren-not-largest"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.best"
+        },
+        "math": "8\\times \\left(9+2\\right)\\times 3"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=8\\times 11\\times 3"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=264"
+      },
+      {
+        "message": {
+          "key": "paren.step.none",
+          "params": {
+            "v": 78
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L1/golden/1/open",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.max.2"
+    },
+    "math": "8\\times 5-4+6",
+    "params": {
+      "kind": "largest",
+      "nums": [
+        8,
+        5,
+        4,
+        6
+      ],
+      "ops": "*-+"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 56,
+        "den": 1
+      },
+      "display": "56",
+      "math": "56",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "42",
+        "math": "42",
+        "errorType": "paren-not-largest"
+      },
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "paren-not-largest"
+      },
+      {
+        "display": "30",
+        "math": "30",
+        "errorType": "paren-not-largest"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren.max"
+      },
+      "paren-not-largest": {
+        "key": "hint.paren-not-largest"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.best"
+        },
+        "math": "8\\times \\left(5-4+6\\right)"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=8\\times 7"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=56"
+      },
+      {
+        "message": {
+          "key": "paren.step.none",
+          "params": {
+            "v": 42
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L2/golden/1/open",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.max.1"
+    },
+    "math": "2\\times 12+18\\div 3",
+    "params": {
+      "kind": "largest",
+      "nums": [
+        2,
+        12,
+        18,
+        3
+      ],
+      "ops": "*+/"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 36,
+        "den": 1
+      },
+      "display": "36",
+      "math": "36",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "30",
+        "math": "30",
+        "errorType": "paren-not-largest"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "paren-not-largest"
+      },
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "paren-not-largest"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren.max"
+      },
+      "paren-not-largest": {
+        "key": "hint.paren-not-largest"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.best"
+        },
+        "math": "2\\times \\left(12+18\\div 3\\right)"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=2\\times 18"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=36"
+      },
+      {
+        "message": {
+          "key": "paren.step.none",
+          "params": {
+            "v": 30
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L3/golden/1/open",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.max.1"
+    },
+    "math": "10+6+2\\times 11+14",
+    "params": {
+      "kind": "largest",
+      "nums": [
+        10,
+        6,
+        2,
+        11,
+        14
+      ],
+      "ops": "++*+"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 212,
+        "den": 1
+      },
+      "display": "212",
+      "math": "212",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "52",
+        "math": "52",
+        "errorType": "paren-not-largest"
+      },
+      {
+        "display": "66",
+        "math": "66",
+        "errorType": "paren-not-largest"
+      },
+      {
+        "display": "112",
+        "math": "112",
+        "errorType": "paren-not-largest"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren.max"
+      },
+      "paren-not-largest": {
+        "key": "hint.paren-not-largest"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.best"
+        },
+        "math": "\\left(10+6+2\\right)\\times 11+14"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=18\\times 11+14"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=212"
+      },
+      {
+        "message": {
+          "key": "paren.step.none",
+          "params": {
+            "v": 52
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L4/golden/1/open",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.max.nested.1"
+    },
+    "math": "4+2\\times 10-10\\div 2",
+    "params": {
+      "kind": "largest",
+      "nums": [
+        4,
+        2,
+        10,
+        10,
+        2
+      ],
+      "ops": "+*-/"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 55,
+        "den": 1
+      },
+      "display": "55",
+      "math": "55",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "paren-not-largest"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "paren-not-largest"
+      },
+      {
+        "display": "19",
+        "math": "19",
+        "errorType": "paren-not-largest"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.paren.max"
+      },
+      "paren-not-largest": {
+        "key": "hint.paren-not-largest"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.best"
+        },
+        "math": "\\left[\\left(4+2\\right)\\times 10\\right]-10\\div 2"
+      },
+      {
+        "message": {
+          "key": "paren.step.inner"
+        },
+        "math": "=\\left[6\\times 10\\right]-10\\div 2"
+      },
+      {
+        "message": {
+          "key": "paren.step.outer"
+        },
+        "math": "=60-10\\div 2"
+      },
+      {
+        "message": {
+          "key": "paren.step.rest"
+        },
+        "math": "=55"
+      },
+      {
+        "message": {
+          "key": "paren.step.none",
+          "params": {
+            "v": 19
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L0/golden/1/match",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "match",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.match.3"
+    },
+    "params": {
+      "kind": "match",
+      "nums": [
+        6,
+        4,
+        2,
+        3
+      ],
+      "ops": "*+*",
+      "groupings": [
+        "6 × (4 + 2 × 3)",
+        "6 × (4 + 2) × 3",
+        "(6 × 4 + 2) × 3"
+      ],
+      "results": [
+        78,
+        30,
+        60,
+        108
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "6 × (4 + 2 × 3)",
+          "math": "6\\times \\left(4+2\\times 3\\right)"
+        },
+        {
+          "display": "6 × (4 + 2) × 3",
+          "math": "6\\times \\left(4+2\\right)\\times 3"
+        },
+        {
+          "display": "(6 × 4 + 2) × 3",
+          "math": "\\left(6\\times 4+2\\right)\\times 3"
+        }
+      ],
+      "right": [
+        {
+          "display": "78",
+          "math": "78"
+        },
+        {
+          "display": "30",
+          "math": "30"
+        },
+        {
+          "display": "60",
+          "math": "60"
+        },
+        {
+          "display": "108",
+          "math": "108"
+        }
+      ],
+      "pairs": [
+        2,
+        3,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.pair"
+        },
+        "math": "6\\times \\left(4+2\\times 3\\right)=60"
+      },
+      {
+        "message": {
+          "key": "paren.step.pair"
+        },
+        "math": "6\\times \\left(4+2\\right)\\times 3=108"
+      },
+      {
+        "message": {
+          "key": "paren.step.pair"
+        },
+        "math": "\\left(6\\times 4+2\\right)\\times 3=78"
+      },
+      {
+        "message": {
+          "key": "paren.step.decoy"
+        },
+        "math": "6\\times 4+2\\times 3=30"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L1/golden/1/match",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "match",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.match.1"
+    },
+    "params": {
+      "kind": "match",
+      "nums": [
+        4,
+        9,
+        5,
+        6
+      ],
+      "ops": "*-+",
+      "groupings": [
+        "4 × 9 − (5 + 6)",
+        "4 × (9 − 5) + 6",
+        "4 × (9 − 5 + 6)"
+      ],
+      "results": [
+        40,
+        37,
+        22,
+        25
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "4 × 9 − (5 + 6)",
+          "math": "4\\times 9-\\left(5+6\\right)"
+        },
+        {
+          "display": "4 × (9 − 5) + 6",
+          "math": "4\\times \\left(9-5\\right)+6"
+        },
+        {
+          "display": "4 × (9 − 5 + 6)",
+          "math": "4\\times \\left(9-5+6\\right)"
+        }
+      ],
+      "right": [
+        {
+          "display": "40",
+          "math": "40"
+        },
+        {
+          "display": "37",
+          "math": "37"
+        },
+        {
+          "display": "22",
+          "math": "22"
+        },
+        {
+          "display": "25",
+          "math": "25"
+        }
+      ],
+      "pairs": [
+        3,
+        2,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.pair"
+        },
+        "math": "4\\times 9-\\left(5+6\\right)=25"
+      },
+      {
+        "message": {
+          "key": "paren.step.pair"
+        },
+        "math": "4\\times \\left(9-5\\right)+6=22"
+      },
+      {
+        "message": {
+          "key": "paren.step.pair"
+        },
+        "math": "4\\times \\left(9-5+6\\right)=40"
+      },
+      {
+        "message": {
+          "key": "paren.step.decoy"
+        },
+        "math": "4\\times 9-5+6=37"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L2/golden/1/match",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "match",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.match.3"
+    },
+    "params": {
+      "kind": "match",
+      "nums": [
+        15,
+        5,
+        9,
+        3
+      ],
+      "ops": "*+/",
+      "groupings": [
+        "(15 × 5 + 9) ÷ 3",
+        "15 × (5 + 9 ÷ 3)",
+        "15 × (5 + 9) ÷ 3"
+      ],
+      "results": [
+        70,
+        120,
+        78,
+        28
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "(15 × 5 + 9) ÷ 3",
+          "math": "\\left(15\\times 5+9\\right)\\div 3"
+        },
+        {
+          "display": "15 × (5 + 9 ÷ 3)",
+          "math": "15\\times \\left(5+9\\div 3\\right)"
+        },
+        {
+          "display": "15 × (5 + 9) ÷ 3",
+          "math": "15\\times \\left(5+9\\right)\\div 3"
+        }
+      ],
+      "right": [
+        {
+          "display": "70",
+          "math": "70"
+        },
+        {
+          "display": "120",
+          "math": "120"
+        },
+        {
+          "display": "78",
+          "math": "78"
+        },
+        {
+          "display": "28",
+          "math": "28"
+        }
+      ],
+      "pairs": [
+        3,
+        1,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.pair"
+        },
+        "math": "\\left(15\\times 5+9\\right)\\div 3=28"
+      },
+      {
+        "message": {
+          "key": "paren.step.pair"
+        },
+        "math": "15\\times \\left(5+9\\div 3\\right)=120"
+      },
+      {
+        "message": {
+          "key": "paren.step.pair"
+        },
+        "math": "15\\times \\left(5+9\\right)\\div 3=70"
+      },
+      {
+        "message": {
+          "key": "paren.step.decoy"
+        },
+        "math": "15\\times 5+9\\div 3=78"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L3/golden/1/match",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "match",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.match.1"
+    },
+    "params": {
+      "kind": "match",
+      "nums": [
+        10,
+        6,
+        2,
+        11,
+        14
+      ],
+      "ops": "++*+",
+      "groupings": [
+        "10 + 6 + 2 × (11 + 14)",
+        "(10 + 6 + 2) × 11 + 14",
+        "10 + (6 + 2) × 11 + 14"
+      ],
+      "results": [
+        112,
+        52,
+        66,
+        212
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "10 + 6 + 2 × (11 + 14)",
+          "math": "10+6+2\\times \\left(11+14\\right)"
+        },
+        {
+          "display": "(10 + 6 + 2) × 11 + 14",
+          "math": "\\left(10+6+2\\right)\\times 11+14"
+        },
+        {
+          "display": "10 + (6 + 2) × 11 + 14",
+          "math": "10+\\left(6+2\\right)\\times 11+14"
+        }
+      ],
+      "right": [
+        {
+          "display": "112",
+          "math": "112"
+        },
+        {
+          "display": "52",
+          "math": "52"
+        },
+        {
+          "display": "66",
+          "math": "66"
+        },
+        {
+          "display": "212",
+          "math": "212"
+        }
+      ],
+      "pairs": [
+        2,
+        3,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.pair"
+        },
+        "math": "10+6+2\\times \\left(11+14\\right)=66"
+      },
+      {
+        "message": {
+          "key": "paren.step.pair"
+        },
+        "math": "\\left(10+6+2\\right)\\times 11+14=212"
+      },
+      {
+        "message": {
+          "key": "paren.step.pair"
+        },
+        "math": "10+\\left(6+2\\right)\\times 11+14=112"
+      },
+      {
+        "message": {
+          "key": "paren.step.decoy"
+        },
+        "math": "10+6+2\\times 11+14=52"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.parentheses/L4/golden/1/match",
+    "generator": "integers.parentheses",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "match",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "natural-numbers",
+      "order-of-operations",
+      "parentheses",
+      "grouping-signs"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "US.CCSS.5.OA.A.1",
+      "US.CCSS.6.EE.A.2.C"
+    ],
+    "prompt": {
+      "key": "paren.match.nested.3"
+    },
+    "params": {
+      "kind": "match",
+      "nums": [
+        10,
+        7,
+        8,
+        10,
+        6
+      ],
+      "ops": "**+-",
+      "groupings": [
+        "10 × [(7 × 8 + 10) − 6]",
+        "[10 × (7 × 8 + 10)] − 6",
+        "10 × 7 × [(8 + 10) − 6]",
+        "[10 × 7 × (8 + 10)] − 6"
+      ],
+      "results": [
+        654,
+        840,
+        600,
+        1254,
+        564
+      ]
+    },
+    "answer": {
+      "kind": "match",
+      "left": [
+        {
+          "display": "10 × [(7 × 8 + 10) − 6]",
+          "math": "10\\times \\left[\\left(7\\times 8+10\\right)-6\\right]"
+        },
+        {
+          "display": "[10 × (7 × 8 + 10)] − 6",
+          "math": "\\left[10\\times \\left(7\\times 8+10\\right)\\right]-6"
+        },
+        {
+          "display": "10 × 7 × [(8 + 10) − 6]",
+          "math": "10\\times 7\\times \\left[\\left(8+10\\right)-6\\right]"
+        },
+        {
+          "display": "[10 × 7 × (8 + 10)] − 6",
+          "math": "\\left[10\\times 7\\times \\left(8+10\\right)\\right]-6"
+        }
+      ],
+      "right": [
+        {
+          "display": "654",
+          "math": "654"
+        },
+        {
+          "display": "840",
+          "math": "840"
+        },
+        {
+          "display": "600",
+          "math": "600"
+        },
+        {
+          "display": "1254",
+          "math": "1254"
+        },
+        {
+          "display": "564",
+          "math": "564"
+        }
+      ],
+      "pairs": [
+        2,
+        0,
+        1,
+        3
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.paren"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "paren.step.pair"
+        },
+        "math": "10\\times \\left[\\left(7\\times 8+10\\right)-6\\right]=600"
+      },
+      {
+        "message": {
+          "key": "paren.step.pair"
+        },
+        "math": "\\left[10\\times \\left(7\\times 8+10\\right)\\right]-6=654"
+      },
+      {
+        "message": {
+          "key": "paren.step.pair"
+        },
+        "math": "10\\times 7\\times \\left[\\left(8+10\\right)-6\\right]=840"
+      },
+      {
+        "message": {
+          "key": "paren.step.pair"
+        },
+        "math": "\\left[10\\times 7\\times \\left(8+10\\right)\\right]-6=1254"
+      },
+      {
+        "message": {
+          "key": "paren.step.decoy"
+        },
+        "math": "10\\times 7\\times 8+10-6=564"
+      }
+    ]
+  }
+]
