@@ -287,7 +287,7 @@ function matchPercents(rng: Rng, level: number): InstanceBody | null {
     distractors: [],
     hints: { general: { key: "hint.fp.f2p" } },
     solution: [
-      { message: { key: "fp.step.times100" } },
+      { message: { key: "fp.step.each" } },
       ...fs.map((f) => ({ message: { key: "fp.step.pair" }, math: `${ratLatex(f)}\\times 100=${decLatex(pctOf(f))}\\,\\%` })),
       { message: { key: "fp.step.decoy" }, math: `${decLatex(decoy)}\\,\\%` },
     ],
