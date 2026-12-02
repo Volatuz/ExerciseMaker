@@ -15,7 +15,7 @@ import {
 
 export const coreCases: Case[] = [
   { def: combinations, oracle: combinationsOracle, minDistinct: [12, 30, 150], kinds: { all: ["atleast", "context", "diagonals", "groups", "notation", "pairs", "unknown"] } },
-  { def: linearEquations, oracle: linearOracle, minDistinct: [300, 800, 800] },
+  { def: linearEquations, oracle: linearOracle, minDistinct: [300, 800, 800, 1200, 1500] },
   // Horizontal and vertical lines at level 2 only.
   { def: slopeTwoPoints, oracle: slopeOracle, minDistinct: [150, 400, 600], kindParam: "case", kinds: { 0: ["general"], 1: ["general"], 2: ["general", "horizontal", "vertical"] } },
   { def: geometricMean, oracle: geometricMeanOracle, minDistinct: [500, 1500, 1500] },

@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "algebra.linear-equations",
     "tags": [
@@ -108,7 +108,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "algebra.linear-equations",
     "tags": [
@@ -210,7 +210,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "algebra.linear-equations",
     "tags": [
@@ -312,7 +312,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "algebra.linear-equations",
     "tags": [
@@ -414,7 +414,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "algebra.linear-equations",
     "tags": [
@@ -516,7 +516,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "algebra.linear-equations",
     "tags": [
@@ -618,7 +618,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "algebra.linear-equations",
     "tags": [
@@ -720,7 +720,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "algebra.linear-equations",
     "tags": [
@@ -822,7 +822,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "algebra.linear-equations",
     "tags": [
@@ -912,6 +912,618 @@
           "params": {
             "v": "y",
             "value": 8
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "algebra.linear-equations/L3/golden/1/open",
+    "generator": "algebra.linear-equations",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.linear-equations",
+    "tags": [
+      "equations",
+      "linear",
+      "one-variable"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-REI.B.3",
+      "US.CCSS.8.EE.C.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.1",
+      "params": {
+        "v": "z"
+      }
+    },
+    "math": "8=\\frac{z}{4}+\\frac{z}{7}",
+    "params": {
+      "variable": "z",
+      "left": "8",
+      "right": "(z)/(4)+(z)/(7)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 224,
+        "den": 11
+      },
+      "display": "z = 224/11",
+      "math": "z=\\frac{224}{11}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "z = 88",
+        "math": "z=88",
+        "errorType": "forgot-to-multiply"
+      },
+      {
+        "display": "z = 224",
+        "math": "z=224",
+        "errorType": "forgot-to-divide"
+      },
+      {
+        "display": "z = −224/11",
+        "math": "z=-\\frac{224}{11}",
+        "errorType": "sign-error"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "forgot-to-multiply": {
+        "key": "hint.forgot-to-multiply"
+      },
+      "forgot-to-divide": {
+        "key": "hint.forgot-to-divide"
+      },
+      "sign-error": {
+        "key": "hint.sign-error"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "linear.step.simplify",
+          "params": {
+            "v": "z"
+          }
+        },
+        "math": "11z=224"
+      },
+      {
+        "message": {
+          "key": "linear.step.solve",
+          "params": {
+            "v": "z"
+          }
+        },
+        "math": "z=\\frac{224}{11}"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "z",
+            "value": "224/11"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "algebra.linear-equations/L3/golden/2/open",
+    "generator": "algebra.linear-equations",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.linear-equations",
+    "tags": [
+      "equations",
+      "linear",
+      "one-variable"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-REI.B.3",
+      "US.CCSS.8.EE.C.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.2",
+      "params": {
+        "v": "x"
+      }
+    },
+    "math": "7=\\frac{x}{3}+\\frac{x}{5}",
+    "params": {
+      "variable": "x",
+      "left": "7",
+      "right": "(x)/(3)+(x)/(5)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 105,
+        "den": 8
+      },
+      "display": "x = 105/8",
+      "math": "x=\\frac{105}{8}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "x = −105/8",
+        "math": "x=-\\frac{105}{8}",
+        "errorType": "sign-error"
+      },
+      {
+        "display": "x = 105",
+        "math": "x=105",
+        "errorType": "forgot-to-divide"
+      },
+      {
+        "display": "x = 56",
+        "math": "x=56",
+        "errorType": "forgot-to-multiply"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "sign-error": {
+        "key": "hint.sign-error"
+      },
+      "forgot-to-divide": {
+        "key": "hint.forgot-to-divide"
+      },
+      "forgot-to-multiply": {
+        "key": "hint.forgot-to-multiply"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "linear.step.simplify",
+          "params": {
+            "v": "x"
+          }
+        },
+        "math": "8x=105"
+      },
+      {
+        "message": {
+          "key": "linear.step.solve",
+          "params": {
+            "v": "x"
+          }
+        },
+        "math": "x=\\frac{105}{8}"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "x",
+            "value": "105/8"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "algebra.linear-equations/L3/golden/3/open",
+    "generator": "algebra.linear-equations",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.linear-equations",
+    "tags": [
+      "equations",
+      "linear",
+      "one-variable"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-REI.B.3",
+      "US.CCSS.8.EE.C.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.1",
+      "params": {
+        "v": "z"
+      }
+    },
+    "math": "-9z-73=6(z+10)-10",
+    "params": {
+      "variable": "z",
+      "left": "-9*z-73",
+      "right": "6*(z+10)-10"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -41,
+        "den": 5
+      },
+      "display": "z = −41/5",
+      "math": "z=-\\frac{41}{5}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "z = 41",
+        "math": "z=41",
+        "errorType": "added-coefficients"
+      },
+      {
+        "display": "z = −143/15",
+        "math": "z=-\\frac{143}{15}",
+        "errorType": "sign-error-on-term"
+      },
+      {
+        "display": "z = −73/15",
+        "math": "z=-\\frac{73}{15}",
+        "errorType": "forgot-to-distribute"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "added-coefficients": {
+        "key": "hint.added-coefficients"
+      },
+      "sign-error-on-term": {
+        "key": "hint.sign-error-on-term"
+      },
+      "forgot-to-distribute": {
+        "key": "hint.forgot-to-distribute"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "linear.step.simplify",
+          "params": {
+            "v": "z"
+          }
+        },
+        "math": "15z=-123"
+      },
+      {
+        "message": {
+          "key": "linear.step.solve",
+          "params": {
+            "v": "z"
+          }
+        },
+        "math": "z=-\\frac{41}{5}"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "z",
+            "value": "−41/5"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "algebra.linear-equations/L4/golden/1/open",
+    "generator": "algebra.linear-equations",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.linear-equations",
+    "tags": [
+      "equations",
+      "linear",
+      "one-variable"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-REI.B.3",
+      "US.CCSS.8.EE.C.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.1",
+      "params": {
+        "v": "n"
+      }
+    },
+    "math": "\\frac{n-10}{2}-\\frac{n-9}{6}=-8",
+    "params": {
+      "variable": "n",
+      "left": "(n-10)/(2)-(n-9)/(6)",
+      "right": "-8"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -27,
+        "den": 2
+      },
+      "display": "n = −27/2",
+      "math": "n=-\\frac{27}{2}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "n = 17/2",
+        "math": "n=\\frac{17}{2}",
+        "errorType": "forgot-to-multiply"
+      },
+      {
+        "display": "n = 27/2",
+        "math": "n=\\frac{27}{2}",
+        "errorType": "sign-error"
+      },
+      {
+        "display": "n = −27/4",
+        "math": "n=-\\frac{27}{4}",
+        "errorType": "added-coefficients"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "forgot-to-multiply": {
+        "key": "hint.forgot-to-multiply"
+      },
+      "sign-error": {
+        "key": "hint.sign-error"
+      },
+      "added-coefficients": {
+        "key": "hint.added-coefficients"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "linear.step.simplify",
+          "params": {
+            "v": "n"
+          }
+        },
+        "math": "4n=-54"
+      },
+      {
+        "message": {
+          "key": "linear.step.solve",
+          "params": {
+            "v": "n"
+          }
+        },
+        "math": "n=-\\frac{27}{2}"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "n",
+            "value": "−27/2"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "algebra.linear-equations/L4/golden/2/open",
+    "generator": "algebra.linear-equations",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.linear-equations",
+    "tags": [
+      "equations",
+      "linear",
+      "one-variable"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-REI.B.3",
+      "US.CCSS.8.EE.C.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.2",
+      "params": {
+        "v": "m"
+      }
+    },
+    "math": "1=\\frac{m+11}{2}-\\frac{m+10}{5}",
+    "params": {
+      "variable": "m",
+      "left": "1",
+      "right": "(m+11)/(2)-(m+10)/(5)"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -25,
+        "den": 3
+      },
+      "display": "m = −25/3",
+      "math": "m=-\\frac{25}{3}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "m = 25/3",
+        "math": "m=\\frac{25}{3}",
+        "errorType": "sign-error"
+      },
+      {
+        "display": "m = −25/7",
+        "math": "m=-\\frac{25}{7}",
+        "errorType": "added-coefficients"
+      },
+      {
+        "display": "m = −34/3",
+        "math": "m=-\\frac{34}{3}",
+        "errorType": "forgot-to-multiply"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "sign-error": {
+        "key": "hint.sign-error"
+      },
+      "added-coefficients": {
+        "key": "hint.added-coefficients"
+      },
+      "forgot-to-multiply": {
+        "key": "hint.forgot-to-multiply"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "linear.step.simplify",
+          "params": {
+            "v": "m"
+          }
+        },
+        "math": "3m=-25"
+      },
+      {
+        "message": {
+          "key": "linear.step.solve",
+          "params": {
+            "v": "m"
+          }
+        },
+        "math": "m=-\\frac{25}{3}"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "m",
+            "value": "−25/3"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "algebra.linear-equations/L4/golden/3/open",
+    "generator": "algebra.linear-equations",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.linear-equations",
+    "tags": [
+      "equations",
+      "linear",
+      "one-variable"
+    ],
+    "curriculum": [
+      "US.CCSS.HSA-REI.B.3",
+      "US.CCSS.8.EE.C.7"
+    ],
+    "prompt": {
+      "key": "linear.prompt.2",
+      "params": {
+        "v": "m"
+      }
+    },
+    "math": "\\frac{m-6}{2}-\\frac{m+6}{5}=3",
+    "params": {
+      "variable": "m",
+      "left": "(m-6)/(2)-(m+6)/(5)",
+      "right": "3"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 24,
+        "den": 1
+      },
+      "display": "m = 24",
+      "math": "m=24",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "m = 15",
+        "math": "m=15",
+        "errorType": "forgot-to-multiply"
+      },
+      {
+        "display": "m = 72/7",
+        "math": "m=\\frac{72}{7}",
+        "errorType": "added-coefficients"
+      },
+      {
+        "display": "m = −24",
+        "math": "m=-24",
+        "errorType": "sign-error"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.linear.general"
+      },
+      "forgot-to-multiply": {
+        "key": "hint.forgot-to-multiply"
+      },
+      "added-coefficients": {
+        "key": "hint.added-coefficients"
+      },
+      "sign-error": {
+        "key": "hint.sign-error"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "linear.step.simplify",
+          "params": {
+            "v": "m"
+          }
+        },
+        "math": "3m=72"
+      },
+      {
+        "message": {
+          "key": "linear.step.solve",
+          "params": {
+            "v": "m"
+          }
+        },
+        "math": "m=24"
+      },
+      {
+        "message": {
+          "key": "linear.step.check",
+          "params": {
+            "v": "m",
+            "value": 24
           }
         }
       }

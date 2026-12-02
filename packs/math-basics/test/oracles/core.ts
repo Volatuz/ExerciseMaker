@@ -137,10 +137,11 @@ export const linearOracle: Oracle = (inst) => {
   const slope = qsub(f1, f0);
   if (slope[0] === 0) return "equation is degenerate (no unique solution)";
   const root = qdiv(qsub(q(0), f0), slope);
-  if (root[1] !== 1) return `root ${root} is not an integer`;
+  // Integer solutions up to level 2; from level 3 on a fraction is allowed.
+  if (root[1] !== 1 && inst.level < 3) return `root ${root} is not an integer`;
   if (root[0] === 0) return "root is zero (degenerate)";
   if (inst.answer.kind !== "rational" || !qeq([inst.answer.value.num, inst.answer.value.den], root)) return `answer != recomputed root ${root}`;
-  if (!qeq(f(q(root[0])), q(0))) return "root does not satisfy the equation";
+  if (!qeq(f(root), q(0))) return "root does not satisfy the equation";
   for (const d of inst.distractors) {
     const val = parseQ(d.display.replace(/^\s*\w\s*=\s*/, ""));
     if (qeq(f(val), q(0))) return `distractor ${d.display} also solves the equation`;
