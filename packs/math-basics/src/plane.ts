@@ -110,11 +110,21 @@ export function triangle(rng: Rng, lo: number, hi: number, ok: (p: XY) => boolea
 
 export const VERTICES = ["A", "B", "C"] as const;
 
-/** Polygon plus labelled vertices, for a figure. */
+/**
+ * Polygon plus its vertices, each named by a letter placed just outside the polygon (away from its center), so
+ * the names never sit on a side.
+ */
 export function labelledShape(pts: XY[], names: readonly string[], role = "shape", dashed = false): FigureElement[] {
+  const cx = pts.reduce((s, p) => s + p[0], 0) / pts.length, cy = pts.reduce((s, p) => s + p[1], 0) / pts.length;
+  const dotRole = role === "shape" ? "default" : role;
   return [
     { type: "polygon", points: pts.map(P), role, ...(dashed && { dashed }) },
-    ...pts.map((p, i): FigureElement => ({ type: "point", at: P(p), label: names[i]!, role: role === "shape" ? "default" : role })),
+    ...pts.map((p): FigureElement => ({ type: "point", at: P(p), role: dotRole })),
+    ...pts.map((p, i): FigureElement => {
+      const dx = p[0] - cx, dy = p[1] - cy, len = Math.hypot(dx, dy) || 1;
+      const at = { x: Math.round((p[0] + (0.85 * dx) / len) * 100) / 100, y: Math.round((p[1] + (0.85 * dy) / len) * 100) / 100 };
+      return { type: "text", at, text: names[i]!, role: dotRole };
+    }),
   ];
 }
 

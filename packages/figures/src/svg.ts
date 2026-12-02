@@ -61,32 +61,33 @@ export function renderSvg(spec: FigureSpec, opts: RenderOptions = {}): string {
   const margin = 26;
   const v = spec.viewport;
   const plain = spec.kind === "plain";
+  // A plain figure keeps one scale on both axes, so circles stay round and angles keep their size, and takes the
+  // viewport's shape: `size` is its longer side.
+  let W = size, H = size;
   let sx = (size - 2 * margin) / (v.xMax - v.xMin);
   let sy = (size - 2 * margin) / (v.yMax - v.yMin);
-  // A plain figure keeps one scale on both axes, so circles stay round and angles keep their size.
-  let ox = 0, oy = 0;
   if (plain) {
     const s = Math.min(sx, sy);
-    ox = ((v.xMax - v.xMin) * (sx - s)) / 2;
-    oy = ((v.yMax - v.yMin) * (sy - s)) / 2;
     sx = sy = s;
+    W = Math.round((v.xMax - v.xMin) * s + 2 * margin);
+    H = Math.round((v.yMax - v.yMin) * s + 2 * margin);
   }
-  const X = (x: number) => margin + ox + (x - v.xMin) * sx;
-  const Y = (y: number) => size - margin - oy - (y - v.yMin) * sy;
+  const X = (x: number) => margin + (x - v.xMin) * sx;
+  const Y = (y: number) => H - margin - (y - v.yMin) * sy;
   if (opts.id !== undefined && !/^[A-Za-z0-9_-]+$/.test(opts.id)) throw new Error(`renderSvg: invalid id "${opts.id}"`);
   const clipId = opts.id === undefined ? "plot" : `plot-${opts.id}`;
   const color = (role?: string) => PALETTE[role ?? "default"] ?? PALETTE.default!;
 
   const out: string[] = [];
   out.push(
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif">`,
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif">`,
   );
   out.push(`<title>${esc(opts.title ?? (plain ? "Figure" : "Coordinate plane"))}</title>`);
-  out.push(`<rect width="${size}" height="${size}" fill="#ffffff"/>`);
+  out.push(`<rect width="${W}" height="${H}" fill="#ffffff"/>`);
   out.push(`<defs><clipPath id="${clipId}"><rect x="${f(X(v.xMin))}" y="${f(Y(v.yMax))}" width="${f(X(v.xMax) - X(v.xMin))}" height="${f(Y(v.yMin) - Y(v.yMax))}"/></clipPath></defs>`);
 
   if (!plain) drawPlane(spec, out, X, Y);
-  drawElements(spec, out, { X, Y, scale: sx, size, clipId, color });
+  drawElements(spec, out, { X, Y, scale: sx, size: W, clipId, color });
   out.push("</svg>");
   return `${out.join("\n")}\n`;
 }
@@ -220,13 +221,15 @@ function protractor(cx: number, cy: number, r: number): string {
     ticks.push(`<line x1="${f(cx + r * c)}" y1="${f(cy - r * s)}" x2="${f(cx + (r - len) * c)}" y2="${f(cy - (r - len) * s)}"/>`);
     if (d % 10 === 0) {
       const ro = r - 20, ri = r - 33;
+      // At 0 and 180 the numbers would sit on the base line: lift them a little.
+      const lift = d === 0 || d === 180 ? 6 : 0;
       // Outer numbers count from the left (180 - d); inner numbers count from the right (d).
-      labels.push(`<text x="${f(cx + ro * c)}" y="${f(cy - ro * s + 3)}" fill="#55627a">${180 - d}</text>`);
-      labels.push(`<text x="${f(cx + ri * c)}" y="${f(cy - ri * s + 3)}" fill="#1e5ac8">${d}</text>`);
+      labels.push(`<text x="${f(cx + ro * c)}" y="${f(cy - ro * s + 3 - lift)}" fill="#55627a">${180 - d}</text>`);
+      labels.push(`<text x="${f(cx + ri * c)}" y="${f(cy - ri * s + 3 - lift)}" fill="#1e5ac8">${d}</text>`);
     }
   }
   out.push(`<g stroke="#55627a" stroke-width="0.8">${ticks.join("")}</g>`);
-  out.push(`<g font-size="8" text-anchor="middle">${labels.join("")}</g>`);
+  out.push(`<g font-size="8.5" text-anchor="middle">${labels.join("")}</g>`);
   out.push(`<line x1="${f(cx - r)}" y1="${f(cy)}" x2="${f(cx + r)}" y2="${f(cy)}" stroke="#7a8aa6" stroke-width="1"/>`);
   out.push(`<circle cx="${f(cx)}" cy="${f(cy)}" r="2" fill="#55627a"/>`);
   return out.join("");

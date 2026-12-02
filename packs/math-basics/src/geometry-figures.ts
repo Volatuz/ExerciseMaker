@@ -420,7 +420,7 @@ export const polygonIdentify = defineExercise({
     const n = level === 0 ? rng.int(3, 7) : level === 1 ? rng.int(3, 8) : rng.int(5, 12);
     const regular = level === 0 || (level === 2 && rng.chance(0.5));
     const rot = rng.int(0, 359);
-    const pts = regular ? regularPolygon(n, 4.2, rot) : irregularConvex(rng, n, 4.4, { x: 0, y: 0 }, n > 8 ? 172 : 165);
+    const pts = regular ? regularPolygon(n, 4.2, rot) : irregularConvex(rng, n, 4.4, { x: 0, y: 0 }, n > 8 ? 168 : 158);
     if (!pts) return null;
     const reg = level === 2 ? regular : undefined;
     const answer = polygonItem(n, reg);
