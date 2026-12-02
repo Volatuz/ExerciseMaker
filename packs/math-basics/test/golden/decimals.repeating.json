@@ -1,0 +1,2458 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L0/golden/1/open",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.2"
+    },
+    "math": "0.\\overline{3}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "0.3̅",
+      "n": 1,
+      "d": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1,
+        "den": 3
+      },
+      "display": "1/3",
+      "math": "\\frac{1}{3}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "3/10",
+        "math": "\\frac{3}{10}",
+        "errorType": "rep-as-terminating"
+      },
+      {
+        "display": "3/9",
+        "math": "\\frac{3}{9}",
+        "errorType": "rep-not-simplified"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "rep-inverted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-as-terminating": {
+        "key": "hint.rep-as-terminating"
+      },
+      "rep-not-simplified": {
+        "key": "hint.rep-not-simplified"
+      },
+      "rep-inverted": {
+        "key": "hint.rep-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 0,
+            "r": 1
+          }
+        },
+        "math": "0.\\overline{3}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{3-0}{9}=\\frac{3}{9}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 3
+          }
+        },
+        "math": "\\frac{3}{9}=\\frac{1}{3}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L0/golden/2/open",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.2"
+    },
+    "math": "4.\\overline{6}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "4.6̅",
+      "n": 14,
+      "d": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 14,
+        "den": 3
+      },
+      "display": "14/3",
+      "math": "\\frac{14}{3}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "46/9",
+        "math": "\\frac{46}{9}",
+        "errorType": "rep-not-subtracted"
+      },
+      {
+        "display": "2/3",
+        "math": "\\frac{2}{3}",
+        "errorType": "rep-whole-dropped"
+      },
+      {
+        "display": "42/9",
+        "math": "\\frac{42}{9}",
+        "errorType": "rep-not-simplified"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-not-subtracted": {
+        "key": "hint.rep-not-subtracted"
+      },
+      "rep-whole-dropped": {
+        "key": "hint.rep-whole-dropped"
+      },
+      "rep-not-simplified": {
+        "key": "hint.rep-not-simplified"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 0,
+            "r": 1
+          }
+        },
+        "math": "4.\\overline{6}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{46-4}{9}=\\frac{42}{9}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 3
+          }
+        },
+        "math": "\\frac{42}{9}=\\frac{14}{3}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L0/golden/3/open",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.2"
+    },
+    "math": "1.\\overline{3}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "1.3̅",
+      "n": 4,
+      "d": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4,
+        "den": 3
+      },
+      "display": "4/3",
+      "math": "\\frac{4}{3}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "13/9",
+        "math": "\\frac{13}{9}",
+        "errorType": "rep-not-subtracted"
+      },
+      {
+        "display": "13/10",
+        "math": "\\frac{13}{10}",
+        "errorType": "rep-as-terminating"
+      },
+      {
+        "display": "12/9",
+        "math": "\\frac{12}{9}",
+        "errorType": "rep-not-simplified"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-not-subtracted": {
+        "key": "hint.rep-not-subtracted"
+      },
+      "rep-as-terminating": {
+        "key": "hint.rep-as-terminating"
+      },
+      "rep-not-simplified": {
+        "key": "hint.rep-not-simplified"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 0,
+            "r": 1
+          }
+        },
+        "math": "1.\\overline{3}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{13-1}{9}=\\frac{12}{9}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 3
+          }
+        },
+        "math": "\\frac{12}{9}=\\frac{4}{3}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L1/golden/1/open",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.2"
+    },
+    "math": "1.\\overline{81}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "1.8̅1̅",
+      "n": 20,
+      "d": 11
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 20,
+        "den": 11
+      },
+      "display": "20/11",
+      "math": "\\frac{20}{11}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "181/99",
+        "math": "\\frac{181}{99}",
+        "errorType": "rep-not-subtracted"
+      },
+      {
+        "display": "11/20",
+        "math": "\\frac{11}{20}",
+        "errorType": "rep-inverted"
+      },
+      {
+        "display": "181/100",
+        "math": "\\frac{181}{100}",
+        "errorType": "rep-as-terminating"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-not-subtracted": {
+        "key": "hint.rep-not-subtracted"
+      },
+      "rep-inverted": {
+        "key": "hint.rep-inverted"
+      },
+      "rep-as-terminating": {
+        "key": "hint.rep-as-terminating"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 0,
+            "r": 2
+          }
+        },
+        "math": "1.\\overline{81}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{181-1}{99}=\\frac{180}{99}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 9
+          }
+        },
+        "math": "\\frac{180}{99}=\\frac{20}{11}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L1/golden/2/open",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.2"
+    },
+    "math": "2.\\overline{60}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "2.6̅0̅",
+      "n": 86,
+      "d": 33
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 86,
+        "den": 33
+      },
+      "display": "86/33",
+      "math": "\\frac{86}{33}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "258/99",
+        "math": "\\frac{258}{99}",
+        "errorType": "rep-not-simplified"
+      },
+      {
+        "display": "260/99",
+        "math": "\\frac{260}{99}",
+        "errorType": "rep-not-subtracted"
+      },
+      {
+        "display": "33/86",
+        "math": "\\frac{33}{86}",
+        "errorType": "rep-inverted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-not-simplified": {
+        "key": "hint.rep-not-simplified"
+      },
+      "rep-not-subtracted": {
+        "key": "hint.rep-not-subtracted"
+      },
+      "rep-inverted": {
+        "key": "hint.rep-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 0,
+            "r": 2
+          }
+        },
+        "math": "2.\\overline{60}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{260-2}{99}=\\frac{258}{99}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 3
+          }
+        },
+        "math": "\\frac{258}{99}=\\frac{86}{33}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L1/golden/3/open",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.3"
+    },
+    "math": "3.\\overline{60}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "3.6̅0̅",
+      "n": 119,
+      "d": 33
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 119,
+        "den": 33
+      },
+      "display": "119/33",
+      "math": "\\frac{119}{33}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "20/33",
+        "math": "\\frac{20}{33}",
+        "errorType": "rep-whole-dropped"
+      },
+      {
+        "display": "33/119",
+        "math": "\\frac{33}{119}",
+        "errorType": "rep-inverted"
+      },
+      {
+        "display": "357/99",
+        "math": "\\frac{357}{99}",
+        "errorType": "rep-not-simplified"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-whole-dropped": {
+        "key": "hint.rep-whole-dropped"
+      },
+      "rep-inverted": {
+        "key": "hint.rep-inverted"
+      },
+      "rep-not-simplified": {
+        "key": "hint.rep-not-simplified"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 0,
+            "r": 2
+          }
+        },
+        "math": "3.\\overline{60}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{360-3}{99}=\\frac{357}{99}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 3
+          }
+        },
+        "math": "\\frac{357}{99}=\\frac{119}{33}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L2/golden/1/open",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.2"
+    },
+    "math": "2.0\\overline{5}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "2.05̅",
+      "n": 37,
+      "d": 18
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 37,
+        "den": 18
+      },
+      "display": "37/18",
+      "math": "\\frac{37}{18}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "41/20",
+        "math": "\\frac{41}{20}",
+        "errorType": "rep-as-terminating"
+      },
+      {
+        "display": "203/99",
+        "math": "\\frac{203}{99}",
+        "errorType": "rep-pure-formula"
+      },
+      {
+        "display": "1/18",
+        "math": "\\frac{1}{18}",
+        "errorType": "rep-whole-dropped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-as-terminating": {
+        "key": "hint.rep-as-terminating"
+      },
+      "rep-pure-formula": {
+        "key": "hint.rep-pure-formula"
+      },
+      "rep-whole-dropped": {
+        "key": "hint.rep-whole-dropped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 1,
+            "r": 1
+          }
+        },
+        "math": "2.0\\overline{5}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{205-20}{90}=\\frac{185}{90}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 5
+          }
+        },
+        "math": "\\frac{185}{90}=\\frac{37}{18}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L2/golden/2/open",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.1"
+    },
+    "math": "3.13\\overline{8}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "3.138̅",
+      "n": 113,
+      "d": 36
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 113,
+        "den": 36
+      },
+      "display": "113/36",
+      "math": "\\frac{113}{36}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "523/150",
+        "math": "\\frac{523}{150}",
+        "errorType": "rep-not-subtracted"
+      },
+      {
+        "display": "1045/333",
+        "math": "\\frac{1045}{333}",
+        "errorType": "rep-pure-formula"
+      },
+      {
+        "display": "2825/900",
+        "math": "\\frac{2825}{900}",
+        "errorType": "rep-not-simplified"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-not-subtracted": {
+        "key": "hint.rep-not-subtracted"
+      },
+      "rep-pure-formula": {
+        "key": "hint.rep-pure-formula"
+      },
+      "rep-not-simplified": {
+        "key": "hint.rep-not-simplified"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 2,
+            "r": 1
+          }
+        },
+        "math": "3.13\\overline{8}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{3138-313}{900}=\\frac{2825}{900}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 25
+          }
+        },
+        "math": "\\frac{2825}{900}=\\frac{113}{36}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L2/golden/3/open",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.2"
+    },
+    "math": "3.8\\overline{4}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "3.84̅",
+      "n": 173,
+      "d": 45
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 173,
+        "den": 45
+      },
+      "display": "173/45",
+      "math": "\\frac{173}{45}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "64/15",
+        "math": "\\frac{64}{15}",
+        "errorType": "rep-not-subtracted"
+      },
+      {
+        "display": "346/90",
+        "math": "\\frac{346}{90}",
+        "errorType": "rep-not-simplified"
+      },
+      {
+        "display": "38/45",
+        "math": "\\frac{38}{45}",
+        "errorType": "rep-whole-dropped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-not-subtracted": {
+        "key": "hint.rep-not-subtracted"
+      },
+      "rep-not-simplified": {
+        "key": "hint.rep-not-simplified"
+      },
+      "rep-whole-dropped": {
+        "key": "hint.rep-whole-dropped"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 1,
+            "r": 1
+          }
+        },
+        "math": "3.8\\overline{4}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{384-38}{90}=\\frac{346}{90}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 2
+          }
+        },
+        "math": "\\frac{346}{90}=\\frac{173}{45}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L3/golden/1/open",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.3"
+    },
+    "math": "3.\\overline{428571}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "3.4̅2̅8̅5̅7̅1̅",
+      "n": 24,
+      "d": 7
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 24,
+        "den": 7
+      },
+      "display": "24/7",
+      "math": "\\frac{24}{7}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "3/7",
+        "math": "\\frac{3}{7}",
+        "errorType": "rep-whole-dropped"
+      },
+      {
+        "display": "3428571/1000000",
+        "math": "\\frac{3428571}{1000000}",
+        "errorType": "rep-as-terminating"
+      },
+      {
+        "display": "1142857/333333",
+        "math": "\\frac{1142857}{333333}",
+        "errorType": "rep-not-subtracted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-whole-dropped": {
+        "key": "hint.rep-whole-dropped"
+      },
+      "rep-as-terminating": {
+        "key": "hint.rep-as-terminating"
+      },
+      "rep-not-subtracted": {
+        "key": "hint.rep-not-subtracted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 0,
+            "r": 6
+          }
+        },
+        "math": "3.\\overline{428571}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{3428571-3}{999999}=\\frac{3428568}{999999}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 142857
+          }
+        },
+        "math": "\\frac{3428568}{999999}=\\frac{24}{7}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L3/golden/2/open",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.2"
+    },
+    "math": "2.2\\overline{87}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "2.28̅7̅",
+      "n": 151,
+      "d": 66
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 151,
+        "den": 66
+      },
+      "display": "151/66",
+      "math": "\\frac{151}{66}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "2285/999",
+        "math": "\\frac{2285}{999}",
+        "errorType": "rep-pure-formula"
+      },
+      {
+        "display": "19/66",
+        "math": "\\frac{19}{66}",
+        "errorType": "rep-whole-dropped"
+      },
+      {
+        "display": "2265/990",
+        "math": "\\frac{2265}{990}",
+        "errorType": "rep-not-simplified"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-pure-formula": {
+        "key": "hint.rep-pure-formula"
+      },
+      "rep-whole-dropped": {
+        "key": "hint.rep-whole-dropped"
+      },
+      "rep-not-simplified": {
+        "key": "hint.rep-not-simplified"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 1,
+            "r": 2
+          }
+        },
+        "math": "2.2\\overline{87}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{2287-22}{990}=\\frac{2265}{990}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 15
+          }
+        },
+        "math": "\\frac{2265}{990}=\\frac{151}{66}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L3/golden/3/open",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.3"
+    },
+    "math": "4.4\\overline{36}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "4.43̅6̅",
+      "n": 244,
+      "d": 55
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 244,
+        "den": 55
+      },
+      "display": "244/55",
+      "math": "\\frac{244}{55}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "2218/495",
+        "math": "\\frac{2218}{495}",
+        "errorType": "rep-not-subtracted"
+      },
+      {
+        "display": "1109/250",
+        "math": "\\frac{1109}{250}",
+        "errorType": "rep-as-terminating"
+      },
+      {
+        "display": "4392/990",
+        "math": "\\frac{4392}{990}",
+        "errorType": "rep-not-simplified"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-not-subtracted": {
+        "key": "hint.rep-not-subtracted"
+      },
+      "rep-as-terminating": {
+        "key": "hint.rep-as-terminating"
+      },
+      "rep-not-simplified": {
+        "key": "hint.rep-not-simplified"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 1,
+            "r": 2
+          }
+        },
+        "math": "4.4\\overline{36}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{4436-44}{990}=\\frac{4392}{990}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 18
+          }
+        },
+        "math": "\\frac{4392}{990}=\\frac{244}{55}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L4/golden/1/open",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.1"
+    },
+    "math": "0.334\\overline{459}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "0.3344̅5̅9̅",
+      "n": 99,
+      "d": 296
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 99,
+        "den": 296
+      },
+      "display": "99/296",
+      "math": "\\frac{99}{296}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "334459/1000000",
+        "math": "\\frac{334459}{1000000}",
+        "errorType": "rep-as-terminating"
+      },
+      {
+        "display": "334459/999999",
+        "math": "\\frac{334459}{999999}",
+        "errorType": "rep-pure-formula"
+      },
+      {
+        "display": "334459/999000",
+        "math": "\\frac{334459}{999000}",
+        "errorType": "rep-not-subtracted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-as-terminating": {
+        "key": "hint.rep-as-terminating"
+      },
+      "rep-pure-formula": {
+        "key": "hint.rep-pure-formula"
+      },
+      "rep-not-subtracted": {
+        "key": "hint.rep-not-subtracted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 3,
+            "r": 3
+          }
+        },
+        "math": "0.334\\overline{459}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{334459-334}{999000}=\\frac{334125}{999000}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 3375
+          }
+        },
+        "math": "\\frac{334125}{999000}=\\frac{99}{296}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L4/golden/2/open",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.3"
+    },
+    "math": "9.9\\overline{180}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "9.91̅8̅0̅",
+      "n": 11009,
+      "d": 1110
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 11009,
+        "den": 1110
+      },
+      "display": "11009/1110",
+      "math": "\\frac{11009}{1110}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "1102/111",
+        "math": "\\frac{1102}{111}",
+        "errorType": "rep-not-subtracted"
+      },
+      {
+        "display": "4959/500",
+        "math": "\\frac{4959}{500}",
+        "errorType": "rep-as-terminating"
+      },
+      {
+        "display": "1110/11009",
+        "math": "\\frac{1110}{11009}",
+        "errorType": "rep-inverted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-not-subtracted": {
+        "key": "hint.rep-not-subtracted"
+      },
+      "rep-as-terminating": {
+        "key": "hint.rep-as-terminating"
+      },
+      "rep-inverted": {
+        "key": "hint.rep-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 1,
+            "r": 3
+          }
+        },
+        "math": "9.9\\overline{180}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{99180-99}{9990}=\\frac{99081}{9990}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 9
+          }
+        },
+        "math": "\\frac{99081}{9990}=\\frac{11009}{1110}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L4/golden/3/open",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.2"
+    },
+    "math": "7.88\\overline{963}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "7.889̅6̅3̅",
+      "n": 3503,
+      "d": 444
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3503,
+        "den": 444
+      },
+      "display": "3503/444",
+      "math": "\\frac{3503}{444}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "788175/99900",
+        "math": "\\frac{788175}{99900}",
+        "errorType": "rep-not-simplified"
+      },
+      {
+        "display": "788963/99900",
+        "math": "\\frac{788963}{99900}",
+        "errorType": "rep-not-subtracted"
+      },
+      {
+        "display": "788956/99999",
+        "math": "\\frac{788956}{99999}",
+        "errorType": "rep-pure-formula"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-not-simplified": {
+        "key": "hint.rep-not-simplified"
+      },
+      "rep-not-subtracted": {
+        "key": "hint.rep-not-subtracted"
+      },
+      "rep-pure-formula": {
+        "key": "hint.rep-pure-formula"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 2,
+            "r": 3
+          }
+        },
+        "math": "7.88\\overline{963}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{788963-788}{99900}=\\frac{788175}{99900}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 225
+          }
+        },
+        "math": "\\frac{788175}{99900}=\\frac{3503}{444}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L0/golden/1",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.f2d.1"
+    },
+    "math": "\\frac{1}{3}",
+    "params": {
+      "direction": "to-decimal",
+      "n": 1,
+      "d": 3
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "0.3̅",
+      "display": "0.3̅",
+      "math": "0.\\overline{3}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "0.3",
+        "math": "0.3",
+        "errorType": "rep-truncated"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "rep-inverted"
+      },
+      {
+        "display": "0.1̅",
+        "math": "0.\\overline{1}",
+        "errorType": "rep-numerator"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.f2d"
+      },
+      "rep-truncated": {
+        "key": "hint.rep-truncated"
+      },
+      "rep-inverted": {
+        "key": "hint.rep-inverted"
+      },
+      "rep-numerator": {
+        "key": "hint.rep-numerator"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.divide",
+          "params": {
+            "n": 1,
+            "d": 3
+          }
+        },
+        "math": "1\\div 3=0.\\overline{3}"
+      },
+      {
+        "message": {
+          "key": "rep.step.block",
+          "params": {
+            "block": "3"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L1/golden/1",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.3"
+    },
+    "math": "1.\\overline{81}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "1.8̅1̅",
+      "n": 20,
+      "d": 11
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 20,
+        "den": 11
+      },
+      "display": "20/11",
+      "math": "\\frac{20}{11}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "11/20",
+        "math": "\\frac{11}{20}",
+        "errorType": "rep-inverted"
+      },
+      {
+        "display": "9/11",
+        "math": "\\frac{9}{11}",
+        "errorType": "rep-whole-dropped"
+      },
+      {
+        "display": "181/100",
+        "math": "\\frac{181}{100}",
+        "errorType": "rep-as-terminating"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-inverted": {
+        "key": "hint.rep-inverted"
+      },
+      "rep-whole-dropped": {
+        "key": "hint.rep-whole-dropped"
+      },
+      "rep-as-terminating": {
+        "key": "hint.rep-as-terminating"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 0,
+            "r": 2
+          }
+        },
+        "math": "1.\\overline{81}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{181-1}{99}=\\frac{180}{99}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 9
+          }
+        },
+        "math": "\\frac{180}{99}=\\frac{20}{11}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L2/golden/1",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.2"
+    },
+    "math": "2.0\\overline{5}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "2.05̅",
+      "n": 37,
+      "d": 18
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 37,
+        "den": 18
+      },
+      "display": "37/18",
+      "math": "\\frac{37}{18}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "41/18",
+        "math": "\\frac{41}{18}",
+        "errorType": "rep-not-subtracted"
+      },
+      {
+        "display": "1/18",
+        "math": "\\frac{1}{18}",
+        "errorType": "rep-whole-dropped"
+      },
+      {
+        "display": "185/90",
+        "math": "\\frac{185}{90}",
+        "errorType": "rep-not-simplified"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-not-subtracted": {
+        "key": "hint.rep-not-subtracted"
+      },
+      "rep-whole-dropped": {
+        "key": "hint.rep-whole-dropped"
+      },
+      "rep-not-simplified": {
+        "key": "hint.rep-not-simplified"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 1,
+            "r": 1
+          }
+        },
+        "math": "2.0\\overline{5}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{205-20}{90}=\\frac{185}{90}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 5
+          }
+        },
+        "math": "\\frac{185}{90}=\\frac{37}{18}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L3/golden/1",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.1"
+    },
+    "math": "3.\\overline{428571}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "3.4̅2̅8̅5̅7̅1̅",
+      "n": 24,
+      "d": 7
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 24,
+        "den": 7
+      },
+      "display": "24/7",
+      "math": "\\frac{24}{7}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "3428568/999999",
+        "math": "\\frac{3428568}{999999}",
+        "errorType": "rep-not-simplified"
+      },
+      {
+        "display": "3428571/1000000",
+        "math": "\\frac{3428571}{1000000}",
+        "errorType": "rep-as-terminating"
+      },
+      {
+        "display": "1142857/333333",
+        "math": "\\frac{1142857}{333333}",
+        "errorType": "rep-not-subtracted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-not-simplified": {
+        "key": "hint.rep-not-simplified"
+      },
+      "rep-as-terminating": {
+        "key": "hint.rep-as-terminating"
+      },
+      "rep-not-subtracted": {
+        "key": "hint.rep-not-subtracted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 0,
+            "r": 6
+          }
+        },
+        "math": "3.\\overline{428571}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{3428571-3}{999999}=\\frac{3428568}{999999}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 142857
+          }
+        },
+        "math": "\\frac{3428568}{999999}=\\frac{24}{7}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L4/golden/1",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.f2d.3"
+    },
+    "math": "\\frac{99}{296}",
+    "params": {
+      "direction": "to-decimal",
+      "n": 99,
+      "d": 296
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "0.3344̅5̅9̅",
+      "display": "0.3344̅5̅9̅",
+      "math": "0.334\\overline{459}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "0.33445̅9̅",
+        "math": "0.3344\\overline{59}",
+        "errorType": "rep-period-shift"
+      },
+      {
+        "display": "0.9̅9̅",
+        "math": "0.\\overline{99}",
+        "errorType": "rep-numerator"
+      },
+      {
+        "display": "0.334459",
+        "math": "0.334459",
+        "errorType": "rep-truncated"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.f2d"
+      },
+      "rep-period-shift": {
+        "key": "hint.rep-period-shift"
+      },
+      "rep-numerator": {
+        "key": "hint.rep-numerator"
+      },
+      "rep-truncated": {
+        "key": "hint.rep-truncated"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.divide",
+          "params": {
+            "n": 99,
+            "d": 296
+          }
+        },
+        "math": "99\\div 296=0.334\\overline{459}"
+      },
+      {
+        "message": {
+          "key": "rep.step.block",
+          "params": {
+            "block": "459"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L0/golden/1/true-false",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.f2d.1"
+    },
+    "math": "\\frac{1}{3}",
+    "params": {
+      "direction": "to-decimal",
+      "n": 1,
+      "d": 3
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "0.3̅",
+      "display": "0.3̅",
+      "math": "0.\\overline{3}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "0.3",
+        "math": "0.3",
+        "errorType": "rep-truncated"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "rep-inverted"
+      },
+      {
+        "display": "0.1̅",
+        "math": "0.\\overline{1}",
+        "errorType": "rep-numerator"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.f2d"
+      },
+      "rep-truncated": {
+        "key": "hint.rep-truncated"
+      },
+      "rep-inverted": {
+        "key": "hint.rep-inverted"
+      },
+      "rep-numerator": {
+        "key": "hint.rep-numerator"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.divide",
+          "params": {
+            "n": 1,
+            "d": 3
+          }
+        },
+        "math": "1\\div 3=0.\\overline{3}"
+      },
+      {
+        "message": {
+          "key": "rep.step.block",
+          "params": {
+            "block": "3"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L1/golden/1/true-false",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.3"
+    },
+    "math": "1.\\overline{81}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "1.8̅1̅",
+      "n": 20,
+      "d": 11
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 20,
+        "den": 11
+      },
+      "display": "20/11",
+      "math": "\\frac{20}{11}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "11/20",
+        "math": "\\frac{11}{20}",
+        "errorType": "rep-inverted"
+      },
+      {
+        "display": "9/11",
+        "math": "\\frac{9}{11}",
+        "errorType": "rep-whole-dropped"
+      },
+      {
+        "display": "181/100",
+        "math": "\\frac{181}{100}",
+        "errorType": "rep-as-terminating"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-inverted": {
+        "key": "hint.rep-inverted"
+      },
+      "rep-whole-dropped": {
+        "key": "hint.rep-whole-dropped"
+      },
+      "rep-as-terminating": {
+        "key": "hint.rep-as-terminating"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 0,
+            "r": 2
+          }
+        },
+        "math": "1.\\overline{81}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{181-1}{99}=\\frac{180}{99}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 9
+          }
+        },
+        "math": "\\frac{180}{99}=\\frac{20}{11}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L2/golden/1/true-false",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.2"
+    },
+    "math": "2.0\\overline{5}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "2.05̅",
+      "n": 37,
+      "d": 18
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 37,
+        "den": 18
+      },
+      "display": "37/18",
+      "math": "\\frac{37}{18}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "41/18",
+        "math": "\\frac{41}{18}",
+        "errorType": "rep-not-subtracted"
+      },
+      {
+        "display": "1/18",
+        "math": "\\frac{1}{18}",
+        "errorType": "rep-whole-dropped"
+      },
+      {
+        "display": "185/90",
+        "math": "\\frac{185}{90}",
+        "errorType": "rep-not-simplified"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-not-subtracted": {
+        "key": "hint.rep-not-subtracted"
+      },
+      "rep-whole-dropped": {
+        "key": "hint.rep-whole-dropped"
+      },
+      "rep-not-simplified": {
+        "key": "hint.rep-not-simplified"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 1,
+            "r": 1
+          }
+        },
+        "math": "2.0\\overline{5}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{205-20}{90}=\\frac{185}{90}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 5
+          }
+        },
+        "math": "\\frac{185}{90}=\\frac{37}{18}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L3/golden/1/true-false",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.d2f.1"
+    },
+    "math": "3.\\overline{428571}",
+    "params": {
+      "direction": "to-fraction",
+      "decimal": "3.4̅2̅8̅5̅7̅1̅",
+      "n": 24,
+      "d": 7
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 24,
+        "den": 7
+      },
+      "display": "24/7",
+      "math": "\\frac{24}{7}",
+      "equivalence": "reduced"
+    },
+    "distractors": [
+      {
+        "display": "3428568/999999",
+        "math": "\\frac{3428568}{999999}",
+        "errorType": "rep-not-simplified"
+      },
+      {
+        "display": "3428571/1000000",
+        "math": "\\frac{3428571}{1000000}",
+        "errorType": "rep-as-terminating"
+      },
+      {
+        "display": "1142857/333333",
+        "math": "\\frac{1142857}{333333}",
+        "errorType": "rep-not-subtracted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.d2f"
+      },
+      "rep-not-simplified": {
+        "key": "hint.rep-not-simplified"
+      },
+      "rep-as-terminating": {
+        "key": "hint.rep-as-terminating"
+      },
+      "rep-not-subtracted": {
+        "key": "hint.rep-not-subtracted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.parts",
+          "params": {
+            "p": 0,
+            "r": 6
+          }
+        },
+        "math": "3.\\overline{428571}"
+      },
+      {
+        "message": {
+          "key": "rep.step.formula"
+        },
+        "math": "\\frac{3428571-3}{999999}=\\frac{3428568}{999999}"
+      },
+      {
+        "message": {
+          "key": "rep.step.simplify",
+          "params": {
+            "g": 142857
+          }
+        },
+        "math": "\\frac{3428568}{999999}=\\frac{24}{7}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.repeating/L4/golden/1/true-false",
+    "generator": "decimals.repeating",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "decimals",
+      "fractions",
+      "conversion",
+      "repeating-decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.2.D",
+      "US.CCSS.8.NS.A.1"
+    ],
+    "prompt": {
+      "key": "rep.f2d.3"
+    },
+    "math": "\\frac{99}{296}",
+    "params": {
+      "direction": "to-decimal",
+      "n": 99,
+      "d": 296
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "0.3344̅5̅9̅",
+      "display": "0.3344̅5̅9̅",
+      "math": "0.334\\overline{459}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "0.33445̅9̅",
+        "math": "0.3344\\overline{59}",
+        "errorType": "rep-period-shift"
+      },
+      {
+        "display": "0.9̅9̅",
+        "math": "0.\\overline{99}",
+        "errorType": "rep-numerator"
+      },
+      {
+        "display": "0.334459",
+        "math": "0.334459",
+        "errorType": "rep-truncated"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rep.f2d"
+      },
+      "rep-period-shift": {
+        "key": "hint.rep-period-shift"
+      },
+      "rep-numerator": {
+        "key": "hint.rep-numerator"
+      },
+      "rep-truncated": {
+        "key": "hint.rep-truncated"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rep.step.divide",
+          "params": {
+            "n": 99,
+            "d": 296
+          }
+        },
+        "math": "99\\div 296=0.334\\overline{459}"
+      },
+      {
+        "message": {
+          "key": "rep.step.block",
+          "params": {
+            "block": "459"
+          }
+        }
+      }
+    ]
+  }
+]
