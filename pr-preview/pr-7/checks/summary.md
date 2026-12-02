@@ -1,6 +1,6 @@
 ### ✅ All browser checks passed: 12 changed or new exercises × their levels and answer types × 2 languages (374 views).
 
-42 unchanged exercises not re-checked: same output as commit 481293c, where they were checked (12 exercise(s) changed or new since 481293c).
+42 unchanged exercises not re-checked: same output as commit f32b1c0, where they were checked (12 exercise(s) changed or new since f32b1c0).
 
 <details><summary>Not re-checked (42)</summary>
 
