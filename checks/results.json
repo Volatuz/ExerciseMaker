@@ -4,60 +4,6 @@
   "rows": [
     {
       "id": "integers.add-subtract",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Work out the result:",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "integers.add-subtract",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Find the value of the expression:",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "integers.add-subtract",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Calculate:",
-      "tries": 3,
-      "steps": 3
-    },
-    {
-      "id": "integers.add-subtract",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Resuelve la operación:",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "integers.add-subtract",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Halla el valor de la expresión:",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "integers.add-subtract",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Calcula:",
-      "tries": 3,
-      "steps": 3
-    },
-    {
-      "id": "integers.add-subtract",
       "format": "open",
       "locale": "en",
       "level": "0",
@@ -112,6 +58,60 @@
     },
     {
       "id": "integers.add-subtract",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Work out the result:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "integers.add-subtract",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the value of the expression:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.add-subtract",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Calculate:",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "integers.add-subtract",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Resuelve la operación:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "integers.add-subtract",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.add-subtract",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Calcula:",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "integers.add-subtract",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -166,6 +166,60 @@
     },
     {
       "id": "integers.multiply-divide",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Evaluate the expression below.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "integers.multiply-divide",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Evaluate the expression below.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "integers.multiply-divide",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Find the value of the expression:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "integers.multiply-divide",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "integers.multiply-divide",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "integers.multiply-divide",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "integers.multiply-divide",
       "format": "choice",
       "locale": "en",
       "level": "0",
@@ -220,60 +274,6 @@
     },
     {
       "id": "integers.multiply-divide",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Evaluate the expression below.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "integers.multiply-divide",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Evaluate the expression below.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "integers.multiply-divide",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Find the value of the expression:",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "integers.multiply-divide",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Evalúa la siguiente expresión.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "integers.multiply-divide",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Evalúa la siguiente expresión.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "integers.multiply-divide",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Halla el valor de la expresión:",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "integers.multiply-divide",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -325,60 +325,6 @@
       "prompt": "Halla el valor de la expresión:",
       "tries": 1,
       "steps": 3
-    },
-    {
-      "id": "integers.order-of-operations",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Find the value of the expression:",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "integers.order-of-operations",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Find the value of the expression:",
-      "tries": 4,
-      "steps": 3
-    },
-    {
-      "id": "integers.order-of-operations",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Work out the result:",
-      "tries": 1,
-      "steps": 4
-    },
-    {
-      "id": "integers.order-of-operations",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Halla el valor de la expresión:",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "integers.order-of-operations",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Halla el valor de la expresión:",
-      "tries": 4,
-      "steps": 3
-    },
-    {
-      "id": "integers.order-of-operations",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Resuelve la operación:",
-      "tries": 1,
-      "steps": 4
     },
     {
       "id": "integers.order-of-operations",
@@ -436,6 +382,60 @@
     },
     {
       "id": "integers.order-of-operations",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Find the value of the expression:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.order-of-operations",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the value of the expression:",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "integers.order-of-operations",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Work out the result:",
+      "tries": 1,
+      "steps": 4
+    },
+    {
+      "id": "integers.order-of-operations",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.order-of-operations",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "integers.order-of-operations",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Resuelve la operación:",
+      "tries": 1,
+      "steps": 4
+    },
+    {
+      "id": "integers.order-of-operations",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -487,168 +487,6 @@
       "prompt": "Resuelve la operación:",
       "tries": 2,
       "steps": 4
-    },
-    {
-      "id": "integers.compare",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Find the smallest number in the list: 8, 6, −7, −4.",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "integers.compare",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Of the numbers −24, −52, −35, 13, which one is greatest?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "integers.compare",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Order the numbers −28, 48, −90, 77, 83 from least to greatest. Which number is in position 2?",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "integers.compare",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Encuentra el número más pequeño de la lista: 8, 6, −7, −4.",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "integers.compare",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "De los números −24, −52, −35, 13, ¿cuál es el mayor?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "integers.compare",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Ordena los números −28, 48, −90, 77, 83 de menor a mayor. ¿Qué número queda en la posición 2?",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "integers.compare",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Find the smallest number in the list: 8, 6, −7, −4.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "integers.compare",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Of the numbers −24, −52, −35, 13, which one is greatest?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "integers.compare",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Order the numbers −28, 48, −90, 77, 83 from least to greatest. Which number is in position 2?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "integers.compare",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Encuentra el número más pequeño de la lista: 8, 6, −7, −4.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "integers.compare",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "De los números −24, −52, −35, 13, ¿cuál es el mayor?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "integers.compare",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Ordena los números −28, 48, −90, 77, 83 de menor a mayor. ¿Qué número queda en la posición 2?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "integers.compare",
-      "format": "true-false",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Find the smallest number in the list: 8, 6, −7, −4.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "integers.compare",
-      "format": "true-false",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Of the numbers −24, −52, −35, 13, which one is greatest?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "integers.compare",
-      "format": "true-false",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Order the numbers −28, 48, −90, 77, 83 from least to greatest. Which number is in position 2?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "integers.compare",
-      "format": "true-false",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Encuentra el número más pequeño de la lista: 8, 6, −7, −4.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "integers.compare",
-      "format": "true-false",
-      "locale": "es",
-      "level": "1",
-      "prompt": "De los números −24, −52, −35, 13, ¿cuál es el mayor?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "integers.compare",
-      "format": "true-false",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Ordena los números −28, 48, −90, 77, 83 de menor a mayor. ¿Qué número queda en la posición 2?",
-      "tries": 2,
-      "steps": 2
     },
     {
       "id": "integers.compare",
@@ -705,6 +543,222 @@
       "steps": 6
     },
     {
+      "id": "integers.compare",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Find the smallest number in the list: 8, 6, −7, −4.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Of the numbers −24, −52, −35, 13, which one is greatest?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Order the numbers −28, 48, −90, 77, 83 from least to greatest. Which number is in position 2?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Encuentra el número más pequeño de la lista: 8, 6, −7, −4.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "De los números −24, −52, −35, 13, ¿cuál es el mayor?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Ordena los números −28, 48, −90, 77, 83 de menor a mayor. ¿Qué número queda en la posición 2?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Find the smallest number in the list: 8, 6, −7, −4.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Of the numbers −24, −52, −35, 13, which one is greatest?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Order the numbers −28, 48, −90, 77, 83 from least to greatest. Which number is in position 2?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Encuentra el número más pequeño de la lista: 8, 6, −7, −4.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "De los números −24, −52, −35, 13, ¿cuál es el mayor?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Ordena los números −28, 48, −90, 77, 83 de menor a mayor. ¿Qué número queda en la posición 2?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Find the smallest number in the list: 8, 6, −7, −4.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Of the numbers −24, −52, −35, 13, which one is greatest?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Order the numbers −28, 48, −90, 77, 83 from least to greatest. Which number is in position 2?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Encuentra el número más pequeño de la lista: 8, 6, −7, −4.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "De los números −24, −52, −35, 13, ¿cuál es el mayor?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "integers.compare",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Ordena los números −28, 48, −90, 77, 83 de menor a mayor. ¿Qué número queda en la posición 2?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.absolute-value",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Evaluate the expression below.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.absolute-value",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Work out the result:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "integers.absolute-value",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Calculate:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.absolute-value",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.absolute-value",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Resuelve la operación:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "integers.absolute-value",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Calcula:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
       "id": "integers.absolute-value",
       "format": "choice",
       "locale": "en",
@@ -756,60 +810,6 @@
       "level": "2",
       "prompt": "Calcula:",
       "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "integers.absolute-value",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Evaluate the expression below.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "integers.absolute-value",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Work out the result:",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "integers.absolute-value",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Calculate:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "integers.absolute-value",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Evalúa la siguiente expresión.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "integers.absolute-value",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Resuelve la operación:",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "integers.absolute-value",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Calcula:",
-      "tries": 2,
       "steps": 2
     },
     {
@@ -1210,6 +1210,60 @@
     },
     {
       "id": "integers.powers",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Evaluate the expression below.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.powers",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Calculate:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.powers",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Work out the result:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.powers",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.powers",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Calcula:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.powers",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Resuelve la operación:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.powers",
       "format": "choice",
       "locale": "en",
       "level": "0",
@@ -1264,60 +1318,6 @@
     },
     {
       "id": "integers.powers",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Evaluate the expression below.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "integers.powers",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Calculate:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "integers.powers",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Work out the result:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "integers.powers",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Evalúa la siguiente expresión.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "integers.powers",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Calcula:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "integers.powers",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Resuelve la operación:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "integers.powers",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -1368,6 +1368,114 @@
       "level": "2",
       "prompt": "Resuelve la operación:",
       "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "integers.powers",
+      "format": "match",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Work out each power and join it to its value. One of the values matches none of them.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "integers.powers",
+      "format": "match",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Match each power with its value. One value is left over.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "integers.powers",
+      "format": "match",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Work out each power and join it to its value. One of the values matches none of them.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "integers.powers",
+      "format": "match",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Calcula cada potencia y únela con su valor. Uno de los valores no corresponde a ninguna.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "integers.powers",
+      "format": "match",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Une cada potencia con su valor. Sobra un valor.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "integers.powers",
+      "format": "match",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Calcula cada potencia y únela con su valor. Uno de los valores no corresponde a ninguna.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "integers.roots",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Work out the result:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.roots",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Calculate:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.roots",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Work out the result:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "integers.roots",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Resuelve la operación:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.roots",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Calcula:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.roots",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Resuelve la operación:",
+      "tries": 2,
       "steps": 2
     },
     {
@@ -1426,60 +1534,6 @@
     },
     {
       "id": "integers.roots",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Work out the result:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "integers.roots",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Calculate:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "integers.roots",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Work out the result:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "integers.roots",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Resuelve la operación:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "integers.roots",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Calcula:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "integers.roots",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Resuelve la operación:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "integers.roots",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -1531,6 +1585,60 @@
       "prompt": "Resuelve la operación:",
       "tries": 2,
       "steps": 2
+    },
+    {
+      "id": "integers.logarithms",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Calculate:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.logarithms",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Evaluate the expression below.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.logarithms",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Evaluate the expression below.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.logarithms",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Calcula:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.logarithms",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "integers.logarithms",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 2,
+      "steps": 1
     },
     {
       "id": "integers.logarithms",
@@ -1588,60 +1696,6 @@
     },
     {
       "id": "integers.logarithms",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Calculate:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "integers.logarithms",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Evaluate the expression below.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "integers.logarithms",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Evaluate the expression below.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "integers.logarithms",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Calcula:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "integers.logarithms",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Evalúa la siguiente expresión.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "integers.logarithms",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Evalúa la siguiente expresión.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "integers.logarithms",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -1693,168 +1747,6 @@
       "prompt": "Evalúa la siguiente expresión.",
       "tries": 1,
       "steps": 1
-    },
-    {
-      "id": "fractions.equivalent",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Complete the equivalent fraction:",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "fractions.equivalent",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Which number goes in the box?",
-      "tries": 4,
-      "steps": 1
-    },
-    {
-      "id": "fractions.equivalent",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Which number goes in the box?",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "fractions.equivalent",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Completa la fracción equivalente:",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "fractions.equivalent",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Qué número va en el recuadro?",
-      "tries": 4,
-      "steps": 1
-    },
-    {
-      "id": "fractions.equivalent",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Qué número va en el recuadro?",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "fractions.equivalent",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Complete the equivalent fraction:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "fractions.equivalent",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Which number goes in the box?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "fractions.equivalent",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Which number goes in the box?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.equivalent",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Completa la fracción equivalente:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "fractions.equivalent",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Qué número va en el recuadro?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "fractions.equivalent",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Qué número va en el recuadro?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.equivalent",
-      "format": "true-false",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Complete the equivalent fraction:",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "fractions.equivalent",
-      "format": "true-false",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Which number goes in the box?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "fractions.equivalent",
-      "format": "true-false",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Which number goes in the box?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "fractions.equivalent",
-      "format": "true-false",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Completa la fracción equivalente:",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "fractions.equivalent",
-      "format": "true-false",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Qué número va en el recuadro?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "fractions.equivalent",
-      "format": "true-false",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Qué número va en el recuadro?",
-      "tries": 1,
-      "steps": 2
     },
     {
       "id": "fractions.equivalent",
@@ -1911,328 +1803,382 @@
       "steps": 6
     },
     {
-      "id": "fractions.simplify",
+      "id": "fractions.equivalent",
       "format": "choice",
       "locale": "en",
       "level": "0",
-      "prompt": "Simplify the fraction to lowest terms.",
+      "prompt": "Complete the equivalent fraction:",
       "tries": 1,
-      "steps": 2
+      "steps": 1
     },
     {
-      "id": "fractions.simplify",
+      "id": "fractions.equivalent",
       "format": "choice",
       "locale": "en",
       "level": "1",
-      "prompt": "Reduce the fraction as much as possible:",
-      "tries": 2,
-      "steps": 2
+      "prompt": "Which number goes in the box?",
+      "tries": 4,
+      "steps": 1
     },
     {
-      "id": "fractions.simplify",
+      "id": "fractions.equivalent",
       "format": "choice",
       "locale": "en",
       "level": "2",
-      "prompt": "Simplify the fraction to lowest terms.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.simplify",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Simplifica la fracción hasta su mínima expresión.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "fractions.simplify",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Reduce la fracción todo lo posible:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.simplify",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Simplifica la fracción hasta su mínima expresión.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.simplify",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Simplify the fraction to lowest terms.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.simplify",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Reduce the fraction as much as possible:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.simplify",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Simplify the fraction to lowest terms.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.simplify",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Simplifica la fracción hasta su mínima expresión.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.simplify",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Reduce la fracción todo lo posible:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.simplify",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Simplifica la fracción hasta su mínima expresión.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.simplify",
-      "format": "true-false",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Simplify the fraction to lowest terms.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.simplify",
-      "format": "true-false",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Reduce the fraction as much as possible:",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "fractions.simplify",
-      "format": "true-false",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Simplify the fraction to lowest terms.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.simplify",
-      "format": "true-false",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Simplifica la fracción hasta su mínima expresión.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.simplify",
-      "format": "true-false",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Reduce la fracción todo lo posible:",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "fractions.simplify",
-      "format": "true-false",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Simplifica la fracción hasta su mínima expresión.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.compare",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Which of these fractions is the greatest? 1/6, 1/5, 1/10, 1/8",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "fractions.compare",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Of the fractions 1/2, 1/11, 2/11, 7/11, which one has the least value?",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "fractions.compare",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Of the fractions −3/2, 10/7, 7/12, 3/4, which one has the least value?",
+      "prompt": "Which number goes in the box?",
       "tries": 3,
-      "steps": 3
+      "steps": 2
     },
     {
-      "id": "fractions.compare",
+      "id": "fractions.equivalent",
       "format": "choice",
       "locale": "es",
       "level": "0",
-      "prompt": "¿Cuál de estas fracciones es la mayor? 1/6, 1/5, 1/10, 1/8",
-      "tries": 2,
-      "steps": 3
+      "prompt": "Completa la fracción equivalente:",
+      "tries": 1,
+      "steps": 1
     },
     {
-      "id": "fractions.compare",
+      "id": "fractions.equivalent",
       "format": "choice",
       "locale": "es",
       "level": "1",
-      "prompt": "De las fracciones 1/2, 1/11, 2/11, 7/11, ¿cuál tiene el menor valor?",
-      "tries": 2,
-      "steps": 3
+      "prompt": "¿Qué número va en el recuadro?",
+      "tries": 4,
+      "steps": 1
     },
     {
-      "id": "fractions.compare",
+      "id": "fractions.equivalent",
       "format": "choice",
       "locale": "es",
       "level": "2",
-      "prompt": "De las fracciones −3/2, 10/7, 7/12, 3/4, ¿cuál tiene el menor valor?",
+      "prompt": "¿Qué número va en el recuadro?",
       "tries": 3,
-      "steps": 3
+      "steps": 2
     },
     {
-      "id": "fractions.compare",
+      "id": "fractions.equivalent",
       "format": "open",
       "locale": "en",
       "level": "0",
-      "prompt": "Which of these fractions is the greatest? 1/6, 1/5, 1/10, 1/8",
+      "prompt": "Complete the equivalent fraction:",
       "tries": 2,
-      "steps": 3
+      "steps": 1
     },
     {
-      "id": "fractions.compare",
+      "id": "fractions.equivalent",
       "format": "open",
       "locale": "en",
       "level": "1",
-      "prompt": "Of the fractions 1/2, 1/11, 2/11, 7/11, which one has the least value?",
+      "prompt": "Which number goes in the box?",
       "tries": 2,
-      "steps": 3
+      "steps": 1
     },
     {
-      "id": "fractions.compare",
+      "id": "fractions.equivalent",
       "format": "open",
       "locale": "en",
       "level": "2",
-      "prompt": "Of the fractions −3/2, 10/7, 7/12, 3/4, which one has the least value?",
+      "prompt": "Which number goes in the box?",
       "tries": 2,
-      "steps": 3
+      "steps": 2
     },
     {
-      "id": "fractions.compare",
+      "id": "fractions.equivalent",
       "format": "open",
       "locale": "es",
       "level": "0",
-      "prompt": "¿Cuál de estas fracciones es la mayor? 1/6, 1/5, 1/10, 1/8",
+      "prompt": "Completa la fracción equivalente:",
       "tries": 2,
-      "steps": 3
+      "steps": 1
     },
     {
-      "id": "fractions.compare",
+      "id": "fractions.equivalent",
       "format": "open",
       "locale": "es",
       "level": "1",
-      "prompt": "De las fracciones 1/2, 1/11, 2/11, 7/11, ¿cuál tiene el menor valor?",
+      "prompt": "¿Qué número va en el recuadro?",
       "tries": 2,
-      "steps": 3
+      "steps": 1
     },
     {
-      "id": "fractions.compare",
+      "id": "fractions.equivalent",
       "format": "open",
       "locale": "es",
       "level": "2",
-      "prompt": "De las fracciones −3/2, 10/7, 7/12, 3/4, ¿cuál tiene el menor valor?",
+      "prompt": "¿Qué número va en el recuadro?",
       "tries": 2,
-      "steps": 3
+      "steps": 2
     },
     {
-      "id": "fractions.compare",
+      "id": "fractions.equivalent",
       "format": "true-false",
       "locale": "en",
       "level": "0",
-      "prompt": "Which of these fractions is the greatest? 1/6, 1/5, 1/10, 1/8",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "fractions.compare",
-      "format": "true-false",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Of the fractions 1/2, 1/11, 2/11, 7/11, which one has the least value?",
+      "prompt": "Complete the equivalent fraction:",
       "tries": 1,
-      "steps": 3
+      "steps": 1
     },
     {
-      "id": "fractions.compare",
+      "id": "fractions.equivalent",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Which number goes in the box?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "fractions.equivalent",
       "format": "true-false",
       "locale": "en",
       "level": "2",
-      "prompt": "Of the fractions −3/2, 10/7, 7/12, 3/4, which one has the least value?",
-      "tries": 2,
-      "steps": 3
+      "prompt": "Which number goes in the box?",
+      "tries": 1,
+      "steps": 2
     },
     {
-      "id": "fractions.compare",
+      "id": "fractions.equivalent",
       "format": "true-false",
       "locale": "es",
       "level": "0",
-      "prompt": "¿Cuál de estas fracciones es la mayor? 1/6, 1/5, 1/10, 1/8",
-      "tries": 2,
-      "steps": 3
+      "prompt": "Completa la fracción equivalente:",
+      "tries": 1,
+      "steps": 1
     },
     {
-      "id": "fractions.compare",
+      "id": "fractions.equivalent",
       "format": "true-false",
       "locale": "es",
       "level": "1",
-      "prompt": "De las fracciones 1/2, 1/11, 2/11, 7/11, ¿cuál tiene el menor valor?",
-      "tries": 1,
-      "steps": 3
+      "prompt": "¿Qué número va en el recuadro?",
+      "tries": 2,
+      "steps": 1
     },
     {
-      "id": "fractions.compare",
+      "id": "fractions.equivalent",
       "format": "true-false",
       "locale": "es",
       "level": "2",
-      "prompt": "De las fracciones −3/2, 10/7, 7/12, 3/4, ¿cuál tiene el menor valor?",
+      "prompt": "¿Qué número va en el recuadro?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Simplify the fraction to lowest terms.",
       "tries": 2,
-      "steps": 3
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Reduce the fraction as much as possible:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Simplify the fraction to lowest terms.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Simplifica la fracción hasta su mínima expresión.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Reduce la fracción todo lo posible:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Simplifica la fracción hasta su mínima expresión.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Simplify the fraction to lowest terms.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Reduce the fraction as much as possible:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Simplify the fraction to lowest terms.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Simplifica la fracción hasta su mínima expresión.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Reduce la fracción todo lo posible:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Simplifica la fracción hasta su mínima expresión.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Simplify the fraction to lowest terms.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Reduce the fraction as much as possible:",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Simplify the fraction to lowest terms.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Simplifica la fracción hasta su mínima expresión.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Reduce la fracción todo lo posible:",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Simplifica la fracción hasta su mínima expresión.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "multi-select",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Tick every fraction that is already in lowest terms.",
+      "tries": 2,
+      "steps": 8
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "multi-select",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Which of these fractions cannot be simplified any further? Choose all that apply.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "multi-select",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Tick every fraction that is already in lowest terms.",
+      "tries": 2,
+      "steps": 10
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "multi-select",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Marca todas las fracciones que ya están en su mínima expresión.",
+      "tries": 2,
+      "steps": 8
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "multi-select",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Cuáles de estas fracciones ya no se pueden simplificar más? Elige todas las que correspondan.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "fractions.simplify",
+      "format": "multi-select",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Marca todas las fracciones que ya están en su mínima expresión.",
+      "tries": 2,
+      "steps": 10
     },
     {
       "id": "fractions.compare",
@@ -2289,6 +2235,222 @@
       "steps": 7
     },
     {
+      "id": "fractions.compare",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Which of these fractions is the greatest? 1/6, 1/5, 1/10, 1/8",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Of the fractions 1/2, 1/11, 2/11, 7/11, which one has the least value?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Of the fractions −3/2, 10/7, 7/12, 3/4, which one has the least value?",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuál de estas fracciones es la mayor? 1/6, 1/5, 1/10, 1/8",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "De las fracciones 1/2, 1/11, 2/11, 7/11, ¿cuál tiene el menor valor?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "De las fracciones −3/2, 10/7, 7/12, 3/4, ¿cuál tiene el menor valor?",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Which of these fractions is the greatest? 1/6, 1/5, 1/10, 1/8",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Of the fractions 1/2, 1/11, 2/11, 7/11, which one has the least value?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Of the fractions −3/2, 10/7, 7/12, 3/4, which one has the least value?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuál de estas fracciones es la mayor? 1/6, 1/5, 1/10, 1/8",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "De las fracciones 1/2, 1/11, 2/11, 7/11, ¿cuál tiene el menor valor?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "De las fracciones −3/2, 10/7, 7/12, 3/4, ¿cuál tiene el menor valor?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Which of these fractions is the greatest? 1/6, 1/5, 1/10, 1/8",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Of the fractions 1/2, 1/11, 2/11, 7/11, which one has the least value?",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Of the fractions −3/2, 10/7, 7/12, 3/4, which one has the least value?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuál de estas fracciones es la mayor? 1/6, 1/5, 1/10, 1/8",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "De las fracciones 1/2, 1/11, 2/11, 7/11, ¿cuál tiene el menor valor?",
+      "tries": 1,
+      "steps": 3
+    },
+    {
+      "id": "fractions.compare",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "De las fracciones −3/2, 10/7, 7/12, 3/4, ¿cuál tiene el menor valor?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.mixed-numbers",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Which improper fraction is equal to this mixed number?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.mixed-numbers",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Convert to a mixed number:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.mixed-numbers",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Write the mixed number as an improper fraction.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.mixed-numbers",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Qué fracción impropia es igual a este número mixto?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.mixed-numbers",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Convierte a número mixto:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.mixed-numbers",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Escribe el número mixto como fracción impropia.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
       "id": "fractions.mixed-numbers",
       "format": "choice",
       "locale": "en",
@@ -2344,60 +2506,6 @@
     },
     {
       "id": "fractions.mixed-numbers",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Which improper fraction is equal to this mixed number?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.mixed-numbers",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Convert to a mixed number:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.mixed-numbers",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Write the mixed number as an improper fraction.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.mixed-numbers",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Qué fracción impropia es igual a este número mixto?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.mixed-numbers",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Convierte a número mixto:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.mixed-numbers",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Escribe el número mixto como fracción impropia.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.mixed-numbers",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -2452,6 +2560,60 @@
     },
     {
       "id": "fractions.add-subtract",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Work out the result:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.add-subtract",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Calculate:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.add-subtract",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Work out the result:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.add-subtract",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Resuelve la operación:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.add-subtract",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Calcula:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.add-subtract",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Resuelve la operación:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.add-subtract",
       "format": "choice",
       "locale": "en",
       "level": "0",
@@ -2506,60 +2668,6 @@
     },
     {
       "id": "fractions.add-subtract",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Work out the result:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.add-subtract",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Calculate:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.add-subtract",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Work out the result:",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "fractions.add-subtract",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Resuelve la operación:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.add-subtract",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Calcula:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.add-subtract",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Resuelve la operación:",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "fractions.add-subtract",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -2611,6 +2719,60 @@
       "prompt": "Resuelve la operación:",
       "tries": 1,
       "steps": 3
+    },
+    {
+      "id": "fractions.multiply",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Evaluate the expression below.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "fractions.multiply",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the value of the expression:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "fractions.multiply",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Evaluate the expression below.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "fractions.multiply",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "fractions.multiply",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "fractions.multiply",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 2,
+      "steps": 1
     },
     {
       "id": "fractions.multiply",
@@ -2668,60 +2830,6 @@
     },
     {
       "id": "fractions.multiply",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Evaluate the expression below.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "fractions.multiply",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Find the value of the expression:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "fractions.multiply",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Evaluate the expression below.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "fractions.multiply",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Evalúa la siguiente expresión.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "fractions.multiply",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Halla el valor de la expresión:",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "fractions.multiply",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Evalúa la siguiente expresión.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "fractions.multiply",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -2776,60 +2884,6 @@
     },
     {
       "id": "fractions.divide",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Work out the result:",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "fractions.divide",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Calculate:",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "fractions.divide",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Evaluate the expression below.",
-      "tries": 4,
-      "steps": 3
-    },
-    {
-      "id": "fractions.divide",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Resuelve la operación:",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "fractions.divide",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Calcula:",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "fractions.divide",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Evalúa la siguiente expresión.",
-      "tries": 4,
-      "steps": 3
-    },
-    {
-      "id": "fractions.divide",
       "format": "open",
       "locale": "en",
       "level": "0",
@@ -2880,6 +2934,60 @@
       "level": "2",
       "prompt": "Evalúa la siguiente expresión.",
       "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.divide",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Work out the result:",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.divide",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Calculate:",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.divide",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Evaluate the expression below.",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "fractions.divide",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Resuelve la operación:",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.divide",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Calcula:",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "fractions.divide",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 4,
       "steps": 3
     },
     {
@@ -2938,60 +3046,6 @@
     },
     {
       "id": "fractions.powers-roots",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Find the value of the expression:",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "fractions.powers-roots",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Evaluate the expression below.",
-      "tries": 4,
-      "steps": 1
-    },
-    {
-      "id": "fractions.powers-roots",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Calculate:",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "fractions.powers-roots",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Halla el valor de la expresión:",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "fractions.powers-roots",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Evalúa la siguiente expresión.",
-      "tries": 4,
-      "steps": 1
-    },
-    {
-      "id": "fractions.powers-roots",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Calcula:",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "fractions.powers-roots",
       "format": "open",
       "locale": "en",
       "level": "0",
@@ -3046,6 +3100,60 @@
     },
     {
       "id": "fractions.powers-roots",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Find the value of the expression:",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "fractions.powers-roots",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Evaluate the expression below.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "fractions.powers-roots",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Calculate:",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "fractions.powers-roots",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Halla el valor de la expresión:",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "fractions.powers-roots",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "fractions.powers-roots",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Calcula:",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "fractions.powers-roots",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -3100,6 +3208,60 @@
     },
     {
       "id": "fractions.order-of-operations",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Evaluate the expression below.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.order-of-operations",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Calculate:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.order-of-operations",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Calculate:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.order-of-operations",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Evalúa la siguiente expresión.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.order-of-operations",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Calcula:",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.order-of-operations",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Calcula:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.order-of-operations",
       "format": "choice",
       "locale": "en",
       "level": "0",
@@ -3154,60 +3316,6 @@
     },
     {
       "id": "fractions.order-of-operations",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Evaluate the expression below.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.order-of-operations",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Calculate:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.order-of-operations",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Calculate:",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "fractions.order-of-operations",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Evalúa la siguiente expresión.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.order-of-operations",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Calcula:",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.order-of-operations",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Calcula:",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "fractions.order-of-operations",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -3257,6 +3365,60 @@
       "locale": "es",
       "level": "2",
       "prompt": "Calcula:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.word-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A class has 42 students and 1/3 of them walk to school. How many students walk to school?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.word-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "A field is planted with 1/2 corn and 1/3 beans. What fraction of the field is still free?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.word-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A tank lost 1/7 of its water, and then 1/2 of the remaining water. What fraction of the water is left?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "fractions.word-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un curso tiene 42 estudiantes y 1/3 de ellos van a pie al colegio. ¿Cuántos estudiantes van a pie?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.word-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "En un terreno se sembró 1/2 de maíz y 1/3 de fríjol. ¿Qué fracción del terreno queda libre?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "fractions.word-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Un tanque perdió 1/7 de su agua y después 1/2 del agua restante. ¿Qué fracción del agua queda?",
       "tries": 2,
       "steps": 3
     },
@@ -3312,60 +3474,6 @@
       "level": "2",
       "prompt": "Un tanque perdió 1/7 de su agua y después 1/2 del agua restante. ¿Qué fracción del agua queda?",
       "tries": 4,
-      "steps": 3
-    },
-    {
-      "id": "fractions.word-problems",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "A class has 42 students and 1/3 of them walk to school. How many students walk to school?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.word-problems",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "A field is planted with 1/2 corn and 1/3 beans. What fraction of the field is still free?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.word-problems",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "A tank lost 1/7 of its water, and then 1/2 of the remaining water. What fraction of the water is left?",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "fractions.word-problems",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Un curso tiene 42 estudiantes y 1/3 de ellos van a pie al colegio. ¿Cuántos estudiantes van a pie?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.word-problems",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "En un terreno se sembró 1/2 de maíz y 1/3 de fríjol. ¿Qué fracción del terreno queda libre?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.word-problems",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Un tanque perdió 1/7 de su agua y después 1/2 del agua restante. ¿Qué fracción del agua queda?",
-      "tries": 2,
       "steps": 3
     },
     {
@@ -5152,60 +5260,6 @@
     },
     {
       "id": "algebra.one-step-equations",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Solve for n in the following equation:",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "algebra.one-step-equations",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Solve the equation and find the value of y:",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "algebra.one-step-equations",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Find the value of the unknown m:",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "algebra.one-step-equations",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Despeja n en la siguiente ecuación:",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "algebra.one-step-equations",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Resuelve la ecuación y halla el valor de y:",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "algebra.one-step-equations",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Encuentra el valor de la incógnita m:",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "algebra.one-step-equations",
       "format": "open",
       "locale": "en",
       "level": "0",
@@ -5260,6 +5314,60 @@
     },
     {
       "id": "algebra.one-step-equations",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Solve for n in the following equation:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "algebra.one-step-equations",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Solve the equation and find the value of y:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "algebra.one-step-equations",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Find the value of the unknown m:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "algebra.one-step-equations",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Despeja n en la siguiente ecuación:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "algebra.one-step-equations",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Resuelve la ecuación y halla el valor de y:",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "algebra.one-step-equations",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Encuentra el valor de la incógnita m:",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "algebra.one-step-equations",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -5311,60 +5419,6 @@
       "prompt": "Encuentra el valor de la incógnita m:",
       "tries": 1,
       "steps": 2
-    },
-    {
-      "id": "algebra.linear-equations",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Work out the value of m in the equation:",
-      "tries": 3,
-      "steps": 3
-    },
-    {
-      "id": "algebra.linear-equations",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Find the value of the unknown x:",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "algebra.linear-equations",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Determine the integer z that satisfies the equation:",
-      "tries": 4,
-      "steps": 3
-    },
-    {
-      "id": "algebra.linear-equations",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Calcula el valor de m en la ecuación:",
-      "tries": 3,
-      "steps": 3
-    },
-    {
-      "id": "algebra.linear-equations",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Encuentra el valor de la incógnita x:",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "algebra.linear-equations",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Determina el número entero z que cumple la ecuación:",
-      "tries": 4,
-      "steps": 3
     },
     {
       "id": "algebra.linear-equations",
@@ -5422,6 +5476,60 @@
     },
     {
       "id": "algebra.linear-equations",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Work out the value of m in the equation:",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "algebra.linear-equations",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the value of the unknown x:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "algebra.linear-equations",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Determine the integer z that satisfies the equation:",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "algebra.linear-equations",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Calcula el valor de m en la ecuación:",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "algebra.linear-equations",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Encuentra el valor de la incógnita x:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "algebra.linear-equations",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Determina el número entero z que cumple la ecuación:",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "algebra.linear-equations",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -5473,60 +5581,6 @@
       "prompt": "Determina el número entero z que cumple la ecuación:",
       "tries": 1,
       "steps": 3
-    },
-    {
-      "id": "proportionality.direct",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "A car travels 63 km on 3 litres of fuel. How many kilometres can it travel on 6 litres at the same rate?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "proportionality.direct",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "5 notebooks cost $105. How much do 11 notebooks cost?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "proportionality.direct",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "A car travels 88.2 km on 6 litres of fuel. How many kilometres can it travel on 15 litres at the same rate?",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "proportionality.direct",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Un carro recorre 63 km con 3 litros de gasolina. ¿Cuántos kilómetros puede recorrer con 6 litros al mismo ritmo?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "proportionality.direct",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "5 cuadernos cuestan $105. ¿Cuánto cuestan 11 cuadernos?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "proportionality.direct",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Un carro recorre 88,2 km con 6 litros de gasolina. ¿Cuántos kilómetros puede recorrer con 15 litros al mismo ritmo?",
-      "tries": 3,
-      "steps": 2
     },
     {
       "id": "proportionality.direct",
@@ -5580,6 +5634,60 @@
       "level": "2",
       "prompt": "Un carro recorre 88,2 km con 6 litros de gasolina. ¿Cuántos kilómetros puede recorrer con 15 litros al mismo ritmo?",
       "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.direct",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A car travels 63 km on 3 litres of fuel. How many kilometres can it travel on 6 litres at the same rate?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.direct",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "5 notebooks cost $105. How much do 11 notebooks cost?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.direct",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A car travels 88.2 km on 6 litres of fuel. How many kilometres can it travel on 15 litres at the same rate?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.direct",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un carro recorre 63 km con 3 litros de gasolina. ¿Cuántos kilómetros puede recorrer con 6 litros al mismo ritmo?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.direct",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "5 cuadernos cuestan $105. ¿Cuánto cuestan 11 cuadernos?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.direct",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Un carro recorre 88,2 km con 6 litros de gasolina. ¿Cuántos kilómetros puede recorrer con 15 litros al mismo ritmo?",
+      "tries": 3,
       "steps": 2
     },
     {
@@ -5638,16 +5746,16 @@
     },
     {
       "id": "proportionality.inverse",
-      "format": "choice",
+      "format": "open",
       "locale": "en",
       "level": "0",
       "prompt": "At 12 km/h a trip takes 13 hours. How many hours does the same trip take at 2 km/h?",
-      "tries": 3,
+      "tries": 2,
       "steps": 2
     },
     {
       "id": "proportionality.inverse",
-      "format": "choice",
+      "format": "open",
       "locale": "en",
       "level": "1",
       "prompt": "8 identical taps fill a tank in 21 hours. How many hours do 7 of those taps take?",
@@ -5656,7 +5764,7 @@
     },
     {
       "id": "proportionality.inverse",
-      "format": "choice",
+      "format": "open",
       "locale": "en",
       "level": "2",
       "prompt": "7 workers finish a job in 21 days. How many days would 12 workers take, working at the same pace?",
@@ -5665,16 +5773,16 @@
     },
     {
       "id": "proportionality.inverse",
-      "format": "choice",
+      "format": "open",
       "locale": "es",
       "level": "0",
       "prompt": "A 12 km/h un viaje dura 13 horas. ¿Cuántas horas dura el mismo viaje a 2 km/h?",
-      "tries": 3,
+      "tries": 2,
       "steps": 2
     },
     {
       "id": "proportionality.inverse",
-      "format": "choice",
+      "format": "open",
       "locale": "es",
       "level": "1",
       "prompt": "8 llaves iguales llenan un tanque en 21 horas. ¿Cuántas horas tardan 7 de esas llaves?",
@@ -5683,7 +5791,7 @@
     },
     {
       "id": "proportionality.inverse",
-      "format": "choice",
+      "format": "open",
       "locale": "es",
       "level": "2",
       "prompt": "7 obreros terminan una obra en 21 días. ¿Cuántos días tardarían 12 obreros trabajando al mismo ritmo?",
@@ -5692,16 +5800,16 @@
     },
     {
       "id": "proportionality.inverse",
-      "format": "open",
+      "format": "choice",
       "locale": "en",
       "level": "0",
       "prompt": "At 12 km/h a trip takes 13 hours. How many hours does the same trip take at 2 km/h?",
-      "tries": 2,
+      "tries": 3,
       "steps": 2
     },
     {
       "id": "proportionality.inverse",
-      "format": "open",
+      "format": "choice",
       "locale": "en",
       "level": "1",
       "prompt": "8 identical taps fill a tank in 21 hours. How many hours do 7 of those taps take?",
@@ -5710,7 +5818,7 @@
     },
     {
       "id": "proportionality.inverse",
-      "format": "open",
+      "format": "choice",
       "locale": "en",
       "level": "2",
       "prompt": "7 workers finish a job in 21 days. How many days would 12 workers take, working at the same pace?",
@@ -5719,16 +5827,16 @@
     },
     {
       "id": "proportionality.inverse",
-      "format": "open",
+      "format": "choice",
       "locale": "es",
       "level": "0",
       "prompt": "A 12 km/h un viaje dura 13 horas. ¿Cuántas horas dura el mismo viaje a 2 km/h?",
-      "tries": 2,
+      "tries": 3,
       "steps": 2
     },
     {
       "id": "proportionality.inverse",
-      "format": "open",
+      "format": "choice",
       "locale": "es",
       "level": "1",
       "prompt": "8 llaves iguales llenan un tanque en 21 horas. ¿Cuántas horas tardan 7 de esas llaves?",
@@ -5737,7 +5845,7 @@
     },
     {
       "id": "proportionality.inverse",
-      "format": "open",
+      "format": "choice",
       "locale": "es",
       "level": "2",
       "prompt": "7 obreros terminan una obra en 21 días. ¿Cuántos días tardarían 12 obreros trabajando al mismo ritmo?",
@@ -5800,7 +5908,7 @@
     },
     {
       "id": "proportionality.compound",
-      "format": "choice",
+      "format": "open",
       "locale": "en",
       "level": "0",
       "prompt": "2 cows eat 16 kg of hay in 4 days. How many kilograms do 3 cows eat in 8 days?",
@@ -5809,16 +5917,16 @@
     },
     {
       "id": "proportionality.compound",
-      "format": "choice",
+      "format": "open",
       "locale": "en",
       "level": "1",
       "prompt": "5 printers print 120 posters in 3 hours. How many hours do 10 printers need for 800 posters?",
-      "tries": 4,
+      "tries": 2,
       "steps": 2
     },
     {
       "id": "proportionality.compound",
-      "format": "choice",
+      "format": "open",
       "locale": "en",
       "level": "2",
       "prompt": "8 workers working 9 hours a day finish a job in 18 days. How many days do 2 workers need working 6 hours a day?",
@@ -5827,7 +5935,7 @@
     },
     {
       "id": "proportionality.compound",
-      "format": "choice",
+      "format": "open",
       "locale": "es",
       "level": "0",
       "prompt": "2 vacas comen 16 kg de heno en 4 días. ¿Cuántos kilogramos comen 3 vacas en 8 días?",
@@ -5836,16 +5944,16 @@
     },
     {
       "id": "proportionality.compound",
-      "format": "choice",
+      "format": "open",
       "locale": "es",
       "level": "1",
       "prompt": "5 impresoras imprimen 120 afiches en 3 horas. ¿Cuántas horas necesitan 10 impresoras para 800 afiches?",
-      "tries": 4,
+      "tries": 2,
       "steps": 2
     },
     {
       "id": "proportionality.compound",
-      "format": "choice",
+      "format": "open",
       "locale": "es",
       "level": "2",
       "prompt": "8 obreros que trabajan 9 horas diarias terminan una obra en 18 días. ¿Cuántos días necesitan 2 obreros trabajando 6 horas diarias?",
@@ -5854,7 +5962,7 @@
     },
     {
       "id": "proportionality.compound",
-      "format": "open",
+      "format": "choice",
       "locale": "en",
       "level": "0",
       "prompt": "2 cows eat 16 kg of hay in 4 days. How many kilograms do 3 cows eat in 8 days?",
@@ -5863,16 +5971,16 @@
     },
     {
       "id": "proportionality.compound",
-      "format": "open",
+      "format": "choice",
       "locale": "en",
       "level": "1",
       "prompt": "5 printers print 120 posters in 3 hours. How many hours do 10 printers need for 800 posters?",
-      "tries": 2,
+      "tries": 4,
       "steps": 2
     },
     {
       "id": "proportionality.compound",
-      "format": "open",
+      "format": "choice",
       "locale": "en",
       "level": "2",
       "prompt": "8 workers working 9 hours a day finish a job in 18 days. How many days do 2 workers need working 6 hours a day?",
@@ -5881,7 +5989,7 @@
     },
     {
       "id": "proportionality.compound",
-      "format": "open",
+      "format": "choice",
       "locale": "es",
       "level": "0",
       "prompt": "2 vacas comen 16 kg de heno en 4 días. ¿Cuántos kilogramos comen 3 vacas en 8 días?",
@@ -5890,16 +5998,16 @@
     },
     {
       "id": "proportionality.compound",
-      "format": "open",
+      "format": "choice",
       "locale": "es",
       "level": "1",
       "prompt": "5 impresoras imprimen 120 afiches en 3 horas. ¿Cuántas horas necesitan 10 impresoras para 800 afiches?",
-      "tries": 2,
+      "tries": 4,
       "steps": 2
     },
     {
       "id": "proportionality.compound",
-      "format": "open",
+      "format": "choice",
       "locale": "es",
       "level": "2",
       "prompt": "8 obreros que trabajan 9 horas diarias terminan una obra en 18 días. ¿Cuántos días necesitan 2 obreros trabajando 6 horas diarias?",
@@ -6358,60 +6466,6 @@
     },
     {
       "id": "geometry.pythagorean",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "A right triangle has legs of 15 m and 8 m. What is the length of its longest side, in m?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.pythagorean",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Find the missing leg of a right triangle with hypotenuse 20 m and one leg 16 m.",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "geometry.pythagorean",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "A screen is 24 cm wide and 10 cm high. How long is its diagonal, in cm?",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "geometry.pythagorean",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Un triángulo rectángulo tiene catetos de 15 m y 8 m. ¿Cuánto mide su lado más largo, en m?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.pythagorean",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Halla el cateto que falta en un triángulo rectángulo con hipotenusa de 20 m y un cateto de 16 m.",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "geometry.pythagorean",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Una pantalla mide 24 cm de ancho y 10 cm de alto. ¿Cuánto mide su diagonal, en cm?",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "geometry.pythagorean",
       "format": "open",
       "locale": "en",
       "level": "0",
@@ -6462,6 +6516,60 @@
       "level": "2",
       "prompt": "Una pantalla mide 24 cm de ancho y 10 cm de alto. ¿Cuánto mide su diagonal, en cm?",
       "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.pythagorean",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A right triangle has legs of 15 m and 8 m. What is the length of its longest side, in m?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.pythagorean",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the missing leg of a right triangle with hypotenuse 20 m and one leg 16 m.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.pythagorean",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A screen is 24 cm wide and 10 cm high. How long is its diagonal, in cm?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.pythagorean",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un triángulo rectángulo tiene catetos de 15 m y 8 m. ¿Cuánto mide su lado más largo, en m?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.pythagorean",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Halla el cateto que falta en un triángulo rectángulo con hipotenusa de 20 m y un cateto de 16 m.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.pythagorean",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Una pantalla mide 24 cm de ancho y 10 cm de alto. ¿Cuánto mide su diagonal, en cm?",
+      "tries": 3,
       "steps": 2
     },
     {
@@ -6515,6 +6623,60 @@
       "locale": "es",
       "level": "2",
       "prompt": "Una pantalla mide 24 cm de ancho y 10 cm de alto. ¿Cuánto mide su diagonal, en cm?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.triangle-area",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A triangle has a base of 10 m and a height of 2 m. What is its area, in m²?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.triangle-area",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "What is the area, in cm², of a triangle whose base is 12 cm and whose height is 20 cm?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.triangle-area",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "The area of a triangle is 93.5 cm² and its height is 17 cm. Find the base, in cm.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.triangle-area",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un triángulo tiene 10 m de base y 2 m de altura. ¿Cuál es su área, en m²?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.triangle-area",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Cuál es el área, en cm², de un triángulo cuya base mide 12 cm y cuya altura mide 20 cm?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.triangle-area",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "El área de un triángulo es 93,5 cm² y su altura mide 17 cm. Halla la base, en cm.",
       "tries": 2,
       "steps": 2
     },
@@ -6574,60 +6736,6 @@
     },
     {
       "id": "geometry.triangle-area",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "A triangle has a base of 10 m and a height of 2 m. What is its area, in m²?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.triangle-area",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "What is the area, in cm², of a triangle whose base is 12 cm and whose height is 20 cm?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.triangle-area",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "The area of a triangle is 93.5 cm² and its height is 17 cm. Find the base, in cm.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.triangle-area",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Un triángulo tiene 10 m de base y 2 m de altura. ¿Cuál es su área, en m²?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.triangle-area",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Cuál es el área, en cm², de un triángulo cuya base mide 12 cm y cuya altura mide 20 cm?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.triangle-area",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "El área de un triángulo es 93,5 cm² y su altura mide 17 cm. Halla la base, en cm.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.triangle-area",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -6679,6 +6787,60 @@
       "prompt": "El área de un triángulo es 93,5 cm² y su altura mide 17 cm. Halla la base, en cm.",
       "tries": 2,
       "steps": 2
+    },
+    {
+      "id": "geometry.quadrilateral-area",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Find the area of a square with side 10 m (in m²).",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.quadrilateral-area",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the area of a rhombus with diagonals 8 cm and 4 cm (in cm²).",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.quadrilateral-area",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A trapezoid has parallel sides of 8 cm and 3 cm and a height of 15 cm. What is its area, in cm²?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.quadrilateral-area",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Halla el área de un cuadrado de lado 10 m (en m²).",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.quadrilateral-area",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Halla el área de un rombo con diagonales de 8 cm y 4 cm (en cm²).",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.quadrilateral-area",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Un trapecio tiene lados paralelos de 8 cm y 3 cm y una altura de 15 cm. ¿Cuál es su área, en cm²?",
+      "tries": 2,
+      "steps": 1
     },
     {
       "id": "geometry.quadrilateral-area",
@@ -6736,60 +6898,6 @@
     },
     {
       "id": "geometry.quadrilateral-area",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Find the area of a square with side 10 m (in m²).",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.quadrilateral-area",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Find the area of a rhombus with diagonals 8 cm and 4 cm (in cm²).",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.quadrilateral-area",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "A trapezoid has parallel sides of 8 cm and 3 cm and a height of 15 cm. What is its area, in cm²?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.quadrilateral-area",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Halla el área de un cuadrado de lado 10 m (en m²).",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.quadrilateral-area",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Halla el área de un rombo con diagonales de 8 cm y 4 cm (en cm²).",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.quadrilateral-area",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Un trapecio tiene lados paralelos de 8 cm y 3 cm y una altura de 15 cm. ¿Cuál es su área, en cm²?",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.quadrilateral-area",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -6844,60 +6952,6 @@
     },
     {
       "id": "geometry.circle-area",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Find the area of a circle with radius 14 cm (use π ≈ 3.14, answer in cm²).",
-      "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "geometry.circle-area",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Find the area of a circle with diameter 37 cm (use π ≈ 3.14, answer in cm²).",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "geometry.circle-area",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "What is the area of a half circle with radius 2 cm, in cm²? Use π ≈ 3.14.",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "geometry.circle-area",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Halla el área de un círculo de radio 14 cm (usa π ≈ 3,14; respuesta en cm²).",
-      "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "geometry.circle-area",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Halla el área de un círculo de diámetro 37 cm (usa π ≈ 3,14; respuesta en cm²).",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "geometry.circle-area",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuál es el área de un semicírculo de radio 2 cm, en cm²? Usa π ≈ 3,14.",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "geometry.circle-area",
       "format": "open",
       "locale": "en",
       "level": "0",
@@ -6948,6 +7002,60 @@
       "level": "2",
       "prompt": "¿Cuál es el área de un semicírculo de radio 2 cm, en cm²? Usa π ≈ 3,14.",
       "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.circle-area",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Find the area of a circle with radius 14 cm (use π ≈ 3.14, answer in cm²).",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.circle-area",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the area of a circle with diameter 37 cm (use π ≈ 3.14, answer in cm²).",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.circle-area",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "What is the area of a half circle with radius 2 cm, in cm²? Use π ≈ 3.14.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.circle-area",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Halla el área de un círculo de radio 14 cm (usa π ≈ 3,14; respuesta en cm²).",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.circle-area",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Halla el área de un círculo de diámetro 37 cm (usa π ≈ 3,14; respuesta en cm²).",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.circle-area",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuál es el área de un semicírculo de radio 2 cm, en cm²? Usa π ≈ 3,14.",
+      "tries": 3,
       "steps": 2
     },
     {
@@ -7001,6 +7109,60 @@
       "locale": "es",
       "level": "2",
       "prompt": "¿Cuál es el área de un semicírculo de radio 2 cm, en cm²? Usa π ≈ 3,14.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.circumference",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A round pond has a radius of 12 m. How long is the path around it, in m? (π ≈ 3.14)",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.circumference",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the circumference of a circle with diameter 58 cm (use π ≈ 3.14).",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.circumference",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A semicircular garden has a diameter of 48 m. How much fence goes all around it, in m? (π ≈ 3.14)",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.circumference",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un estanque redondo tiene un radio de 12 m. ¿Cuánto mide el camino que lo rodea, en m? (π ≈ 3,14)",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.circumference",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Halla la longitud de una circunferencia de diámetro 58 cm (usa π ≈ 3,14).",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.circumference",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Un jardín semicircular tiene un diámetro de 48 m. ¿Cuánta cerca se necesita para rodearlo, en m? (π ≈ 3,14)",
       "tries": 2,
       "steps": 2
     },
@@ -7056,60 +7218,6 @@
       "level": "2",
       "prompt": "Un jardín semicircular tiene un diámetro de 48 m. ¿Cuánta cerca se necesita para rodearlo, en m? (π ≈ 3,14)",
       "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "geometry.circumference",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "A round pond has a radius of 12 m. How long is the path around it, in m? (π ≈ 3.14)",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.circumference",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Find the circumference of a circle with diameter 58 cm (use π ≈ 3.14).",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.circumference",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "A semicircular garden has a diameter of 48 m. How much fence goes all around it, in m? (π ≈ 3.14)",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.circumference",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Un estanque redondo tiene un radio de 12 m. ¿Cuánto mide el camino que lo rodea, en m? (π ≈ 3,14)",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.circumference",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Halla la longitud de una circunferencia de diámetro 58 cm (usa π ≈ 3,14).",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "geometry.circumference",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Un jardín semicircular tiene un diámetro de 48 m. ¿Cuánta cerca se necesita para rodearlo, en m? (π ≈ 3,14)",
-      "tries": 2,
       "steps": 2
     },
     {
@@ -7330,60 +7438,6 @@
     },
     {
       "id": "geometry.distance-two-points",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "How long is the segment that joins A(6, 6) and B(2, 3)?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.distance-two-points",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Find the distance between the points A(−7, 7) and B(5, 2).",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.distance-two-points",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "How long is the segment that joins A(−6, −6) and B(3, 6)?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.distance-two-points",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuánto mide el segmento que une A(6, 6) y B(2, 3)?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.distance-two-points",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Halla la distancia entre los puntos A(−7, 7) y B(5, 2).",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "geometry.distance-two-points",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuánto mide el segmento que une A(−6, −6) y B(3, 6)?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "geometry.distance-two-points",
       "format": "open",
       "locale": "en",
       "level": "0",
@@ -7438,6 +7492,60 @@
     },
     {
       "id": "geometry.distance-two-points",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "How long is the segment that joins A(6, 6) and B(2, 3)?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.distance-two-points",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the distance between the points A(−7, 7) and B(5, 2).",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.distance-two-points",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "How long is the segment that joins A(−6, −6) and B(3, 6)?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.distance-two-points",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuánto mide el segmento que une A(6, 6) y B(2, 3)?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.distance-two-points",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Halla la distancia entre los puntos A(−7, 7) y B(5, 2).",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.distance-two-points",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuánto mide el segmento que une A(−6, −6) y B(3, 6)?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.distance-two-points",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -7489,60 +7597,6 @@
       "prompt": "¿Cuánto mide el segmento que une A(−6, −6) y B(3, 6)?",
       "tries": 2,
       "steps": 2
-    },
-    {
-      "id": "statistics.central-tendency",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "What is the middle value (median) of this data set: 6, 20, 13, 14, 9?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "statistics.central-tendency",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Which value appears most often in this data set: 37, 2, 9, 37, 4, 37?",
-      "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "statistics.central-tendency",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Find the mean (average) of the data: 96, 89, 91, 34, 66, 29, 42, 13, 80.",
-      "tries": 4,
-      "steps": 1
-    },
-    {
-      "id": "statistics.central-tendency",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuál es el valor central (mediana) de este conjunto de datos: 6, 20, 13, 14, 9?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "statistics.central-tendency",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Qué valor aparece con más frecuencia en este conjunto de datos: 37, 2, 9, 37, 4, 37?",
-      "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "statistics.central-tendency",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Halla la media (promedio) de los datos: 96, 89, 91, 34, 66, 29, 42, 13, 80.",
-      "tries": 4,
-      "steps": 1
     },
     {
       "id": "statistics.central-tendency",
@@ -7596,6 +7650,60 @@
       "level": "2",
       "prompt": "Halla la media (promedio) de los datos: 96, 89, 91, 34, 66, 29, 42, 13, 80.",
       "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.central-tendency",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "What is the middle value (median) of this data set: 6, 20, 13, 14, 9?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.central-tendency",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Which value appears most often in this data set: 37, 2, 9, 37, 4, 37?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "statistics.central-tendency",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Find the mean (average) of the data: 96, 89, 91, 34, 66, 29, 42, 13, 80.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "statistics.central-tendency",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuál es el valor central (mediana) de este conjunto de datos: 6, 20, 13, 14, 9?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.central-tendency",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Qué valor aparece con más frecuencia en este conjunto de datos: 37, 2, 9, 37, 4, 37?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "statistics.central-tendency",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Halla la media (promedio) de los datos: 96, 89, 91, 34, 66, 29, 42, 13, 80.",
+      "tries": 4,
       "steps": 1
     },
     {
@@ -7690,6 +7798,60 @@
     },
     {
       "id": "statistics.geometric-mean",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A study recorded the values 16; 64; 4. What is their geometric mean?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.geometric-mean",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "What is the geometric mean of the data set shown below? Round your answer to two decimal places.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.geometric-mean",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Find the geometric mean of the following data: 19; 24; 23; 24; 6.6. Round your answer to two decimal places.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.geometric-mean",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "En un estudio se registraron los valores 16; 64; 4. ¿Cuál es su media geométrica?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.geometric-mean",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Cuál es la media geométrica del conjunto de datos que se muestra? Redondea tu respuesta a dos cifras decimales.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.geometric-mean",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Halla la media geométrica de los siguientes datos: 19; 24; 23; 24; 6,6. Redondea tu respuesta a dos cifras decimales.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.geometric-mean",
       "format": "choice",
       "locale": "en",
       "level": "0",
@@ -7744,60 +7906,6 @@
     },
     {
       "id": "statistics.geometric-mean",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "A study recorded the values 16; 64; 4. What is their geometric mean?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "statistics.geometric-mean",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "What is the geometric mean of the data set shown below? Round your answer to two decimal places.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "statistics.geometric-mean",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Find the geometric mean of the following data: 19; 24; 23; 24; 6.6. Round your answer to two decimal places.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "statistics.geometric-mean",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "En un estudio se registraron los valores 16; 64; 4. ¿Cuál es su media geométrica?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "statistics.geometric-mean",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Cuál es la media geométrica del conjunto de datos que se muestra? Redondea tu respuesta a dos cifras decimales.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "statistics.geometric-mean",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Halla la media geométrica de los siguientes datos: 19; 24; 23; 24; 6,6. Redondea tu respuesta a dos cifras decimales.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "statistics.geometric-mean",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -7847,6 +7955,60 @@
       "locale": "es",
       "level": "2",
       "prompt": "Halla la media geométrica de los siguientes datos: 19; 24; 23; 24; 6,6. Redondea tu respuesta a dos cifras decimales.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.harmonic-mean",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A cyclist rides 3 stretches of equal length at speeds of 6; 24; 8 km/h. What is the average speed for the whole trip (the harmonic mean of the speeds)?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.harmonic-mean",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Calculate the harmonic mean of these 4 values: 29; 6; 24; 13. Round your answer to two decimal places.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.harmonic-mean",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "What is the harmonic mean of the data set shown below? Round your answer to two decimal places.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.harmonic-mean",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un ciclista recorre 3 tramos de igual longitud a velocidades de 6; 24; 8 km/h. ¿Cuál es su velocidad media en todo el recorrido (la media armónica de las velocidades)?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.harmonic-mean",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Calcula la media armónica de estos 4 valores: 29; 6; 24; 13. Redondea tu respuesta a dos cifras decimales.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.harmonic-mean",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuál es la media armónica del conjunto de datos que se muestra? Redondea tu respuesta a dos cifras decimales.",
       "tries": 2,
       "steps": 3
     },
@@ -7906,60 +8068,6 @@
     },
     {
       "id": "statistics.harmonic-mean",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "A cyclist rides 3 stretches of equal length at speeds of 6; 24; 8 km/h. What is the average speed for the whole trip (the harmonic mean of the speeds)?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "statistics.harmonic-mean",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Calculate the harmonic mean of these 4 values: 29; 6; 24; 13. Round your answer to two decimal places.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "statistics.harmonic-mean",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "What is the harmonic mean of the data set shown below? Round your answer to two decimal places.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "statistics.harmonic-mean",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Un ciclista recorre 3 tramos de igual longitud a velocidades de 6; 24; 8 km/h. ¿Cuál es su velocidad media en todo el recorrido (la media armónica de las velocidades)?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "statistics.harmonic-mean",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Calcula la media armónica de estos 4 valores: 29; 6; 24; 13. Redondea tu respuesta a dos cifras decimales.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "statistics.harmonic-mean",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuál es la media armónica del conjunto de datos que se muestra? Redondea tu respuesta a dos cifras decimales.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "statistics.harmonic-mean",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -8014,60 +8122,6 @@
     },
     {
       "id": "statistics.quadratic-mean",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Calculate the quadratic mean of these 2 values: 21; 51.",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "statistics.quadratic-mean",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Calculate the quadratic mean of these 4 values: 9; 10; 6; 15. Round your answer to two decimal places.",
-      "tries": 4,
-      "steps": 3
-    },
-    {
-      "id": "statistics.quadratic-mean",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Find the quadratic mean (root mean square) of the following data: 21; 34; 12; 38.8; 30. Round your answer to two decimal places.",
-      "tries": 3,
-      "steps": 3
-    },
-    {
-      "id": "statistics.quadratic-mean",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Calcula la media cuadrática de estos 2 valores: 21; 51.",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "statistics.quadratic-mean",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Calcula la media cuadrática de estos 4 valores: 9; 10; 6; 15. Redondea tu respuesta a dos cifras decimales.",
-      "tries": 4,
-      "steps": 3
-    },
-    {
-      "id": "statistics.quadratic-mean",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Halla la media cuadrática de los siguientes datos: 21; 34; 12; 38,8; 30. Redondea tu respuesta a dos cifras decimales.",
-      "tries": 3,
-      "steps": 3
-    },
-    {
-      "id": "statistics.quadratic-mean",
       "format": "open",
       "locale": "en",
       "level": "0",
@@ -8122,6 +8176,60 @@
     },
     {
       "id": "statistics.quadratic-mean",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Calculate the quadratic mean of these 2 values: 21; 51.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "statistics.quadratic-mean",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Calculate the quadratic mean of these 4 values: 9; 10; 6; 15. Round your answer to two decimal places.",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "statistics.quadratic-mean",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Find the quadratic mean (root mean square) of the following data: 21; 34; 12; 38.8; 30. Round your answer to two decimal places.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "statistics.quadratic-mean",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Calcula la media cuadrática de estos 2 valores: 21; 51.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "statistics.quadratic-mean",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Calcula la media cuadrática de estos 4 valores: 9; 10; 6; 15. Redondea tu respuesta a dos cifras decimales.",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "statistics.quadratic-mean",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Halla la media cuadrática de los siguientes datos: 21; 34; 12; 38,8; 30. Redondea tu respuesta a dos cifras decimales.",
+      "tries": 3,
+      "steps": 3
+    },
+    {
+      "id": "statistics.quadratic-mean",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -8173,60 +8281,6 @@
       "prompt": "Halla la media cuadrática de los siguientes datos: 21; 34; 12; 38,8; 30. Redondea tu respuesta a dos cifras decimales.",
       "tries": 1,
       "steps": 3
-    },
-    {
-      "id": "statistics.range",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "What is the difference between the largest and the smallest value in 18, 15, 26, 17, 12, 17?",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "statistics.range",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "The midday temperatures (°C) in a town over several days were 14, 0, 10, −2, 1, 17, 3. What was the range of temperatures?",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "statistics.range",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "A data set contains 67, 79, 87, 54, 46, 57 and one more value that is larger than all of them. If the range of the whole set is 80, what is that value?",
-      "tries": 4,
-      "steps": 1
-    },
-    {
-      "id": "statistics.range",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuál es la diferencia entre el valor mayor y el menor de 18, 15, 26, 17, 12, 17?",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "statistics.range",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Las temperaturas al mediodía (°C) en un pueblo durante varios días fueron 14, 0, 10, −2, 1, 17, 3. ¿Cuál fue el rango de las temperaturas?",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "statistics.range",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Un conjunto de datos contiene 67, 79, 87, 54, 46, 57 y un valor más que es mayor que todos ellos. Si el rango del conjunto completo es 80, ¿cuál es ese valor?",
-      "tries": 4,
-      "steps": 1
     },
     {
       "id": "statistics.range",
@@ -8284,6 +8338,60 @@
     },
     {
       "id": "statistics.range",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "What is the difference between the largest and the smallest value in 18, 15, 26, 17, 12, 17?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "statistics.range",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The midday temperatures (°C) in a town over several days were 14, 0, 10, −2, 1, 17, 3. What was the range of temperatures?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "statistics.range",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A data set contains 67, 79, 87, 54, 46, 57 and one more value that is larger than all of them. If the range of the whole set is 80, what is that value?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "statistics.range",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuál es la diferencia entre el valor mayor y el menor de 18, 15, 26, 17, 12, 17?",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "statistics.range",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Las temperaturas al mediodía (°C) en un pueblo durante varios días fueron 14, 0, 10, −2, 1, 17, 3. ¿Cuál fue el rango de las temperaturas?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "statistics.range",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Un conjunto de datos contiene 67, 79, 87, 54, 46, 57 y un valor más que es mayor que todos ellos. Si el rango del conjunto completo es 80, ¿cuál es ese valor?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "statistics.range",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -8338,6 +8446,60 @@
     },
     {
       "id": "probability.simple-events",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "You roll a fair die numbered 1 to 6. Find the probability of getting an even number.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.simple-events",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "A box has 8 red, 12 blue and 7 green counters. A counter is drawn at random. Find the probability that it is not blue.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.simple-events",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A bag contains 8 red, 8 blue and 4 green marbles. One marble is taken at random. What is the probability that it is not green?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.simple-events",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Lanzas un dado justo numerado del 1 al 6. Halla la probabilidad de obtener un número par.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.simple-events",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Una caja tiene 8 fichas rojas, 12 azules y 7 verdes. Se saca una ficha al azar. Halla la probabilidad de que no sea azul.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.simple-events",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Una bolsa contiene 8 canicas rojas, 8 azules y 4 verdes. Se saca una canica al azar. ¿Cuál es la probabilidad de que no sea verde?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.simple-events",
       "format": "choice",
       "locale": "en",
       "level": "0",
@@ -8392,60 +8554,6 @@
     },
     {
       "id": "probability.simple-events",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "You roll a fair die numbered 1 to 6. Find the probability of getting an even number.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "probability.simple-events",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "A box has 8 red, 12 blue and 7 green counters. A counter is drawn at random. Find the probability that it is not blue.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "probability.simple-events",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "A bag contains 8 red, 8 blue and 4 green marbles. One marble is taken at random. What is the probability that it is not green?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "probability.simple-events",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Lanzas un dado justo numerado del 1 al 6. Halla la probabilidad de obtener un número par.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "probability.simple-events",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Una caja tiene 8 fichas rojas, 12 azules y 7 verdes. Se saca una ficha al azar. Halla la probabilidad de que no sea azul.",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "probability.simple-events",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Una bolsa contiene 8 canicas rojas, 8 azules y 4 verdes. Se saca una canica al azar. ¿Cuál es la probabilidad de que no sea verde?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "probability.simple-events",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -8500,60 +8608,6 @@
     },
     {
       "id": "combinatorics.combinations",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Calculate C(4, 2), the number of combinations of 4 elements taken 2 at a time.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "combinatorics.combinations",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "At a meeting there are 10 people and each one shakes hands once with every other person. How many handshakes take place?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "combinatorics.combinations",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Find the number of diagonals of a convex polygon with 10 vertices.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "combinatorics.combinations",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Calcula C(4, 2), el número de combinaciones de 4 elementos tomados de 2 en 2.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "combinatorics.combinations",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "En una reunión hay 10 personas y cada una saluda con un apretón de manos a todas las demás. ¿Cuántos apretones se dan?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "combinatorics.combinations",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Halla el número de diagonales de un polígono convexo de 10 vértices.",
-      "tries": 2,
-      "steps": 1
-    },
-    {
-      "id": "combinatorics.combinations",
       "format": "open",
       "locale": "en",
       "level": "0",
@@ -8608,6 +8662,60 @@
     },
     {
       "id": "combinatorics.combinations",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Calculate C(4, 2), the number of combinations of 4 elements taken 2 at a time.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.combinations",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "At a meeting there are 10 people and each one shakes hands once with every other person. How many handshakes take place?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "combinatorics.combinations",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Find the number of diagonals of a convex polygon with 10 vertices.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.combinations",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Calcula C(4, 2), el número de combinaciones de 4 elementos tomados de 2 en 2.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.combinations",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "En una reunión hay 10 personas y cada una saluda con un apretón de manos a todas las demás. ¿Cuántos apretones se dan?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "combinatorics.combinations",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Halla el número de diagonales de un polígono convexo de 10 vértices.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.combinations",
       "format": "true-false",
       "locale": "en",
       "level": "0",
@@ -8658,60 +8766,6 @@
       "level": "2",
       "prompt": "Halla el número de diagonales de un polígono convexo de 10 vértices.",
       "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "combinatorics.permutations",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "How many ways are there to arrange 4 different objects in a row?",
-      "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "combinatorics.permutations",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "How many ways are there to arrange 6 different objects in a row?",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "combinatorics.permutations",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "How many different arrangements can be made using all of these 6 letters: C, C, A, C, B, B?",
-      "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "combinatorics.permutations",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿De cuántas maneras se pueden ordenar 4 objetos diferentes en una fila?",
-      "tries": 3,
-      "steps": 1
-    },
-    {
-      "id": "combinatorics.permutations",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿De cuántas maneras se pueden ordenar 6 objetos diferentes en una fila?",
-      "tries": 1,
-      "steps": 1
-    },
-    {
-      "id": "combinatorics.permutations",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuántas ordenaciones distintas se pueden formar usando todas estas 6 letras: C, C, A, C, B, B?",
-      "tries": 3,
       "steps": 1
     },
     {
@@ -8766,6 +8820,60 @@
       "level": "2",
       "prompt": "¿Cuántas ordenaciones distintas se pueden formar usando todas estas 6 letras: C, C, A, C, B, B?",
       "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.permutations",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "How many ways are there to arrange 4 different objects in a row?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.permutations",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "How many ways are there to arrange 6 different objects in a row?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.permutations",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "How many different arrangements can be made using all of these 6 letters: C, C, A, C, B, B?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.permutations",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿De cuántas maneras se pueden ordenar 4 objetos diferentes en una fila?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.permutations",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿De cuántas maneras se pueden ordenar 6 objetos diferentes en una fila?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.permutations",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuántas ordenaciones distintas se pueden formar usando todas estas 6 letras: C, C, A, C, B, B?",
+      "tries": 3,
       "steps": 1
     },
     {
@@ -8825,8 +8933,8 @@
   ],
   "scope": {
     "all": true,
-    "reason": "shared code changed since 412cf7e: packages/core/src/define.ts, packages/core/src/exam.ts, packages/core/src/match.ts, packages/core/src/messages.ts, packages/core/src/types.ts, …",
-    "base": "412cf7e251b673f06c5032977981842f66ff2c1c",
+    "reason": "shared code changed since 481293c: packages/core/src/types.ts, packages/render-web/src/app/exam-view.ts, packages/render-web/src/app/mount.ts",
+    "base": "481293c49b8a0b27036ff1d9db41b120876b83e8",
     "check": [
       "algebra.linear-equations",
       "algebra.one-step-equations",
