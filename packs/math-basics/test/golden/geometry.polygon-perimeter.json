@@ -1,0 +1,2647 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "geometry.polygon-perimeter/L0/golden/1/open",
+    "generator": "geometry.polygon-perimeter",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.measures",
+    "tags": [
+      "geometry",
+      "perimeter",
+      "polygons",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.3.MD.D.8",
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "perim.find.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.6,
+        "xMax": 5.8,
+        "yMin": -1.4,
+        "yMax": 9.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "perim.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3.2,
+              "y": 0
+            },
+            {
+              "x": 3.2,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.6,
+            "y": -0.7
+          },
+          "text": "4 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 4,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.65,
+            "y": 4
+          },
+          "text": "10 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 10,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "rectangle",
+      "sides": [
+        4,
+        10
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 28,
+        "den": 1
+      },
+      "display": "28",
+      "math": "28",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "perim-half"
+      },
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "perim-missed-side"
+      },
+      {
+        "display": "40",
+        "math": "40",
+        "errorType": "perim-area"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perim"
+      },
+      "perim-half": {
+        "key": "hint.perim-half"
+      },
+      "perim-missed-side": {
+        "key": "hint.perim-missed-side"
+      },
+      "perim-area": {
+        "key": "hint.perim-area"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perim.step.rect"
+        },
+        "math": "2\\times(4+10)=28"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.polygon-perimeter/L0/golden/2/open",
+    "generator": "geometry.polygon-perimeter",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.measures",
+    "tags": [
+      "geometry",
+      "perimeter",
+      "polygons",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.3.MD.D.8",
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "perim.find.1"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.6,
+        "xMax": 10.6,
+        "yMin": -1.4,
+        "yMax": 8.06
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "perim.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 6.86
+            },
+            {
+              "x": 0,
+              "y": 6.86
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4,
+            "y": -0.7
+          },
+          "text": "7 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 7,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8.45,
+            "y": 3.43
+          },
+          "text": "6 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 6,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "rectangle",
+      "sides": [
+        7,
+        6
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 26,
+        "den": 1
+      },
+      "display": "26",
+      "math": "26",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "perim-missed-side"
+      },
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "perim-half"
+      },
+      {
+        "display": "42",
+        "math": "42",
+        "errorType": "perim-area"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perim"
+      },
+      "perim-missed-side": {
+        "key": "hint.perim-missed-side"
+      },
+      "perim-half": {
+        "key": "hint.perim-half"
+      },
+      "perim-area": {
+        "key": "hint.perim-area"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perim.step.rect"
+        },
+        "math": "2\\times(7+6)=26"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.polygon-perimeter/L0/golden/3/open",
+    "generator": "geometry.polygon-perimeter",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.measures",
+    "tags": [
+      "geometry",
+      "perimeter",
+      "polygons",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.3.MD.D.8",
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "perim.find.1"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.6,
+        "xMax": 9.46,
+        "yMin": -1.4,
+        "yMax": 9.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "perim.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 6.86,
+              "y": 0
+            },
+            {
+              "x": 6.86,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.43,
+            "y": -0.7
+          },
+          "text": "12 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 12,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.31,
+            "y": 4
+          },
+          "text": "14 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 14,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "rectangle",
+      "sides": [
+        12,
+        14
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 52,
+        "den": 1
+      },
+      "display": "52",
+      "math": "52",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "26",
+        "math": "26",
+        "errorType": "perim-half"
+      },
+      {
+        "display": "168",
+        "math": "168",
+        "errorType": "perim-area"
+      },
+      {
+        "display": "38",
+        "math": "38",
+        "errorType": "perim-missed-side"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perim"
+      },
+      "perim-half": {
+        "key": "hint.perim-half"
+      },
+      "perim-area": {
+        "key": "hint.perim-area"
+      },
+      "perim-missed-side": {
+        "key": "hint.perim-missed-side"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perim.step.rect"
+        },
+        "math": "2\\times(12+14)=52"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.polygon-perimeter/L1/golden/1/open",
+    "generator": "geometry.polygon-perimeter",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.measures",
+    "tags": [
+      "geometry",
+      "perimeter",
+      "polygons",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.3.MD.D.8",
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "perim.regular.3"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.6,
+        "xMax": 10.6,
+        "yMin": -1.4,
+        "yMax": 8.13
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "perim.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 4,
+              "y": 6.93
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4,
+            "y": 0.22
+          },
+          "to": {
+            "x": 4,
+            "y": -0.22
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 5.81,
+            "y": 3.36
+          },
+          "to": {
+            "x": 6.19,
+            "y": 3.57
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 2.19,
+            "y": 3.36
+          },
+          "to": {
+            "x": 1.81,
+            "y": 3.57
+          },
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4,
+            "y": -0.7
+          },
+          "text": "10 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 10,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        }
+      ]
+    },
+    "params": {
+      "kind": "regular",
+      "n": 3,
+      "side": 10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 30,
+        "den": 1
+      },
+      "display": "30",
+      "math": "30",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "perim-added-count"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "perim-labelled-only"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "perim-missed-side"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perim"
+      },
+      "perim-added-count": {
+        "key": "hint.perim-added-count"
+      },
+      "perim-labelled-only": {
+        "key": "hint.perim-labelled-only"
+      },
+      "perim-missed-side": {
+        "key": "hint.perim-missed-side"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perim.step.regular",
+          "params": {
+            "n": 3
+          }
+        },
+        "math": "3\\times 10=30"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.polygon-perimeter/L1/golden/2/open",
+    "generator": "geometry.polygon-perimeter",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.measures",
+    "tags": [
+      "geometry",
+      "perimeter",
+      "polygons",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.3.MD.D.8",
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "perim.regular.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.6,
+        "xMax": 10.6,
+        "yMin": -1.4,
+        "yMax": 9.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "perim.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4,
+            "y": 0.22
+          },
+          "to": {
+            "x": 4,
+            "y": -0.22
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.78,
+            "y": 4
+          },
+          "to": {
+            "x": 8.22,
+            "y": 4
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4,
+            "y": 7.78
+          },
+          "to": {
+            "x": 4,
+            "y": 8.22
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0.22,
+            "y": 4
+          },
+          "to": {
+            "x": -0.22,
+            "y": 4
+          },
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4,
+            "y": -0.7
+          },
+          "text": "4 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 4,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        }
+      ]
+    },
+    "params": {
+      "kind": "regular",
+      "n": 4,
+      "side": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 16,
+        "den": 1
+      },
+      "display": "16",
+      "math": "16",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "perim-missed-side"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "perim-added-count"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "perim-labelled-only"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perim"
+      },
+      "perim-missed-side": {
+        "key": "hint.perim-missed-side"
+      },
+      "perim-added-count": {
+        "key": "hint.perim-added-count"
+      },
+      "perim-labelled-only": {
+        "key": "hint.perim-labelled-only"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perim.step.regular",
+          "params": {
+            "n": 4
+          }
+        },
+        "math": "4\\times 4=16"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.polygon-perimeter/L1/golden/3/open",
+    "generator": "geometry.polygon-perimeter",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.measures",
+    "tags": [
+      "geometry",
+      "perimeter",
+      "polygons",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.3.MD.D.8",
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "perim.find.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.6,
+        "xMax": 7.74,
+        "yMin": -1.4,
+        "yMax": 9.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "perim.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 5.14,
+              "y": 0
+            },
+            {
+              "x": 5.14,
+              "y": 5.71
+            },
+            {
+              "x": 2.86,
+              "y": 5.71
+            },
+            {
+              "x": 2.86,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.57,
+            "y": -0.7
+          },
+          "text": "9 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 9,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.59,
+            "y": 2.86
+          },
+          "text": "10 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 10,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4,
+            "y": 6.26
+          },
+          "text": "4 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 4,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.31,
+            "y": 6.86
+          },
+          "text": "4 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 4,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.43,
+            "y": 8.55
+          },
+          "text": "5 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 5,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.45,
+            "y": 4
+          },
+          "text": "14 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 14,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "end"
+        }
+      ]
+    },
+    "params": {
+      "kind": "l-shape",
+      "W": 9,
+      "H": 14,
+      "w": 4,
+      "h": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 46,
+        "den": 1
+      },
+      "display": "46",
+      "math": "46",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "110",
+        "math": "110",
+        "errorType": "perim-area"
+      },
+      {
+        "display": "23",
+        "math": "23",
+        "errorType": "perim-half"
+      },
+      {
+        "display": "42",
+        "math": "42",
+        "errorType": "perim-missed-side"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perim"
+      },
+      "perim-area": {
+        "key": "hint.perim-area"
+      },
+      "perim-half": {
+        "key": "hint.perim-half"
+      },
+      "perim-missed-side": {
+        "key": "hint.perim-missed-side"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perim.step.sum"
+        },
+        "math": "9+10+4+4+5+14=46"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.polygon-perimeter/L2/golden/1/open",
+    "generator": "geometry.polygon-perimeter",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.measures",
+    "tags": [
+      "geometry",
+      "perimeter",
+      "polygons",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.3.MD.D.8",
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "perim.find.3"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.6,
+        "xMax": 10.6,
+        "yMin": -1.4,
+        "yMax": 8.85
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "perim.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 7.65
+            },
+            {
+              "x": 0,
+              "y": 7.65
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4,
+            "y": -0.7
+          },
+          "text": "9.2 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 9.2,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 8.45,
+            "y": 3.83
+          },
+          "text": "8.8 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 8.8,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "rectangle",
+      "sides": [
+        9.2,
+        8.8
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 36,
+        "den": 1
+      },
+      "display": "36",
+      "math": "36",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "perim-half"
+      },
+      {
+        "display": "27.2",
+        "math": "27.2",
+        "errorType": "perim-missed-side"
+      },
+      {
+        "display": "80.96",
+        "math": "80.96",
+        "errorType": "perim-area"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perim"
+      },
+      "perim-half": {
+        "key": "hint.perim-half"
+      },
+      "perim-missed-side": {
+        "key": "hint.perim-missed-side"
+      },
+      "perim-area": {
+        "key": "hint.perim-area"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perim.step.rect"
+        },
+        "math": "2\\times(9.2+8.8)=36"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.polygon-perimeter/L2/golden/2/open",
+    "generator": "geometry.polygon-perimeter",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.measures",
+    "tags": [
+      "geometry",
+      "perimeter",
+      "polygons",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.3.MD.D.8",
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "perim.regular.1"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.6,
+        "xMax": 10.6,
+        "yMin": -1.4,
+        "yMax": 9.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "perim.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4,
+            "y": 0.22
+          },
+          "to": {
+            "x": 4,
+            "y": -0.22
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 7.78,
+            "y": 4
+          },
+          "to": {
+            "x": 8.22,
+            "y": 4
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 4,
+            "y": 7.78
+          },
+          "to": {
+            "x": 4,
+            "y": 8.22
+          },
+          "role": "shape"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0.22,
+            "y": 4
+          },
+          "to": {
+            "x": -0.22,
+            "y": 4
+          },
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4,
+            "y": -0.7
+          },
+          "text": "4.4 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 4.4,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        }
+      ]
+    },
+    "params": {
+      "kind": "regular",
+      "n": 4,
+      "side": 4.4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 88,
+        "den": 5
+      },
+      "display": "17.6",
+      "math": "17.6",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "8.4",
+        "math": "8.4",
+        "errorType": "perim-added-count"
+      },
+      {
+        "display": "4.4",
+        "math": "4.4",
+        "errorType": "perim-labelled-only"
+      },
+      {
+        "display": "13.2",
+        "math": "13.2",
+        "errorType": "perim-missed-side"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perim"
+      },
+      "perim-added-count": {
+        "key": "hint.perim-added-count"
+      },
+      "perim-labelled-only": {
+        "key": "hint.perim-labelled-only"
+      },
+      "perim-missed-side": {
+        "key": "hint.perim-missed-side"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perim.step.regular",
+          "params": {
+            "n": 4
+          }
+        },
+        "math": "4\\times 4.4=17.6"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.polygon-perimeter/L2/golden/3/open",
+    "generator": "geometry.polygon-perimeter",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.measures",
+    "tags": [
+      "geometry",
+      "perimeter",
+      "polygons",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.3.MD.D.8",
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "perim.find.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.6,
+        "xMax": 7.54,
+        "yMin": -1.4,
+        "yMax": 9.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "perim.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 4.94,
+              "y": 0
+            },
+            {
+              "x": 4.94,
+              "y": 5.12
+            },
+            {
+              "x": 2.52,
+              "y": 5.12
+            },
+            {
+              "x": 2.52,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.47,
+            "y": -0.7
+          },
+          "text": "5.5 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 5.5,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.39,
+            "y": 2.56
+          },
+          "text": "5.7 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 5.7,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.73,
+            "y": 5.67
+          },
+          "text": "2.7 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 2.7,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.97,
+            "y": 6.56
+          },
+          "text": "3.2 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 3.2,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.26,
+            "y": 8.55
+          },
+          "text": "2.8 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 2.8,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.45,
+            "y": 4
+          },
+          "text": "8.9 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 8.9,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "end"
+        }
+      ]
+    },
+    "params": {
+      "kind": "l-shape",
+      "W": 5.5,
+      "H": 8.9,
+      "w": 2.7,
+      "h": 3.2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 144,
+        "den": 5
+      },
+      "display": "28.8",
+      "math": "28.8",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "26.1",
+        "math": "26.1",
+        "errorType": "perim-missed-side"
+      },
+      {
+        "display": "14.4",
+        "math": "14.4",
+        "errorType": "perim-half"
+      },
+      {
+        "display": "40.31",
+        "math": "40.31",
+        "errorType": "perim-area"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perim"
+      },
+      "perim-missed-side": {
+        "key": "hint.perim-missed-side"
+      },
+      "perim-half": {
+        "key": "hint.perim-half"
+      },
+      "perim-area": {
+        "key": "hint.perim-area"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perim.step.sum"
+        },
+        "math": "5.5+5.7+2.7+3.2+2.8+8.9=28.8"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.polygon-perimeter/L3/golden/1/open",
+    "generator": "geometry.polygon-perimeter",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.measures",
+    "tags": [
+      "geometry",
+      "perimeter",
+      "polygons",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.3.MD.D.8",
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "perim.inverse.rect.2",
+      "params": {
+        "P": 25
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.6,
+        "xMax": 6.36,
+        "yMin": -1.4,
+        "yMax": 9.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "perim.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3.76,
+              "y": 0
+            },
+            {
+              "x": 3.76,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.88,
+            "y": -0.7
+          },
+          "text": "4 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 4,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.21,
+            "y": 4
+          },
+          "text": "x",
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "rect-inverse",
+      "P": 25,
+      "w": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 17,
+        "den": 2
+      },
+      "display": "8.5",
+      "math": "8.5",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "10.5",
+        "math": "10.5",
+        "errorType": "perim-one-width"
+      },
+      {
+        "display": "21",
+        "math": "21",
+        "errorType": "perim-subtract-once"
+      },
+      {
+        "display": "12.5",
+        "math": "12.5",
+        "errorType": "perim-half"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perim"
+      },
+      "perim-one-width": {
+        "key": "hint.perim-one-width"
+      },
+      "perim-subtract-once": {
+        "key": "hint.perim-subtract-once"
+      },
+      "perim-half": {
+        "key": "hint.perim-half"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perim.step.inverse"
+        },
+        "math": "2x=25-2\\times 4=17,\\quad x=8.5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.polygon-perimeter/L3/golden/2/open",
+    "generator": "geometry.polygon-perimeter",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.measures",
+    "tags": [
+      "geometry",
+      "perimeter",
+      "polygons",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.3.MD.D.8",
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "perim.inverse.rect.2",
+      "params": {
+        "P": 65
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.6,
+        "xMax": 9.46,
+        "yMin": -1.4,
+        "yMax": 9.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "perim.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 6.86,
+              "y": 0
+            },
+            {
+              "x": 6.86,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.43,
+            "y": -0.7
+          },
+          "text": "15 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 15,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.31,
+            "y": 4
+          },
+          "text": "x",
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "rect-inverse",
+      "P": 65,
+      "w": 15
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 35,
+        "den": 2
+      },
+      "display": "17.5",
+      "math": "17.5",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "32.5",
+        "math": "32.5",
+        "errorType": "perim-half"
+      },
+      {
+        "display": "25",
+        "math": "25",
+        "errorType": "perim-one-width"
+      },
+      {
+        "display": "35",
+        "math": "35",
+        "errorType": "perim-not-halved"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perim"
+      },
+      "perim-half": {
+        "key": "hint.perim-half"
+      },
+      "perim-one-width": {
+        "key": "hint.perim-one-width"
+      },
+      "perim-not-halved": {
+        "key": "hint.perim-not-halved"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perim.step.inverse"
+        },
+        "math": "2x=65-2\\times 15=35,\\quad x=17.5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.polygon-perimeter/L3/golden/3/open",
+    "generator": "geometry.polygon-perimeter",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.measures",
+    "tags": [
+      "geometry",
+      "perimeter",
+      "polygons",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.3.MD.D.8",
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "perim.inverse.rect.1",
+      "params": {
+        "P": 34
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.6,
+        "xMax": 9.71,
+        "yMin": -1.4,
+        "yMax": 9.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "perim.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 7.11,
+              "y": 0
+            },
+            {
+              "x": 7.11,
+              "y": 8
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.56,
+            "y": -0.7
+          },
+          "text": "8 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 8,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 7.56,
+            "y": 4
+          },
+          "text": "x",
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "start"
+        }
+      ]
+    },
+    "params": {
+      "kind": "rect-inverse",
+      "P": 34,
+      "w": 8
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 9,
+        "den": 1
+      },
+      "display": "9",
+      "math": "9",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "perim-one-width"
+      },
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "perim-not-halved"
+      },
+      {
+        "display": "26",
+        "math": "26",
+        "errorType": "perim-subtract-once"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perim"
+      },
+      "perim-one-width": {
+        "key": "hint.perim-one-width"
+      },
+      "perim-not-halved": {
+        "key": "hint.perim-not-halved"
+      },
+      "perim-subtract-once": {
+        "key": "hint.perim-subtract-once"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perim.step.inverse"
+        },
+        "math": "2x=34-2\\times 8=18,\\quad x=9"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.polygon-perimeter/L4/golden/1/open",
+    "generator": "geometry.polygon-perimeter",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.measures",
+    "tags": [
+      "geometry",
+      "perimeter",
+      "polygons",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.3.MD.D.8",
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "perim.units.1"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.6,
+        "xMax": 5.93,
+        "yMin": -1.4,
+        "yMax": 9.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "perim.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3.33,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.67,
+            "y": -0.7
+          },
+          "text": "45 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 45,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.08,
+            "y": 4.17
+          },
+          "text": "1.17 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 1.17,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.45,
+            "y": 4
+          },
+          "text": "108 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 108,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "end"
+        }
+      ]
+    },
+    "params": {
+      "kind": "mixed-units",
+      "sides": [
+        "45 cm",
+        "108 cm",
+        "1.17 m"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 270,
+        "den": 1
+      },
+      "display": "270",
+      "math": "270",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "153",
+        "math": "153",
+        "errorType": "perim-missed-side"
+      },
+      {
+        "display": "2.7",
+        "math": "2.7",
+        "errorType": "perim-in-meters"
+      },
+      {
+        "display": "154.17",
+        "math": "154.17",
+        "errorType": "perim-units"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perim"
+      },
+      "perim-missed-side": {
+        "key": "hint.perim-missed-side"
+      },
+      "perim-in-meters": {
+        "key": "hint.perim-in-meters"
+      },
+      "perim-units": {
+        "key": "hint.perim-units"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perim.step.convert"
+        },
+        "math": "1.17\\,\\text{m}=117\\,\\text{cm}"
+      },
+      {
+        "message": {
+          "key": "perim.step.sum"
+        },
+        "math": "45+108+117=270"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.polygon-perimeter/L4/golden/2/open",
+    "generator": "geometry.polygon-perimeter",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.measures",
+    "tags": [
+      "geometry",
+      "perimeter",
+      "polygons",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.3.MD.D.8",
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "perim.units.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.6,
+        "xMax": 5.93,
+        "yMin": -1.4,
+        "yMax": 9.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "perim.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 3.33,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 8
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.67,
+            "y": -0.7
+          },
+          "text": "0.45 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 0.45,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.08,
+            "y": 4.17
+          },
+          "text": "117 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 117,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.45,
+            "y": 4
+          },
+          "text": "108 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 108,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "end"
+        }
+      ]
+    },
+    "params": {
+      "kind": "mixed-units",
+      "sides": [
+        "0.45 m",
+        "108 cm",
+        "117 cm"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 270,
+        "den": 1
+      },
+      "display": "270",
+      "math": "270",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "2.7",
+        "math": "2.7",
+        "errorType": "perim-in-meters"
+      },
+      {
+        "display": "153",
+        "math": "153",
+        "errorType": "perim-missed-side"
+      },
+      {
+        "display": "225.45",
+        "math": "225.45",
+        "errorType": "perim-units"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perim"
+      },
+      "perim-in-meters": {
+        "key": "hint.perim-in-meters"
+      },
+      "perim-missed-side": {
+        "key": "hint.perim-missed-side"
+      },
+      "perim-units": {
+        "key": "hint.perim-units"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perim.step.convert"
+        },
+        "math": "0.45\\,\\text{m}=45\\,\\text{cm}"
+      },
+      {
+        "message": {
+          "key": "perim.step.sum"
+        },
+        "math": "45+108+117=270"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.polygon-perimeter/L4/golden/3/open",
+    "generator": "geometry.polygon-perimeter",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.measures",
+    "tags": [
+      "geometry",
+      "perimeter",
+      "polygons",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEM",
+      "US.CCSS.3.MD.D.8",
+      "US.CCSS.6.G.A.1"
+    ],
+    "prompt": {
+      "key": "perim.units.2"
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -2.6,
+        "xMax": 10.6,
+        "yMin": -1.4,
+        "yMax": 7.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "perim.alt"
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 8,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 6
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4,
+            "y": -0.7
+          },
+          "text": "0.32 m",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 0.32,
+              "u": "m"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "middle"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.27,
+            "y": 3.46
+          },
+          "text": "40 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 40,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "start"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.45,
+            "y": 3
+          },
+          "text": "24 cm",
+          "message": {
+            "key": "fig.len",
+            "params": {
+              "x": 24,
+              "u": "cm"
+            }
+          },
+          "role": "label",
+          "size": 13,
+          "bold": false,
+          "anchor": "end"
+        }
+      ]
+    },
+    "params": {
+      "kind": "mixed-units",
+      "sides": [
+        "0.32 m",
+        "24 cm",
+        "40 cm"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 96,
+        "den": 1
+      },
+      "display": "96",
+      "math": "96",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "56",
+        "math": "56",
+        "errorType": "perim-missed-side"
+      },
+      {
+        "display": "64.32",
+        "math": "64.32",
+        "errorType": "perim-units"
+      },
+      {
+        "display": "0.96",
+        "math": "0.96",
+        "errorType": "perim-in-meters"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.perim"
+      },
+      "perim-missed-side": {
+        "key": "hint.perim-missed-side"
+      },
+      "perim-units": {
+        "key": "hint.perim-units"
+      },
+      "perim-in-meters": {
+        "key": "hint.perim-in-meters"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "perim.step.convert"
+        },
+        "math": "0.32\\,\\text{m}=32\\,\\text{cm}"
+      },
+      {
+        "message": {
+          "key": "perim.step.sum"
+        },
+        "math": "32+24+40=96"
+      }
+    ]
+  }
+]
