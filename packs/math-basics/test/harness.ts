@@ -11,12 +11,12 @@
  *   - optional: the set of `params.kind` values each level reaches.
  * test/coverage.test.ts makes sure every generator in the pack has exactly one row.
  */
-import { describe, expect, it } from "vitest";
+import { beforeAll, describe, expect, it } from "vitest";
 import { Catalog } from "@exammaker/i18n";
 import { checkDeterminism, fuzz, rigor as rigorReport, variety } from "@exammaker/verify";
 import { generate, levelsOf } from "@exammaker/core";
 import type { ExerciseDefinition, ExerciseInstance, Level, ResponseFormat } from "@exammaker/core";
-import type { Oracle } from "@exammaker/verify";
+import type { FuzzReport, Oracle } from "@exammaker/verify";
 import { pack } from "../src/index.js";
 
 export interface Case {
@@ -62,8 +62,29 @@ const body = (i: ExerciseInstance) => JSON.stringify({ ...i, id: undefined, form
 
 export function testGenerators(cases: Case[]): void {
   describe.each(cases)("$def.id", ({ def, oracle, minDistinct, formatMinDistinct = {}, kinds, kindParam = "kind", rigor }) => {
-    const report = fuzz(def, { seeds: SEEDS, oracle, catalog });
     const levels = levelsOf(def);
+    const kindFormat = def.formats.find((f) => f === "choice" || f === "open") ?? def.formats[0]!;
+    // Fuzz once per generator and keep only the numbers the tests check: holding every instance of every generator
+    // until the end of the file ran out of memory on files with many figures.
+    let summary: {
+      failures: FuzzReport["failures"];
+      variety: Partial<Record<ResponseFormat, Record<number, ReturnType<typeof variety>>>>;
+      rigor: Record<number, ReturnType<typeof rigorReport>>;
+      kinds: Record<number, Set<string>>;
+    };
+    beforeAll(() => {
+      const report = fuzz(def, { seeds: SEEDS, oracle, catalog });
+      summary = { failures: report.failures, variety: {}, rigor: {}, kinds: {} };
+      for (const format of def.formats) {
+        const v: Record<number, ReturnType<typeof variety>> = {};
+        for (const level of levels) v[level] = variety(report.byFormat[format]![level]!);
+        summary.variety[format] = v;
+      }
+      for (const level of levels) {
+        if (rigor) summary.rigor[level] = rigorReport(report.byLevel[level]!);
+        summary.kinds[level] = new Set(report.byFormat[kindFormat]![level]!.map((i) => String(i.params[kindParam])));
+      }
+    });
 
     it("has one minDistinct entry per level", () => {
       expect(minDistinct.length).toBe(def.levels);
@@ -71,7 +92,7 @@ export function testGenerators(cases: Case[]): void {
     });
 
     it(`passes invariants and the independent oracle on ${SEEDS} seeds per level and format`, () => {
-      expect(report.failures.slice(0, 5)).toEqual([]);
+      expect(summary.failures.slice(0, 5)).toEqual([]);
     });
 
     it("is deterministic per seed and never touches Math.random", () => {
@@ -83,7 +104,7 @@ export function testGenerators(cases: Case[]): void {
         for (const level of levels) {
           const at = `${format} L${level}`;
           expect(JSON.stringify(generate(def, { seed: "one", level, format })), at).not.toBe(JSON.stringify(generate(def, { seed: "two", level, format })));
-          const v = variety(report.byFormat[format]![level]!);
+          const v = summary.variety[format]![level]!;
           const min = Math.min((formatMinDistinct[format] ?? minDistinct)[level]!, SEEDS);
           expect(v.distinctInstances, `${at}: ${JSON.stringify(v)}`).toBeGreaterThanOrEqual(min);
           expect(v.distinctPromptKeys, `${at} prompt templates`).toBeGreaterThanOrEqual(3);
@@ -97,7 +118,7 @@ export function testGenerators(cases: Case[]): void {
         expect(rigor.maxPlaces.length, "maxPlaces entries").toBe(def.levels);
         for (let l = 1; l < def.levels; l++) expect(rigor.reach[l]![0], `L${l} reaches fewer places than L${l - 1}`).toBeGreaterThanOrEqual(rigor.reach[l - 1]![0]);
         for (const level of levels) {
-          const r = rigorReport(report.byLevel[level]!);
+          const r = summary.rigor[level]!;
           const [k, share] = rigor.reach[level]!;
           expect(r.reach[k] ?? 0, `L${level}: share of instances with ${k}+ decimal places`).toBeGreaterThanOrEqual(share);
           expect(r.maxPlaces, `L${level}: most decimal places`).toBeLessThanOrEqual(rigor.maxPlaces[level]!);
@@ -108,8 +129,7 @@ export function testGenerators(cases: Case[]): void {
 
     if (kinds) {
       it("reaches exactly the expected kinds", () => {
-        const format = def.formats.find((f) => f === "choice" || f === "open") ?? def.formats[0]!;
-        const seen = (level: Level) => new Set(report.byFormat[format]![level]!.map((i) => String(i.params[kindParam])));
+        const seen = (level: Level) => summary.kinds[level]!;
         if ("all" in kinds) {
           const union = new Set(levels.flatMap((l) => [...seen(l)]));
           expect([...union].sort()).toEqual([...kinds.all].sort());
