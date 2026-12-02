@@ -1,0 +1,1879 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L0/golden/1/open",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.to.1"
+    },
+    "math": "700\\,000",
+    "params": {
+      "kind": "to-sci-large",
+      "number": "700000"
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "sci.part.coefficient"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 7,
+              "den": 1
+            },
+            "display": "7",
+            "math": "7",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "sci.part.exponent"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5,
+              "den": 1
+            },
+            "display": "5",
+            "math": "5",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.sci.to"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.move-left",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "700\\,000=7\\times 10^{5}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L0/golden/2/open",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.to.2"
+    },
+    "math": "8\\,100\\,000",
+    "params": {
+      "kind": "to-sci-large",
+      "number": "8100000"
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "sci.part.coefficient"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 81,
+              "den": 10
+            },
+            "display": "8.1",
+            "math": "8.1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "sci.part.exponent"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 6,
+              "den": 1
+            },
+            "display": "6",
+            "math": "6",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.sci.to"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.move-left",
+          "params": {
+            "k": 6
+          }
+        },
+        "math": "8\\,100\\,000=8.1\\times 10^{6}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L0/golden/3/open",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.to.2"
+    },
+    "math": "900\\,000",
+    "params": {
+      "kind": "to-sci-large",
+      "number": "900000"
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "sci.part.coefficient"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 9,
+              "den": 1
+            },
+            "display": "9",
+            "math": "9",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "sci.part.exponent"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5,
+              "den": 1
+            },
+            "display": "5",
+            "math": "5",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.sci.to"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.move-left",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "900\\,000=9\\times 10^{5}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L1/golden/1/open",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.to.2"
+    },
+    "math": "21\\,500\\,000\\,000",
+    "params": {
+      "kind": "to-sci-large",
+      "number": "21500000000"
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "sci.part.coefficient"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 43,
+              "den": 20
+            },
+            "display": "2.15",
+            "math": "2.15",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "sci.part.exponent"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 10,
+              "den": 1
+            },
+            "display": "10",
+            "math": "10",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.sci.to"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.move-left",
+          "params": {
+            "k": 10
+          }
+        },
+        "math": "21\\,500\\,000\\,000=2.15\\times 10^{10}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L1/golden/2/open",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.to.3"
+    },
+    "math": "38\\,000\\,000",
+    "params": {
+      "kind": "to-sci-large",
+      "number": "38000000"
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "sci.part.coefficient"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 19,
+              "den": 5
+            },
+            "display": "3.8",
+            "math": "3.8",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "sci.part.exponent"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 7,
+              "den": 1
+            },
+            "display": "7",
+            "math": "7",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.sci.to"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.move-left",
+          "params": {
+            "k": 7
+          }
+        },
+        "math": "38\\,000\\,000=3.8\\times 10^{7}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L1/golden/3/open",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.to.2"
+    },
+    "math": "93\\,000\\,000\\,000",
+    "params": {
+      "kind": "to-sci-large",
+      "number": "93000000000"
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "sci.part.coefficient"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 93,
+              "den": 10
+            },
+            "display": "9.3",
+            "math": "9.3",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "sci.part.exponent"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 10,
+              "den": 1
+            },
+            "display": "10",
+            "math": "10",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.sci.to"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.move-left",
+          "params": {
+            "k": 10
+          }
+        },
+        "math": "93\\,000\\,000\\,000=9.3\\times 10^{10}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L2/golden/1/open",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.to.2"
+    },
+    "math": "0.000\\,44",
+    "params": {
+      "kind": "to-sci-small",
+      "number": "0.00044"
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "sci.part.coefficient"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 22,
+              "den": 5
+            },
+            "display": "4.4",
+            "math": "4.4",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "sci.part.exponent"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -4,
+              "den": 1
+            },
+            "display": "-4",
+            "math": "-4",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.sci.to"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.move-right",
+          "params": {
+            "k": 4
+          }
+        },
+        "math": "0.000\\,44=4.4\\times 10^{-4}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L2/golden/2/open",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.to.1"
+    },
+    "math": "0.000\\,007",
+    "params": {
+      "kind": "to-sci-small",
+      "number": "0.000007"
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "sci.part.coefficient"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 7,
+              "den": 1
+            },
+            "display": "7",
+            "math": "7",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "sci.part.exponent"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -6,
+              "den": 1
+            },
+            "display": "-6",
+            "math": "-6",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.sci.to"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.move-right",
+          "params": {
+            "k": 6
+          }
+        },
+        "math": "0.000\\,007=7\\times 10^{-6}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L2/golden/3/open",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.to.2"
+    },
+    "math": "0.000\\,003",
+    "params": {
+      "kind": "to-sci-small",
+      "number": "0.000003"
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "sci.part.coefficient"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3,
+              "den": 1
+            },
+            "display": "3",
+            "math": "3",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "sci.part.exponent"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -6,
+              "den": 1
+            },
+            "display": "-6",
+            "math": "-6",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.sci.to"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.move-right",
+          "params": {
+            "k": 6
+          }
+        },
+        "math": "0.000\\,003=3\\times 10^{-6}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L3/golden/1/open",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.from.1"
+    },
+    "math": "2.417\\times 10^{-1}",
+    "params": {
+      "kind": "from-sci",
+      "c": "2.417",
+      "e": -1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 2417,
+        "den": 10000
+      },
+      "display": "0.2417",
+      "math": "0.2417",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "24.17",
+        "math": "24.17",
+        "errorType": "sci-exponent-sign"
+      },
+      {
+        "display": "0.02417",
+        "math": "0.02417",
+        "errorType": "sci-miscount-zeros"
+      },
+      {
+        "display": "2.417",
+        "math": "2.417",
+        "errorType": "sci-miscount-zeros"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sci.from"
+      },
+      "sci-exponent-sign": {
+        "key": "hint.sci-exponent-sign"
+      },
+      "sci-miscount-zeros": {
+        "key": "hint.sci-miscount-zeros"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.left",
+          "params": {
+            "k": 1
+          }
+        },
+        "math": "2.417\\times 10^{-1}=0.241\\,7"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L3/golden/2/open",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.from.2"
+    },
+    "math": "5.5\\times 10^{3}",
+    "params": {
+      "kind": "from-sci",
+      "c": "5.5",
+      "e": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5500,
+        "den": 1
+      },
+      "display": "5500",
+      "math": "5500",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "550",
+        "math": "550",
+        "errorType": "sci-miscount-zeros"
+      },
+      {
+        "display": "55000",
+        "math": "55000",
+        "errorType": "sci-miscount-zeros"
+      },
+      {
+        "display": "0.0055",
+        "math": "0.0055",
+        "errorType": "sci-exponent-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sci.from"
+      },
+      "sci-miscount-zeros": {
+        "key": "hint.sci-miscount-zeros"
+      },
+      "sci-exponent-sign": {
+        "key": "hint.sci-exponent-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.right",
+          "params": {
+            "k": 3
+          }
+        },
+        "math": "5.5\\times 10^{3}=5\\,500"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L3/golden/3/open",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.from.2"
+    },
+    "math": "5.249\\times 10^{-5}",
+    "params": {
+      "kind": "from-sci",
+      "c": "5.249",
+      "e": -5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5249,
+        "den": 100000000
+      },
+      "display": "0.00005249",
+      "math": "0.00005249",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "524900",
+        "math": "524900",
+        "errorType": "sci-exponent-sign"
+      },
+      {
+        "display": "0.000005249",
+        "math": "0.000005249",
+        "errorType": "sci-miscount-zeros"
+      },
+      {
+        "display": "0.0005249",
+        "math": "0.0005249",
+        "errorType": "sci-miscount-zeros"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sci.from"
+      },
+      "sci-exponent-sign": {
+        "key": "hint.sci-exponent-sign"
+      },
+      "sci-miscount-zeros": {
+        "key": "hint.sci-miscount-zeros"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.left",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "5.249\\times 10^{-5}=0.000\\,052\\,49"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L4/golden/1/open",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.product.2"
+    },
+    "math": "\\left(8\\times 10^{7}\\right)\\cdot\\left(5\\times 10^{1}\\right)",
+    "params": {
+      "kind": "product",
+      "a": "8",
+      "p": 7,
+      "b": "5",
+      "q": 1
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "sci.part.coefficient"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 4,
+              "den": 1
+            },
+            "display": "4",
+            "math": "4",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "sci.part.exponent"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 9,
+              "den": 1
+            },
+            "display": "9",
+            "math": "9",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.sci.product"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.product"
+        },
+        "math": "8\\cdot 5=40,\\quad 10^{7}\\cdot 10^{1}=10^{8}"
+      },
+      {
+        "message": {
+          "key": "sci.step.renormalize"
+        },
+        "math": "40\\times 10^{8}=4\\times 10^{9}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L4/golden/2/open",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.product.2"
+    },
+    "math": "\\left(8.4\\times 10^{-4}\\right)\\cdot\\left(2\\times 10^{-9}\\right)",
+    "params": {
+      "kind": "product",
+      "a": "8.4",
+      "p": -4,
+      "b": "2",
+      "q": -9
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "sci.part.coefficient"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 42,
+              "den": 25
+            },
+            "display": "1.68",
+            "math": "1.68",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "sci.part.exponent"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -12,
+              "den": 1
+            },
+            "display": "-12",
+            "math": "-12",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.sci.product"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.product"
+        },
+        "math": "8.4\\cdot 2=16.8,\\quad 10^{-4}\\cdot 10^{-9}=10^{-13}"
+      },
+      {
+        "message": {
+          "key": "sci.step.renormalize"
+        },
+        "math": "16.8\\times 10^{-13}=1.68\\times 10^{-12}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L4/golden/3/open",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.product.3"
+    },
+    "math": "\\left(6\\times 10^{6}\\right)\\cdot\\left(2.4\\times 10^{-1}\\right)",
+    "params": {
+      "kind": "product",
+      "a": "6",
+      "p": 6,
+      "b": "2.4",
+      "q": -1
+    },
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "sci.part.coefficient"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 36,
+              "den": 25
+            },
+            "display": "1.44",
+            "math": "1.44",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "sci.part.exponent"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 6,
+              "den": 1
+            },
+            "display": "6",
+            "math": "6",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.sci.product"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.product"
+        },
+        "math": "6\\cdot 2.4=14.4,\\quad 10^{6}\\cdot 10^{-1}=10^{5}"
+      },
+      {
+        "message": {
+          "key": "sci.step.renormalize"
+        },
+        "math": "14.4\\times 10^{5}=1.44\\times 10^{6}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L0/golden/1",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.to.3"
+    },
+    "math": "700\\,000",
+    "params": {
+      "kind": "to-sci-large",
+      "number": "700000"
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "7 × 10^5",
+      "display": "7 × 10^5",
+      "math": "7\\times 10^{5}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "7 × 10^6",
+        "math": "7\\times 10^{6}",
+        "errorType": "sci-miscount-zeros"
+      },
+      {
+        "display": "7 × 10^−5",
+        "math": "7\\times 10^{-5}",
+        "errorType": "sci-exponent-sign"
+      },
+      {
+        "display": "7 × 10^4",
+        "math": "7\\times 10^{4}",
+        "errorType": "sci-miscount-zeros"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sci.to"
+      },
+      "sci-miscount-zeros": {
+        "key": "hint.sci-miscount-zeros"
+      },
+      "sci-exponent-sign": {
+        "key": "hint.sci-exponent-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.move-left",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "700\\,000=7\\times 10^{5}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L1/golden/1",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.to.1"
+    },
+    "math": "21\\,500\\,000\\,000",
+    "params": {
+      "kind": "to-sci-large",
+      "number": "21500000000"
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "2.15 × 10^10",
+      "display": "2.15 × 10^10",
+      "math": "2.15\\times 10^{10}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "215 × 10^8",
+        "math": "215\\times 10^{8}",
+        "errorType": "sci-not-normalized"
+      },
+      {
+        "display": "2.15 × 10^9",
+        "math": "2.15\\times 10^{9}",
+        "errorType": "sci-miscount-zeros"
+      },
+      {
+        "display": "2.15 × 10^11",
+        "math": "2.15\\times 10^{11}",
+        "errorType": "sci-miscount-zeros"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sci.to"
+      },
+      "sci-not-normalized": {
+        "key": "hint.sci-not-normalized"
+      },
+      "sci-miscount-zeros": {
+        "key": "hint.sci-miscount-zeros"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.move-left",
+          "params": {
+            "k": 10
+          }
+        },
+        "math": "21\\,500\\,000\\,000=2.15\\times 10^{10}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L2/golden/1",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.to.2"
+    },
+    "math": "0.000\\,44",
+    "params": {
+      "kind": "to-sci-small",
+      "number": "0.00044"
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "4.4 × 10^−4",
+      "display": "4.4 × 10^−4",
+      "math": "4.4\\times 10^{-4}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "4.4 × 10^−5",
+        "math": "4.4\\times 10^{-5}",
+        "errorType": "sci-miscount-zeros"
+      },
+      {
+        "display": "44 × 10^−5",
+        "math": "44\\times 10^{-5}",
+        "errorType": "sci-not-normalized"
+      },
+      {
+        "display": "4.4 × 10^4",
+        "math": "4.4\\times 10^{4}",
+        "errorType": "sci-exponent-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sci.to"
+      },
+      "sci-miscount-zeros": {
+        "key": "hint.sci-miscount-zeros"
+      },
+      "sci-not-normalized": {
+        "key": "hint.sci-not-normalized"
+      },
+      "sci-exponent-sign": {
+        "key": "hint.sci-exponent-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.move-right",
+          "params": {
+            "k": 4
+          }
+        },
+        "math": "0.000\\,44=4.4\\times 10^{-4}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L4/golden/1",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.product.3"
+    },
+    "math": "\\left(8\\times 10^{7}\\right)\\cdot\\left(5\\times 10^{1}\\right)",
+    "params": {
+      "kind": "product",
+      "a": "8",
+      "p": 7,
+      "b": "5",
+      "q": 1
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "4 × 10^9",
+      "display": "4 × 10^9",
+      "math": "4\\times 10^{9}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "13 × 10^8",
+        "math": "13\\times 10^{8}",
+        "errorType": "sci-added-coefficients"
+      },
+      {
+        "display": "4 × 10^7",
+        "math": "4\\times 10^{7}",
+        "errorType": "sci-multiplied-exponents"
+      },
+      {
+        "display": "40 × 10^8",
+        "math": "40\\times 10^{8}",
+        "errorType": "sci-not-normalized"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sci.product"
+      },
+      "sci-added-coefficients": {
+        "key": "hint.sci-added-coefficients"
+      },
+      "sci-multiplied-exponents": {
+        "key": "hint.sci-multiplied-exponents"
+      },
+      "sci-not-normalized": {
+        "key": "hint.sci-not-normalized"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.product"
+        },
+        "math": "8\\cdot 5=40,\\quad 10^{7}\\cdot 10^{1}=10^{8}"
+      },
+      {
+        "message": {
+          "key": "sci.step.renormalize"
+        },
+        "math": "40\\times 10^{8}=4\\times 10^{9}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L0/golden/1/true-false",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.to.3"
+    },
+    "math": "700\\,000",
+    "params": {
+      "kind": "to-sci-large",
+      "number": "700000"
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "7 × 10^5",
+      "display": "7 × 10^5",
+      "math": "7\\times 10^{5}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "7 × 10^6",
+        "math": "7\\times 10^{6}",
+        "errorType": "sci-miscount-zeros"
+      },
+      {
+        "display": "7 × 10^−5",
+        "math": "7\\times 10^{-5}",
+        "errorType": "sci-exponent-sign"
+      },
+      {
+        "display": "7 × 10^4",
+        "math": "7\\times 10^{4}",
+        "errorType": "sci-miscount-zeros"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sci.to"
+      },
+      "sci-miscount-zeros": {
+        "key": "hint.sci-miscount-zeros"
+      },
+      "sci-exponent-sign": {
+        "key": "hint.sci-exponent-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.move-left",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "700\\,000=7\\times 10^{5}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L1/golden/1/true-false",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.to.1"
+    },
+    "math": "21\\,500\\,000\\,000",
+    "params": {
+      "kind": "to-sci-large",
+      "number": "21500000000"
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "2.15 × 10^10",
+      "display": "2.15 × 10^10",
+      "math": "2.15\\times 10^{10}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "215 × 10^8",
+        "math": "215\\times 10^{8}",
+        "errorType": "sci-not-normalized"
+      },
+      {
+        "display": "2.15 × 10^9",
+        "math": "2.15\\times 10^{9}",
+        "errorType": "sci-miscount-zeros"
+      },
+      {
+        "display": "2.15 × 10^11",
+        "math": "2.15\\times 10^{11}",
+        "errorType": "sci-miscount-zeros"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sci.to"
+      },
+      "sci-not-normalized": {
+        "key": "hint.sci-not-normalized"
+      },
+      "sci-miscount-zeros": {
+        "key": "hint.sci-miscount-zeros"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.move-left",
+          "params": {
+            "k": 10
+          }
+        },
+        "math": "21\\,500\\,000\\,000=2.15\\times 10^{10}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L2/golden/1/true-false",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.to.2"
+    },
+    "math": "0.000\\,44",
+    "params": {
+      "kind": "to-sci-small",
+      "number": "0.00044"
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "4.4 × 10^−4",
+      "display": "4.4 × 10^−4",
+      "math": "4.4\\times 10^{-4}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "4.4 × 10^−5",
+        "math": "4.4\\times 10^{-5}",
+        "errorType": "sci-miscount-zeros"
+      },
+      {
+        "display": "44 × 10^−5",
+        "math": "44\\times 10^{-5}",
+        "errorType": "sci-not-normalized"
+      },
+      {
+        "display": "4.4 × 10^4",
+        "math": "4.4\\times 10^{4}",
+        "errorType": "sci-exponent-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sci.to"
+      },
+      "sci-miscount-zeros": {
+        "key": "hint.sci-miscount-zeros"
+      },
+      "sci-not-normalized": {
+        "key": "hint.sci-not-normalized"
+      },
+      "sci-exponent-sign": {
+        "key": "hint.sci-exponent-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.move-right",
+          "params": {
+            "k": 4
+          }
+        },
+        "math": "0.000\\,44=4.4\\times 10^{-4}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.scientific-notation/L4/golden/1/true-false",
+    "generator": "decimals.scientific-notation",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "scientific-notation",
+      "powers-of-ten",
+      "decimals",
+      "exponents"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.8.EE.A.3",
+      "US.CCSS.8.EE.A.4"
+    ],
+    "prompt": {
+      "key": "sci.product.3"
+    },
+    "math": "\\left(8\\times 10^{7}\\right)\\cdot\\left(5\\times 10^{1}\\right)",
+    "params": {
+      "kind": "product",
+      "a": "8",
+      "p": 7,
+      "b": "5",
+      "q": 1
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "4 × 10^9",
+      "display": "4 × 10^9",
+      "math": "4\\times 10^{9}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "13 × 10^8",
+        "math": "13\\times 10^{8}",
+        "errorType": "sci-added-coefficients"
+      },
+      {
+        "display": "4 × 10^7",
+        "math": "4\\times 10^{7}",
+        "errorType": "sci-multiplied-exponents"
+      },
+      {
+        "display": "40 × 10^8",
+        "math": "40\\times 10^{8}",
+        "errorType": "sci-not-normalized"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.sci.product"
+      },
+      "sci-added-coefficients": {
+        "key": "hint.sci-added-coefficients"
+      },
+      "sci-multiplied-exponents": {
+        "key": "hint.sci-multiplied-exponents"
+      },
+      "sci-not-normalized": {
+        "key": "hint.sci-not-normalized"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "sci.step.product"
+        },
+        "math": "8\\cdot 5=40,\\quad 10^{7}\\cdot 10^{1}=10^{8}"
+      },
+      {
+        "message": {
+          "key": "sci.step.renormalize"
+        },
+        "math": "40\\times 10^{8}=4\\times 10^{9}"
+      }
+    ]
+  }
+]

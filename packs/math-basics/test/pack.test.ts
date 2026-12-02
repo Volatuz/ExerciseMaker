@@ -18,9 +18,10 @@ import { setCases } from "./cases/sets.js";
 import { appliedCases } from "./cases/applied.js";
 import { figureCases } from "./cases/figures.js";
 import { graphCases } from "./cases/graphs.js";
+import { numbersExtraCases } from "./cases/numbers-extra.js";
 import { catalog } from "./harness.js";
 
-const allCases = [...coreCases, ...integerCases, ...fractionCases, ...decimalCases, ...measureCases, ...geometryCases, ...moreCases, ...numberTheoryCases, ...setCases, ...appliedCases, ...figureCases, ...graphCases];
+const allCases = [...coreCases, ...integerCases, ...fractionCases, ...decimalCases, ...measureCases, ...geometryCases, ...moreCases, ...numberTheoryCases, ...setCases, ...appliedCases, ...figureCases, ...graphCases, ...numbersExtraCases];
 
 describe("taxonomy", () => {
   const listed = pack.taxonomy.flatMap((a) => a.subtopics.flatMap((s) => s.generators));

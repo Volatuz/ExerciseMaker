@@ -1,0 +1,1356 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "decimals.estimation/L0/golden/1/open",
+    "generator": "decimals.estimation",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "estimation",
+      "rounding",
+      "mental-math",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.4.OA.A.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "est.prompt.tens.1"
+    },
+    "math": "782+322+666",
+    "params": {
+      "kind": "sum-tens",
+      "rule": "tens",
+      "op": "+",
+      "numbers": [
+        "782",
+        "322",
+        "666"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1770,
+        "den": 1
+      },
+      "display": "1770",
+      "math": "1770",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "17700",
+        "math": "17700",
+        "errorType": "est-place-value"
+      },
+      {
+        "display": "1768",
+        "math": "1768",
+        "errorType": "est-one-number"
+      },
+      {
+        "display": "177",
+        "math": "177",
+        "errorType": "est-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.est.tens"
+      },
+      "est-place-value": {
+        "key": "hint.est-place-value"
+      },
+      "est-one-number": {
+        "key": "hint.est-one-number"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "est.step.tens"
+        },
+        "math": "782\\approx 780,\\quad 322\\approx 320,\\quad 666\\approx 670"
+      },
+      {
+        "message": {
+          "key": "est.step.compute"
+        },
+        "math": "780+320+670=1770"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.estimation/L0/golden/2/open",
+    "generator": "decimals.estimation",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "estimation",
+      "rounding",
+      "mental-math",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.4.OA.A.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "est.prompt.tens.3"
+    },
+    "math": "229+357+961",
+    "params": {
+      "kind": "sum-tens",
+      "rule": "tens",
+      "op": "+",
+      "numbers": [
+        "229",
+        "357",
+        "961"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1550,
+        "den": 1
+      },
+      "display": "1550",
+      "math": "1550",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1548",
+        "math": "1548",
+        "errorType": "est-one-number"
+      },
+      {
+        "display": "1530",
+        "math": "1530",
+        "errorType": "est-rounded-down"
+      },
+      {
+        "display": "155",
+        "math": "155",
+        "errorType": "est-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.est.tens"
+      },
+      "est-one-number": {
+        "key": "hint.est-one-number"
+      },
+      "est-rounded-down": {
+        "key": "hint.est-rounded-down"
+      },
+      "est-place-value": {
+        "key": "hint.est-place-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "est.step.tens"
+        },
+        "math": "229\\approx 230,\\quad 357\\approx 360,\\quad 961\\approx 960"
+      },
+      {
+        "message": {
+          "key": "est.step.compute"
+        },
+        "math": "230+360+960=1550"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.estimation/L0/golden/3/open",
+    "generator": "decimals.estimation",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "estimation",
+      "rounding",
+      "mental-math",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.4.OA.A.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "est.prompt.tens.2"
+    },
+    "math": "106+479",
+    "params": {
+      "kind": "sum-tens",
+      "rule": "tens",
+      "op": "+",
+      "numbers": [
+        "106",
+        "479"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 590,
+        "den": 1
+      },
+      "display": "590",
+      "math": "590",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "585",
+        "math": "585",
+        "errorType": "est-exact"
+      },
+      {
+        "display": "589",
+        "math": "589",
+        "errorType": "est-one-number"
+      },
+      {
+        "display": "570",
+        "math": "570",
+        "errorType": "est-rounded-down"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.est.tens"
+      },
+      "est-exact": {
+        "key": "hint.est-exact"
+      },
+      "est-one-number": {
+        "key": "hint.est-one-number"
+      },
+      "est-rounded-down": {
+        "key": "hint.est-rounded-down"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "est.step.tens"
+        },
+        "math": "106\\approx 110,\\quad 479\\approx 480"
+      },
+      {
+        "message": {
+          "key": "est.step.compute"
+        },
+        "math": "110+480=590"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.estimation/L1/golden/1/open",
+    "generator": "decimals.estimation",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "estimation",
+      "rounding",
+      "mental-math",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.4.OA.A.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "est.prompt.hundreds.2"
+    },
+    "math": "6229-4779",
+    "params": {
+      "kind": "diff-hundreds",
+      "rule": "hundreds",
+      "op": "-",
+      "numbers": [
+        "6229",
+        "4779"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1400,
+        "den": 1
+      },
+      "display": "1400",
+      "math": "1400",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "140",
+        "math": "140",
+        "errorType": "est-place-value"
+      },
+      {
+        "display": "1450",
+        "math": "1450",
+        "errorType": "est-exact"
+      },
+      {
+        "display": "1500",
+        "math": "1500",
+        "errorType": "est-rounded-down"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.est.hundreds"
+      },
+      "est-place-value": {
+        "key": "hint.est-place-value"
+      },
+      "est-exact": {
+        "key": "hint.est-exact"
+      },
+      "est-rounded-down": {
+        "key": "hint.est-rounded-down"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "est.step.hundreds"
+        },
+        "math": "6229\\approx 6200,\\quad 4779\\approx 4800"
+      },
+      {
+        "message": {
+          "key": "est.step.compute"
+        },
+        "math": "6200-4800=1400"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.estimation/L1/golden/2/open",
+    "generator": "decimals.estimation",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "estimation",
+      "rounding",
+      "mental-math",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.4.OA.A.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "est.prompt.hundreds.3"
+    },
+    "math": "2711-1283",
+    "params": {
+      "kind": "diff-hundreds",
+      "rule": "hundreds",
+      "op": "-",
+      "numbers": [
+        "2711",
+        "1283"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1400,
+        "den": 1
+      },
+      "display": "1400",
+      "math": "1400",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "140",
+        "math": "140",
+        "errorType": "est-place-value"
+      },
+      {
+        "display": "14000",
+        "math": "14000",
+        "errorType": "est-place-value"
+      },
+      {
+        "display": "1417",
+        "math": "1417",
+        "errorType": "est-one-number"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.est.hundreds"
+      },
+      "est-place-value": {
+        "key": "hint.est-place-value"
+      },
+      "est-one-number": {
+        "key": "hint.est-one-number"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "est.step.hundreds"
+        },
+        "math": "2711\\approx 2700,\\quad 1283\\approx 1300"
+      },
+      {
+        "message": {
+          "key": "est.step.compute"
+        },
+        "math": "2700-1300=1400"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.estimation/L1/golden/3/open",
+    "generator": "decimals.estimation",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "estimation",
+      "rounding",
+      "mental-math",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.4.OA.A.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "est.prompt.hundreds.2"
+    },
+    "math": "7956-6129",
+    "params": {
+      "kind": "diff-hundreds",
+      "rule": "hundreds",
+      "op": "-",
+      "numbers": [
+        "7956",
+        "6129"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1900,
+        "den": 1
+      },
+      "display": "1900",
+      "math": "1900",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1827",
+        "math": "1827",
+        "errorType": "est-exact"
+      },
+      {
+        "display": "19000",
+        "math": "19000",
+        "errorType": "est-place-value"
+      },
+      {
+        "display": "1871",
+        "math": "1871",
+        "errorType": "est-one-number"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.est.hundreds"
+      },
+      "est-exact": {
+        "key": "hint.est-exact"
+      },
+      "est-place-value": {
+        "key": "hint.est-place-value"
+      },
+      "est-one-number": {
+        "key": "hint.est-one-number"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "est.step.hundreds"
+        },
+        "math": "7956\\approx 8000,\\quad 6129\\approx 6100"
+      },
+      {
+        "message": {
+          "key": "est.step.compute"
+        },
+        "math": "8000-6100=1900"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.estimation/L2/golden/1/open",
+    "generator": "decimals.estimation",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "estimation",
+      "rounding",
+      "mental-math",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.4.OA.A.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "est.prompt.leading.1"
+    },
+    "math": "394\\times74",
+    "params": {
+      "kind": "product-leading",
+      "rule": "leading",
+      "op": "*",
+      "numbers": [
+        "394",
+        "74"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 28000,
+        "den": 1
+      },
+      "display": "28000",
+      "math": "28000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "29600",
+        "math": "29600",
+        "errorType": "est-one-number"
+      },
+      {
+        "display": "29156",
+        "math": "29156",
+        "errorType": "est-exact"
+      },
+      {
+        "display": "21000",
+        "math": "21000",
+        "errorType": "est-rounded-down"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.est.leading"
+      },
+      "est-one-number": {
+        "key": "hint.est-one-number"
+      },
+      "est-exact": {
+        "key": "hint.est-exact"
+      },
+      "est-rounded-down": {
+        "key": "hint.est-rounded-down"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "est.step.leading"
+        },
+        "math": "394\\approx 400,\\quad 74\\approx 70"
+      },
+      {
+        "message": {
+          "key": "est.step.compute"
+        },
+        "math": "400\\times70=28000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.estimation/L2/golden/2/open",
+    "generator": "decimals.estimation",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "estimation",
+      "rounding",
+      "mental-math",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.4.OA.A.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "est.prompt.leading.2"
+    },
+    "math": "326\\times89",
+    "params": {
+      "kind": "product-leading",
+      "rule": "leading",
+      "op": "*",
+      "numbers": [
+        "326",
+        "89"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 27000,
+        "den": 1
+      },
+      "display": "27000",
+      "math": "27000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "24000",
+        "math": "24000",
+        "errorType": "est-rounded-down"
+      },
+      {
+        "display": "26700",
+        "math": "26700",
+        "errorType": "est-one-number"
+      },
+      {
+        "display": "2700",
+        "math": "2700",
+        "errorType": "est-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.est.leading"
+      },
+      "est-rounded-down": {
+        "key": "hint.est-rounded-down"
+      },
+      "est-one-number": {
+        "key": "hint.est-one-number"
+      },
+      "est-place-value": {
+        "key": "hint.est-place-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "est.step.leading"
+        },
+        "math": "326\\approx 300,\\quad 89\\approx 90"
+      },
+      {
+        "message": {
+          "key": "est.step.compute"
+        },
+        "math": "300\\times90=27000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.estimation/L2/golden/3/open",
+    "generator": "decimals.estimation",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "estimation",
+      "rounding",
+      "mental-math",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.4.OA.A.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "est.prompt.leading.3"
+    },
+    "math": "187\\times77",
+    "params": {
+      "kind": "product-leading",
+      "rule": "leading",
+      "op": "*",
+      "numbers": [
+        "187",
+        "77"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 16000,
+        "den": 1
+      },
+      "display": "16000",
+      "math": "16000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1600",
+        "math": "1600",
+        "errorType": "est-place-value"
+      },
+      {
+        "display": "7000",
+        "math": "7000",
+        "errorType": "est-rounded-down"
+      },
+      {
+        "display": "160000",
+        "math": "160000",
+        "errorType": "est-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.est.leading"
+      },
+      "est-place-value": {
+        "key": "hint.est-place-value"
+      },
+      "est-rounded-down": {
+        "key": "hint.est-rounded-down"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "est.step.leading"
+        },
+        "math": "187\\approx 200,\\quad 77\\approx 80"
+      },
+      {
+        "message": {
+          "key": "est.step.compute"
+        },
+        "math": "200\\times80=16000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.estimation/L3/golden/1/open",
+    "generator": "decimals.estimation",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "estimation",
+      "rounding",
+      "mental-math",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.4.OA.A.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "est.prompt.whole.3"
+    },
+    "math": "9.02+14.9+15.48",
+    "params": {
+      "kind": "decimal-sum",
+      "rule": "whole",
+      "op": "+",
+      "numbers": [
+        "9.02",
+        "14.9",
+        "15.48"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 39,
+        "den": 1
+      },
+      "display": "39",
+      "math": "39",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "39.4",
+        "math": "39.4",
+        "errorType": "est-exact"
+      },
+      {
+        "display": "38",
+        "math": "38",
+        "errorType": "est-rounded-down"
+      },
+      {
+        "display": "39.38",
+        "math": "39.38",
+        "errorType": "est-one-number"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.est.whole"
+      },
+      "est-exact": {
+        "key": "hint.est-exact"
+      },
+      "est-rounded-down": {
+        "key": "hint.est-rounded-down"
+      },
+      "est-one-number": {
+        "key": "hint.est-one-number"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "est.step.whole"
+        },
+        "math": "9.02\\approx 9,\\quad 14.9\\approx 15,\\quad 15.48\\approx 15"
+      },
+      {
+        "message": {
+          "key": "est.step.compute"
+        },
+        "math": "9+15+15=39"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.estimation/L3/golden/2/open",
+    "generator": "decimals.estimation",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "estimation",
+      "rounding",
+      "mental-math",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.4.OA.A.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "est.prompt.whole.2"
+    },
+    "math": "7.37+32.1+57.1",
+    "params": {
+      "kind": "decimal-sum",
+      "rule": "whole",
+      "op": "+",
+      "numbers": [
+        "7.37",
+        "32.1",
+        "57.1"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 96,
+        "den": 1
+      },
+      "display": "96",
+      "math": "96",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "96.2",
+        "math": "96.2",
+        "errorType": "est-one-number"
+      },
+      {
+        "display": "960",
+        "math": "960",
+        "errorType": "est-place-value"
+      },
+      {
+        "display": "96.57",
+        "math": "96.57",
+        "errorType": "est-exact"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.est.whole"
+      },
+      "est-one-number": {
+        "key": "hint.est-one-number"
+      },
+      "est-place-value": {
+        "key": "hint.est-place-value"
+      },
+      "est-exact": {
+        "key": "hint.est-exact"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "est.step.whole"
+        },
+        "math": "7.37\\approx 7,\\quad 32.1\\approx 32,\\quad 57.1\\approx 57"
+      },
+      {
+        "message": {
+          "key": "est.step.compute"
+        },
+        "math": "7+32+57=96"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.estimation/L3/golden/3/open",
+    "generator": "decimals.estimation",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "estimation",
+      "rounding",
+      "mental-math",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.4.OA.A.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "est.prompt.whole.2"
+    },
+    "math": "9.1\\times8.6",
+    "params": {
+      "kind": "decimal-product",
+      "rule": "whole",
+      "op": "*",
+      "numbers": [
+        "9.1",
+        "8.6"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 81,
+        "den": 1
+      },
+      "display": "81",
+      "math": "81",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "78.26",
+        "math": "78.26",
+        "errorType": "est-exact"
+      },
+      {
+        "display": "810",
+        "math": "810",
+        "errorType": "est-place-value"
+      },
+      {
+        "display": "72",
+        "math": "72",
+        "errorType": "est-rounded-down"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.est.whole"
+      },
+      "est-exact": {
+        "key": "hint.est-exact"
+      },
+      "est-place-value": {
+        "key": "hint.est-place-value"
+      },
+      "est-rounded-down": {
+        "key": "hint.est-rounded-down"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "est.step.whole"
+        },
+        "math": "9.1\\approx 9,\\quad 8.6\\approx 9"
+      },
+      {
+        "message": {
+          "key": "est.step.compute"
+        },
+        "math": "9\\times9=81"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.estimation/L4/golden/1/open",
+    "generator": "decimals.estimation",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "estimation",
+      "rounding",
+      "mental-math",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.4.OA.A.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "est.prompt.leading.3"
+    },
+    "math": "3964\\div0.163",
+    "params": {
+      "kind": "lead-quotient",
+      "rule": "leading",
+      "op": "/",
+      "numbers": [
+        "3964",
+        "0.163"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 20000,
+        "den": 1
+      },
+      "display": "20000",
+      "math": "20000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "200000",
+        "math": "200000",
+        "errorType": "est-place-value"
+      },
+      {
+        "display": "30000",
+        "math": "30000",
+        "errorType": "est-rounded-down"
+      },
+      {
+        "display": "2000",
+        "math": "2000",
+        "errorType": "est-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.est.leading"
+      },
+      "est-place-value": {
+        "key": "hint.est-place-value"
+      },
+      "est-rounded-down": {
+        "key": "hint.est-rounded-down"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "est.step.leading"
+        },
+        "math": "3964\\approx 4000,\\quad 0.163\\approx 0.2"
+      },
+      {
+        "message": {
+          "key": "est.step.compute"
+        },
+        "math": "4000\\div0.2=20000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.estimation/L4/golden/2/open",
+    "generator": "decimals.estimation",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "estimation",
+      "rounding",
+      "mental-math",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.4.OA.A.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "est.prompt.leading.3"
+    },
+    "math": "0.4673\\times6363",
+    "params": {
+      "kind": "lead-product",
+      "rule": "leading",
+      "op": "*",
+      "numbers": [
+        "0.4673",
+        "6363"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3000,
+        "den": 1
+      },
+      "display": "3000",
+      "math": "3000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2973.4299",
+        "math": "2973.4299",
+        "errorType": "est-exact"
+      },
+      {
+        "display": "2400",
+        "math": "2400",
+        "errorType": "est-rounded-down"
+      },
+      {
+        "display": "30000",
+        "math": "30000",
+        "errorType": "est-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.est.leading"
+      },
+      "est-exact": {
+        "key": "hint.est-exact"
+      },
+      "est-rounded-down": {
+        "key": "hint.est-rounded-down"
+      },
+      "est-place-value": {
+        "key": "hint.est-place-value"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "est.step.leading"
+        },
+        "math": "0.4673\\approx 0.5,\\quad 6363\\approx 6000"
+      },
+      {
+        "message": {
+          "key": "est.step.compute"
+        },
+        "math": "0.5\\times6000=3000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "decimals.estimation/L4/golden/3/open",
+    "generator": "decimals.estimation",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.decimals",
+    "tags": [
+      "estimation",
+      "rounding",
+      "mental-math",
+      "decimals"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PNS",
+      "US.CCSS.4.OA.A.3",
+      "US.CCSS.7.EE.B.3"
+    ],
+    "prompt": {
+      "key": "est.prompt.leading.3"
+    },
+    "math": "8640\\div0.574",
+    "params": {
+      "kind": "lead-quotient",
+      "rule": "leading",
+      "op": "/",
+      "numbers": [
+        "8640",
+        "0.574"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 15000,
+        "den": 1
+      },
+      "display": "15000",
+      "math": "15000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "150000",
+        "math": "150000",
+        "errorType": "est-place-value"
+      },
+      {
+        "display": "16000",
+        "math": "16000",
+        "errorType": "est-rounded-down"
+      },
+      {
+        "display": "1500",
+        "math": "1500",
+        "errorType": "est-place-value"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.est.leading"
+      },
+      "est-place-value": {
+        "key": "hint.est-place-value"
+      },
+      "est-rounded-down": {
+        "key": "hint.est-rounded-down"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "est.step.leading"
+        },
+        "math": "8640\\approx 9000,\\quad 0.574\\approx 0.6"
+      },
+      {
+        "message": {
+          "key": "est.step.compute"
+        },
+        "math": "9000\\div0.6=15000"
+      }
+    ]
+  }
+]

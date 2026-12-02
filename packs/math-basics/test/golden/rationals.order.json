@@ -1,0 +1,2816 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L0/golden/1/order",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "order",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.desc.3"
+    },
+    "params": {
+      "kind": "positive",
+      "direction": "desc",
+      "numbers": [
+        "2.98",
+        "1.2",
+        "11/5",
+        "2.9"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "2.98",
+          "math": "2.98"
+        },
+        {
+          "display": "1.2",
+          "math": "1.2"
+        },
+        {
+          "display": "11/5",
+          "math": "\\frac{11}{5}"
+        },
+        {
+          "display": "2.9",
+          "math": "2.9"
+        }
+      ],
+      "order": [
+        0,
+        3,
+        2,
+        1
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "2.98,\\quad 1.2,\\quad \\frac{11}{5}=2.2,\\quad 2.9"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "2.98>2.9>\\frac{11}{5}>1.2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L0/golden/2/order",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "order",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.asc.1"
+    },
+    "params": {
+      "kind": "positive",
+      "direction": "asc",
+      "numbers": [
+        "2.45",
+        "1.7",
+        "3/2",
+        "2.56"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "2.45",
+          "math": "2.45"
+        },
+        {
+          "display": "1.7",
+          "math": "1.7"
+        },
+        {
+          "display": "3/2",
+          "math": "\\frac{3}{2}"
+        },
+        {
+          "display": "2.56",
+          "math": "2.56"
+        }
+      ],
+      "order": [
+        2,
+        1,
+        0,
+        3
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "2.45,\\quad 1.7,\\quad \\frac{3}{2}=1.5,\\quad 2.56"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "\\frac{3}{2}<1.7<2.45<2.56"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L0/golden/3/order",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "order",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.asc.1"
+    },
+    "params": {
+      "kind": "positive",
+      "direction": "asc",
+      "numbers": [
+        "11/8",
+        "2.57",
+        "3/5",
+        "0.68"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "11/8",
+          "math": "\\frac{11}{8}"
+        },
+        {
+          "display": "2.57",
+          "math": "2.57"
+        },
+        {
+          "display": "3/5",
+          "math": "\\frac{3}{5}"
+        },
+        {
+          "display": "0.68",
+          "math": "0.68"
+        }
+      ],
+      "order": [
+        2,
+        3,
+        0,
+        1
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "\\frac{11}{8}=1.375,\\quad 2.57,\\quad \\frac{3}{5}=0.6,\\quad 0.68"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "\\frac{3}{5}<0.68<\\frac{11}{8}<2.57"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L1/golden/1/order",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "order",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.desc.1"
+    },
+    "params": {
+      "kind": "signed",
+      "direction": "desc",
+      "numbers": [
+        "2",
+        "-1.9",
+        "-3/5",
+        "3.9",
+        "-2"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "2",
+          "math": "2"
+        },
+        {
+          "display": "−1.9",
+          "math": "-1.9"
+        },
+        {
+          "display": "−3/5",
+          "math": "-\\frac{3}{5}"
+        },
+        {
+          "display": "3.9",
+          "math": "3.9"
+        },
+        {
+          "display": "−2",
+          "math": "-2"
+        }
+      ],
+      "order": [
+        3,
+        0,
+        2,
+        1,
+        4
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "2,\\quad -1.9,\\quad -\\frac{3}{5}=-0.6,\\quad 3.9,\\quad -2"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "3.9>2>-\\frac{3}{5}>-1.9>-2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L1/golden/2/order",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "order",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.asc.1"
+    },
+    "params": {
+      "kind": "signed",
+      "direction": "asc",
+      "numbers": [
+        "-5/2",
+        "8/5",
+        "9/5",
+        "-0.7",
+        "-7/2"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "−5/2",
+          "math": "-\\frac{5}{2}"
+        },
+        {
+          "display": "8/5",
+          "math": "\\frac{8}{5}"
+        },
+        {
+          "display": "9/5",
+          "math": "\\frac{9}{5}"
+        },
+        {
+          "display": "−0.7",
+          "math": "-0.7"
+        },
+        {
+          "display": "−7/2",
+          "math": "-\\frac{7}{2}"
+        }
+      ],
+      "order": [
+        4,
+        0,
+        3,
+        1,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "-\\frac{5}{2}=-2.5,\\quad \\frac{8}{5}=1.6,\\quad \\frac{9}{5}=1.8,\\quad -0.7,\\quad -\\frac{7}{2}=-3.5"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-\\frac{7}{2}<-\\frac{5}{2}<-0.7<\\frac{8}{5}<\\frac{9}{5}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L1/golden/3/order",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "order",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.desc.2"
+    },
+    "params": {
+      "kind": "signed",
+      "direction": "desc",
+      "numbers": [
+        "-1/2",
+        "-1",
+        "-2",
+        "-0.7",
+        "9/5"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "−1/2",
+          "math": "-\\frac{1}{2}"
+        },
+        {
+          "display": "−1",
+          "math": "-1"
+        },
+        {
+          "display": "−2",
+          "math": "-2"
+        },
+        {
+          "display": "−0.7",
+          "math": "-0.7"
+        },
+        {
+          "display": "9/5",
+          "math": "\\frac{9}{5}"
+        }
+      ],
+      "order": [
+        4,
+        0,
+        3,
+        1,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "-\\frac{1}{2}=-0.5,\\quad -1,\\quad -2,\\quad -0.7,\\quad \\frac{9}{5}=1.8"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "\\frac{9}{5}>-\\frac{1}{2}>-0.7>-1>-2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L2/golden/1/order",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "order",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.asc.3"
+    },
+    "params": {
+      "kind": "signed-mixed",
+      "direction": "asc",
+      "numbers": [
+        "-3/2",
+        "-1.875",
+        "1.25",
+        "-9/5",
+        "-0.25"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "−3/2",
+          "math": "-\\frac{3}{2}"
+        },
+        {
+          "display": "−1.875",
+          "math": "-1.875"
+        },
+        {
+          "display": "1.25",
+          "math": "1.25"
+        },
+        {
+          "display": "−9/5",
+          "math": "-\\frac{9}{5}"
+        },
+        {
+          "display": "−0.25",
+          "math": "-0.25"
+        }
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        4,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "-\\frac{3}{2}=-1.5,\\quad -1.875,\\quad 1.25,\\quad -\\frac{9}{5}=-1.8,\\quad -0.25"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-1.875<-\\frac{9}{5}<-\\frac{3}{2}<-0.25<1.25"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L2/golden/2/order",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "order",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.asc.2"
+    },
+    "params": {
+      "kind": "signed-mixed",
+      "direction": "asc",
+      "numbers": [
+        "2.125",
+        "7/3",
+        "5/2",
+        "-1/6",
+        "-2.6"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "2.125",
+          "math": "2.125"
+        },
+        {
+          "display": "7/3",
+          "math": "\\frac{7}{3}"
+        },
+        {
+          "display": "5/2",
+          "math": "\\frac{5}{2}"
+        },
+        {
+          "display": "−1/6",
+          "math": "-\\frac{1}{6}"
+        },
+        {
+          "display": "−2.6",
+          "math": "-2.6"
+        }
+      ],
+      "order": [
+        4,
+        3,
+        0,
+        1,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "2.125,\\quad \\frac{7}{3}=2.3333\\ldots,\\quad \\frac{5}{2}=2.5,\\quad -\\frac{1}{6}=-0.1667\\ldots,\\quad -2.6"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-2.6<-\\frac{1}{6}<2.125<\\frac{7}{3}<\\frac{5}{2}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L2/golden/3/order",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "order",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.asc.1"
+    },
+    "params": {
+      "kind": "signed-mixed",
+      "direction": "asc",
+      "numbers": [
+        "-1/4",
+        "7/3",
+        "-5/3",
+        "-6/5",
+        "2.8"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "−1/4",
+          "math": "-\\frac{1}{4}"
+        },
+        {
+          "display": "2 1/3",
+          "math": "2\\frac{1}{3}"
+        },
+        {
+          "display": "−5/3",
+          "math": "-\\frac{5}{3}"
+        },
+        {
+          "display": "−6/5",
+          "math": "-\\frac{6}{5}"
+        },
+        {
+          "display": "2.8",
+          "math": "2.8"
+        }
+      ],
+      "order": [
+        2,
+        3,
+        0,
+        1,
+        4
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "-\\frac{1}{4}=-0.25,\\quad 2\\frac{1}{3}=2.3333\\ldots,\\quad -\\frac{5}{3}=-1.6667\\ldots,\\quad -\\frac{6}{5}=-1.2,\\quad 2.8"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-\\frac{5}{3}<-\\frac{6}{5}<-\\frac{1}{4}<2\\frac{1}{3}<2.8"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L3/golden/1/order",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "order",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.desc.1"
+    },
+    "params": {
+      "kind": "close",
+      "direction": "desc",
+      "numbers": [
+        "4/7",
+        "0.57",
+        "-1/12",
+        "-0.07",
+        "3/8",
+        "-0.08"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "4/7",
+          "math": "\\frac{4}{7}"
+        },
+        {
+          "display": "0.57",
+          "math": "0.57"
+        },
+        {
+          "display": "−1/12",
+          "math": "-\\frac{1}{12}"
+        },
+        {
+          "display": "−0.07",
+          "math": "-0.07"
+        },
+        {
+          "display": "3/8",
+          "math": "\\frac{3}{8}"
+        },
+        {
+          "display": "−0.08",
+          "math": "-0.08"
+        }
+      ],
+      "order": [
+        0,
+        1,
+        4,
+        3,
+        5,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "\\frac{4}{7}=0.5714\\ldots,\\quad 0.57,\\quad -\\frac{1}{12}=-0.0833\\ldots,\\quad -0.07,\\quad \\frac{3}{8}=0.375,\\quad -0.08"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "\\frac{4}{7}>0.57>\\frac{3}{8}>-0.07>-0.08>-\\frac{1}{12}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L3/golden/2/order",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "order",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.asc.3"
+    },
+    "params": {
+      "kind": "close",
+      "direction": "asc",
+      "numbers": [
+        "-3/5",
+        "-0.59",
+        "-3/4",
+        "-0.62",
+        "1/5",
+        "0.18"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "−3/5",
+          "math": "-\\frac{3}{5}"
+        },
+        {
+          "display": "−0.59",
+          "math": "-0.59"
+        },
+        {
+          "display": "−3/4",
+          "math": "-\\frac{3}{4}"
+        },
+        {
+          "display": "−0.62",
+          "math": "-0.62"
+        },
+        {
+          "display": "1/5",
+          "math": "\\frac{1}{5}"
+        },
+        {
+          "display": "0.18",
+          "math": "0.18"
+        }
+      ],
+      "order": [
+        2,
+        3,
+        0,
+        1,
+        5,
+        4
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "-\\frac{3}{5}=-0.6,\\quad -0.59,\\quad -\\frac{3}{4}=-0.75,\\quad -0.62,\\quad \\frac{1}{5}=0.2,\\quad 0.18"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-\\frac{3}{4}<-0.62<-\\frac{3}{5}<-0.59<0.18<\\frac{1}{5}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L3/golden/3/order",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "order",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.asc.3"
+    },
+    "params": {
+      "kind": "close",
+      "direction": "asc",
+      "numbers": [
+        "-1/3",
+        "-0.33",
+        "3/11",
+        "0.27",
+        "-1/4",
+        "-0.34"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "−1/3",
+          "math": "-\\frac{1}{3}"
+        },
+        {
+          "display": "−0.33",
+          "math": "-0.33"
+        },
+        {
+          "display": "3/11",
+          "math": "\\frac{3}{11}"
+        },
+        {
+          "display": "0.27",
+          "math": "0.27"
+        },
+        {
+          "display": "−1/4",
+          "math": "-\\frac{1}{4}"
+        },
+        {
+          "display": "−0.34",
+          "math": "-0.34"
+        }
+      ],
+      "order": [
+        5,
+        0,
+        1,
+        4,
+        3,
+        2
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "-\\frac{1}{3}=-0.3333\\ldots,\\quad -0.33,\\quad \\frac{3}{11}=0.2727\\ldots,\\quad 0.27,\\quad -\\frac{1}{4}=-0.25,\\quad -0.34"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-0.34<-\\frac{1}{3}<-0.33<-\\frac{1}{4}<0.27<\\frac{3}{11}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L4/golden/1/order",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "order",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.asc.2"
+    },
+    "params": {
+      "kind": "very-close",
+      "direction": "asc",
+      "numbers": [
+        "22/13",
+        "1.692",
+        "-13/11",
+        "-1.18",
+        "1/3",
+        "0.333"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "22/13",
+          "math": "\\frac{22}{13}"
+        },
+        {
+          "display": "1.692",
+          "math": "1.692"
+        },
+        {
+          "display": "−13/11",
+          "math": "-\\frac{13}{11}"
+        },
+        {
+          "display": "−1.18",
+          "math": "-1.18"
+        },
+        {
+          "display": "1/3",
+          "math": "\\frac{1}{3}"
+        },
+        {
+          "display": "0.333",
+          "math": "0.333"
+        }
+      ],
+      "order": [
+        2,
+        3,
+        5,
+        4,
+        1,
+        0
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "\\frac{22}{13}=1.6923\\ldots,\\quad 1.692,\\quad -\\frac{13}{11}=-1.1818\\ldots,\\quad -1.18,\\quad \\frac{1}{3}=0.3333\\ldots,\\quad 0.333"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-\\frac{13}{11}<-1.18<0.333<\\frac{1}{3}<1.692<\\frac{22}{13}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L4/golden/2/order",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "order",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.asc.1"
+    },
+    "params": {
+      "kind": "very-close",
+      "direction": "asc",
+      "numbers": [
+        "9/13",
+        "0.69",
+        "-6/11",
+        "-0.54",
+        "7/9",
+        "0.77"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "9/13",
+          "math": "\\frac{9}{13}"
+        },
+        {
+          "display": "0.69",
+          "math": "0.69"
+        },
+        {
+          "display": "−6/11",
+          "math": "-\\frac{6}{11}"
+        },
+        {
+          "display": "−0.54",
+          "math": "-0.54"
+        },
+        {
+          "display": "7/9",
+          "math": "\\frac{7}{9}"
+        },
+        {
+          "display": "0.77",
+          "math": "0.77"
+        }
+      ],
+      "order": [
+        2,
+        3,
+        1,
+        0,
+        5,
+        4
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "\\frac{9}{13}=0.6923\\ldots,\\quad 0.69,\\quad -\\frac{6}{11}=-0.5455\\ldots,\\quad -0.54,\\quad \\frac{7}{9}=0.7778\\ldots,\\quad 0.77"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-\\frac{6}{11}<-0.54<0.69<\\frac{9}{13}<0.77<\\frac{7}{9}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L4/golden/3/order",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "order",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "cmp.order.prompt.asc.1"
+    },
+    "params": {
+      "kind": "very-close",
+      "direction": "asc",
+      "numbers": [
+        "-2/3",
+        "-0.666",
+        "1/7",
+        "0.142",
+        "24/13",
+        "1.84"
+      ]
+    },
+    "answer": {
+      "kind": "order",
+      "items": [
+        {
+          "display": "−2/3",
+          "math": "-\\frac{2}{3}"
+        },
+        {
+          "display": "−0.666",
+          "math": "-0.666"
+        },
+        {
+          "display": "1/7",
+          "math": "\\frac{1}{7}"
+        },
+        {
+          "display": "0.142",
+          "math": "0.142"
+        },
+        {
+          "display": "24/13",
+          "math": "\\frac{24}{13}"
+        },
+        {
+          "display": "1.84",
+          "math": "1.84"
+        }
+      ],
+      "order": [
+        0,
+        1,
+        3,
+        2,
+        5,
+        4
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "-\\frac{2}{3}=-0.6667\\ldots,\\quad -0.666,\\quad \\frac{1}{7}=0.1429\\ldots,\\quad 0.142,\\quad \\frac{24}{13}=1.8462\\ldots,\\quad 1.84"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-\\frac{2}{3}<-0.666<0.142<\\frac{1}{7}<1.84<\\frac{24}{13}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L0/golden/1",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "rord.prompt.least.3"
+    },
+    "math": "2.98,\\quad 1.2,\\quad \\frac{11}{5},\\quad 2.9",
+    "params": {
+      "kind": "positive",
+      "ask": "least",
+      "numbers": [
+        "2.98",
+        "1.2",
+        "11/5",
+        "2.9"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 5
+      },
+      "display": "1.2",
+      "math": "1.2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2.98",
+        "math": "2.98",
+        "errorType": "rord-other-end"
+      },
+      {
+        "display": "11/5",
+        "math": "\\frac{11}{5}",
+        "errorType": "rord-misread"
+      },
+      {
+        "display": "2.9",
+        "math": "2.9",
+        "errorType": "rord-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      },
+      "rord-other-end": {
+        "key": "hint.rord-other-end"
+      },
+      "rord-misread": {
+        "key": "hint.rord-misread"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "2.98,\\quad 1.2,\\quad \\frac{11}{5}=2.2,\\quad 2.9"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "1.2<\\frac{11}{5}<2.9<2.98"
+      },
+      {
+        "message": {
+          "key": "cmp.step.least"
+        },
+        "math": "1.2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L1/golden/1",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "rord.prompt.least.1"
+    },
+    "math": "2,\\quad -1.9,\\quad -\\frac{3}{5},\\quad 3.9,\\quad -2",
+    "params": {
+      "kind": "signed",
+      "ask": "least",
+      "numbers": [
+        "2",
+        "-1.9",
+        "-3/5",
+        "3.9",
+        "-2"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -2,
+        "den": 1
+      },
+      "display": "−2",
+      "math": "-2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3.9",
+        "math": "3.9",
+        "errorType": "rord-other-end"
+      },
+      {
+        "display": "−3/5",
+        "math": "-\\frac{3}{5}",
+        "errorType": "rord-absolute-value"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "rord-digits"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      },
+      "rord-other-end": {
+        "key": "hint.rord-other-end"
+      },
+      "rord-absolute-value": {
+        "key": "hint.rord-absolute-value"
+      },
+      "rord-digits": {
+        "key": "hint.rord-digits"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "2,\\quad -1.9,\\quad -\\frac{3}{5}=-0.6,\\quad 3.9,\\quad -2"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-2<-1.9<-\\frac{3}{5}<2<3.9"
+      },
+      {
+        "message": {
+          "key": "cmp.step.least"
+        },
+        "math": "-2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L2/golden/1",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "rord.prompt.greatest.3"
+    },
+    "math": "-\\frac{3}{2},\\quad -1.875,\\quad 1.25,\\quad -\\frac{9}{5},\\quad -0.25",
+    "params": {
+      "kind": "signed-mixed",
+      "ask": "greatest",
+      "numbers": [
+        "-3/2",
+        "-1.875",
+        "1.25",
+        "-9/5",
+        "-0.25"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 4
+      },
+      "display": "1.25",
+      "math": "1.25",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−1.875",
+        "math": "-1.875",
+        "errorType": "rord-other-end"
+      },
+      {
+        "display": "−3/2",
+        "math": "-\\frac{3}{2}",
+        "errorType": "rord-misread"
+      },
+      {
+        "display": "−9/5",
+        "math": "-\\frac{9}{5}",
+        "errorType": "rord-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      },
+      "rord-other-end": {
+        "key": "hint.rord-other-end"
+      },
+      "rord-misread": {
+        "key": "hint.rord-misread"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "-\\frac{3}{2}=-1.5,\\quad -1.875,\\quad 1.25,\\quad -\\frac{9}{5}=-1.8,\\quad -0.25"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-1.875<-\\frac{9}{5}<-\\frac{3}{2}<-0.25<1.25"
+      },
+      {
+        "message": {
+          "key": "cmp.step.greatest"
+        },
+        "math": "1.25"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L3/golden/1",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "rord.prompt.least.1"
+    },
+    "math": "\\frac{4}{7},\\quad 0.57,\\quad -\\frac{1}{12},\\quad -0.07,\\quad \\frac{3}{8},\\quad -0.08",
+    "params": {
+      "kind": "close",
+      "ask": "least",
+      "numbers": [
+        "4/7",
+        "0.57",
+        "-1/12",
+        "-0.07",
+        "3/8",
+        "-0.08"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -1,
+        "den": 12
+      },
+      "display": "−1/12",
+      "math": "-\\frac{1}{12}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4/7",
+        "math": "\\frac{4}{7}",
+        "errorType": "rord-other-end"
+      },
+      {
+        "display": "−0.07",
+        "math": "-0.07",
+        "errorType": "rord-absolute-value"
+      },
+      {
+        "display": "3/8",
+        "math": "\\frac{3}{8}",
+        "errorType": "rord-digits"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      },
+      "rord-other-end": {
+        "key": "hint.rord-other-end"
+      },
+      "rord-absolute-value": {
+        "key": "hint.rord-absolute-value"
+      },
+      "rord-digits": {
+        "key": "hint.rord-digits"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "\\frac{4}{7}=0.5714\\ldots,\\quad 0.57,\\quad -\\frac{1}{12}=-0.0833\\ldots,\\quad -0.07,\\quad \\frac{3}{8}=0.375,\\quad -0.08"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-\\frac{1}{12}<-0.08<-0.07<\\frac{3}{8}<0.57<\\frac{4}{7}"
+      },
+      {
+        "message": {
+          "key": "cmp.step.least"
+        },
+        "math": "-\\frac{1}{12}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L4/golden/1",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "rord.prompt.greatest.2"
+    },
+    "math": "\\frac{22}{13},\\quad 1.692,\\quad -\\frac{13}{11},\\quad -1.18,\\quad \\frac{1}{3},\\quad 0.333",
+    "params": {
+      "kind": "very-close",
+      "ask": "greatest",
+      "numbers": [
+        "22/13",
+        "1.692",
+        "-13/11",
+        "-1.18",
+        "1/3",
+        "0.333"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 22,
+        "den": 13
+      },
+      "display": "22/13",
+      "math": "\\frac{22}{13}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−13/11",
+        "math": "-\\frac{13}{11}",
+        "errorType": "rord-other-end"
+      },
+      {
+        "display": "1.692",
+        "math": "1.692",
+        "errorType": "rord-misread"
+      },
+      {
+        "display": "−1.18",
+        "math": "-1.18",
+        "errorType": "rord-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      },
+      "rord-other-end": {
+        "key": "hint.rord-other-end"
+      },
+      "rord-misread": {
+        "key": "hint.rord-misread"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "\\frac{22}{13}=1.6923\\ldots,\\quad 1.692,\\quad -\\frac{13}{11}=-1.1818\\ldots,\\quad -1.18,\\quad \\frac{1}{3}=0.3333\\ldots,\\quad 0.333"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-\\frac{13}{11}<-1.18<0.333<\\frac{1}{3}<1.692<\\frac{22}{13}"
+      },
+      {
+        "message": {
+          "key": "cmp.step.greatest"
+        },
+        "math": "\\frac{22}{13}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L0/golden/1/open",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "rord.prompt.least.3"
+    },
+    "math": "2.98,\\quad 1.2,\\quad \\frac{11}{5},\\quad 2.9",
+    "params": {
+      "kind": "positive",
+      "ask": "least",
+      "numbers": [
+        "2.98",
+        "1.2",
+        "11/5",
+        "2.9"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 5
+      },
+      "display": "1.2",
+      "math": "1.2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2.98",
+        "math": "2.98",
+        "errorType": "rord-other-end"
+      },
+      {
+        "display": "11/5",
+        "math": "\\frac{11}{5}",
+        "errorType": "rord-misread"
+      },
+      {
+        "display": "2.9",
+        "math": "2.9",
+        "errorType": "rord-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      },
+      "rord-other-end": {
+        "key": "hint.rord-other-end"
+      },
+      "rord-misread": {
+        "key": "hint.rord-misread"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "2.98,\\quad 1.2,\\quad \\frac{11}{5}=2.2,\\quad 2.9"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "1.2<\\frac{11}{5}<2.9<2.98"
+      },
+      {
+        "message": {
+          "key": "cmp.step.least"
+        },
+        "math": "1.2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L1/golden/1/open",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "rord.prompt.least.1"
+    },
+    "math": "2,\\quad -1.9,\\quad -\\frac{3}{5},\\quad 3.9,\\quad -2",
+    "params": {
+      "kind": "signed",
+      "ask": "least",
+      "numbers": [
+        "2",
+        "-1.9",
+        "-3/5",
+        "3.9",
+        "-2"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -2,
+        "den": 1
+      },
+      "display": "−2",
+      "math": "-2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3.9",
+        "math": "3.9",
+        "errorType": "rord-other-end"
+      },
+      {
+        "display": "−3/5",
+        "math": "-\\frac{3}{5}",
+        "errorType": "rord-absolute-value"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "rord-digits"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      },
+      "rord-other-end": {
+        "key": "hint.rord-other-end"
+      },
+      "rord-absolute-value": {
+        "key": "hint.rord-absolute-value"
+      },
+      "rord-digits": {
+        "key": "hint.rord-digits"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "2,\\quad -1.9,\\quad -\\frac{3}{5}=-0.6,\\quad 3.9,\\quad -2"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-2<-1.9<-\\frac{3}{5}<2<3.9"
+      },
+      {
+        "message": {
+          "key": "cmp.step.least"
+        },
+        "math": "-2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L2/golden/1/open",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "rord.prompt.greatest.3"
+    },
+    "math": "-\\frac{3}{2},\\quad -1.875,\\quad 1.25,\\quad -\\frac{9}{5},\\quad -0.25",
+    "params": {
+      "kind": "signed-mixed",
+      "ask": "greatest",
+      "numbers": [
+        "-3/2",
+        "-1.875",
+        "1.25",
+        "-9/5",
+        "-0.25"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 4
+      },
+      "display": "1.25",
+      "math": "1.25",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−1.875",
+        "math": "-1.875",
+        "errorType": "rord-other-end"
+      },
+      {
+        "display": "−3/2",
+        "math": "-\\frac{3}{2}",
+        "errorType": "rord-misread"
+      },
+      {
+        "display": "−9/5",
+        "math": "-\\frac{9}{5}",
+        "errorType": "rord-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      },
+      "rord-other-end": {
+        "key": "hint.rord-other-end"
+      },
+      "rord-misread": {
+        "key": "hint.rord-misread"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "-\\frac{3}{2}=-1.5,\\quad -1.875,\\quad 1.25,\\quad -\\frac{9}{5}=-1.8,\\quad -0.25"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-1.875<-\\frac{9}{5}<-\\frac{3}{2}<-0.25<1.25"
+      },
+      {
+        "message": {
+          "key": "cmp.step.greatest"
+        },
+        "math": "1.25"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L3/golden/1/open",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "rord.prompt.least.1"
+    },
+    "math": "\\frac{4}{7},\\quad 0.57,\\quad -\\frac{1}{12},\\quad -0.07,\\quad \\frac{3}{8},\\quad -0.08",
+    "params": {
+      "kind": "close",
+      "ask": "least",
+      "numbers": [
+        "4/7",
+        "0.57",
+        "-1/12",
+        "-0.07",
+        "3/8",
+        "-0.08"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -1,
+        "den": 12
+      },
+      "display": "−1/12",
+      "math": "-\\frac{1}{12}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4/7",
+        "math": "\\frac{4}{7}",
+        "errorType": "rord-other-end"
+      },
+      {
+        "display": "−0.07",
+        "math": "-0.07",
+        "errorType": "rord-absolute-value"
+      },
+      {
+        "display": "3/8",
+        "math": "\\frac{3}{8}",
+        "errorType": "rord-digits"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      },
+      "rord-other-end": {
+        "key": "hint.rord-other-end"
+      },
+      "rord-absolute-value": {
+        "key": "hint.rord-absolute-value"
+      },
+      "rord-digits": {
+        "key": "hint.rord-digits"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "\\frac{4}{7}=0.5714\\ldots,\\quad 0.57,\\quad -\\frac{1}{12}=-0.0833\\ldots,\\quad -0.07,\\quad \\frac{3}{8}=0.375,\\quad -0.08"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-\\frac{1}{12}<-0.08<-0.07<\\frac{3}{8}<0.57<\\frac{4}{7}"
+      },
+      {
+        "message": {
+          "key": "cmp.step.least"
+        },
+        "math": "-\\frac{1}{12}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L4/golden/1/open",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "rord.prompt.greatest.2"
+    },
+    "math": "\\frac{22}{13},\\quad 1.692,\\quad -\\frac{13}{11},\\quad -1.18,\\quad \\frac{1}{3},\\quad 0.333",
+    "params": {
+      "kind": "very-close",
+      "ask": "greatest",
+      "numbers": [
+        "22/13",
+        "1.692",
+        "-13/11",
+        "-1.18",
+        "1/3",
+        "0.333"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 22,
+        "den": 13
+      },
+      "display": "22/13",
+      "math": "\\frac{22}{13}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−13/11",
+        "math": "-\\frac{13}{11}",
+        "errorType": "rord-other-end"
+      },
+      {
+        "display": "1.692",
+        "math": "1.692",
+        "errorType": "rord-misread"
+      },
+      {
+        "display": "−1.18",
+        "math": "-1.18",
+        "errorType": "rord-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      },
+      "rord-other-end": {
+        "key": "hint.rord-other-end"
+      },
+      "rord-misread": {
+        "key": "hint.rord-misread"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "\\frac{22}{13}=1.6923\\ldots,\\quad 1.692,\\quad -\\frac{13}{11}=-1.1818\\ldots,\\quad -1.18,\\quad \\frac{1}{3}=0.3333\\ldots,\\quad 0.333"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-\\frac{13}{11}<-1.18<0.333<\\frac{1}{3}<1.692<\\frac{22}{13}"
+      },
+      {
+        "message": {
+          "key": "cmp.step.greatest"
+        },
+        "math": "\\frac{22}{13}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L0/golden/1/true-false",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "rord.prompt.least.3"
+    },
+    "math": "2.98,\\quad 1.2,\\quad \\frac{11}{5},\\quad 2.9",
+    "params": {
+      "kind": "positive",
+      "ask": "least",
+      "numbers": [
+        "2.98",
+        "1.2",
+        "11/5",
+        "2.9"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 5
+      },
+      "display": "1.2",
+      "math": "1.2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2.98",
+        "math": "2.98",
+        "errorType": "rord-other-end"
+      },
+      {
+        "display": "11/5",
+        "math": "\\frac{11}{5}",
+        "errorType": "rord-misread"
+      },
+      {
+        "display": "2.9",
+        "math": "2.9",
+        "errorType": "rord-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      },
+      "rord-other-end": {
+        "key": "hint.rord-other-end"
+      },
+      "rord-misread": {
+        "key": "hint.rord-misread"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "2.98,\\quad 1.2,\\quad \\frac{11}{5}=2.2,\\quad 2.9"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "1.2<\\frac{11}{5}<2.9<2.98"
+      },
+      {
+        "message": {
+          "key": "cmp.step.least"
+        },
+        "math": "1.2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L1/golden/1/true-false",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "rord.prompt.least.1"
+    },
+    "math": "2,\\quad -1.9,\\quad -\\frac{3}{5},\\quad 3.9,\\quad -2",
+    "params": {
+      "kind": "signed",
+      "ask": "least",
+      "numbers": [
+        "2",
+        "-1.9",
+        "-3/5",
+        "3.9",
+        "-2"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -2,
+        "den": 1
+      },
+      "display": "−2",
+      "math": "-2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3.9",
+        "math": "3.9",
+        "errorType": "rord-other-end"
+      },
+      {
+        "display": "−3/5",
+        "math": "-\\frac{3}{5}",
+        "errorType": "rord-absolute-value"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "rord-digits"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      },
+      "rord-other-end": {
+        "key": "hint.rord-other-end"
+      },
+      "rord-absolute-value": {
+        "key": "hint.rord-absolute-value"
+      },
+      "rord-digits": {
+        "key": "hint.rord-digits"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "2,\\quad -1.9,\\quad -\\frac{3}{5}=-0.6,\\quad 3.9,\\quad -2"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-2<-1.9<-\\frac{3}{5}<2<3.9"
+      },
+      {
+        "message": {
+          "key": "cmp.step.least"
+        },
+        "math": "-2"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L2/golden/1/true-false",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "rord.prompt.greatest.3"
+    },
+    "math": "-\\frac{3}{2},\\quad -1.875,\\quad 1.25,\\quad -\\frac{9}{5},\\quad -0.25",
+    "params": {
+      "kind": "signed-mixed",
+      "ask": "greatest",
+      "numbers": [
+        "-3/2",
+        "-1.875",
+        "1.25",
+        "-9/5",
+        "-0.25"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 4
+      },
+      "display": "1.25",
+      "math": "1.25",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−1.875",
+        "math": "-1.875",
+        "errorType": "rord-other-end"
+      },
+      {
+        "display": "−3/2",
+        "math": "-\\frac{3}{2}",
+        "errorType": "rord-misread"
+      },
+      {
+        "display": "−9/5",
+        "math": "-\\frac{9}{5}",
+        "errorType": "rord-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      },
+      "rord-other-end": {
+        "key": "hint.rord-other-end"
+      },
+      "rord-misread": {
+        "key": "hint.rord-misread"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "-\\frac{3}{2}=-1.5,\\quad -1.875,\\quad 1.25,\\quad -\\frac{9}{5}=-1.8,\\quad -0.25"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-1.875<-\\frac{9}{5}<-\\frac{3}{2}<-0.25<1.25"
+      },
+      {
+        "message": {
+          "key": "cmp.step.greatest"
+        },
+        "math": "1.25"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L3/golden/1/true-false",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "rord.prompt.least.1"
+    },
+    "math": "\\frac{4}{7},\\quad 0.57,\\quad -\\frac{1}{12},\\quad -0.07,\\quad \\frac{3}{8},\\quad -0.08",
+    "params": {
+      "kind": "close",
+      "ask": "least",
+      "numbers": [
+        "4/7",
+        "0.57",
+        "-1/12",
+        "-0.07",
+        "3/8",
+        "-0.08"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -1,
+        "den": 12
+      },
+      "display": "−1/12",
+      "math": "-\\frac{1}{12}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4/7",
+        "math": "\\frac{4}{7}",
+        "errorType": "rord-other-end"
+      },
+      {
+        "display": "−0.07",
+        "math": "-0.07",
+        "errorType": "rord-absolute-value"
+      },
+      {
+        "display": "3/8",
+        "math": "\\frac{3}{8}",
+        "errorType": "rord-digits"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      },
+      "rord-other-end": {
+        "key": "hint.rord-other-end"
+      },
+      "rord-absolute-value": {
+        "key": "hint.rord-absolute-value"
+      },
+      "rord-digits": {
+        "key": "hint.rord-digits"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "\\frac{4}{7}=0.5714\\ldots,\\quad 0.57,\\quad -\\frac{1}{12}=-0.0833\\ldots,\\quad -0.07,\\quad \\frac{3}{8}=0.375,\\quad -0.08"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-\\frac{1}{12}<-0.08<-0.07<\\frac{3}{8}<0.57<\\frac{4}{7}"
+      },
+      {
+        "message": {
+          "key": "cmp.step.least"
+        },
+        "math": "-\\frac{1}{12}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "rationals.order/L4/golden/1/true-false",
+    "generator": "rationals.order",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "arithmetic.rationals",
+    "tags": [
+      "rational-numbers",
+      "order",
+      "fractions",
+      "decimals",
+      "negative-numbers"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.6.NS.C.7",
+      "US.CCSS.7.NS.A.2.D"
+    ],
+    "prompt": {
+      "key": "rord.prompt.greatest.2"
+    },
+    "math": "\\frac{22}{13},\\quad 1.692,\\quad -\\frac{13}{11},\\quad -1.18,\\quad \\frac{1}{3},\\quad 0.333",
+    "params": {
+      "kind": "very-close",
+      "ask": "greatest",
+      "numbers": [
+        "22/13",
+        "1.692",
+        "-13/11",
+        "-1.18",
+        "1/3",
+        "0.333"
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 22,
+        "den": 13
+      },
+      "display": "22/13",
+      "math": "\\frac{22}{13}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−13/11",
+        "math": "-\\frac{13}{11}",
+        "errorType": "rord-other-end"
+      },
+      {
+        "display": "1.692",
+        "math": "1.692",
+        "errorType": "rord-misread"
+      },
+      {
+        "display": "−1.18",
+        "math": "-1.18",
+        "errorType": "rord-misread"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rord"
+      },
+      "rord-other-end": {
+        "key": "hint.rord-other-end"
+      },
+      "rord-misread": {
+        "key": "hint.rord-misread"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rord.step.convert"
+        },
+        "math": "\\frac{22}{13}=1.6923\\ldots,\\quad 1.692,\\quad -\\frac{13}{11}=-1.1818\\ldots,\\quad -1.18,\\quad \\frac{1}{3}=0.3333\\ldots,\\quad 0.333"
+      },
+      {
+        "message": {
+          "key": "rord.step.order"
+        },
+        "math": "-\\frac{13}{11}<-1.18<0.333<\\frac{1}{3}<1.692<\\frac{22}{13}"
+      },
+      {
+        "message": {
+          "key": "cmp.step.greatest"
+        },
+        "math": "\\frac{22}{13}"
+      }
+    ]
+  }
+]
