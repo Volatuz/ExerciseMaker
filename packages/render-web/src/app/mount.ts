@@ -239,10 +239,14 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, 
       el("div", { class: "actions" }, el("button", { type: "submit", class: "primary" }, t("ui.show")), el("button", { type: "button", class: "next" }, t("ui.next"))),
     );
 
-    /** A state for `generator` that keeps the chosen level and format where that exercise has them. */
+    /**
+     * A state for `generator` that keeps the chosen level where that exercise has it. Another exercise starts in its
+     * default answer type, the one that fits it best; the same exercise keeps the chosen one.
+     */
     const fitted = (generator: string, seed: string): PracticeState => {
       const info = defOf(generator);
-      const fit = info ? fitToGenerator(info, Number(levelSel.value), formatSel.value) : { level: state.level, format: state.format };
+      const format = generator === state.generator ? formatSel.value : null;
+      const fit = info ? fitToGenerator(info, Number(levelSel.value), format) : { level: state.level, format: state.format };
       return { generator, ...fit, seed, locale: state.locale };
     };
     const read = (): PracticeState | null => {

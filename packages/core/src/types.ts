@@ -28,6 +28,8 @@ export type ResponseFormat = "choice" | "open" | "true-false" | "multi-select" |
 export const RESPONSE_FORMATS: readonly ResponseFormat[] = ["choice", "open", "true-false", "multi-select", "order", "match"];
 /** The formats an ordinary value answer with three distractors supports. */
 export const STANDARD_FORMATS: readonly ResponseFormat[] = ["choice", "open", "true-false"];
+/** The same three formats with the typed answer first: for exercises whose result students should work out and write. */
+export const OPEN_FIRST: readonly ResponseFormat[] = ["open", "choice", "true-false"];
 
 export type Scalar = string | number;
 

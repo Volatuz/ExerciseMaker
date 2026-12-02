@@ -83,8 +83,8 @@ describe("exam builder", () => {
     expect($("#x-add-status").textContent).toBe("Added 2 exercises.");
     const plan = app.getPlan();
     expect(plan.rows).toEqual([
-      { generator: "algebra.linear-equations", level: 2, count: 3, format: "choice" },
-      { generator: "statistics.range", level: 0, count: 2, format: "choice" },
+      { generator: "algebra.linear-equations", level: 2, count: 3, format: "open" },
+      { generator: "statistics.range", level: 0, count: 2, format: "open" },
     ]);
     expect(app.exam()).toEqual(assembleExam(generators, plan.rows, "1"));
     expect(sheetQuestions()).toBe(5);
@@ -98,8 +98,8 @@ describe("exam builder", () => {
     add("statistics.range", 0, 4);
     add("statistics.range", 1, 1);
     expect(app.getPlan().rows).toEqual([
-      { generator: "statistics.range", level: 0, count: 6, format: "choice" },
-      { generator: "statistics.range", level: 1, count: 1, format: "choice" },
+      { generator: "statistics.range", level: 0, count: 6, format: "open" },
+      { generator: "statistics.range", level: 1, count: 1, format: "open" },
     ]);
   });
 
@@ -151,8 +151,8 @@ describe("exam builder", () => {
     add("statistics.range", 1, 3);
     set("#row-2-level", "0");
     expect(app.getPlan().rows).toEqual([
-      { generator: "statistics.range", level: 0, count: 5, format: "choice" },
-      { generator: "algebra.linear-equations", level: 0, count: 1, format: "choice" },
+      { generator: "statistics.range", level: 0, count: 5, format: "open" },
+      { generator: "algebra.linear-equations", level: 0, count: 1, format: "open" },
     ]);
     expect(rowTitles()).toEqual(["Range", "Linear equations"]);
   });
@@ -208,7 +208,7 @@ describe("exam builder", () => {
   });
 
   it("restores a plan given at mount (a shared link)", () => {
-    const plan: ExamPlan = { rows: [{ generator: "statistics.range", level: 2, count: 3, format: "choice" }], seed: "s", title: "T", key: false };
+    const plan: ExamPlan = { rows: [{ generator: "statistics.range", level: 2, count: 3, format: "open" }], seed: "s", title: "T", key: false };
     setup({ view: "exam", plan });
     expect(app.getPlan()).toEqual(plan);
     expect(sheetQuestions()).toBe(3);
@@ -228,11 +228,9 @@ describe("exam builder", () => {
 describe("exam builder answer types", () => {
   beforeEach(() => setup());
 
-  it("keeps the picked answer type where the exercise has it, and changes a row's type", () => {
-    add("integers.divisibility", 3, 1);
-    expect(app.getPlan().rows[0]!.format).toBe("choice");
-    $<HTMLButtonElement>("#row-0-remove").click();
-    add("integers.divisibility", 3, 2, "multi-select");
+  it("starts each exercise in its own default answer type, and changes a row's type", () => {
+    add("integers.divisibility", 3, 2);
+    expect($<HTMLSelectElement>("#x-format").value).toBe("multi-select");
     expect(app.getPlan().rows).toEqual([{ generator: "integers.divisibility", level: 3, count: 2, format: "multi-select" }]);
     expect([...root.querySelectorAll("#row-0-level option")].map((o) => o.getAttribute("value"))).toEqual(["0", "1", "2", "3", "4"]);
     set("#row-0-format", "true-false");
@@ -247,10 +245,9 @@ describe("exam builder answer types", () => {
     expect($<HTMLSelectElement>("#x-format").disabled).toBe(true);
     add("measurement.metric-prefixes", 0, 1);
     expect($<HTMLSelectElement>("#row-1-level").disabled).toBe(true);
-    // Open is kept (metric prefixes have it); a typed answer type can still be changed.
-    expect(app.getPlan().rows.map((r) => r.format)).toEqual(["open", "open"]);
-    set("#row-1-format", "match");
     expect(app.getPlan().rows.map((r) => r.format)).toEqual(["open", "match"]);
+    set("#row-1-format", "open");
+    expect(app.getPlan().rows.map((r) => r.format)).toEqual(["open", "open"]);
   });
 });
 
@@ -269,7 +266,7 @@ describe("Practice | Build exam switch", () => {
     expect(root.querySelector("button.choice")).not.toBeNull();
     expect(hashes.at(-1)).toBe("practice");
     $<HTMLButtonElement>(".view-switch button[data-view=exam]").click();
-    expect(app.getPlan().rows).toEqual([{ generator: "statistics.range", level: 0, count: 1, format: "choice" }]);
+    expect(app.getPlan().rows).toEqual([{ generator: "statistics.range", level: 0, count: 1, format: "open" }]);
   });
 });
 

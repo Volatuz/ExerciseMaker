@@ -1,798 +1,6 @@
 [
   {
     "schemaVersion": 2,
-    "id": "fractions.equivalent/L0/golden/1",
-    "generator": "fractions.equivalent",
-    "seed": "golden",
-    "index": 1,
-    "level": 0,
-    "levels": 3,
-    "format": "choice",
-    "topic": "arithmetic.fractions",
-    "tags": [
-      "fractions",
-      "equivalent-fractions",
-      "amplification",
-      "simplification"
-    ],
-    "curriculum": [
-      "US.CCSS.4.NF.A.1"
-    ],
-    "prompt": {
-      "key": "frac.eq.prompt.2"
-    },
-    "math": "\\frac{2}{3}=\\frac{\\square}{12}",
-    "params": {
-      "kind": "amplify",
-      "left": [
-        2,
-        3
-      ],
-      "right": [
-        null,
-        12
-      ]
-    },
-    "answer": {
-      "kind": "rational",
-      "value": {
-        "num": 8,
-        "den": 1
-      },
-      "display": "8",
-      "math": "8",
-      "equivalence": "value"
-    },
-    "distractors": [
-      {
-        "display": "18",
-        "math": "18",
-        "errorType": "frac-cross-wrong"
-      },
-      {
-        "display": "11",
-        "math": "11",
-        "errorType": "frac-additive"
-      },
-      {
-        "display": "4",
-        "math": "4",
-        "errorType": "frac-factor-only"
-      }
-    ],
-    "hints": {
-      "general": {
-        "key": "hint.frac.eq"
-      },
-      "frac-cross-wrong": {
-        "key": "hint.frac-cross-wrong"
-      },
-      "frac-additive": {
-        "key": "hint.frac-additive"
-      },
-      "frac-factor-only": {
-        "key": "hint.frac-factor-only"
-      }
-    },
-    "solution": [
-      {
-        "message": {
-          "key": "frac.eq.step.multiply",
-          "params": {
-            "k": 4
-          }
-        },
-        "math": "\\frac{2\\times 4}{3\\times 4}=\\frac{8}{12}"
-      }
-    ]
-  },
-  {
-    "schemaVersion": 2,
-    "id": "fractions.equivalent/L0/golden/2",
-    "generator": "fractions.equivalent",
-    "seed": "golden",
-    "index": 2,
-    "level": 0,
-    "levels": 3,
-    "format": "choice",
-    "topic": "arithmetic.fractions",
-    "tags": [
-      "fractions",
-      "equivalent-fractions",
-      "amplification",
-      "simplification"
-    ],
-    "curriculum": [
-      "US.CCSS.4.NF.A.1"
-    ],
-    "prompt": {
-      "key": "frac.eq.prompt.1"
-    },
-    "math": "\\frac{4}{5}=\\frac{\\square}{15}",
-    "params": {
-      "kind": "amplify",
-      "left": [
-        4,
-        5
-      ],
-      "right": [
-        null,
-        15
-      ]
-    },
-    "answer": {
-      "kind": "rational",
-      "value": {
-        "num": 12,
-        "den": 1
-      },
-      "display": "12",
-      "math": "12",
-      "equivalence": "value"
-    },
-    "distractors": [
-      {
-        "display": "14",
-        "math": "14",
-        "errorType": "frac-additive"
-      },
-      {
-        "display": "3",
-        "math": "3",
-        "errorType": "frac-factor-only"
-      },
-      {
-        "display": "15",
-        "math": "15",
-        "errorType": "arithmetic"
-      }
-    ],
-    "hints": {
-      "general": {
-        "key": "hint.frac.eq"
-      },
-      "frac-additive": {
-        "key": "hint.frac-additive"
-      },
-      "frac-factor-only": {
-        "key": "hint.frac-factor-only"
-      },
-      "arithmetic": {
-        "key": "hint.arithmetic"
-      }
-    },
-    "solution": [
-      {
-        "message": {
-          "key": "frac.eq.step.multiply",
-          "params": {
-            "k": 3
-          }
-        },
-        "math": "\\frac{4\\times 3}{5\\times 3}=\\frac{12}{15}"
-      }
-    ]
-  },
-  {
-    "schemaVersion": 2,
-    "id": "fractions.equivalent/L0/golden/3",
-    "generator": "fractions.equivalent",
-    "seed": "golden",
-    "index": 3,
-    "level": 0,
-    "levels": 3,
-    "format": "choice",
-    "topic": "arithmetic.fractions",
-    "tags": [
-      "fractions",
-      "equivalent-fractions",
-      "amplification",
-      "simplification"
-    ],
-    "curriculum": [
-      "US.CCSS.4.NF.A.1"
-    ],
-    "prompt": {
-      "key": "frac.eq.prompt.1"
-    },
-    "math": "\\frac{1}{2}=\\frac{4}{\\square}",
-    "params": {
-      "kind": "amplify",
-      "left": [
-        1,
-        2
-      ],
-      "right": [
-        4,
-        null
-      ]
-    },
-    "answer": {
-      "kind": "rational",
-      "value": {
-        "num": 8,
-        "den": 1
-      },
-      "display": "8",
-      "math": "8",
-      "equivalence": "value"
-    },
-    "distractors": [
-      {
-        "display": "5",
-        "math": "5",
-        "errorType": "frac-additive"
-      },
-      {
-        "display": "4",
-        "math": "4",
-        "errorType": "frac-factor-only"
-      },
-      {
-        "display": "2",
-        "math": "2",
-        "errorType": "frac-cross-wrong"
-      }
-    ],
-    "hints": {
-      "general": {
-        "key": "hint.frac.eq"
-      },
-      "frac-additive": {
-        "key": "hint.frac-additive"
-      },
-      "frac-factor-only": {
-        "key": "hint.frac-factor-only"
-      },
-      "frac-cross-wrong": {
-        "key": "hint.frac-cross-wrong"
-      }
-    },
-    "solution": [
-      {
-        "message": {
-          "key": "frac.eq.step.multiply",
-          "params": {
-            "k": 4
-          }
-        },
-        "math": "\\frac{1\\times 4}{2\\times 4}=\\frac{4}{8}"
-      }
-    ]
-  },
-  {
-    "schemaVersion": 2,
-    "id": "fractions.equivalent/L1/golden/1",
-    "generator": "fractions.equivalent",
-    "seed": "golden",
-    "index": 1,
-    "level": 1,
-    "levels": 3,
-    "format": "choice",
-    "topic": "arithmetic.fractions",
-    "tags": [
-      "fractions",
-      "equivalent-fractions",
-      "amplification",
-      "simplification"
-    ],
-    "curriculum": [
-      "US.CCSS.4.NF.A.1"
-    ],
-    "prompt": {
-      "key": "frac.eq.prompt.3"
-    },
-    "math": "\\frac{45}{81}=\\frac{\\square}{9}",
-    "params": {
-      "kind": "simplify",
-      "left": [
-        45,
-        81
-      ],
-      "right": [
-        null,
-        9
-      ]
-    },
-    "answer": {
-      "kind": "rational",
-      "value": {
-        "num": 5,
-        "den": 1
-      },
-      "display": "5",
-      "math": "5",
-      "equivalence": "value"
-    },
-    "distractors": [
-      {
-        "display": "7",
-        "math": "7",
-        "errorType": "arithmetic"
-      },
-      {
-        "display": "15",
-        "math": "15",
-        "errorType": "arithmetic"
-      },
-      {
-        "display": "10",
-        "math": "10",
-        "errorType": "arithmetic"
-      }
-    ],
-    "hints": {
-      "general": {
-        "key": "hint.frac.eq"
-      },
-      "arithmetic": {
-        "key": "hint.arithmetic"
-      }
-    },
-    "solution": [
-      {
-        "message": {
-          "key": "frac.eq.step.divide",
-          "params": {
-            "k": 9
-          }
-        },
-        "math": "\\frac{45\\div 9}{81\\div 9}=\\frac{5}{9}"
-      }
-    ]
-  },
-  {
-    "schemaVersion": 2,
-    "id": "fractions.equivalent/L1/golden/2",
-    "generator": "fractions.equivalent",
-    "seed": "golden",
-    "index": 2,
-    "level": 1,
-    "levels": 3,
-    "format": "choice",
-    "topic": "arithmetic.fractions",
-    "tags": [
-      "fractions",
-      "equivalent-fractions",
-      "amplification",
-      "simplification"
-    ],
-    "curriculum": [
-      "US.CCSS.4.NF.A.1"
-    ],
-    "prompt": {
-      "key": "frac.eq.prompt.2"
-    },
-    "math": "\\frac{14}{20}=\\frac{\\square}{10}",
-    "params": {
-      "kind": "simplify",
-      "left": [
-        14,
-        20
-      ],
-      "right": [
-        null,
-        10
-      ]
-    },
-    "answer": {
-      "kind": "rational",
-      "value": {
-        "num": 7,
-        "den": 1
-      },
-      "display": "7",
-      "math": "7",
-      "equivalence": "value"
-    },
-    "distractors": [
-      {
-        "display": "4",
-        "math": "4",
-        "errorType": "frac-additive"
-      },
-      {
-        "display": "10",
-        "math": "10",
-        "errorType": "arithmetic"
-      },
-      {
-        "display": "14",
-        "math": "14",
-        "errorType": "arithmetic"
-      }
-    ],
-    "hints": {
-      "general": {
-        "key": "hint.frac.eq"
-      },
-      "frac-additive": {
-        "key": "hint.frac-additive"
-      },
-      "arithmetic": {
-        "key": "hint.arithmetic"
-      }
-    },
-    "solution": [
-      {
-        "message": {
-          "key": "frac.eq.step.divide",
-          "params": {
-            "k": 2
-          }
-        },
-        "math": "\\frac{14\\div 2}{20\\div 2}=\\frac{7}{10}"
-      }
-    ]
-  },
-  {
-    "schemaVersion": 2,
-    "id": "fractions.equivalent/L1/golden/3",
-    "generator": "fractions.equivalent",
-    "seed": "golden",
-    "index": 3,
-    "level": 1,
-    "levels": 3,
-    "format": "choice",
-    "topic": "arithmetic.fractions",
-    "tags": [
-      "fractions",
-      "equivalent-fractions",
-      "amplification",
-      "simplification"
-    ],
-    "curriculum": [
-      "US.CCSS.4.NF.A.1"
-    ],
-    "prompt": {
-      "key": "frac.eq.prompt.3"
-    },
-    "math": "\\frac{12}{16}=\\frac{3}{\\square}",
-    "params": {
-      "kind": "simplify",
-      "left": [
-        12,
-        16
-      ],
-      "right": [
-        3,
-        null
-      ]
-    },
-    "answer": {
-      "kind": "rational",
-      "value": {
-        "num": 4,
-        "den": 1
-      },
-      "display": "4",
-      "math": "4",
-      "equivalence": "value"
-    },
-    "distractors": [
-      {
-        "display": "7",
-        "math": "7",
-        "errorType": "frac-additive"
-      },
-      {
-        "display": "14",
-        "math": "14",
-        "errorType": "arithmetic"
-      },
-      {
-        "display": "2",
-        "math": "2",
-        "errorType": "arithmetic"
-      }
-    ],
-    "hints": {
-      "general": {
-        "key": "hint.frac.eq"
-      },
-      "frac-additive": {
-        "key": "hint.frac-additive"
-      },
-      "arithmetic": {
-        "key": "hint.arithmetic"
-      }
-    },
-    "solution": [
-      {
-        "message": {
-          "key": "frac.eq.step.divide",
-          "params": {
-            "k": 4
-          }
-        },
-        "math": "\\frac{12\\div 4}{16\\div 4}=\\frac{3}{4}"
-      }
-    ]
-  },
-  {
-    "schemaVersion": 2,
-    "id": "fractions.equivalent/L2/golden/1",
-    "generator": "fractions.equivalent",
-    "seed": "golden",
-    "index": 1,
-    "level": 2,
-    "levels": 3,
-    "format": "choice",
-    "topic": "arithmetic.fractions",
-    "tags": [
-      "fractions",
-      "equivalent-fractions",
-      "amplification",
-      "simplification"
-    ],
-    "curriculum": [
-      "US.CCSS.4.NF.A.1"
-    ],
-    "prompt": {
-      "key": "frac.eq.prompt.1"
-    },
-    "math": "\\frac{5}{35}=\\frac{2}{\\square}",
-    "params": {
-      "kind": "via-simplest",
-      "left": [
-        5,
-        35
-      ],
-      "right": [
-        2,
-        null
-      ]
-    },
-    "answer": {
-      "kind": "rational",
-      "value": {
-        "num": 14,
-        "den": 1
-      },
-      "display": "14",
-      "math": "14",
-      "equivalence": "value"
-    },
-    "distractors": [
-      {
-        "display": "32",
-        "math": "32",
-        "errorType": "frac-additive"
-      },
-      {
-        "display": "16",
-        "math": "16",
-        "errorType": "arithmetic"
-      },
-      {
-        "display": "13",
-        "math": "13",
-        "errorType": "arithmetic"
-      }
-    ],
-    "hints": {
-      "general": {
-        "key": "hint.frac.eq"
-      },
-      "frac-additive": {
-        "key": "hint.frac-additive"
-      },
-      "arithmetic": {
-        "key": "hint.arithmetic"
-      }
-    },
-    "solution": [
-      {
-        "message": {
-          "key": "frac.eq.step.divide",
-          "params": {
-            "k": 5
-          }
-        },
-        "math": "\\frac{5}{35}=\\frac{1}{7}"
-      },
-      {
-        "message": {
-          "key": "frac.eq.step.multiply",
-          "params": {
-            "k": 2
-          }
-        },
-        "math": "\\frac{1}{7}=\\frac{2}{14}"
-      }
-    ]
-  },
-  {
-    "schemaVersion": 2,
-    "id": "fractions.equivalent/L2/golden/2",
-    "generator": "fractions.equivalent",
-    "seed": "golden",
-    "index": 2,
-    "level": 2,
-    "levels": 3,
-    "format": "choice",
-    "topic": "arithmetic.fractions",
-    "tags": [
-      "fractions",
-      "equivalent-fractions",
-      "amplification",
-      "simplification"
-    ],
-    "curriculum": [
-      "US.CCSS.4.NF.A.1"
-    ],
-    "prompt": {
-      "key": "frac.eq.prompt.1"
-    },
-    "math": "\\frac{8}{10}=\\frac{\\square}{45}",
-    "params": {
-      "kind": "via-simplest",
-      "left": [
-        8,
-        10
-      ],
-      "right": [
-        null,
-        45
-      ]
-    },
-    "answer": {
-      "kind": "rational",
-      "value": {
-        "num": 36,
-        "den": 1
-      },
-      "display": "36",
-      "math": "36",
-      "equivalence": "value"
-    },
-    "distractors": [
-      {
-        "display": "43",
-        "math": "43",
-        "errorType": "frac-additive"
-      },
-      {
-        "display": "38",
-        "math": "38",
-        "errorType": "arithmetic"
-      },
-      {
-        "display": "34",
-        "math": "34",
-        "errorType": "arithmetic"
-      }
-    ],
-    "hints": {
-      "general": {
-        "key": "hint.frac.eq"
-      },
-      "frac-additive": {
-        "key": "hint.frac-additive"
-      },
-      "arithmetic": {
-        "key": "hint.arithmetic"
-      }
-    },
-    "solution": [
-      {
-        "message": {
-          "key": "frac.eq.step.divide",
-          "params": {
-            "k": 2
-          }
-        },
-        "math": "\\frac{8}{10}=\\frac{4}{5}"
-      },
-      {
-        "message": {
-          "key": "frac.eq.step.multiply",
-          "params": {
-            "k": 9
-          }
-        },
-        "math": "\\frac{4}{5}=\\frac{36}{45}"
-      }
-    ]
-  },
-  {
-    "schemaVersion": 2,
-    "id": "fractions.equivalent/L2/golden/3",
-    "generator": "fractions.equivalent",
-    "seed": "golden",
-    "index": 3,
-    "level": 2,
-    "levels": 3,
-    "format": "choice",
-    "topic": "arithmetic.fractions",
-    "tags": [
-      "fractions",
-      "equivalent-fractions",
-      "amplification",
-      "simplification"
-    ],
-    "curriculum": [
-      "US.CCSS.4.NF.A.1"
-    ],
-    "prompt": {
-      "key": "frac.eq.prompt.1"
-    },
-    "math": "\\frac{4}{16}=\\frac{\\square}{20}",
-    "params": {
-      "kind": "via-simplest",
-      "left": [
-        4,
-        16
-      ],
-      "right": [
-        null,
-        20
-      ]
-    },
-    "answer": {
-      "kind": "rational",
-      "value": {
-        "num": 5,
-        "den": 1
-      },
-      "display": "5",
-      "math": "5",
-      "equivalence": "value"
-    },
-    "distractors": [
-      {
-        "display": "8",
-        "math": "8",
-        "errorType": "frac-additive"
-      },
-      {
-        "display": "80",
-        "math": "80",
-        "errorType": "frac-cross-wrong"
-      },
-      {
-        "display": "7",
-        "math": "7",
-        "errorType": "arithmetic"
-      }
-    ],
-    "hints": {
-      "general": {
-        "key": "hint.frac.eq"
-      },
-      "frac-additive": {
-        "key": "hint.frac-additive"
-      },
-      "frac-cross-wrong": {
-        "key": "hint.frac-cross-wrong"
-      },
-      "arithmetic": {
-        "key": "hint.arithmetic"
-      }
-    },
-    "solution": [
-      {
-        "message": {
-          "key": "frac.eq.step.divide",
-          "params": {
-            "k": 4
-          }
-        },
-        "math": "\\frac{4}{16}=\\frac{1}{4}"
-      },
-      {
-        "message": {
-          "key": "frac.eq.step.multiply",
-          "params": {
-            "k": 5
-          }
-        },
-        "math": "\\frac{1}{4}=\\frac{5}{20}"
-      }
-    ]
-  },
-  {
-    "schemaVersion": 2,
     "id": "fractions.equivalent/L0/golden/1/multi-select",
     "generator": "fractions.equivalent",
     "seed": "golden",
@@ -890,6 +98,207 @@
           "key": "frac.eq.select.step.wrong"
         },
         "math": "\\frac{2}{2},\\quad \\frac{2}{3}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.equivalent/L0/golden/2/multi-select",
+    "generator": "fractions.equivalent",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "equivalent-fractions",
+      "amplification",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.eq.select.prompt.2"
+    },
+    "math": "\\frac{3}{4}",
+    "params": {
+      "kind": "select",
+      "given": [
+        3,
+        4
+      ],
+      "options": [
+        [
+          3,
+          12
+        ],
+        [
+          18,
+          24
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          6,
+          8
+        ]
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "3/12",
+          "math": "\\frac{3}{12}",
+          "correct": false,
+          "errorType": "frac-one-term"
+        },
+        {
+          "display": "18/24",
+          "math": "\\frac{18}{24}",
+          "correct": true
+        },
+        {
+          "display": "9/4",
+          "math": "\\frac{9}{4}",
+          "correct": false,
+          "errorType": "frac-one-term"
+        },
+        {
+          "display": "6/8",
+          "math": "\\frac{6}{8}",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.eq"
+      },
+      "frac-one-term": {
+        "key": "hint.frac-one-term"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.eq.select.step.right"
+        },
+        "math": "\\frac{6}{8}=\\frac{3}{4},\\quad \\frac{18}{24}=\\frac{3}{4}"
+      },
+      {
+        "message": {
+          "key": "frac.eq.select.step.wrong"
+        },
+        "math": "\\frac{3}{12},\\quad \\frac{9}{4}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.equivalent/L0/golden/3/multi-select",
+    "generator": "fractions.equivalent",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "equivalent-fractions",
+      "amplification",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.eq.select.prompt.3"
+    },
+    "math": "\\frac{1}{2}",
+    "params": {
+      "kind": "select",
+      "given": [
+        1,
+        2
+      ],
+      "options": [
+        [
+          5,
+          2
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          6,
+          12
+        ]
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "5/2",
+          "math": "\\frac{5}{2}",
+          "correct": false,
+          "errorType": "frac-one-term"
+        },
+        {
+          "display": "3/6",
+          "math": "\\frac{3}{6}",
+          "correct": true
+        },
+        {
+          "display": "2/1",
+          "math": "\\frac{2}{1}",
+          "correct": false,
+          "errorType": "frac-inverted"
+        },
+        {
+          "display": "6/12",
+          "math": "\\frac{6}{12}",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.eq"
+      },
+      "frac-one-term": {
+        "key": "hint.frac-one-term"
+      },
+      "frac-inverted": {
+        "key": "hint.frac-inverted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.eq.select.step.right"
+        },
+        "math": "\\frac{6}{12}=\\frac{1}{2},\\quad \\frac{3}{6}=\\frac{1}{2}"
+      },
+      {
+        "message": {
+          "key": "frac.eq.select.step.wrong"
+        },
+        "math": "\\frac{5}{2},\\quad \\frac{2}{1}"
       }
     ]
   },
@@ -1008,6 +417,248 @@
           "key": "frac.eq.select.step.wrong"
         },
         "math": "\\frac{32}{14},\\quad \\frac{8}{56},\\quad \\frac{5}{7}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.equivalent/L1/golden/2/multi-select",
+    "generator": "fractions.equivalent",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "equivalent-fractions",
+      "amplification",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.eq.select.prompt.2"
+    },
+    "math": "\\frac{10}{14}",
+    "params": {
+      "kind": "select",
+      "given": [
+        10,
+        14
+      ],
+      "options": [
+        [
+          13,
+          17
+        ],
+        [
+          20,
+          28
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          10,
+          56
+        ],
+        [
+          5,
+          7
+        ]
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "13/17",
+          "math": "\\frac{13}{17}",
+          "correct": false,
+          "errorType": "frac-additive"
+        },
+        {
+          "display": "20/28",
+          "math": "\\frac{20}{28}",
+          "correct": true
+        },
+        {
+          "display": "6/7",
+          "math": "\\frac{6}{7}",
+          "correct": false,
+          "errorType": "frac-one-term"
+        },
+        {
+          "display": "10/56",
+          "math": "\\frac{10}{56}",
+          "correct": false,
+          "errorType": "frac-one-term"
+        },
+        {
+          "display": "5/7",
+          "math": "\\frac{5}{7}",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.eq"
+      },
+      "frac-additive": {
+        "key": "hint.frac-additive"
+      },
+      "frac-one-term": {
+        "key": "hint.frac-one-term"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.eq.select.step.simplest",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "\\frac{10}{14}=\\frac{5}{7}"
+      },
+      {
+        "message": {
+          "key": "frac.eq.select.step.right"
+        },
+        "math": "\\frac{5}{7},\\quad \\frac{20}{28}=\\frac{5}{7}"
+      },
+      {
+        "message": {
+          "key": "frac.eq.select.step.wrong"
+        },
+        "math": "\\frac{13}{17},\\quad \\frac{10}{56},\\quad \\frac{6}{7}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.equivalent/L1/golden/3/multi-select",
+    "generator": "fractions.equivalent",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "equivalent-fractions",
+      "amplification",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.eq.select.prompt.2"
+    },
+    "math": "\\frac{6}{9}",
+    "params": {
+      "kind": "select",
+      "given": [
+        6,
+        9
+      ],
+      "options": [
+        [
+          5,
+          8
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          16,
+          24
+        ],
+        [
+          12,
+          9
+        ]
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "5/8",
+          "math": "\\frac{5}{8}",
+          "correct": false,
+          "errorType": "frac-subtracted"
+        },
+        {
+          "display": "2/3",
+          "math": "\\frac{2}{3}",
+          "correct": true
+        },
+        {
+          "display": "3/3",
+          "math": "\\frac{3}{3}",
+          "correct": false,
+          "errorType": "frac-one-term"
+        },
+        {
+          "display": "16/24",
+          "math": "\\frac{16}{24}",
+          "correct": true
+        },
+        {
+          "display": "12/9",
+          "math": "\\frac{12}{9}",
+          "correct": false,
+          "errorType": "frac-one-term"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.eq"
+      },
+      "frac-subtracted": {
+        "key": "hint.frac-subtracted"
+      },
+      "frac-one-term": {
+        "key": "hint.frac-one-term"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.eq.select.step.simplest",
+          "params": {
+            "k": 3
+          }
+        },
+        "math": "\\frac{6}{9}=\\frac{2}{3}"
+      },
+      {
+        "message": {
+          "key": "frac.eq.select.step.right"
+        },
+        "math": "\\frac{2}{3},\\quad \\frac{16}{24}=\\frac{2}{3}"
+      },
+      {
+        "message": {
+          "key": "frac.eq.select.step.wrong"
+        },
+        "math": "\\frac{5}{8},\\quad \\frac{3}{3},\\quad \\frac{12}{9}"
       }
     ]
   },
@@ -1138,6 +789,1053 @@
           "key": "frac.eq.select.step.wrong"
         },
         "math": "\\frac{4}{112},\\quad \\frac{16}{28},\\quad \\frac{1}{25}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.equivalent/L2/golden/2/multi-select",
+    "generator": "fractions.equivalent",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "equivalent-fractions",
+      "amplification",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.eq.select.prompt.3"
+    },
+    "math": "\\frac{8}{10}",
+    "params": {
+      "kind": "select",
+      "given": [
+        8,
+        10
+      ],
+      "options": [
+        [
+          8,
+          30
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          20,
+          25
+        ],
+        [
+          24,
+          10
+        ],
+        [
+          6,
+          8
+        ]
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "8/30",
+          "math": "\\frac{8}{30}",
+          "correct": false,
+          "errorType": "frac-one-term"
+        },
+        {
+          "display": "4/5",
+          "math": "\\frac{4}{5}",
+          "correct": true
+        },
+        {
+          "display": "10/8",
+          "math": "\\frac{10}{8}",
+          "correct": false,
+          "errorType": "frac-inverted"
+        },
+        {
+          "display": "20/25",
+          "math": "\\frac{20}{25}",
+          "correct": true
+        },
+        {
+          "display": "24/10",
+          "math": "\\frac{24}{10}",
+          "correct": false,
+          "errorType": "frac-one-term"
+        },
+        {
+          "display": "6/8",
+          "math": "\\frac{6}{8}",
+          "correct": false,
+          "errorType": "frac-subtracted"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.eq"
+      },
+      "frac-one-term": {
+        "key": "hint.frac-one-term"
+      },
+      "frac-inverted": {
+        "key": "hint.frac-inverted"
+      },
+      "frac-subtracted": {
+        "key": "hint.frac-subtracted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.eq.select.step.simplest",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "\\frac{8}{10}=\\frac{4}{5}"
+      },
+      {
+        "message": {
+          "key": "frac.eq.select.step.right"
+        },
+        "math": "\\frac{4}{5},\\quad \\frac{20}{25}=\\frac{4}{5}"
+      },
+      {
+        "message": {
+          "key": "frac.eq.select.step.wrong"
+        },
+        "math": "\\frac{24}{10},\\quad \\frac{8}{30},\\quad \\frac{10}{8},\\quad \\frac{6}{8}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.equivalent/L2/golden/3/multi-select",
+    "generator": "fractions.equivalent",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "equivalent-fractions",
+      "amplification",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.eq.select.prompt.3"
+    },
+    "math": "\\frac{3}{12}",
+    "params": {
+      "kind": "select",
+      "given": [
+        3,
+        12
+      ],
+      "options": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          36
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          8,
+          32
+        ]
+      ]
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "1/4",
+          "math": "\\frac{1}{4}",
+          "correct": true
+        },
+        {
+          "display": "1/10",
+          "math": "\\frac{1}{10}",
+          "correct": false,
+          "errorType": "frac-subtracted"
+        },
+        {
+          "display": "2/8",
+          "math": "\\frac{2}{8}",
+          "correct": true
+        },
+        {
+          "display": "3/36",
+          "math": "\\frac{3}{36}",
+          "correct": false,
+          "errorType": "frac-one-term"
+        },
+        {
+          "display": "3/8",
+          "math": "\\frac{3}{8}",
+          "correct": false,
+          "errorType": "frac-one-term"
+        },
+        {
+          "display": "8/32",
+          "math": "\\frac{8}{32}",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.frac.eq"
+      },
+      "frac-subtracted": {
+        "key": "hint.frac-subtracted"
+      },
+      "frac-one-term": {
+        "key": "hint.frac-one-term"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.eq.select.step.simplest",
+          "params": {
+            "k": 3
+          }
+        },
+        "math": "\\frac{3}{12}=\\frac{1}{4}"
+      },
+      {
+        "message": {
+          "key": "frac.eq.select.step.right"
+        },
+        "math": "\\frac{1}{4},\\quad \\frac{2}{8}=\\frac{1}{4},\\quad \\frac{8}{32}=\\frac{1}{4}"
+      },
+      {
+        "message": {
+          "key": "frac.eq.select.step.wrong"
+        },
+        "math": "\\frac{1}{10},\\quad \\frac{3}{36},\\quad \\frac{3}{8}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.equivalent/L0/golden/1",
+    "generator": "fractions.equivalent",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "choice",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "equivalent-fractions",
+      "amplification",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.eq.prompt.2"
+    },
+    "math": "\\frac{2}{3}=\\frac{\\square}{12}",
+    "params": {
+      "kind": "amplify",
+      "left": [
+        2,
+        3
+      ],
+      "right": [
+        null,
+        12
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 1
+      },
+      "display": "8",
+      "math": "8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "frac-cross-wrong"
+      },
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "frac-additive"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "frac-factor-only"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.eq"
+      },
+      "frac-cross-wrong": {
+        "key": "hint.frac-cross-wrong"
+      },
+      "frac-additive": {
+        "key": "hint.frac-additive"
+      },
+      "frac-factor-only": {
+        "key": "hint.frac-factor-only"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.eq.step.multiply",
+          "params": {
+            "k": 4
+          }
+        },
+        "math": "\\frac{2\\times 4}{3\\times 4}=\\frac{8}{12}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.equivalent/L1/golden/1",
+    "generator": "fractions.equivalent",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "choice",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "equivalent-fractions",
+      "amplification",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.eq.prompt.3"
+    },
+    "math": "\\frac{45}{81}=\\frac{\\square}{9}",
+    "params": {
+      "kind": "simplify",
+      "left": [
+        45,
+        81
+      ],
+      "right": [
+        null,
+        9
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 1
+      },
+      "display": "5",
+      "math": "5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.eq"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.eq.step.divide",
+          "params": {
+            "k": 9
+          }
+        },
+        "math": "\\frac{45\\div 9}{81\\div 9}=\\frac{5}{9}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.equivalent/L2/golden/1",
+    "generator": "fractions.equivalent",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "choice",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "equivalent-fractions",
+      "amplification",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.eq.prompt.1"
+    },
+    "math": "\\frac{5}{35}=\\frac{2}{\\square}",
+    "params": {
+      "kind": "via-simplest",
+      "left": [
+        5,
+        35
+      ],
+      "right": [
+        2,
+        null
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 14,
+        "den": 1
+      },
+      "display": "14",
+      "math": "14",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "32",
+        "math": "32",
+        "errorType": "frac-additive"
+      },
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.eq"
+      },
+      "frac-additive": {
+        "key": "hint.frac-additive"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.eq.step.divide",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "\\frac{5}{35}=\\frac{1}{7}"
+      },
+      {
+        "message": {
+          "key": "frac.eq.step.multiply",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "\\frac{1}{7}=\\frac{2}{14}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.equivalent/L0/golden/1/open",
+    "generator": "fractions.equivalent",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "equivalent-fractions",
+      "amplification",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.eq.prompt.2"
+    },
+    "math": "\\frac{2}{3}=\\frac{\\square}{12}",
+    "params": {
+      "kind": "amplify",
+      "left": [
+        2,
+        3
+      ],
+      "right": [
+        null,
+        12
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 1
+      },
+      "display": "8",
+      "math": "8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "frac-cross-wrong"
+      },
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "frac-additive"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "frac-factor-only"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.eq"
+      },
+      "frac-cross-wrong": {
+        "key": "hint.frac-cross-wrong"
+      },
+      "frac-additive": {
+        "key": "hint.frac-additive"
+      },
+      "frac-factor-only": {
+        "key": "hint.frac-factor-only"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.eq.step.multiply",
+          "params": {
+            "k": 4
+          }
+        },
+        "math": "\\frac{2\\times 4}{3\\times 4}=\\frac{8}{12}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.equivalent/L1/golden/1/open",
+    "generator": "fractions.equivalent",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "equivalent-fractions",
+      "amplification",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.eq.prompt.3"
+    },
+    "math": "\\frac{45}{81}=\\frac{\\square}{9}",
+    "params": {
+      "kind": "simplify",
+      "left": [
+        45,
+        81
+      ],
+      "right": [
+        null,
+        9
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 1
+      },
+      "display": "5",
+      "math": "5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.eq"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.eq.step.divide",
+          "params": {
+            "k": 9
+          }
+        },
+        "math": "\\frac{45\\div 9}{81\\div 9}=\\frac{5}{9}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.equivalent/L2/golden/1/open",
+    "generator": "fractions.equivalent",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "open",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "equivalent-fractions",
+      "amplification",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.eq.prompt.1"
+    },
+    "math": "\\frac{5}{35}=\\frac{2}{\\square}",
+    "params": {
+      "kind": "via-simplest",
+      "left": [
+        5,
+        35
+      ],
+      "right": [
+        2,
+        null
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 14,
+        "den": 1
+      },
+      "display": "14",
+      "math": "14",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "32",
+        "math": "32",
+        "errorType": "frac-additive"
+      },
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.eq"
+      },
+      "frac-additive": {
+        "key": "hint.frac-additive"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.eq.step.divide",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "\\frac{5}{35}=\\frac{1}{7}"
+      },
+      {
+        "message": {
+          "key": "frac.eq.step.multiply",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "\\frac{1}{7}=\\frac{2}{14}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.equivalent/L0/golden/1/true-false",
+    "generator": "fractions.equivalent",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "true-false",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "equivalent-fractions",
+      "amplification",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.eq.prompt.2"
+    },
+    "math": "\\frac{2}{3}=\\frac{\\square}{12}",
+    "params": {
+      "kind": "amplify",
+      "left": [
+        2,
+        3
+      ],
+      "right": [
+        null,
+        12
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 1
+      },
+      "display": "8",
+      "math": "8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "frac-cross-wrong"
+      },
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "frac-additive"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "frac-factor-only"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.eq"
+      },
+      "frac-cross-wrong": {
+        "key": "hint.frac-cross-wrong"
+      },
+      "frac-additive": {
+        "key": "hint.frac-additive"
+      },
+      "frac-factor-only": {
+        "key": "hint.frac-factor-only"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.eq.step.multiply",
+          "params": {
+            "k": 4
+          }
+        },
+        "math": "\\frac{2\\times 4}{3\\times 4}=\\frac{8}{12}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.equivalent/L1/golden/1/true-false",
+    "generator": "fractions.equivalent",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "true-false",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "equivalent-fractions",
+      "amplification",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.eq.prompt.3"
+    },
+    "math": "\\frac{45}{81}=\\frac{\\square}{9}",
+    "params": {
+      "kind": "simplify",
+      "left": [
+        45,
+        81
+      ],
+      "right": [
+        null,
+        9
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 1
+      },
+      "display": "5",
+      "math": "5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.eq"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.eq.step.divide",
+          "params": {
+            "k": 9
+          }
+        },
+        "math": "\\frac{45\\div 9}{81\\div 9}=\\frac{5}{9}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "fractions.equivalent/L2/golden/1/true-false",
+    "generator": "fractions.equivalent",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "true-false",
+    "topic": "arithmetic.fractions",
+    "tags": [
+      "fractions",
+      "equivalent-fractions",
+      "amplification",
+      "simplification"
+    ],
+    "curriculum": [
+      "US.CCSS.4.NF.A.1"
+    ],
+    "prompt": {
+      "key": "frac.eq.prompt.1"
+    },
+    "math": "\\frac{5}{35}=\\frac{2}{\\square}",
+    "params": {
+      "kind": "via-simplest",
+      "left": [
+        5,
+        35
+      ],
+      "right": [
+        2,
+        null
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 14,
+        "den": 1
+      },
+      "display": "14",
+      "math": "14",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "32",
+        "math": "32",
+        "errorType": "frac-additive"
+      },
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "arithmetic"
+      },
+      {
+        "display": "13",
+        "math": "13",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.frac.eq"
+      },
+      "frac-additive": {
+        "key": "hint.frac-additive"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "frac.eq.step.divide",
+          "params": {
+            "k": 5
+          }
+        },
+        "math": "\\frac{5}{35}=\\frac{1}{7}"
+      },
+      {
+        "message": {
+          "key": "frac.eq.step.multiply",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "\\frac{1}{7}=\\frac{2}{14}"
       }
     ]
   }

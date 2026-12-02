@@ -1,4 +1,4 @@
-import { defineExercise, pickRationalDistractors, rat, STANDARD_FORMATS } from "@exammaker/core";
+import { defineExercise, OPEN_FIRST, pickRationalDistractors, rat } from "@exammaker/core";
 import type { InstanceBody, RationalCandidate, Rng, SolutionStep } from "@exammaker/core";
 
 type Kind = "mean" | "median" | "mode" | "missing";
@@ -61,7 +61,7 @@ export const centralTendency = defineExercise({
   description:
     "Mean, median and mode of a small data set. Level 0: five values up to 20; level 1: six or seven values up to 50 (even-sized medians); level 2: eight or nine two-digit values, and finding a missing value from the mean. All answers are integers.",
   levels: 3,
-  formats: STANDARD_FORMATS,
+  formats: OPEN_FIRST,
   generate({ rng, level }) {
     const kind = rng.pick(KINDS_BY_LEVEL[level] as Kind[]);
     const { sizes, min, max } = SHAPE[level]!;
