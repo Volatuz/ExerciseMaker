@@ -151,11 +151,13 @@ interface Ctx {
 
 /** Paint order: protractor, filled shapes, lines, marks, then points and texts on top. */
 const LAYER: Record<FigureElement["type"], number> = { protractor: 0, polygon: 1, line: 2, segment: 2, arrow: 2, arc: 3, point: 4, text: 5 };
+/** Chart gridlines go under the bars, like the grid of a coordinate plane. */
+const layerOf = (el: FigureElement) => ("role" in el && el.role === "grid" ? 0.5 : LAYER[el.type]);
 
 function drawElements(spec: FigureSpec, out: string[], c: Ctx) {
   const { X, Y, size, clipId, color } = c;
   const v = spec.viewport;
-  const ordered: FigureElement[] = [...spec.elements].sort((a, b) => LAYER[a.type] - LAYER[b.type]);
+  const ordered: FigureElement[] = [...spec.elements].sort((a, b) => layerOf(a) - layerOf(b));
   for (const el of ordered) {
     if (el.type === "line") {
       const seg = clipLine(el.through[0], el.through[1], v);
