@@ -1,0 +1,1376 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-change/L0/golden/1/open",
+    "generator": "proportionality.percent-change",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "percent-change",
+      "increase",
+      "decrease"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pchg.increase.population.1",
+      "params": {
+        "before": 760,
+        "after": 1064,
+        "dir": "up"
+      }
+    },
+    "params": {
+      "kind": "increase",
+      "context": "population",
+      "before": 760,
+      "after": 1064,
+      "dir": "up"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 40,
+        "den": 1
+      },
+      "display": "40",
+      "math": "40",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.4",
+        "math": "0.4",
+        "errorType": "pchg-no-100"
+      },
+      {
+        "display": "140",
+        "math": "140",
+        "errorType": "pchg-ratio-not-change"
+      },
+      {
+        "display": "304",
+        "math": "304",
+        "errorType": "pchg-difference"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pchg.change"
+      },
+      "pchg-no-100": {
+        "key": "hint.pchg-no-100"
+      },
+      "pchg-ratio-not-change": {
+        "key": "hint.pchg-ratio-not-change"
+      },
+      "pchg-difference": {
+        "key": "hint.pchg-difference"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pchg.step.change"
+        },
+        "math": "1064-760=304"
+      },
+      {
+        "message": {
+          "key": "pchg.step.divide"
+        },
+        "math": "\\frac{304}{760}\\cdot 100=40\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-change/L0/golden/2/open",
+    "generator": "proportionality.percent-change",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "percent-change",
+      "increase",
+      "decrease"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pchg.increase.population.1",
+      "params": {
+        "before": 380,
+        "after": 950,
+        "dir": "up"
+      }
+    },
+    "params": {
+      "kind": "increase",
+      "context": "population",
+      "before": 380,
+      "after": 950,
+      "dir": "up"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 150,
+        "den": 1
+      },
+      "display": "150",
+      "math": "150",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "570",
+        "math": "570",
+        "errorType": "pchg-difference"
+      },
+      {
+        "display": "60",
+        "math": "60",
+        "errorType": "pchg-new-base"
+      },
+      {
+        "display": "250",
+        "math": "250",
+        "errorType": "pchg-ratio-not-change"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pchg.change"
+      },
+      "pchg-difference": {
+        "key": "hint.pchg-difference"
+      },
+      "pchg-new-base": {
+        "key": "hint.pchg-new-base"
+      },
+      "pchg-ratio-not-change": {
+        "key": "hint.pchg-ratio-not-change"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pchg.step.change"
+        },
+        "math": "950-380=570"
+      },
+      {
+        "message": {
+          "key": "pchg.step.divide"
+        },
+        "math": "\\frac{570}{380}\\cdot 100=150\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-change/L0/golden/3/open",
+    "generator": "proportionality.percent-change",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "percent-change",
+      "increase",
+      "decrease"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pchg.increase.population.1",
+      "params": {
+        "before": 900,
+        "after": 1260,
+        "dir": "up"
+      }
+    },
+    "params": {
+      "kind": "increase",
+      "context": "population",
+      "before": 900,
+      "after": 1260,
+      "dir": "up"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 40,
+        "den": 1
+      },
+      "display": "40",
+      "math": "40",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.4",
+        "math": "0.4",
+        "errorType": "pchg-no-100"
+      },
+      {
+        "display": "360",
+        "math": "360",
+        "errorType": "pchg-difference"
+      },
+      {
+        "display": "140",
+        "math": "140",
+        "errorType": "pchg-ratio-not-change"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pchg.change"
+      },
+      "pchg-no-100": {
+        "key": "hint.pchg-no-100"
+      },
+      "pchg-difference": {
+        "key": "hint.pchg-difference"
+      },
+      "pchg-ratio-not-change": {
+        "key": "hint.pchg-ratio-not-change"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pchg.step.change"
+        },
+        "math": "1260-900=360"
+      },
+      {
+        "message": {
+          "key": "pchg.step.divide"
+        },
+        "math": "\\frac{360}{900}\\cdot 100=40\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-change/L1/golden/1/open",
+    "generator": "proportionality.percent-change",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "percent-change",
+      "increase",
+      "decrease"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pchg.decrease.students.1",
+      "params": {
+        "before": 680,
+        "after": 136,
+        "dir": "down"
+      }
+    },
+    "params": {
+      "kind": "decrease",
+      "context": "students",
+      "before": 680,
+      "after": 136,
+      "dir": "down"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 80,
+        "den": 1
+      },
+      "display": "80",
+      "math": "80",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "400",
+        "math": "400",
+        "errorType": "pchg-new-base"
+      },
+      {
+        "display": "0.8",
+        "math": "0.8",
+        "errorType": "pchg-no-100"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "pchg-ratio-not-change"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pchg.change"
+      },
+      "pchg-new-base": {
+        "key": "hint.pchg-new-base"
+      },
+      "pchg-no-100": {
+        "key": "hint.pchg-no-100"
+      },
+      "pchg-ratio-not-change": {
+        "key": "hint.pchg-ratio-not-change"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pchg.step.change"
+        },
+        "math": "680-136=544"
+      },
+      {
+        "message": {
+          "key": "pchg.step.divide"
+        },
+        "math": "\\frac{544}{680}\\cdot 100=80\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-change/L1/golden/2/open",
+    "generator": "proportionality.percent-change",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "percent-change",
+      "increase",
+      "decrease"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pchg.decrease.students.1",
+      "params": {
+        "before": 420,
+        "after": 399,
+        "dir": "down"
+      }
+    },
+    "params": {
+      "kind": "decrease",
+      "context": "students",
+      "before": 420,
+      "after": 399,
+      "dir": "down"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 1
+      },
+      "display": "5",
+      "math": "5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "95",
+        "math": "95",
+        "errorType": "pchg-ratio-not-change"
+      },
+      {
+        "display": "21",
+        "math": "21",
+        "errorType": "pchg-difference"
+      },
+      {
+        "display": "0.05",
+        "math": "0.05",
+        "errorType": "pchg-no-100"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pchg.change"
+      },
+      "pchg-ratio-not-change": {
+        "key": "hint.pchg-ratio-not-change"
+      },
+      "pchg-difference": {
+        "key": "hint.pchg-difference"
+      },
+      "pchg-no-100": {
+        "key": "hint.pchg-no-100"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pchg.step.change"
+        },
+        "math": "420-399=21"
+      },
+      {
+        "message": {
+          "key": "pchg.step.divide"
+        },
+        "math": "\\frac{21}{420}\\cdot 100=5\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-change/L1/golden/3/open",
+    "generator": "proportionality.percent-change",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "percent-change",
+      "increase",
+      "decrease"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pchg.decrease.students.1",
+      "params": {
+        "before": 1180,
+        "after": 1003,
+        "dir": "down"
+      }
+    },
+    "params": {
+      "kind": "decrease",
+      "context": "students",
+      "before": 1180,
+      "after": 1003,
+      "dir": "down"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 15,
+        "den": 1
+      },
+      "display": "15",
+      "math": "15",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "177",
+        "math": "177",
+        "errorType": "pchg-difference"
+      },
+      {
+        "display": "85",
+        "math": "85",
+        "errorType": "pchg-ratio-not-change"
+      },
+      {
+        "display": "0.15",
+        "math": "0.15",
+        "errorType": "pchg-no-100"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pchg.change"
+      },
+      "pchg-difference": {
+        "key": "hint.pchg-difference"
+      },
+      "pchg-ratio-not-change": {
+        "key": "hint.pchg-ratio-not-change"
+      },
+      "pchg-no-100": {
+        "key": "hint.pchg-no-100"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pchg.step.change"
+        },
+        "math": "1180-1003=177"
+      },
+      {
+        "message": {
+          "key": "pchg.step.divide"
+        },
+        "math": "\\frac{177}{1180}\\cdot 100=15\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-change/L2/golden/1/open",
+    "generator": "proportionality.percent-change",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "percent-change",
+      "increase",
+      "decrease"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pchg.decrease.population.1",
+      "params": {
+        "before": 2200,
+        "after": 1881,
+        "dir": "down"
+      }
+    },
+    "params": {
+      "kind": "decrease",
+      "context": "population",
+      "before": 2200,
+      "after": 1881,
+      "dir": "down"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 29,
+        "den": 2
+      },
+      "display": "14.5",
+      "math": "14.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "319",
+        "math": "319",
+        "errorType": "pchg-difference"
+      },
+      {
+        "display": "85.5",
+        "math": "85.5",
+        "errorType": "pchg-ratio-not-change"
+      },
+      {
+        "display": "0.145",
+        "math": "0.145",
+        "errorType": "pchg-no-100"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pchg.change"
+      },
+      "pchg-difference": {
+        "key": "hint.pchg-difference"
+      },
+      "pchg-ratio-not-change": {
+        "key": "hint.pchg-ratio-not-change"
+      },
+      "pchg-no-100": {
+        "key": "hint.pchg-no-100"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pchg.step.change"
+        },
+        "math": "2200-1881=319"
+      },
+      {
+        "message": {
+          "key": "pchg.step.divide"
+        },
+        "math": "\\frac{319}{2200}\\cdot 100=14.5\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-change/L2/golden/2/open",
+    "generator": "proportionality.percent-change",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "percent-change",
+      "increase",
+      "decrease"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pchg.decrease.students.1",
+      "params": {
+        "before": 2400,
+        "after": 1548,
+        "dir": "down"
+      }
+    },
+    "params": {
+      "kind": "decrease",
+      "context": "students",
+      "before": 2400,
+      "after": 1548,
+      "dir": "down"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 71,
+        "den": 2
+      },
+      "display": "35.5",
+      "math": "35.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0.355",
+        "math": "0.355",
+        "errorType": "pchg-no-100"
+      },
+      {
+        "display": "64.5",
+        "math": "64.5",
+        "errorType": "pchg-ratio-not-change"
+      },
+      {
+        "display": "852",
+        "math": "852",
+        "errorType": "pchg-difference"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pchg.change"
+      },
+      "pchg-no-100": {
+        "key": "hint.pchg-no-100"
+      },
+      "pchg-ratio-not-change": {
+        "key": "hint.pchg-ratio-not-change"
+      },
+      "pchg-difference": {
+        "key": "hint.pchg-difference"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pchg.step.change"
+        },
+        "math": "2400-1548=852"
+      },
+      {
+        "message": {
+          "key": "pchg.step.divide"
+        },
+        "math": "\\frac{852}{2400}\\cdot 100=35.5\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-change/L2/golden/3/open",
+    "generator": "proportionality.percent-change",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "percent-change",
+      "increase",
+      "decrease"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pchg.increase.students.1",
+      "params": {
+        "before": 440,
+        "after": 451,
+        "dir": "up"
+      }
+    },
+    "params": {
+      "kind": "increase",
+      "context": "students",
+      "before": 440,
+      "after": 451,
+      "dir": "up"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 2
+      },
+      "display": "2.5",
+      "math": "2.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "pchg-difference"
+      },
+      {
+        "display": "0.025",
+        "math": "0.025",
+        "errorType": "pchg-no-100"
+      },
+      {
+        "display": "102.5",
+        "math": "102.5",
+        "errorType": "pchg-ratio-not-change"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pchg.change"
+      },
+      "pchg-difference": {
+        "key": "hint.pchg-difference"
+      },
+      "pchg-no-100": {
+        "key": "hint.pchg-no-100"
+      },
+      "pchg-ratio-not-change": {
+        "key": "hint.pchg-ratio-not-change"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pchg.step.change"
+        },
+        "math": "451-440=11"
+      },
+      {
+        "message": {
+          "key": "pchg.step.divide"
+        },
+        "math": "\\frac{11}{440}\\cdot 100=2.5\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-change/L3/golden/1/open",
+    "generator": "proportionality.percent-change",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "percent-change",
+      "increase",
+      "decrease"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pchg.successive.population.1",
+      "params": {
+        "p": 10,
+        "q": 25,
+        "dp": "up",
+        "dq": "up"
+      }
+    },
+    "params": {
+      "kind": "successive",
+      "context": "population",
+      "p": 10,
+      "q": 25,
+      "dp": "up",
+      "dq": "up"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 75,
+        "den": 2
+      },
+      "display": "37.5",
+      "math": "37.5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−35",
+        "math": "-35",
+        "errorType": "pchg-sign"
+      },
+      {
+        "display": "35",
+        "math": "35",
+        "errorType": "pchg-added-percents"
+      },
+      {
+        "display": "2.5",
+        "math": "2.5",
+        "errorType": "pchg-product-only"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pchg.successive"
+      },
+      "pchg-sign": {
+        "key": "hint.pchg-sign"
+      },
+      "pchg-added-percents": {
+        "key": "hint.pchg-added-percents"
+      },
+      "pchg-product-only": {
+        "key": "hint.pchg-product-only"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pchg.step.factors"
+        },
+        "math": "1.1\\cdot 1.25=1.375"
+      },
+      {
+        "message": {
+          "key": "pchg.step.net"
+        },
+        "math": "1.375-1=0.375\\ \\Rightarrow\\ 37.5\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-change/L3/golden/2/open",
+    "generator": "proportionality.percent-change",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "percent-change",
+      "increase",
+      "decrease"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pchg.successive.population.1",
+      "params": {
+        "p": 30,
+        "q": 40,
+        "dp": "down",
+        "dq": "up"
+      }
+    },
+    "params": {
+      "kind": "successive",
+      "context": "population",
+      "p": 30,
+      "q": 40,
+      "dp": "down",
+      "dq": "up"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -2,
+        "den": 1
+      },
+      "display": "−2",
+      "math": "-2",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−10",
+        "math": "-10",
+        "errorType": "pchg-sign"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "pchg-added-percents"
+      },
+      {
+        "display": "98",
+        "math": "98",
+        "errorType": "pchg-ratio-not-change"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pchg.successive"
+      },
+      "pchg-sign": {
+        "key": "hint.pchg-sign"
+      },
+      "pchg-added-percents": {
+        "key": "hint.pchg-added-percents"
+      },
+      "pchg-ratio-not-change": {
+        "key": "hint.pchg-ratio-not-change"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pchg.step.factors"
+        },
+        "math": "0.7\\cdot 1.4=0.98"
+      },
+      {
+        "message": {
+          "key": "pchg.step.net"
+        },
+        "math": "0.98-1=-0.02\\ \\Rightarrow\\ -2\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-change/L3/golden/3/open",
+    "generator": "proportionality.percent-change",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "percent-change",
+      "increase",
+      "decrease"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pchg.successive.price.1",
+      "params": {
+        "p": 10,
+        "q": 40,
+        "dp": "up",
+        "dq": "down"
+      }
+    },
+    "params": {
+      "kind": "successive",
+      "context": "price",
+      "p": 10,
+      "q": 40,
+      "dp": "up",
+      "dq": "down"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -34,
+        "den": 1
+      },
+      "display": "−34",
+      "math": "-34",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−4",
+        "math": "-4",
+        "errorType": "pchg-product-only"
+      },
+      {
+        "display": "66",
+        "math": "66",
+        "errorType": "pchg-ratio-not-change"
+      },
+      {
+        "display": "30",
+        "math": "30",
+        "errorType": "pchg-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pchg.successive"
+      },
+      "pchg-product-only": {
+        "key": "hint.pchg-product-only"
+      },
+      "pchg-ratio-not-change": {
+        "key": "hint.pchg-ratio-not-change"
+      },
+      "pchg-sign": {
+        "key": "hint.pchg-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pchg.step.factors"
+        },
+        "math": "1.1\\cdot 0.6=0.66"
+      },
+      {
+        "message": {
+          "key": "pchg.step.net"
+        },
+        "math": "0.66-1=-0.34\\ \\Rightarrow\\ -34\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-change/L4/golden/1/open",
+    "generator": "proportionality.percent-change",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "percent-change",
+      "increase",
+      "decrease"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pchg.rounded.students.1",
+      "params": {
+        "before": 41,
+        "after": 80,
+        "dir": "up"
+      }
+    },
+    "params": {
+      "kind": "rounded-increase",
+      "context": "students",
+      "before": 41,
+      "after": 80,
+      "dir": "up"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 951,
+        "den": 10
+      },
+      "display": "95.1",
+      "math": "95.1",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "39",
+        "math": "39",
+        "errorType": "pchg-difference"
+      },
+      {
+        "display": "48.8",
+        "math": "48.8",
+        "errorType": "pchg-new-base"
+      },
+      {
+        "display": "195.1",
+        "math": "195.1",
+        "errorType": "pchg-ratio-not-change"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pchg.change"
+      },
+      "pchg-difference": {
+        "key": "hint.pchg-difference"
+      },
+      "pchg-new-base": {
+        "key": "hint.pchg-new-base"
+      },
+      "pchg-ratio-not-change": {
+        "key": "hint.pchg-ratio-not-change"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pchg.step.change"
+        },
+        "math": "80-41=39"
+      },
+      {
+        "message": {
+          "key": "pchg.step.divide"
+        },
+        "math": "\\frac{39}{41}\\cdot 100=95.122\\ldots\\approx 95.1\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-change/L4/golden/2/open",
+    "generator": "proportionality.percent-change",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "percent-change",
+      "increase",
+      "decrease"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pchg.rounded.students.1",
+      "params": {
+        "before": 157,
+        "after": 244,
+        "dir": "up"
+      }
+    },
+    "params": {
+      "kind": "rounded-increase",
+      "context": "students",
+      "before": 157,
+      "after": 244,
+      "dir": "up"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 277,
+        "den": 5
+      },
+      "display": "55.4",
+      "math": "55.4",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "155.4",
+        "math": "155.4",
+        "errorType": "pchg-ratio-not-change"
+      },
+      {
+        "display": "87",
+        "math": "87",
+        "errorType": "pchg-difference"
+      },
+      {
+        "display": "35.7",
+        "math": "35.7",
+        "errorType": "pchg-new-base"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pchg.change"
+      },
+      "pchg-ratio-not-change": {
+        "key": "hint.pchg-ratio-not-change"
+      },
+      "pchg-difference": {
+        "key": "hint.pchg-difference"
+      },
+      "pchg-new-base": {
+        "key": "hint.pchg-new-base"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pchg.step.change"
+        },
+        "math": "244-157=87"
+      },
+      {
+        "message": {
+          "key": "pchg.step.divide"
+        },
+        "math": "\\frac{87}{157}\\cdot 100=55.414\\ldots\\approx 55.4\\,\\%"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.percent-change/L4/golden/3/open",
+    "generator": "proportionality.percent-change",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.percent",
+    "tags": [
+      "percent",
+      "percent-change",
+      "increase",
+      "decrease"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.RP.A.3"
+    ],
+    "prompt": {
+      "key": "pchg.rounded.students.1",
+      "params": {
+        "before": 326,
+        "after": 182,
+        "dir": "down"
+      }
+    },
+    "params": {
+      "kind": "rounded-decrease",
+      "context": "students",
+      "before": 326,
+      "after": 182,
+      "dir": "down"
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 221,
+        "den": 5
+      },
+      "display": "44.2",
+      "math": "44.2",
+      "equivalence": "value",
+      "form": "decimal"
+    },
+    "distractors": [
+      {
+        "display": "55.8",
+        "math": "55.8",
+        "errorType": "pchg-ratio-not-change"
+      },
+      {
+        "display": "79.1",
+        "math": "79.1",
+        "errorType": "pchg-new-base"
+      },
+      {
+        "display": "44.1",
+        "math": "44.1",
+        "errorType": "pchg-truncated"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.pchg.change"
+      },
+      "pchg-ratio-not-change": {
+        "key": "hint.pchg-ratio-not-change"
+      },
+      "pchg-new-base": {
+        "key": "hint.pchg-new-base"
+      },
+      "pchg-truncated": {
+        "key": "hint.pchg-truncated"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "pchg.step.change"
+        },
+        "math": "326-182=144"
+      },
+      {
+        "message": {
+          "key": "pchg.step.divide"
+        },
+        "math": "\\frac{144}{326}\\cdot 100=44.172\\ldots\\approx 44.2\\,\\%"
+      }
+    ]
+  }
+]

@@ -64,7 +64,8 @@ export const taxonomy: TaxonomyArea[] = [
     id: "proportionality",
     subtopics: [
       { id: "rule-of-three", generators: ["proportionality.direct", "proportionality.inverse", "proportionality.compound"] },
-      { id: "percent", generators: ["proportionality.percent-problems"] },
+      { id: "ratios", generators: ["proportionality.ratios", "proportionality.scale", "proportionality.sharing", "proportionality.variation-type"] },
+      { id: "percent", generators: ["proportionality.percent-problems", "proportionality.simple-interest", "proportionality.percent-change"] },
     ],
   },
   {

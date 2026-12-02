@@ -1,0 +1,1577 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.sharing/L0/golden/1/open",
+    "generator": "proportionality.sharing",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "proportional-sharing",
+      "ratio",
+      "direct-proportion",
+      "inverse-proportion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "share.cards.2",
+      "params": {
+        "total": 2420,
+        "n": 2,
+        "list": "8; 3",
+        "ratio": "8:3",
+        "k": 3
+      }
+    },
+    "params": {
+      "kind": "direct-2",
+      "context": "cards",
+      "total": 2420,
+      "data": [
+        8,
+        3
+      ],
+      "who": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 660,
+        "den": 1
+      },
+      "display": "660",
+      "math": "660",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1760",
+        "math": "1760",
+        "errorType": "share-other-person"
+      },
+      {
+        "display": "1210",
+        "math": "1210",
+        "errorType": "share-equal"
+      },
+      {
+        "display": "1320",
+        "math": "1320",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.share.direct"
+      },
+      "share-other-person": {
+        "key": "hint.share-other-person"
+      },
+      "share-equal": {
+        "key": "hint.share-equal"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "share.step.sum"
+        },
+        "math": "8+3=11"
+      },
+      {
+        "message": {
+          "key": "share.step.unit"
+        },
+        "math": "2420\\div 11=220"
+      },
+      {
+        "message": {
+          "key": "share.step.part",
+          "params": {
+            "k": 3
+          }
+        },
+        "math": "220\\cdot 3=660"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.sharing/L0/golden/2/open",
+    "generator": "proportionality.sharing",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "proportional-sharing",
+      "ratio",
+      "direct-proportion",
+      "inverse-proportion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "share.cards.3",
+      "params": {
+        "total": 150,
+        "n": 2,
+        "list": "3; 7",
+        "ratio": "3:7",
+        "k": 7
+      }
+    },
+    "params": {
+      "kind": "direct-2",
+      "context": "cards",
+      "total": 150,
+      "data": [
+        3,
+        7
+      ],
+      "who": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 105,
+        "den": 1
+      },
+      "display": "105",
+      "math": "105",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "45",
+        "math": "45",
+        "errorType": "share-other-person"
+      },
+      {
+        "display": "75",
+        "math": "75",
+        "errorType": "share-equal"
+      },
+      {
+        "display": "104",
+        "math": "104",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.share.direct"
+      },
+      "share-other-person": {
+        "key": "hint.share-other-person"
+      },
+      "share-equal": {
+        "key": "hint.share-equal"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "share.step.sum"
+        },
+        "math": "3+7=10"
+      },
+      {
+        "message": {
+          "key": "share.step.unit"
+        },
+        "math": "150\\div 10=15"
+      },
+      {
+        "message": {
+          "key": "share.step.part",
+          "params": {
+            "k": 7
+          }
+        },
+        "math": "15\\cdot 7=105"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.sharing/L0/golden/3/open",
+    "generator": "proportionality.sharing",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "proportional-sharing",
+      "ratio",
+      "direct-proportion",
+      "inverse-proportion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "share.money.1",
+      "params": {
+        "total": 336,
+        "n": 2,
+        "list": "1; 5",
+        "ratio": "1:5",
+        "k": 1
+      }
+    },
+    "params": {
+      "kind": "direct-2",
+      "context": "money",
+      "total": 336,
+      "data": [
+        1,
+        5
+      ],
+      "who": 0
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 56,
+        "den": 1
+      },
+      "display": "56",
+      "math": "56",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "336",
+        "math": "336",
+        "errorType": "share-divided-by-data"
+      },
+      {
+        "display": "168",
+        "math": "168",
+        "errorType": "share-equal"
+      },
+      {
+        "display": "280",
+        "math": "280",
+        "errorType": "share-other-person"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.share.direct"
+      },
+      "share-divided-by-data": {
+        "key": "hint.share-divided-by-data"
+      },
+      "share-equal": {
+        "key": "hint.share-equal"
+      },
+      "share-other-person": {
+        "key": "hint.share-other-person"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "share.step.sum"
+        },
+        "math": "1+5=6"
+      },
+      {
+        "message": {
+          "key": "share.step.unit"
+        },
+        "math": "336\\div 6=56"
+      },
+      {
+        "message": {
+          "key": "share.step.part",
+          "params": {
+            "k": 1
+          }
+        },
+        "math": "56\\cdot 1=56"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.sharing/L1/golden/1/open",
+    "generator": "proportionality.sharing",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "proportional-sharing",
+      "ratio",
+      "direct-proportion",
+      "inverse-proportion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "share.money.2",
+      "params": {
+        "total": 2520,
+        "n": 3,
+        "list": "7; 1; 4",
+        "ratio": "7:1:4",
+        "k": 4
+      }
+    },
+    "params": {
+      "kind": "direct-3",
+      "context": "money",
+      "total": 2520,
+      "data": [
+        7,
+        1,
+        4
+      ],
+      "who": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 840,
+        "den": 1
+      },
+      "display": "840",
+      "math": "840",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "210",
+        "math": "210",
+        "errorType": "share-other-person"
+      },
+      {
+        "display": "630",
+        "math": "630",
+        "errorType": "share-divided-by-data"
+      },
+      {
+        "display": "1470",
+        "math": "1470",
+        "errorType": "share-other-person"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.share.direct"
+      },
+      "share-other-person": {
+        "key": "hint.share-other-person"
+      },
+      "share-divided-by-data": {
+        "key": "hint.share-divided-by-data"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "share.step.sum"
+        },
+        "math": "7+1+4=12"
+      },
+      {
+        "message": {
+          "key": "share.step.unit"
+        },
+        "math": "2520\\div 12=210"
+      },
+      {
+        "message": {
+          "key": "share.step.part",
+          "params": {
+            "k": 4
+          }
+        },
+        "math": "210\\cdot 4=840"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.sharing/L1/golden/2/open",
+    "generator": "proportionality.sharing",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "proportional-sharing",
+      "ratio",
+      "direct-proportion",
+      "inverse-proportion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "share.money.3",
+      "params": {
+        "total": 160,
+        "n": 3,
+        "list": "5; 4; 7",
+        "ratio": "5:4:7",
+        "k": 7
+      }
+    },
+    "params": {
+      "kind": "direct-3",
+      "context": "money",
+      "total": 160,
+      "data": [
+        5,
+        4,
+        7
+      ],
+      "who": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 70,
+        "den": 1
+      },
+      "display": "70",
+      "math": "70",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "50",
+        "math": "50",
+        "errorType": "share-other-person"
+      },
+      {
+        "display": "40",
+        "math": "40",
+        "errorType": "share-other-person"
+      },
+      {
+        "display": "90",
+        "math": "90",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.share.direct"
+      },
+      "share-other-person": {
+        "key": "hint.share-other-person"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "share.step.sum"
+        },
+        "math": "5+4+7=16"
+      },
+      {
+        "message": {
+          "key": "share.step.unit"
+        },
+        "math": "160\\div 16=10"
+      },
+      {
+        "message": {
+          "key": "share.step.part",
+          "params": {
+            "k": 7
+          }
+        },
+        "math": "10\\cdot 7=70"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.sharing/L1/golden/3/open",
+    "generator": "proportionality.sharing",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "proportional-sharing",
+      "ratio",
+      "direct-proportion",
+      "inverse-proportion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "share.money.1",
+      "params": {
+        "total": 276,
+        "n": 3,
+        "list": "9; 8; 6",
+        "ratio": "9:8:6",
+        "k": 6
+      }
+    },
+    "params": {
+      "kind": "direct-3",
+      "context": "money",
+      "total": 276,
+      "data": [
+        9,
+        8,
+        6
+      ],
+      "who": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 72,
+        "den": 1
+      },
+      "display": "72",
+      "math": "72",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "46",
+        "math": "46",
+        "errorType": "share-divided-by-data"
+      },
+      {
+        "display": "92",
+        "math": "92",
+        "errorType": "share-equal"
+      },
+      {
+        "display": "108",
+        "math": "108",
+        "errorType": "share-other-person"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.share.direct"
+      },
+      "share-divided-by-data": {
+        "key": "hint.share-divided-by-data"
+      },
+      "share-equal": {
+        "key": "hint.share-equal"
+      },
+      "share-other-person": {
+        "key": "hint.share-other-person"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "share.step.sum"
+        },
+        "math": "9+8+6=23"
+      },
+      {
+        "message": {
+          "key": "share.step.unit"
+        },
+        "math": "276\\div 23=12"
+      },
+      {
+        "message": {
+          "key": "share.step.part",
+          "params": {
+            "k": 6
+          }
+        },
+        "math": "12\\cdot 6=72"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.sharing/L2/golden/1/open",
+    "generator": "proportionality.sharing",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "proportional-sharing",
+      "ratio",
+      "direct-proportion",
+      "inverse-proportion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "share.hours.1",
+      "params": {
+        "total": 130000,
+        "n": 3,
+        "list": "24; 16; 40",
+        "ratio": "24:16:40",
+        "k": 16
+      }
+    },
+    "params": {
+      "kind": "direct-data",
+      "context": "hours",
+      "total": 130000,
+      "data": [
+        24,
+        16,
+        40
+      ],
+      "who": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 26000,
+        "den": 1
+      },
+      "display": "26000",
+      "math": "26000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "39000",
+        "math": "39000",
+        "errorType": "share-other-person"
+      },
+      {
+        "display": "65000",
+        "math": "65000",
+        "errorType": "share-other-person"
+      },
+      {
+        "display": "8125",
+        "math": "8125",
+        "errorType": "share-divided-by-data"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.share.direct"
+      },
+      "share-other-person": {
+        "key": "hint.share-other-person"
+      },
+      "share-divided-by-data": {
+        "key": "hint.share-divided-by-data"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "share.step.sum"
+        },
+        "math": "24+16+40=80"
+      },
+      {
+        "message": {
+          "key": "share.step.unit"
+        },
+        "math": "130000\\div 80=1625"
+      },
+      {
+        "message": {
+          "key": "share.step.part",
+          "params": {
+            "k": 16
+          }
+        },
+        "math": "1625\\cdot 16=26000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.sharing/L2/golden/2/open",
+    "generator": "proportionality.sharing",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "proportional-sharing",
+      "ratio",
+      "direct-proportion",
+      "inverse-proportion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "share.km.3",
+      "params": {
+        "total": 600000,
+        "n": 3,
+        "list": "12; 21; 27",
+        "ratio": "12:21:27",
+        "k": 12
+      }
+    },
+    "params": {
+      "kind": "direct-data",
+      "context": "km",
+      "total": 600000,
+      "data": [
+        12,
+        21,
+        27
+      ],
+      "who": 0
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 120000,
+        "den": 1
+      },
+      "display": "120000",
+      "math": "120000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "270000",
+        "math": "270000",
+        "errorType": "share-other-person"
+      },
+      {
+        "display": "210000",
+        "math": "210000",
+        "errorType": "share-other-person"
+      },
+      {
+        "display": "200000",
+        "math": "200000",
+        "errorType": "share-equal"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.share.direct"
+      },
+      "share-other-person": {
+        "key": "hint.share-other-person"
+      },
+      "share-equal": {
+        "key": "hint.share-equal"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "share.step.sum"
+        },
+        "math": "12+21+27=60"
+      },
+      {
+        "message": {
+          "key": "share.step.unit"
+        },
+        "math": "600000\\div 60=10000"
+      },
+      {
+        "message": {
+          "key": "share.step.part",
+          "params": {
+            "k": 12
+          }
+        },
+        "math": "10000\\cdot 12=120000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.sharing/L2/golden/3/open",
+    "generator": "proportionality.sharing",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "proportional-sharing",
+      "ratio",
+      "direct-proportion",
+      "inverse-proportion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "share.km.2",
+      "params": {
+        "total": 490000,
+        "n": 3,
+        "list": "110; 20; 10",
+        "ratio": "110:20:10",
+        "k": 20
+      }
+    },
+    "params": {
+      "kind": "direct-data",
+      "context": "km",
+      "total": 490000,
+      "data": [
+        110,
+        20,
+        10
+      ],
+      "who": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 70000,
+        "den": 1
+      },
+      "display": "70000",
+      "math": "70000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "35000",
+        "math": "35000",
+        "errorType": "share-other-person"
+      },
+      {
+        "display": "24500",
+        "math": "24500",
+        "errorType": "share-divided-by-data"
+      },
+      {
+        "display": "385000",
+        "math": "385000",
+        "errorType": "share-other-person"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.share.direct"
+      },
+      "share-other-person": {
+        "key": "hint.share-other-person"
+      },
+      "share-divided-by-data": {
+        "key": "hint.share-divided-by-data"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "share.step.sum"
+        },
+        "math": "110+20+10=140"
+      },
+      {
+        "message": {
+          "key": "share.step.unit"
+        },
+        "math": "490000\\div 140=3500"
+      },
+      {
+        "message": {
+          "key": "share.step.part",
+          "params": {
+            "k": 20
+          }
+        },
+        "math": "3500\\cdot 20=70000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.sharing/L3/golden/1/open",
+    "generator": "proportionality.sharing",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "proportional-sharing",
+      "ratio",
+      "direct-proportion",
+      "inverse-proportion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "share.absences.2",
+      "params": {
+        "total": 168000,
+        "n": 2,
+        "list": "5; 7",
+        "ratio": "5:7",
+        "k": 7
+      }
+    },
+    "params": {
+      "kind": "inverse-2",
+      "context": "absences",
+      "total": 168000,
+      "data": [
+        5,
+        7
+      ],
+      "who": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 70000,
+        "den": 1
+      },
+      "display": "70000",
+      "math": "70000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "98000",
+        "math": "98000",
+        "errorType": "share-direct-not-inverse"
+      },
+      {
+        "display": "24000",
+        "math": "24000",
+        "errorType": "share-divided-by-data"
+      },
+      {
+        "display": "84000",
+        "math": "84000",
+        "errorType": "share-equal"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.share.inverse"
+      },
+      "share-direct-not-inverse": {
+        "key": "hint.share-direct-not-inverse"
+      },
+      "share-divided-by-data": {
+        "key": "hint.share-divided-by-data"
+      },
+      "share-equal": {
+        "key": "hint.share-equal"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "share.step.inverse"
+        },
+        "math": "\\frac{1}{5},\\ \\frac{1}{7}"
+      },
+      {
+        "message": {
+          "key": "share.step.sum"
+        },
+        "math": "\\frac{1}{5}+\\frac{1}{7}=\\frac{12}{35}"
+      },
+      {
+        "message": {
+          "key": "share.step.part",
+          "params": {
+            "k": 7
+          }
+        },
+        "math": "168000\\cdot\\left(\\frac{1}{7}\\div \\frac{12}{35}\\right)=168000\\cdot \\frac{5}{12}=70000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.sharing/L3/golden/2/open",
+    "generator": "proportionality.sharing",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "proportional-sharing",
+      "ratio",
+      "direct-proportion",
+      "inverse-proportion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "share.absences.1",
+      "params": {
+        "total": 225000,
+        "n": 2,
+        "list": "4; 8",
+        "ratio": "4:8",
+        "k": 8
+      }
+    },
+    "params": {
+      "kind": "inverse-2",
+      "context": "absences",
+      "total": 225000,
+      "data": [
+        4,
+        8
+      ],
+      "who": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 75000,
+        "den": 1
+      },
+      "display": "75000",
+      "math": "75000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "112500",
+        "math": "112500",
+        "errorType": "share-equal"
+      },
+      {
+        "display": "150000",
+        "math": "150000",
+        "errorType": "share-direct-not-inverse"
+      },
+      {
+        "display": "28125",
+        "math": "28125",
+        "errorType": "share-divided-by-data"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.share.inverse"
+      },
+      "share-equal": {
+        "key": "hint.share-equal"
+      },
+      "share-direct-not-inverse": {
+        "key": "hint.share-direct-not-inverse"
+      },
+      "share-divided-by-data": {
+        "key": "hint.share-divided-by-data"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "share.step.inverse"
+        },
+        "math": "\\frac{1}{4},\\ \\frac{1}{8}"
+      },
+      {
+        "message": {
+          "key": "share.step.sum"
+        },
+        "math": "\\frac{1}{4}+\\frac{1}{8}=\\frac{3}{8}"
+      },
+      {
+        "message": {
+          "key": "share.step.part",
+          "params": {
+            "k": 8
+          }
+        },
+        "math": "225000\\cdot\\left(\\frac{1}{8}\\div \\frac{3}{8}\\right)=225000\\cdot \\frac{1}{3}=75000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.sharing/L3/golden/3/open",
+    "generator": "proportionality.sharing",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "proportional-sharing",
+      "ratio",
+      "direct-proportion",
+      "inverse-proportion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "share.absences.3",
+      "params": {
+        "total": 840000,
+        "n": 2,
+        "list": "5; 3",
+        "ratio": "5:3",
+        "k": 3
+      }
+    },
+    "params": {
+      "kind": "inverse-2",
+      "context": "absences",
+      "total": 840000,
+      "data": [
+        5,
+        3
+      ],
+      "who": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 525000,
+        "den": 1
+      },
+      "display": "525000",
+      "math": "525000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "315000",
+        "math": "315000",
+        "errorType": "share-other-person"
+      },
+      {
+        "display": "280000",
+        "math": "280000",
+        "errorType": "share-divided-by-data"
+      },
+      {
+        "display": "420000",
+        "math": "420000",
+        "errorType": "share-equal"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.share.inverse"
+      },
+      "share-other-person": {
+        "key": "hint.share-other-person"
+      },
+      "share-divided-by-data": {
+        "key": "hint.share-divided-by-data"
+      },
+      "share-equal": {
+        "key": "hint.share-equal"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "share.step.inverse"
+        },
+        "math": "\\frac{1}{5},\\ \\frac{1}{3}"
+      },
+      {
+        "message": {
+          "key": "share.step.sum"
+        },
+        "math": "\\frac{1}{5}+\\frac{1}{3}=\\frac{8}{15}"
+      },
+      {
+        "message": {
+          "key": "share.step.part",
+          "params": {
+            "k": 3
+          }
+        },
+        "math": "840000\\cdot\\left(\\frac{1}{3}\\div \\frac{8}{15}\\right)=840000\\cdot \\frac{5}{8}=525000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.sharing/L4/golden/1/open",
+    "generator": "proportionality.sharing",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "proportional-sharing",
+      "ratio",
+      "direct-proportion",
+      "inverse-proportion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "share.absences.1",
+      "params": {
+        "total": 72000,
+        "n": 3,
+        "list": "5; 2; 10",
+        "ratio": "5:2:10",
+        "k": 2
+      }
+    },
+    "params": {
+      "kind": "inverse-3",
+      "context": "absences",
+      "total": 72000,
+      "data": [
+        5,
+        2,
+        10
+      ],
+      "who": 1
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 45000,
+        "den": 1
+      },
+      "display": "45000",
+      "math": "45000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "18000",
+        "math": "18000",
+        "errorType": "share-other-person"
+      },
+      {
+        "display": "9000",
+        "math": "9000",
+        "errorType": "share-other-person"
+      },
+      {
+        "display": "36000",
+        "math": "36000",
+        "errorType": "share-divided-by-data"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.share.inverse"
+      },
+      "share-other-person": {
+        "key": "hint.share-other-person"
+      },
+      "share-divided-by-data": {
+        "key": "hint.share-divided-by-data"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "share.step.inverse"
+        },
+        "math": "\\frac{1}{5},\\ \\frac{1}{2},\\ \\frac{1}{10}"
+      },
+      {
+        "message": {
+          "key": "share.step.sum"
+        },
+        "math": "\\frac{1}{5}+\\frac{1}{2}+\\frac{1}{10}=\\frac{4}{5}"
+      },
+      {
+        "message": {
+          "key": "share.step.part",
+          "params": {
+            "k": 2
+          }
+        },
+        "math": "72000\\cdot\\left(\\frac{1}{2}\\div \\frac{4}{5}\\right)=72000\\cdot \\frac{5}{8}=45000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.sharing/L4/golden/2/open",
+    "generator": "proportionality.sharing",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "proportional-sharing",
+      "ratio",
+      "direct-proportion",
+      "inverse-proportion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "share.absences.2",
+      "params": {
+        "total": 40000,
+        "n": 3,
+        "list": "12; 3; 4",
+        "ratio": "12:3:4",
+        "k": 12
+      }
+    },
+    "params": {
+      "kind": "inverse-3",
+      "context": "absences",
+      "total": 40000,
+      "data": [
+        12,
+        3,
+        4
+      ],
+      "who": 0
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5000,
+        "den": 1
+      },
+      "display": "5000",
+      "math": "5000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "20000",
+        "math": "20000",
+        "errorType": "share-other-person"
+      },
+      {
+        "display": "15000",
+        "math": "15000",
+        "errorType": "share-other-person"
+      },
+      {
+        "display": "3000",
+        "math": "3000",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.share.inverse"
+      },
+      "share-other-person": {
+        "key": "hint.share-other-person"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "share.step.inverse"
+        },
+        "math": "\\frac{1}{12},\\ \\frac{1}{3},\\ \\frac{1}{4}"
+      },
+      {
+        "message": {
+          "key": "share.step.sum"
+        },
+        "math": "\\frac{1}{12}+\\frac{1}{3}+\\frac{1}{4}=\\frac{2}{3}"
+      },
+      {
+        "message": {
+          "key": "share.step.part",
+          "params": {
+            "k": 12
+          }
+        },
+        "math": "40000\\cdot\\left(\\frac{1}{12}\\div \\frac{2}{3}\\right)=40000\\cdot \\frac{1}{8}=5000"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.sharing/L4/golden/3/open",
+    "generator": "proportionality.sharing",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "proportional-sharing",
+      "ratio",
+      "direct-proportion",
+      "inverse-proportion"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "share.absences.3",
+      "params": {
+        "total": 407000,
+        "n": 3,
+        "list": "12; 8; 10",
+        "ratio": "12:8:10",
+        "k": 10
+      }
+    },
+    "params": {
+      "kind": "inverse-3",
+      "context": "absences",
+      "total": 407000,
+      "data": [
+        12,
+        8,
+        10
+      ],
+      "who": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 132000,
+        "den": 1
+      },
+      "display": "132000",
+      "math": "132000",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "165000",
+        "math": "165000",
+        "errorType": "share-other-person"
+      },
+      {
+        "display": "110000",
+        "math": "110000",
+        "errorType": "share-other-person"
+      },
+      {
+        "display": "40700",
+        "math": "40700",
+        "errorType": "share-divided-by-data"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.share.inverse"
+      },
+      "share-other-person": {
+        "key": "hint.share-other-person"
+      },
+      "share-divided-by-data": {
+        "key": "hint.share-divided-by-data"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "share.step.inverse"
+        },
+        "math": "\\frac{1}{12},\\ \\frac{1}{8},\\ \\frac{1}{10}"
+      },
+      {
+        "message": {
+          "key": "share.step.sum"
+        },
+        "math": "\\frac{1}{12}+\\frac{1}{8}+\\frac{1}{10}=\\frac{37}{120}"
+      },
+      {
+        "message": {
+          "key": "share.step.part",
+          "params": {
+            "k": 10
+          }
+        },
+        "math": "407000\\cdot\\left(\\frac{1}{10}\\div \\frac{37}{120}\\right)=407000\\cdot \\frac{12}{37}=132000"
+      }
+    ]
+  }
+]

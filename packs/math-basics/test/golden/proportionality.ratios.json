@@ -1,0 +1,1364 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.ratios/L0/golden/1/open",
+    "generator": "proportionality.ratios",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "ratio",
+      "proportion",
+      "fundamental-property"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.1",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "ratio.simplify.3"
+    },
+    "math": "27\\,:\\,36",
+    "params": {
+      "kind": "simplify",
+      "a": 27,
+      "b": 36
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ratio.step.gcd",
+          "params": {
+            "g": 9
+          }
+        },
+        "math": "27\\div 9=3,\\quad 36\\div 9=4"
+      },
+      {
+        "message": {
+          "key": "ratio.step.simplified"
+        },
+        "math": "27\\,:\\,36=3\\,:\\,4"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "3:4",
+      "display": "3:4",
+      "math": "3\\,:\\,4",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "4:3",
+        "math": "4\\,:\\,3",
+        "errorType": "ratio-inverted"
+      },
+      {
+        "display": "27:4",
+        "math": "27\\,:\\,4",
+        "errorType": "ratio-one-term"
+      },
+      {
+        "display": "9:12",
+        "math": "9\\,:\\,12",
+        "errorType": "ratio-not-simplified"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.ratio.simplify"
+      },
+      "ratio-inverted": {
+        "key": "hint.ratio-inverted"
+      },
+      "ratio-one-term": {
+        "key": "hint.ratio-one-term"
+      },
+      "ratio-not-simplified": {
+        "key": "hint.ratio-not-simplified"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.ratios/L0/golden/2/open",
+    "generator": "proportionality.ratios",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "ratio",
+      "proportion",
+      "fundamental-property"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.1",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "ratio.simplify.3"
+    },
+    "math": "33\\,:\\,88",
+    "params": {
+      "kind": "simplify",
+      "a": 33,
+      "b": 88
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ratio.step.gcd",
+          "params": {
+            "g": 11
+          }
+        },
+        "math": "33\\div 11=3,\\quad 88\\div 11=8"
+      },
+      {
+        "message": {
+          "key": "ratio.step.simplified"
+        },
+        "math": "33\\,:\\,88=3\\,:\\,8"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "3:8",
+      "display": "3:8",
+      "math": "3\\,:\\,8",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "8:3",
+        "math": "8\\,:\\,3",
+        "errorType": "ratio-inverted"
+      },
+      {
+        "display": "33:8",
+        "math": "33\\,:\\,8",
+        "errorType": "ratio-one-term"
+      },
+      {
+        "display": "3:88",
+        "math": "3\\,:\\,88",
+        "errorType": "ratio-one-term"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.ratio.simplify"
+      },
+      "ratio-inverted": {
+        "key": "hint.ratio-inverted"
+      },
+      "ratio-one-term": {
+        "key": "hint.ratio-one-term"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.ratios/L0/golden/3/open",
+    "generator": "proportionality.ratios",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "ratio",
+      "proportion",
+      "fundamental-property"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.1",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "ratio.simplify.3"
+    },
+    "math": "15\\,:\\,36",
+    "params": {
+      "kind": "simplify",
+      "a": 15,
+      "b": 36
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ratio.step.gcd",
+          "params": {
+            "g": 3
+          }
+        },
+        "math": "15\\div 3=5,\\quad 36\\div 3=12"
+      },
+      {
+        "message": {
+          "key": "ratio.step.simplified"
+        },
+        "math": "15\\,:\\,36=5\\,:\\,12"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "5:12",
+      "display": "5:12",
+      "math": "5\\,:\\,12",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "15:12",
+        "math": "15\\,:\\,12",
+        "errorType": "ratio-one-term"
+      },
+      {
+        "display": "12:5",
+        "math": "12\\,:\\,5",
+        "errorType": "ratio-inverted"
+      },
+      {
+        "display": "5:36",
+        "math": "5\\,:\\,36",
+        "errorType": "ratio-one-term"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.ratio.simplify"
+      },
+      "ratio-one-term": {
+        "key": "hint.ratio-one-term"
+      },
+      "ratio-inverted": {
+        "key": "hint.ratio-inverted"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.ratios/L1/golden/1/open",
+    "generator": "proportionality.ratios",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "ratio",
+      "proportion",
+      "fundamental-property"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.1",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "ratio.missing.2"
+    },
+    "math": "28\\,:\\,20=49\\,:\\,x",
+    "params": {
+      "kind": "missing",
+      "terms": [
+        "28",
+        "20",
+        "49",
+        null
+      ],
+      "hide": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 35,
+        "den": 1
+      },
+      "display": "35",
+      "math": "35",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "68.6",
+        "math": "68.6",
+        "errorType": "ratio-wrong-pair"
+      },
+      {
+        "display": "41",
+        "math": "41",
+        "errorType": "ratio-additive"
+      },
+      {
+        "display": "980",
+        "math": "980",
+        "errorType": "ratio-not-divided"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.ratio.missing"
+      },
+      "ratio-wrong-pair": {
+        "key": "hint.ratio-wrong-pair"
+      },
+      "ratio-additive": {
+        "key": "hint.ratio-additive"
+      },
+      "ratio-not-divided": {
+        "key": "hint.ratio-not-divided"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ratio.step.property"
+        },
+        "math": "28\\cdot x=20\\cdot 49"
+      },
+      {
+        "message": {
+          "key": "ratio.step.solve"
+        },
+        "math": "x=\\frac{20\\cdot 49}{28}=35"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.ratios/L1/golden/2/open",
+    "generator": "proportionality.ratios",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "ratio",
+      "proportion",
+      "fundamental-property"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.1",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "ratio.missing.2"
+    },
+    "math": "35\\,:\\,49=40\\,:\\,x",
+    "params": {
+      "kind": "missing",
+      "terms": [
+        "35",
+        "49",
+        "40",
+        null
+      ],
+      "hide": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 56,
+        "den": 1
+      },
+      "display": "56",
+      "math": "56",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1960",
+        "math": "1960",
+        "errorType": "ratio-not-divided"
+      },
+      {
+        "display": "42.875",
+        "math": "42.875",
+        "errorType": "ratio-wrong-pair"
+      },
+      {
+        "display": "54",
+        "math": "54",
+        "errorType": "ratio-additive"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.ratio.missing"
+      },
+      "ratio-not-divided": {
+        "key": "hint.ratio-not-divided"
+      },
+      "ratio-wrong-pair": {
+        "key": "hint.ratio-wrong-pair"
+      },
+      "ratio-additive": {
+        "key": "hint.ratio-additive"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ratio.step.property"
+        },
+        "math": "35\\cdot x=49\\cdot 40"
+      },
+      {
+        "message": {
+          "key": "ratio.step.solve"
+        },
+        "math": "x=\\frac{49\\cdot 40}{35}=56"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.ratios/L1/golden/3/open",
+    "generator": "proportionality.ratios",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "ratio",
+      "proportion",
+      "fundamental-property"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.1",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "ratio.missing.2"
+    },
+    "math": "6\\,:\\,9=12\\,:\\,x",
+    "params": {
+      "kind": "missing",
+      "terms": [
+        "6",
+        "9",
+        "12",
+        null
+      ],
+      "hide": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 18,
+        "den": 1
+      },
+      "display": "18",
+      "math": "18",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "108",
+        "math": "108",
+        "errorType": "ratio-not-divided"
+      },
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "ratio-additive"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "ratio-wrong-pair"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.ratio.missing"
+      },
+      "ratio-not-divided": {
+        "key": "hint.ratio-not-divided"
+      },
+      "ratio-additive": {
+        "key": "hint.ratio-additive"
+      },
+      "ratio-wrong-pair": {
+        "key": "hint.ratio-wrong-pair"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ratio.step.property"
+        },
+        "math": "6\\cdot x=9\\cdot 12"
+      },
+      {
+        "message": {
+          "key": "ratio.step.solve"
+        },
+        "math": "x=\\frac{9\\cdot 12}{6}=18"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.ratios/L2/golden/1/open",
+    "generator": "proportionality.ratios",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "ratio",
+      "proportion",
+      "fundamental-property"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.1",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "ratio.missing.3"
+    },
+    "math": "x\\,:\\,1.4=20.952\\,:\\,1.68",
+    "params": {
+      "kind": "missing-decimal",
+      "terms": [
+        null,
+        "1.4",
+        "20.952",
+        "1.68"
+      ],
+      "hide": 0
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 873,
+        "den": 50
+      },
+      "display": "17.46",
+      "math": "17.46",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "20.672",
+        "math": "20.672",
+        "errorType": "ratio-additive"
+      },
+      {
+        "display": "29.3328",
+        "math": "29.3328",
+        "errorType": "ratio-not-divided"
+      },
+      {
+        "display": "25.1424",
+        "math": "25.1424",
+        "errorType": "ratio-wrong-pair"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.ratio.missing"
+      },
+      "ratio-additive": {
+        "key": "hint.ratio-additive"
+      },
+      "ratio-not-divided": {
+        "key": "hint.ratio-not-divided"
+      },
+      "ratio-wrong-pair": {
+        "key": "hint.ratio-wrong-pair"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ratio.step.property"
+        },
+        "math": "x\\cdot 1.68=1.4\\cdot 20.952"
+      },
+      {
+        "message": {
+          "key": "ratio.step.solve"
+        },
+        "math": "x=\\frac{1.4\\cdot 20.952}{1.68}=17.46"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.ratios/L2/golden/2/open",
+    "generator": "proportionality.ratios",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "ratio",
+      "proportion",
+      "fundamental-property"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.1",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "ratio.missing.3"
+    },
+    "math": "17.31\\,:\\,12=43.275\\,:\\,x",
+    "params": {
+      "kind": "missing-decimal",
+      "terms": [
+        "17.31",
+        "12",
+        "43.275",
+        null
+      ],
+      "hide": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 30,
+        "den": 1
+      },
+      "display": "30",
+      "math": "30",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4.8",
+        "math": "4.8",
+        "errorType": "ratio-wrong-pair"
+      },
+      {
+        "display": "37.965",
+        "math": "37.965",
+        "errorType": "ratio-additive"
+      },
+      {
+        "display": "519.3",
+        "math": "519.3",
+        "errorType": "ratio-not-divided"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.ratio.missing"
+      },
+      "ratio-wrong-pair": {
+        "key": "hint.ratio-wrong-pair"
+      },
+      "ratio-additive": {
+        "key": "hint.ratio-additive"
+      },
+      "ratio-not-divided": {
+        "key": "hint.ratio-not-divided"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ratio.step.property"
+        },
+        "math": "17.31\\cdot x=12\\cdot 43.275"
+      },
+      {
+        "message": {
+          "key": "ratio.step.solve"
+        },
+        "math": "x=\\frac{12\\cdot 43.275}{17.31}=30"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.ratios/L2/golden/3/open",
+    "generator": "proportionality.ratios",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "ratio",
+      "proportion",
+      "fundamental-property"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.1",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "ratio.missing.2"
+    },
+    "math": "11.97\\,:\\,2=x\\,:\\,8",
+    "params": {
+      "kind": "missing-decimal",
+      "terms": [
+        "11.97",
+        "2",
+        null,
+        "8"
+      ],
+      "hide": 2
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1197,
+        "den": 25
+      },
+      "display": "47.88",
+      "math": "47.88",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "2.9925",
+        "math": "2.9925",
+        "errorType": "ratio-wrong-pair"
+      },
+      {
+        "display": "95.76",
+        "math": "95.76",
+        "errorType": "ratio-not-divided"
+      },
+      {
+        "display": "17.97",
+        "math": "17.97",
+        "errorType": "ratio-additive"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.ratio.missing"
+      },
+      "ratio-wrong-pair": {
+        "key": "hint.ratio-wrong-pair"
+      },
+      "ratio-not-divided": {
+        "key": "hint.ratio-not-divided"
+      },
+      "ratio-additive": {
+        "key": "hint.ratio-additive"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ratio.step.property"
+        },
+        "math": "11.97\\cdot 8=2\\cdot x"
+      },
+      {
+        "message": {
+          "key": "ratio.step.solve"
+        },
+        "math": "x=\\frac{11.97\\cdot 8}{2}=47.88"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.ratios/L3/golden/1/open",
+    "generator": "proportionality.ratios",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "ratio",
+      "proportion",
+      "fundamental-property"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.1",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "ratio.other.paint.1",
+      "params": {
+        "p": 3,
+        "q": 10,
+        "given": 33
+      }
+    },
+    "params": {
+      "kind": "other-part",
+      "context": "paint",
+      "p": 3,
+      "q": 10,
+      "given": 33
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 110,
+        "den": 1
+      },
+      "display": "110",
+      "math": "110",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "143",
+        "math": "143",
+        "errorType": "ratio-total-not-part"
+      },
+      {
+        "display": "40",
+        "math": "40",
+        "errorType": "ratio-additive"
+      },
+      {
+        "display": "330",
+        "math": "330",
+        "errorType": "ratio-not-divided"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.ratio.part"
+      },
+      "ratio-total-not-part": {
+        "key": "hint.ratio-total-not-part"
+      },
+      "ratio-additive": {
+        "key": "hint.ratio-additive"
+      },
+      "ratio-not-divided": {
+        "key": "hint.ratio-not-divided"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ratio.step.groups",
+          "params": {
+            "p": 3,
+            "given": 33
+          }
+        },
+        "math": "33\\div 3=11"
+      },
+      {
+        "message": {
+          "key": "ratio.step.times",
+          "params": {
+            "q": 10
+          }
+        },
+        "math": "11\\cdot 10=110"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.ratios/L3/golden/2/open",
+    "generator": "proportionality.ratios",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "ratio",
+      "proportion",
+      "fundamental-property"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.1",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "ratio.other.recipe.1",
+      "params": {
+        "p": 4,
+        "q": 5,
+        "given": 36
+      }
+    },
+    "params": {
+      "kind": "other-part",
+      "context": "recipe",
+      "p": 4,
+      "q": 5,
+      "given": 36
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 45,
+        "den": 1
+      },
+      "display": "45",
+      "math": "45",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "180",
+        "math": "180",
+        "errorType": "ratio-not-divided"
+      },
+      {
+        "display": "37",
+        "math": "37",
+        "errorType": "ratio-additive"
+      },
+      {
+        "display": "81",
+        "math": "81",
+        "errorType": "ratio-total-not-part"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.ratio.part"
+      },
+      "ratio-not-divided": {
+        "key": "hint.ratio-not-divided"
+      },
+      "ratio-additive": {
+        "key": "hint.ratio-additive"
+      },
+      "ratio-total-not-part": {
+        "key": "hint.ratio-total-not-part"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ratio.step.groups",
+          "params": {
+            "p": 4,
+            "given": 36
+          }
+        },
+        "math": "36\\div 4=9"
+      },
+      {
+        "message": {
+          "key": "ratio.step.times",
+          "params": {
+            "q": 5
+          }
+        },
+        "math": "9\\cdot 5=45"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.ratios/L3/golden/3/open",
+    "generator": "proportionality.ratios",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "ratio",
+      "proportion",
+      "fundamental-property"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.1",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "ratio.other.recipe.1",
+      "params": {
+        "p": 4,
+        "q": 5,
+        "given": 32
+      }
+    },
+    "params": {
+      "kind": "other-part",
+      "context": "recipe",
+      "p": 4,
+      "q": 5,
+      "given": 32
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 40,
+        "den": 1
+      },
+      "display": "40",
+      "math": "40",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "160",
+        "math": "160",
+        "errorType": "ratio-not-divided"
+      },
+      {
+        "display": "72",
+        "math": "72",
+        "errorType": "ratio-total-not-part"
+      },
+      {
+        "display": "33",
+        "math": "33",
+        "errorType": "ratio-additive"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.ratio.part"
+      },
+      "ratio-not-divided": {
+        "key": "hint.ratio-not-divided"
+      },
+      "ratio-total-not-part": {
+        "key": "hint.ratio-total-not-part"
+      },
+      "ratio-additive": {
+        "key": "hint.ratio-additive"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ratio.step.groups",
+          "params": {
+            "p": 4,
+            "given": 32
+          }
+        },
+        "math": "32\\div 4=8"
+      },
+      {
+        "message": {
+          "key": "ratio.step.times",
+          "params": {
+            "q": 5
+          }
+        },
+        "math": "8\\cdot 5=40"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.ratios/L4/golden/1/open",
+    "generator": "proportionality.ratios",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "ratio",
+      "proportion",
+      "fundamental-property"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.1",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "ratio.simplify-decimal.1"
+    },
+    "math": "3.75\\,:\\,13.75",
+    "params": {
+      "kind": "simplify-decimal",
+      "a": "3.75",
+      "b": "13.75"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ratio.step.clear-decimals",
+          "params": {
+            "s": 100
+          }
+        },
+        "math": "3.75\\,:\\,13.75=375\\,:\\,1375"
+      },
+      {
+        "message": {
+          "key": "ratio.step.gcd",
+          "params": {
+            "g": 125
+          }
+        },
+        "math": "375\\,:\\,1375=3\\,:\\,11"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "3:11",
+      "display": "3:11",
+      "math": "3\\,:\\,11",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "375:1375",
+        "math": "375\\,:\\,1375",
+        "errorType": "ratio-not-simplified"
+      },
+      {
+        "display": "11:3",
+        "math": "11\\,:\\,3",
+        "errorType": "ratio-inverted"
+      },
+      {
+        "display": "4:12",
+        "math": "4\\,:\\,12",
+        "errorType": "ratio-additive"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.ratio.simplify-decimal"
+      },
+      "ratio-not-simplified": {
+        "key": "hint.ratio-not-simplified"
+      },
+      "ratio-inverted": {
+        "key": "hint.ratio-inverted"
+      },
+      "ratio-additive": {
+        "key": "hint.ratio-additive"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.ratios/L4/golden/2/open",
+    "generator": "proportionality.ratios",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "ratio",
+      "proportion",
+      "fundamental-property"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.1",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "ratio.simplify-decimal.3"
+    },
+    "math": "2.1\\,:\\,7.7",
+    "params": {
+      "kind": "simplify-decimal",
+      "a": "2.1",
+      "b": "7.7"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ratio.step.clear-decimals",
+          "params": {
+            "s": 10
+          }
+        },
+        "math": "2.1\\,:\\,7.7=21\\,:\\,77"
+      },
+      {
+        "message": {
+          "key": "ratio.step.gcd",
+          "params": {
+            "g": 7
+          }
+        },
+        "math": "21\\,:\\,77=3\\,:\\,11"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "3:11",
+      "display": "3:11",
+      "math": "3\\,:\\,11",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "4:12",
+        "math": "4\\,:\\,12",
+        "errorType": "ratio-additive"
+      },
+      {
+        "display": "11:3",
+        "math": "11\\,:\\,3",
+        "errorType": "ratio-inverted"
+      },
+      {
+        "display": "21:77",
+        "math": "21\\,:\\,77",
+        "errorType": "ratio-not-simplified"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.ratio.simplify-decimal"
+      },
+      "ratio-additive": {
+        "key": "hint.ratio-additive"
+      },
+      "ratio-inverted": {
+        "key": "hint.ratio-inverted"
+      },
+      "ratio-not-simplified": {
+        "key": "hint.ratio-not-simplified"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "proportionality.ratios/L4/golden/3/open",
+    "generator": "proportionality.ratios",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "proportionality.ratios",
+    "tags": [
+      "ratio",
+      "proportion",
+      "fundamental-property"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS",
+      "CO.MEN.7.PVA",
+      "US.CCSS.6.RP.A.1",
+      "US.CCSS.6.RP.A.3"
+    ],
+    "prompt": {
+      "key": "ratio.simplify-decimal.2"
+    },
+    "math": "0.2\\,:\\,2",
+    "params": {
+      "kind": "simplify-decimal",
+      "a": "0.2",
+      "b": "2"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "ratio.step.clear-decimals",
+          "params": {
+            "s": 10
+          }
+        },
+        "math": "0.2\\,:\\,2=2\\,:\\,20"
+      },
+      {
+        "message": {
+          "key": "ratio.step.gcd",
+          "params": {
+            "g": 2
+          }
+        },
+        "math": "2\\,:\\,20=1\\,:\\,10"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "1:10",
+      "display": "1:10",
+      "math": "1\\,:\\,10",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "2:11",
+        "math": "2\\,:\\,11",
+        "errorType": "ratio-additive"
+      },
+      {
+        "display": "1:1",
+        "math": "1\\,:\\,1",
+        "errorType": "ratio-dropped-point"
+      },
+      {
+        "display": "10:1",
+        "math": "10\\,:\\,1",
+        "errorType": "ratio-inverted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.ratio.simplify-decimal"
+      },
+      "ratio-additive": {
+        "key": "hint.ratio-additive"
+      },
+      "ratio-dropped-point": {
+        "key": "hint.ratio-dropped-point"
+      },
+      "ratio-inverted": {
+        "key": "hint.ratio-inverted"
+      }
+    }
+  }
+]
