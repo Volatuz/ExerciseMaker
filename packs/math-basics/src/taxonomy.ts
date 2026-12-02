@@ -28,7 +28,12 @@ export const taxonomy: TaxonomyArea[] = [
       { id: "divisibility", generators: ["integers.divisibility", "integers.division-remainder"] },
       { id: "number-theory", generators: ["integers.multiples", "integers.divisors", "integers.primes", "integers.prime-factorization", "integers.gcd", "integers.lcm"] },
       { id: "powers-roots", generators: ["integers.powers", "integers.roots", "integers.logarithms"] },
+      { id: "problems", generators: ["integers.word-problems"] },
     ],
+  },
+  {
+    id: "rationals",
+    subtopics: [{ id: "order", generators: ["rationals.order", "rationals.number-line"] }],
   },
   {
     id: "fractions",
@@ -43,8 +48,13 @@ export const taxonomy: TaxonomyArea[] = [
     subtopics: [
       { id: "concepts", generators: ["decimals.fraction-to-decimal", "decimals.decimal-to-fraction", "decimals.repeating", "decimals.place-value", "decimals.compare", "decimals.rounding", "decimals.words-to-number", "decimals.from-grid", "decimals.number-line"] },
       { id: "operations", generators: ["decimals.add-subtract", "decimals.powers-of-ten", "decimals.multiply", "decimals.divide"] },
+      { id: "estimation", generators: ["decimals.scientific-notation", "decimals.estimation"] },
       { id: "problems", generators: ["decimals.unit-price", "decimals.word-problems"] },
     ],
+  },
+  {
+    id: "patterns",
+    subtopics: [{ id: "sequences", generators: ["patterns.sequences"] }],
   },
   {
     id: "algebra",

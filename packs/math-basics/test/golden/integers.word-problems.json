@@ -1,0 +1,1344 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "integers.word-problems/L0/golden/1/open",
+    "generator": "integers.word-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "word-problems",
+      "temperature",
+      "signs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "iwp.temp-change.3",
+      "params": {
+        "start": "2",
+        "d": 14,
+        "dir": "down",
+        "depth": -2
+      }
+    },
+    "params": {
+      "kind": "temp-change",
+      "start": 2,
+      "change": -14
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -12,
+        "den": 1
+      },
+      "display": "−12",
+      "math": "-12",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "iwp-sign"
+      },
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "iwp-wrong-direction"
+      },
+      {
+        "display": "−24",
+        "math": "-24",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iwp.temp-change"
+      },
+      "iwp-sign": {
+        "key": "hint.iwp-sign"
+      },
+      "iwp-wrong-direction": {
+        "key": "hint.iwp-wrong-direction"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iwp.step.subtract",
+          "params": {
+            "d": 14
+          }
+        },
+        "math": "2-14=-12"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.word-problems/L0/golden/2/open",
+    "generator": "integers.word-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "word-problems",
+      "temperature",
+      "signs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "iwp.temp-change.1",
+      "params": {
+        "start": "6",
+        "d": 10,
+        "dir": "down",
+        "depth": -6
+      }
+    },
+    "params": {
+      "kind": "temp-change",
+      "start": 6,
+      "change": -10
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -4,
+        "den": 1
+      },
+      "display": "−4",
+      "math": "-4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "iwp-wrong-direction"
+      },
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "iwp-sign"
+      },
+      {
+        "display": "−2",
+        "math": "-2",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iwp.temp-change"
+      },
+      "iwp-wrong-direction": {
+        "key": "hint.iwp-wrong-direction"
+      },
+      "iwp-sign": {
+        "key": "hint.iwp-sign"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iwp.step.subtract",
+          "params": {
+            "d": 10
+          }
+        },
+        "math": "6-10=-4"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.word-problems/L0/golden/3/open",
+    "generator": "integers.word-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "word-problems",
+      "temperature",
+      "signs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "iwp.temp-change.3",
+      "params": {
+        "start": "−6",
+        "d": 21,
+        "dir": "down",
+        "depth": 6
+      }
+    },
+    "params": {
+      "kind": "temp-change",
+      "start": -6,
+      "change": -21
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -27,
+        "den": 1
+      },
+      "display": "−27",
+      "math": "-27",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "27",
+        "math": "27",
+        "errorType": "iwp-sign"
+      },
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "iwp-wrong-direction"
+      },
+      {
+        "display": "−15",
+        "math": "-15",
+        "errorType": "iwp-ignored-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iwp.temp-change"
+      },
+      "iwp-sign": {
+        "key": "hint.iwp-sign"
+      },
+      "iwp-wrong-direction": {
+        "key": "hint.iwp-wrong-direction"
+      },
+      "iwp-ignored-sign": {
+        "key": "hint.iwp-ignored-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iwp.step.subtract",
+          "params": {
+            "d": 21
+          }
+        },
+        "math": "-6-21=-27"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.word-problems/L1/golden/1/open",
+    "generator": "integers.word-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "word-problems",
+      "temperature",
+      "signs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "iwp.altitude-difference.3",
+      "params": {
+        "high": 1600,
+        "low": 6100
+      }
+    },
+    "params": {
+      "kind": "altitude-difference",
+      "high": 1600,
+      "low": -6100
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7700,
+        "den": 1
+      },
+      "display": "7700",
+      "math": "7700",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4500",
+        "math": "4500",
+        "errorType": "iwp-ignored-sign"
+      },
+      {
+        "display": "−7700",
+        "math": "-7700",
+        "errorType": "iwp-sign"
+      },
+      {
+        "display": "−4500",
+        "math": "-4500",
+        "errorType": "iwp-subtracted-absolutes"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iwp.altitude-difference"
+      },
+      "iwp-ignored-sign": {
+        "key": "hint.iwp-ignored-sign"
+      },
+      "iwp-sign": {
+        "key": "hint.iwp-sign"
+      },
+      "iwp-subtracted-absolutes": {
+        "key": "hint.iwp-subtracted-absolutes"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iwp.step.difference"
+        },
+        "math": "1600-(-6100)=1600+6100=7700"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.word-problems/L1/golden/2/open",
+    "generator": "integers.word-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "word-problems",
+      "temperature",
+      "signs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "iwp.altitude-difference.1",
+      "params": {
+        "high": 3900,
+        "low": 3900
+      }
+    },
+    "params": {
+      "kind": "altitude-difference",
+      "high": 3900,
+      "low": -3900
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7800,
+        "den": 1
+      },
+      "display": "7800",
+      "math": "7800",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "iwp-subtracted-absolutes"
+      },
+      {
+        "display": "−7800",
+        "math": "-7800",
+        "errorType": "iwp-sign"
+      },
+      {
+        "display": "7802",
+        "math": "7802",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iwp.altitude-difference"
+      },
+      "iwp-subtracted-absolutes": {
+        "key": "hint.iwp-subtracted-absolutes"
+      },
+      "iwp-sign": {
+        "key": "hint.iwp-sign"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iwp.step.difference"
+        },
+        "math": "3900-(-3900)=3900+3900=7800"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.word-problems/L1/golden/3/open",
+    "generator": "integers.word-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "word-problems",
+      "temperature",
+      "signs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "iwp.altitude-difference.1",
+      "params": {
+        "high": 1000,
+        "low": 2700
+      }
+    },
+    "params": {
+      "kind": "altitude-difference",
+      "high": 1000,
+      "low": -2700
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3700,
+        "den": 1
+      },
+      "display": "3700",
+      "math": "3700",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "1700",
+        "math": "1700",
+        "errorType": "iwp-ignored-sign"
+      },
+      {
+        "display": "−1700",
+        "math": "-1700",
+        "errorType": "iwp-subtracted-absolutes"
+      },
+      {
+        "display": "−3700",
+        "math": "-3700",
+        "errorType": "iwp-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iwp.altitude-difference"
+      },
+      "iwp-ignored-sign": {
+        "key": "hint.iwp-ignored-sign"
+      },
+      "iwp-subtracted-absolutes": {
+        "key": "hint.iwp-subtracted-absolutes"
+      },
+      "iwp-sign": {
+        "key": "hint.iwp-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iwp.step.difference"
+        },
+        "math": "1000-(-2700)=1000+2700=3700"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.word-problems/L2/golden/1/open",
+    "generator": "integers.word-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "word-problems",
+      "temperature",
+      "signs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "iwp.temp-day.2",
+      "params": {
+        "start": "12",
+        "a": 7,
+        "b": 21,
+        "c": 18
+      }
+    },
+    "params": {
+      "kind": "temp-day",
+      "start": 12,
+      "moves": [
+        7,
+        -21,
+        -18
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -20,
+        "den": 1
+      },
+      "display": "−20",
+      "math": "-20",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−2",
+        "math": "-2",
+        "errorType": "iwp-stopped-early"
+      },
+      {
+        "display": "16",
+        "math": "16",
+        "errorType": "iwp-wrong-direction"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "iwp-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iwp.temp-day"
+      },
+      "iwp-stopped-early": {
+        "key": "hint.iwp-stopped-early"
+      },
+      "iwp-wrong-direction": {
+        "key": "hint.iwp-wrong-direction"
+      },
+      "iwp-sign": {
+        "key": "hint.iwp-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iwp.step.moves"
+        },
+        "math": "12+7-21-18=-20"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.word-problems/L2/golden/2/open",
+    "generator": "integers.word-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "word-problems",
+      "temperature",
+      "signs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "iwp.points.3",
+      "params": {
+        "start": "0",
+        "a": 9,
+        "b": 26,
+        "c": 17
+      }
+    },
+    "params": {
+      "kind": "points",
+      "start": 0,
+      "moves": [
+        9,
+        -26,
+        -17
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -34,
+        "den": 1
+      },
+      "display": "−34",
+      "math": "-34",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "34",
+        "math": "34",
+        "errorType": "iwp-sign"
+      },
+      {
+        "display": "52",
+        "math": "52",
+        "errorType": "iwp-ignored-sign"
+      },
+      {
+        "display": "0",
+        "math": "0",
+        "errorType": "iwp-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iwp.points"
+      },
+      "iwp-sign": {
+        "key": "hint.iwp-sign"
+      },
+      "iwp-ignored-sign": {
+        "key": "hint.iwp-ignored-sign"
+      },
+      "iwp-wrong-direction": {
+        "key": "hint.iwp-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iwp.step.moves"
+        },
+        "math": "0+9-26-17=-34"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.word-problems/L2/golden/3/open",
+    "generator": "integers.word-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "word-problems",
+      "temperature",
+      "signs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "iwp.points.3",
+      "params": {
+        "start": "0",
+        "a": 17,
+        "b": 19,
+        "c": 8
+      }
+    },
+    "params": {
+      "kind": "points",
+      "start": 0,
+      "moves": [
+        17,
+        -19,
+        -8
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -10,
+        "den": 1
+      },
+      "display": "−10",
+      "math": "-10",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−2",
+        "math": "-2",
+        "errorType": "iwp-stopped-early"
+      },
+      {
+        "display": "44",
+        "math": "44",
+        "errorType": "iwp-ignored-sign"
+      },
+      {
+        "display": "6",
+        "math": "6",
+        "errorType": "iwp-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iwp.points"
+      },
+      "iwp-stopped-early": {
+        "key": "hint.iwp-stopped-early"
+      },
+      "iwp-ignored-sign": {
+        "key": "hint.iwp-ignored-sign"
+      },
+      "iwp-wrong-direction": {
+        "key": "hint.iwp-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iwp.step.moves"
+        },
+        "math": "0+17-19-8=-10"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.word-problems/L3/golden/1/open",
+    "generator": "integers.word-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "word-problems",
+      "temperature",
+      "signs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "iwp.rate-temp.3",
+      "params": {
+        "start": "4",
+        "depth": -4,
+        "rate": 2,
+        "times": 11
+      }
+    },
+    "params": {
+      "kind": "rate-temp",
+      "start": 4,
+      "rate": -2,
+      "times": 11
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -18,
+        "den": 1
+      },
+      "display": "−18",
+      "math": "-18",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−22",
+        "math": "-22",
+        "errorType": "iwp-forgot-start"
+      },
+      {
+        "display": "26",
+        "math": "26",
+        "errorType": "iwp-wrong-direction"
+      },
+      {
+        "display": "18",
+        "math": "18",
+        "errorType": "iwp-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iwp.rate-temp"
+      },
+      "iwp-forgot-start": {
+        "key": "hint.iwp-forgot-start"
+      },
+      "iwp-wrong-direction": {
+        "key": "hint.iwp-wrong-direction"
+      },
+      "iwp-sign": {
+        "key": "hint.iwp-sign"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iwp.step.repeated",
+          "params": {
+            "rate": 2,
+            "times": 11
+          }
+        },
+        "math": "11\\cdot(-2)=-22"
+      },
+      {
+        "message": {
+          "key": "iwp.step.from-start"
+        },
+        "math": "4+(-22)=-18"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.word-problems/L3/golden/2/open",
+    "generator": "integers.word-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "word-problems",
+      "temperature",
+      "signs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "iwp.debt.2",
+      "params": {
+        "debt": 17500,
+        "n": 7
+      }
+    },
+    "params": {
+      "kind": "share-debt",
+      "debt": -17500,
+      "n": 7
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -2500,
+        "den": 1
+      },
+      "display": "−2500",
+      "math": "-2500",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−17500",
+        "math": "-17500",
+        "errorType": "iwp-not-divided"
+      },
+      {
+        "display": "2500",
+        "math": "2500",
+        "errorType": "iwp-sign"
+      },
+      {
+        "display": "−17493",
+        "math": "-17493",
+        "errorType": "iwp-subtracted-not-divided"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iwp.share-debt"
+      },
+      "iwp-not-divided": {
+        "key": "hint.iwp-not-divided"
+      },
+      "iwp-sign": {
+        "key": "hint.iwp-sign"
+      },
+      "iwp-subtracted-not-divided": {
+        "key": "hint.iwp-subtracted-not-divided"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iwp.step.share",
+          "params": {
+            "n": 7
+          }
+        },
+        "math": "-17500\\div 7=-2500"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.word-problems/L3/golden/3/open",
+    "generator": "integers.word-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "word-problems",
+      "temperature",
+      "signs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "iwp.rate-temp.2",
+      "params": {
+        "start": "−1",
+        "depth": 1,
+        "rate": 2,
+        "times": 12
+      }
+    },
+    "params": {
+      "kind": "rate-temp",
+      "start": -1,
+      "rate": -2,
+      "times": 12
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -25,
+        "den": 1
+      },
+      "display": "−25",
+      "math": "-25",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−23",
+        "math": "-23",
+        "errorType": "iwp-stopped-early"
+      },
+      {
+        "display": "25",
+        "math": "25",
+        "errorType": "iwp-sign"
+      },
+      {
+        "display": "23",
+        "math": "23",
+        "errorType": "iwp-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iwp.rate-temp"
+      },
+      "iwp-stopped-early": {
+        "key": "hint.iwp-stopped-early"
+      },
+      "iwp-sign": {
+        "key": "hint.iwp-sign"
+      },
+      "iwp-wrong-direction": {
+        "key": "hint.iwp-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iwp.step.repeated",
+          "params": {
+            "rate": 2,
+            "times": 12
+          }
+        },
+        "math": "12\\cdot(-2)=-24"
+      },
+      {
+        "message": {
+          "key": "iwp.step.from-start"
+        },
+        "math": "-1+(-24)=-25"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.word-problems/L4/golden/1/open",
+    "generator": "integers.word-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "word-problems",
+      "temperature",
+      "signs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "iwp.mean.1",
+      "params": {
+        "n": 7,
+        "list": "−1; −12; −9; −13; 7; 6; −13"
+      }
+    },
+    "params": {
+      "kind": "mean-temp",
+      "temps": [
+        -1,
+        -12,
+        -9,
+        -13,
+        7,
+        6,
+        -13
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -5,
+        "den": 1
+      },
+      "display": "−5",
+      "math": "-5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "61/7",
+        "math": "\\frac{61}{7}",
+        "errorType": "iwp-ignored-sign"
+      },
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "iwp-sign"
+      },
+      {
+        "display": "−35",
+        "math": "-35",
+        "errorType": "iwp-not-divided"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iwp.mean-temp"
+      },
+      "iwp-ignored-sign": {
+        "key": "hint.iwp-ignored-sign"
+      },
+      "iwp-sign": {
+        "key": "hint.iwp-sign"
+      },
+      "iwp-not-divided": {
+        "key": "hint.iwp-not-divided"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iwp.step.sum"
+        },
+        "math": "(-1)+(-12)+(-9)+(-13)+7+6+(-13)=-35"
+      },
+      {
+        "message": {
+          "key": "iwp.step.divide",
+          "params": {
+            "n": 7
+          }
+        },
+        "math": "-35\\div 7=-5"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.word-problems/L4/golden/2/open",
+    "generator": "integers.word-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "word-problems",
+      "temperature",
+      "signs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "iwp.two-steps.2",
+      "params": {
+        "depth": 43,
+        "rate": 21,
+        "times": 7,
+        "rise": 55
+      }
+    },
+    "params": {
+      "kind": "two-steps",
+      "start": -43,
+      "rate": -21,
+      "times": 7,
+      "rise": 55
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -135,
+        "den": 1
+      },
+      "display": "−135",
+      "math": "-135",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "49",
+        "math": "49",
+        "errorType": "iwp-wrong-direction"
+      },
+      {
+        "display": "−190",
+        "math": "-190",
+        "errorType": "iwp-stopped-early"
+      },
+      {
+        "display": "−245",
+        "math": "-245",
+        "errorType": "iwp-rise-as-fall"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iwp.two-steps"
+      },
+      "iwp-wrong-direction": {
+        "key": "hint.iwp-wrong-direction"
+      },
+      "iwp-stopped-early": {
+        "key": "hint.iwp-stopped-early"
+      },
+      "iwp-rise-as-fall": {
+        "key": "hint.iwp-rise-as-fall"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iwp.step.repeated",
+          "params": {
+            "rate": 21,
+            "times": 7
+          }
+        },
+        "math": "-43+7\\cdot(-21)=-190"
+      },
+      {
+        "message": {
+          "key": "iwp.step.rise",
+          "params": {
+            "rise": 55
+          }
+        },
+        "math": "-190+55=-135"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "integers.word-problems/L4/golden/3/open",
+    "generator": "integers.word-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "arithmetic.integers",
+    "tags": [
+      "integers",
+      "word-problems",
+      "temperature",
+      "signs"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PNS",
+      "US.CCSS.7.NS.A.3"
+    ],
+    "prompt": {
+      "key": "iwp.two-steps.2",
+      "params": {
+        "depth": 23,
+        "rate": 25,
+        "times": 5,
+        "rise": 90
+      }
+    },
+    "params": {
+      "kind": "two-steps",
+      "start": -23,
+      "rate": -25,
+      "times": 5,
+      "rise": 90
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -58,
+        "den": 1
+      },
+      "display": "−58",
+      "math": "-58",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "12",
+        "math": "12",
+        "errorType": "iwp-wrong-direction"
+      },
+      {
+        "display": "−148",
+        "math": "-148",
+        "errorType": "iwp-stopped-early"
+      },
+      {
+        "display": "−238",
+        "math": "-238",
+        "errorType": "iwp-rise-as-fall"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.iwp.two-steps"
+      },
+      "iwp-wrong-direction": {
+        "key": "hint.iwp-wrong-direction"
+      },
+      "iwp-stopped-early": {
+        "key": "hint.iwp-stopped-early"
+      },
+      "iwp-rise-as-fall": {
+        "key": "hint.iwp-rise-as-fall"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "iwp.step.repeated",
+          "params": {
+            "rate": 25,
+            "times": 5
+          }
+        },
+        "math": "-23+5\\cdot(-25)=-148"
+      },
+      {
+        "message": {
+          "key": "iwp.step.rise",
+          "params": {
+            "rise": 90
+          }
+        },
+        "math": "-148+90=-58"
+      }
+    ]
+  }
+]

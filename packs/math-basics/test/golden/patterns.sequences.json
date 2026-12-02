@@ -1,0 +1,1493 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "patterns.sequences/L0/golden/1/open",
+    "generator": "patterns.sequences",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.patterns",
+    "tags": [
+      "sequences",
+      "patterns",
+      "arithmetic-sequence",
+      "geometric-sequence"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PVA",
+      "CO.MEN.7.PVA",
+      "US.CCSS.5.OA.B.3"
+    ],
+    "prompt": {
+      "key": "seq.next.1",
+      "params": {
+        "n": 6
+      }
+    },
+    "math": "11,\\ 13,\\ 15,\\ 17,\\ 19,\\ \\ldots",
+    "params": {
+      "kind": "arithmetic",
+      "terms": [
+        "11",
+        "13",
+        "15",
+        "17",
+        "19"
+      ],
+      "ask": 6
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 21,
+        "den": 1
+      },
+      "display": "21",
+      "math": "21",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "23",
+        "math": "23",
+        "errorType": "seq-skipped-term"
+      },
+      {
+        "display": "32",
+        "math": "32",
+        "errorType": "seq-added-term"
+      },
+      {
+        "display": "30",
+        "math": "30",
+        "errorType": "seq-added-first"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.seq.arithmetic"
+      },
+      "seq-skipped-term": {
+        "key": "hint.seq-skipped-term"
+      },
+      "seq-added-term": {
+        "key": "hint.seq-added-term"
+      },
+      "seq-added-first": {
+        "key": "hint.seq-added-first"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "seq.step.difference",
+          "params": {
+            "d": "2"
+          }
+        },
+        "math": "13-11=2"
+      },
+      {
+        "message": {
+          "key": "seq.step.next"
+        },
+        "math": "19+2=21"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "patterns.sequences/L0/golden/2/open",
+    "generator": "patterns.sequences",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.patterns",
+    "tags": [
+      "sequences",
+      "patterns",
+      "arithmetic-sequence",
+      "geometric-sequence"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PVA",
+      "CO.MEN.7.PVA",
+      "US.CCSS.5.OA.B.3"
+    ],
+    "prompt": {
+      "key": "seq.next.3",
+      "params": {
+        "n": 6
+      }
+    },
+    "math": "20,\\ 22,\\ 24,\\ 26,\\ 28,\\ \\ldots",
+    "params": {
+      "kind": "arithmetic",
+      "terms": [
+        "20",
+        "22",
+        "24",
+        "26",
+        "28"
+      ],
+      "ask": 6
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 30,
+        "den": 1
+      },
+      "display": "30",
+      "math": "30",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "32",
+        "math": "32",
+        "errorType": "seq-skipped-term"
+      },
+      {
+        "display": "50",
+        "math": "50",
+        "errorType": "seq-added-term"
+      },
+      {
+        "display": "48",
+        "math": "48",
+        "errorType": "seq-added-first"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.seq.arithmetic"
+      },
+      "seq-skipped-term": {
+        "key": "hint.seq-skipped-term"
+      },
+      "seq-added-term": {
+        "key": "hint.seq-added-term"
+      },
+      "seq-added-first": {
+        "key": "hint.seq-added-first"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "seq.step.difference",
+          "params": {
+            "d": "2"
+          }
+        },
+        "math": "22-20=2"
+      },
+      {
+        "message": {
+          "key": "seq.step.next"
+        },
+        "math": "28+2=30"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "patterns.sequences/L0/golden/3/open",
+    "generator": "patterns.sequences",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.patterns",
+    "tags": [
+      "sequences",
+      "patterns",
+      "arithmetic-sequence",
+      "geometric-sequence"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PVA",
+      "CO.MEN.7.PVA",
+      "US.CCSS.5.OA.B.3"
+    ],
+    "prompt": {
+      "key": "seq.next.1",
+      "params": {
+        "n": 6
+      }
+    },
+    "math": "5,\\ 17,\\ 29,\\ 41,\\ 53,\\ \\ldots",
+    "params": {
+      "kind": "arithmetic",
+      "terms": [
+        "5",
+        "17",
+        "29",
+        "41",
+        "53"
+      ],
+      "ask": 6
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 65,
+        "den": 1
+      },
+      "display": "65",
+      "math": "65",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "70",
+        "math": "70",
+        "errorType": "seq-added-term"
+      },
+      {
+        "display": "77",
+        "math": "77",
+        "errorType": "seq-skipped-term"
+      },
+      {
+        "display": "58",
+        "math": "58",
+        "errorType": "seq-added-first"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.seq.arithmetic"
+      },
+      "seq-added-term": {
+        "key": "hint.seq-added-term"
+      },
+      "seq-skipped-term": {
+        "key": "hint.seq-skipped-term"
+      },
+      "seq-added-first": {
+        "key": "hint.seq-added-first"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "seq.step.difference",
+          "params": {
+            "d": "12"
+          }
+        },
+        "math": "17-5=12"
+      },
+      {
+        "message": {
+          "key": "seq.step.next"
+        },
+        "math": "53+12=65"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "patterns.sequences/L1/golden/1/open",
+    "generator": "patterns.sequences",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.patterns",
+    "tags": [
+      "sequences",
+      "patterns",
+      "arithmetic-sequence",
+      "geometric-sequence"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PVA",
+      "CO.MEN.7.PVA",
+      "US.CCSS.5.OA.B.3"
+    ],
+    "prompt": {
+      "key": "seq.missing.2",
+      "params": {
+        "n": 3
+      }
+    },
+    "math": "-28,\\ -45,\\ \\square,\\ -79,\\ -96,\\ -113,\\ \\ldots",
+    "params": {
+      "kind": "missing",
+      "terms": [
+        "-28",
+        "-45",
+        null,
+        "-79",
+        "-96",
+        "-113"
+      ],
+      "ask": 3,
+      "gap": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -62,
+        "den": 1
+      },
+      "display": "−62",
+      "math": "-62",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−124",
+        "math": "-124",
+        "errorType": "seq-added-neighbours"
+      },
+      {
+        "display": "−28",
+        "math": "-28",
+        "errorType": "seq-wrong-direction"
+      },
+      {
+        "display": "−79",
+        "math": "-79",
+        "errorType": "seq-skipped-term"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.seq.missing"
+      },
+      "seq-added-neighbours": {
+        "key": "hint.seq-added-neighbours"
+      },
+      "seq-wrong-direction": {
+        "key": "hint.seq-wrong-direction"
+      },
+      "seq-skipped-term": {
+        "key": "hint.seq-skipped-term"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "seq.step.difference",
+          "params": {
+            "d": "−17"
+          }
+        },
+        "math": "-45-(-28)=-17"
+      },
+      {
+        "message": {
+          "key": "seq.step.fill"
+        },
+        "math": "-45-17=-62"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "patterns.sequences/L1/golden/2/open",
+    "generator": "patterns.sequences",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.patterns",
+    "tags": [
+      "sequences",
+      "patterns",
+      "arithmetic-sequence",
+      "geometric-sequence"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PVA",
+      "CO.MEN.7.PVA",
+      "US.CCSS.5.OA.B.3"
+    ],
+    "prompt": {
+      "key": "seq.missing.2",
+      "params": {
+        "n": 3
+      }
+    },
+    "math": "11,\\ -6,\\ \\square,\\ -40,\\ -57,\\ -74,\\ \\ldots",
+    "params": {
+      "kind": "missing",
+      "terms": [
+        "11",
+        "-6",
+        null,
+        "-40",
+        "-57",
+        "-74"
+      ],
+      "ask": 3,
+      "gap": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -23,
+        "den": 1
+      },
+      "display": "−23",
+      "math": "-23",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−46",
+        "math": "-46",
+        "errorType": "seq-added-neighbours"
+      },
+      {
+        "display": "−40",
+        "math": "-40",
+        "errorType": "seq-skipped-term"
+      },
+      {
+        "display": "11",
+        "math": "11",
+        "errorType": "seq-wrong-direction"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.seq.missing"
+      },
+      "seq-added-neighbours": {
+        "key": "hint.seq-added-neighbours"
+      },
+      "seq-skipped-term": {
+        "key": "hint.seq-skipped-term"
+      },
+      "seq-wrong-direction": {
+        "key": "hint.seq-wrong-direction"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "seq.step.difference",
+          "params": {
+            "d": "−17"
+          }
+        },
+        "math": "-6-11=-17"
+      },
+      {
+        "message": {
+          "key": "seq.step.fill"
+        },
+        "math": "-6-17=-23"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "patterns.sequences/L1/golden/3/open",
+    "generator": "patterns.sequences",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.patterns",
+    "tags": [
+      "sequences",
+      "patterns",
+      "arithmetic-sequence",
+      "geometric-sequence"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PVA",
+      "CO.MEN.7.PVA",
+      "US.CCSS.5.OA.B.3"
+    ],
+    "prompt": {
+      "key": "seq.next.2",
+      "params": {
+        "n": 6
+      }
+    },
+    "math": "37,\\ 28,\\ 19,\\ 10,\\ 1,\\ \\ldots",
+    "params": {
+      "kind": "decreasing",
+      "terms": [
+        "37",
+        "28",
+        "19",
+        "10",
+        "1"
+      ],
+      "ask": 6
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -8,
+        "den": 1
+      },
+      "display": "−8",
+      "math": "-8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "seq-wrong-direction"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "seq-sign"
+      },
+      {
+        "display": "−17",
+        "math": "-17",
+        "errorType": "seq-skipped-term"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.seq.decreasing"
+      },
+      "seq-wrong-direction": {
+        "key": "hint.seq-wrong-direction"
+      },
+      "seq-sign": {
+        "key": "hint.seq-sign"
+      },
+      "seq-skipped-term": {
+        "key": "hint.seq-skipped-term"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "seq.step.difference",
+          "params": {
+            "d": "−9"
+          }
+        },
+        "math": "28-37=-9"
+      },
+      {
+        "message": {
+          "key": "seq.step.next"
+        },
+        "math": "1-9=-8"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "patterns.sequences/L2/golden/1/open",
+    "generator": "patterns.sequences",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.patterns",
+    "tags": [
+      "sequences",
+      "patterns",
+      "arithmetic-sequence",
+      "geometric-sequence"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PVA",
+      "CO.MEN.7.PVA",
+      "US.CCSS.5.OA.B.3"
+    ],
+    "prompt": {
+      "key": "seq.next.1",
+      "params": {
+        "n": 6
+      }
+    },
+    "math": "7.75,\\ 8.25,\\ 8.75,\\ 9.25,\\ 9.75,\\ \\ldots",
+    "params": {
+      "kind": "decimal-step",
+      "terms": [
+        "7.75",
+        "8.25",
+        "8.75",
+        "9.25",
+        "9.75"
+      ],
+      "ask": 6
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 41,
+        "den": 4
+      },
+      "display": "10.25",
+      "math": "10.25",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "10.75",
+        "math": "10.75",
+        "errorType": "seq-skipped-term"
+      },
+      {
+        "display": "17.5",
+        "math": "17.5",
+        "errorType": "seq-added-first"
+      },
+      {
+        "display": "9.85",
+        "math": "9.85",
+        "errorType": "seq-decimal-step"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.seq.decimal-step"
+      },
+      "seq-skipped-term": {
+        "key": "hint.seq-skipped-term"
+      },
+      "seq-added-first": {
+        "key": "hint.seq-added-first"
+      },
+      "seq-decimal-step": {
+        "key": "hint.seq-decimal-step"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "seq.step.difference",
+          "params": {
+            "d": "0.5"
+          }
+        },
+        "math": "8.25-7.75=0.5"
+      },
+      {
+        "message": {
+          "key": "seq.step.next"
+        },
+        "math": "9.75+0.5=10.25"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "patterns.sequences/L2/golden/2/open",
+    "generator": "patterns.sequences",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.patterns",
+    "tags": [
+      "sequences",
+      "patterns",
+      "arithmetic-sequence",
+      "geometric-sequence"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PVA",
+      "CO.MEN.7.PVA",
+      "US.CCSS.5.OA.B.3"
+    ],
+    "prompt": {
+      "key": "seq.next.3",
+      "params": {
+        "n": 5
+      }
+    },
+    "math": "5,\\ 20,\\ 80,\\ 320,\\ \\ldots",
+    "params": {
+      "kind": "geometric",
+      "terms": [
+        "5",
+        "20",
+        "80",
+        "320"
+      ],
+      "ask": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 1280,
+        "den": 1
+      },
+      "display": "1280",
+      "math": "1280",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5120",
+        "math": "5120",
+        "errorType": "seq-skipped-term"
+      },
+      {
+        "display": "324",
+        "math": "324",
+        "errorType": "seq-added-ratio"
+      },
+      {
+        "display": "560",
+        "math": "560",
+        "errorType": "seq-arith-not-geom"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.seq.geometric"
+      },
+      "seq-skipped-term": {
+        "key": "hint.seq-skipped-term"
+      },
+      "seq-added-ratio": {
+        "key": "hint.seq-added-ratio"
+      },
+      "seq-arith-not-geom": {
+        "key": "hint.seq-arith-not-geom"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "seq.step.ratio",
+          "params": {
+            "r": "4"
+          }
+        },
+        "math": "20\\div 5=4"
+      },
+      {
+        "message": {
+          "key": "seq.step.next-ratio"
+        },
+        "math": "320\\cdot 4=1280"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "patterns.sequences/L2/golden/3/open",
+    "generator": "patterns.sequences",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.patterns",
+    "tags": [
+      "sequences",
+      "patterns",
+      "arithmetic-sequence",
+      "geometric-sequence"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PVA",
+      "CO.MEN.7.PVA",
+      "US.CCSS.5.OA.B.3"
+    ],
+    "prompt": {
+      "key": "seq.next.2",
+      "params": {
+        "n": 5
+      }
+    },
+    "math": "3,\\ 12,\\ 48,\\ 192,\\ \\ldots",
+    "params": {
+      "kind": "geometric",
+      "terms": [
+        "3",
+        "12",
+        "48",
+        "192"
+      ],
+      "ask": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 768,
+        "den": 1
+      },
+      "display": "768",
+      "math": "768",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "3072",
+        "math": "3072",
+        "errorType": "seq-skipped-term"
+      },
+      {
+        "display": "336",
+        "math": "336",
+        "errorType": "seq-arith-not-geom"
+      },
+      {
+        "display": "196",
+        "math": "196",
+        "errorType": "seq-added-ratio"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.seq.geometric"
+      },
+      "seq-skipped-term": {
+        "key": "hint.seq-skipped-term"
+      },
+      "seq-arith-not-geom": {
+        "key": "hint.seq-arith-not-geom"
+      },
+      "seq-added-ratio": {
+        "key": "hint.seq-added-ratio"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "seq.step.ratio",
+          "params": {
+            "r": "4"
+          }
+        },
+        "math": "12\\div 3=4"
+      },
+      {
+        "message": {
+          "key": "seq.step.next-ratio"
+        },
+        "math": "192\\cdot 4=768"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "patterns.sequences/L3/golden/1/open",
+    "generator": "patterns.sequences",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.patterns",
+    "tags": [
+      "sequences",
+      "patterns",
+      "arithmetic-sequence",
+      "geometric-sequence"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PVA",
+      "CO.MEN.7.PVA",
+      "US.CCSS.5.OA.B.3"
+    ],
+    "prompt": {
+      "key": "seq.position.1",
+      "params": {
+        "n": 21,
+        "v": "117"
+      }
+    },
+    "math": "17,\\ 22,\\ 27,\\ 32,\\ \\ldots",
+    "params": {
+      "kind": "position",
+      "terms": [
+        "17",
+        "22",
+        "27",
+        "32"
+      ],
+      "value": 117
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 21,
+        "den": 1
+      },
+      "display": "21",
+      "math": "21",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "22",
+        "math": "22",
+        "errorType": "seq-off-by-one"
+      },
+      {
+        "display": "117/5",
+        "math": "\\frac{117}{5}",
+        "errorType": "seq-divided-by-difference"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "seq-n-not-n-minus-1"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.seq.position"
+      },
+      "seq-off-by-one": {
+        "key": "hint.seq-off-by-one"
+      },
+      "seq-divided-by-difference": {
+        "key": "hint.seq-divided-by-difference"
+      },
+      "seq-n-not-n-minus-1": {
+        "key": "hint.seq-n-not-n-minus-1"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "seq.step.difference",
+          "params": {
+            "d": "5"
+          }
+        },
+        "math": "22-17=5"
+      },
+      {
+        "message": {
+          "key": "seq.step.position",
+          "params": {
+            "v": "117"
+          }
+        },
+        "math": "\\frac{117-17}{5}+1=20+1=21"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "patterns.sequences/L3/golden/2/open",
+    "generator": "patterns.sequences",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.patterns",
+    "tags": [
+      "sequences",
+      "patterns",
+      "arithmetic-sequence",
+      "geometric-sequence"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PVA",
+      "CO.MEN.7.PVA",
+      "US.CCSS.5.OA.B.3"
+    ],
+    "prompt": {
+      "key": "seq.nth.1",
+      "params": {
+        "n": 47
+      }
+    },
+    "math": "-18,\\ -11,\\ -4,\\ 3,\\ \\ldots",
+    "params": {
+      "kind": "nth-term",
+      "terms": [
+        "-18",
+        "-11",
+        "-4",
+        "3"
+      ],
+      "ask": 47
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 304,
+        "den": 1
+      },
+      "display": "304",
+      "math": "304",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−846",
+        "math": "-846",
+        "errorType": "seq-times-first"
+      },
+      {
+        "display": "329",
+        "math": "329",
+        "errorType": "seq-forgot-first"
+      },
+      {
+        "display": "311",
+        "math": "311",
+        "errorType": "seq-n-not-n-minus-1"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.seq.nth-term"
+      },
+      "seq-times-first": {
+        "key": "hint.seq-times-first"
+      },
+      "seq-forgot-first": {
+        "key": "hint.seq-forgot-first"
+      },
+      "seq-n-not-n-minus-1": {
+        "key": "hint.seq-n-not-n-minus-1"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "seq.step.difference",
+          "params": {
+            "d": "7"
+          }
+        },
+        "math": "-11-(-18)=7"
+      },
+      {
+        "message": {
+          "key": "seq.step.nth",
+          "params": {
+            "n": 47
+          }
+        },
+        "math": "a_{47}=(-18)+(47-1)\\cdot 7=304"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "patterns.sequences/L3/golden/3/open",
+    "generator": "patterns.sequences",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.patterns",
+    "tags": [
+      "sequences",
+      "patterns",
+      "arithmetic-sequence",
+      "geometric-sequence"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PVA",
+      "CO.MEN.7.PVA",
+      "US.CCSS.5.OA.B.3"
+    ],
+    "prompt": {
+      "key": "seq.position.3",
+      "params": {
+        "n": 50,
+        "v": "434"
+      }
+    },
+    "math": "-7,\\ 2,\\ 11,\\ 20,\\ \\ldots",
+    "params": {
+      "kind": "position",
+      "terms": [
+        "-7",
+        "2",
+        "11",
+        "20"
+      ],
+      "value": 434
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 50,
+        "den": 1
+      },
+      "display": "50",
+      "math": "50",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "49",
+        "math": "49",
+        "errorType": "seq-n-not-n-minus-1"
+      },
+      {
+        "display": "51",
+        "math": "51",
+        "errorType": "seq-off-by-one"
+      },
+      {
+        "display": "434/9",
+        "math": "\\frac{434}{9}",
+        "errorType": "seq-divided-by-difference"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.seq.position"
+      },
+      "seq-n-not-n-minus-1": {
+        "key": "hint.seq-n-not-n-minus-1"
+      },
+      "seq-off-by-one": {
+        "key": "hint.seq-off-by-one"
+      },
+      "seq-divided-by-difference": {
+        "key": "hint.seq-divided-by-difference"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "seq.step.difference",
+          "params": {
+            "d": "9"
+          }
+        },
+        "math": "2-(-7)=9"
+      },
+      {
+        "message": {
+          "key": "seq.step.position",
+          "params": {
+            "v": "434"
+          }
+        },
+        "math": "\\frac{434-(-7)}{9}+1=49+1=50"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "patterns.sequences/L4/golden/1/open",
+    "generator": "patterns.sequences",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.patterns",
+    "tags": [
+      "sequences",
+      "patterns",
+      "arithmetic-sequence",
+      "geometric-sequence"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PVA",
+      "CO.MEN.7.PVA",
+      "US.CCSS.5.OA.B.3"
+    ],
+    "prompt": {
+      "key": "seq.next.3",
+      "params": {
+        "n": 5
+      }
+    },
+    "math": "-27,\\ -18,\\ -12,\\ -8,\\ \\ldots",
+    "params": {
+      "kind": "geometric-fraction",
+      "terms": [
+        "-27",
+        "-18",
+        "-12",
+        "-8"
+      ],
+      "ask": 5
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": -16,
+        "den": 3
+      },
+      "display": "−16/3",
+      "math": "-\\frac{16}{3}",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "−12",
+        "math": "-12",
+        "errorType": "seq-divided-by-ratio"
+      },
+      {
+        "display": "16/3",
+        "math": "\\frac{16}{3}",
+        "errorType": "seq-sign"
+      },
+      {
+        "display": "−4",
+        "math": "-4",
+        "errorType": "seq-arith-not-geom"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.seq.geometric-fraction"
+      },
+      "seq-divided-by-ratio": {
+        "key": "hint.seq-divided-by-ratio"
+      },
+      "seq-sign": {
+        "key": "hint.seq-sign"
+      },
+      "seq-arith-not-geom": {
+        "key": "hint.seq-arith-not-geom"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "seq.step.ratio",
+          "params": {
+            "r": "2/3"
+          }
+        },
+        "math": "-18\\div\\left(-27\\right)=\\frac{2}{3}"
+      },
+      {
+        "message": {
+          "key": "seq.step.next-ratio"
+        },
+        "math": "-8\\cdot\\left(\\frac{2}{3}\\right)=-\\frac{16}{3}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "patterns.sequences/L4/golden/2/open",
+    "generator": "patterns.sequences",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.patterns",
+    "tags": [
+      "sequences",
+      "patterns",
+      "arithmetic-sequence",
+      "geometric-sequence"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PVA",
+      "CO.MEN.7.PVA",
+      "US.CCSS.5.OA.B.3"
+    ],
+    "prompt": {
+      "key": "seq.next.2",
+      "params": {
+        "n": 6
+      }
+    },
+    "math": "-8,\\ -7,\\ -4,\\ 1,\\ 8,\\ \\ldots",
+    "params": {
+      "kind": "second-order",
+      "terms": [
+        "-8",
+        "-7",
+        "-4",
+        "1",
+        "8"
+      ],
+      "ask": 6
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 17,
+        "den": 1
+      },
+      "display": "17",
+      "math": "17",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "seq-constant-difference"
+      },
+      {
+        "display": "10",
+        "math": "10",
+        "errorType": "seq-added-second-difference"
+      },
+      {
+        "display": "19",
+        "math": "19",
+        "errorType": "seq-skipped-term"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.seq.second-order"
+      },
+      "seq-constant-difference": {
+        "key": "hint.seq-constant-difference"
+      },
+      "seq-added-second-difference": {
+        "key": "hint.seq-added-second-difference"
+      },
+      "seq-skipped-term": {
+        "key": "hint.seq-skipped-term"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "seq.step.differences"
+        },
+        "math": "1,\\ 3,\\ 5,\\ 7"
+      },
+      {
+        "message": {
+          "key": "seq.step.second",
+          "params": {
+            "c": 2
+          }
+        },
+        "math": "7+2=9"
+      },
+      {
+        "message": {
+          "key": "seq.step.next"
+        },
+        "math": "8+9=17"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "patterns.sequences/L4/golden/3/open",
+    "generator": "patterns.sequences",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "algebra.patterns",
+    "tags": [
+      "sequences",
+      "patterns",
+      "arithmetic-sequence",
+      "geometric-sequence"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PVA",
+      "CO.MEN.7.PVA",
+      "US.CCSS.5.OA.B.3"
+    ],
+    "prompt": {
+      "key": "seq.next.1",
+      "params": {
+        "n": 6
+      }
+    },
+    "math": "18,\\ 23,\\ 31,\\ 42,\\ 56,\\ \\ldots",
+    "params": {
+      "kind": "second-order",
+      "terms": [
+        "18",
+        "23",
+        "31",
+        "42",
+        "56"
+      ],
+      "ask": 6
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 73,
+        "den": 1
+      },
+      "display": "73",
+      "math": "73",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "70",
+        "math": "70",
+        "errorType": "seq-constant-difference"
+      },
+      {
+        "display": "76",
+        "math": "76",
+        "errorType": "seq-skipped-term"
+      },
+      {
+        "display": "59",
+        "math": "59",
+        "errorType": "seq-added-second-difference"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.seq.second-order"
+      },
+      "seq-constant-difference": {
+        "key": "hint.seq-constant-difference"
+      },
+      "seq-skipped-term": {
+        "key": "hint.seq-skipped-term"
+      },
+      "seq-added-second-difference": {
+        "key": "hint.seq-added-second-difference"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "seq.step.differences"
+        },
+        "math": "5,\\ 8,\\ 11,\\ 14"
+      },
+      {
+        "message": {
+          "key": "seq.step.second",
+          "params": {
+            "c": 3
+          }
+        },
+        "math": "14+3=17"
+      },
+      {
+        "message": {
+          "key": "seq.step.next"
+        },
+        "math": "56+17=73"
+      }
+    ]
+  }
+]
