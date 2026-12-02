@@ -3,1370 +3,1475 @@
   "problems": [],
   "rows": [
     {
-      "id": "sets.extension-to-comprehension",
-      "format": "choice",
+      "id": "decimals.words-to-number",
+      "format": "open",
       "locale": "en",
       "level": "0",
-      "prompt": "Set A is written by extension. Which description gives the same set?",
-      "tries": 4,
+      "prompt": "Which decimal number is read “one and six tenths”?",
+      "tries": 2,
       "steps": 2
     },
     {
-      "id": "sets.extension-to-comprehension",
-      "format": "choice",
+      "id": "decimals.words-to-number",
+      "format": "open",
       "locale": "en",
       "level": "1",
-      "prompt": "Which description by comprehension defines the set A?",
+      "prompt": "Write in digits the number “five hundredths”.",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "sets.extension-to-comprehension",
-      "format": "choice",
+      "id": "decimals.words-to-number",
+      "format": "open",
       "locale": "en",
       "level": "2",
-      "prompt": "Pick the description of A by a property its elements share (by comprehension).",
+      "prompt": "Which decimal number is read “three hundred eighty-five and one ten-thousandth”?",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "sets.extension-to-comprehension",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "El conjunto A está escrito por extensión. ¿Qué descripción da el mismo conjunto?",
-      "tries": 4,
+      "id": "decimals.words-to-number",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Which decimal number is read “seventy-three and five hundred seventy-eight millionths”?",
+      "tries": 2,
       "steps": 2
     },
     {
-      "id": "sets.extension-to-comprehension",
-      "format": "choice",
+      "id": "decimals.words-to-number",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Write in digits the number “eighty-seven hundred-thousandths”.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Qué número decimal se lee «un entero con seis décimas»?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "open",
       "locale": "es",
       "level": "1",
-      "prompt": "¿Qué descripción por comprensión define el conjunto A?",
+      "prompt": "Escribe en cifras el número «cinco centésimas».",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "sets.extension-to-comprehension",
-      "format": "choice",
+      "id": "decimals.words-to-number",
+      "format": "open",
       "locale": "es",
       "level": "2",
-      "prompt": "Elige la descripción de A mediante una propiedad que comparten sus elementos (por comprensión).",
+      "prompt": "¿Qué número decimal se lee «trescientos ochenta y cinco enteros con una diezmilésima»?",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "sets.extension-to-comprehension",
-      "format": "true-false",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Set A is written by extension. Which description gives the same set?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "sets.extension-to-comprehension",
-      "format": "true-false",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Which description by comprehension defines the set A?",
+      "id": "decimals.words-to-number",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Qué número decimal se lee «setenta y tres enteros con quinientas setenta y ocho millonésimas»?",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "sets.extension-to-comprehension",
-      "format": "true-false",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Pick the description of A by a property its elements share (by comprehension).",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "sets.extension-to-comprehension",
-      "format": "true-false",
+      "id": "decimals.words-to-number",
+      "format": "open",
       "locale": "es",
-      "level": "0",
-      "prompt": "El conjunto A está escrito por extensión. ¿Qué descripción da el mismo conjunto?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "sets.extension-to-comprehension",
-      "format": "true-false",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Qué descripción por comprensión define el conjunto A?",
+      "level": "4",
+      "prompt": "Escribe en cifras el número «ochenta y siete cienmilésimas».",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "sets.extension-to-comprehension",
-      "format": "true-false",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Elige la descripción de A mediante una propiedad que comparten sus elementos (por comprensión).",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "sets.comprehension-to-extension",
+      "id": "decimals.words-to-number",
       "format": "choice",
       "locale": "en",
       "level": "0",
-      "prompt": "The set A = {x | x is an even number, 5 < x < 17} is given by comprehension. How is it written by extension?",
+      "prompt": "Which decimal number is read “one and six tenths”?",
       "tries": 3,
       "steps": 2
     },
     {
-      "id": "sets.comprehension-to-extension",
+      "id": "decimals.words-to-number",
       "format": "choice",
       "locale": "en",
       "level": "1",
-      "prompt": "Which listing shows the elements of A = {x | x is an odd number, 78 ≤ x ≤ 86}?",
-      "tries": 1,
+      "prompt": "Write in digits the number “five hundredths”.",
+      "tries": 4,
       "steps": 2
     },
     {
-      "id": "sets.comprehension-to-extension",
+      "id": "decimals.words-to-number",
       "format": "choice",
       "locale": "en",
       "level": "2",
-      "prompt": "The set A = {x | x is a multiple of 13, 63 ≤ x ≤ 91} is given by comprehension. How is it written by extension?",
+      "prompt": "Which decimal number is read “three hundred eighty-five and one ten-thousandth”?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Which decimal number is read “seventy-three and five hundred seventy-eight millionths”?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Write in digits the number “eighty-seven hundred-thousandths”.",
       "tries": 1,
       "steps": 2
     },
     {
-      "id": "sets.comprehension-to-extension",
+      "id": "decimals.words-to-number",
       "format": "choice",
       "locale": "es",
       "level": "0",
-      "prompt": "El conjunto A = {x | x es un número par, 5 < x < 17} está dado por comprensión. ¿Cómo se escribe por extensión?",
+      "prompt": "¿Qué número decimal se lee «un entero con seis décimas»?",
       "tries": 3,
       "steps": 2
     },
     {
-      "id": "sets.comprehension-to-extension",
+      "id": "decimals.words-to-number",
       "format": "choice",
       "locale": "es",
       "level": "1",
-      "prompt": "¿Qué lista muestra los elementos de A = {x | x es un número impar, 78 ≤ x ≤ 86}?",
-      "tries": 1,
+      "prompt": "Escribe en cifras el número «cinco centésimas».",
+      "tries": 4,
       "steps": 2
     },
     {
-      "id": "sets.comprehension-to-extension",
+      "id": "decimals.words-to-number",
       "format": "choice",
       "locale": "es",
       "level": "2",
-      "prompt": "El conjunto A = {x | x es múltiplo de 13, 63 ≤ x ≤ 91} está dado por comprensión. ¿Cómo se escribe por extensión?",
+      "prompt": "¿Qué número decimal se lee «trescientos ochenta y cinco enteros con una diezmilésima»?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Qué número decimal se lee «setenta y tres enteros con quinientas setenta y ocho millonésimas»?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Escribe en cifras el número «ochenta y siete cienmilésimas».",
       "tries": 1,
       "steps": 2
     },
     {
-      "id": "sets.comprehension-to-extension",
+      "id": "decimals.words-to-number",
       "format": "true-false",
       "locale": "en",
       "level": "0",
-      "prompt": "The set A = {x | x is an even number, 5 < x < 17} is given by comprehension. How is it written by extension?",
+      "prompt": "Which decimal number is read “one and six tenths”?",
       "tries": 1,
       "steps": 2
     },
     {
-      "id": "sets.comprehension-to-extension",
+      "id": "decimals.words-to-number",
       "format": "true-false",
       "locale": "en",
       "level": "1",
-      "prompt": "Which listing shows the elements of A = {x | x is an odd number, 78 ≤ x ≤ 86}?",
+      "prompt": "Write in digits the number “five hundredths”.",
       "tries": 2,
       "steps": 2
     },
     {
-      "id": "sets.comprehension-to-extension",
+      "id": "decimals.words-to-number",
       "format": "true-false",
       "locale": "en",
       "level": "2",
-      "prompt": "The set A = {x | x is a multiple of 13, 63 ≤ x ≤ 91} is given by comprehension. How is it written by extension?",
+      "prompt": "Which decimal number is read “three hundred eighty-five and one ten-thousandth”?",
       "tries": 1,
       "steps": 2
     },
     {
-      "id": "sets.comprehension-to-extension",
+      "id": "decimals.words-to-number",
       "format": "true-false",
-      "locale": "es",
-      "level": "0",
-      "prompt": "El conjunto A = {x | x es un número par, 5 < x < 17} está dado por comprensión. ¿Cómo se escribe por extensión?",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Which decimal number is read “seventy-three and five hundred seventy-eight millionths”?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Write in digits the number “eighty-seven hundred-thousandths”.",
       "tries": 1,
       "steps": 2
     },
     {
-      "id": "sets.comprehension-to-extension",
+      "id": "decimals.words-to-number",
       "format": "true-false",
       "locale": "es",
-      "level": "1",
-      "prompt": "¿Qué lista muestra los elementos de A = {x | x es un número impar, 78 ≤ x ≤ 86}?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "sets.comprehension-to-extension",
-      "format": "true-false",
-      "locale": "es",
-      "level": "2",
-      "prompt": "El conjunto A = {x | x es múltiplo de 13, 63 ≤ x ≤ 91} está dado por comprensión. ¿Cómo se escribe por extensión?",
+      "level": "0",
+      "prompt": "¿Qué número decimal se lee «un entero con seis décimas»?",
       "tries": 1,
       "steps": 2
     },
     {
-      "id": "sets.comprehension-to-extension",
+      "id": "decimals.words-to-number",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Escribe en cifras el número «cinco centésimas».",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Qué número decimal se lee «trescientos ochenta y cinco enteros con una diezmilésima»?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Qué número decimal se lee «setenta y tres enteros con quinientas setenta y ocho millonésimas»?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.words-to-number",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Escribe en cifras el número «ochenta y siete cienmilésimas».",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A carpenter used a board of 11.22 m and another of 17.5 m. How many metres of wood were used in total?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "A runner must complete a race of 26.3 km and has run 9.42 km. How many kilometres are left to run?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A builder buys 32 bags of cement of 5.6 kg each. How many kilograms of cement are bought?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Three pieces of rope measure 37.8 m, 25.5 m and 3.7 m. Laid end to end, how many metres do they measure?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A tractor uses 19.3 L of fuel per hour of work. It was in the field 11.6 hours, but for 3.01 hours the engine was off. How many litres of fuel did it use?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un carpintero usó una tabla de 11,22 m y otra de 17,5 m. ¿Cuántos metros de madera usó en total?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Un corredor debe completar una carrera de 26,3 km y ya ha corrido 9,42 km. ¿Cuántos kilómetros le faltan por correr?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Un albañil compra 32 bultos de cemento de 5,6 kg cada uno. ¿Cuántos kilogramos de cemento compra?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Tres trozos de cuerda miden 37,8 m, 25,5 m y 3,7 m. Puestos uno tras otro, ¿cuántos metros miden?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Un tractor gasta 19,3 L de combustible por hora de trabajo. Estuvo 11,6 horas en el campo, pero durante 3,01 horas tuvo el motor apagado. ¿Cuántos litros de combustible gastó?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A carpenter used a board of 11.22 m and another of 17.5 m. How many metres of wood were used in total?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "A runner must complete a race of 26.3 km and has run 9.42 km. How many kilometres are left to run?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A builder buys 32 bags of cement of 5.6 kg each. How many kilograms of cement are bought?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Three pieces of rope measure 37.8 m, 25.5 m and 3.7 m. Laid end to end, how many metres do they measure?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A tractor uses 19.3 L of fuel per hour of work. It was in the field 11.6 hours, but for 3.01 hours the engine was off. How many litres of fuel did it use?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un carpintero usó una tabla de 11,22 m y otra de 17,5 m. ¿Cuántos metros de madera usó en total?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Un corredor debe completar una carrera de 26,3 km y ya ha corrido 9,42 km. ¿Cuántos kilómetros le faltan por correr?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Un albañil compra 32 bultos de cemento de 5,6 kg cada uno. ¿Cuántos kilogramos de cemento compra?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Tres trozos de cuerda miden 37,8 m, 25,5 m y 3,7 m. Puestos uno tras otro, ¿cuántos metros miden?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Un tractor gasta 19,3 L de combustible por hora de trabajo. Estuvo 11,6 horas en el campo, pero durante 3,01 horas tuvo el motor apagado. ¿Cuántos litros de combustible gastó?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A carpenter used a board of 11.22 m and another of 17.5 m. How many metres of wood were used in total?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "A runner must complete a race of 26.3 km and has run 9.42 km. How many kilometres are left to run?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A builder buys 32 bags of cement of 5.6 kg each. How many kilograms of cement are bought?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Three pieces of rope measure 37.8 m, 25.5 m and 3.7 m. Laid end to end, how many metres do they measure?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A tractor uses 19.3 L of fuel per hour of work. It was in the field 11.6 hours, but for 3.01 hours the engine was off. How many litres of fuel did it use?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Un carpintero usó una tabla de 11,22 m y otra de 17,5 m. ¿Cuántos metros de madera usó en total?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Un corredor debe completar una carrera de 26,3 km y ya ha corrido 9,42 km. ¿Cuántos kilómetros le faltan por correr?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Un albañil compra 32 bultos de cemento de 5,6 kg cada uno. ¿Cuántos kilogramos de cemento compra?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Tres trozos de cuerda miden 37,8 m, 25,5 m y 3,7 m. Puestos uno tras otro, ¿cuántos metros miden?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "decimals.word-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Un tractor gasta 19,3 L de combustible por hora de trabajo. Estuvo 11,6 horas en el campo, pero durante 3,01 horas tuvo el motor apagado. ¿Cuántos litros de combustible gastó?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "In a survey of 250 students, 10% prefer music to sport. How many students prefer music?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "A pair of shoes costs $22,000 and has a 5% discount. How much money is saved?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "In a town of 40 families, 28 have a car. What percentage of the families have a car?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "After a 20% discount, a jacket costs $362,400. What was its price before the discount?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A shop takes 20% off a backpack that costs $1,660,000, and then a further 10% off the new price. What is the final price?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "En una encuesta a 250 estudiantes, el 10 % prefiere la música al deporte. ¿Cuántos estudiantes prefieren la música?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Un par de zapatos cuesta $22.000 y tiene un descuento del 5 %. ¿Cuánto dinero se ahorra?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "En un pueblo de 40 familias, 28 tienen carro. ¿Qué porcentaje de las familias tiene carro?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Después de un descuento del 20 %, una chaqueta cuesta $362.400. ¿Cuál era su precio antes del descuento?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Una tienda rebaja un 20 % a un morral que cuesta $1.660.000, y luego otro 10 % sobre el nuevo precio. ¿Cuál es el precio final?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "In a survey of 250 students, 10% prefer music to sport. How many students prefer music?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "A pair of shoes costs $22,000 and has a 5% discount. How much money is saved?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "In a town of 40 families, 28 have a car. What percentage of the families have a car?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "After a 20% discount, a jacket costs $362,400. What was its price before the discount?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A shop takes 20% off a backpack that costs $1,660,000, and then a further 10% off the new price. What is the final price?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "En una encuesta a 250 estudiantes, el 10 % prefiere la música al deporte. ¿Cuántos estudiantes prefieren la música?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Un par de zapatos cuesta $22.000 y tiene un descuento del 5 %. ¿Cuánto dinero se ahorra?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "En un pueblo de 40 familias, 28 tienen carro. ¿Qué porcentaje de las familias tiene carro?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Después de un descuento del 20 %, una chaqueta cuesta $362.400. ¿Cuál era su precio antes del descuento?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Una tienda rebaja un 20 % a un morral que cuesta $1.660.000, y luego otro 10 % sobre el nuevo precio. ¿Cuál es el precio final?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "In a survey of 250 students, 10% prefer music to sport. How many students prefer music?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "A pair of shoes costs $22,000 and has a 5% discount. How much money is saved?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "In a town of 40 families, 28 have a car. What percentage of the families have a car?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "After a 20% discount, a jacket costs $362,400. What was its price before the discount?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A shop takes 20% off a backpack that costs $1,660,000, and then a further 10% off the new price. What is the final price?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "En una encuesta a 250 estudiantes, el 10 % prefiere la música al deporte. ¿Cuántos estudiantes prefieren la música?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Un par de zapatos cuesta $22.000 y tiene un descuento del 5 %. ¿Cuánto dinero se ahorra?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "En un pueblo de 40 familias, 28 tienen carro. ¿Qué porcentaje de las familias tiene carro?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Después de un descuento del 20 %, una chaqueta cuesta $362.400. ¿Cuál era su precio antes del descuento?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "proportionality.percent-problems",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Una tienda rebaja un 20 % a un morral que cuesta $1.660.000, y luego otro 10 % sobre el nuevo precio. ¿Cuál es el precio final?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "1 vara = 3 Castilian feet = 4 cuartas = 36 Castilian inches. How many Castilian feet are 15 varas?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Convert 2 varas to metres, using 1 vara = 0.8359 m.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "In the old Castilian system, 1 Castilian foot = 0.2786 m. How many metres are 30 Castilian feet?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Two towns are 5 leguas apart. Using 1 legua = 5000 varas and 1 vara = 0.8359 m, how far apart are they in kilometres?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Convert 10 leguas and 4926 varas to kilometres, knowing that 1 legua = 5000 varas and 1 vara = 0.8359 m.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "1 vara = 3 pies = 4 cuartas = 36 pulgadas. ¿Cuántos pies hay en 15 varas?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Convierte 2 varas a metros, sabiendo que 1 vara = 0,8359 m.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "En el antiguo sistema de Castilla, 1 pie = 0,2786 m. ¿Cuántos metros son 30 pies?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Dos pueblos están a 5 leguas de distancia. Con 1 legua = 5000 varas y 1 vara = 0,8359 m, ¿a cuántos kilómetros están?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Convierte 10 leguas y 4926 varas a kilómetros, sabiendo que 1 legua = 5000 varas y 1 vara = 0,8359 m.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "1 vara = 3 Castilian feet = 4 cuartas = 36 Castilian inches. How many Castilian feet are 15 varas?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Convert 2 varas to metres, using 1 vara = 0.8359 m.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "In the old Castilian system, 1 Castilian foot = 0.2786 m. How many metres are 30 Castilian feet?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Two towns are 5 leguas apart. Using 1 legua = 5000 varas and 1 vara = 0.8359 m, how far apart are they in kilometres?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Convert 10 leguas and 4926 varas to kilometres, knowing that 1 legua = 5000 varas and 1 vara = 0.8359 m.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "1 vara = 3 pies = 4 cuartas = 36 pulgadas. ¿Cuántos pies hay en 15 varas?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Convierte 2 varas a metros, sabiendo que 1 vara = 0,8359 m.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "En el antiguo sistema de Castilla, 1 pie = 0,2786 m. ¿Cuántos metros son 30 pies?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Dos pueblos están a 5 leguas de distancia. Con 1 legua = 5000 varas y 1 vara = 0,8359 m, ¿a cuántos kilómetros están?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Convierte 10 leguas y 4926 varas a kilómetros, sabiendo que 1 legua = 5000 varas y 1 vara = 0,8359 m.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "1 vara = 3 Castilian feet = 4 cuartas = 36 Castilian inches. How many Castilian feet are 15 varas?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Convert 2 varas to metres, using 1 vara = 0.8359 m.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "In the old Castilian system, 1 Castilian foot = 0.2786 m. How many metres are 30 Castilian feet?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Two towns are 5 leguas apart. Using 1 legua = 5000 varas and 1 vara = 0.8359 m, how far apart are they in kilometres?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Convert 10 leguas and 4926 varas to kilometres, knowing that 1 legua = 5000 varas and 1 vara = 0.8359 m.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "1 vara = 3 pies = 4 cuartas = 36 pulgadas. ¿Cuántos pies hay en 15 varas?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Convierte 2 varas a metros, sabiendo que 1 vara = 0,8359 m.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "En el antiguo sistema de Castilla, 1 pie = 0,2786 m. ¿Cuántos metros son 30 pies?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Dos pueblos están a 5 leguas de distancia. Con 1 legua = 5000 varas y 1 vara = 0,8359 m, ¿a cuántos kilómetros están?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "measurement.castilla-length",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Convierte 10 leguas y 4926 varas a kilómetros, sabiendo que 1 legua = 5000 varas y 1 vara = 0,8359 m.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.variable-types",
       "format": "multi-select",
       "locale": "en",
       "level": "0",
-      "prompt": "Which of these numbers are elements of A = {x | x is an even number, 5 < x < 17}? Select all that apply.",
-      "tries": 2,
-      "steps": 5
-    },
-    {
-      "id": "sets.comprehension-to-extension",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Which of these numbers are elements of A = {x | x is an odd number, 78 ≤ x ≤ 86}? Select all that apply.",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.comprehension-to-extension",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Select the numbers that are in the set A = {x | x is a multiple of 13, 63 ≤ x ≤ 91}.",
-      "tries": 2,
-      "steps": 5
-    },
-    {
-      "id": "sets.comprehension-to-extension",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuáles de estos números son elementos de A = {x | x es un número par, 5 < x < 17}? Elige todos los que correspondan.",
-      "tries": 2,
-      "steps": 5
-    },
-    {
-      "id": "sets.comprehension-to-extension",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Cuáles de estos números son elementos de A = {x | x es un número impar, 78 ≤ x ≤ 86}? Elige todos los que correspondan.",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.comprehension-to-extension",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Selecciona los números que están en el conjunto A = {x | x es múltiplo de 13, 63 ≤ x ≤ 91}.",
-      "tries": 2,
-      "steps": 5
-    },
-    {
-      "id": "sets.cardinality",
-      "format": "match",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Classify each set as empty, unit, finite or infinite.",
-      "tries": 2,
-      "steps": 8
-    },
-    {
-      "id": "sets.cardinality",
-      "format": "match",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Classify each set as empty, unit, finite or infinite.",
-      "tries": 2,
-      "steps": 8
-    },
-    {
-      "id": "sets.cardinality",
-      "format": "match",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Pair each set with the kind of set it is, by its number of elements.",
-      "tries": 2,
-      "steps": 8
-    },
-    {
-      "id": "sets.cardinality",
-      "format": "match",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Clasifica cada conjunto como vacío, unitario, finito o infinito.",
-      "tries": 2,
-      "steps": 8
-    },
-    {
-      "id": "sets.cardinality",
-      "format": "match",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Clasifica cada conjunto como vacío, unitario, finito o infinito.",
-      "tries": 2,
-      "steps": 8
-    },
-    {
-      "id": "sets.cardinality",
-      "format": "match",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Relaciona cada conjunto con la clase a la que pertenece según su número de elementos.",
-      "tries": 2,
-      "steps": 8
-    },
-    {
-      "id": "sets.cardinality",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Select every set that has infinitely many elements.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "sets.cardinality",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Which of these sets are infinite? Select all that apply.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "sets.cardinality",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Tick every one of the infinite sets.",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.cardinality",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Selecciona cada conjunto que tiene infinitos elementos.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "sets.cardinality",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Cuáles de estos conjuntos son infinitos? Elige todos los que correspondan.",
-      "tries": 2,
-      "steps": 3
-    },
-    {
-      "id": "sets.cardinality",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Marca todos los conjuntos infinitos.",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.membership",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Which of these statements are true? Select all that apply.",
-      "tries": 2,
-      "steps": 8
-    },
-    {
-      "id": "sets.membership",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Which of these statements are true? Select all that apply.",
-      "tries": 2,
-      "steps": 9
-    },
-    {
-      "id": "sets.membership",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Which of these statements are true? Select all that apply.",
-      "tries": 2,
-      "steps": 11
-    },
-    {
-      "id": "sets.membership",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuáles de estas afirmaciones son verdaderas? Elige todas las que correspondan.",
-      "tries": 2,
-      "steps": 8
-    },
-    {
-      "id": "sets.membership",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Cuáles de estas afirmaciones son verdaderas? Elige todas las que correspondan.",
-      "tries": 2,
-      "steps": 9
-    },
-    {
-      "id": "sets.membership",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuáles de estas afirmaciones son verdaderas? Elige todas las que correspondan.",
-      "tries": 2,
-      "steps": 11
-    },
-    {
-      "id": "sets.inclusion",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Look at the sets and select the true statements.",
-      "tries": 2,
-      "steps": 8
-    },
-    {
-      "id": "sets.inclusion",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Which of these statements are true? Select all that apply.",
-      "tries": 2,
-      "steps": 9
-    },
-    {
-      "id": "sets.inclusion",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Look at the sets and select the true statements.",
+      "prompt": "Select the variables that describe a quality or category.",
       "tries": 2,
       "steps": 10
     },
     {
-      "id": "sets.inclusion",
+      "id": "statistics.variable-types",
       "format": "multi-select",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Observa los conjuntos y selecciona las afirmaciones verdaderas.",
-      "tries": 2,
-      "steps": 8
-    },
-    {
-      "id": "sets.inclusion",
-      "format": "multi-select",
-      "locale": "es",
+      "locale": "en",
       "level": "1",
-      "prompt": "¿Cuáles de estas afirmaciones son verdaderas? Elige todas las que correspondan.",
+      "prompt": "Which of these variables are qualitative ordinal? Select all that apply.",
       "tries": 2,
-      "steps": 9
+      "steps": 11
     },
     {
-      "id": "sets.inclusion",
+      "id": "statistics.variable-types",
       "format": "multi-select",
-      "locale": "es",
+      "locale": "en",
       "level": "2",
-      "prompt": "Observa los conjuntos y selecciona las afirmaciones verdaderas.",
+      "prompt": "Which of these variables are qualitative nominal? Select all that apply.",
       "tries": 2,
       "steps": 10
     },
     {
-      "id": "sets.operations",
+      "id": "statistics.variable-types",
+      "format": "multi-select",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Selecciona las variables que describen una cualidad o categoría.",
+      "tries": 2,
+      "steps": 10
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "multi-select",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Cuáles de estas variables son cualitativas ordinales? Elige todas las que correspondan.",
+      "tries": 2,
+      "steps": 11
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "multi-select",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuáles de estas variables son cualitativas nominales? Elige todas las que correspondan.",
+      "tries": 2,
+      "steps": 10
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "match",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A survey records these variables. Pair each one with its kind.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "match",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Match each variable with its kind.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "match",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Match each variable with its kind.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "match",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Una encuesta registra estas variables. Relaciona cada una con su tipo.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "match",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Une cada variable con su tipo.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "statistics.variable-types",
+      "format": "match",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Une cada variable con su tipo.",
+      "tries": 2,
+      "steps": 9
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "What is the value of this sum?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Replace i by each whole number from the lower to the upper limit and add the results:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Evaluate the sum:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "What is the value of this sum?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "What is the value of this sum?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuál es el valor de esta sumatoria?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Reemplaza i por cada número entero desde el límite inferior hasta el superior y suma los resultados:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Calcula la sumatoria:",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Cuál es el valor de esta sumatoria?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Cuál es el valor de esta sumatoria?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
       "format": "choice",
       "locale": "en",
       "level": "0",
-      "prompt": "Find A ∪ B.",
+      "prompt": "What is the value of this sum?",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Replace i by each whole number from the lower to the upper limit and add the results:",
       "tries": 3,
-      "steps": 2
+      "steps": 3
     },
     {
-      "id": "sets.operations",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "With the sets shown, what is A − B?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "sets.operations",
+      "id": "statistics.summation",
       "format": "choice",
       "locale": "en",
       "level": "2",
-      "prompt": "With the sets shown, what is B′?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "sets.operations",
-      "format": "choice",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Which set is B − (A ∪ C)?",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "sets.operations",
-      "format": "choice",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Which set is A Δ B?",
+      "prompt": "Evaluate the sum:",
       "tries": 3,
-      "steps": 2
+      "steps": 3
     },
     {
-      "id": "sets.operations",
+      "id": "statistics.summation",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "What is the value of this sum?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "What is the value of this sum?",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
       "format": "choice",
       "locale": "es",
       "level": "0",
-      "prompt": "Halla A ∪ B.",
+      "prompt": "¿Cuál es el valor de esta sumatoria?",
+      "tries": 4,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Reemplaza i por cada número entero desde el límite inferior hasta el superior y suma los resultados:",
       "tries": 3,
-      "steps": 2
+      "steps": 3
     },
     {
-      "id": "sets.operations",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Con los conjuntos dados, ¿cuál es A − B?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "sets.operations",
+      "id": "statistics.summation",
       "format": "choice",
       "locale": "es",
       "level": "2",
-      "prompt": "Con los conjuntos dados, ¿cuál es B′?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "sets.operations",
-      "format": "choice",
-      "locale": "es",
-      "level": "3",
-      "prompt": "¿Qué conjunto es B − (A ∪ C)?",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "sets.operations",
-      "format": "choice",
-      "locale": "es",
-      "level": "4",
-      "prompt": "¿Qué conjunto es A Δ B?",
+      "prompt": "Calcula la sumatoria:",
       "tries": 3,
-      "steps": 2
+      "steps": 3
     },
     {
-      "id": "sets.operations",
-      "format": "true-false",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Find A ∪ B.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "sets.operations",
-      "format": "true-false",
-      "locale": "en",
-      "level": "1",
-      "prompt": "With the sets shown, what is A − B?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "sets.operations",
-      "format": "true-false",
-      "locale": "en",
-      "level": "2",
-      "prompt": "With the sets shown, what is B′?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "sets.operations",
-      "format": "true-false",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Which set is B − (A ∪ C)?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "sets.operations",
-      "format": "true-false",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Which set is A Δ B?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "sets.operations",
-      "format": "true-false",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Halla A ∪ B.",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "sets.operations",
-      "format": "true-false",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Con los conjuntos dados, ¿cuál es A − B?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "sets.operations",
-      "format": "true-false",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Con los conjuntos dados, ¿cuál es B′?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "sets.operations",
-      "format": "true-false",
-      "locale": "es",
-      "level": "3",
-      "prompt": "¿Qué conjunto es B − (A ∪ C)?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "sets.operations",
-      "format": "true-false",
-      "locale": "es",
-      "level": "4",
-      "prompt": "¿Qué conjunto es A Δ B?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "sets.operations",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Tick every element of A ∪ B.",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.operations",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Tick every element of A − B.",
-      "tries": 2,
-      "steps": 5
-    },
-    {
-      "id": "sets.operations",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Tick every element of B′.",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.operations",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Select the numbers that are in B − (A ∪ C).",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.operations",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "4",
-      "prompt": "Select the numbers that are in A Δ B.",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.operations",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Marca todos los elementos de A ∪ B.",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.operations",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Marca todos los elementos de A − B.",
-      "tries": 2,
-      "steps": 5
-    },
-    {
-      "id": "sets.operations",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Marca todos los elementos de B′.",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.operations",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "3",
-      "prompt": "Selecciona los números que están en B − (A ∪ C).",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.operations",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "4",
-      "prompt": "Selecciona los números que están en A Δ B.",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.venn-problems",
-      "format": "open",
-      "locale": "en",
-      "level": "0",
-      "prompt": "In a group of 25 students, 17 play football, 7 play basketball and 4 play both sports. How many play only basketball?",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.venn-problems",
-      "format": "open",
-      "locale": "en",
-      "level": "1",
-      "prompt": "In a survey of 72 families, 48 have a dog, 48 have a cat and 25 have both. How many families have at least one of the two pets?",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.venn-problems",
-      "format": "open",
-      "locale": "en",
-      "level": "2",
-      "prompt": "In a survey of 124 families, 39 have a dog, 68 have a cat and 27 have neither. How many families have both a dog and a cat?",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.venn-problems",
-      "format": "open",
-      "locale": "en",
-      "level": "3",
-      "prompt": "Of the 55 students of a language school, 25 study English, 29 French and 28 Portuguese; 14 study English and French, 7 English and Portuguese, 15 French and Portuguese, and 5 study all three. How many study none of the three languages?",
-      "tries": 2,
-      "steps": 5
-    },
-    {
-      "id": "sets.venn-problems",
-      "format": "open",
-      "locale": "en",
-      "level": "4",
-      "prompt": "In a survey of 88 families, 42 have a dog, 45 a cat and 51 a bird; 21 have a dog and a cat, 21 a dog and a bird, 23 a cat and a bird, and 12 have all three. How many families have exactly two of the three pets?",
-      "tries": 2,
-      "steps": 5
-    },
-    {
-      "id": "sets.venn-problems",
-      "format": "open",
-      "locale": "es",
-      "level": "0",
-      "prompt": "En un grupo de 25 estudiantes, 17 juegan fútbol, 7 juegan baloncesto y 4 juegan ambos deportes. ¿Cuántos juegan solo baloncesto?",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.venn-problems",
-      "format": "open",
-      "locale": "es",
-      "level": "1",
-      "prompt": "En una encuesta a 72 familias, 48 tienen perro, 48 tienen gato y 25 tienen ambos. ¿Cuántas familias tienen al menos una de las dos mascotas?",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.venn-problems",
-      "format": "open",
-      "locale": "es",
-      "level": "2",
-      "prompt": "En una encuesta a 124 familias, 39 tienen perro, 68 tienen gato y 27 no tienen ninguno de los dos. ¿Cuántas familias tienen perro y gato?",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.venn-problems",
-      "format": "open",
-      "locale": "es",
-      "level": "3",
-      "prompt": "De los 55 estudiantes de un instituto de idiomas, 25 estudian inglés, 29 francés y 28 portugués; 14 estudian inglés y francés, 7 inglés y portugués, 15 francés y portugués, y 5 estudian los tres. ¿Cuántos no estudian ninguno de los tres idiomas?",
-      "tries": 2,
-      "steps": 5
-    },
-    {
-      "id": "sets.venn-problems",
-      "format": "open",
-      "locale": "es",
-      "level": "4",
-      "prompt": "En una encuesta a 88 familias, 42 tienen perro, 45 gato y 51 pájaro; 21 tienen perro y gato, 21 perro y pájaro, 23 gato y pájaro, y 12 tienen los tres. ¿Cuántas familias tienen exactamente dos de las tres mascotas?",
-      "tries": 2,
-      "steps": 5
-    },
-    {
-      "id": "sets.venn-problems",
+      "id": "statistics.summation",
       "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "In a group of 25 students, 17 play football, 7 play basketball and 4 play both sports. How many play only basketball?",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.venn-problems",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "In a survey of 72 families, 48 have a dog, 48 have a cat and 25 have both. How many families have at least one of the two pets?",
-      "tries": 1,
-      "steps": 4
-    },
-    {
-      "id": "sets.venn-problems",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "In a survey of 124 families, 39 have a dog, 68 have a cat and 27 have neither. How many families have both a dog and a cat?",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.venn-problems",
-      "format": "choice",
-      "locale": "en",
+      "locale": "es",
       "level": "3",
-      "prompt": "Of the 55 students of a language school, 25 study English, 29 French and 28 Portuguese; 14 study English and French, 7 English and Portuguese, 15 French and Portuguese, and 5 study all three. How many study none of the three languages?",
+      "prompt": "¿Cuál es el valor de esta sumatoria?",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "statistics.summation",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Cuál es el valor de esta sumatoria?",
       "tries": 4,
-      "steps": 5
+      "steps": 3
     },
     {
-      "id": "sets.venn-problems",
-      "format": "choice",
-      "locale": "en",
-      "level": "4",
-      "prompt": "In a survey of 88 families, 42 have a dog, 45 a cat and 51 a bird; 21 have a dog and a cat, 21 a dog and a bird, 23 a cat and a bird, and 12 have all three. How many families have exactly two of the three pets?",
-      "tries": 4,
-      "steps": 5
-    },
-    {
-      "id": "sets.venn-problems",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "En un grupo de 25 estudiantes, 17 juegan fútbol, 7 juegan baloncesto y 4 juegan ambos deportes. ¿Cuántos juegan solo baloncesto?",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.venn-problems",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "En una encuesta a 72 familias, 48 tienen perro, 48 tienen gato y 25 tienen ambos. ¿Cuántas familias tienen al menos una de las dos mascotas?",
-      "tries": 1,
-      "steps": 4
-    },
-    {
-      "id": "sets.venn-problems",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "En una encuesta a 124 familias, 39 tienen perro, 68 tienen gato y 27 no tienen ninguno de los dos. ¿Cuántas familias tienen perro y gato?",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "sets.venn-problems",
-      "format": "choice",
-      "locale": "es",
-      "level": "3",
-      "prompt": "De los 55 estudiantes de un instituto de idiomas, 25 estudian inglés, 29 francés y 28 portugués; 14 estudian inglés y francés, 7 inglés y portugués, 15 francés y portugués, y 5 estudian los tres. ¿Cuántos no estudian ninguno de los tres idiomas?",
-      "tries": 4,
-      "steps": 5
-    },
-    {
-      "id": "sets.venn-problems",
-      "format": "choice",
-      "locale": "es",
-      "level": "4",
-      "prompt": "En una encuesta a 88 familias, 42 tienen perro, 45 gato y 51 pájaro; 21 tienen perro y gato, 21 perro y pájaro, 23 gato y pájaro, y 12 tienen los tres. ¿Cuántas familias tienen exactamente dos de las tres mascotas?",
-      "tries": 4,
-      "steps": 5
-    },
-    {
-      "id": "sets.venn-problems",
+      "id": "statistics.summation",
       "format": "true-false",
       "locale": "en",
       "level": "0",
-      "prompt": "In a group of 25 students, 17 play football, 7 play basketball and 4 play both sports. How many play only basketball?",
-      "tries": 1,
-      "steps": 4
+      "prompt": "What is the value of this sum?",
+      "tries": 2,
+      "steps": 3
     },
     {
-      "id": "sets.venn-problems",
+      "id": "statistics.summation",
       "format": "true-false",
       "locale": "en",
       "level": "1",
-      "prompt": "In a survey of 72 families, 48 have a dog, 48 have a cat and 25 have both. How many families have at least one of the two pets?",
-      "tries": 2,
-      "steps": 4
+      "prompt": "Replace i by each whole number from the lower to the upper limit and add the results:",
+      "tries": 1,
+      "steps": 3
     },
     {
-      "id": "sets.venn-problems",
+      "id": "statistics.summation",
       "format": "true-false",
       "locale": "en",
       "level": "2",
-      "prompt": "In a survey of 124 families, 39 have a dog, 68 have a cat and 27 have neither. How many families have both a dog and a cat?",
-      "tries": 1,
-      "steps": 4
+      "prompt": "Evaluate the sum:",
+      "tries": 2,
+      "steps": 3
     },
     {
-      "id": "sets.venn-problems",
+      "id": "statistics.summation",
       "format": "true-false",
       "locale": "en",
       "level": "3",
-      "prompt": "Of the 55 students of a language school, 25 study English, 29 French and 28 Portuguese; 14 study English and French, 7 English and Portuguese, 15 French and Portuguese, and 5 study all three. How many study none of the three languages?",
-      "tries": 2,
-      "steps": 5
+      "prompt": "What is the value of this sum?",
+      "tries": 1,
+      "steps": 3
     },
     {
-      "id": "sets.venn-problems",
+      "id": "statistics.summation",
       "format": "true-false",
       "locale": "en",
       "level": "4",
-      "prompt": "In a survey of 88 families, 42 have a dog, 45 a cat and 51 a bird; 21 have a dog and a cat, 21 a dog and a bird, 23 a cat and a bird, and 12 have all three. How many families have exactly two of the three pets?",
-      "tries": 1,
-      "steps": 5
+      "prompt": "What is the value of this sum?",
+      "tries": 2,
+      "steps": 3
     },
     {
-      "id": "sets.venn-problems",
+      "id": "statistics.summation",
       "format": "true-false",
       "locale": "es",
       "level": "0",
-      "prompt": "En un grupo de 25 estudiantes, 17 juegan fútbol, 7 juegan baloncesto y 4 juegan ambos deportes. ¿Cuántos juegan solo baloncesto?",
-      "tries": 1,
-      "steps": 4
+      "prompt": "¿Cuál es el valor de esta sumatoria?",
+      "tries": 2,
+      "steps": 3
     },
     {
-      "id": "sets.venn-problems",
+      "id": "statistics.summation",
       "format": "true-false",
       "locale": "es",
       "level": "1",
-      "prompt": "En una encuesta a 72 familias, 48 tienen perro, 48 tienen gato y 25 tienen ambos. ¿Cuántas familias tienen al menos una de las dos mascotas?",
-      "tries": 2,
-      "steps": 4
+      "prompt": "Reemplaza i por cada número entero desde el límite inferior hasta el superior y suma los resultados:",
+      "tries": 1,
+      "steps": 3
     },
     {
-      "id": "sets.venn-problems",
+      "id": "statistics.summation",
       "format": "true-false",
       "locale": "es",
       "level": "2",
-      "prompt": "En una encuesta a 124 familias, 39 tienen perro, 68 tienen gato y 27 no tienen ninguno de los dos. ¿Cuántas familias tienen perro y gato?",
-      "tries": 1,
-      "steps": 4
+      "prompt": "Calcula la sumatoria:",
+      "tries": 2,
+      "steps": 3
     },
     {
-      "id": "sets.venn-problems",
+      "id": "statistics.summation",
       "format": "true-false",
       "locale": "es",
       "level": "3",
-      "prompt": "De los 55 estudiantes de un instituto de idiomas, 25 estudian inglés, 29 francés y 28 portugués; 14 estudian inglés y francés, 7 inglés y portugués, 15 francés y portugués, y 5 estudian los tres. ¿Cuántos no estudian ninguno de los tres idiomas?",
-      "tries": 2,
-      "steps": 5
+      "prompt": "¿Cuál es el valor de esta sumatoria?",
+      "tries": 1,
+      "steps": 3
     },
     {
-      "id": "sets.venn-problems",
+      "id": "statistics.summation",
       "format": "true-false",
       "locale": "es",
       "level": "4",
-      "prompt": "En una encuesta a 88 familias, 42 tienen perro, 45 gato y 51 pájaro; 21 tienen perro y gato, 21 perro y pájaro, 23 gato y pájaro, y 12 tienen los tres. ¿Cuántas familias tienen exactamente dos de las tres mascotas?",
-      "tries": 1,
-      "steps": 5
-    },
-    {
-      "id": "fractions.proper-improper",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Tick every improper fraction.",
+      "prompt": "¿Cuál es el valor de esta sumatoria?",
       "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "fractions.proper-improper",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Which of these fractions are improper? Select all that apply.",
-      "tries": 2,
-      "steps": 5
-    },
-    {
-      "id": "fractions.proper-improper",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Select all the proper fractions in the list.",
-      "tries": 2,
-      "steps": 5
-    },
-    {
-      "id": "fractions.proper-improper",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Marca todas las fracciones impropias.",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "fractions.proper-improper",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Cuáles de estas fracciones son impropias? Elige todas las que correspondan.",
-      "tries": 2,
-      "steps": 5
-    },
-    {
-      "id": "fractions.proper-improper",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Selecciona todas las fracciones propias de la lista.",
-      "tries": 2,
-      "steps": 5
-    },
-    {
-      "id": "fractions.proper-improper",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Only one of these fractions is improper. Which one?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.proper-improper",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Which of these fractions is improper?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.proper-improper",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Which of these fractions is proper?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.proper-improper",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Solo una de estas fracciones es impropia. ¿Cuál es?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.proper-improper",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Cuál de estas fracciones es impropia?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.proper-improper",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuál de estas fracciones es propia?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.proper-improper",
-      "format": "true-false",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Only one of these fractions is improper. Which one?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.proper-improper",
-      "format": "true-false",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Which of these fractions is improper?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "fractions.proper-improper",
-      "format": "true-false",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Which of these fractions is proper?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.proper-improper",
-      "format": "true-false",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Solo una de estas fracciones es impropia. ¿Cuál es?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.proper-improper",
-      "format": "true-false",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Cuál de estas fracciones es impropia?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "fractions.proper-improper",
-      "format": "true-false",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuál de estas fracciones es propia?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.like-unlike",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Select every fraction homogeneous with the given fraction.",
-      "tries": 2,
-      "steps": 5
-    },
-    {
-      "id": "fractions.like-unlike",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Select every fraction homogeneous with the given fraction.",
-      "tries": 2,
-      "steps": 5
-    },
-    {
-      "id": "fractions.like-unlike",
-      "format": "multi-select",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Select every fraction homogeneous with the given fraction.",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "fractions.like-unlike",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "0",
-      "prompt": "Selecciona todas las fracciones que son homogéneas con la fracción dada.",
-      "tries": 2,
-      "steps": 5
-    },
-    {
-      "id": "fractions.like-unlike",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "1",
-      "prompt": "Selecciona todas las fracciones que son homogéneas con la fracción dada.",
-      "tries": 2,
-      "steps": 5
-    },
-    {
-      "id": "fractions.like-unlike",
-      "format": "multi-select",
-      "locale": "es",
-      "level": "2",
-      "prompt": "Selecciona todas las fracciones que son homogéneas con la fracción dada.",
-      "tries": 2,
-      "steps": 4
-    },
-    {
-      "id": "fractions.like-unlike",
-      "format": "choice",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Which of these fractions is like (homogeneous) with the fraction shown?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.like-unlike",
-      "format": "choice",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Which of these fractions is like (homogeneous) with the fraction shown?",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "fractions.like-unlike",
-      "format": "choice",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Which of these fractions is like (homogeneous) with the fraction shown?",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "fractions.like-unlike",
-      "format": "choice",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuál de estas fracciones es homogénea con la fracción dada?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.like-unlike",
-      "format": "choice",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Cuál de estas fracciones es homogénea con la fracción dada?",
-      "tries": 4,
-      "steps": 2
-    },
-    {
-      "id": "fractions.like-unlike",
-      "format": "choice",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuál de estas fracciones es homogénea con la fracción dada?",
-      "tries": 3,
-      "steps": 2
-    },
-    {
-      "id": "fractions.like-unlike",
-      "format": "true-false",
-      "locale": "en",
-      "level": "0",
-      "prompt": "Which of these fractions is like (homogeneous) with the fraction shown?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "fractions.like-unlike",
-      "format": "true-false",
-      "locale": "en",
-      "level": "1",
-      "prompt": "Which of these fractions is like (homogeneous) with the fraction shown?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.like-unlike",
-      "format": "true-false",
-      "locale": "en",
-      "level": "2",
-      "prompt": "Which of these fractions is like (homogeneous) with the fraction shown?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "fractions.like-unlike",
-      "format": "true-false",
-      "locale": "es",
-      "level": "0",
-      "prompt": "¿Cuál de estas fracciones es homogénea con la fracción dada?",
-      "tries": 1,
-      "steps": 2
-    },
-    {
-      "id": "fractions.like-unlike",
-      "format": "true-false",
-      "locale": "es",
-      "level": "1",
-      "prompt": "¿Cuál de estas fracciones es homogénea con la fracción dada?",
-      "tries": 2,
-      "steps": 2
-    },
-    {
-      "id": "fractions.like-unlike",
-      "format": "true-false",
-      "locale": "es",
-      "level": "2",
-      "prompt": "¿Cuál de estas fracciones es homogénea con la fracción dada?",
-      "tries": 1,
-      "steps": 2
+      "steps": 3
     }
   ],
   "scope": {
     "all": false,
-    "reason": "9 exercise(s) changed or new since 9dd6054",
-    "base": "9dd605451b2a7e3c149813bc67316c6c58c38ca8",
+    "reason": "6 exercise(s) changed or new since 401a67c",
+    "base": "401a67c8ffdf5b26800c37d4a5122ac5d4ea7dac",
     "check": [
-      "fractions.like-unlike",
-      "fractions.proper-improper",
-      "sets.cardinality",
-      "sets.comprehension-to-extension",
-      "sets.extension-to-comprehension",
-      "sets.inclusion",
-      "sets.membership",
-      "sets.operations",
-      "sets.venn-problems"
+      "decimals.word-problems",
+      "decimals.words-to-number",
+      "measurement.castilla-length",
+      "proportionality.percent-problems",
+      "statistics.summation",
+      "statistics.variable-types"
     ],
     "skipped": [
       "numeration.roman-to-arabic",
@@ -1374,6 +1479,13 @@
       "numeration.binary-to-decimal",
       "numeration.decimal-to-binary",
       "numeration.base-to-decimal",
+      "sets.extension-to-comprehension",
+      "sets.comprehension-to-extension",
+      "sets.cardinality",
+      "sets.membership",
+      "sets.inclusion",
+      "sets.operations",
+      "sets.venn-problems",
       "integers.add-subtract",
       "integers.multiply-divide",
       "integers.order-of-operations",
@@ -1395,6 +1507,8 @@
       "fractions.simplify",
       "fractions.compare",
       "fractions.mixed-numbers",
+      "fractions.proper-improper",
+      "fractions.like-unlike",
       "fractions.add-subtract",
       "fractions.multiply",
       "fractions.divide",
