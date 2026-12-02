@@ -1,0 +1,4691 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L0/golden/1/open",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.words.3",
+      "params": {
+        "name": "P",
+        "image": "P′",
+        "h": 3,
+        "hdir": "right",
+        "vv": 1,
+        "vdir": "down"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.point",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 4
+          },
+          "label": "P",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "words",
+      "point": [
+        6,
+        4
+      ],
+      "vector": [
+        3,
+        -1
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.words"
+        },
+        "math": "\\vec{v}=(3,\\,-1)"
+      },
+      {
+        "message": {
+          "key": "tr.step.add",
+          "params": {
+            "image": "P′"
+          }
+        },
+        "math": "(6,\\,4)+(3,\\,-1)=(9,\\,3)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 9,
+              "den": 1
+            },
+            "display": "9",
+            "math": "9",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3,
+              "den": 1
+            },
+            "display": "3",
+            "math": "3",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tr.words"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L0/golden/2/open",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.words.2",
+      "params": {
+        "name": "P",
+        "image": "P′",
+        "h": 1,
+        "hdir": "right",
+        "vv": 4,
+        "vdir": "down"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.point",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 4
+          },
+          "label": "P",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "words",
+      "point": [
+        6,
+        4
+      ],
+      "vector": [
+        1,
+        -4
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.words"
+        },
+        "math": "\\vec{v}=(1,\\,-4)"
+      },
+      {
+        "message": {
+          "key": "tr.step.add",
+          "params": {
+            "image": "P′"
+          }
+        },
+        "math": "(6,\\,4)+(1,\\,-4)=(7,\\,0)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 7,
+              "den": 1
+            },
+            "display": "7",
+            "math": "7",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tr.words"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L0/golden/3/open",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.words.3",
+      "params": {
+        "name": "P",
+        "image": "P′",
+        "h": 1,
+        "hdir": "right",
+        "vv": 4,
+        "vdir": "up"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.point",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 7,
+            "y": 2
+          },
+          "label": "P",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "words",
+      "point": [
+        7,
+        2
+      ],
+      "vector": [
+        1,
+        4
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.words"
+        },
+        "math": "\\vec{v}=(1,\\,4)"
+      },
+      {
+        "message": {
+          "key": "tr.step.add",
+          "params": {
+            "image": "P′"
+          }
+        },
+        "math": "(7,\\,2)+(1,\\,4)=(8,\\,6)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 8,
+              "den": 1
+            },
+            "display": "8",
+            "math": "8",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 6,
+              "den": 1
+            },
+            "display": "6",
+            "math": "6",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tr.words"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L1/golden/1/open",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.vector.1",
+      "params": {
+        "name": "A",
+        "image": "A′"
+      }
+    },
+    "math": "\\vec{v}=(-6,\\,-4)",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": -2,
+              "y": 4
+            },
+            {
+              "x": -3,
+              "y": 1
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -2,
+            "y": 4
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -3,
+            "y": 1
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.73,
+            "y": 0.56
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -2.14,
+            "y": 4.84
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -3.68,
+            "y": 0.49
+          },
+          "text": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "vector",
+      "point": [
+        0,
+        1
+      ],
+      "vector": [
+        -6,
+        -4
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.add",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "(0,\\,1)+(-6,\\,-4)=(-6,\\,-3)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -6,
+              "den": 1
+            },
+            "display": "−6",
+            "math": "-6",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -3,
+              "den": 1
+            },
+            "display": "−3",
+            "math": "-3",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tr.vector"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L1/golden/2/open",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.vector.2",
+      "params": {
+        "name": "A",
+        "image": "A′"
+      }
+    },
+    "math": "\\vec{v}=(4,\\,-1)",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -1,
+              "y": 0
+            },
+            {
+              "x": -3,
+              "y": 3
+            },
+            {
+              "x": -4,
+              "y": -1
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -1,
+            "y": 0
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -3,
+            "y": 3
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": -1
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.21,
+            "y": -0.32
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -3.12,
+            "y": 3.84
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4.53,
+            "y": -1.66
+          },
+          "text": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "vector",
+      "point": [
+        -1,
+        0
+      ],
+      "vector": [
+        4,
+        -1
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.add",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "(-1,\\,0)+(4,\\,-1)=(3,\\,-1)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3,
+              "den": 1
+            },
+            "display": "3",
+            "math": "3",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -1,
+              "den": 1
+            },
+            "display": "−1",
+            "math": "-1",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tr.vector"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L1/golden/3/open",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.vector.1",
+      "params": {
+        "name": "B",
+        "image": "B′"
+      }
+    },
+    "math": "\\vec{v}=(-4,\\,4)",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.shape",
+        "params": {
+          "name": "B"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -2,
+              "y": 4
+            },
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 0,
+              "y": 4
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -2,
+            "y": 4
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 4
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -2.6,
+            "y": 4.6
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.21,
+            "y": -0.82
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.38,
+            "y": 4.76
+          },
+          "text": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "vector",
+      "point": [
+        0,
+        0
+      ],
+      "vector": [
+        -4,
+        4
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.add",
+          "params": {
+            "image": "B′"
+          }
+        },
+        "math": "(0,\\,0)+(-4,\\,4)=(-4,\\,4)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -4,
+              "den": 1
+            },
+            "display": "−4",
+            "math": "-4",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 4,
+              "den": 1
+            },
+            "display": "4",
+            "math": "4",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tr.vector"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L2/golden/1/open",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.arrow.2",
+      "params": {
+        "name": "A",
+        "image": "A′"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.arrow",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -2,
+              "y": -1
+            },
+            {
+              "x": -4,
+              "y": 2
+            },
+            {
+              "x": -5,
+              "y": 0
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -2,
+            "y": -1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": 2
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -5,
+            "y": 0
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.34,
+            "y": -1.53
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4.17,
+            "y": 2.83
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.82,
+            "y": -0.21
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "arrow",
+          "from": {
+            "x": -4,
+            "y": -1
+          },
+          "to": {
+            "x": 2,
+            "y": 3
+          },
+          "role": "vector"
+        }
+      ]
+    },
+    "params": {
+      "kind": "arrow",
+      "point": [
+        -2,
+        -1
+      ],
+      "vector": [
+        6,
+        4
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.arrow"
+        },
+        "math": "\\vec{v}=(6,\\,4)"
+      },
+      {
+        "message": {
+          "key": "tr.step.add",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "(-2,\\,-1)+(6,\\,4)=(4,\\,3)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 4,
+              "den": 1
+            },
+            "display": "4",
+            "math": "4",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3,
+              "den": 1
+            },
+            "display": "3",
+            "math": "3",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tr.arrow"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L2/golden/2/open",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.arrow.2",
+      "params": {
+        "name": "B",
+        "image": "B′"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.arrow",
+        "params": {
+          "name": "B"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -1,
+              "y": -1
+            },
+            {
+              "x": -2,
+              "y": 2
+            },
+            {
+              "x": -4,
+              "y": -1
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -1,
+            "y": -1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -2,
+            "y": 2
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": -1
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.32,
+            "y": -1.51
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.86,
+            "y": 2.84
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4.73,
+            "y": -1.44
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "arrow",
+          "from": {
+            "x": -4,
+            "y": 0
+          },
+          "to": {
+            "x": 2,
+            "y": 6
+          },
+          "role": "vector"
+        }
+      ]
+    },
+    "params": {
+      "kind": "arrow",
+      "point": [
+        -2,
+        2
+      ],
+      "vector": [
+        6,
+        6
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.arrow"
+        },
+        "math": "\\vec{v}=(6,\\,6)"
+      },
+      {
+        "message": {
+          "key": "tr.step.add",
+          "params": {
+            "image": "B′"
+          }
+        },
+        "math": "(-2,\\,2)+(6,\\,6)=(4,\\,8)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 4,
+              "den": 1
+            },
+            "display": "4",
+            "math": "4",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 8,
+              "den": 1
+            },
+            "display": "8",
+            "math": "8",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tr.arrow"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L2/golden/3/open",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.arrow.1",
+      "params": {
+        "name": "C",
+        "image": "C′"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.arrow",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1,
+              "y": 2
+            },
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 5
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 1,
+            "y": 2
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 0
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 2,
+            "y": 5
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.19,
+            "y": 1.73
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.33,
+            "y": -0.78
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2,
+            "y": 5.85
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "arrow",
+          "from": {
+            "x": 0,
+            "y": 7
+          },
+          "to": {
+            "x": 2,
+            "y": 1
+          },
+          "role": "vector"
+        }
+      ]
+    },
+    "params": {
+      "kind": "arrow",
+      "point": [
+        2,
+        5
+      ],
+      "vector": [
+        2,
+        -6
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.arrow"
+        },
+        "math": "\\vec{v}=(2,\\,-6)"
+      },
+      {
+        "message": {
+          "key": "tr.step.add",
+          "params": {
+            "image": "C′"
+          }
+        },
+        "math": "(2,\\,5)+(2,\\,-6)=(4,\\,-1)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 4,
+              "den": 1
+            },
+            "display": "4",
+            "math": "4",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -1,
+              "den": 1
+            },
+            "display": "−1",
+            "math": "-1",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tr.arrow"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L3/golden/1/open",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.find-vector.3",
+      "params": {}
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.pair",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -6,
+              "y": 1
+            },
+            {
+              "x": -8,
+              "y": -1
+            },
+            {
+              "x": -5,
+              "y": -3
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -6,
+            "y": 1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -8,
+            "y": -1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -5,
+            "y": -3
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.86,
+            "y": 1.84
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -8.85,
+            "y": -1
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4.53,
+            "y": -3.71
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -7,
+              "y": -5
+            },
+            {
+              "x": -9,
+              "y": -7
+            },
+            {
+              "x": -6,
+              "y": -9
+            }
+          ],
+          "role": "image",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -7,
+            "y": -5
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -9,
+            "y": -7
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -6,
+            "y": -9
+          },
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -6.86,
+            "y": -4.16
+          },
+          "text": "A′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -9.85,
+            "y": -7
+          },
+          "text": "B′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.53,
+            "y": -9.71
+          },
+          "text": "C′",
+          "role": "image"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-vector",
+      "point": [
+        -6,
+        1
+      ],
+      "vector": [
+        -1,
+        -6
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.find",
+          "params": {
+            "name": "A",
+            "image": "A′"
+          }
+        },
+        "math": "(-7,\\,-5)-(-6,\\,1)=(-1,\\,-6)"
+      },
+      {
+        "message": {
+          "key": "tr.step.vector"
+        },
+        "math": "\\vec{v}=(-1,\\,-6)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "tr.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -1,
+              "den": 1
+            },
+            "display": "−1",
+            "math": "-1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "tr.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -6,
+              "den": 1
+            },
+            "display": "−6",
+            "math": "-6",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tr.find-vector"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L3/golden/2/open",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.find-vector.2",
+      "params": {}
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.pair",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -7,
+              "y": 3
+            },
+            {
+              "x": -4,
+              "y": 7
+            },
+            {
+              "x": -6,
+              "y": 6
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -7,
+            "y": 3
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": 7
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -6,
+            "y": 6
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -7.42,
+            "y": 2.26
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -3.4,
+            "y": 7.6
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -6.38,
+            "y": 6.76
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -5,
+              "y": -2
+            },
+            {
+              "x": -2,
+              "y": 2
+            },
+            {
+              "x": -4,
+              "y": 1
+            }
+          ],
+          "role": "image",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -5,
+            "y": -2
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -2,
+            "y": 2
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": 1
+          },
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.42,
+            "y": -2.74
+          },
+          "text": "A′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.4,
+            "y": 2.6
+          },
+          "text": "B′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4.38,
+            "y": 1.76
+          },
+          "text": "C′",
+          "role": "image"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-vector",
+      "point": [
+        -6,
+        6
+      ],
+      "vector": [
+        2,
+        -5
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.find",
+          "params": {
+            "name": "C",
+            "image": "C′"
+          }
+        },
+        "math": "(-4,\\,1)-(-6,\\,6)=(2,\\,-5)"
+      },
+      {
+        "message": {
+          "key": "tr.step.vector"
+        },
+        "math": "\\vec{v}=(2,\\,-5)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "tr.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "tr.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -5,
+              "den": 1
+            },
+            "display": "−5",
+            "math": "-5",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tr.find-vector"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L3/golden/3/open",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.find-vector.2",
+      "params": {}
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.pair",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5,
+              "y": -6
+            },
+            {
+              "x": 3,
+              "y": -2
+            },
+            {
+              "x": 3,
+              "y": -8
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": -6
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": -2
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": -8
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.76,
+            "y": -6.38
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.83,
+            "y": -1.17
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.79,
+            "y": -8.82
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6,
+              "y": -3
+            },
+            {
+              "x": 4,
+              "y": 1
+            },
+            {
+              "x": 4,
+              "y": -5
+            }
+          ],
+          "role": "image",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": -3
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": 1
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": -5
+          },
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6.76,
+            "y": -3.38
+          },
+          "text": "A′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.83,
+            "y": 1.83
+          },
+          "text": "B′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.79,
+            "y": -5.82
+          },
+          "text": "C′",
+          "role": "image"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-vector",
+      "point": [
+        3,
+        -8
+      ],
+      "vector": [
+        1,
+        3
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.find",
+          "params": {
+            "name": "C",
+            "image": "C′"
+          }
+        },
+        "math": "(4,\\,-5)-(3,\\,-8)=(1,\\,3)"
+      },
+      {
+        "message": {
+          "key": "tr.step.vector"
+        },
+        "math": "\\vec{v}=(1,\\,3)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "tr.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "tr.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3,
+              "den": 1
+            },
+            "display": "3",
+            "math": "3",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tr.find-vector"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L4/golden/1/open",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.inverse.2",
+      "params": {
+        "name": "C",
+        "image": "C′"
+      }
+    },
+    "math": "\\vec{v}=(2,\\,6)",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.image",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -6,
+              "y": 3
+            },
+            {
+              "x": -2,
+              "y": 5
+            },
+            {
+              "x": -4,
+              "y": 5
+            }
+          ],
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -6,
+            "y": 3
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -2,
+            "y": 5
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": 5
+          },
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -6.71,
+            "y": 2.53
+          },
+          "text": "A′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.19,
+            "y": 5.27
+          },
+          "text": "B′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4,
+            "y": 5.85
+          },
+          "text": "C′",
+          "role": "image"
+        }
+      ]
+    },
+    "params": {
+      "kind": "inverse",
+      "point": [
+        -4,
+        5
+      ],
+      "vector": [
+        2,
+        6
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.inverse",
+          "params": {
+            "name": "C",
+            "image": "C′"
+          }
+        },
+        "math": "(-4,\\,5)-(2,\\,6)=(-6,\\,-1)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -6,
+              "den": 1
+            },
+            "display": "−6",
+            "math": "-6",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -1,
+              "den": 1
+            },
+            "display": "−1",
+            "math": "-1",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tr.inverse"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L4/golden/2/open",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.inverse.2",
+      "params": {
+        "name": "C",
+        "image": "C′"
+      }
+    },
+    "math": "\\vec{v}=(5,\\,2)",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.image",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 7
+            },
+            {
+              "x": -3,
+              "y": 6
+            }
+          ],
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 3
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 7
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -3,
+            "y": 6
+          },
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": 2.15
+          },
+          "text": "A′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.74,
+            "y": 7.41
+          },
+          "text": "B′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -3.83,
+            "y": 6.18
+          },
+          "text": "C′",
+          "role": "image"
+        }
+      ]
+    },
+    "params": {
+      "kind": "inverse",
+      "point": [
+        -3,
+        6
+      ],
+      "vector": [
+        5,
+        2
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.inverse",
+          "params": {
+            "name": "C",
+            "image": "C′"
+          }
+        },
+        "math": "(-3,\\,6)-(5,\\,2)=(-8,\\,4)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -8,
+              "den": 1
+            },
+            "display": "−8",
+            "math": "-8",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 4,
+              "den": 1
+            },
+            "display": "4",
+            "math": "4",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tr.inverse"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L4/golden/3/open",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.inverse.2",
+      "params": {
+        "name": "B",
+        "image": "B′"
+      }
+    },
+    "math": "\\vec{v}=(-3,\\,6)",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.image",
+        "params": {
+          "name": "B"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": -1
+            },
+            {
+              "x": 2,
+              "y": 1
+            },
+            {
+              "x": 0,
+              "y": -1
+            }
+          ],
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": -1
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 2,
+            "y": 1
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": -1
+          },
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.76,
+            "y": -1.38
+          },
+          "text": "A′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.21,
+            "y": 1.82
+          },
+          "text": "B′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.79,
+            "y": -1.32
+          },
+          "text": "C′",
+          "role": "image"
+        }
+      ]
+    },
+    "params": {
+      "kind": "inverse",
+      "point": [
+        2,
+        1
+      ],
+      "vector": [
+        -3,
+        6
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.inverse",
+          "params": {
+            "name": "B",
+            "image": "B′"
+          }
+        },
+        "math": "(2,\\,1)-(-3,\\,6)=(5,\\,-5)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5,
+              "den": 1
+            },
+            "display": "5",
+            "math": "5",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -5,
+              "den": 1
+            },
+            "display": "−5",
+            "math": "-5",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.tr.inverse"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L0/golden/1",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.words.3",
+      "params": {
+        "name": "P",
+        "image": "P′",
+        "h": 3,
+        "hdir": "right",
+        "vv": 1,
+        "vdir": "down"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.point",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 4
+          },
+          "label": "P",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "words",
+      "point": [
+        6,
+        4
+      ],
+      "vector": [
+        3,
+        -1
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.words"
+        },
+        "math": "\\vec{v}=(3,\\,-1)"
+      },
+      {
+        "message": {
+          "key": "tr.step.add",
+          "params": {
+            "image": "P′"
+          }
+        },
+        "math": "(6,\\,4)+(3,\\,-1)=(9,\\,3)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(9, 3)",
+      "display": "(9, 3)",
+      "math": "(9,\\,3)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(9, 4)",
+        "math": "(9,\\,4)",
+        "errorType": "tr-one-component"
+      },
+      {
+        "display": "(6, 3)",
+        "math": "(6,\\,3)",
+        "errorType": "tr-one-component"
+      },
+      {
+        "display": "(3, 5)",
+        "math": "(3,\\,5)",
+        "errorType": "tr-subtracted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.tr.words"
+      },
+      "tr-one-component": {
+        "key": "hint.tr-one-component"
+      },
+      "tr-subtracted": {
+        "key": "hint.tr-subtracted"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L1/golden/1",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.vector.1",
+      "params": {
+        "name": "A",
+        "image": "A′"
+      }
+    },
+    "math": "\\vec{v}=(-6,\\,-4)",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": -2,
+              "y": 4
+            },
+            {
+              "x": -3,
+              "y": 1
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -2,
+            "y": 4
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -3,
+            "y": 1
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.73,
+            "y": 0.56
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -2.14,
+            "y": 4.84
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -3.68,
+            "y": 0.49
+          },
+          "text": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "vector",
+      "point": [
+        0,
+        1
+      ],
+      "vector": [
+        -6,
+        -4
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.add",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "(0,\\,1)+(-6,\\,-4)=(-6,\\,-3)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−6, −3)",
+      "display": "(−6, −3)",
+      "math": "(-6,\\,-3)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(6, 5)",
+        "math": "(6,\\,5)",
+        "errorType": "tr-subtracted"
+      },
+      {
+        "display": "(−6, 1)",
+        "math": "(-6,\\,1)",
+        "errorType": "tr-one-component"
+      },
+      {
+        "display": "(−4, −5)",
+        "math": "(-4,\\,-5)",
+        "errorType": "tr-swapped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.tr.vector"
+      },
+      "tr-subtracted": {
+        "key": "hint.tr-subtracted"
+      },
+      "tr-one-component": {
+        "key": "hint.tr-one-component"
+      },
+      "tr-swapped": {
+        "key": "hint.tr-swapped"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L2/golden/1",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.arrow.2",
+      "params": {
+        "name": "A",
+        "image": "A′"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.arrow",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -2,
+              "y": -1
+            },
+            {
+              "x": -4,
+              "y": 2
+            },
+            {
+              "x": -5,
+              "y": 0
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -2,
+            "y": -1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": 2
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -5,
+            "y": 0
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.34,
+            "y": -1.53
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4.17,
+            "y": 2.83
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.82,
+            "y": -0.21
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "arrow",
+          "from": {
+            "x": -4,
+            "y": -1
+          },
+          "to": {
+            "x": 2,
+            "y": 3
+          },
+          "role": "vector"
+        }
+      ]
+    },
+    "params": {
+      "kind": "arrow",
+      "point": [
+        -2,
+        -1
+      ],
+      "vector": [
+        6,
+        4
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.arrow"
+        },
+        "math": "\\vec{v}=(6,\\,4)"
+      },
+      {
+        "message": {
+          "key": "tr.step.add",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "(-2,\\,-1)+(6,\\,4)=(4,\\,3)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(4, 3)",
+      "display": "(4, 3)",
+      "math": "(4,\\,3)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(2, 5)",
+        "math": "(2,\\,5)",
+        "errorType": "tr-swapped"
+      },
+      {
+        "display": "(−8, −5)",
+        "math": "(-8,\\,-5)",
+        "errorType": "tr-subtracted"
+      },
+      {
+        "display": "(−2, 3)",
+        "math": "(-2,\\,3)",
+        "errorType": "tr-one-component"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.tr.arrow"
+      },
+      "tr-swapped": {
+        "key": "hint.tr-swapped"
+      },
+      "tr-subtracted": {
+        "key": "hint.tr-subtracted"
+      },
+      "tr-one-component": {
+        "key": "hint.tr-one-component"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L3/golden/1",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.find-vector.3",
+      "params": {}
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.pair",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -6,
+              "y": 1
+            },
+            {
+              "x": -8,
+              "y": -1
+            },
+            {
+              "x": -5,
+              "y": -3
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -6,
+            "y": 1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -8,
+            "y": -1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -5,
+            "y": -3
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.86,
+            "y": 1.84
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -8.85,
+            "y": -1
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4.53,
+            "y": -3.71
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -7,
+              "y": -5
+            },
+            {
+              "x": -9,
+              "y": -7
+            },
+            {
+              "x": -6,
+              "y": -9
+            }
+          ],
+          "role": "image",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -7,
+            "y": -5
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -9,
+            "y": -7
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -6,
+            "y": -9
+          },
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -6.86,
+            "y": -4.16
+          },
+          "text": "A′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -9.85,
+            "y": -7
+          },
+          "text": "B′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.53,
+            "y": -9.71
+          },
+          "text": "C′",
+          "role": "image"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-vector",
+      "point": [
+        -6,
+        1
+      ],
+      "vector": [
+        -1,
+        -6
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.find",
+          "params": {
+            "name": "A",
+            "image": "A′"
+          }
+        },
+        "math": "(-7,\\,-5)-(-6,\\,1)=(-1,\\,-6)"
+      },
+      {
+        "message": {
+          "key": "tr.step.vector"
+        },
+        "math": "\\vec{v}=(-1,\\,-6)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−1, −6)",
+      "display": "(−1, −6)",
+      "math": "(-1,\\,-6)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(1, 6)",
+        "math": "(1,\\,6)",
+        "errorType": "tr-reversed"
+      },
+      {
+        "display": "(−6, −1)",
+        "math": "(-6,\\,-1)",
+        "errorType": "tr-swapped"
+      },
+      {
+        "display": "(−1, 6)",
+        "math": "(-1,\\,6)",
+        "errorType": "tr-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.tr.find-vector"
+      },
+      "tr-reversed": {
+        "key": "hint.tr-reversed"
+      },
+      "tr-swapped": {
+        "key": "hint.tr-swapped"
+      },
+      "tr-sign": {
+        "key": "hint.tr-sign"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L4/golden/1",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.inverse.2",
+      "params": {
+        "name": "C",
+        "image": "C′"
+      }
+    },
+    "math": "\\vec{v}=(2,\\,6)",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.image",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -6,
+              "y": 3
+            },
+            {
+              "x": -2,
+              "y": 5
+            },
+            {
+              "x": -4,
+              "y": 5
+            }
+          ],
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -6,
+            "y": 3
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -2,
+            "y": 5
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": 5
+          },
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -6.71,
+            "y": 2.53
+          },
+          "text": "A′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.19,
+            "y": 5.27
+          },
+          "text": "B′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4,
+            "y": 5.85
+          },
+          "text": "C′",
+          "role": "image"
+        }
+      ]
+    },
+    "params": {
+      "kind": "inverse",
+      "point": [
+        -4,
+        5
+      ],
+      "vector": [
+        2,
+        6
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.inverse",
+          "params": {
+            "name": "C",
+            "image": "C′"
+          }
+        },
+        "math": "(-4,\\,5)-(2,\\,6)=(-6,\\,-1)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−6, −1)",
+      "display": "(−6, −1)",
+      "math": "(-6,\\,-1)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(−10, 3)",
+        "math": "(-10,\\,3)",
+        "errorType": "tr-swapped"
+      },
+      {
+        "display": "(−2, 11)",
+        "math": "(-2,\\,11)",
+        "errorType": "tr-added"
+      },
+      {
+        "display": "(−6, 11)",
+        "math": "(-6,\\,11)",
+        "errorType": "tr-one-component"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.tr.inverse"
+      },
+      "tr-swapped": {
+        "key": "hint.tr-swapped"
+      },
+      "tr-added": {
+        "key": "hint.tr-added"
+      },
+      "tr-one-component": {
+        "key": "hint.tr-one-component"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L0/golden/1/true-false",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.words.3",
+      "params": {
+        "name": "P",
+        "image": "P′",
+        "h": 3,
+        "hdir": "right",
+        "vv": 1,
+        "vdir": "down"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.point",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 4
+          },
+          "label": "P",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "words",
+      "point": [
+        6,
+        4
+      ],
+      "vector": [
+        3,
+        -1
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.words"
+        },
+        "math": "\\vec{v}=(3,\\,-1)"
+      },
+      {
+        "message": {
+          "key": "tr.step.add",
+          "params": {
+            "image": "P′"
+          }
+        },
+        "math": "(6,\\,4)+(3,\\,-1)=(9,\\,3)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(9, 3)",
+      "display": "(9, 3)",
+      "math": "(9,\\,3)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(9, 4)",
+        "math": "(9,\\,4)",
+        "errorType": "tr-one-component"
+      },
+      {
+        "display": "(6, 3)",
+        "math": "(6,\\,3)",
+        "errorType": "tr-one-component"
+      },
+      {
+        "display": "(3, 5)",
+        "math": "(3,\\,5)",
+        "errorType": "tr-subtracted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.tr.words"
+      },
+      "tr-one-component": {
+        "key": "hint.tr-one-component"
+      },
+      "tr-subtracted": {
+        "key": "hint.tr-subtracted"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L1/golden/1/true-false",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.vector.1",
+      "params": {
+        "name": "A",
+        "image": "A′"
+      }
+    },
+    "math": "\\vec{v}=(-6,\\,-4)",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 0,
+              "y": 1
+            },
+            {
+              "x": -2,
+              "y": 4
+            },
+            {
+              "x": -3,
+              "y": 1
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -2,
+            "y": 4
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -3,
+            "y": 1
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.73,
+            "y": 0.56
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -2.14,
+            "y": 4.84
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -3.68,
+            "y": 0.49
+          },
+          "text": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "vector",
+      "point": [
+        0,
+        1
+      ],
+      "vector": [
+        -6,
+        -4
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.add",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "(0,\\,1)+(-6,\\,-4)=(-6,\\,-3)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−6, −3)",
+      "display": "(−6, −3)",
+      "math": "(-6,\\,-3)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(6, 5)",
+        "math": "(6,\\,5)",
+        "errorType": "tr-subtracted"
+      },
+      {
+        "display": "(−6, 1)",
+        "math": "(-6,\\,1)",
+        "errorType": "tr-one-component"
+      },
+      {
+        "display": "(−4, −5)",
+        "math": "(-4,\\,-5)",
+        "errorType": "tr-swapped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.tr.vector"
+      },
+      "tr-subtracted": {
+        "key": "hint.tr-subtracted"
+      },
+      "tr-one-component": {
+        "key": "hint.tr-one-component"
+      },
+      "tr-swapped": {
+        "key": "hint.tr-swapped"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L2/golden/1/true-false",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.arrow.2",
+      "params": {
+        "name": "A",
+        "image": "A′"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.arrow",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -2,
+              "y": -1
+            },
+            {
+              "x": -4,
+              "y": 2
+            },
+            {
+              "x": -5,
+              "y": 0
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -2,
+            "y": -1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": 2
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -5,
+            "y": 0
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.34,
+            "y": -1.53
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4.17,
+            "y": 2.83
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.82,
+            "y": -0.21
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "arrow",
+          "from": {
+            "x": -4,
+            "y": -1
+          },
+          "to": {
+            "x": 2,
+            "y": 3
+          },
+          "role": "vector"
+        }
+      ]
+    },
+    "params": {
+      "kind": "arrow",
+      "point": [
+        -2,
+        -1
+      ],
+      "vector": [
+        6,
+        4
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.arrow"
+        },
+        "math": "\\vec{v}=(6,\\,4)"
+      },
+      {
+        "message": {
+          "key": "tr.step.add",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "(-2,\\,-1)+(6,\\,4)=(4,\\,3)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(4, 3)",
+      "display": "(4, 3)",
+      "math": "(4,\\,3)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(2, 5)",
+        "math": "(2,\\,5)",
+        "errorType": "tr-swapped"
+      },
+      {
+        "display": "(−8, −5)",
+        "math": "(-8,\\,-5)",
+        "errorType": "tr-subtracted"
+      },
+      {
+        "display": "(−2, 3)",
+        "math": "(-2,\\,3)",
+        "errorType": "tr-one-component"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.tr.arrow"
+      },
+      "tr-swapped": {
+        "key": "hint.tr-swapped"
+      },
+      "tr-subtracted": {
+        "key": "hint.tr-subtracted"
+      },
+      "tr-one-component": {
+        "key": "hint.tr-one-component"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L3/golden/1/true-false",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.find-vector.3",
+      "params": {}
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.pair",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -6,
+              "y": 1
+            },
+            {
+              "x": -8,
+              "y": -1
+            },
+            {
+              "x": -5,
+              "y": -3
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -6,
+            "y": 1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -8,
+            "y": -1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -5,
+            "y": -3
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.86,
+            "y": 1.84
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -8.85,
+            "y": -1
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4.53,
+            "y": -3.71
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -7,
+              "y": -5
+            },
+            {
+              "x": -9,
+              "y": -7
+            },
+            {
+              "x": -6,
+              "y": -9
+            }
+          ],
+          "role": "image",
+          "dashed": true
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -7,
+            "y": -5
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -9,
+            "y": -7
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -6,
+            "y": -9
+          },
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -6.86,
+            "y": -4.16
+          },
+          "text": "A′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -9.85,
+            "y": -7
+          },
+          "text": "B′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.53,
+            "y": -9.71
+          },
+          "text": "C′",
+          "role": "image"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-vector",
+      "point": [
+        -6,
+        1
+      ],
+      "vector": [
+        -1,
+        -6
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.find",
+          "params": {
+            "name": "A",
+            "image": "A′"
+          }
+        },
+        "math": "(-7,\\,-5)-(-6,\\,1)=(-1,\\,-6)"
+      },
+      {
+        "message": {
+          "key": "tr.step.vector"
+        },
+        "math": "\\vec{v}=(-1,\\,-6)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−1, −6)",
+      "display": "(−1, −6)",
+      "math": "(-1,\\,-6)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(1, 6)",
+        "math": "(1,\\,6)",
+        "errorType": "tr-reversed"
+      },
+      {
+        "display": "(−6, −1)",
+        "math": "(-6,\\,-1)",
+        "errorType": "tr-swapped"
+      },
+      {
+        "display": "(−1, 6)",
+        "math": "(-1,\\,6)",
+        "errorType": "tr-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.tr.find-vector"
+      },
+      "tr-reversed": {
+        "key": "hint.tr-reversed"
+      },
+      "tr-swapped": {
+        "key": "hint.tr-swapped"
+      },
+      "tr-sign": {
+        "key": "hint.tr-sign"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.translation/L4/golden/1/true-false",
+    "generator": "geometry.translation",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.transformations",
+    "tags": [
+      "translation",
+      "vectors",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "tr.inverse.2",
+      "params": {
+        "name": "C",
+        "image": "C′"
+      }
+    },
+    "math": "\\vec{v}=(2,\\,6)",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "tr.alt.image",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -6,
+              "y": 3
+            },
+            {
+              "x": -2,
+              "y": 5
+            },
+            {
+              "x": -4,
+              "y": 5
+            }
+          ],
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -6,
+            "y": 3
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -2,
+            "y": 5
+          },
+          "role": "image"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": 5
+          },
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -6.71,
+            "y": 2.53
+          },
+          "text": "A′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1.19,
+            "y": 5.27
+          },
+          "text": "B′",
+          "role": "image"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4,
+            "y": 5.85
+          },
+          "text": "C′",
+          "role": "image"
+        }
+      ]
+    },
+    "params": {
+      "kind": "inverse",
+      "point": [
+        -4,
+        5
+      ],
+      "vector": [
+        2,
+        6
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "tr.step.inverse",
+          "params": {
+            "name": "C",
+            "image": "C′"
+          }
+        },
+        "math": "(-4,\\,5)-(2,\\,6)=(-6,\\,-1)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−6, −1)",
+      "display": "(−6, −1)",
+      "math": "(-6,\\,-1)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(−10, 3)",
+        "math": "(-10,\\,3)",
+        "errorType": "tr-swapped"
+      },
+      {
+        "display": "(−2, 11)",
+        "math": "(-2,\\,11)",
+        "errorType": "tr-added"
+      },
+      {
+        "display": "(−6, 11)",
+        "math": "(-6,\\,11)",
+        "errorType": "tr-one-component"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.tr.inverse"
+      },
+      "tr-swapped": {
+        "key": "hint.tr-swapped"
+      },
+      "tr-added": {
+        "key": "hint.tr-added"
+      },
+      "tr-one-component": {
+        "key": "hint.tr-one-component"
+      }
+    }
+  }
+]

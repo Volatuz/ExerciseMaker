@@ -14,7 +14,31 @@ const spec: FigureSpec = {
   ],
 };
 
+const plain: FigureSpec = {
+  kind: "plain",
+  viewport: { xMin: -6.8, xMax: 6.8, yMin: -1.2, yMax: 7.2 },
+  gridStep: 1,
+  alt: { key: "x" },
+  elements: [
+    { type: "protractor", center: { x: 0, y: 0 }, radius: 5.6 },
+    { type: "segment", from: { x: 0, y: 0 }, to: { x: 6.4, y: 0 }, role: "ray" },
+    { type: "segment", from: { x: 0, y: 0 }, to: { x: 3.2, y: 5.54 }, role: "ray" },
+    { type: "arc", center: { x: 0, y: 0 }, radius: 1.1, from: 0, to: 60 },
+    { type: "arc", center: { x: -4, y: 5 }, radius: 0.8, from: 0, to: 90 },
+    { type: "polygon", points: [{ x: -6, y: 1 }, { x: -4, y: 1 }, { x: -5, y: 3 }], dashed: true },
+    { type: "arrow", from: { x: 2, y: 6 }, to: { x: 5, y: 7 } },
+    { type: "text", at: { x: 0, y: -0.75 }, text: "O" },
+  ],
+};
+
 describe("renderSvg", () => {
+  it("draws plain figures at the viewport's shape, with the new elements, deterministically", async () => {
+    const svg = renderSvg(plain, { title: "Protractor" });
+    expect(svg).toContain('viewBox="0 0 340 230"');
+    for (const tag of ["<polygon", "<path", "<polyline", "<text"]) expect(svg).toContain(tag);
+    expect(svg).not.toContain('stroke="#dddddd"');
+    await expect(svg).toMatchFileSnapshot("./golden/plain-elements.svg");
+  });
   it("is deterministic and matches the golden file", async () => {
     const svg = renderSvg(spec, { title: "Line through A and B" });
     expect(renderSvg(spec, { title: "Line through A and B" })).toBe(svg);

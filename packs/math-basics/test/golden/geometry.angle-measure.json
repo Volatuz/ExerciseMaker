@@ -1,0 +1,2705 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-measure/L0/golden/1/open",
+    "generator": "geometry.angle-measure",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "protractor",
+      "measurement",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.MD.C.6"
+    ],
+    "prompt": {
+      "key": "angm.prompt.2",
+      "params": {
+        "angle": "AOB"
+      }
+    },
+    "math": "\\angle AOB",
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.8,
+        "xMax": 6.8,
+        "yMin": -1.2,
+        "yMax": 7.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "angm.alt",
+        "params": {
+          "a": "B",
+          "b": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "protractor",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 5.6
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 6.4,
+            "y": 0
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 3.2,
+            "y": 5.54
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 1.1,
+          "from": 0,
+          "to": 60,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6.85,
+            "y": 0
+          },
+          "text": "B",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.43,
+            "y": 5.93
+          },
+          "text": "A",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "O",
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "from-right",
+      "rays": [
+        0,
+        60
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 60,
+        "den": 1
+      },
+      "display": "60",
+      "math": "60",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "50",
+        "math": "50",
+        "errorType": "angle-misread-tick"
+      },
+      {
+        "display": "120",
+        "math": "120",
+        "errorType": "angle-other-scale"
+      },
+      {
+        "display": "70",
+        "math": "70",
+        "errorType": "angle-misread-tick"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.angm"
+      },
+      "angle-misread-tick": {
+        "key": "hint.angle-misread-tick"
+      },
+      "angle-other-scale": {
+        "key": "hint.angle-other-scale"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "angm.step.inner",
+          "params": {
+            "side": "B"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "angm.step.read"
+        },
+        "math": "\\angle AOB=60^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-measure/L0/golden/2/open",
+    "generator": "geometry.angle-measure",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "protractor",
+      "measurement",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.MD.C.6"
+    ],
+    "prompt": {
+      "key": "angm.prompt.1",
+      "params": {
+        "angle": "AOB"
+      }
+    },
+    "math": "\\angle AOB",
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.8,
+        "xMax": 6.8,
+        "yMin": -1.2,
+        "yMax": 7.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "angm.alt",
+        "params": {
+          "a": "B",
+          "b": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "protractor",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 5.6
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 6.4,
+            "y": 0
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 4.11,
+            "y": 4.9
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 1.1,
+          "from": 0,
+          "to": 50,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6.85,
+            "y": 0
+          },
+          "text": "B",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.4,
+            "y": 5.25
+          },
+          "text": "A",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "O",
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "from-right",
+      "rays": [
+        0,
+        50
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 50,
+        "den": 1
+      },
+      "display": "50",
+      "math": "50",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "40",
+        "math": "40",
+        "errorType": "angle-misread-tick"
+      },
+      {
+        "display": "130",
+        "math": "130",
+        "errorType": "angle-other-scale"
+      },
+      {
+        "display": "60",
+        "math": "60",
+        "errorType": "angle-misread-tick"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.angm"
+      },
+      "angle-misread-tick": {
+        "key": "hint.angle-misread-tick"
+      },
+      "angle-other-scale": {
+        "key": "hint.angle-other-scale"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "angm.step.inner",
+          "params": {
+            "side": "B"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "angm.step.read"
+        },
+        "math": "\\angle AOB=50^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-measure/L0/golden/3/open",
+    "generator": "geometry.angle-measure",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "protractor",
+      "measurement",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.MD.C.6"
+    ],
+    "prompt": {
+      "key": "angm.prompt.1",
+      "params": {
+        "angle": "AOB"
+      }
+    },
+    "math": "\\angle AOB",
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.8,
+        "xMax": 6.8,
+        "yMin": -1.2,
+        "yMax": 7.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "angm.alt",
+        "params": {
+          "a": "A",
+          "b": "B"
+        }
+      },
+      "elements": [
+        {
+          "type": "protractor",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 5.6
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 6.4,
+            "y": 0
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 2.19,
+            "y": 6.01
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 1.1,
+          "from": 0,
+          "to": 70,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6.85,
+            "y": 0
+          },
+          "text": "A",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.34,
+            "y": 6.44
+          },
+          "text": "B",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "O",
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "from-right",
+      "rays": [
+        0,
+        70
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 70,
+        "den": 1
+      },
+      "display": "70",
+      "math": "70",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "80",
+        "math": "80",
+        "errorType": "angle-misread-tick"
+      },
+      {
+        "display": "110",
+        "math": "110",
+        "errorType": "angle-other-scale"
+      },
+      {
+        "display": "60",
+        "math": "60",
+        "errorType": "angle-misread-tick"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.angm"
+      },
+      "angle-misread-tick": {
+        "key": "hint.angle-misread-tick"
+      },
+      "angle-other-scale": {
+        "key": "hint.angle-other-scale"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "angm.step.inner",
+          "params": {
+            "side": "A"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "angm.step.read"
+        },
+        "math": "\\angle AOB=70^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-measure/L1/golden/1/open",
+    "generator": "geometry.angle-measure",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "protractor",
+      "measurement",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.MD.C.6"
+    ],
+    "prompt": {
+      "key": "angm.prompt.2",
+      "params": {
+        "angle": "AOB"
+      }
+    },
+    "math": "\\angle AOB",
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.8,
+        "xMax": 6.8,
+        "yMin": -1.2,
+        "yMax": 7.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "angm.alt",
+        "params": {
+          "a": "A",
+          "b": "B"
+        }
+      },
+      "elements": [
+        {
+          "type": "protractor",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 5.6
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 6.4,
+            "y": 0
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0.56,
+            "y": 6.38
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 1.1,
+          "from": 0,
+          "to": 85,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6.85,
+            "y": 0
+          },
+          "text": "A",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.6,
+            "y": 6.82
+          },
+          "text": "B",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "O",
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "from-right",
+      "rays": [
+        0,
+        85
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 85,
+        "den": 1
+      },
+      "display": "85",
+      "math": "85",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "90",
+        "math": "90",
+        "errorType": "angle-misread-tick"
+      },
+      {
+        "display": "80",
+        "math": "80",
+        "errorType": "angle-misread-tick"
+      },
+      {
+        "display": "95",
+        "math": "95",
+        "errorType": "angle-other-scale"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.angm"
+      },
+      "angle-misread-tick": {
+        "key": "hint.angle-misread-tick"
+      },
+      "angle-other-scale": {
+        "key": "hint.angle-other-scale"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "angm.step.inner",
+          "params": {
+            "side": "A"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "angm.step.read"
+        },
+        "math": "\\angle AOB=85^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-measure/L1/golden/2/open",
+    "generator": "geometry.angle-measure",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "protractor",
+      "measurement",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.MD.C.6"
+    ],
+    "prompt": {
+      "key": "angm.prompt.3",
+      "params": {
+        "angle": "AOB"
+      }
+    },
+    "math": "\\angle AOB",
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.8,
+        "xMax": 6.8,
+        "yMin": -1.2,
+        "yMax": 7.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "angm.alt",
+        "params": {
+          "a": "A",
+          "b": "B"
+        }
+      },
+      "elements": [
+        {
+          "type": "protractor",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 5.6
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -5.24,
+            "y": 3.67
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -6.4,
+            "y": 0
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 1.1,
+          "from": 145,
+          "to": 180,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.61,
+            "y": 3.93
+          },
+          "text": "A",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -6.85,
+            "y": 0
+          },
+          "text": "B",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "O",
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "from-left",
+      "rays": [
+        145,
+        180
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 35,
+        "den": 1
+      },
+      "display": "35",
+      "math": "35",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "145",
+        "math": "145",
+        "errorType": "angle-other-scale"
+      },
+      {
+        "display": "40",
+        "math": "40",
+        "errorType": "angle-misread-tick"
+      },
+      {
+        "display": "30",
+        "math": "30",
+        "errorType": "angle-misread-tick"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.angm"
+      },
+      "angle-other-scale": {
+        "key": "hint.angle-other-scale"
+      },
+      "angle-misread-tick": {
+        "key": "hint.angle-misread-tick"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "angm.step.outer",
+          "params": {
+            "side": "B"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "angm.step.read"
+        },
+        "math": "\\angle AOB=35^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-measure/L1/golden/3/open",
+    "generator": "geometry.angle-measure",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "protractor",
+      "measurement",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.MD.C.6"
+    ],
+    "prompt": {
+      "key": "angm.prompt.3",
+      "params": {
+        "angle": "AOB"
+      }
+    },
+    "math": "\\angle AOB",
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.8,
+        "xMax": 6.8,
+        "yMin": -1.2,
+        "yMax": 7.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "angm.alt",
+        "params": {
+          "a": "A",
+          "b": "B"
+        }
+      },
+      "elements": [
+        {
+          "type": "protractor",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 5.6
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 6.4,
+            "y": 0
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -3.67,
+            "y": 5.24
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 1.1,
+          "from": 0,
+          "to": 125,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6.85,
+            "y": 0
+          },
+          "text": "A",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -3.93,
+            "y": 5.61
+          },
+          "text": "B",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "O",
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "from-right",
+      "rays": [
+        0,
+        125
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 125,
+        "den": 1
+      },
+      "display": "125",
+      "math": "125",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "120",
+        "math": "120",
+        "errorType": "angle-misread-tick"
+      },
+      {
+        "display": "130",
+        "math": "130",
+        "errorType": "angle-misread-tick"
+      },
+      {
+        "display": "55",
+        "math": "55",
+        "errorType": "angle-other-scale"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.angm"
+      },
+      "angle-misread-tick": {
+        "key": "hint.angle-misread-tick"
+      },
+      "angle-other-scale": {
+        "key": "hint.angle-other-scale"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "angm.step.inner",
+          "params": {
+            "side": "A"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "angm.step.read"
+        },
+        "math": "\\angle AOB=125^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-measure/L2/golden/1/open",
+    "generator": "geometry.angle-measure",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "protractor",
+      "measurement",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.MD.C.6"
+    ],
+    "prompt": {
+      "key": "angm.prompt.2",
+      "params": {
+        "angle": "AOB"
+      }
+    },
+    "math": "\\angle AOB",
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.8,
+        "xMax": 6.8,
+        "yMin": -1.2,
+        "yMax": 7.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "angm.alt",
+        "params": {
+          "a": "B",
+          "b": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "protractor",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 5.6
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 6.4,
+            "y": 0
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -5.49,
+            "y": 3.3
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 1.1,
+          "from": 0,
+          "to": 149,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6.85,
+            "y": 0
+          },
+          "text": "B",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.87,
+            "y": 3.53
+          },
+          "text": "A",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "O",
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "from-right",
+      "rays": [
+        0,
+        149
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 149,
+        "den": 1
+      },
+      "display": "149",
+      "math": "149",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "141",
+        "math": "141",
+        "errorType": "angle-counted-backwards"
+      },
+      {
+        "display": "148",
+        "math": "148",
+        "errorType": "angle-misread-tick"
+      },
+      {
+        "display": "31",
+        "math": "31",
+        "errorType": "angle-other-scale"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.angm"
+      },
+      "angle-counted-backwards": {
+        "key": "hint.angle-counted-backwards"
+      },
+      "angle-misread-tick": {
+        "key": "hint.angle-misread-tick"
+      },
+      "angle-other-scale": {
+        "key": "hint.angle-other-scale"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "angm.step.inner",
+          "params": {
+            "side": "B"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "angm.step.read"
+        },
+        "math": "\\angle AOB=149^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-measure/L2/golden/2/open",
+    "generator": "geometry.angle-measure",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "protractor",
+      "measurement",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.MD.C.6"
+    ],
+    "prompt": {
+      "key": "angm.prompt.2",
+      "params": {
+        "angle": "AOB"
+      }
+    },
+    "math": "\\angle AOB",
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.8,
+        "xMax": 6.8,
+        "yMin": -1.2,
+        "yMax": 7.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "angm.alt",
+        "params": {
+          "a": "A",
+          "b": "B"
+        }
+      },
+      "elements": [
+        {
+          "type": "protractor",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 5.6
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 6.4,
+            "y": 0
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -2.6,
+            "y": 5.85
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 1.1,
+          "from": 0,
+          "to": 114,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6.85,
+            "y": 0
+          },
+          "text": "A",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -2.79,
+            "y": 6.26
+          },
+          "text": "B",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "O",
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "from-right",
+      "rays": [
+        0,
+        114
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 114,
+        "den": 1
+      },
+      "display": "114",
+      "math": "114",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "115",
+        "math": "115",
+        "errorType": "angle-misread-tick"
+      },
+      {
+        "display": "116",
+        "math": "116",
+        "errorType": "angle-counted-backwards"
+      },
+      {
+        "display": "66",
+        "math": "66",
+        "errorType": "angle-other-scale"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.angm"
+      },
+      "angle-misread-tick": {
+        "key": "hint.angle-misread-tick"
+      },
+      "angle-counted-backwards": {
+        "key": "hint.angle-counted-backwards"
+      },
+      "angle-other-scale": {
+        "key": "hint.angle-other-scale"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "angm.step.inner",
+          "params": {
+            "side": "A"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "angm.step.read"
+        },
+        "math": "\\angle AOB=114^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-measure/L2/golden/3/open",
+    "generator": "geometry.angle-measure",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "protractor",
+      "measurement",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.MD.C.6"
+    ],
+    "prompt": {
+      "key": "angm.prompt.2",
+      "params": {
+        "angle": "AOB"
+      }
+    },
+    "math": "\\angle AOB",
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.8,
+        "xMax": 6.8,
+        "yMin": -1.2,
+        "yMax": 7.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "angm.alt",
+        "params": {
+          "a": "A",
+          "b": "B"
+        }
+      },
+      "elements": [
+        {
+          "type": "protractor",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 5.6
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -4.6,
+            "y": 4.45
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -6.4,
+            "y": 0
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 1.1,
+          "from": 136,
+          "to": 180,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4.93,
+            "y": 4.76
+          },
+          "text": "A",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -6.85,
+            "y": 0
+          },
+          "text": "B",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "O",
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "from-left",
+      "rays": [
+        136,
+        180
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 44,
+        "den": 1
+      },
+      "display": "44",
+      "math": "44",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "43",
+        "math": "43",
+        "errorType": "angle-misread-tick"
+      },
+      {
+        "display": "136",
+        "math": "136",
+        "errorType": "angle-other-scale"
+      },
+      {
+        "display": "46",
+        "math": "46",
+        "errorType": "angle-counted-backwards"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.angm"
+      },
+      "angle-misread-tick": {
+        "key": "hint.angle-misread-tick"
+      },
+      "angle-other-scale": {
+        "key": "hint.angle-other-scale"
+      },
+      "angle-counted-backwards": {
+        "key": "hint.angle-counted-backwards"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "angm.step.outer",
+          "params": {
+            "side": "B"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "angm.step.read"
+        },
+        "math": "\\angle AOB=44^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-measure/L3/golden/1/open",
+    "generator": "geometry.angle-measure",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "protractor",
+      "measurement",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.MD.C.6"
+    ],
+    "prompt": {
+      "key": "angm.prompt.2",
+      "params": {
+        "angle": "AOB"
+      }
+    },
+    "math": "\\angle AOB",
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.8,
+        "xMax": 6.8,
+        "yMin": -1.2,
+        "yMax": 7.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "angm.alt",
+        "params": {
+          "a": "A",
+          "b": "B"
+        }
+      },
+      "elements": [
+        {
+          "type": "protractor",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 5.6
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 6.01,
+            "y": 2.19
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -4.9,
+            "y": 4.11
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 1.1,
+          "from": 20,
+          "to": 140,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6.44,
+            "y": 2.34
+          },
+          "text": "A",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.25,
+            "y": 4.4
+          },
+          "text": "B",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "O",
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "free",
+      "rays": [
+        20,
+        140
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 120,
+        "den": 1
+      },
+      "display": "120",
+      "math": "120",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "160",
+        "math": "160",
+        "errorType": "angle-added-readings"
+      },
+      {
+        "display": "60",
+        "math": "60",
+        "errorType": "angle-other-scale"
+      },
+      {
+        "display": "20",
+        "math": "20",
+        "errorType": "angle-mixed-scales"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.angm"
+      },
+      "angle-added-readings": {
+        "key": "hint.angle-added-readings"
+      },
+      "angle-other-scale": {
+        "key": "hint.angle-other-scale"
+      },
+      "angle-mixed-scales": {
+        "key": "hint.angle-mixed-scales"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "angm.step.readings",
+          "params": {
+            "a": "A",
+            "b": "B",
+            "ra": 20,
+            "rb": 140
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "angm.step.difference"
+        },
+        "math": "\\angle AOB=140^\\circ-20^\\circ=120^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-measure/L3/golden/2/open",
+    "generator": "geometry.angle-measure",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "protractor",
+      "measurement",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.MD.C.6"
+    ],
+    "prompt": {
+      "key": "angm.prompt.3",
+      "params": {
+        "angle": "AOB"
+      }
+    },
+    "math": "\\angle AOB",
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.8,
+        "xMax": 6.8,
+        "yMin": -1.2,
+        "yMax": 7.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "angm.alt",
+        "params": {
+          "a": "B",
+          "b": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "protractor",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 5.6
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 4.53,
+            "y": 4.53
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 1.66,
+            "y": 6.18
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 1.1,
+          "from": 45,
+          "to": 75,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.84,
+            "y": 4.84
+          },
+          "text": "B",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.77,
+            "y": 6.62
+          },
+          "text": "A",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "O",
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "free",
+      "rays": [
+        45,
+        75
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 30,
+        "den": 1
+      },
+      "display": "30",
+      "math": "30",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "75",
+        "math": "75",
+        "errorType": "angle-one-ray"
+      },
+      {
+        "display": "135",
+        "math": "135",
+        "errorType": "angle-one-ray"
+      },
+      {
+        "display": "60",
+        "math": "60",
+        "errorType": "angle-mixed-scales"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.angm"
+      },
+      "angle-one-ray": {
+        "key": "hint.angle-one-ray"
+      },
+      "angle-mixed-scales": {
+        "key": "hint.angle-mixed-scales"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "angm.step.readings",
+          "params": {
+            "a": "B",
+            "b": "A",
+            "ra": 45,
+            "rb": 75
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "angm.step.difference"
+        },
+        "math": "\\angle AOB=75^\\circ-45^\\circ=30^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-measure/L3/golden/3/open",
+    "generator": "geometry.angle-measure",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "protractor",
+      "measurement",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.MD.C.6"
+    ],
+    "prompt": {
+      "key": "angm.prompt.1",
+      "params": {
+        "angle": "AOB"
+      }
+    },
+    "math": "\\angle AOB",
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.8,
+        "xMax": 6.8,
+        "yMin": -1.2,
+        "yMax": 7.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "angm.alt",
+        "params": {
+          "a": "A",
+          "b": "B"
+        }
+      },
+      "elements": [
+        {
+          "type": "protractor",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 5.6
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 6.3,
+            "y": 1.11
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -4.53,
+            "y": 4.53
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 1.1,
+          "from": 10,
+          "to": 135,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6.75,
+            "y": 1.19
+          },
+          "text": "A",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4.84,
+            "y": 4.84
+          },
+          "text": "B",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "O",
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "free",
+      "rays": [
+        10,
+        135
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 125,
+        "den": 1
+      },
+      "display": "125",
+      "math": "125",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "55",
+        "math": "55",
+        "errorType": "angle-other-scale"
+      },
+      {
+        "display": "170",
+        "math": "170",
+        "errorType": "angle-one-ray"
+      },
+      {
+        "display": "135",
+        "math": "135",
+        "errorType": "angle-one-ray"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.angm"
+      },
+      "angle-other-scale": {
+        "key": "hint.angle-other-scale"
+      },
+      "angle-one-ray": {
+        "key": "hint.angle-one-ray"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "angm.step.readings",
+          "params": {
+            "a": "A",
+            "b": "B",
+            "ra": 10,
+            "rb": 135
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "angm.step.difference"
+        },
+        "math": "\\angle AOB=135^\\circ-10^\\circ=125^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-measure/L4/golden/1/open",
+    "generator": "geometry.angle-measure",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "protractor",
+      "measurement",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.MD.C.6"
+    ],
+    "prompt": {
+      "key": "angm.prompt.1",
+      "params": {
+        "angle": "AOB"
+      }
+    },
+    "math": "\\angle AOB",
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.8,
+        "xMax": 6.8,
+        "yMin": -1.2,
+        "yMax": 7.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "angm.alt",
+        "params": {
+          "a": "B",
+          "b": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "protractor",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 5.6
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -4.03,
+            "y": 4.97
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -5.43,
+            "y": 3.39
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 1.1,
+          "from": 129,
+          "to": 148,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4.31,
+            "y": 5.32
+          },
+          "text": "B",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.81,
+            "y": 3.63
+          },
+          "text": "A",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "O",
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "free",
+      "rays": [
+        129,
+        148
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 19,
+        "den": 1
+      },
+      "display": "19",
+      "math": "19",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "148",
+        "math": "148",
+        "errorType": "angle-one-ray"
+      },
+      {
+        "display": "161",
+        "math": "161",
+        "errorType": "angle-other-scale"
+      },
+      {
+        "display": "51",
+        "math": "51",
+        "errorType": "angle-one-ray"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.angm"
+      },
+      "angle-one-ray": {
+        "key": "hint.angle-one-ray"
+      },
+      "angle-other-scale": {
+        "key": "hint.angle-other-scale"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "angm.step.readings",
+          "params": {
+            "a": "B",
+            "b": "A",
+            "ra": 129,
+            "rb": 148
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "angm.step.difference"
+        },
+        "math": "\\angle AOB=148^\\circ-129^\\circ=19^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-measure/L4/golden/2/open",
+    "generator": "geometry.angle-measure",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "protractor",
+      "measurement",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.MD.C.6"
+    ],
+    "prompt": {
+      "key": "angm.prompt.1",
+      "params": {
+        "angle": "AOB"
+      }
+    },
+    "math": "\\angle AOB",
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.8,
+        "xMax": 6.8,
+        "yMin": -1.2,
+        "yMax": 7.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "angm.alt",
+        "params": {
+          "a": "B",
+          "b": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "protractor",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 5.6
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 6.09,
+            "y": 1.98
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 0.45,
+            "y": 6.38
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 1.1,
+          "from": 18,
+          "to": 86,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6.51,
+            "y": 2.12
+          },
+          "text": "B",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.48,
+            "y": 6.83
+          },
+          "text": "A",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "O",
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "free",
+      "rays": [
+        18,
+        86
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 68,
+        "den": 1
+      },
+      "display": "68",
+      "math": "68",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "76",
+        "math": "76",
+        "errorType": "angle-mixed-scales"
+      },
+      {
+        "display": "162",
+        "math": "162",
+        "errorType": "angle-one-ray"
+      },
+      {
+        "display": "86",
+        "math": "86",
+        "errorType": "angle-one-ray"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.angm"
+      },
+      "angle-mixed-scales": {
+        "key": "hint.angle-mixed-scales"
+      },
+      "angle-one-ray": {
+        "key": "hint.angle-one-ray"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "angm.step.readings",
+          "params": {
+            "a": "B",
+            "b": "A",
+            "ra": 18,
+            "rb": 86
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "angm.step.difference"
+        },
+        "math": "\\angle AOB=86^\\circ-18^\\circ=68^\\circ"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.angle-measure/L4/golden/3/open",
+    "generator": "geometry.angle-measure",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.angles",
+    "tags": [
+      "angles",
+      "protractor",
+      "measurement",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "US.CCSS.4.MD.C.6"
+    ],
+    "prompt": {
+      "key": "angm.prompt.1",
+      "params": {
+        "angle": "AOB"
+      }
+    },
+    "math": "\\angle AOB",
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": -6.8,
+        "xMax": 6.8,
+        "yMin": -1.2,
+        "yMax": 7.2
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "angm.alt",
+        "params": {
+          "a": "B",
+          "b": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "protractor",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 5.6
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": 5.85,
+            "y": 2.6
+          },
+          "role": "ray"
+        },
+        {
+          "type": "segment",
+          "from": {
+            "x": 0,
+            "y": 0
+          },
+          "to": {
+            "x": -2.08,
+            "y": 6.05
+          },
+          "role": "ray"
+        },
+        {
+          "type": "arc",
+          "center": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 1.1,
+          "from": 24,
+          "to": 109,
+          "role": "a"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6.26,
+            "y": 2.79
+          },
+          "text": "B",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -2.23,
+            "y": 6.48
+          },
+          "text": "A",
+          "role": "ray"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0,
+            "y": -0.75
+          },
+          "text": "O",
+          "role": "ray"
+        }
+      ]
+    },
+    "params": {
+      "kind": "free",
+      "rays": [
+        24,
+        109
+      ]
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 85,
+        "den": 1
+      },
+      "display": "85",
+      "math": "85",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "156",
+        "math": "156",
+        "errorType": "angle-one-ray"
+      },
+      {
+        "display": "95",
+        "math": "95",
+        "errorType": "angle-other-scale"
+      },
+      {
+        "display": "133",
+        "math": "133",
+        "errorType": "angle-added-readings"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.angm"
+      },
+      "angle-one-ray": {
+        "key": "hint.angle-one-ray"
+      },
+      "angle-other-scale": {
+        "key": "hint.angle-other-scale"
+      },
+      "angle-added-readings": {
+        "key": "hint.angle-added-readings"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "angm.step.readings",
+          "params": {
+            "a": "B",
+            "b": "A",
+            "ra": 24,
+            "rb": 109
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "angm.step.difference"
+        },
+        "math": "\\angle AOB=109^\\circ-24^\\circ=85^\\circ"
+      }
+    ]
+  }
+]

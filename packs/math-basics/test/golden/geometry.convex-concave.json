@@ -1,0 +1,5320 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "geometry.convex-concave/L0/golden/1/multi-select",
+    "generator": "geometry.convex-concave",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "polygons",
+      "convex",
+      "concave",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV"
+    ],
+    "prompt": {
+      "key": "cc.select.3",
+      "params": {
+        "type": "concave"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 30,
+        "yMin": 0,
+        "yMax": 22
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "cc.alt",
+        "params": {
+          "count": 6
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.45,
+              "y": 13.69
+            },
+            {
+              "x": 8.67,
+              "y": 16.65
+            },
+            {
+              "x": 7.23,
+              "y": 20.05
+            },
+            {
+              "x": 3.55,
+              "y": 20.51
+            },
+            {
+              "x": 1.33,
+              "y": 17.55
+            },
+            {
+              "x": 2.77,
+              "y": 14.15
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 12.69
+          },
+          "text": "A"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 14.04,
+              "y": 20.67
+            },
+            {
+              "x": 11.43,
+              "y": 16.14
+            },
+            {
+              "x": 15.96,
+              "y": 13.53
+            },
+            {
+              "x": 18.57,
+              "y": 18.06
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 12.53
+          },
+          "text": "B"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 26.27,
+              "y": 20.58
+            },
+            {
+              "x": 22.08,
+              "y": 19.38
+            },
+            {
+              "x": 21.93,
+              "y": 15.03
+            },
+            {
+              "x": 26.02,
+              "y": 13.54
+            },
+            {
+              "x": 28.7,
+              "y": 16.97
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25,
+            "y": 12.54
+          },
+          "text": "C"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.71,
+              "y": 5.44
+            },
+            {
+              "x": 4.66,
+              "y": 5.6
+            },
+            {
+              "x": 8.06,
+              "y": 4.39
+            },
+            {
+              "x": 7.64,
+              "y": 7.47
+            },
+            {
+              "x": 3.29,
+              "y": 9.04
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 3.39
+          },
+          "text": "D"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 17.75,
+              "y": 8.58
+            },
+            {
+              "x": 13.5,
+              "y": 9.48
+            },
+            {
+              "x": 11.32,
+              "y": 5.71
+            },
+            {
+              "x": 14.23,
+              "y": 2.48
+            },
+            {
+              "x": 18.2,
+              "y": 4.25
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 1.48
+          },
+          "text": "E"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 24.23,
+              "y": 2.48
+            },
+            {
+              "x": 28.2,
+              "y": 4.25
+            },
+            {
+              "x": 27.75,
+              "y": 8.58
+            },
+            {
+              "x": 23.5,
+              "y": 9.48
+            },
+            {
+              "x": 21.32,
+              "y": 5.71
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25,
+            "y": 1.48
+          },
+          "text": "F"
+        }
+      ]
+    },
+    "params": {
+      "kind": "select-concave",
+      "sides": [
+        6,
+        4,
+        5,
+        5,
+        5,
+        5
+      ],
+      "letters": "D"
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "hexagon A",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 6,
+              "letter": "A"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-convex-as-concave"
+        },
+        {
+          "display": "quadrilateral B",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 4,
+              "letter": "B"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-convex-as-concave"
+        },
+        {
+          "display": "pentagon C",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 5,
+              "letter": "C"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-convex-as-concave"
+        },
+        {
+          "display": "pentagon D",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 5,
+              "letter": "D"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "pentagon E",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 5,
+              "letter": "E"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-convex-as-concave"
+        },
+        {
+          "display": "pentagon F",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 5,
+              "letter": "F"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-convex-as-concave"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cc"
+      },
+      "cc-convex-as-concave": {
+        "key": "hint.cc-convex-as-concave"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cc.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.concave",
+          "params": {
+            "list": "D"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.convex",
+          "params": {
+            "list": "A, B, C, E, F"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.convex-concave/L0/golden/2/multi-select",
+    "generator": "geometry.convex-concave",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "polygons",
+      "convex",
+      "concave",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV"
+    ],
+    "prompt": {
+      "key": "cc.select.1",
+      "params": {
+        "type": "convex"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 30,
+        "yMin": 0,
+        "yMax": 22
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "cc.alt",
+        "params": {
+          "count": 6
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.16,
+              "y": 15.17
+            },
+            {
+              "x": 5.95,
+              "y": 17.05
+            },
+            {
+              "x": 6.86,
+              "y": 19.31
+            },
+            {
+              "x": 3.85,
+              "y": 19.65
+            },
+            {
+              "x": 1.39,
+              "y": 16.69
+            },
+            {
+              "x": 4.06,
+              "y": 13.72
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 12.72
+          },
+          "text": "A"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 12.88,
+              "y": 14.07
+            },
+            {
+              "x": 18.03,
+              "y": 14.98
+            },
+            {
+              "x": 17.12,
+              "y": 20.13
+            },
+            {
+              "x": 11.97,
+              "y": 19.22
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 13.07
+          },
+          "text": "B"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 25.39,
+              "y": 20.78
+            },
+            {
+              "x": 21.32,
+              "y": 17.49
+            },
+            {
+              "x": 24.61,
+              "y": 13.42
+            },
+            {
+              "x": 28.68,
+              "y": 16.71
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25,
+            "y": 12.42
+          },
+          "text": "C"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.81,
+              "y": 2.41
+            },
+            {
+              "x": 8.69,
+              "y": 5.91
+            },
+            {
+              "x": 5.19,
+              "y": 9.79
+            },
+            {
+              "x": 1.31,
+              "y": 6.29
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 1.41
+          },
+          "text": "D"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 16.5,
+              "y": 9.48
+            },
+            {
+              "x": 11.62,
+              "y": 7.6
+            },
+            {
+              "x": 13.5,
+              "y": 2.72
+            },
+            {
+              "x": 18.38,
+              "y": 4.6
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 1.72
+          },
+          "text": "E"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 26.69,
+              "y": 3.85
+            },
+            {
+              "x": 27.75,
+              "y": 6.93
+            },
+            {
+              "x": 26.96,
+              "y": 8.27
+            },
+            {
+              "x": 24.85,
+              "y": 6.52
+            },
+            {
+              "x": 22.16,
+              "y": 5.98
+            },
+            {
+              "x": 23.64,
+              "y": 3.47
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25,
+            "y": 2.47
+          },
+          "text": "F"
+        }
+      ]
+    },
+    "params": {
+      "kind": "select-convex",
+      "sides": [
+        6,
+        4,
+        4,
+        4,
+        4,
+        6
+      ],
+      "letters": "B, C, D, E"
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "hexagon A",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 6,
+              "letter": "A"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-concave-as-convex"
+        },
+        {
+          "display": "quadrilateral B",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 4,
+              "letter": "B"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "quadrilateral C",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 4,
+              "letter": "C"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "quadrilateral D",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 4,
+              "letter": "D"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "quadrilateral E",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 4,
+              "letter": "E"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "hexagon F",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 6,
+              "letter": "F"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-concave-as-convex"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cc"
+      },
+      "cc-concave-as-convex": {
+        "key": "hint.cc-concave-as-convex"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cc.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.convex",
+          "params": {
+            "list": "B, C, D, E"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.concave",
+          "params": {
+            "list": "A, F"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.convex-concave/L0/golden/3/multi-select",
+    "generator": "geometry.convex-concave",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "polygons",
+      "convex",
+      "concave",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV"
+    ],
+    "prompt": {
+      "key": "cc.select.1",
+      "params": {
+        "type": "convex"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 30,
+        "yMin": 0,
+        "yMax": 22
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "cc.alt",
+        "params": {
+          "count": 6
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 8.03,
+              "y": 14.98
+            },
+            {
+              "x": 8.35,
+              "y": 18.66
+            },
+            {
+              "x": 5.32,
+              "y": 20.79
+            },
+            {
+              "x": 1.97,
+              "y": 19.22
+            },
+            {
+              "x": 1.65,
+              "y": 15.54
+            },
+            {
+              "x": 4.68,
+              "y": 13.41
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 12.41
+          },
+          "text": "A"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 15.09,
+              "y": 19.88
+            },
+            {
+              "x": 11.48,
+              "y": 16.5
+            },
+            {
+              "x": 13.38,
+              "y": 14.95
+            },
+            {
+              "x": 15.07,
+              "y": 16.97
+            },
+            {
+              "x": 17.34,
+              "y": 18.86
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 13.95
+          },
+          "text": "B"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 24.55,
+              "y": 13.43
+            },
+            {
+              "x": 28.35,
+              "y": 15.54
+            },
+            {
+              "x": 27.52,
+              "y": 19.81
+            },
+            {
+              "x": 23.21,
+              "y": 20.34
+            },
+            {
+              "x": 21.37,
+              "y": 16.39
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25,
+            "y": 12.43
+          },
+          "text": "C"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.08,
+              "y": 9.64
+            },
+            {
+              "x": 1.46,
+              "y": 7.18
+            },
+            {
+              "x": 3.92,
+              "y": 2.56
+            },
+            {
+              "x": 8.54,
+              "y": 5.02
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 1.56
+          },
+          "text": "D"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 18.14,
+              "y": 8.06
+            },
+            {
+              "x": 13.04,
+              "y": 9.24
+            },
+            {
+              "x": 11.86,
+              "y": 4.14
+            },
+            {
+              "x": 16.96,
+              "y": 2.96
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 1.96
+          },
+          "text": "E"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 27.59,
+              "y": 4.31
+            },
+            {
+              "x": 26.91,
+              "y": 8.29
+            },
+            {
+              "x": 22.25,
+              "y": 6.56
+            },
+            {
+              "x": 24.87,
+              "y": 5.87
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25,
+            "y": 3.31
+          },
+          "text": "F"
+        }
+      ]
+    },
+    "params": {
+      "kind": "select-convex",
+      "sides": [
+        6,
+        5,
+        5,
+        4,
+        4,
+        4
+      ],
+      "letters": "A, C, D, E"
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "hexagon A",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 6,
+              "letter": "A"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "pentagon B",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 5,
+              "letter": "B"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-concave-as-convex"
+        },
+        {
+          "display": "pentagon C",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 5,
+              "letter": "C"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "quadrilateral D",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 4,
+              "letter": "D"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "quadrilateral E",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 4,
+              "letter": "E"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "quadrilateral F",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 4,
+              "letter": "F"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-concave-as-convex"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cc"
+      },
+      "cc-concave-as-convex": {
+        "key": "hint.cc-concave-as-convex"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cc.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.convex",
+          "params": {
+            "list": "A, C, D, E"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.concave",
+          "params": {
+            "list": "B, F"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.convex-concave/L1/golden/1/multi-select",
+    "generator": "geometry.convex-concave",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "polygons",
+      "convex",
+      "concave",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV"
+    ],
+    "prompt": {
+      "key": "cc.select.3",
+      "params": {
+        "type": "convex"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 30,
+        "yMin": 0,
+        "yMax": 22
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "cc.alt",
+        "params": {
+          "count": 6
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.5,
+              "y": 18.29
+            },
+            {
+              "x": 2.51,
+              "y": 15.19
+            },
+            {
+              "x": 5.01,
+              "y": 15.66
+            },
+            {
+              "x": 7.54,
+              "y": 14.54
+            },
+            {
+              "x": 7.63,
+              "y": 17.65
+            },
+            {
+              "x": 6.96,
+              "y": 19.61
+            },
+            {
+              "x": 3.86,
+              "y": 20.19
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 13.54
+          },
+          "text": "A"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 14.38,
+              "y": 14.02
+            },
+            {
+              "x": 16.41,
+              "y": 14.39
+            },
+            {
+              "x": 18.61,
+              "y": 16.55
+            },
+            {
+              "x": 16.92,
+              "y": 19.15
+            },
+            {
+              "x": 13.68,
+              "y": 20.45
+            },
+            {
+              "x": 11.82,
+              "y": 16.85
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 13.02
+          },
+          "text": "B"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 22.74,
+              "y": 14.62
+            },
+            {
+              "x": 25.23,
+              "y": 13.59
+            },
+            {
+              "x": 28,
+              "y": 15.86
+            },
+            {
+              "x": 27.81,
+              "y": 17.85
+            },
+            {
+              "x": 25.47,
+              "y": 20.43
+            },
+            {
+              "x": 23.82,
+              "y": 19.65
+            },
+            {
+              "x": 21.81,
+              "y": 16.47
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25,
+            "y": 12.59
+          },
+          "text": "C"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5.39,
+              "y": 2.68
+            },
+            {
+              "x": 8.5,
+              "y": 5.59
+            },
+            {
+              "x": 7.98,
+              "y": 7.7
+            },
+            {
+              "x": 3.82,
+              "y": 9.19
+            },
+            {
+              "x": 1.78,
+              "y": 5.42
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 1.68
+          },
+          "text": "D"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 12.42,
+              "y": 4.61
+            },
+            {
+              "x": 14.85,
+              "y": 3.01
+            },
+            {
+              "x": 17.57,
+              "y": 4.26
+            },
+            {
+              "x": 18.23,
+              "y": 5.88
+            },
+            {
+              "x": 16.29,
+              "y": 8.55
+            },
+            {
+              "x": 14.46,
+              "y": 7.39
+            },
+            {
+              "x": 12.77,
+              "y": 7.68
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 2.01
+          },
+          "text": "E"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 23.75,
+              "y": 3.01
+            },
+            {
+              "x": 27.42,
+              "y": 3.76
+            },
+            {
+              "x": 27.56,
+              "y": 7.01
+            },
+            {
+              "x": 25.36,
+              "y": 9.47
+            },
+            {
+              "x": 23.91,
+              "y": 9.03
+            },
+            {
+              "x": 21.61,
+              "y": 6.71
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25,
+            "y": 2.01
+          },
+          "text": "F"
+        }
+      ]
+    },
+    "params": {
+      "kind": "select-convex",
+      "sides": [
+        7,
+        6,
+        7,
+        5,
+        7,
+        6
+      ],
+      "letters": "B, C, D, F"
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "heptagon A",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 7,
+              "letter": "A"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-concave-as-convex"
+        },
+        {
+          "display": "hexagon B",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 6,
+              "letter": "B"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "heptagon C",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 7,
+              "letter": "C"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "pentagon D",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 5,
+              "letter": "D"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "heptagon E",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 7,
+              "letter": "E"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-concave-as-convex"
+        },
+        {
+          "display": "hexagon F",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 6,
+              "letter": "F"
+            }
+          },
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cc"
+      },
+      "cc-concave-as-convex": {
+        "key": "hint.cc-concave-as-convex"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cc.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.convex",
+          "params": {
+            "list": "B, C, D, F"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.concave",
+          "params": {
+            "list": "A, E"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.convex-concave/L1/golden/2/multi-select",
+    "generator": "geometry.convex-concave",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "polygons",
+      "convex",
+      "concave",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV"
+    ],
+    "prompt": {
+      "key": "cc.select.3",
+      "params": {
+        "type": "convex"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 30,
+        "yMin": 0,
+        "yMax": 22
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "cc.alt",
+        "params": {
+          "count": 6
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.79,
+              "y": 17.41
+            },
+            {
+              "x": 4.3,
+              "y": 14.18
+            },
+            {
+              "x": 6.29,
+              "y": 14.72
+            },
+            {
+              "x": 8.36,
+              "y": 18.18
+            },
+            {
+              "x": 5.16,
+              "y": 19.92
+            },
+            {
+              "x": 2.59,
+              "y": 18.82
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 13.18
+          },
+          "text": "A"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 14.92,
+              "y": 17.75
+            },
+            {
+              "x": 12.14,
+              "y": 18.86
+            },
+            {
+              "x": 14.22,
+              "y": 13.76
+            },
+            {
+              "x": 16.13,
+              "y": 14.38
+            },
+            {
+              "x": 17.99,
+              "y": 17.18
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 12.76
+          },
+          "text": "B"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 22.24,
+              "y": 18.86
+            },
+            {
+              "x": 21.98,
+              "y": 16.54
+            },
+            {
+              "x": 24.36,
+              "y": 14.12
+            },
+            {
+              "x": 26.09,
+              "y": 14.58
+            },
+            {
+              "x": 28.39,
+              "y": 16.34
+            },
+            {
+              "x": 28.47,
+              "y": 18.17
+            },
+            {
+              "x": 25.94,
+              "y": 19.97
+            },
+            {
+              "x": 23.97,
+              "y": 19.89
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25,
+            "y": 13.12
+          },
+          "text": "C"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.59,
+              "y": 7.05
+            },
+            {
+              "x": 5.07,
+              "y": 8.98
+            },
+            {
+              "x": 2.72,
+              "y": 8.85
+            },
+            {
+              "x": 1.41,
+              "y": 6.14
+            },
+            {
+              "x": 4.83,
+              "y": 5.47
+            },
+            {
+              "x": 7.2,
+              "y": 4.29
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 3.29
+          },
+          "text": "D"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 14.71,
+              "y": 9.59
+            },
+            {
+              "x": 12.61,
+              "y": 8.43
+            },
+            {
+              "x": 12.43,
+              "y": 4.93
+            },
+            {
+              "x": 15.09,
+              "y": 3.24
+            },
+            {
+              "x": 18.4,
+              "y": 6.57
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 2.24
+          },
+          "text": "E"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 27.84,
+              "y": 7.23
+            },
+            {
+              "x": 23.98,
+              "y": 9.49
+            },
+            {
+              "x": 22.22,
+              "y": 6.96
+            },
+            {
+              "x": 24.08,
+              "y": 5.02
+            },
+            {
+              "x": 25.04,
+              "y": 2.42
+            },
+            {
+              "x": 28.09,
+              "y": 4.45
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25,
+            "y": 1.42
+          },
+          "text": "F"
+        }
+      ]
+    },
+    "params": {
+      "kind": "select-convex",
+      "sides": [
+        6,
+        5,
+        8,
+        6,
+        5,
+        6
+      ],
+      "letters": "A, C, E"
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "hexagon A",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 6,
+              "letter": "A"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "pentagon B",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 5,
+              "letter": "B"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-concave-as-convex"
+        },
+        {
+          "display": "octagon C",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 8,
+              "letter": "C"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "hexagon D",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 6,
+              "letter": "D"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-concave-as-convex"
+        },
+        {
+          "display": "pentagon E",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 5,
+              "letter": "E"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "hexagon F",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 6,
+              "letter": "F"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-concave-as-convex"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cc"
+      },
+      "cc-concave-as-convex": {
+        "key": "hint.cc-concave-as-convex"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cc.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.convex",
+          "params": {
+            "list": "A, C, E"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.concave",
+          "params": {
+            "list": "B, D, F"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.convex-concave/L1/golden/3/multi-select",
+    "generator": "geometry.convex-concave",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "polygons",
+      "convex",
+      "concave",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV"
+    ],
+    "prompt": {
+      "key": "cc.select.1",
+      "params": {
+        "type": "convex"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 30,
+        "yMin": 0,
+        "yMax": 22
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "cc.alt",
+        "params": {
+          "count": 6
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 6.45,
+              "y": 14.12
+            },
+            {
+              "x": 8.21,
+              "y": 16.92
+            },
+            {
+              "x": 7.09,
+              "y": 19.29
+            },
+            {
+              "x": 4.36,
+              "y": 19.78
+            },
+            {
+              "x": 2.4,
+              "y": 18.55
+            },
+            {
+              "x": 2.68,
+              "y": 15.39
+            },
+            {
+              "x": 4.27,
+              "y": 13.93
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 12.93
+          },
+          "text": "A"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 11.34,
+              "y": 17.27
+            },
+            {
+              "x": 12.76,
+              "y": 14.77
+            },
+            {
+              "x": 16.27,
+              "y": 13.68
+            },
+            {
+              "x": 17.3,
+              "y": 14.92
+            },
+            {
+              "x": 17.82,
+              "y": 17.61
+            },
+            {
+              "x": 15.66,
+              "y": 18.43
+            },
+            {
+              "x": 14.37,
+              "y": 20.27
+            },
+            {
+              "x": 12.29,
+              "y": 18.91
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 12.68
+          },
+          "text": "B"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 28.26,
+              "y": 17.23
+            },
+            {
+              "x": 27.19,
+              "y": 18.65
+            },
+            {
+              "x": 24.55,
+              "y": 19.93
+            },
+            {
+              "x": 21.67,
+              "y": 18.51
+            },
+            {
+              "x": 22.35,
+              "y": 15.04
+            },
+            {
+              "x": 24.93,
+              "y": 13.85
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25,
+            "y": 12.85
+          },
+          "text": "C"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5.23,
+              "y": 8.88
+            },
+            {
+              "x": 3.39,
+              "y": 6.58
+            },
+            {
+              "x": 1.65,
+              "y": 5.67
+            },
+            {
+              "x": 3.58,
+              "y": 3.25
+            },
+            {
+              "x": 6.85,
+              "y": 3.71
+            },
+            {
+              "x": 8.27,
+              "y": 5.2
+            },
+            {
+              "x": 6.86,
+              "y": 8.83
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 2.25
+          },
+          "text": "D"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 13.3,
+              "y": 5.73
+            },
+            {
+              "x": 12.04,
+              "y": 4.1
+            },
+            {
+              "x": 14.73,
+              "y": 3.14
+            },
+            {
+              "x": 16.85,
+              "y": 3.47
+            },
+            {
+              "x": 17.72,
+              "y": 5.96
+            },
+            {
+              "x": 17.08,
+              "y": 8.04
+            },
+            {
+              "x": 14.46,
+              "y": 8.89
+            },
+            {
+              "x": 12.38,
+              "y": 8.21
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 2.14
+          },
+          "text": "E"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 21.56,
+              "y": 4.76
+            },
+            {
+              "x": 24.13,
+              "y": 2.59
+            },
+            {
+              "x": 27.8,
+              "y": 3.86
+            },
+            {
+              "x": 27.86,
+              "y": 6.28
+            },
+            {
+              "x": 25.11,
+              "y": 7.07
+            },
+            {
+              "x": 23.2,
+              "y": 8.22
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25,
+            "y": 1.59
+          },
+          "text": "F"
+        }
+      ]
+    },
+    "params": {
+      "kind": "select-convex",
+      "sides": [
+        7,
+        8,
+        6,
+        7,
+        8,
+        6
+      ],
+      "letters": "A, C"
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "heptagon A",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 7,
+              "letter": "A"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "octagon B",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 8,
+              "letter": "B"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-concave-as-convex"
+        },
+        {
+          "display": "hexagon C",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 6,
+              "letter": "C"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "heptagon D",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 7,
+              "letter": "D"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-concave-as-convex"
+        },
+        {
+          "display": "octagon E",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 8,
+              "letter": "E"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-concave-as-convex"
+        },
+        {
+          "display": "hexagon F",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 6,
+              "letter": "F"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-concave-as-convex"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cc"
+      },
+      "cc-concave-as-convex": {
+        "key": "hint.cc-concave-as-convex"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cc.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.convex",
+          "params": {
+            "list": "A, C"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.concave",
+          "params": {
+            "list": "B, D, E, F"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.convex-concave/L2/golden/1/multi-select",
+    "generator": "geometry.convex-concave",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "polygons",
+      "convex",
+      "concave",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV"
+    ],
+    "prompt": {
+      "key": "cc.select.3",
+      "params": {
+        "type": "concave"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 30,
+        "yMin": 0,
+        "yMax": 22
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "cc.alt",
+        "params": {
+          "count": 6
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 8.38,
+              "y": 16.64
+            },
+            {
+              "x": 6.11,
+              "y": 19.9
+            },
+            {
+              "x": 3.45,
+              "y": 19.83
+            },
+            {
+              "x": 1.67,
+              "y": 16
+            },
+            {
+              "x": 4.29,
+              "y": 13.47
+            },
+            {
+              "x": 6.16,
+              "y": 14.23
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 12.47
+          },
+          "text": "A"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 17.44,
+              "y": 17.55
+            },
+            {
+              "x": 17.16,
+              "y": 19.42
+            },
+            {
+              "x": 12.97,
+              "y": 20.09
+            },
+            {
+              "x": 12.14,
+              "y": 17.67
+            },
+            {
+              "x": 12.58,
+              "y": 15.89
+            },
+            {
+              "x": 14.34,
+              "y": 14.32
+            },
+            {
+              "x": 17.61,
+              "y": 14.53
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 13.32
+          },
+          "text": "B"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 22.92,
+              "y": 18.05
+            },
+            {
+              "x": 22.13,
+              "y": 15.37
+            },
+            {
+              "x": 23.6,
+              "y": 13.79
+            },
+            {
+              "x": 27.25,
+              "y": 14.35
+            },
+            {
+              "x": 28.39,
+              "y": 16.67
+            },
+            {
+              "x": 27.46,
+              "y": 18.3
+            },
+            {
+              "x": 25.35,
+              "y": 19.82
+            },
+            {
+              "x": 23.79,
+              "y": 20.12
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25,
+            "y": 12.79
+          },
+          "text": "C"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 2.34,
+              "y": 4.72
+            },
+            {
+              "x": 3.39,
+              "y": 3.82
+            },
+            {
+              "x": 5.13,
+              "y": 3.19
+            },
+            {
+              "x": 7.21,
+              "y": 3.35
+            },
+            {
+              "x": 7.72,
+              "y": 5.52
+            },
+            {
+              "x": 7.59,
+              "y": 6.81
+            },
+            {
+              "x": 6.02,
+              "y": 7.88
+            },
+            {
+              "x": 5.23,
+              "y": 9.31
+            },
+            {
+              "x": 3.32,
+              "y": 8.77
+            },
+            {
+              "x": 1.44,
+              "y": 6.73
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 2.19
+          },
+          "text": "D"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 12.29,
+              "y": 6.55
+            },
+            {
+              "x": 12.77,
+              "y": 4.5
+            },
+            {
+              "x": 16.6,
+              "y": 3.29
+            },
+            {
+              "x": 17.39,
+              "y": 4.79
+            },
+            {
+              "x": 17.83,
+              "y": 7.61
+            },
+            {
+              "x": 13.61,
+              "y": 8.52
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 2.29
+          },
+          "text": "E"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 22.61,
+              "y": 3.86
+            },
+            {
+              "x": 24.86,
+              "y": 2.54
+            },
+            {
+              "x": 26.37,
+              "y": 3.62
+            },
+            {
+              "x": 27.64,
+              "y": 5.08
+            },
+            {
+              "x": 27.45,
+              "y": 6.39
+            },
+            {
+              "x": 26.51,
+              "y": 9.07
+            },
+            {
+              "x": 23.86,
+              "y": 9.41
+            },
+            {
+              "x": 22.01,
+              "y": 8.26
+            },
+            {
+              "x": 21.71,
+              "y": 6.1
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25,
+            "y": 1.54
+          },
+          "text": "F"
+        }
+      ]
+    },
+    "params": {
+      "kind": "select-concave",
+      "sides": [
+        6,
+        7,
+        8,
+        10,
+        6,
+        9
+      ],
+      "letters": "D"
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "hexagon A",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 6,
+              "letter": "A"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-convex-as-concave"
+        },
+        {
+          "display": "heptagon B",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 7,
+              "letter": "B"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-convex-as-concave"
+        },
+        {
+          "display": "octagon C",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 8,
+              "letter": "C"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-convex-as-concave"
+        },
+        {
+          "display": "decagon D",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 10,
+              "letter": "D"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "hexagon E",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 6,
+              "letter": "E"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-convex-as-concave"
+        },
+        {
+          "display": "nonagon F",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 9,
+              "letter": "F"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-convex-as-concave"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cc"
+      },
+      "cc-convex-as-concave": {
+        "key": "hint.cc-convex-as-concave"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cc.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.concave",
+          "params": {
+            "list": "D"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.convex",
+          "params": {
+            "list": "A, B, C, E, F"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.convex-concave/L2/golden/2/multi-select",
+    "generator": "geometry.convex-concave",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "polygons",
+      "convex",
+      "concave",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV"
+    ],
+    "prompt": {
+      "key": "cc.select.2",
+      "params": {
+        "type": "convex"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 30,
+        "yMin": 0,
+        "yMax": 22
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "cc.alt",
+        "params": {
+          "count": 6
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5.78,
+              "y": 19.55
+            },
+            {
+              "x": 3.27,
+              "y": 20.17
+            },
+            {
+              "x": 2,
+              "y": 17.58
+            },
+            {
+              "x": 3.19,
+              "y": 14.59
+            },
+            {
+              "x": 5.57,
+              "y": 13.86
+            },
+            {
+              "x": 8.3,
+              "y": 15.58
+            },
+            {
+              "x": 7.84,
+              "y": 18.71
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 12.86
+          },
+          "text": "A"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 13.3,
+              "y": 14.8
+            },
+            {
+              "x": 16.68,
+              "y": 14.22
+            },
+            {
+              "x": 17.62,
+              "y": 15.01
+            },
+            {
+              "x": 17.65,
+              "y": 18.31
+            },
+            {
+              "x": 16.31,
+              "y": 19.76
+            },
+            {
+              "x": 13.65,
+              "y": 20.48
+            },
+            {
+              "x": 12.36,
+              "y": 18.61
+            },
+            {
+              "x": 11.9,
+              "y": 15.58
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 13.22
+          },
+          "text": "B"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 27.5,
+              "y": 16.02
+            },
+            {
+              "x": 27.83,
+              "y": 18.64
+            },
+            {
+              "x": 25.89,
+              "y": 18.66
+            },
+            {
+              "x": 22.86,
+              "y": 19.74
+            },
+            {
+              "x": 21.79,
+              "y": 18.48
+            },
+            {
+              "x": 21.57,
+              "y": 16.14
+            },
+            {
+              "x": 24.31,
+              "y": 15.34
+            },
+            {
+              "x": 26.17,
+              "y": 13.99
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25,
+            "y": 12.99
+          },
+          "text": "C"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.13,
+              "y": 3.46
+            },
+            {
+              "x": 5.12,
+              "y": 3.09
+            },
+            {
+              "x": 7.24,
+              "y": 3.22
+            },
+            {
+              "x": 8.12,
+              "y": 5.32
+            },
+            {
+              "x": 8.43,
+              "y": 7.46
+            },
+            {
+              "x": 5.59,
+              "y": 9.18
+            },
+            {
+              "x": 3.97,
+              "y": 8.14
+            },
+            {
+              "x": 2.42,
+              "y": 7.81
+            },
+            {
+              "x": 2.17,
+              "y": 5.57
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 2.09
+          },
+          "text": "D"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 13.51,
+              "y": 8.78
+            },
+            {
+              "x": 12.94,
+              "y": 5.71
+            },
+            {
+              "x": 12.8,
+              "y": 4.16
+            },
+            {
+              "x": 16.01,
+              "y": 2.73
+            },
+            {
+              "x": 17.59,
+              "y": 4.57
+            },
+            {
+              "x": 17.86,
+              "y": 6.95
+            },
+            {
+              "x": 15.53,
+              "y": 9.16
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 1.73
+          },
+          "text": "E"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 21.89,
+              "y": 5.24
+            },
+            {
+              "x": 23.56,
+              "y": 3.65
+            },
+            {
+              "x": 25.73,
+              "y": 4.14
+            },
+            {
+              "x": 27.36,
+              "y": 4.69
+            },
+            {
+              "x": 27.74,
+              "y": 6.9
+            },
+            {
+              "x": 26.08,
+              "y": 8.79
+            },
+            {
+              "x": 23.7,
+              "y": 8.51
+            },
+            {
+              "x": 22.29,
+              "y": 6.78
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25,
+            "y": 2.65
+          },
+          "text": "F"
+        }
+      ]
+    },
+    "params": {
+      "kind": "select-convex",
+      "sides": [
+        7,
+        8,
+        8,
+        9,
+        7,
+        8
+      ],
+      "letters": "A, B, E, F"
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "heptagon A",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 7,
+              "letter": "A"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "octagon B",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 8,
+              "letter": "B"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "octagon C",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 8,
+              "letter": "C"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-concave-as-convex"
+        },
+        {
+          "display": "nonagon D",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 9,
+              "letter": "D"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-concave-as-convex"
+        },
+        {
+          "display": "heptagon E",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 7,
+              "letter": "E"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "octagon F",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 8,
+              "letter": "F"
+            }
+          },
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cc"
+      },
+      "cc-concave-as-convex": {
+        "key": "hint.cc-concave-as-convex"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cc.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.convex",
+          "params": {
+            "list": "A, B, E, F"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.concave",
+          "params": {
+            "list": "C, D"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.convex-concave/L2/golden/3/multi-select",
+    "generator": "geometry.convex-concave",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "geometry.polygons",
+    "tags": [
+      "polygons",
+      "convex",
+      "concave",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV"
+    ],
+    "prompt": {
+      "key": "cc.select.2",
+      "params": {
+        "type": "concave"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 30,
+        "yMin": 0,
+        "yMax": 22
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "cc.alt",
+        "params": {
+          "count": 6
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.88,
+              "y": 15.33
+            },
+            {
+              "x": 7.62,
+              "y": 17.61
+            },
+            {
+              "x": 7.02,
+              "y": 19.08
+            },
+            {
+              "x": 5.24,
+              "y": 20.23
+            },
+            {
+              "x": 2.09,
+              "y": 19.28
+            },
+            {
+              "x": 3.18,
+              "y": 16.97
+            },
+            {
+              "x": 3.56,
+              "y": 14.72
+            },
+            {
+              "x": 5.52,
+              "y": 14.16
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 13.16
+          },
+          "text": "A"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 16.74,
+              "y": 19.76
+            },
+            {
+              "x": 14.18,
+              "y": 20.03
+            },
+            {
+              "x": 11.62,
+              "y": 16.98
+            },
+            {
+              "x": 12.71,
+              "y": 14.68
+            },
+            {
+              "x": 15.32,
+              "y": 15.48
+            },
+            {
+              "x": 18.37,
+              "y": 16.56
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 13.68
+          },
+          "text": "B"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 26.54,
+              "y": 16.17
+            },
+            {
+              "x": 27.7,
+              "y": 18.16
+            },
+            {
+              "x": 26.63,
+              "y": 19.32
+            },
+            {
+              "x": 24.65,
+              "y": 20.38
+            },
+            {
+              "x": 22.15,
+              "y": 18.96
+            },
+            {
+              "x": 22.82,
+              "y": 16.96
+            },
+            {
+              "x": 22.39,
+              "y": 15.07
+            },
+            {
+              "x": 24.58,
+              "y": 14.11
+            },
+            {
+              "x": 25.95,
+              "y": 13.89
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25,
+            "y": 12.89
+          },
+          "text": "C"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5.82,
+              "y": 3.46
+            },
+            {
+              "x": 7.4,
+              "y": 4.73
+            },
+            {
+              "x": 8.11,
+              "y": 6.02
+            },
+            {
+              "x": 6.87,
+              "y": 7.41
+            },
+            {
+              "x": 5.57,
+              "y": 9.58
+            },
+            {
+              "x": 3.59,
+              "y": 8.98
+            },
+            {
+              "x": 2.33,
+              "y": 8.26
+            },
+            {
+              "x": 2.02,
+              "y": 6.03
+            },
+            {
+              "x": 3.35,
+              "y": 5.03
+            },
+            {
+              "x": 4.48,
+              "y": 3.37
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 2.37
+          },
+          "text": "D"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 12.13,
+              "y": 6.59
+            },
+            {
+              "x": 12.1,
+              "y": 5.63
+            },
+            {
+              "x": 13.44,
+              "y": 3.89
+            },
+            {
+              "x": 16.53,
+              "y": 3.45
+            },
+            {
+              "x": 18.11,
+              "y": 4.28
+            },
+            {
+              "x": 17.69,
+              "y": 7.11
+            },
+            {
+              "x": 15.8,
+              "y": 8.85
+            },
+            {
+              "x": 13.15,
+              "y": 8.76
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 2.45
+          },
+          "text": "E"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 23.26,
+              "y": 9.02
+            },
+            {
+              "x": 22.8,
+              "y": 6.26
+            },
+            {
+              "x": 21.73,
+              "y": 4.84
+            },
+            {
+              "x": 24.1,
+              "y": 2.99
+            },
+            {
+              "x": 26.37,
+              "y": 3.37
+            },
+            {
+              "x": 27.61,
+              "y": 5.14
+            },
+            {
+              "x": 27.96,
+              "y": 6.81
+            },
+            {
+              "x": 27,
+              "y": 8.52
+            },
+            {
+              "x": 24.76,
+              "y": 9.52
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 25,
+            "y": 1.99
+          },
+          "text": "F"
+        }
+      ]
+    },
+    "params": {
+      "kind": "select-concave",
+      "sides": [
+        8,
+        6,
+        9,
+        10,
+        8,
+        9
+      ],
+      "letters": "A, C, D, F"
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "octagon A",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 8,
+              "letter": "A"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "hexagon B",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 6,
+              "letter": "B"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-convex-as-concave"
+        },
+        {
+          "display": "nonagon C",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 9,
+              "letter": "C"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "decagon D",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 10,
+              "letter": "D"
+            }
+          },
+          "correct": true
+        },
+        {
+          "display": "octagon E",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 8,
+              "letter": "E"
+            }
+          },
+          "correct": false,
+          "errorType": "cc-convex-as-concave"
+        },
+        {
+          "display": "nonagon F",
+          "displayMessage": {
+            "key": "poly.option",
+            "params": {
+              "n": 9,
+              "letter": "F"
+            }
+          },
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.cc"
+      },
+      "cc-convex-as-concave": {
+        "key": "hint.cc-convex-as-concave"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cc.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.concave",
+          "params": {
+            "list": "A, C, D, F"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.convex",
+          "params": {
+            "list": "B, E"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.convex-concave/L0/golden/1",
+    "generator": "geometry.convex-concave",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "choice",
+    "topic": "geometry.polygons",
+    "tags": [
+      "polygons",
+      "convex",
+      "concave",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV"
+    ],
+    "prompt": {
+      "key": "cc.find.3",
+      "params": {
+        "type": "concave"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 20,
+        "yMin": 0,
+        "yMax": 22
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "cc.alt",
+        "params": {
+          "count": 4
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.33,
+              "y": 17.55
+            },
+            {
+              "x": 4.55,
+              "y": 13.43
+            },
+            {
+              "x": 8.67,
+              "y": 16.65
+            },
+            {
+              "x": 5.45,
+              "y": 20.77
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 12.43
+          },
+          "text": "A"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 14.61,
+              "y": 13.42
+            },
+            {
+              "x": 17.99,
+              "y": 14.93
+            },
+            {
+              "x": 18.38,
+              "y": 18.6
+            },
+            {
+              "x": 15.39,
+              "y": 20.78
+            },
+            {
+              "x": 12.01,
+              "y": 19.27
+            },
+            {
+              "x": 11.62,
+              "y": 15.6
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 12.42
+          },
+          "text": "B"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5.64,
+              "y": 9.74
+            },
+            {
+              "x": 2.17,
+              "y": 8.48
+            },
+            {
+              "x": 1.52,
+              "y": 4.83
+            },
+            {
+              "x": 4.36,
+              "y": 2.46
+            },
+            {
+              "x": 7.83,
+              "y": 3.72
+            },
+            {
+              "x": 8.48,
+              "y": 7.37
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 1.46
+          },
+          "text": "C"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 14.24,
+              "y": 9.03
+            },
+            {
+              "x": 12.07,
+              "y": 4.32
+            },
+            {
+              "x": 16.79,
+              "y": 3.99
+            },
+            {
+              "x": 15.23,
+              "y": 6.16
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 2.99
+          },
+          "text": "D"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-concave",
+      "sides": [
+        4,
+        6,
+        6,
+        4
+      ],
+      "letters": "D"
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "quadrilateral D"
+      ],
+      "display": "quadrilateral D",
+      "displayMessage": {
+        "key": "poly.option",
+        "params": {
+          "n": 4,
+          "letter": "D"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "hexagon C",
+        "displayMessage": {
+          "key": "poly.option",
+          "params": {
+            "n": 6,
+            "letter": "C"
+          }
+        },
+        "errorType": "cc-convex-as-concave"
+      },
+      {
+        "display": "hexagon B",
+        "displayMessage": {
+          "key": "poly.option",
+          "params": {
+            "n": 6,
+            "letter": "B"
+          }
+        },
+        "errorType": "cc-convex-as-concave"
+      },
+      {
+        "display": "quadrilateral A",
+        "displayMessage": {
+          "key": "poly.option",
+          "params": {
+            "n": 4,
+            "letter": "A"
+          }
+        },
+        "errorType": "cc-convex-as-concave"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cc"
+      },
+      "cc-convex-as-concave": {
+        "key": "hint.cc-convex-as-concave"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cc.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.concave",
+          "params": {
+            "list": "D"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.convex",
+          "params": {
+            "list": "A, B, C"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.convex-concave/L1/golden/1",
+    "generator": "geometry.convex-concave",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "choice",
+    "topic": "geometry.polygons",
+    "tags": [
+      "polygons",
+      "convex",
+      "concave",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV"
+    ],
+    "prompt": {
+      "key": "cc.find.3",
+      "params": {
+        "type": "convex"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 20,
+        "yMin": 0,
+        "yMax": 22
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "cc.alt",
+        "params": {
+          "count": 4
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.94,
+              "y": 18.84
+            },
+            {
+              "x": 5.85,
+              "y": 20
+            },
+            {
+              "x": 2.17,
+              "y": 18.56
+            },
+            {
+              "x": 1.86,
+              "y": 16.35
+            },
+            {
+              "x": 3.67,
+              "y": 14.41
+            },
+            {
+              "x": 7.75,
+              "y": 15.49
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 13.41
+          },
+          "text": "A"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 16.9,
+              "y": 19.47
+            },
+            {
+              "x": 14.66,
+              "y": 17.54
+            },
+            {
+              "x": 12.13,
+              "y": 16.39
+            },
+            {
+              "x": 15.3,
+              "y": 13.51
+            },
+            {
+              "x": 17.77,
+              "y": 15.95
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 12.51
+          },
+          "text": "B"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.82,
+              "y": 6.01
+            },
+            {
+              "x": 6.4,
+              "y": 8.97
+            },
+            {
+              "x": 4.53,
+              "y": 9.33
+            },
+            {
+              "x": 2.44,
+              "y": 8.5
+            },
+            {
+              "x": 1.62,
+              "y": 5.07
+            },
+            {
+              "x": 3.48,
+              "y": 3.23
+            },
+            {
+              "x": 5.87,
+              "y": 3.16
+            },
+            {
+              "x": 6.11,
+              "y": 5.03
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 2.16
+          },
+          "text": "C"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 11.67,
+              "y": 5.88
+            },
+            {
+              "x": 12.39,
+              "y": 3.99
+            },
+            {
+              "x": 14.7,
+              "y": 2.6
+            },
+            {
+              "x": 17.79,
+              "y": 4.43
+            },
+            {
+              "x": 17.89,
+              "y": 6.42
+            },
+            {
+              "x": 15.36,
+              "y": 7.32
+            },
+            {
+              "x": 14.21,
+              "y": 8.8
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 1.6
+          },
+          "text": "D"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-convex",
+      "sides": [
+        6,
+        5,
+        8,
+        7
+      ],
+      "letters": "A"
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "hexagon A"
+      ],
+      "display": "hexagon A",
+      "displayMessage": {
+        "key": "poly.option",
+        "params": {
+          "n": 6,
+          "letter": "A"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "heptagon D",
+        "displayMessage": {
+          "key": "poly.option",
+          "params": {
+            "n": 7,
+            "letter": "D"
+          }
+        },
+        "errorType": "cc-concave-as-convex"
+      },
+      {
+        "display": "octagon C",
+        "displayMessage": {
+          "key": "poly.option",
+          "params": {
+            "n": 8,
+            "letter": "C"
+          }
+        },
+        "errorType": "cc-concave-as-convex"
+      },
+      {
+        "display": "pentagon B",
+        "displayMessage": {
+          "key": "poly.option",
+          "params": {
+            "n": 5,
+            "letter": "B"
+          }
+        },
+        "errorType": "cc-concave-as-convex"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cc"
+      },
+      "cc-concave-as-convex": {
+        "key": "hint.cc-concave-as-convex"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cc.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.convex",
+          "params": {
+            "list": "A"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.concave",
+          "params": {
+            "list": "B, C, D"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.convex-concave/L2/golden/1",
+    "generator": "geometry.convex-concave",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "choice",
+    "topic": "geometry.polygons",
+    "tags": [
+      "polygons",
+      "convex",
+      "concave",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV"
+    ],
+    "prompt": {
+      "key": "cc.find.1",
+      "params": {
+        "type": "concave"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 20,
+        "yMin": 0,
+        "yMax": 22
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "cc.alt",
+        "params": {
+          "count": 4
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.3,
+              "y": 14.87
+            },
+            {
+              "x": 6.58,
+              "y": 14.05
+            },
+            {
+              "x": 8.02,
+              "y": 17.31
+            },
+            {
+              "x": 6.34,
+              "y": 19.75
+            },
+            {
+              "x": 3.52,
+              "y": 20.36
+            },
+            {
+              "x": 1.66,
+              "y": 16.51
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 13.05
+          },
+          "text": "A"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 17.43,
+              "y": 17.22
+            },
+            {
+              "x": 16.87,
+              "y": 19.25
+            },
+            {
+              "x": 14.85,
+              "y": 19.8
+            },
+            {
+              "x": 11.93,
+              "y": 17.87
+            },
+            {
+              "x": 12.37,
+              "y": 15.84
+            },
+            {
+              "x": 14.46,
+              "y": 13.69
+            },
+            {
+              "x": 17.78,
+              "y": 15.03
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 12.69
+          },
+          "text": "B"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.59,
+              "y": 9.3
+            },
+            {
+              "x": 2.38,
+              "y": 6.88
+            },
+            {
+              "x": 2.04,
+              "y": 4.06
+            },
+            {
+              "x": 5.52,
+              "y": 2.77
+            },
+            {
+              "x": 6.86,
+              "y": 3.87
+            },
+            {
+              "x": 6.97,
+              "y": 5.93
+            },
+            {
+              "x": 6.96,
+              "y": 8.51
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 1.77
+          },
+          "text": "C"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 13.58,
+              "y": 7.01
+            },
+            {
+              "x": 11.75,
+              "y": 5.21
+            },
+            {
+              "x": 14.31,
+              "y": 3.14
+            },
+            {
+              "x": 17.64,
+              "y": 3.52
+            },
+            {
+              "x": 18.62,
+              "y": 6.46
+            },
+            {
+              "x": 16.92,
+              "y": 8.64
+            },
+            {
+              "x": 15.36,
+              "y": 9.71
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 2.14
+          },
+          "text": "D"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-concave",
+      "sides": [
+        6,
+        7,
+        7,
+        7
+      ],
+      "letters": "D"
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "heptagon D"
+      ],
+      "display": "heptagon D",
+      "displayMessage": {
+        "key": "poly.option",
+        "params": {
+          "n": 7,
+          "letter": "D"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "hexagon A",
+        "displayMessage": {
+          "key": "poly.option",
+          "params": {
+            "n": 6,
+            "letter": "A"
+          }
+        },
+        "errorType": "cc-convex-as-concave"
+      },
+      {
+        "display": "heptagon C",
+        "displayMessage": {
+          "key": "poly.option",
+          "params": {
+            "n": 7,
+            "letter": "C"
+          }
+        },
+        "errorType": "cc-convex-as-concave"
+      },
+      {
+        "display": "heptagon B",
+        "displayMessage": {
+          "key": "poly.option",
+          "params": {
+            "n": 7,
+            "letter": "B"
+          }
+        },
+        "errorType": "cc-convex-as-concave"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cc"
+      },
+      "cc-convex-as-concave": {
+        "key": "hint.cc-convex-as-concave"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cc.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.concave",
+          "params": {
+            "list": "D"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.convex",
+          "params": {
+            "list": "A, B, C"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.convex-concave/L0/golden/1/true-false",
+    "generator": "geometry.convex-concave",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "true-false",
+    "topic": "geometry.polygons",
+    "tags": [
+      "polygons",
+      "convex",
+      "concave",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV"
+    ],
+    "prompt": {
+      "key": "cc.find.3",
+      "params": {
+        "type": "concave"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 20,
+        "yMin": 0,
+        "yMax": 22
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "cc.alt",
+        "params": {
+          "count": 4
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1.33,
+              "y": 17.55
+            },
+            {
+              "x": 4.55,
+              "y": 13.43
+            },
+            {
+              "x": 8.67,
+              "y": 16.65
+            },
+            {
+              "x": 5.45,
+              "y": 20.77
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 12.43
+          },
+          "text": "A"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 14.61,
+              "y": 13.42
+            },
+            {
+              "x": 17.99,
+              "y": 14.93
+            },
+            {
+              "x": 18.38,
+              "y": 18.6
+            },
+            {
+              "x": 15.39,
+              "y": 20.78
+            },
+            {
+              "x": 12.01,
+              "y": 19.27
+            },
+            {
+              "x": 11.62,
+              "y": 15.6
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 12.42
+          },
+          "text": "B"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5.64,
+              "y": 9.74
+            },
+            {
+              "x": 2.17,
+              "y": 8.48
+            },
+            {
+              "x": 1.52,
+              "y": 4.83
+            },
+            {
+              "x": 4.36,
+              "y": 2.46
+            },
+            {
+              "x": 7.83,
+              "y": 3.72
+            },
+            {
+              "x": 8.48,
+              "y": 7.37
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 1.46
+          },
+          "text": "C"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 14.24,
+              "y": 9.03
+            },
+            {
+              "x": 12.07,
+              "y": 4.32
+            },
+            {
+              "x": 16.79,
+              "y": 3.99
+            },
+            {
+              "x": 15.23,
+              "y": 6.16
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 2.99
+          },
+          "text": "D"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-concave",
+      "sides": [
+        4,
+        6,
+        6,
+        4
+      ],
+      "letters": "D"
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "quadrilateral D"
+      ],
+      "display": "quadrilateral D",
+      "displayMessage": {
+        "key": "poly.option",
+        "params": {
+          "n": 4,
+          "letter": "D"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "hexagon C",
+        "displayMessage": {
+          "key": "poly.option",
+          "params": {
+            "n": 6,
+            "letter": "C"
+          }
+        },
+        "errorType": "cc-convex-as-concave"
+      },
+      {
+        "display": "hexagon B",
+        "displayMessage": {
+          "key": "poly.option",
+          "params": {
+            "n": 6,
+            "letter": "B"
+          }
+        },
+        "errorType": "cc-convex-as-concave"
+      },
+      {
+        "display": "quadrilateral A",
+        "displayMessage": {
+          "key": "poly.option",
+          "params": {
+            "n": 4,
+            "letter": "A"
+          }
+        },
+        "errorType": "cc-convex-as-concave"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cc"
+      },
+      "cc-convex-as-concave": {
+        "key": "hint.cc-convex-as-concave"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cc.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.concave",
+          "params": {
+            "list": "D"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.convex",
+          "params": {
+            "list": "A, B, C"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.convex-concave/L1/golden/1/true-false",
+    "generator": "geometry.convex-concave",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "true-false",
+    "topic": "geometry.polygons",
+    "tags": [
+      "polygons",
+      "convex",
+      "concave",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV"
+    ],
+    "prompt": {
+      "key": "cc.find.3",
+      "params": {
+        "type": "convex"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 20,
+        "yMin": 0,
+        "yMax": 22
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "cc.alt",
+        "params": {
+          "count": 4
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.94,
+              "y": 18.84
+            },
+            {
+              "x": 5.85,
+              "y": 20
+            },
+            {
+              "x": 2.17,
+              "y": 18.56
+            },
+            {
+              "x": 1.86,
+              "y": 16.35
+            },
+            {
+              "x": 3.67,
+              "y": 14.41
+            },
+            {
+              "x": 7.75,
+              "y": 15.49
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 13.41
+          },
+          "text": "A"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 16.9,
+              "y": 19.47
+            },
+            {
+              "x": 14.66,
+              "y": 17.54
+            },
+            {
+              "x": 12.13,
+              "y": 16.39
+            },
+            {
+              "x": 15.3,
+              "y": 13.51
+            },
+            {
+              "x": 17.77,
+              "y": 15.95
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 12.51
+          },
+          "text": "B"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 7.82,
+              "y": 6.01
+            },
+            {
+              "x": 6.4,
+              "y": 8.97
+            },
+            {
+              "x": 4.53,
+              "y": 9.33
+            },
+            {
+              "x": 2.44,
+              "y": 8.5
+            },
+            {
+              "x": 1.62,
+              "y": 5.07
+            },
+            {
+              "x": 3.48,
+              "y": 3.23
+            },
+            {
+              "x": 5.87,
+              "y": 3.16
+            },
+            {
+              "x": 6.11,
+              "y": 5.03
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 2.16
+          },
+          "text": "C"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 11.67,
+              "y": 5.88
+            },
+            {
+              "x": 12.39,
+              "y": 3.99
+            },
+            {
+              "x": 14.7,
+              "y": 2.6
+            },
+            {
+              "x": 17.79,
+              "y": 4.43
+            },
+            {
+              "x": 17.89,
+              "y": 6.42
+            },
+            {
+              "x": 15.36,
+              "y": 7.32
+            },
+            {
+              "x": 14.21,
+              "y": 8.8
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 1.6
+          },
+          "text": "D"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-convex",
+      "sides": [
+        6,
+        5,
+        8,
+        7
+      ],
+      "letters": "A"
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "hexagon A"
+      ],
+      "display": "hexagon A",
+      "displayMessage": {
+        "key": "poly.option",
+        "params": {
+          "n": 6,
+          "letter": "A"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "heptagon D",
+        "displayMessage": {
+          "key": "poly.option",
+          "params": {
+            "n": 7,
+            "letter": "D"
+          }
+        },
+        "errorType": "cc-concave-as-convex"
+      },
+      {
+        "display": "octagon C",
+        "displayMessage": {
+          "key": "poly.option",
+          "params": {
+            "n": 8,
+            "letter": "C"
+          }
+        },
+        "errorType": "cc-concave-as-convex"
+      },
+      {
+        "display": "pentagon B",
+        "displayMessage": {
+          "key": "poly.option",
+          "params": {
+            "n": 5,
+            "letter": "B"
+          }
+        },
+        "errorType": "cc-concave-as-convex"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cc"
+      },
+      "cc-concave-as-convex": {
+        "key": "hint.cc-concave-as-convex"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cc.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.convex",
+          "params": {
+            "list": "A"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.concave",
+          "params": {
+            "list": "B, C, D"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.convex-concave/L2/golden/1/true-false",
+    "generator": "geometry.convex-concave",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "true-false",
+    "topic": "geometry.polygons",
+    "tags": [
+      "polygons",
+      "convex",
+      "concave",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV"
+    ],
+    "prompt": {
+      "key": "cc.find.1",
+      "params": {
+        "type": "concave"
+      }
+    },
+    "figure": {
+      "kind": "plain",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 20,
+        "yMin": 0,
+        "yMax": 22
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "cc.alt",
+        "params": {
+          "count": 4
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3.3,
+              "y": 14.87
+            },
+            {
+              "x": 6.58,
+              "y": 14.05
+            },
+            {
+              "x": 8.02,
+              "y": 17.31
+            },
+            {
+              "x": 6.34,
+              "y": 19.75
+            },
+            {
+              "x": 3.52,
+              "y": 20.36
+            },
+            {
+              "x": 1.66,
+              "y": 16.51
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 13.05
+          },
+          "text": "A"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 17.43,
+              "y": 17.22
+            },
+            {
+              "x": 16.87,
+              "y": 19.25
+            },
+            {
+              "x": 14.85,
+              "y": 19.8
+            },
+            {
+              "x": 11.93,
+              "y": 17.87
+            },
+            {
+              "x": 12.37,
+              "y": 15.84
+            },
+            {
+              "x": 14.46,
+              "y": 13.69
+            },
+            {
+              "x": 17.78,
+              "y": 15.03
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 12.69
+          },
+          "text": "B"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4.59,
+              "y": 9.3
+            },
+            {
+              "x": 2.38,
+              "y": 6.88
+            },
+            {
+              "x": 2.04,
+              "y": 4.06
+            },
+            {
+              "x": 5.52,
+              "y": 2.77
+            },
+            {
+              "x": 6.86,
+              "y": 3.87
+            },
+            {
+              "x": 6.97,
+              "y": 5.93
+            },
+            {
+              "x": 6.96,
+              "y": 8.51
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5,
+            "y": 1.77
+          },
+          "text": "C"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 13.58,
+              "y": 7.01
+            },
+            {
+              "x": 11.75,
+              "y": 5.21
+            },
+            {
+              "x": 14.31,
+              "y": 3.14
+            },
+            {
+              "x": 17.64,
+              "y": 3.52
+            },
+            {
+              "x": 18.62,
+              "y": 6.46
+            },
+            {
+              "x": 16.92,
+              "y": 8.64
+            },
+            {
+              "x": 15.36,
+              "y": 9.71
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 15,
+            "y": 2.14
+          },
+          "text": "D"
+        }
+      ]
+    },
+    "params": {
+      "kind": "find-concave",
+      "sides": [
+        6,
+        7,
+        7,
+        7
+      ],
+      "letters": "D"
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "heptagon D"
+      ],
+      "display": "heptagon D",
+      "displayMessage": {
+        "key": "poly.option",
+        "params": {
+          "n": 7,
+          "letter": "D"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "hexagon A",
+        "displayMessage": {
+          "key": "poly.option",
+          "params": {
+            "n": 6,
+            "letter": "A"
+          }
+        },
+        "errorType": "cc-convex-as-concave"
+      },
+      {
+        "display": "heptagon C",
+        "displayMessage": {
+          "key": "poly.option",
+          "params": {
+            "n": 7,
+            "letter": "C"
+          }
+        },
+        "errorType": "cc-convex-as-concave"
+      },
+      {
+        "display": "heptagon B",
+        "displayMessage": {
+          "key": "poly.option",
+          "params": {
+            "n": 7,
+            "letter": "B"
+          }
+        },
+        "errorType": "cc-convex-as-concave"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.cc"
+      },
+      "cc-convex-as-concave": {
+        "key": "hint.cc-convex-as-concave"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "cc.step.rule"
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.concave",
+          "params": {
+            "list": "D"
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "cc.step.list.convex",
+          "params": {
+            "list": "A, B, C"
+          }
+        }
+      }
+    ]
+  }
+]

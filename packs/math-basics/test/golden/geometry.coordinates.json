@@ -1,0 +1,3079 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L0/golden/1/open",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.2",
+      "params": {
+        "name": "M"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 7,
+        "yMin": 0,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "M"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 2,
+            "y": 3
+          },
+          "label": "M",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "M",
+      "point": [
+        2,
+        3
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "M"
+          }
+        },
+        "math": "x=2"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "M"
+          }
+        },
+        "math": "y=3"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "M(2,\\,3)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3,
+              "den": 1
+            },
+            "display": "3",
+            "math": "3",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L0/golden/2/open",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.1",
+      "params": {
+        "name": "R"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 7,
+        "yMin": 0,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "R"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 1,
+            "y": 2
+          },
+          "label": "R",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "R",
+      "point": [
+        1,
+        2
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "R"
+          }
+        },
+        "math": "x=1"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "R"
+          }
+        },
+        "math": "y=2"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "R(1,\\,2)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L0/golden/3/open",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.2",
+      "params": {
+        "name": "M"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 7,
+        "yMin": 0,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "M"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 1,
+            "y": 6
+          },
+          "label": "M",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "M",
+      "point": [
+        1,
+        6
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "M"
+          }
+        },
+        "math": "x=1"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "M"
+          }
+        },
+        "math": "y=6"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "M(1,\\,6)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 6,
+              "den": 1
+            },
+            "display": "6",
+            "math": "6",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L1/golden/1/open",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.1",
+      "params": {
+        "name": "N"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "N"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 7,
+            "y": 1
+          },
+          "label": "N",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "N",
+      "point": [
+        7,
+        1
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "N"
+          }
+        },
+        "math": "x=7"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "N"
+          }
+        },
+        "math": "y=1"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "N(7,\\,1)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 7,
+              "den": 1
+            },
+            "display": "7",
+            "math": "7",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L1/golden/2/open",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.which.1",
+      "params": {
+        "point": "(1, 7)"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "coord.alt.four"
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 1,
+            "y": 7
+          },
+          "label": "D",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 7,
+            "y": 1
+          },
+          "label": "C",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 2,
+            "y": 7
+          },
+          "label": "B",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 9,
+            "y": 6
+          },
+          "label": "A",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "which",
+      "x": 1,
+      "y": 7
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "D"
+      ],
+      "display": "D"
+    },
+    "distractors": [
+      {
+        "display": "C",
+        "errorType": "coord-swapped"
+      },
+      {
+        "display": "B",
+        "errorType": "coord-miscount"
+      },
+      {
+        "display": "A",
+        "errorType": "coord-other-point"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.coord.which"
+      },
+      "coord-swapped": {
+        "key": "hint.coord-swapped"
+      },
+      "coord-miscount": {
+        "key": "hint.coord-miscount"
+      },
+      "coord-other-point": {
+        "key": "hint.coord-other-point"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "D"
+          }
+        },
+        "math": "x=1"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "D"
+          }
+        },
+        "math": "y=7"
+      },
+      {
+        "message": {
+          "key": "coord.step.which",
+          "params": {
+            "name": "D"
+          }
+        },
+        "math": "D(1,\\,7)"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L1/golden/3/open",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.3",
+      "params": {
+        "name": "N"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "N"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 5
+          },
+          "label": "N",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "N",
+      "point": [
+        0,
+        5
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "N"
+          }
+        },
+        "math": "x=0"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "N"
+          }
+        },
+        "math": "y=5"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "N(0,\\,5)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5,
+              "den": 1
+            },
+            "display": "5",
+            "math": "5",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L2/golden/1/open",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.which.2",
+      "params": {
+        "point": "(4, −1)"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -7,
+        "xMax": 7,
+        "yMin": -7,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "coord.alt.four"
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": -1
+          },
+          "label": "B",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -1,
+            "y": 4
+          },
+          "label": "C",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": -1
+          },
+          "label": "A",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -5,
+            "y": 4
+          },
+          "label": "D",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "which",
+      "x": 4,
+      "y": -1
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "B"
+      ],
+      "display": "B"
+    },
+    "distractors": [
+      {
+        "display": "C",
+        "errorType": "coord-swapped"
+      },
+      {
+        "display": "A",
+        "errorType": "coord-sign"
+      },
+      {
+        "display": "D",
+        "errorType": "coord-other-point"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.coord.which"
+      },
+      "coord-swapped": {
+        "key": "hint.coord-swapped"
+      },
+      "coord-sign": {
+        "key": "hint.coord-sign"
+      },
+      "coord-other-point": {
+        "key": "hint.coord-other-point"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "B"
+          }
+        },
+        "math": "x=4"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "B"
+          }
+        },
+        "math": "y=-1"
+      },
+      {
+        "message": {
+          "key": "coord.step.which",
+          "params": {
+            "name": "B"
+          }
+        },
+        "math": "B(4,\\,-1)"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L2/golden/2/open",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.which.1",
+      "params": {
+        "point": "(−5, −6)"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -7,
+        "xMax": 7,
+        "yMin": -7,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "coord.alt.four"
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": -5,
+            "y": -6
+          },
+          "label": "C",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": -6
+          },
+          "label": "D",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -6,
+            "y": -5
+          },
+          "label": "A",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -1,
+            "y": 3
+          },
+          "label": "B",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "which",
+      "x": -5,
+      "y": -6
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "C"
+      ],
+      "display": "C"
+    },
+    "distractors": [
+      {
+        "display": "D",
+        "errorType": "coord-sign"
+      },
+      {
+        "display": "A",
+        "errorType": "coord-swapped"
+      },
+      {
+        "display": "B",
+        "errorType": "coord-other-point"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.coord.which"
+      },
+      "coord-sign": {
+        "key": "hint.coord-sign"
+      },
+      "coord-swapped": {
+        "key": "hint.coord-swapped"
+      },
+      "coord-other-point": {
+        "key": "hint.coord-other-point"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "C"
+          }
+        },
+        "math": "x=-5"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "C"
+          }
+        },
+        "math": "y=-6"
+      },
+      {
+        "message": {
+          "key": "coord.step.which",
+          "params": {
+            "name": "C"
+          }
+        },
+        "math": "C(-5,\\,-6)"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L2/golden/3/open",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.which.1",
+      "params": {
+        "point": "(3, −1)"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -7,
+        "xMax": 7,
+        "yMin": -7,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "coord.alt.four"
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": -1
+          },
+          "label": "C",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -3,
+            "y": -1
+          },
+          "label": "A",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -1,
+            "y": 3
+          },
+          "label": "D",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": -2
+          },
+          "label": "B",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "which",
+      "x": 3,
+      "y": -1
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "C"
+      ],
+      "display": "C"
+    },
+    "distractors": [
+      {
+        "display": "A",
+        "errorType": "coord-sign"
+      },
+      {
+        "display": "D",
+        "errorType": "coord-swapped"
+      },
+      {
+        "display": "B",
+        "errorType": "coord-other-point"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.coord.which"
+      },
+      "coord-sign": {
+        "key": "hint.coord-sign"
+      },
+      "coord-swapped": {
+        "key": "hint.coord-swapped"
+      },
+      "coord-other-point": {
+        "key": "hint.coord-other-point"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "C"
+          }
+        },
+        "math": "x=3"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "C"
+          }
+        },
+        "math": "y=-1"
+      },
+      {
+        "message": {
+          "key": "coord.step.which",
+          "params": {
+            "name": "C"
+          }
+        },
+        "math": "C(3,\\,-1)"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L3/golden/1/open",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.1",
+      "params": {
+        "name": "Q"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -11,
+        "xMax": 11,
+        "yMin": -11,
+        "yMax": 11
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "Q"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": -8,
+            "y": -2
+          },
+          "label": "Q",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "Q",
+      "point": [
+        -8,
+        -2
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "Q"
+          }
+        },
+        "math": "x=-8"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "Q"
+          }
+        },
+        "math": "y=-2"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "Q(-8,\\,-2)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -8,
+              "den": 1
+            },
+            "display": "−8",
+            "math": "-8",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -2,
+              "den": 1
+            },
+            "display": "−2",
+            "math": "-2",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L3/golden/2/open",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.3",
+      "params": {
+        "name": "P"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -11,
+        "xMax": 11,
+        "yMin": -11,
+        "yMax": 11
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": -7,
+            "y": -6
+          },
+          "label": "P",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "P",
+      "point": [
+        -7,
+        -6
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "P"
+          }
+        },
+        "math": "x=-7"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "P"
+          }
+        },
+        "math": "y=-6"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "P(-7,\\,-6)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -7,
+              "den": 1
+            },
+            "display": "−7",
+            "math": "-7",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -6,
+              "den": 1
+            },
+            "display": "−6",
+            "math": "-6",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L3/golden/3/open",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.2",
+      "params": {
+        "name": "Q"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -11,
+        "xMax": 11,
+        "yMin": -11,
+        "yMax": 11
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "Q"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": -3,
+            "y": -9
+          },
+          "label": "Q",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "Q",
+      "point": [
+        -3,
+        -9
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "Q"
+          }
+        },
+        "math": "x=-3"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "Q"
+          }
+        },
+        "math": "y=-9"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "Q(-3,\\,-9)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -3,
+              "den": 1
+            },
+            "display": "−3",
+            "math": "-3",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -9,
+              "den": 1
+            },
+            "display": "−9",
+            "math": "-9",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L4/golden/1/open",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.1",
+      "params": {
+        "name": "N"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -20,
+        "xMax": 20,
+        "yMin": -20,
+        "yMax": 20
+      },
+      "gridStep": 2,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "N"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": -14,
+            "y": -12
+          },
+          "label": "N",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "N",
+      "point": [
+        -14,
+        -12
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.scale",
+          "params": {
+            "step": 2
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "N"
+          }
+        },
+        "math": "x=-14"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "N"
+          }
+        },
+        "math": "y=-12"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "N(-14,\\,-12)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -14,
+              "den": 1
+            },
+            "display": "−14",
+            "math": "-14",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -12,
+              "den": 1
+            },
+            "display": "−12",
+            "math": "-12",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L4/golden/2/open",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.1",
+      "params": {
+        "name": "M"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -20,
+        "xMax": 20,
+        "yMin": -20,
+        "yMax": 20
+      },
+      "gridStep": 2,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "M"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": -14,
+            "y": -6
+          },
+          "label": "M",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "M",
+      "point": [
+        -14,
+        -6
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.scale",
+          "params": {
+            "step": 2
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "M"
+          }
+        },
+        "math": "x=-14"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "M"
+          }
+        },
+        "math": "y=-6"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "M(-14,\\,-6)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -14,
+              "den": 1
+            },
+            "display": "−14",
+            "math": "-14",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -6,
+              "den": 1
+            },
+            "display": "−6",
+            "math": "-6",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L4/golden/3/open",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.1",
+      "params": {
+        "name": "P"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -20,
+        "xMax": 20,
+        "yMin": -20,
+        "yMax": 20
+      },
+      "gridStep": 2,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": -10,
+            "y": -18
+          },
+          "label": "P",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "P",
+      "point": [
+        -10,
+        -18
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.scale",
+          "params": {
+            "step": 2
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "P"
+          }
+        },
+        "math": "x=-10"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "P"
+          }
+        },
+        "math": "y=-18"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "P(-10,\\,-18)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -10,
+              "den": 1
+            },
+            "display": "−10",
+            "math": "-10",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -18,
+              "den": 1
+            },
+            "display": "−18",
+            "math": "-18",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L0/golden/1",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.2",
+      "params": {
+        "name": "M"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 7,
+        "yMin": 0,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "M"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 2,
+            "y": 3
+          },
+          "label": "M",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "M",
+      "point": [
+        2,
+        3
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "M"
+          }
+        },
+        "math": "x=2"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "M"
+          }
+        },
+        "math": "y=3"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "M(2,\\,3)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(2, 3)",
+      "display": "(2, 3)",
+      "math": "(2,\\,3)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(2, 2)",
+        "math": "(2,\\,2)",
+        "errorType": "coord-miscount"
+      },
+      {
+        "display": "(3, 2)",
+        "math": "(3,\\,2)",
+        "errorType": "coord-swapped"
+      },
+      {
+        "display": "(1, 3)",
+        "math": "(1,\\,3)",
+        "errorType": "coord-miscount"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      },
+      "coord-miscount": {
+        "key": "hint.coord-miscount"
+      },
+      "coord-swapped": {
+        "key": "hint.coord-swapped"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L1/golden/1",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.1",
+      "params": {
+        "name": "N"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "N"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 7,
+            "y": 1
+          },
+          "label": "N",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "N",
+      "point": [
+        7,
+        1
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "N"
+          }
+        },
+        "math": "x=7"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "N"
+          }
+        },
+        "math": "y=1"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "N(7,\\,1)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(7, 1)",
+      "display": "(7, 1)",
+      "math": "(7,\\,1)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(1, 7)",
+        "math": "(1,\\,7)",
+        "errorType": "coord-swapped"
+      },
+      {
+        "display": "(6, 1)",
+        "math": "(6,\\,1)",
+        "errorType": "coord-miscount"
+      },
+      {
+        "display": "(7, 0)",
+        "math": "(7,\\,0)",
+        "errorType": "coord-miscount"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      },
+      "coord-swapped": {
+        "key": "hint.coord-swapped"
+      },
+      "coord-miscount": {
+        "key": "hint.coord-miscount"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L3/golden/1",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.1",
+      "params": {
+        "name": "Q"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -11,
+        "xMax": 11,
+        "yMin": -11,
+        "yMax": 11
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "Q"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": -8,
+            "y": -2
+          },
+          "label": "Q",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "Q",
+      "point": [
+        -8,
+        -2
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "Q"
+          }
+        },
+        "math": "x=-8"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "Q"
+          }
+        },
+        "math": "y=-2"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "Q(-8,\\,-2)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−8, −2)",
+      "display": "(−8, −2)",
+      "math": "(-8,\\,-2)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(−8, 2)",
+        "math": "(-8,\\,2)",
+        "errorType": "coord-sign"
+      },
+      {
+        "display": "(−2, −8)",
+        "math": "(-2,\\,-8)",
+        "errorType": "coord-swapped"
+      },
+      {
+        "display": "(8, −2)",
+        "math": "(8,\\,-2)",
+        "errorType": "coord-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      },
+      "coord-sign": {
+        "key": "hint.coord-sign"
+      },
+      "coord-swapped": {
+        "key": "hint.coord-swapped"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L4/golden/1",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.1",
+      "params": {
+        "name": "N"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -20,
+        "xMax": 20,
+        "yMin": -20,
+        "yMax": 20
+      },
+      "gridStep": 2,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "N"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": -14,
+            "y": -12
+          },
+          "label": "N",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "N",
+      "point": [
+        -14,
+        -12
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.scale",
+          "params": {
+            "step": 2
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "N"
+          }
+        },
+        "math": "x=-14"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "N"
+          }
+        },
+        "math": "y=-12"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "N(-14,\\,-12)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−14, −12)",
+      "display": "(−14, −12)",
+      "math": "(-14,\\,-12)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(−14, 12)",
+        "math": "(-14,\\,12)",
+        "errorType": "coord-sign"
+      },
+      {
+        "display": "(14, −12)",
+        "math": "(14,\\,-12)",
+        "errorType": "coord-sign"
+      },
+      {
+        "display": "(−7, −6)",
+        "math": "(-7,\\,-6)",
+        "errorType": "coord-scale"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      },
+      "coord-sign": {
+        "key": "hint.coord-sign"
+      },
+      "coord-scale": {
+        "key": "hint.coord-scale"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L0/golden/1/true-false",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.2",
+      "params": {
+        "name": "M"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 7,
+        "yMin": 0,
+        "yMax": 7
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "M"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 2,
+            "y": 3
+          },
+          "label": "M",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "M",
+      "point": [
+        2,
+        3
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "M"
+          }
+        },
+        "math": "x=2"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "M"
+          }
+        },
+        "math": "y=3"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "M(2,\\,3)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(2, 3)",
+      "display": "(2, 3)",
+      "math": "(2,\\,3)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(2, 2)",
+        "math": "(2,\\,2)",
+        "errorType": "coord-miscount"
+      },
+      {
+        "display": "(3, 2)",
+        "math": "(3,\\,2)",
+        "errorType": "coord-swapped"
+      },
+      {
+        "display": "(1, 3)",
+        "math": "(1,\\,3)",
+        "errorType": "coord-miscount"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      },
+      "coord-miscount": {
+        "key": "hint.coord-miscount"
+      },
+      "coord-swapped": {
+        "key": "hint.coord-swapped"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L1/golden/1/true-false",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.1",
+      "params": {
+        "name": "N"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": 0,
+        "xMax": 10,
+        "yMin": 0,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "N"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 7,
+            "y": 1
+          },
+          "label": "N",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "N",
+      "point": [
+        7,
+        1
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "N"
+          }
+        },
+        "math": "x=7"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "N"
+          }
+        },
+        "math": "y=1"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "N(7,\\,1)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(7, 1)",
+      "display": "(7, 1)",
+      "math": "(7,\\,1)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(1, 7)",
+        "math": "(1,\\,7)",
+        "errorType": "coord-swapped"
+      },
+      {
+        "display": "(6, 1)",
+        "math": "(6,\\,1)",
+        "errorType": "coord-miscount"
+      },
+      {
+        "display": "(7, 0)",
+        "math": "(7,\\,0)",
+        "errorType": "coord-miscount"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      },
+      "coord-swapped": {
+        "key": "hint.coord-swapped"
+      },
+      "coord-miscount": {
+        "key": "hint.coord-miscount"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L3/golden/1/true-false",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.1",
+      "params": {
+        "name": "Q"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -11,
+        "xMax": 11,
+        "yMin": -11,
+        "yMax": 11
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "Q"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": -8,
+            "y": -2
+          },
+          "label": "Q",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "Q",
+      "point": [
+        -8,
+        -2
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "Q"
+          }
+        },
+        "math": "x=-8"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "Q"
+          }
+        },
+        "math": "y=-2"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "Q(-8,\\,-2)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−8, −2)",
+      "display": "(−8, −2)",
+      "math": "(-8,\\,-2)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(−8, 2)",
+        "math": "(-8,\\,2)",
+        "errorType": "coord-sign"
+      },
+      {
+        "display": "(−2, −8)",
+        "math": "(-2,\\,-8)",
+        "errorType": "coord-swapped"
+      },
+      {
+        "display": "(8, −2)",
+        "math": "(8,\\,-2)",
+        "errorType": "coord-sign"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      },
+      "coord-sign": {
+        "key": "hint.coord-sign"
+      },
+      "coord-swapped": {
+        "key": "hint.coord-swapped"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.coordinates/L4/golden/1/true-false",
+    "generator": "geometry.coordinates",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.coordinate-plane",
+    "tags": [
+      "coordinate-plane",
+      "coordinates",
+      "ordered-pairs",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PEV",
+      "CO.MEN.7.PEV",
+      "US.CCSS.6.NS.C.6.C",
+      "US.CCSS.6.NS.C.8"
+    ],
+    "prompt": {
+      "key": "coord.read.1",
+      "params": {
+        "name": "N"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -20,
+        "xMax": 20,
+        "yMin": -20,
+        "yMax": 20
+      },
+      "gridStep": 2,
+      "alt": {
+        "key": "coord.alt.one",
+        "params": {
+          "name": "N"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": -14,
+            "y": -12
+          },
+          "label": "N",
+          "role": "a"
+        }
+      ]
+    },
+    "params": {
+      "kind": "read",
+      "name": "N",
+      "point": [
+        -14,
+        -12
+      ]
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "coord.step.scale",
+          "params": {
+            "step": 2
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "coord.step.x",
+          "params": {
+            "name": "N"
+          }
+        },
+        "math": "x=-14"
+      },
+      {
+        "message": {
+          "key": "coord.step.y",
+          "params": {
+            "name": "N"
+          }
+        },
+        "math": "y=-12"
+      },
+      {
+        "message": {
+          "key": "coord.step.pair"
+        },
+        "math": "N(-14,\\,-12)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−14, −12)",
+      "display": "(−14, −12)",
+      "math": "(-14,\\,-12)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(−14, 12)",
+        "math": "(-14,\\,12)",
+        "errorType": "coord-sign"
+      },
+      {
+        "display": "(14, −12)",
+        "math": "(14,\\,-12)",
+        "errorType": "coord-sign"
+      },
+      {
+        "display": "(−7, −6)",
+        "math": "(-7,\\,-6)",
+        "errorType": "coord-scale"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.coord.read"
+      },
+      "coord-sign": {
+        "key": "hint.coord-sign"
+      },
+      "coord-scale": {
+        "key": "hint.coord-scale"
+      }
+    }
+  }
+]

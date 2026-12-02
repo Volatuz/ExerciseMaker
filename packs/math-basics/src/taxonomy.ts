@@ -67,6 +67,10 @@ export const taxonomy: TaxonomyArea[] = [
   {
     id: "geometry",
     subtopics: [
+      { id: "coordinate-plane", generators: ["geometry.coordinates"] },
+      { id: "angles", generators: ["geometry.angle-measure", "geometry.angle-classify"] },
+      { id: "polygons", generators: ["geometry.polygon-identify", "geometry.convex-concave"] },
+      { id: "transformations", generators: ["geometry.reflection", "geometry.translation", "geometry.rotation"] },
       { id: "right-triangles", generators: ["geometry.pythagorean"] },
       { id: "polygon-areas", generators: ["geometry.triangle-area", "geometry.quadrilateral-area"] },
       { id: "circle", generators: ["geometry.circle-area", "geometry.circumference"] },

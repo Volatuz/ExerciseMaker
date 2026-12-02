@@ -1,0 +1,4872 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L0/golden/1/open",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.point.1",
+      "params": {
+        "name": "P",
+        "image": "P′",
+        "center": "O",
+        "deg": 180,
+        "dir": "none"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -8,
+        "xMax": 8,
+        "yMin": -8,
+        "yMax": 8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.point",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 7
+          },
+          "label": "P",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "label": "O",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "half",
+      "point": [
+        6,
+        7
+      ],
+      "center": [
+        0,
+        0
+      ],
+      "turn": 180,
+      "dir": "none"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.rule.half",
+          "params": {
+            "deg": 180,
+            "dir": "none"
+          }
+        },
+        "math": "(6,\\,7)\\;\\to\\;(-6,\\,-7)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "P′"
+          }
+        },
+        "math": "P'(-6,\\,-7)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -6,
+              "den": 1
+            },
+            "display": "−6",
+            "math": "-6",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -7,
+              "den": 1
+            },
+            "display": "−7",
+            "math": "-7",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rot.origin"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L0/golden/2/open",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.point.3",
+      "params": {
+        "name": "P",
+        "image": "P′",
+        "center": "O",
+        "deg": 180,
+        "dir": "none"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -8,
+        "xMax": 8,
+        "yMin": -8,
+        "yMax": 8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.point",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 2
+          },
+          "label": "P",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "label": "O",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "half",
+      "point": [
+        6,
+        2
+      ],
+      "center": [
+        0,
+        0
+      ],
+      "turn": 180,
+      "dir": "none"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.rule.half",
+          "params": {
+            "deg": 180,
+            "dir": "none"
+          }
+        },
+        "math": "(6,\\,2)\\;\\to\\;(-6,\\,-2)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "P′"
+          }
+        },
+        "math": "P'(-6,\\,-2)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -6,
+              "den": 1
+            },
+            "display": "−6",
+            "math": "-6",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -2,
+              "den": 1
+            },
+            "display": "−2",
+            "math": "-2",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rot.origin"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L0/golden/3/open",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.point.1",
+      "params": {
+        "name": "P",
+        "image": "P′",
+        "center": "O",
+        "deg": 180,
+        "dir": "none"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -8,
+        "xMax": 8,
+        "yMin": -8,
+        "yMax": 8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.point",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 4
+          },
+          "label": "P",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "label": "O",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "half",
+      "point": [
+        6,
+        4
+      ],
+      "center": [
+        0,
+        0
+      ],
+      "turn": 180,
+      "dir": "none"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.rule.half",
+          "params": {
+            "deg": 180,
+            "dir": "none"
+          }
+        },
+        "math": "(6,\\,4)\\;\\to\\;(-6,\\,-4)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "P′"
+          }
+        },
+        "math": "P'(-6,\\,-4)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -6,
+              "den": 1
+            },
+            "display": "−6",
+            "math": "-6",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -4,
+              "den": 1
+            },
+            "display": "−4",
+            "math": "-4",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rot.origin"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L1/golden/1/open",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.shape.3",
+      "params": {
+        "name": "A",
+        "image": "A′",
+        "center": "O",
+        "deg": 90,
+        "dir": "ccw"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -4,
+              "y": 3
+            },
+            {
+              "x": -6,
+              "y": 4
+            },
+            {
+              "x": -1,
+              "y": -1
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": 3
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -6,
+            "y": 4
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -1,
+            "y": -1
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4.27,
+            "y": 3.81
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -6.65,
+            "y": 4.55
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.44,
+            "y": -1.64
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "label": "O",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "ccw90",
+      "point": [
+        -4,
+        3
+      ],
+      "center": [
+        0,
+        0
+      ],
+      "turn": 90,
+      "dir": "ccw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.rule.ccw",
+          "params": {
+            "deg": 90,
+            "dir": "ccw"
+          }
+        },
+        "math": "(-4,\\,3)\\;\\to\\;(-3,\\,-4)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "A'(-3,\\,-4)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -3,
+              "den": 1
+            },
+            "display": "−3",
+            "math": "-3",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -4,
+              "den": 1
+            },
+            "display": "−4",
+            "math": "-4",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rot.origin"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L1/golden/2/open",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.shape.2",
+      "params": {
+        "name": "A",
+        "image": "A′",
+        "center": "O",
+        "deg": 90,
+        "dir": "ccw"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": -5
+            },
+            {
+              "x": 4,
+              "y": -1
+            },
+            {
+              "x": 0,
+              "y": -3
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": -5
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": -1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": -3
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.27,
+            "y": -5.81
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.54,
+            "y": -0.35
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.85,
+            "y": -3
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "label": "O",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "ccw90",
+      "point": [
+        3,
+        -5
+      ],
+      "center": [
+        0,
+        0
+      ],
+      "turn": 90,
+      "dir": "ccw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.rule.ccw",
+          "params": {
+            "deg": 90,
+            "dir": "ccw"
+          }
+        },
+        "math": "(3,\\,-5)\\;\\to\\;(5,\\,3)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "A'(5,\\,3)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5,
+              "den": 1
+            },
+            "display": "5",
+            "math": "5",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3,
+              "den": 1
+            },
+            "display": "3",
+            "math": "3",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rot.origin"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L1/golden/3/open",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.shape.3",
+      "params": {
+        "name": "A",
+        "image": "A′",
+        "center": "O",
+        "deg": 90,
+        "dir": "ccw"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 1,
+              "y": -4
+            },
+            {
+              "x": -3,
+              "y": -3
+            },
+            {
+              "x": -1,
+              "y": -6
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 1,
+            "y": -4
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -3,
+            "y": -3
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -1,
+            "y": -6
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.84,
+            "y": -3.86
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -3.71,
+            "y": -2.53
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -1,
+            "y": -6.85
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "label": "O",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "ccw90",
+      "point": [
+        1,
+        -4
+      ],
+      "center": [
+        0,
+        0
+      ],
+      "turn": 90,
+      "dir": "ccw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.rule.ccw",
+          "params": {
+            "deg": 90,
+            "dir": "ccw"
+          }
+        },
+        "math": "(1,\\,-4)\\;\\to\\;(4,\\,1)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "A'(4,\\,1)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 4,
+              "den": 1
+            },
+            "display": "4",
+            "math": "4",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 1,
+              "den": 1
+            },
+            "display": "1",
+            "math": "1",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rot.origin"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L2/golden/1/open",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.shape.2",
+      "params": {
+        "name": "A",
+        "image": "A′",
+        "center": "O",
+        "deg": 270,
+        "dir": "ccw"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -5,
+              "y": -2
+            },
+            {
+              "x": -1,
+              "y": -6
+            },
+            {
+              "x": -5,
+              "y": 1
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -5,
+            "y": -2
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -1,
+            "y": -6
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -5,
+            "y": 1
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.82,
+            "y": -1.79
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.5,
+            "y": -6.69
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.32,
+            "y": 1.79
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "label": "O",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "ccw270",
+      "point": [
+        -5,
+        -2
+      ],
+      "center": [
+        0,
+        0
+      ],
+      "turn": 270,
+      "dir": "ccw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.rule.cw",
+          "params": {
+            "deg": 270,
+            "dir": "ccw"
+          }
+        },
+        "math": "(-5,\\,-2)\\;\\to\\;(-2,\\,5)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "A'(-2,\\,5)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -2,
+              "den": 1
+            },
+            "display": "−2",
+            "math": "-2",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 5,
+              "den": 1
+            },
+            "display": "5",
+            "math": "5",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rot.origin"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L2/golden/2/open",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.shape.2",
+      "params": {
+        "name": "C",
+        "image": "C′",
+        "center": "O",
+        "deg": 90,
+        "dir": "cw"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -4,
+              "y": -4
+            },
+            {
+              "x": -4,
+              "y": -2
+            },
+            {
+              "x": -7,
+              "y": -1
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": -4
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": -2
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -7,
+            "y": -1
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -3.56,
+            "y": -4.73
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -3.19,
+            "y": -1.73
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -7.71,
+            "y": -0.53
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "label": "O",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "cw90",
+      "point": [
+        -7,
+        -1
+      ],
+      "center": [
+        0,
+        0
+      ],
+      "turn": 90,
+      "dir": "cw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.rule.cw",
+          "params": {
+            "deg": 90,
+            "dir": "cw"
+          }
+        },
+        "math": "(-7,\\,-1)\\;\\to\\;(-1,\\,7)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "C′"
+          }
+        },
+        "math": "C'(-1,\\,7)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -1,
+              "den": 1
+            },
+            "display": "−1",
+            "math": "-1",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 7,
+              "den": 1
+            },
+            "display": "7",
+            "math": "7",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rot.origin"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L2/golden/3/open",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.shape.3",
+      "params": {
+        "name": "C",
+        "image": "C′",
+        "center": "O",
+        "deg": 270,
+        "dir": "ccw"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -7,
+              "y": -5
+            },
+            {
+              "x": -3,
+              "y": -1
+            },
+            {
+              "x": -7,
+              "y": -3
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -7,
+            "y": -5
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -3,
+            "y": -1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -7,
+            "y": -3
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -7.47,
+            "y": -5.71
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -2.32,
+            "y": -0.49
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -7.85,
+            "y": -3
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "label": "O",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "ccw270",
+      "point": [
+        -7,
+        -3
+      ],
+      "center": [
+        0,
+        0
+      ],
+      "turn": 270,
+      "dir": "ccw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.rule.cw",
+          "params": {
+            "deg": 270,
+            "dir": "ccw"
+          }
+        },
+        "math": "(-7,\\,-3)\\;\\to\\;(-3,\\,7)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "C′"
+          }
+        },
+        "math": "C'(-3,\\,7)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -3,
+              "den": 1
+            },
+            "display": "−3",
+            "math": "-3",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 7,
+              "den": 1
+            },
+            "display": "7",
+            "math": "7",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rot.origin"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L3/golden/1/open",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.center.3",
+      "params": {
+        "name": "C",
+        "image": "C′",
+        "center": "M",
+        "deg": 90,
+        "dir": "ccw"
+      }
+    },
+    "math": "M(-1,\\,-1)",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 4
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": 6
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 6
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 2,
+            "y": 4
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.79,
+            "y": 6.32
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.62,
+            "y": 6.76
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.4,
+            "y": 3.4
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -1,
+            "y": -1
+          },
+          "label": "M",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "center",
+      "point": [
+        2,
+        4
+      ],
+      "center": [
+        -1,
+        -1
+      ],
+      "turn": 90,
+      "dir": "ccw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.relative",
+          "params": {
+            "name": "C",
+            "center": "M"
+          }
+        },
+        "math": "(2,\\,4)-(-1,\\,-1)=(3,\\,5)"
+      },
+      {
+        "message": {
+          "key": "rot.step.rule.ccw",
+          "params": {
+            "deg": 90,
+            "dir": "ccw"
+          }
+        },
+        "math": "(3,\\,5)\\;\\to\\;(-5,\\,3)"
+      },
+      {
+        "message": {
+          "key": "rot.step.back",
+          "params": {
+            "center": "M"
+          }
+        },
+        "math": "(-5,\\,3)+(-1,\\,-1)=(-6,\\,2)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "C′"
+          }
+        },
+        "math": "C'(-6,\\,2)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -6,
+              "den": 1
+            },
+            "display": "−6",
+            "math": "-6",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 2,
+              "den": 1
+            },
+            "display": "2",
+            "math": "2",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rot.center"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L3/golden/2/open",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.center.2",
+      "params": {
+        "name": "B",
+        "image": "B′",
+        "center": "M",
+        "deg": 90,
+        "dir": "ccw"
+      }
+    },
+    "math": "M(-4,\\,-1)",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "B"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": -3
+            },
+            {
+              "x": 0,
+              "y": -5
+            },
+            {
+              "x": 1,
+              "y": -7
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": -3
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": -5
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 1,
+            "y": -7
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.54,
+            "y": -2.35
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.85,
+            "y": -5
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 0.86,
+            "y": -7.84
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": -1
+          },
+          "label": "M",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "center",
+      "point": [
+        0,
+        -5
+      ],
+      "center": [
+        -4,
+        -1
+      ],
+      "turn": 90,
+      "dir": "ccw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.relative",
+          "params": {
+            "name": "B",
+            "center": "M"
+          }
+        },
+        "math": "(0,\\,-5)-(-4,\\,-1)=(4,\\,-4)"
+      },
+      {
+        "message": {
+          "key": "rot.step.rule.ccw",
+          "params": {
+            "deg": 90,
+            "dir": "ccw"
+          }
+        },
+        "math": "(4,\\,-4)\\;\\to\\;(4,\\,4)"
+      },
+      {
+        "message": {
+          "key": "rot.step.back",
+          "params": {
+            "center": "M"
+          }
+        },
+        "math": "(4,\\,4)+(-4,\\,-1)=(0,\\,3)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "B′"
+          }
+        },
+        "math": "B'(0,\\,3)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3,
+              "den": 1
+            },
+            "display": "3",
+            "math": "3",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rot.center"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L3/golden/3/open",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.center.1",
+      "params": {
+        "name": "A",
+        "image": "A′",
+        "center": "M",
+        "deg": 90,
+        "dir": "ccw"
+      }
+    },
+    "math": "M(3,\\,-1)",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4,
+              "y": -7
+            },
+            {
+              "x": 6,
+              "y": -3
+            },
+            {
+              "x": 0,
+              "y": -3
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": -7
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": -3
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": -3
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 4.21,
+            "y": -7.82
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6.76,
+            "y": -2.62
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.79,
+            "y": -2.68
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": -1
+          },
+          "label": "M",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "center",
+      "point": [
+        4,
+        -7
+      ],
+      "center": [
+        3,
+        -1
+      ],
+      "turn": 90,
+      "dir": "ccw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.relative",
+          "params": {
+            "name": "A",
+            "center": "M"
+          }
+        },
+        "math": "(4,\\,-7)-(3,\\,-1)=(1,\\,-6)"
+      },
+      {
+        "message": {
+          "key": "rot.step.rule.ccw",
+          "params": {
+            "deg": 90,
+            "dir": "ccw"
+          }
+        },
+        "math": "(1,\\,-6)\\;\\to\\;(6,\\,1)"
+      },
+      {
+        "message": {
+          "key": "rot.step.back",
+          "params": {
+            "center": "M"
+          }
+        },
+        "math": "(6,\\,1)+(3,\\,-1)=(9,\\,0)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "A'(9,\\,0)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 9,
+              "den": 1
+            },
+            "display": "9",
+            "math": "9",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 0,
+              "den": 1
+            },
+            "display": "0",
+            "math": "0",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rot.center"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L4/golden/1/open",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.center.1",
+      "params": {
+        "name": "C",
+        "image": "C′",
+        "center": "A",
+        "deg": 90,
+        "dir": "cw"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 4
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": 0
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": 4
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.24,
+            "y": 0.62
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.32,
+            "y": -0.79
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.23,
+            "y": 4.82
+          },
+          "text": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "vertex",
+      "point": [
+        5,
+        4
+      ],
+      "center": [
+        3,
+        1
+      ],
+      "turn": 90,
+      "dir": "cw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.relative",
+          "params": {
+            "name": "C",
+            "center": "A"
+          }
+        },
+        "math": "(5,\\,4)-(3,\\,1)=(2,\\,3)"
+      },
+      {
+        "message": {
+          "key": "rot.step.rule.cw",
+          "params": {
+            "deg": 90,
+            "dir": "cw"
+          }
+        },
+        "math": "(2,\\,3)\\;\\to\\;(3,\\,-2)"
+      },
+      {
+        "message": {
+          "key": "rot.step.back",
+          "params": {
+            "center": "A"
+          }
+        },
+        "math": "(3,\\,-2)+(3,\\,1)=(6,\\,-1)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "C′"
+          }
+        },
+        "math": "C'(6,\\,-1)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 6,
+              "den": 1
+            },
+            "display": "6",
+            "math": "6",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": -1,
+              "den": 1
+            },
+            "display": "−1",
+            "math": "-1",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rot.center"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L4/golden/2/open",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.center.2",
+      "params": {
+        "name": "A",
+        "image": "A′",
+        "center": "C",
+        "deg": 180,
+        "dir": "none"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 5,
+              "y": 1
+            },
+            {
+              "x": 3,
+              "y": 5
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": 1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 5
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.62,
+            "y": 0.24
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.6,
+            "y": 0.4
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.79,
+            "y": 5.82
+          },
+          "text": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "vertex",
+      "point": [
+        3,
+        1
+      ],
+      "center": [
+        3,
+        5
+      ],
+      "turn": 180,
+      "dir": "none"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.relative",
+          "params": {
+            "name": "A",
+            "center": "C"
+          }
+        },
+        "math": "(3,\\,1)-(3,\\,5)=(0,\\,-4)"
+      },
+      {
+        "message": {
+          "key": "rot.step.rule.half",
+          "params": {
+            "deg": 180,
+            "dir": "none"
+          }
+        },
+        "math": "(0,\\,-4)\\;\\to\\;(0,\\,4)"
+      },
+      {
+        "message": {
+          "key": "rot.step.back",
+          "params": {
+            "center": "C"
+          }
+        },
+        "math": "(0,\\,4)+(3,\\,5)=(3,\\,9)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "A'(3,\\,9)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 3,
+              "den": 1
+            },
+            "display": "3",
+            "math": "3",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 9,
+              "den": 1
+            },
+            "display": "9",
+            "math": "9",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rot.center"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L4/golden/3/open",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.center.1",
+      "params": {
+        "name": "A",
+        "image": "A′",
+        "center": "B",
+        "deg": 90,
+        "dir": "cw"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 4,
+              "y": 7
+            },
+            {
+              "x": 4,
+              "y": 4
+            },
+            {
+              "x": 6,
+              "y": 6
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": 7
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 4,
+            "y": 4
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 6
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.62,
+            "y": 7.76
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 3.68,
+            "y": 3.21
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 6.82,
+            "y": 6.21
+          },
+          "text": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "vertex",
+      "point": [
+        4,
+        7
+      ],
+      "center": [
+        4,
+        4
+      ],
+      "turn": 90,
+      "dir": "cw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.relative",
+          "params": {
+            "name": "A",
+            "center": "B"
+          }
+        },
+        "math": "(4,\\,7)-(4,\\,4)=(0,\\,3)"
+      },
+      {
+        "message": {
+          "key": "rot.step.rule.cw",
+          "params": {
+            "deg": 90,
+            "dir": "cw"
+          }
+        },
+        "math": "(0,\\,3)\\;\\to\\;(3,\\,0)"
+      },
+      {
+        "message": {
+          "key": "rot.step.back",
+          "params": {
+            "center": "B"
+          }
+        },
+        "math": "(3,\\,0)+(4,\\,4)=(7,\\,4)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "A'(7,\\,4)"
+      }
+    ],
+    "answer": {
+      "kind": "multi",
+      "parts": [
+        {
+          "label": {
+            "key": "coord.part.x"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 7,
+              "den": 1
+            },
+            "display": "7",
+            "math": "7",
+            "equivalence": "value"
+          }
+        },
+        {
+          "label": {
+            "key": "coord.part.y"
+          },
+          "answer": {
+            "kind": "rational",
+            "value": {
+              "num": 4,
+              "den": 1
+            },
+            "display": "4",
+            "math": "4",
+            "equivalence": "value"
+          }
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.rot.center"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L0/golden/1",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.point.1",
+      "params": {
+        "name": "P",
+        "image": "P′",
+        "center": "O",
+        "deg": 180,
+        "dir": "none"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -8,
+        "xMax": 8,
+        "yMin": -8,
+        "yMax": 8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.point",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 7
+          },
+          "label": "P",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "label": "O",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "half",
+      "point": [
+        6,
+        7
+      ],
+      "center": [
+        0,
+        0
+      ],
+      "turn": 180,
+      "dir": "none"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.rule.half",
+          "params": {
+            "deg": 180,
+            "dir": "none"
+          }
+        },
+        "math": "(6,\\,7)\\;\\to\\;(-6,\\,-7)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "P′"
+          }
+        },
+        "math": "P'(-6,\\,-7)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−6, −7)",
+      "display": "(−6, −7)",
+      "math": "(-6,\\,-7)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(−7, 6)",
+        "math": "(-7,\\,6)",
+        "errorType": "rot-quarter"
+      },
+      {
+        "display": "(−6, 7)",
+        "math": "(-6,\\,7)",
+        "errorType": "rot-reflected"
+      },
+      {
+        "display": "(7, 6)",
+        "math": "(7,\\,6)",
+        "errorType": "rot-swapped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rot.origin"
+      },
+      "rot-quarter": {
+        "key": "hint.rot-quarter"
+      },
+      "rot-reflected": {
+        "key": "hint.rot-reflected"
+      },
+      "rot-swapped": {
+        "key": "hint.rot-swapped"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L1/golden/1",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.shape.3",
+      "params": {
+        "name": "A",
+        "image": "A′",
+        "center": "O",
+        "deg": 90,
+        "dir": "ccw"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -4,
+              "y": 3
+            },
+            {
+              "x": -6,
+              "y": 4
+            },
+            {
+              "x": -1,
+              "y": -1
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": 3
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -6,
+            "y": 4
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -1,
+            "y": -1
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4.27,
+            "y": 3.81
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -6.65,
+            "y": 4.55
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.44,
+            "y": -1.64
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "label": "O",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "ccw90",
+      "point": [
+        -4,
+        3
+      ],
+      "center": [
+        0,
+        0
+      ],
+      "turn": 90,
+      "dir": "ccw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.rule.ccw",
+          "params": {
+            "deg": 90,
+            "dir": "ccw"
+          }
+        },
+        "math": "(-4,\\,3)\\;\\to\\;(-3,\\,-4)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "A'(-3,\\,-4)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−3, −4)",
+      "display": "(−3, −4)",
+      "math": "(-3,\\,-4)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(4, −3)",
+        "math": "(4,\\,-3)",
+        "errorType": "rot-half-turn"
+      },
+      {
+        "display": "(3, 4)",
+        "math": "(3,\\,4)",
+        "errorType": "rot-wrong-direction"
+      },
+      {
+        "display": "(4, 3)",
+        "math": "(4,\\,3)",
+        "errorType": "rot-reflected"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rot.origin"
+      },
+      "rot-half-turn": {
+        "key": "hint.rot-half-turn"
+      },
+      "rot-wrong-direction": {
+        "key": "hint.rot-wrong-direction"
+      },
+      "rot-reflected": {
+        "key": "hint.rot-reflected"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L2/golden/1",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.shape.2",
+      "params": {
+        "name": "A",
+        "image": "A′",
+        "center": "O",
+        "deg": 270,
+        "dir": "ccw"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -5,
+              "y": -2
+            },
+            {
+              "x": -1,
+              "y": -6
+            },
+            {
+              "x": -5,
+              "y": 1
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -5,
+            "y": -2
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -1,
+            "y": -6
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -5,
+            "y": 1
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.82,
+            "y": -1.79
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.5,
+            "y": -6.69
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.32,
+            "y": 1.79
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "label": "O",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "ccw270",
+      "point": [
+        -5,
+        -2
+      ],
+      "center": [
+        0,
+        0
+      ],
+      "turn": 270,
+      "dir": "ccw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.rule.cw",
+          "params": {
+            "deg": 270,
+            "dir": "ccw"
+          }
+        },
+        "math": "(-5,\\,-2)\\;\\to\\;(-2,\\,5)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "A'(-2,\\,5)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−2, 5)",
+      "display": "(−2, 5)",
+      "math": "(-2,\\,5)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(5, 2)",
+        "math": "(5,\\,2)",
+        "errorType": "rot-half-turn"
+      },
+      {
+        "display": "(2, −5)",
+        "math": "(2,\\,-5)",
+        "errorType": "rot-wrong-direction"
+      },
+      {
+        "display": "(−2, −5)",
+        "math": "(-2,\\,-5)",
+        "errorType": "rot-swapped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rot.origin"
+      },
+      "rot-half-turn": {
+        "key": "hint.rot-half-turn"
+      },
+      "rot-wrong-direction": {
+        "key": "hint.rot-wrong-direction"
+      },
+      "rot-swapped": {
+        "key": "hint.rot-swapped"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L3/golden/1",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.center.3",
+      "params": {
+        "name": "C",
+        "image": "C′",
+        "center": "M",
+        "deg": 90,
+        "dir": "ccw"
+      }
+    },
+    "math": "M(-1,\\,-1)",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 4
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": 6
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 6
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 2,
+            "y": 4
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.79,
+            "y": 6.32
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.62,
+            "y": 6.76
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.4,
+            "y": 3.4
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -1,
+            "y": -1
+          },
+          "label": "M",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "center",
+      "point": [
+        2,
+        4
+      ],
+      "center": [
+        -1,
+        -1
+      ],
+      "turn": 90,
+      "dir": "ccw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.relative",
+          "params": {
+            "name": "C",
+            "center": "M"
+          }
+        },
+        "math": "(2,\\,4)-(-1,\\,-1)=(3,\\,5)"
+      },
+      {
+        "message": {
+          "key": "rot.step.rule.ccw",
+          "params": {
+            "deg": 90,
+            "dir": "ccw"
+          }
+        },
+        "math": "(3,\\,5)\\;\\to\\;(-5,\\,3)"
+      },
+      {
+        "message": {
+          "key": "rot.step.back",
+          "params": {
+            "center": "M"
+          }
+        },
+        "math": "(-5,\\,3)+(-1,\\,-1)=(-6,\\,2)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "C′"
+          }
+        },
+        "math": "C'(-6,\\,2)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−6, 2)",
+      "display": "(−6, 2)",
+      "math": "(-6,\\,2)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(4, −4)",
+        "math": "(4,\\,-4)",
+        "errorType": "rot-wrong-direction"
+      },
+      {
+        "display": "(−5, 3)",
+        "math": "(-5,\\,3)",
+        "errorType": "rot-not-translated-back"
+      },
+      {
+        "display": "(−4, 2)",
+        "math": "(-4,\\,2)",
+        "errorType": "rot-about-origin"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rot.center"
+      },
+      "rot-wrong-direction": {
+        "key": "hint.rot-wrong-direction"
+      },
+      "rot-not-translated-back": {
+        "key": "hint.rot-not-translated-back"
+      },
+      "rot-about-origin": {
+        "key": "hint.rot-about-origin"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L4/golden/1",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.center.1",
+      "params": {
+        "name": "C",
+        "image": "C′",
+        "center": "A",
+        "deg": 90,
+        "dir": "cw"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 4
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": 0
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": 4
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.24,
+            "y": 0.62
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.32,
+            "y": -0.79
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.23,
+            "y": 4.82
+          },
+          "text": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "vertex",
+      "point": [
+        5,
+        4
+      ],
+      "center": [
+        3,
+        1
+      ],
+      "turn": 90,
+      "dir": "cw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.relative",
+          "params": {
+            "name": "C",
+            "center": "A"
+          }
+        },
+        "math": "(5,\\,4)-(3,\\,1)=(2,\\,3)"
+      },
+      {
+        "message": {
+          "key": "rot.step.rule.cw",
+          "params": {
+            "deg": 90,
+            "dir": "cw"
+          }
+        },
+        "math": "(2,\\,3)\\;\\to\\;(3,\\,-2)"
+      },
+      {
+        "message": {
+          "key": "rot.step.back",
+          "params": {
+            "center": "A"
+          }
+        },
+        "math": "(3,\\,-2)+(3,\\,1)=(6,\\,-1)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "C′"
+          }
+        },
+        "math": "C'(6,\\,-1)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(6, −1)",
+      "display": "(6, −1)",
+      "math": "(6,\\,-1)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(0, 3)",
+        "math": "(0,\\,3)",
+        "errorType": "rot-wrong-direction"
+      },
+      {
+        "display": "(3, −2)",
+        "math": "(3,\\,-2)",
+        "errorType": "rot-not-translated-back"
+      },
+      {
+        "display": "(4, −5)",
+        "math": "(4,\\,-5)",
+        "errorType": "rot-about-origin"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rot.center"
+      },
+      "rot-wrong-direction": {
+        "key": "hint.rot-wrong-direction"
+      },
+      "rot-not-translated-back": {
+        "key": "hint.rot-not-translated-back"
+      },
+      "rot-about-origin": {
+        "key": "hint.rot-about-origin"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L0/golden/1/true-false",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.point.1",
+      "params": {
+        "name": "P",
+        "image": "P′",
+        "center": "O",
+        "deg": 180,
+        "dir": "none"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -8,
+        "xMax": 8,
+        "yMin": -8,
+        "yMax": 8
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.point",
+        "params": {
+          "name": "P"
+        }
+      },
+      "elements": [
+        {
+          "type": "point",
+          "at": {
+            "x": 6,
+            "y": 7
+          },
+          "label": "P",
+          "role": "a"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "label": "O",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "half",
+      "point": [
+        6,
+        7
+      ],
+      "center": [
+        0,
+        0
+      ],
+      "turn": 180,
+      "dir": "none"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.rule.half",
+          "params": {
+            "deg": 180,
+            "dir": "none"
+          }
+        },
+        "math": "(6,\\,7)\\;\\to\\;(-6,\\,-7)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "P′"
+          }
+        },
+        "math": "P'(-6,\\,-7)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−6, −7)",
+      "display": "(−6, −7)",
+      "math": "(-6,\\,-7)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(−7, 6)",
+        "math": "(-7,\\,6)",
+        "errorType": "rot-quarter"
+      },
+      {
+        "display": "(−6, 7)",
+        "math": "(-6,\\,7)",
+        "errorType": "rot-reflected"
+      },
+      {
+        "display": "(7, 6)",
+        "math": "(7,\\,6)",
+        "errorType": "rot-swapped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rot.origin"
+      },
+      "rot-quarter": {
+        "key": "hint.rot-quarter"
+      },
+      "rot-reflected": {
+        "key": "hint.rot-reflected"
+      },
+      "rot-swapped": {
+        "key": "hint.rot-swapped"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L1/golden/1/true-false",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.shape.3",
+      "params": {
+        "name": "A",
+        "image": "A′",
+        "center": "O",
+        "deg": 90,
+        "dir": "ccw"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -4,
+              "y": 3
+            },
+            {
+              "x": -6,
+              "y": 4
+            },
+            {
+              "x": -1,
+              "y": -1
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -4,
+            "y": 3
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -6,
+            "y": 4
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -1,
+            "y": -1
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -4.27,
+            "y": 3.81
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -6.65,
+            "y": 4.55
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.44,
+            "y": -1.64
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "label": "O",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "ccw90",
+      "point": [
+        -4,
+        3
+      ],
+      "center": [
+        0,
+        0
+      ],
+      "turn": 90,
+      "dir": "ccw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.rule.ccw",
+          "params": {
+            "deg": 90,
+            "dir": "ccw"
+          }
+        },
+        "math": "(-4,\\,3)\\;\\to\\;(-3,\\,-4)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "A'(-3,\\,-4)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−3, −4)",
+      "display": "(−3, −4)",
+      "math": "(-3,\\,-4)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(4, −3)",
+        "math": "(4,\\,-3)",
+        "errorType": "rot-half-turn"
+      },
+      {
+        "display": "(3, 4)",
+        "math": "(3,\\,4)",
+        "errorType": "rot-wrong-direction"
+      },
+      {
+        "display": "(4, 3)",
+        "math": "(4,\\,3)",
+        "errorType": "rot-reflected"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rot.origin"
+      },
+      "rot-half-turn": {
+        "key": "hint.rot-half-turn"
+      },
+      "rot-wrong-direction": {
+        "key": "hint.rot-wrong-direction"
+      },
+      "rot-reflected": {
+        "key": "hint.rot-reflected"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L2/golden/1/true-false",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.shape.2",
+      "params": {
+        "name": "A",
+        "image": "A′",
+        "center": "O",
+        "deg": 270,
+        "dir": "ccw"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "A"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": -5,
+              "y": -2
+            },
+            {
+              "x": -1,
+              "y": -6
+            },
+            {
+              "x": -5,
+              "y": 1
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -5,
+            "y": -2
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -1,
+            "y": -6
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -5,
+            "y": 1
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.82,
+            "y": -1.79
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -0.5,
+            "y": -6.69
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": -5.32,
+            "y": 1.79
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 0,
+            "y": 0
+          },
+          "label": "O",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "ccw270",
+      "point": [
+        -5,
+        -2
+      ],
+      "center": [
+        0,
+        0
+      ],
+      "turn": 270,
+      "dir": "ccw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.rule.cw",
+          "params": {
+            "deg": 270,
+            "dir": "ccw"
+          }
+        },
+        "math": "(-5,\\,-2)\\;\\to\\;(-2,\\,5)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "A′"
+          }
+        },
+        "math": "A'(-2,\\,5)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−2, 5)",
+      "display": "(−2, 5)",
+      "math": "(-2,\\,5)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(5, 2)",
+        "math": "(5,\\,2)",
+        "errorType": "rot-half-turn"
+      },
+      {
+        "display": "(2, −5)",
+        "math": "(2,\\,-5)",
+        "errorType": "rot-wrong-direction"
+      },
+      {
+        "display": "(−2, −5)",
+        "math": "(-2,\\,-5)",
+        "errorType": "rot-swapped"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rot.origin"
+      },
+      "rot-half-turn": {
+        "key": "hint.rot-half-turn"
+      },
+      "rot-wrong-direction": {
+        "key": "hint.rot-wrong-direction"
+      },
+      "rot-swapped": {
+        "key": "hint.rot-swapped"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L3/golden/1/true-false",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.center.3",
+      "params": {
+        "name": "C",
+        "image": "C′",
+        "center": "M",
+        "deg": 90,
+        "dir": "ccw"
+      }
+    },
+    "math": "M(-1,\\,-1)",
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 5,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 4
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": 6
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 6
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 2,
+            "y": 4
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.79,
+            "y": 6.32
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.62,
+            "y": 6.76
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 1.4,
+            "y": 3.4
+          },
+          "text": "C",
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": -1,
+            "y": -1
+          },
+          "label": "M",
+          "role": "center"
+        }
+      ]
+    },
+    "params": {
+      "kind": "center",
+      "point": [
+        2,
+        4
+      ],
+      "center": [
+        -1,
+        -1
+      ],
+      "turn": 90,
+      "dir": "ccw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.relative",
+          "params": {
+            "name": "C",
+            "center": "M"
+          }
+        },
+        "math": "(2,\\,4)-(-1,\\,-1)=(3,\\,5)"
+      },
+      {
+        "message": {
+          "key": "rot.step.rule.ccw",
+          "params": {
+            "deg": 90,
+            "dir": "ccw"
+          }
+        },
+        "math": "(3,\\,5)\\;\\to\\;(-5,\\,3)"
+      },
+      {
+        "message": {
+          "key": "rot.step.back",
+          "params": {
+            "center": "M"
+          }
+        },
+        "math": "(-5,\\,3)+(-1,\\,-1)=(-6,\\,2)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "C′"
+          }
+        },
+        "math": "C'(-6,\\,2)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(−6, 2)",
+      "display": "(−6, 2)",
+      "math": "(-6,\\,2)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(4, −4)",
+        "math": "(4,\\,-4)",
+        "errorType": "rot-wrong-direction"
+      },
+      {
+        "display": "(−5, 3)",
+        "math": "(-5,\\,3)",
+        "errorType": "rot-not-translated-back"
+      },
+      {
+        "display": "(−4, 2)",
+        "math": "(-4,\\,2)",
+        "errorType": "rot-about-origin"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rot.center"
+      },
+      "rot-wrong-direction": {
+        "key": "hint.rot-wrong-direction"
+      },
+      "rot-not-translated-back": {
+        "key": "hint.rot-not-translated-back"
+      },
+      "rot-about-origin": {
+        "key": "hint.rot-about-origin"
+      }
+    }
+  },
+  {
+    "schemaVersion": 2,
+    "id": "geometry.rotation/L4/golden/1/true-false",
+    "generator": "geometry.rotation",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "true-false",
+    "topic": "geometry.transformations",
+    "tags": [
+      "rotation",
+      "transformations",
+      "coordinate-plane",
+      "figure"
+    ],
+    "curriculum": [
+      "CO.MEN.7.PEV",
+      "US.CCSS.8.G.A.3"
+    ],
+    "prompt": {
+      "key": "rot.center.1",
+      "params": {
+        "name": "C",
+        "image": "C′",
+        "center": "A",
+        "deg": 90,
+        "dir": "cw"
+      }
+    },
+    "figure": {
+      "kind": "cartesian",
+      "viewport": {
+        "xMin": -10,
+        "xMax": 10,
+        "yMin": -10,
+        "yMax": 10
+      },
+      "gridStep": 1,
+      "alt": {
+        "key": "rot.alt.shape",
+        "params": {
+          "name": "C"
+        }
+      },
+      "elements": [
+        {
+          "type": "polygon",
+          "points": [
+            {
+              "x": 3,
+              "y": 1
+            },
+            {
+              "x": 5,
+              "y": 0
+            },
+            {
+              "x": 5,
+              "y": 4
+            }
+          ],
+          "role": "shape"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 3,
+            "y": 1
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": 0
+          },
+          "role": "default"
+        },
+        {
+          "type": "point",
+          "at": {
+            "x": 5,
+            "y": 4
+          },
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 2.24,
+            "y": 0.62
+          },
+          "text": "A",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.32,
+            "y": -0.79
+          },
+          "text": "B",
+          "role": "default"
+        },
+        {
+          "type": "text",
+          "at": {
+            "x": 5.23,
+            "y": 4.82
+          },
+          "text": "C",
+          "role": "default"
+        }
+      ]
+    },
+    "params": {
+      "kind": "vertex",
+      "point": [
+        5,
+        4
+      ],
+      "center": [
+        3,
+        1
+      ],
+      "turn": 90,
+      "dir": "cw"
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "rot.step.relative",
+          "params": {
+            "name": "C",
+            "center": "A"
+          }
+        },
+        "math": "(5,\\,4)-(3,\\,1)=(2,\\,3)"
+      },
+      {
+        "message": {
+          "key": "rot.step.rule.cw",
+          "params": {
+            "deg": 90,
+            "dir": "cw"
+          }
+        },
+        "math": "(2,\\,3)\\;\\to\\;(3,\\,-2)"
+      },
+      {
+        "message": {
+          "key": "rot.step.back",
+          "params": {
+            "center": "A"
+          }
+        },
+        "math": "(3,\\,-2)+(3,\\,1)=(6,\\,-1)"
+      },
+      {
+        "message": {
+          "key": "rot.step.answer",
+          "params": {
+            "image": "C′"
+          }
+        },
+        "math": "C'(6,\\,-1)"
+      }
+    ],
+    "answer": {
+      "kind": "expression",
+      "canonical": "(6, −1)",
+      "display": "(6, −1)",
+      "math": "(6,\\,-1)",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "(0, 3)",
+        "math": "(0,\\,3)",
+        "errorType": "rot-wrong-direction"
+      },
+      {
+        "display": "(3, −2)",
+        "math": "(3,\\,-2)",
+        "errorType": "rot-not-translated-back"
+      },
+      {
+        "display": "(4, −5)",
+        "math": "(4,\\,-5)",
+        "errorType": "rot-about-origin"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.rot.center"
+      },
+      "rot-wrong-direction": {
+        "key": "hint.rot-wrong-direction"
+      },
+      "rot-not-translated-back": {
+        "key": "hint.rot-not-translated-back"
+      },
+      "rot-about-origin": {
+        "key": "hint.rot-about-origin"
+      }
+    }
+  }
+]
