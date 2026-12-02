@@ -6,7 +6,7 @@
     "seed": "golden",
     "index": 1,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.means",
     "tags": [
@@ -98,7 +98,7 @@
     "seed": "golden",
     "index": 2,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.means",
     "tags": [
@@ -190,7 +190,7 @@
     "seed": "golden",
     "index": 3,
     "level": 0,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.means",
     "tags": [
@@ -283,7 +283,7 @@
     "seed": "golden",
     "index": 1,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.means",
     "tags": [
@@ -386,7 +386,7 @@
     "seed": "golden",
     "index": 2,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.means",
     "tags": [
@@ -490,7 +490,7 @@
     "seed": "golden",
     "index": 3,
     "level": 1,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.means",
     "tags": [
@@ -593,7 +593,7 @@
     "seed": "golden",
     "index": 1,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.means",
     "tags": [
@@ -699,7 +699,7 @@
     "seed": "golden",
     "index": 2,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.means",
     "tags": [
@@ -805,7 +805,7 @@
     "seed": "golden",
     "index": 3,
     "level": 2,
-    "levels": 3,
+    "levels": 5,
     "format": "open",
     "topic": "statistics.means",
     "tags": [
@@ -901,6 +901,654 @@
           }
         },
         "math": "\\approx 21.77"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.quadratic-mean/L3/golden/1/open",
+    "generator": "statistics.quadratic-mean",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "quadratic-mean",
+      "root-mean-square",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.quadratic.prompt.4",
+      "params": {
+        "data": "6.12; 4.97; 26.63; 6.5; 23.8",
+        "count": 5,
+        "rounding": "round3"
+      }
+    },
+    "math": "6.12;\\ 4.97;\\ 26.63;\\ 6.5;\\ 23.8",
+    "params": {
+      "values": [
+        6.12,
+        4.97,
+        26.63,
+        6.5,
+        23.8
+      ],
+      "rounded": true,
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 16613,
+        "den": 1000
+      },
+      "display": "16.613",
+      "math": "16.613",
+      "equivalence": "decimal",
+      "tolerance": 0.001
+    },
+    "distractors": [
+      {
+        "display": "7.430",
+        "math": "7.430",
+        "errorType": "divided-after-root"
+      },
+      {
+        "display": "37.148",
+        "math": "37.148",
+        "errorType": "forgot-to-divide-by-n"
+      },
+      {
+        "display": "13.604",
+        "math": "13.604",
+        "errorType": "used-arithmetic-mean"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.quadratic"
+      },
+      "divided-after-root": {
+        "key": "hint.divided-after-root"
+      },
+      "forgot-to-divide-by-n": {
+        "key": "hint.forgot-to-divide-by-n"
+      },
+      "used-arithmetic-mean": {
+        "key": "hint.used-arithmetic-mean"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.quadratic.step.formula"
+        },
+        "math": "Q=\\sqrt{\\frac{x_1^2+x_2^2+\\cdots+x_n^2}{n}}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 5
+          }
+        },
+        "math": "Q=\\sqrt{\\frac{6.12^2+4.97^2+26.63^2+6.5^2+23.8^2}{5}}=\\sqrt{\\frac{1380.0022}{5}}"
+      },
+      {
+        "message": {
+          "key": "means.step.round-to",
+          "params": {
+            "places": 3,
+            "value": "16.613"
+          }
+        },
+        "math": "\\approx 16.613"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.quadratic-mean/L3/golden/2/open",
+    "generator": "statistics.quadratic-mean",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "quadratic-mean",
+      "root-mean-square",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.quadratic.prompt.1",
+      "params": {
+        "data": "19.85; 24.86; 5.4; 6.16; 24.9",
+        "count": 5,
+        "rounding": "round3"
+      }
+    },
+    "math": "19.85;\\ 24.86;\\ 5.4;\\ 6.16;\\ 24.9",
+    "params": {
+      "values": [
+        19.85,
+        24.86,
+        5.4,
+        6.16,
+        24.9
+      ],
+      "rounded": true,
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3687,
+        "den": 200
+      },
+      "display": "18.435",
+      "math": "18.435",
+      "equivalence": "decimal",
+      "tolerance": 0.001
+    },
+    "distractors": [
+      {
+        "display": "8.244",
+        "math": "8.244",
+        "errorType": "divided-after-root"
+      },
+      {
+        "display": "16.234",
+        "math": "16.234",
+        "errorType": "used-arithmetic-mean"
+      },
+      {
+        "display": "41.221",
+        "math": "41.221",
+        "errorType": "forgot-to-divide-by-n"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.quadratic"
+      },
+      "divided-after-root": {
+        "key": "hint.divided-after-root"
+      },
+      "used-arithmetic-mean": {
+        "key": "hint.used-arithmetic-mean"
+      },
+      "forgot-to-divide-by-n": {
+        "key": "hint.forgot-to-divide-by-n"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.quadratic.step.formula"
+        },
+        "math": "Q=\\sqrt{\\frac{x_1^2+x_2^2+\\cdots+x_n^2}{n}}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 5
+          }
+        },
+        "math": "Q=\\sqrt{\\frac{19.85^2+24.86^2+5.4^2+6.16^2+24.9^2}{5}}=\\sqrt{\\frac{1699.1577}{5}}"
+      },
+      {
+        "message": {
+          "key": "means.step.round-to",
+          "params": {
+            "places": 3,
+            "value": "18.435"
+          }
+        },
+        "math": "\\approx 18.435"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.quadratic-mean/L3/golden/3/open",
+    "generator": "statistics.quadratic-mean",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "quadratic-mean",
+      "root-mean-square",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.quadratic.prompt.4",
+      "params": {
+        "data": "11.44; 13.8; 29.71; 24.48; 24.2; 37.12",
+        "count": 6,
+        "rounding": "round3"
+      }
+    },
+    "math": "11.44;\\ 13.8;\\ 29.71;\\ 24.48;\\ 24.2;\\ 37.12",
+    "params": {
+      "values": [
+        11.44,
+        13.8,
+        29.71,
+        24.48,
+        24.2,
+        37.12
+      ],
+      "rounded": true,
+      "places": 3
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 3132,
+        "den": 125
+      },
+      "display": "25.056",
+      "math": "25.056",
+      "equivalence": "decimal",
+      "tolerance": 0.001
+    },
+    "distractors": [
+      {
+        "display": "627.800",
+        "math": "627.800",
+        "errorType": "forgot-square-root"
+      },
+      {
+        "display": "23.458",
+        "math": "23.458",
+        "errorType": "used-arithmetic-mean"
+      },
+      {
+        "display": "61.374",
+        "math": "61.374",
+        "errorType": "forgot-to-divide-by-n"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.quadratic"
+      },
+      "forgot-square-root": {
+        "key": "hint.forgot-square-root"
+      },
+      "used-arithmetic-mean": {
+        "key": "hint.used-arithmetic-mean"
+      },
+      "forgot-to-divide-by-n": {
+        "key": "hint.forgot-to-divide-by-n"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.quadratic.step.formula"
+        },
+        "math": "Q=\\sqrt{\\frac{x_1^2+x_2^2+\\cdots+x_n^2}{n}}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 6
+          }
+        },
+        "math": "Q=\\sqrt{\\frac{11.44^2+13.8^2+29.71^2+24.48^2+24.2^2+37.12^2}{6}}=\\sqrt{\\frac{3766.8025}{6}}"
+      },
+      {
+        "message": {
+          "key": "means.step.round-to",
+          "params": {
+            "places": 3,
+            "value": "25.056"
+          }
+        },
+        "math": "\\approx 25.056"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.quadratic-mean/L4/golden/1/open",
+    "generator": "statistics.quadratic-mean",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "quadratic-mean",
+      "root-mean-square",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.quadratic.prompt.1",
+      "params": {
+        "data": "26.61; 36.17; 17.87; 12.11; 25.47; 18.55",
+        "count": 6,
+        "rounding": "round4"
+      }
+    },
+    "math": "26.61;\\ 36.17;\\ 17.87;\\ 12.11;\\ 25.47;\\ 18.55",
+    "params": {
+      "values": [
+        26.61,
+        36.17,
+        17.87,
+        12.11,
+        25.47,
+        18.55
+      ],
+      "rounded": true,
+      "places": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 48133,
+        "den": 2000
+      },
+      "display": "24.0665",
+      "math": "24.0665",
+      "equivalence": "decimal",
+      "tolerance": 0.00009999999999999999
+    },
+    "distractors": [
+      {
+        "display": "22.7967",
+        "math": "22.7967",
+        "errorType": "used-arithmetic-mean"
+      },
+      {
+        "display": "9.8251",
+        "math": "9.8251",
+        "errorType": "divided-after-root"
+      },
+      {
+        "display": "58.9506",
+        "math": "58.9506",
+        "errorType": "forgot-to-divide-by-n"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.quadratic"
+      },
+      "used-arithmetic-mean": {
+        "key": "hint.used-arithmetic-mean"
+      },
+      "divided-after-root": {
+        "key": "hint.divided-after-root"
+      },
+      "forgot-to-divide-by-n": {
+        "key": "hint.forgot-to-divide-by-n"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.quadratic.step.formula"
+        },
+        "math": "Q=\\sqrt{\\frac{x_1^2+x_2^2+\\cdots+x_n^2}{n}}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 6
+          }
+        },
+        "math": "Q=\\sqrt{\\frac{26.61^2+36.17^2+17.87^2+12.11^2+25.47^2+18.55^2}{6}}=\\sqrt{\\frac{3475.1734}{6}}"
+      },
+      {
+        "message": {
+          "key": "means.step.round-to",
+          "params": {
+            "places": 4,
+            "value": "24.0665"
+          }
+        },
+        "math": "\\approx 24.0665"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.quadratic-mean/L4/golden/2/open",
+    "generator": "statistics.quadratic-mean",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "quadratic-mean",
+      "root-mean-square",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.quadratic.prompt.3",
+      "params": {
+        "data": "21.46; 26.48; 32.84; 7.16; 9.13; 31.99; 31.13; 11.86",
+        "count": 8,
+        "rounding": "round4"
+      }
+    },
+    "math": "21.46;\\ 26.48;\\ 32.84;\\ 7.16;\\ 9.13;\\ 31.99;\\ 31.13;\\ 11.86",
+    "params": {
+      "values": [
+        21.46,
+        26.48,
+        32.84,
+        7.16,
+        9.13,
+        31.99,
+        31.13,
+        11.86
+      ],
+      "rounded": true,
+      "places": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 237379,
+        "den": 10000
+      },
+      "display": "23.7379",
+      "math": "23.7379",
+      "equivalence": "decimal",
+      "tolerance": 0.00009999999999999999
+    },
+    "distractors": [
+      {
+        "display": "563.4883",
+        "math": "563.4883",
+        "errorType": "forgot-square-root"
+      },
+      {
+        "display": "67.1409",
+        "math": "67.1409",
+        "errorType": "forgot-to-divide-by-n"
+      },
+      {
+        "display": "8.3926",
+        "math": "8.3926",
+        "errorType": "divided-after-root"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.quadratic"
+      },
+      "forgot-square-root": {
+        "key": "hint.forgot-square-root"
+      },
+      "forgot-to-divide-by-n": {
+        "key": "hint.forgot-to-divide-by-n"
+      },
+      "divided-after-root": {
+        "key": "hint.divided-after-root"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.quadratic.step.formula"
+        },
+        "math": "Q=\\sqrt{\\frac{x_1^2+x_2^2+\\cdots+x_n^2}{n}}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 8
+          }
+        },
+        "math": "Q=\\sqrt{\\frac{21.46^2+26.48^2+32.84^2+7.16^2+9.13^2+31.99^2+31.13^2+11.86^2}{8}}=\\sqrt{\\frac{4507.9067}{8}}"
+      },
+      {
+        "message": {
+          "key": "means.step.round-to",
+          "params": {
+            "places": 4,
+            "value": "23.7379"
+          }
+        },
+        "math": "\\approx 23.7379"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "statistics.quadratic-mean/L4/golden/3/open",
+    "generator": "statistics.quadratic-mean",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "statistics.means",
+    "tags": [
+      "mean",
+      "quadratic-mean",
+      "root-mean-square",
+      "descriptive-statistics"
+    ],
+    "curriculum": [],
+    "prompt": {
+      "key": "means.quadratic.prompt.2",
+      "params": {
+        "data": "36.39; 10.14; 26.44; 2.08; 3.74; 7.65",
+        "count": 6,
+        "rounding": "round4"
+      }
+    },
+    "math": "36.39;\\ 10.14;\\ 26.44;\\ 2.08;\\ 3.74;\\ 7.65",
+    "params": {
+      "values": [
+        36.39,
+        10.14,
+        26.44,
+        2.08,
+        3.74,
+        7.65
+      ],
+      "rounded": true,
+      "places": 4
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 95807,
+        "den": 5000
+      },
+      "display": "19.1614",
+      "math": "19.1614",
+      "equivalence": "decimal",
+      "tolerance": 0.00009999999999999999
+    },
+    "distractors": [
+      {
+        "display": "367.1603",
+        "math": "367.1603",
+        "errorType": "forgot-square-root"
+      },
+      {
+        "display": "7.8226",
+        "math": "7.8226",
+        "errorType": "divided-after-root"
+      },
+      {
+        "display": "46.9357",
+        "math": "46.9357",
+        "errorType": "forgot-to-divide-by-n"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.means.quadratic"
+      },
+      "forgot-square-root": {
+        "key": "hint.forgot-square-root"
+      },
+      "divided-after-root": {
+        "key": "hint.divided-after-root"
+      },
+      "forgot-to-divide-by-n": {
+        "key": "hint.forgot-to-divide-by-n"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "means.quadratic.step.formula"
+        },
+        "math": "Q=\\sqrt{\\frac{x_1^2+x_2^2+\\cdots+x_n^2}{n}}"
+      },
+      {
+        "message": {
+          "key": "means.step.substitute",
+          "params": {
+            "count": 6
+          }
+        },
+        "math": "Q=\\sqrt{\\frac{36.39^2+10.14^2+26.44^2+2.08^2+3.74^2+7.65^2}{6}}=\\sqrt{\\frac{2202.9618}{6}}"
+      },
+      {
+        "message": {
+          "key": "means.step.round-to",
+          "params": {
+            "places": 4,
+            "value": "19.1614"
+          }
+        },
+        "math": "\\approx 19.1614"
       }
     ]
   }

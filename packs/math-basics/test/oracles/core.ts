@@ -187,18 +187,22 @@ export const slopeOracle: Oracle = (inst) => {
 };
 
 // ---- means: exact rational arithmetic where possible, logarithms for the geometric mean ----
-/** Data values have at most one decimal place; read them as exact tenths. */
-const tenths = (x: number): Q => q(Math.round(x * 10), 10);
+/** Data values have at most two decimal places (one below level 3); read them as exact hundredths. */
+const tenths = (x: number): Q => q(Math.round(x * 100), 100);
 
 function meanCheck(inst: ExerciseInstance, compute: (xs: number[]) => { exactInt: (k: number) => boolean; approx: number }): string | null {
-  const p = inst.params as { values: number[]; rounded: boolean };
+  const p = inst.params as { values: number[]; rounded: boolean; places?: number };
   const xs = p.values;
+  const places = p.places ?? 2;
+  if ((p.places !== undefined) !== inst.level >= 3 || (inst.level >= 3 && places !== inst.level)) return `level ${inst.level} must round to ${inst.level >= 3 ? inst.level : 2} places`;
+  const dataPlaces = inst.level >= 3 ? 2 : 1;
   if (!Array.isArray(xs) || xs.length < 2) return "need at least two values";
-  if (xs.some((x) => !(x > 0) || Math.abs(x * 10 - Math.round(x * 10)) > 1e-9)) return "values must be positive with at most one decimal";
+  if (xs.some((x) => !(x > 0) || Math.abs(x * 10 ** dataPlaces - Math.round(x * 10 ** dataPlaces)) > 1e-9)) return `values must be positive with at most ${dataPlaces} decimals`;
+  if (inst.level >= 3 && !xs.some((x) => Math.abs(x * 10 - Math.round(x * 10)) > 1e-9)) return "levels 3 and 4 need values with hundredths";
   if (xs.every((x) => x === xs[0])) return "all values equal (degenerate)";
   if (p.rounded !== (inst.level !== 0)) return "rounding must be off at level 0 and on above it";
   if (inst.level === 0 && xs.some((x) => !Number.isInteger(x))) return "level 0 must use whole numbers";
-  if (inst.level === 2 && xs.length < 5) return "level 2 needs at least five values";
+  if (inst.level >= 2 && xs.length < [0, 0, 5, 5, 6][inst.level]!) return `level ${inst.level} needs more values`;
   if (inst.answer.kind !== "rational") return "answer must be rational";
   const a = inst.answer.value;
   const { exactInt, approx } = compute(xs);
@@ -208,9 +212,12 @@ function meanCheck(inst: ExerciseInstance, compute: (xs: number[]) => { exactInt
     return null;
   }
   if (inst.answer.equivalence !== "decimal") return "rounded answers need decimal equivalence";
-  if (a.den !== 100 && 100 % a.den !== 0) return "answer is not given to hundredths";
-  if (Math.abs(a.num / a.den - approx) > 0.005 + 1e-9) return `answer ${a.num / a.den} is not ${approx} rounded to 2 decimals`;
-  for (const d of inst.distractors) if (Math.abs(Number(d.display) - approx) <= 0.01) return `distractor ${d.display} is within tolerance of ${approx}`;
+  const unit = 10 ** places;
+  if (unit % a.den !== 0) return `answer is not given to ${places} decimals`;
+  if (inst.answer.display.split(".")[1]?.length !== places) return `answer ${inst.answer.display} is not written with ${places} decimals`;
+  if (Math.abs(a.num / a.den - approx) > 0.5 / unit + 1e-9) return `answer ${a.num / a.den} is not ${approx} rounded to ${places} decimals`;
+  if (Math.abs((inst.answer.tolerance ?? 0) - 1 / unit) > 1e-12) return `tolerance must be ${1 / unit}`;
+  for (const d of inst.distractors) if (Math.abs(Number(d.display) - approx) <= 1 / unit) return `distractor ${d.display} is within tolerance of ${approx}`;
   return null;
 }
 
@@ -223,6 +230,8 @@ export const geometricMeanOracle: Oracle = (inst) =>
 
 export const harmonicMeanOracle: Oracle = (inst) =>
   meanCheck(inst, (xs) => {
+    // Hundredths would overflow exact sums of reciprocals; above level 2 (never exact) use floating point.
+    if (inst.level >= 3) return { exactInt: () => false, approx: xs.length / xs.reduce((s, x) => s + 1 / x, 0) };
     const recSum = xs.reduce<Q>((s, x) => qadd(s, qdiv(q(1), tenths(x))), q(0));
     const h = qdiv(q(xs.length), recSum);
     return { exactInt: (k) => qeq(h, q(k)), approx: h[0] / h[1] };
