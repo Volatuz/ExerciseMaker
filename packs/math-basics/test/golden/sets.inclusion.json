@@ -1,0 +1,1263 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "sets.inclusion/L0/golden/1/multi-select",
+    "generator": "sets.inclusion",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.relations",
+    "tags": [
+      "sets",
+      "subset",
+      "inclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.subset.select.3"
+    },
+    "math": "A = \\{3, 4, 6, 7, 9, 11, 13, 15\\},\\quad B = \\{1, 5, 7, 16\\},\\quad C = \\{3, 4, 13\\}",
+    "params": {
+      "sets": {
+        "A": [
+          3,
+          4,
+          6,
+          7,
+          9,
+          11,
+          13,
+          15
+        ],
+        "B": [
+          1,
+          5,
+          7,
+          16
+        ],
+        "C": [
+          3,
+          4,
+          13
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "B ⊄ A",
+          "math": "B \\not\\subset A",
+          "correct": true
+        },
+        {
+          "display": "A ⊂ B",
+          "math": "A \\subset B",
+          "correct": false,
+          "errorType": "set-subset-partial"
+        },
+        {
+          "display": "A ⊄ C",
+          "math": "A \\not\\subset C",
+          "correct": true
+        },
+        {
+          "display": "B ⊂ A",
+          "math": "B \\subset A",
+          "correct": false,
+          "errorType": "set-subset-partial"
+        },
+        {
+          "display": "B ⊄ C",
+          "math": "B \\not\\subset C",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.subset"
+      },
+      "set-subset-partial": {
+        "key": "hint.set-subset-partial"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.subset"
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "B \\not\\subset A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "A \\subset B"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "A \\not\\subset C"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "B \\subset A"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "B \\not\\subset C"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.inclusion/L0/golden/2/multi-select",
+    "generator": "sets.inclusion",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.relations",
+    "tags": [
+      "sets",
+      "subset",
+      "inclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.subset.select.2"
+    },
+    "math": "A = \\{5, 6, 9, 11, 14, 16\\},\\quad B = \\{4, 5, 6, 15\\},\\quad C = \\{5, 9, 11\\}",
+    "params": {
+      "sets": {
+        "A": [
+          5,
+          6,
+          9,
+          11,
+          14,
+          16
+        ],
+        "B": [
+          4,
+          5,
+          6,
+          15
+        ],
+        "C": [
+          5,
+          9,
+          11
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "C ⊂ A",
+          "math": "C \\subset A",
+          "correct": true
+        },
+        {
+          "display": "A ⊂ C",
+          "math": "A \\subset C",
+          "correct": false,
+          "errorType": "set-subset-reversed"
+        },
+        {
+          "display": "A ⊄ C",
+          "math": "A \\not\\subset C",
+          "correct": true
+        },
+        {
+          "display": "C ⊂ B",
+          "math": "C \\subset B",
+          "correct": false,
+          "errorType": "set-subset-partial"
+        },
+        {
+          "display": "B ⊂ C",
+          "math": "B \\subset C",
+          "correct": false,
+          "errorType": "set-subset-partial"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.subset"
+      },
+      "set-subset-reversed": {
+        "key": "hint.set-subset-reversed"
+      },
+      "set-subset-partial": {
+        "key": "hint.set-subset-partial"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.subset"
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "C \\subset A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "A \\subset C"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "A \\not\\subset C"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "C \\subset B"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "B \\subset C"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.inclusion/L0/golden/3/multi-select",
+    "generator": "sets.inclusion",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.relations",
+    "tags": [
+      "sets",
+      "subset",
+      "inclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.subset.select.1"
+    },
+    "math": "A = \\{2, 3, 5, 7, 14, 19\\},\\quad B = \\{1, 2, 10, 14, 19\\},\\quad C = \\{3, 5, 14\\}",
+    "params": {
+      "sets": {
+        "A": [
+          2,
+          3,
+          5,
+          7,
+          14,
+          19
+        ],
+        "B": [
+          1,
+          2,
+          10,
+          14,
+          19
+        ],
+        "C": [
+          3,
+          5,
+          14
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "C ⊄ A",
+          "math": "C \\not\\subset A",
+          "correct": false,
+          "errorType": "set-subset-missed"
+        },
+        {
+          "display": "A ⊂ C",
+          "math": "A \\subset C",
+          "correct": false,
+          "errorType": "set-subset-reversed"
+        },
+        {
+          "display": "C ⊂ B",
+          "math": "C \\subset B",
+          "correct": false,
+          "errorType": "set-subset-partial"
+        },
+        {
+          "display": "A ⊄ C",
+          "math": "A \\not\\subset C",
+          "correct": true
+        },
+        {
+          "display": "C ⊂ A",
+          "math": "C \\subset A",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.subset"
+      },
+      "set-subset-missed": {
+        "key": "hint.set-subset-missed"
+      },
+      "set-subset-reversed": {
+        "key": "hint.set-subset-reversed"
+      },
+      "set-subset-partial": {
+        "key": "hint.set-subset-partial"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.subset"
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "C \\not\\subset A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "A \\subset C"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "C \\subset B"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "A \\not\\subset C"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "C \\subset A"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.inclusion/L1/golden/1/multi-select",
+    "generator": "sets.inclusion",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.relations",
+    "tags": [
+      "sets",
+      "subset",
+      "inclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.subset.select.1"
+    },
+    "math": "A = \\{4, 12, 15, 27, 34, 35\\},\\quad B = \\{4, 24, 29\\},\\quad C = \\{4, 15\\},\\quad D = \\{15\\}",
+    "params": {
+      "sets": {
+        "A": [
+          4,
+          12,
+          15,
+          27,
+          34,
+          35
+        ],
+        "B": [
+          4,
+          24,
+          29
+        ],
+        "C": [
+          4,
+          15
+        ],
+        "D": [
+          15
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "B ⊄ D",
+          "math": "B \\not\\subset D",
+          "correct": true
+        },
+        {
+          "display": "D ⊂ B",
+          "math": "D \\subset B",
+          "correct": false,
+          "errorType": "set-subset-disjoint"
+        },
+        {
+          "display": "B ⊂ C",
+          "math": "B \\subset C",
+          "correct": false,
+          "errorType": "set-subset-partial"
+        },
+        {
+          "display": "C ⊂ A",
+          "math": "C \\subset A",
+          "correct": true
+        },
+        {
+          "display": "A ⊂ C",
+          "math": "A \\subset C",
+          "correct": false,
+          "errorType": "set-subset-reversed"
+        },
+        {
+          "display": "A ⊂ D",
+          "math": "A \\subset D",
+          "correct": false,
+          "errorType": "set-subset-reversed"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.subset"
+      },
+      "set-subset-disjoint": {
+        "key": "hint.set-subset-disjoint"
+      },
+      "set-subset-partial": {
+        "key": "hint.set-subset-partial"
+      },
+      "set-subset-reversed": {
+        "key": "hint.set-subset-reversed"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.subset"
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "B \\not\\subset D"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "D \\subset B"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "B \\subset C"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "C \\subset A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "A \\subset C"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "A \\subset D"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.inclusion/L1/golden/2/multi-select",
+    "generator": "sets.inclusion",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.relations",
+    "tags": [
+      "sets",
+      "subset",
+      "inclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.subset.select.3"
+    },
+    "math": "A = \\{7, 27, 28, 34, 37, 38, 39\\},\\quad B = \\{3, 7, 10, 18, 27, 37\\},\\quad C = \\{27, 37, 38, 39\\},\\quad D = \\{37, 38, 39\\}",
+    "params": {
+      "sets": {
+        "A": [
+          7,
+          27,
+          28,
+          34,
+          37,
+          38,
+          39
+        ],
+        "B": [
+          3,
+          7,
+          10,
+          18,
+          27,
+          37
+        ],
+        "C": [
+          27,
+          37,
+          38,
+          39
+        ],
+        "D": [
+          37,
+          38,
+          39
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "D ⊂ C",
+          "math": "D \\subset C",
+          "correct": true
+        },
+        {
+          "display": "B ⊂ A",
+          "math": "B \\subset A",
+          "correct": false,
+          "errorType": "set-subset-partial"
+        },
+        {
+          "display": "C ⊂ A",
+          "math": "C \\subset A",
+          "correct": true
+        },
+        {
+          "display": "D ⊄ C",
+          "math": "D \\not\\subset C",
+          "correct": false,
+          "errorType": "set-subset-missed"
+        },
+        {
+          "display": "D ⊂ A",
+          "math": "D \\subset A",
+          "correct": true
+        },
+        {
+          "display": "C ⊂ D",
+          "math": "C \\subset D",
+          "correct": false,
+          "errorType": "set-subset-reversed"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.subset"
+      },
+      "set-subset-partial": {
+        "key": "hint.set-subset-partial"
+      },
+      "set-subset-missed": {
+        "key": "hint.set-subset-missed"
+      },
+      "set-subset-reversed": {
+        "key": "hint.set-subset-reversed"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.subset"
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "D \\subset C"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "B \\subset A"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "C \\subset A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "D \\not\\subset C"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "D \\subset A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "C \\subset D"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.inclusion/L1/golden/3/multi-select",
+    "generator": "sets.inclusion",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.relations",
+    "tags": [
+      "sets",
+      "subset",
+      "inclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.subset.select.2"
+    },
+    "math": "A = \\{3, 14, 26, 27, 33, 37, 40\\},\\quad B = \\{14, 15, 27, 32, 38, 40\\},\\quad C = \\{26, 37\\},\\quad D = \\{11, 23\\}",
+    "params": {
+      "sets": {
+        "A": [
+          3,
+          14,
+          26,
+          27,
+          33,
+          37,
+          40
+        ],
+        "B": [
+          14,
+          15,
+          27,
+          32,
+          38,
+          40
+        ],
+        "C": [
+          26,
+          37
+        ],
+        "D": [
+          11,
+          23
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "B ⊂ D",
+          "math": "B \\subset D",
+          "correct": false,
+          "errorType": "set-subset-disjoint"
+        },
+        {
+          "display": "B ⊄ C",
+          "math": "B \\not\\subset C",
+          "correct": true
+        },
+        {
+          "display": "C ⊄ D",
+          "math": "C \\not\\subset D",
+          "correct": true
+        },
+        {
+          "display": "A ⊄ C",
+          "math": "A \\not\\subset C",
+          "correct": true
+        },
+        {
+          "display": "A ⊂ B",
+          "math": "A \\subset B",
+          "correct": false,
+          "errorType": "set-subset-partial"
+        },
+        {
+          "display": "A ⊂ C",
+          "math": "A \\subset C",
+          "correct": false,
+          "errorType": "set-subset-reversed"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.subset"
+      },
+      "set-subset-disjoint": {
+        "key": "hint.set-subset-disjoint"
+      },
+      "set-subset-partial": {
+        "key": "hint.set-subset-partial"
+      },
+      "set-subset-reversed": {
+        "key": "hint.set-subset-reversed"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.subset"
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "B \\subset D"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "B \\not\\subset C"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "C \\not\\subset D"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "A \\not\\subset C"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "A \\subset B"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "A \\subset C"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.inclusion/L2/golden/1/multi-select",
+    "generator": "sets.inclusion",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.relations",
+    "tags": [
+      "sets",
+      "subset",
+      "inclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.subset.select.1"
+    },
+    "math": "A = \\{2, 12, 27, 30, 33, 35\\},\\quad B = \\{2, 17, 22, 30, 34, 35\\},\\quad C = \\{2, 35\\},\\quad D = \\{2\\}",
+    "params": {
+      "sets": {
+        "A": [
+          2,
+          12,
+          27,
+          30,
+          33,
+          35
+        ],
+        "B": [
+          2,
+          17,
+          22,
+          30,
+          34,
+          35
+        ],
+        "C": [
+          2,
+          35
+        ],
+        "D": [
+          2
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "B ⊄ D",
+          "math": "B \\not\\subset D",
+          "correct": true
+        },
+        {
+          "display": "∅ ⊂ A",
+          "math": "\\varnothing \\subset A",
+          "correct": true
+        },
+        {
+          "display": "D ⊂ B",
+          "math": "D \\subset B",
+          "correct": true
+        },
+        {
+          "display": "D ⊄ B",
+          "math": "D \\not\\subset B",
+          "correct": false,
+          "errorType": "set-subset-missed"
+        },
+        {
+          "display": "D ⊂ C",
+          "math": "D \\subset C",
+          "correct": true
+        },
+        {
+          "display": "A ⊂ B",
+          "math": "A \\subset B",
+          "correct": false,
+          "errorType": "set-subset-partial"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.subset"
+      },
+      "set-subset-missed": {
+        "key": "hint.set-subset-missed"
+      },
+      "set-subset-partial": {
+        "key": "hint.set-subset-partial"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.subset"
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "B \\not\\subset D"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "\\varnothing \\subset A"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "D \\subset B"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "D \\not\\subset B"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "D \\subset C"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "A \\subset B"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.inclusion/L2/golden/2/multi-select",
+    "generator": "sets.inclusion",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.relations",
+    "tags": [
+      "sets",
+      "subset",
+      "inclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.subset.select.2"
+    },
+    "math": "A = \\{2, 3, 5, 9, 19, 26, 31, 39\\},\\quad B = \\{9, 10, 22, 26, 39\\},\\quad C = \\{5, 26\\},\\quad D = \\{5\\}",
+    "params": {
+      "sets": {
+        "A": [
+          2,
+          3,
+          5,
+          9,
+          19,
+          26,
+          31,
+          39
+        ],
+        "B": [
+          9,
+          10,
+          22,
+          26,
+          39
+        ],
+        "C": [
+          5,
+          26
+        ],
+        "D": [
+          5
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "D ⊂ C",
+          "math": "D \\subset C",
+          "correct": true
+        },
+        {
+          "display": "C ⊂ B",
+          "math": "C \\subset B",
+          "correct": false,
+          "errorType": "set-subset-partial"
+        },
+        {
+          "display": "C ⊄ D",
+          "math": "C \\not\\subset D",
+          "correct": true
+        },
+        {
+          "display": "B ⊂ D",
+          "math": "B \\subset D",
+          "correct": false,
+          "errorType": "set-subset-disjoint"
+        },
+        {
+          "display": "B ⊄ D",
+          "math": "B \\not\\subset D",
+          "correct": true
+        },
+        {
+          "display": "∅ ⊄ B",
+          "math": "\\varnothing \\not\\subset B",
+          "correct": false,
+          "errorType": "set-empty-subset"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.subset"
+      },
+      "set-subset-partial": {
+        "key": "hint.set-subset-partial"
+      },
+      "set-subset-disjoint": {
+        "key": "hint.set-subset-disjoint"
+      },
+      "set-empty-subset": {
+        "key": "hint.set-empty-subset"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.subset"
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "D \\subset C"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "C \\subset B"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "C \\not\\subset D"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "B \\subset D"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "B \\not\\subset D"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "\\varnothing \\not\\subset B"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.inclusion/L2/golden/3/multi-select",
+    "generator": "sets.inclusion",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 3,
+    "format": "multi-select",
+    "topic": "sets.relations",
+    "tags": [
+      "sets",
+      "subset",
+      "inclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.subset.select.3"
+    },
+    "math": "A = \\{3, 11, 21, 22, 28, 29, 37\\},\\quad B = \\{3, 10, 20, 37\\},\\quad C = \\{21, 37\\},\\quad D = \\{15, 35\\}",
+    "params": {
+      "sets": {
+        "A": [
+          3,
+          11,
+          21,
+          22,
+          28,
+          29,
+          37
+        ],
+        "B": [
+          3,
+          10,
+          20,
+          37
+        ],
+        "C": [
+          21,
+          37
+        ],
+        "D": [
+          15,
+          35
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "∅ ⊂ C",
+          "math": "\\varnothing \\subset C",
+          "correct": true
+        },
+        {
+          "display": "B ⊄ A",
+          "math": "B \\not\\subset A",
+          "correct": true
+        },
+        {
+          "display": "A ⊂ D",
+          "math": "A \\subset D",
+          "correct": false,
+          "errorType": "set-subset-disjoint"
+        },
+        {
+          "display": "C ⊄ A",
+          "math": "C \\not\\subset A",
+          "correct": false,
+          "errorType": "set-subset-missed"
+        },
+        {
+          "display": "D ⊂ A",
+          "math": "D \\subset A",
+          "correct": false,
+          "errorType": "set-subset-disjoint"
+        },
+        {
+          "display": "B ⊄ C",
+          "math": "B \\not\\subset C",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.subset"
+      },
+      "set-subset-disjoint": {
+        "key": "hint.set-subset-disjoint"
+      },
+      "set-subset-missed": {
+        "key": "hint.set-subset-missed"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.subset"
+        }
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "\\varnothing \\subset C"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "B \\not\\subset A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "A \\subset D"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "C \\not\\subset A"
+      },
+      {
+        "message": {
+          "key": "set.step.false"
+        },
+        "math": "D \\subset A"
+      },
+      {
+        "message": {
+          "key": "set.step.true"
+        },
+        "math": "B \\not\\subset C"
+      }
+    ]
+  }
+]

@@ -1,0 +1,981 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "sets.extension-to-comprehension/L0/golden/1",
+    "generator": "sets.extension-to-comprehension",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 3,
+    "format": "choice",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "comprehension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.e2c.2"
+    },
+    "math": "A = \\{2, 4, 6, 8, 10, 12\\}",
+    "params": {
+      "kind": "even",
+      "elements": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ],
+      "infinite": false
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "{x | even, 1 < x < 13}"
+      ],
+      "display": "{x | even, 1 < x < 13}",
+      "displayMessage": {
+        "key": "set.desc.even",
+        "params": {
+          "cond": "1 < x < 13"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "{x | nat, 1 < x < 13}",
+        "displayMessage": {
+          "key": "set.desc.nat",
+          "params": {
+            "cond": "1 < x < 13"
+          }
+        },
+        "errorType": "set-property"
+      },
+      {
+        "display": "{x | even, 1 < x < 15}",
+        "displayMessage": {
+          "key": "set.desc.even",
+          "params": {
+            "cond": "1 < x < 15"
+          }
+        },
+        "errorType": "set-boundary"
+      },
+      {
+        "display": "{x | even, x > 1}",
+        "displayMessage": {
+          "key": "set.desc.even",
+          "params": {
+            "cond": "x > 1"
+          }
+        },
+        "errorType": "set-finite-infinite"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-property": {
+        "key": "hint.set-property"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      },
+      "set-finite-infinite": {
+        "key": "hint.set-finite-infinite"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.pattern"
+        },
+        "math": "A = \\{2, 4, 6, 8, 10, 12\\}"
+      },
+      {
+        "message": {
+          "key": "set.step.desc.even",
+          "params": {
+            "cond": "1 < x < 13"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.extension-to-comprehension/L0/golden/2",
+    "generator": "sets.extension-to-comprehension",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 3,
+    "format": "choice",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "comprehension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.e2c.2"
+    },
+    "math": "A = \\{13, 15, 17, 19, 21\\}",
+    "params": {
+      "kind": "odd",
+      "elements": [
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "infinite": false
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "{x | odd, 11 < x < 22}"
+      ],
+      "display": "{x | odd, 11 < x < 22}",
+      "displayMessage": {
+        "key": "set.desc.odd",
+        "params": {
+          "cond": "11 < x < 22"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "{x | odd, 11 < x < 20}",
+        "displayMessage": {
+          "key": "set.desc.odd",
+          "params": {
+            "cond": "11 < x < 20"
+          }
+        },
+        "errorType": "set-boundary"
+      },
+      {
+        "display": "{x | odd, x > 11}",
+        "displayMessage": {
+          "key": "set.desc.odd",
+          "params": {
+            "cond": "x > 11"
+          }
+        },
+        "errorType": "set-finite-infinite"
+      },
+      {
+        "display": "{x | even, 11 < x < 22}",
+        "displayMessage": {
+          "key": "set.desc.even",
+          "params": {
+            "cond": "11 < x < 22"
+          }
+        },
+        "errorType": "set-property"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      },
+      "set-finite-infinite": {
+        "key": "hint.set-finite-infinite"
+      },
+      "set-property": {
+        "key": "hint.set-property"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.pattern"
+        },
+        "math": "A = \\{13, 15, 17, 19, 21\\}"
+      },
+      {
+        "message": {
+          "key": "set.step.desc.odd",
+          "params": {
+            "cond": "11 < x < 22"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.extension-to-comprehension/L0/golden/3",
+    "generator": "sets.extension-to-comprehension",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 3,
+    "format": "choice",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "comprehension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.e2c.1"
+    },
+    "math": "A = \\{12, 14, 16, 18, 20\\}",
+    "params": {
+      "kind": "even",
+      "elements": [
+        12,
+        14,
+        16,
+        18,
+        20
+      ],
+      "infinite": false
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "{x | even, 10 < x < 21}"
+      ],
+      "display": "{x | even, 10 < x < 21}",
+      "displayMessage": {
+        "key": "set.desc.even",
+        "params": {
+          "cond": "10 < x < 21"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "{x | even, 10 ≤ x ≤ 21}",
+        "displayMessage": {
+          "key": "set.desc.even",
+          "params": {
+            "cond": "10 ≤ x ≤ 21"
+          }
+        },
+        "errorType": "set-boundary"
+      },
+      {
+        "display": "{x | nat, 10 < x < 21}",
+        "displayMessage": {
+          "key": "set.desc.nat",
+          "params": {
+            "cond": "10 < x < 21"
+          }
+        },
+        "errorType": "set-property"
+      },
+      {
+        "display": "{x | even, x > 10}",
+        "displayMessage": {
+          "key": "set.desc.even",
+          "params": {
+            "cond": "x > 10"
+          }
+        },
+        "errorType": "set-finite-infinite"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      },
+      "set-property": {
+        "key": "hint.set-property"
+      },
+      "set-finite-infinite": {
+        "key": "hint.set-finite-infinite"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.pattern"
+        },
+        "math": "A = \\{12, 14, 16, 18, 20\\}"
+      },
+      {
+        "message": {
+          "key": "set.step.desc.even",
+          "params": {
+            "cond": "10 < x < 21"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.extension-to-comprehension/L1/golden/1",
+    "generator": "sets.extension-to-comprehension",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 3,
+    "format": "choice",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "comprehension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.e2c.1"
+    },
+    "math": "A = \\{43, 45, 47, 49\\}",
+    "params": {
+      "kind": "odd",
+      "elements": [
+        43,
+        45,
+        47,
+        49
+      ],
+      "infinite": false
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "{x | odd, 42 ≤ x ≤ 50}"
+      ],
+      "display": "{x | odd, 42 ≤ x ≤ 50}",
+      "displayMessage": {
+        "key": "set.desc.odd",
+        "params": {
+          "cond": "42 ≤ x ≤ 50"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "{x | odd, 42 ≤ x ≤ 52}",
+        "displayMessage": {
+          "key": "set.desc.odd",
+          "params": {
+            "cond": "42 ≤ x ≤ 52"
+          }
+        },
+        "errorType": "set-boundary"
+      },
+      {
+        "display": "{x | even, 42 ≤ x ≤ 50}",
+        "displayMessage": {
+          "key": "set.desc.even",
+          "params": {
+            "cond": "42 ≤ x ≤ 50"
+          }
+        },
+        "errorType": "set-property"
+      },
+      {
+        "display": "{x | odd, x ≥ 42}",
+        "displayMessage": {
+          "key": "set.desc.odd",
+          "params": {
+            "cond": "x ≥ 42"
+          }
+        },
+        "errorType": "set-finite-infinite"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      },
+      "set-property": {
+        "key": "hint.set-property"
+      },
+      "set-finite-infinite": {
+        "key": "hint.set-finite-infinite"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.pattern"
+        },
+        "math": "A = \\{43, 45, 47, 49\\}"
+      },
+      {
+        "message": {
+          "key": "set.step.desc.odd",
+          "params": {
+            "cond": "42 ≤ x ≤ 50"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.extension-to-comprehension/L1/golden/2",
+    "generator": "sets.extension-to-comprehension",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 3,
+    "format": "choice",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "comprehension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.e2c.2"
+    },
+    "math": "A = \\{48, 50, 52, 54, 56\\}",
+    "params": {
+      "kind": "even",
+      "elements": [
+        48,
+        50,
+        52,
+        54,
+        56
+      ],
+      "infinite": false
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "{x | even, 47 ≤ x ≤ 57}"
+      ],
+      "display": "{x | even, 47 ≤ x ≤ 57}",
+      "displayMessage": {
+        "key": "set.desc.even",
+        "params": {
+          "cond": "47 ≤ x ≤ 57"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "{x | odd, 47 ≤ x ≤ 57}",
+        "displayMessage": {
+          "key": "set.desc.odd",
+          "params": {
+            "cond": "47 ≤ x ≤ 57"
+          }
+        },
+        "errorType": "set-property"
+      },
+      {
+        "display": "{x | even, 47 ≤ x ≤ 59}",
+        "displayMessage": {
+          "key": "set.desc.even",
+          "params": {
+            "cond": "47 ≤ x ≤ 59"
+          }
+        },
+        "errorType": "set-boundary"
+      },
+      {
+        "display": "{x | even, x ≥ 47}",
+        "displayMessage": {
+          "key": "set.desc.even",
+          "params": {
+            "cond": "x ≥ 47"
+          }
+        },
+        "errorType": "set-finite-infinite"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-property": {
+        "key": "hint.set-property"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      },
+      "set-finite-infinite": {
+        "key": "hint.set-finite-infinite"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.pattern"
+        },
+        "math": "A = \\{48, 50, 52, 54, 56\\}"
+      },
+      {
+        "message": {
+          "key": "set.step.desc.even",
+          "params": {
+            "cond": "47 ≤ x ≤ 57"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.extension-to-comprehension/L1/golden/3",
+    "generator": "sets.extension-to-comprehension",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 3,
+    "format": "choice",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "comprehension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.e2c.2"
+    },
+    "math": "A = \\{9, 16, 25, 36\\}",
+    "params": {
+      "kind": "square",
+      "elements": [
+        9,
+        16,
+        25,
+        36
+      ],
+      "infinite": false
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "{x | square, 5 ≤ x ≤ 48}"
+      ],
+      "display": "{x | square, 5 ≤ x ≤ 48}",
+      "displayMessage": {
+        "key": "set.desc.square",
+        "params": {
+          "cond": "5 ≤ x ≤ 48"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "{x | square, 5 ≤ x ≤ 49}",
+        "displayMessage": {
+          "key": "set.desc.square",
+          "params": {
+            "cond": "5 ≤ x ≤ 49"
+          }
+        },
+        "errorType": "set-boundary"
+      },
+      {
+        "display": "{x | odd, 5 ≤ x ≤ 48}",
+        "displayMessage": {
+          "key": "set.desc.odd",
+          "params": {
+            "cond": "5 ≤ x ≤ 48"
+          }
+        },
+        "errorType": "set-property"
+      },
+      {
+        "display": "{x | square, x ≥ 5}",
+        "displayMessage": {
+          "key": "set.desc.square",
+          "params": {
+            "cond": "x ≥ 5"
+          }
+        },
+        "errorType": "set-finite-infinite"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      },
+      "set-property": {
+        "key": "hint.set-property"
+      },
+      "set-finite-infinite": {
+        "key": "hint.set-finite-infinite"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.pattern"
+        },
+        "math": "A = \\{9, 16, 25, 36\\}"
+      },
+      {
+        "message": {
+          "key": "set.step.desc.square",
+          "params": {
+            "cond": "5 ≤ x ≤ 48"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.extension-to-comprehension/L2/golden/1",
+    "generator": "sets.extension-to-comprehension",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 3,
+    "format": "choice",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "comprehension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.e2c.3"
+    },
+    "math": "A = \\{70, 84, 98\\}",
+    "params": {
+      "kind": "multiple",
+      "elements": [
+        70,
+        84,
+        98
+      ],
+      "infinite": false
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "{x | multiple 14, 68 ≤ x ≤ 106}"
+      ],
+      "display": "{x | multiple 14, 68 ≤ x ≤ 106}",
+      "displayMessage": {
+        "key": "set.desc.multiple",
+        "params": {
+          "cond": "68 ≤ x ≤ 106",
+          "k": "14"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "{x | multiple 15, 68 ≤ x ≤ 106}",
+        "displayMessage": {
+          "key": "set.desc.multiple",
+          "params": {
+            "cond": "68 ≤ x ≤ 106",
+            "k": "15"
+          }
+        },
+        "errorType": "set-property"
+      },
+      {
+        "display": "{x | multiple 14, 82 ≤ x ≤ 106}",
+        "displayMessage": {
+          "key": "set.desc.multiple",
+          "params": {
+            "cond": "82 ≤ x ≤ 106",
+            "k": "14"
+          }
+        },
+        "errorType": "set-boundary"
+      },
+      {
+        "display": "{x | multiple 14, x ≥ 68}",
+        "displayMessage": {
+          "key": "set.desc.multiple",
+          "params": {
+            "cond": "x ≥ 68",
+            "k": "14"
+          }
+        },
+        "errorType": "set-finite-infinite"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-property": {
+        "key": "hint.set-property"
+      },
+      "set-boundary": {
+        "key": "hint.set-boundary"
+      },
+      "set-finite-infinite": {
+        "key": "hint.set-finite-infinite"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.pattern"
+        },
+        "math": "A = \\{70, 84, 98\\}"
+      },
+      {
+        "message": {
+          "key": "set.step.desc.multiple",
+          "params": {
+            "cond": "68 ≤ x ≤ 106",
+            "k": "14"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.extension-to-comprehension/L2/golden/2",
+    "generator": "sets.extension-to-comprehension",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 3,
+    "format": "choice",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "comprehension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.e2c.1"
+    },
+    "math": "A = \\{1, 2, 3, 6, 19, 38, 57, 114\\}",
+    "params": {
+      "kind": "divisor",
+      "elements": [
+        1,
+        2,
+        3,
+        6,
+        19,
+        38,
+        57,
+        114
+      ],
+      "infinite": false
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "{x | divisor 114}"
+      ],
+      "display": "{x | divisor 114}",
+      "displayMessage": {
+        "key": "set.desc.divisor",
+        "params": {
+          "k": "114"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "{x | nat, 1 ≤ x ≤ 57}",
+        "displayMessage": {
+          "key": "set.desc.nat",
+          "params": {
+            "cond": "1 ≤ x ≤ 57"
+          }
+        },
+        "errorType": "set-property"
+      },
+      {
+        "display": "{x | multiple 114, 114 ≤ x ≤ 456}",
+        "displayMessage": {
+          "key": "set.desc.multiple",
+          "params": {
+            "cond": "114 ≤ x ≤ 456",
+            "k": "114"
+          }
+        },
+        "errorType": "set-multiple-divisor"
+      },
+      {
+        "display": "{x | divisor 228}",
+        "displayMessage": {
+          "key": "set.desc.divisor",
+          "params": {
+            "k": "228"
+          }
+        },
+        "errorType": "set-property"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-property": {
+        "key": "hint.set-property"
+      },
+      "set-multiple-divisor": {
+        "key": "hint.set-multiple-divisor"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.pattern"
+        },
+        "math": "A = \\{1, 2, 3, 6, 19, 38, 57, 114\\}"
+      },
+      {
+        "message": {
+          "key": "set.step.desc.divisor",
+          "params": {
+            "k": "114"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.extension-to-comprehension/L2/golden/3",
+    "generator": "sets.extension-to-comprehension",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 3,
+    "format": "choice",
+    "topic": "sets.notation",
+    "tags": [
+      "sets",
+      "set-notation",
+      "comprehension"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.e2c.2"
+    },
+    "math": "A = \\{81, 100, 121\\}",
+    "params": {
+      "kind": "square",
+      "elements": [
+        81,
+        100,
+        121
+      ],
+      "infinite": false
+    },
+    "answer": {
+      "kind": "keyword",
+      "accepted": [
+        "{x | square, 80 ≤ x ≤ 141}"
+      ],
+      "display": "{x | square, 80 ≤ x ≤ 141}",
+      "displayMessage": {
+        "key": "set.desc.square",
+        "params": {
+          "cond": "80 ≤ x ≤ 141"
+        }
+      }
+    },
+    "distractors": [
+      {
+        "display": "{x | square, x ≥ 80}",
+        "displayMessage": {
+          "key": "set.desc.square",
+          "params": {
+            "cond": "x ≥ 80"
+          }
+        },
+        "errorType": "set-finite-infinite"
+      },
+      {
+        "display": "{x | odd, 80 ≤ x ≤ 141}",
+        "displayMessage": {
+          "key": "set.desc.odd",
+          "params": {
+            "cond": "80 ≤ x ≤ 141"
+          }
+        },
+        "errorType": "set-property"
+      },
+      {
+        "display": "{x | nat, 80 ≤ x ≤ 141}",
+        "displayMessage": {
+          "key": "set.desc.nat",
+          "params": {
+            "cond": "80 ≤ x ≤ 141"
+          }
+        },
+        "errorType": "set-property"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.describe"
+      },
+      "set-finite-infinite": {
+        "key": "hint.set-finite-infinite"
+      },
+      "set-property": {
+        "key": "hint.set-property"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.step.pattern"
+        },
+        "math": "A = \\{81, 100, 121\\}"
+      },
+      {
+        "message": {
+          "key": "set.step.desc.square",
+          "params": {
+            "cond": "80 ≤ x ≤ 141"
+          }
+        }
+      }
+    ]
+  }
+]

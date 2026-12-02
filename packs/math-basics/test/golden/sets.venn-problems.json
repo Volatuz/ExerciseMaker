@@ -1,0 +1,1901 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "sets.venn-problems/L0/golden/1/open",
+    "generator": "sets.venn-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "venn-diagram",
+      "word-problems",
+      "inclusion-exclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "venn2.languages.onlyA",
+      "params": {
+        "t": 39,
+        "a": 24,
+        "b": 17,
+        "ab": 10
+      }
+    },
+    "params": {
+      "kind": "onlyA",
+      "context": "languages",
+      "three": false,
+      "given": {
+        "t": 39,
+        "a": 24,
+        "b": 17,
+        "ab": 10
+      }
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 14,
+        "den": 1
+      },
+      "display": "14",
+      "math": "14",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "15",
+        "math": "15",
+        "errorType": "venn-complement"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "venn-other-set"
+      },
+      {
+        "display": "24",
+        "math": "24",
+        "errorType": "venn-not-subtracted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.venn2"
+      },
+      "venn-complement": {
+        "key": "hint.venn-complement"
+      },
+      "venn-other-set": {
+        "key": "hint.venn-other-set"
+      },
+      "venn-not-subtracted": {
+        "key": "hint.venn-not-subtracted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "venn.step.overlap",
+          "params": {
+            "ab": 10,
+            "t": 39,
+            "n": 8,
+            "u": 31,
+            "sa": 24,
+            "sb": 17
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.only2",
+          "params": {
+            "a": 14,
+            "b": 7
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.none",
+          "params": {
+            "n": 8
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.ask.onlyA",
+          "params": {
+            "x": 14
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.venn-problems/L0/golden/2/open",
+    "generator": "sets.venn-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "venn-diagram",
+      "word-problems",
+      "inclusion-exclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "venn2.languages.onlyB",
+      "params": {
+        "t": 23,
+        "a": 15,
+        "b": 17,
+        "ab": 12
+      }
+    },
+    "params": {
+      "kind": "onlyB",
+      "context": "languages",
+      "three": false,
+      "given": {
+        "t": 23,
+        "a": 15,
+        "b": 17,
+        "ab": 12
+      }
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 5,
+        "den": 1
+      },
+      "display": "5",
+      "math": "5",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "29",
+        "math": "29",
+        "errorType": "venn-added-overlap"
+      },
+      {
+        "display": "17",
+        "math": "17",
+        "errorType": "venn-not-subtracted"
+      },
+      {
+        "display": "3",
+        "math": "3",
+        "errorType": "venn-other-set"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.venn2"
+      },
+      "venn-added-overlap": {
+        "key": "hint.venn-added-overlap"
+      },
+      "venn-not-subtracted": {
+        "key": "hint.venn-not-subtracted"
+      },
+      "venn-other-set": {
+        "key": "hint.venn-other-set"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "venn.step.overlap",
+          "params": {
+            "ab": 12,
+            "t": 23,
+            "n": 3,
+            "u": 20,
+            "sa": 15,
+            "sb": 17
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.only2",
+          "params": {
+            "a": 3,
+            "b": 5
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.none",
+          "params": {
+            "n": 3
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.ask.onlyB",
+          "params": {
+            "x": 5
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.venn-problems/L0/golden/3/open",
+    "generator": "sets.venn-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "open",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "venn-diagram",
+      "word-problems",
+      "inclusion-exclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "venn2.sports.onlyB",
+      "params": {
+        "t": 35,
+        "a": 15,
+        "b": 22,
+        "ab": 10
+      }
+    },
+    "params": {
+      "kind": "onlyB",
+      "context": "sports",
+      "three": false,
+      "given": {
+        "t": 35,
+        "a": 15,
+        "b": 22,
+        "ab": 10
+      }
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 12,
+        "den": 1
+      },
+      "display": "12",
+      "math": "12",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "5",
+        "math": "5",
+        "errorType": "venn-other-set"
+      },
+      {
+        "display": "32",
+        "math": "32",
+        "errorType": "venn-added-overlap"
+      },
+      {
+        "display": "22",
+        "math": "22",
+        "errorType": "venn-not-subtracted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.venn2"
+      },
+      "venn-other-set": {
+        "key": "hint.venn-other-set"
+      },
+      "venn-added-overlap": {
+        "key": "hint.venn-added-overlap"
+      },
+      "venn-not-subtracted": {
+        "key": "hint.venn-not-subtracted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "venn.step.overlap",
+          "params": {
+            "ab": 10,
+            "t": 35,
+            "n": 8,
+            "u": 27,
+            "sa": 15,
+            "sb": 22
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.only2",
+          "params": {
+            "a": 5,
+            "b": 12
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.none",
+          "params": {
+            "n": 8
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.ask.onlyB",
+          "params": {
+            "x": 12
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.venn-problems/L1/golden/1/open",
+    "generator": "sets.venn-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "venn-diagram",
+      "word-problems",
+      "inclusion-exclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "venn2.languages.neither",
+      "params": {
+        "t": 58,
+        "a": 36,
+        "b": 36,
+        "ab": 21
+      }
+    },
+    "params": {
+      "kind": "neither",
+      "context": "languages",
+      "three": false,
+      "given": {
+        "t": 58,
+        "a": 36,
+        "b": 36,
+        "ab": 21
+      }
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7,
+        "den": 1
+      },
+      "display": "7",
+      "math": "7",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "28",
+        "math": "28",
+        "errorType": "venn-overlap-twice"
+      },
+      {
+        "display": "51",
+        "math": "51",
+        "errorType": "venn-union-not-none"
+      },
+      {
+        "display": "14",
+        "math": "14",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.venn2"
+      },
+      "venn-overlap-twice": {
+        "key": "hint.venn-overlap-twice"
+      },
+      "venn-union-not-none": {
+        "key": "hint.venn-union-not-none"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "venn.step.overlap",
+          "params": {
+            "ab": 21,
+            "t": 58,
+            "n": 7,
+            "u": 51,
+            "sa": 36,
+            "sb": 36
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.only2",
+          "params": {
+            "a": 15,
+            "b": 15
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.none",
+          "params": {
+            "n": 7
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.ask.neither",
+          "params": {
+            "x": 7
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.venn-problems/L1/golden/2/open",
+    "generator": "sets.venn-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "venn-diagram",
+      "word-problems",
+      "inclusion-exclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "venn2.languages.exactlyOne",
+      "params": {
+        "t": 62,
+        "a": 32,
+        "b": 38,
+        "ab": 21
+      }
+    },
+    "params": {
+      "kind": "exactlyOne",
+      "context": "languages",
+      "three": false,
+      "given": {
+        "t": 62,
+        "a": 32,
+        "b": 38,
+        "ab": 21
+      }
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 28,
+        "den": 1
+      },
+      "display": "28",
+      "math": "28",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "41",
+        "math": "41",
+        "errorType": "venn-forgot-none"
+      },
+      {
+        "display": "70",
+        "math": "70",
+        "errorType": "venn-overlap-counted-twice"
+      },
+      {
+        "display": "49",
+        "math": "49",
+        "errorType": "venn-union-not-exactly"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.venn2"
+      },
+      "venn-forgot-none": {
+        "key": "hint.venn-forgot-none"
+      },
+      "venn-overlap-counted-twice": {
+        "key": "hint.venn-overlap-counted-twice"
+      },
+      "venn-union-not-exactly": {
+        "key": "hint.venn-union-not-exactly"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "venn.step.overlap",
+          "params": {
+            "ab": 21,
+            "t": 62,
+            "n": 13,
+            "u": 49,
+            "sa": 32,
+            "sb": 38
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.only2",
+          "params": {
+            "a": 11,
+            "b": 17
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.none",
+          "params": {
+            "n": 13
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.ask.exactlyOne",
+          "params": {
+            "x": 28
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.venn-problems/L1/golden/3/open",
+    "generator": "sets.venn-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "open",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "venn-diagram",
+      "word-problems",
+      "inclusion-exclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "venn2.pets.neither",
+      "params": {
+        "t": 54,
+        "a": 36,
+        "b": 30,
+        "ab": 20
+      }
+    },
+    "params": {
+      "kind": "neither",
+      "context": "pets",
+      "three": false,
+      "given": {
+        "t": 54,
+        "a": 36,
+        "b": 30,
+        "ab": 20
+      }
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 8,
+        "den": 1
+      },
+      "display": "8",
+      "math": "8",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "46",
+        "math": "46",
+        "errorType": "venn-union-not-none"
+      },
+      {
+        "display": "28",
+        "math": "28",
+        "errorType": "venn-overlap-twice"
+      },
+      {
+        "display": "7",
+        "math": "7",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.venn2"
+      },
+      "venn-union-not-none": {
+        "key": "hint.venn-union-not-none"
+      },
+      "venn-overlap-twice": {
+        "key": "hint.venn-overlap-twice"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "venn.step.overlap",
+          "params": {
+            "ab": 20,
+            "t": 54,
+            "n": 8,
+            "u": 46,
+            "sa": 36,
+            "sb": 30
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.only2",
+          "params": {
+            "a": 16,
+            "b": 10
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.none",
+          "params": {
+            "n": 8
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.ask.neither",
+          "params": {
+            "x": 8
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.venn-problems/L2/golden/1/open",
+    "generator": "sets.venn-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "venn-diagram",
+      "word-problems",
+      "inclusion-exclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "venn2.pets.exactlyOne",
+      "params": {
+        "t": 126,
+        "a": 57,
+        "b": 47,
+        "ab": 6
+      }
+    },
+    "params": {
+      "kind": "exactlyOne",
+      "context": "pets",
+      "three": false,
+      "given": {
+        "t": 126,
+        "a": 57,
+        "b": 47,
+        "ab": 6
+      }
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 92,
+        "den": 1
+      },
+      "display": "92",
+      "math": "92",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "98",
+        "math": "98",
+        "errorType": "venn-union-not-exactly"
+      },
+      {
+        "display": "104",
+        "math": "104",
+        "errorType": "venn-overlap-counted-twice"
+      },
+      {
+        "display": "120",
+        "math": "120",
+        "errorType": "venn-forgot-none"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.venn2"
+      },
+      "venn-union-not-exactly": {
+        "key": "hint.venn-union-not-exactly"
+      },
+      "venn-overlap-counted-twice": {
+        "key": "hint.venn-overlap-counted-twice"
+      },
+      "venn-forgot-none": {
+        "key": "hint.venn-forgot-none"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "venn.step.overlap",
+          "params": {
+            "ab": 6,
+            "t": 126,
+            "n": 28,
+            "u": 98,
+            "sa": 57,
+            "sb": 47
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.only2",
+          "params": {
+            "a": 51,
+            "b": 41
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.none",
+          "params": {
+            "n": 28
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.ask.exactlyOne",
+          "params": {
+            "x": 92
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.venn-problems/L2/golden/2/open",
+    "generator": "sets.venn-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "venn-diagram",
+      "word-problems",
+      "inclusion-exclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "venn2.sports.exactlyOne",
+      "params": {
+        "t": 137,
+        "a": 65,
+        "b": 105,
+        "ab": 55
+      }
+    },
+    "params": {
+      "kind": "exactlyOne",
+      "context": "sports",
+      "three": false,
+      "given": {
+        "t": 137,
+        "a": 65,
+        "b": 105,
+        "ab": 55
+      }
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 60,
+        "den": 1
+      },
+      "display": "60",
+      "math": "60",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "82",
+        "math": "82",
+        "errorType": "venn-forgot-none"
+      },
+      {
+        "display": "170",
+        "math": "170",
+        "errorType": "venn-overlap-counted-twice"
+      },
+      {
+        "display": "115",
+        "math": "115",
+        "errorType": "venn-union-not-exactly"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.venn2"
+      },
+      "venn-forgot-none": {
+        "key": "hint.venn-forgot-none"
+      },
+      "venn-overlap-counted-twice": {
+        "key": "hint.venn-overlap-counted-twice"
+      },
+      "venn-union-not-exactly": {
+        "key": "hint.venn-union-not-exactly"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "venn.step.overlap",
+          "params": {
+            "ab": 55,
+            "t": 137,
+            "n": 22,
+            "u": 115,
+            "sa": 65,
+            "sb": 105
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.only2",
+          "params": {
+            "a": 10,
+            "b": 50
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.none",
+          "params": {
+            "n": 22
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.ask.exactlyOne",
+          "params": {
+            "x": 60
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.venn-problems/L2/golden/3/open",
+    "generator": "sets.venn-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "open",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "venn-diagram",
+      "word-problems",
+      "inclusion-exclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "venn2.languages.exactlyOne",
+      "params": {
+        "t": 117,
+        "a": 70,
+        "b": 94,
+        "ab": 56
+      }
+    },
+    "params": {
+      "kind": "exactlyOne",
+      "context": "languages",
+      "three": false,
+      "given": {
+        "t": 117,
+        "a": 70,
+        "b": 94,
+        "ab": 56
+      }
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 52,
+        "den": 1
+      },
+      "display": "52",
+      "math": "52",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "61",
+        "math": "61",
+        "errorType": "venn-forgot-none"
+      },
+      {
+        "display": "108",
+        "math": "108",
+        "errorType": "venn-union-not-exactly"
+      },
+      {
+        "display": "164",
+        "math": "164",
+        "errorType": "venn-overlap-counted-twice"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.venn2"
+      },
+      "venn-forgot-none": {
+        "key": "hint.venn-forgot-none"
+      },
+      "venn-union-not-exactly": {
+        "key": "hint.venn-union-not-exactly"
+      },
+      "venn-overlap-counted-twice": {
+        "key": "hint.venn-overlap-counted-twice"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "venn.step.overlap",
+          "params": {
+            "ab": 56,
+            "t": 117,
+            "n": 9,
+            "u": 108,
+            "sa": 70,
+            "sb": 94
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.only2",
+          "params": {
+            "a": 14,
+            "b": 38
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.none",
+          "params": {
+            "n": 9
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.ask.exactlyOne",
+          "params": {
+            "x": 52
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.venn-problems/L3/golden/1/open",
+    "generator": "sets.venn-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "venn-diagram",
+      "word-problems",
+      "inclusion-exclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "venn3.pets.neither",
+      "params": {
+        "t": 46,
+        "a": 16,
+        "b": 31,
+        "c": 26,
+        "ab": 8,
+        "ac": 9,
+        "bc": 19,
+        "abc": 5
+      }
+    },
+    "params": {
+      "kind": "neither",
+      "context": "pets",
+      "three": true,
+      "given": {
+        "t": 46,
+        "a": 16,
+        "b": 31,
+        "c": 26,
+        "ab": 8,
+        "ac": 9,
+        "bc": 19,
+        "abc": 5
+      }
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 4,
+        "den": 1
+      },
+      "display": "4",
+      "math": "4",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "9",
+        "math": "9",
+        "errorType": "venn-not-added-back"
+      },
+      {
+        "display": "19",
+        "math": "19",
+        "errorType": "venn-triple-subtracted"
+      },
+      {
+        "display": "42",
+        "math": "42",
+        "errorType": "venn-union-not-none"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.venn3"
+      },
+      "venn-not-added-back": {
+        "key": "hint.venn-not-added-back"
+      },
+      "venn-triple-subtracted": {
+        "key": "hint.venn-triple-subtracted"
+      },
+      "venn-union-not-none": {
+        "key": "hint.venn-union-not-none"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "venn.step.center",
+          "params": {
+            "abc": 5
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.pairs3",
+          "params": {
+            "ab": 3,
+            "ac": 4,
+            "bc": 14
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.only3",
+          "params": {
+            "a": 4,
+            "b": 9,
+            "c": 3
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.none",
+          "params": {
+            "n": 4
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.ask.neither",
+          "params": {
+            "x": 4
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.venn-problems/L3/golden/2/open",
+    "generator": "sets.venn-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "venn-diagram",
+      "word-problems",
+      "inclusion-exclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "venn3.pets.onlyA",
+      "params": {
+        "t": 59,
+        "a": 24,
+        "b": 22,
+        "c": 32,
+        "ab": 8,
+        "ac": 12,
+        "bc": 9,
+        "abc": 3
+      }
+    },
+    "params": {
+      "kind": "onlyA",
+      "context": "pets",
+      "three": true,
+      "given": {
+        "t": 59,
+        "a": 24,
+        "b": 22,
+        "c": 32,
+        "ab": 8,
+        "ac": 12,
+        "bc": 9,
+        "abc": 3
+      }
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 7,
+        "den": 1
+      },
+      "display": "7",
+      "math": "7",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "4",
+        "math": "4",
+        "errorType": "venn-not-added-back"
+      },
+      {
+        "display": "1",
+        "math": "1",
+        "errorType": "venn-triple-subtracted"
+      },
+      {
+        "display": "24",
+        "math": "24",
+        "errorType": "venn-not-subtracted"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.venn3"
+      },
+      "venn-not-added-back": {
+        "key": "hint.venn-not-added-back"
+      },
+      "venn-triple-subtracted": {
+        "key": "hint.venn-triple-subtracted"
+      },
+      "venn-not-subtracted": {
+        "key": "hint.venn-not-subtracted"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "venn.step.center",
+          "params": {
+            "abc": 3
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.pairs3",
+          "params": {
+            "ab": 5,
+            "ac": 9,
+            "bc": 6
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.only3",
+          "params": {
+            "a": 7,
+            "b": 8,
+            "c": 14
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.none",
+          "params": {
+            "n": 7
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.ask.onlyA",
+          "params": {
+            "x": 7
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.venn-problems/L3/golden/3/open",
+    "generator": "sets.venn-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "open",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "venn-diagram",
+      "word-problems",
+      "inclusion-exclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "venn3.pets.onlyA",
+      "params": {
+        "t": 65,
+        "a": 38,
+        "b": 29,
+        "c": 37,
+        "ab": 18,
+        "ac": 18,
+        "bc": 11,
+        "abc": 4
+      }
+    },
+    "params": {
+      "kind": "onlyA",
+      "context": "pets",
+      "three": true,
+      "given": {
+        "t": 65,
+        "a": 38,
+        "b": 29,
+        "c": 37,
+        "ab": 18,
+        "ac": 18,
+        "bc": 11,
+        "abc": 4
+      }
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 6,
+        "den": 1
+      },
+      "display": "6",
+      "math": "6",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "38",
+        "math": "38",
+        "errorType": "venn-not-subtracted"
+      },
+      {
+        "display": "2",
+        "math": "2",
+        "errorType": "venn-not-added-back"
+      },
+      {
+        "display": "8",
+        "math": "8",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.venn3"
+      },
+      "venn-not-subtracted": {
+        "key": "hint.venn-not-subtracted"
+      },
+      "venn-not-added-back": {
+        "key": "hint.venn-not-added-back"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "venn.step.center",
+          "params": {
+            "abc": 4
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.pairs3",
+          "params": {
+            "ab": 14,
+            "ac": 14,
+            "bc": 7
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.only3",
+          "params": {
+            "a": 6,
+            "b": 4,
+            "c": 12
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.none",
+          "params": {
+            "n": 4
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.ask.onlyA",
+          "params": {
+            "x": 6
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.venn-problems/L4/golden/1/open",
+    "generator": "sets.venn-problems",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "venn-diagram",
+      "word-problems",
+      "inclusion-exclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "venn3.sports.exactlyOne",
+      "params": {
+        "t": 101,
+        "a": 77,
+        "b": 47,
+        "c": 44,
+        "ab": 40,
+        "ac": 39,
+        "bc": 17,
+        "abc": 15
+      }
+    },
+    "params": {
+      "kind": "exactlyOne",
+      "context": "sports",
+      "three": true,
+      "given": {
+        "t": 101,
+        "a": 77,
+        "b": 47,
+        "c": 44,
+        "ab": 40,
+        "ac": 39,
+        "bc": 17,
+        "abc": 15
+      }
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 21,
+        "den": 1
+      },
+      "display": "21",
+      "math": "21",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "72",
+        "math": "72",
+        "errorType": "venn-overlap-removed"
+      },
+      {
+        "display": "87",
+        "math": "87",
+        "errorType": "venn-union-not-exactly"
+      },
+      {
+        "display": "19",
+        "math": "19",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.venn3"
+      },
+      "venn-overlap-removed": {
+        "key": "hint.venn-overlap-removed"
+      },
+      "venn-union-not-exactly": {
+        "key": "hint.venn-union-not-exactly"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "venn.step.center",
+          "params": {
+            "abc": 15
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.pairs3",
+          "params": {
+            "ab": 25,
+            "ac": 24,
+            "bc": 2
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.only3",
+          "params": {
+            "a": 13,
+            "b": 5,
+            "c": 3
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.none",
+          "params": {
+            "n": 14
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.ask.exactlyOne",
+          "params": {
+            "x": 21
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.venn-problems/L4/golden/2/open",
+    "generator": "sets.venn-problems",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "venn-diagram",
+      "word-problems",
+      "inclusion-exclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "venn3.pets.exactlyTwo",
+      "params": {
+        "t": 95,
+        "a": 49,
+        "b": 62,
+        "c": 53,
+        "ab": 34,
+        "ac": 23,
+        "bc": 24,
+        "abc": 11
+      }
+    },
+    "params": {
+      "kind": "exactlyTwo",
+      "context": "pets",
+      "three": true,
+      "given": {
+        "t": 95,
+        "a": 49,
+        "b": 62,
+        "c": 53,
+        "ab": 34,
+        "ac": 23,
+        "bc": 24,
+        "abc": 11
+      }
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 48,
+        "den": 1
+      },
+      "display": "48",
+      "math": "48",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "70",
+        "math": "70",
+        "errorType": "venn-triple-once"
+      },
+      {
+        "display": "81",
+        "math": "81",
+        "errorType": "venn-not-subtracted"
+      },
+      {
+        "display": "92",
+        "math": "92",
+        "errorType": "venn-added-overlap"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.venn3"
+      },
+      "venn-triple-once": {
+        "key": "hint.venn-triple-once"
+      },
+      "venn-not-subtracted": {
+        "key": "hint.venn-not-subtracted"
+      },
+      "venn-added-overlap": {
+        "key": "hint.venn-added-overlap"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "venn.step.center",
+          "params": {
+            "abc": 11
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.pairs3",
+          "params": {
+            "ab": 23,
+            "ac": 12,
+            "bc": 13
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.only3",
+          "params": {
+            "a": 3,
+            "b": 15,
+            "c": 17
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.none",
+          "params": {
+            "n": 1
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.ask.exactlyTwo",
+          "params": {
+            "x": 48
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.venn-problems/L4/golden/3/open",
+    "generator": "sets.venn-problems",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "open",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "venn-diagram",
+      "word-problems",
+      "inclusion-exclusion"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "venn3.pets.exactlyOne",
+      "params": {
+        "t": 95,
+        "a": 65,
+        "b": 66,
+        "c": 47,
+        "ab": 47,
+        "ac": 31,
+        "bc": 32,
+        "abc": 22
+      }
+    },
+    "params": {
+      "kind": "exactlyOne",
+      "context": "pets",
+      "three": true,
+      "given": {
+        "t": 95,
+        "a": 65,
+        "b": 66,
+        "c": 47,
+        "ab": 47,
+        "ac": 31,
+        "bc": 32,
+        "abc": 22
+      }
+    },
+    "answer": {
+      "kind": "rational",
+      "value": {
+        "num": 24,
+        "den": 1
+      },
+      "display": "24",
+      "math": "24",
+      "equivalence": "value"
+    },
+    "distractors": [
+      {
+        "display": "68",
+        "math": "68",
+        "errorType": "venn-overlap-removed"
+      },
+      {
+        "display": "90",
+        "math": "90",
+        "errorType": "venn-union-not-exactly"
+      },
+      {
+        "display": "22",
+        "math": "22",
+        "errorType": "arithmetic"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.venn3"
+      },
+      "venn-overlap-removed": {
+        "key": "hint.venn-overlap-removed"
+      },
+      "venn-union-not-exactly": {
+        "key": "hint.venn-union-not-exactly"
+      },
+      "arithmetic": {
+        "key": "hint.arithmetic"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "venn.step.center",
+          "params": {
+            "abc": 22
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.pairs3",
+          "params": {
+            "ab": 25,
+            "ac": 9,
+            "bc": 10
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.only3",
+          "params": {
+            "a": 9,
+            "b": 9,
+            "c": 6
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.none",
+          "params": {
+            "n": 5
+          }
+        }
+      },
+      {
+        "message": {
+          "key": "venn.step.ask.exactlyOne",
+          "params": {
+            "x": 24
+          }
+        }
+      }
+    ]
+  }
+]

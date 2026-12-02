@@ -1,0 +1,2170 @@
+[
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L0/golden/1",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "choice",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.choice.2",
+      "params": {
+        "op": "A ∪ B"
+      }
+    },
+    "math": "A = \\{5, 6, 9, 11\\},\\quad B = \\{8, 11, 12\\}",
+    "params": {
+      "kind": "union",
+      "op": "A ∪ B",
+      "sets": {
+        "A": [
+          5,
+          6,
+          9,
+          11
+        ],
+        "B": [
+          8,
+          11,
+          12
+        ]
+      }
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{5, 6, 8, 9, 11, 12}",
+      "display": "{5, 6, 8, 9, 11, 12}",
+      "math": "\\{5, 6, 8, 9, 11, 12\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{11}",
+        "math": "\\{11\\}",
+        "errorType": "set-union-intersection"
+      },
+      {
+        "display": "{5, 6, 8, 9, 12}",
+        "math": "\\{5, 6, 8, 9, 12\\}",
+        "errorType": "set-union-dropped-common"
+      },
+      {
+        "display": "{5, 8, 9, 11, 12}",
+        "math": "\\{5, 8, 9, 11, 12\\}",
+        "errorType": "set-missing-element"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-union-intersection": {
+        "key": "hint.set-union-intersection"
+      },
+      "set-union-dropped-common": {
+        "key": "hint.set-union-dropped-common"
+      },
+      "set-missing-element": {
+        "key": "hint.set-missing-element"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.union"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "A \\cup B = \\{5, 6, 8, 9, 11, 12\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L0/golden/2",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 2,
+    "level": 0,
+    "levels": 5,
+    "format": "choice",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.choice.3",
+      "params": {
+        "op": "A ∪ B"
+      }
+    },
+    "math": "A = \\{2, 3, 6, 7, 10, 11\\},\\quad B = \\{6, 7, 9, 12, 14, 15\\}",
+    "params": {
+      "kind": "union",
+      "op": "A ∪ B",
+      "sets": {
+        "A": [
+          2,
+          3,
+          6,
+          7,
+          10,
+          11
+        ],
+        "B": [
+          6,
+          7,
+          9,
+          12,
+          14,
+          15
+        ]
+      }
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{2, 3, 6, 7, 9, 10, 11, 12, 14, 15}",
+      "display": "{2, 3, 6, 7, 9, 10, 11, 12, 14, 15}",
+      "math": "\\{2, 3, 6, 7, 9, 10, 11, 12, 14, 15\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{2, 3, 9, 10, 11, 12, 14, 15}",
+        "math": "\\{2, 3, 9, 10, 11, 12, 14, 15\\}",
+        "errorType": "set-union-dropped-common"
+      },
+      {
+        "display": "{6, 7}",
+        "math": "\\{6, 7\\}",
+        "errorType": "set-union-intersection"
+      },
+      {
+        "display": "{2, 6, 7, 9, 10, 11, 12, 14, 15}",
+        "math": "\\{2, 6, 7, 9, 10, 11, 12, 14, 15\\}",
+        "errorType": "set-missing-element"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-union-dropped-common": {
+        "key": "hint.set-union-dropped-common"
+      },
+      "set-union-intersection": {
+        "key": "hint.set-union-intersection"
+      },
+      "set-missing-element": {
+        "key": "hint.set-missing-element"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.union"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "A \\cup B = \\{2, 3, 6, 7, 9, 10, 11, 12, 14, 15\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L0/golden/3",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 3,
+    "level": 0,
+    "levels": 5,
+    "format": "choice",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.choice.3",
+      "params": {
+        "op": "A ∪ B"
+      }
+    },
+    "math": "A = \\{1, 4, 10, 13, 15\\},\\quad B = \\{2, 4, 5, 10, 12, 13\\}",
+    "params": {
+      "kind": "union",
+      "op": "A ∪ B",
+      "sets": {
+        "A": [
+          1,
+          4,
+          10,
+          13,
+          15
+        ],
+        "B": [
+          2,
+          4,
+          5,
+          10,
+          12,
+          13
+        ]
+      }
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{1, 2, 4, 5, 10, 12, 13, 15}",
+      "display": "{1, 2, 4, 5, 10, 12, 13, 15}",
+      "math": "\\{1, 2, 4, 5, 10, 12, 13, 15\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{1, 2, 5, 12, 15}",
+        "math": "\\{1, 2, 5, 12, 15\\}",
+        "errorType": "set-union-dropped-common"
+      },
+      {
+        "display": "{4, 10, 13}",
+        "math": "\\{4, 10, 13\\}",
+        "errorType": "set-union-intersection"
+      },
+      {
+        "display": "{1, 2, 4, 5, 10, 12, 15}",
+        "math": "\\{1, 2, 4, 5, 10, 12, 15\\}",
+        "errorType": "set-missing-element"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-union-dropped-common": {
+        "key": "hint.set-union-dropped-common"
+      },
+      "set-union-intersection": {
+        "key": "hint.set-union-intersection"
+      },
+      "set-missing-element": {
+        "key": "hint.set-missing-element"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.union"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "A \\cup B = \\{1, 2, 4, 5, 10, 12, 13, 15\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L1/golden/1",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.choice.3",
+      "params": {
+        "op": "A − B"
+      }
+    },
+    "math": "A = \\{2, 5, 7, 12, 16, 19, 20\\},\\quad B = \\{4, 6, 13, 14, 16\\}",
+    "params": {
+      "kind": "difference",
+      "op": "A − B",
+      "sets": {
+        "A": [
+          2,
+          5,
+          7,
+          12,
+          16,
+          19,
+          20
+        ],
+        "B": [
+          4,
+          6,
+          13,
+          14,
+          16
+        ]
+      }
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{2, 5, 7, 12, 19, 20}",
+      "display": "{2, 5, 7, 12, 19, 20}",
+      "math": "\\{2, 5, 7, 12, 19, 20\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{4, 6, 13, 14}",
+        "math": "\\{4, 6, 13, 14\\}",
+        "errorType": "set-difference-reversed"
+      },
+      {
+        "display": "{16}",
+        "math": "\\{16\\}",
+        "errorType": "set-difference-common"
+      },
+      {
+        "display": "{2, 5, 7, 19, 20}",
+        "math": "\\{2, 5, 7, 19, 20\\}",
+        "errorType": "set-missing-element"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-difference-reversed": {
+        "key": "hint.set-difference-reversed"
+      },
+      "set-difference-common": {
+        "key": "hint.set-difference-common"
+      },
+      "set-missing-element": {
+        "key": "hint.set-missing-element"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.difference"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "A - B = \\{2, 5, 7, 12, 19, 20\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L1/golden/2",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 2,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.choice.2",
+      "params": {
+        "op": "B − A"
+      }
+    },
+    "math": "A = \\{2, 6, 7, 11\\},\\quad B = \\{2, 3, 8, 13, 14\\}",
+    "params": {
+      "kind": "difference",
+      "op": "B − A",
+      "sets": {
+        "A": [
+          2,
+          6,
+          7,
+          11
+        ],
+        "B": [
+          2,
+          3,
+          8,
+          13,
+          14
+        ]
+      }
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{3, 8, 13, 14}",
+      "display": "{3, 8, 13, 14}",
+      "math": "\\{3, 8, 13, 14\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{6, 7, 11}",
+        "math": "\\{6, 7, 11\\}",
+        "errorType": "set-difference-reversed"
+      },
+      {
+        "display": "{2}",
+        "math": "\\{2\\}",
+        "errorType": "set-difference-common"
+      },
+      {
+        "display": "{3, 8, 13}",
+        "math": "\\{3, 8, 13\\}",
+        "errorType": "set-missing-element"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-difference-reversed": {
+        "key": "hint.set-difference-reversed"
+      },
+      "set-difference-common": {
+        "key": "hint.set-difference-common"
+      },
+      "set-missing-element": {
+        "key": "hint.set-missing-element"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.difference"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "B - A = \\{3, 8, 13, 14\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L1/golden/3",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 3,
+    "level": 1,
+    "levels": 5,
+    "format": "choice",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.choice.3",
+      "params": {
+        "op": "B − A"
+      }
+    },
+    "math": "A = \\{1, 6, 8, 10, 18, 19, 20\\},\\quad B = \\{5, 9, 14, 18\\}",
+    "params": {
+      "kind": "difference",
+      "op": "B − A",
+      "sets": {
+        "A": [
+          1,
+          6,
+          8,
+          10,
+          18,
+          19,
+          20
+        ],
+        "B": [
+          5,
+          9,
+          14,
+          18
+        ]
+      }
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{5, 9, 14}",
+      "display": "{5, 9, 14}",
+      "math": "\\{5, 9, 14\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{1, 6, 8, 10, 19, 20}",
+        "math": "\\{1, 6, 8, 10, 19, 20\\}",
+        "errorType": "set-difference-reversed"
+      },
+      {
+        "display": "{18}",
+        "math": "\\{18\\}",
+        "errorType": "set-difference-common"
+      },
+      {
+        "display": "{5, 14}",
+        "math": "\\{5, 14\\}",
+        "errorType": "set-missing-element"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-difference-reversed": {
+        "key": "hint.set-difference-reversed"
+      },
+      "set-difference-common": {
+        "key": "hint.set-difference-common"
+      },
+      "set-missing-element": {
+        "key": "hint.set-missing-element"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.difference"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "B - A = \\{5, 9, 14\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L2/golden/1",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "choice",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.choice.1",
+      "params": {
+        "op": "B − A"
+      }
+    },
+    "math": "U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12\\},\\quad A = \\{2, 3, 5, 7, 10, 11\\},\\quad B = \\{4, 8, 10, 11\\}",
+    "params": {
+      "kind": "difference",
+      "op": "B − A",
+      "sets": {
+        "U": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "A": [
+          2,
+          3,
+          5,
+          7,
+          10,
+          11
+        ],
+        "B": [
+          4,
+          8,
+          10,
+          11
+        ]
+      }
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{4, 8}",
+      "display": "{4, 8}",
+      "math": "\\{4, 8\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{2, 3, 5, 7}",
+        "math": "\\{2, 3, 5, 7\\}",
+        "errorType": "set-difference-reversed"
+      },
+      {
+        "display": "{10, 11}",
+        "math": "\\{10, 11\\}",
+        "errorType": "set-difference-common"
+      },
+      {
+        "display": "{4}",
+        "math": "\\{4\\}",
+        "errorType": "set-missing-element"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-difference-reversed": {
+        "key": "hint.set-difference-reversed"
+      },
+      "set-difference-common": {
+        "key": "hint.set-difference-common"
+      },
+      "set-missing-element": {
+        "key": "hint.set-missing-element"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.difference"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "B - A = \\{4, 8\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L2/golden/2",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 2,
+    "level": 2,
+    "levels": 5,
+    "format": "choice",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.choice.3",
+      "params": {
+        "op": "A′"
+      }
+    },
+    "math": "U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12\\},\\quad A = \\{1, 4, 5, 8, 10, 11\\},\\quad B = \\{1, 4, 7\\}",
+    "params": {
+      "kind": "complement",
+      "op": "A′",
+      "sets": {
+        "U": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "A": [
+          1,
+          4,
+          5,
+          8,
+          10,
+          11
+        ],
+        "B": [
+          1,
+          4,
+          7
+        ]
+      }
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{2, 3, 6, 7, 9, 12}",
+      "display": "{2, 3, 6, 7, 9, 12}",
+      "math": "\\{2, 3, 6, 7, 9, 12\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{1, 4, 5, 8, 10, 11}",
+        "math": "\\{1, 4, 5, 8, 10, 11\\}",
+        "errorType": "set-complement-forgot"
+      },
+      {
+        "display": "{2, 6, 7, 9, 12}",
+        "math": "\\{2, 6, 7, 9, 12\\}",
+        "errorType": "set-missing-element"
+      },
+      {
+        "display": "{2, 3, 6, 7, 9, 10, 12}",
+        "math": "\\{2, 3, 6, 7, 9, 10, 12\\}",
+        "errorType": "set-extra-element"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-complement-forgot": {
+        "key": "hint.set-complement-forgot"
+      },
+      "set-missing-element": {
+        "key": "hint.set-missing-element"
+      },
+      "set-extra-element": {
+        "key": "hint.set-extra-element"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.complement"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "A' = \\{2, 3, 6, 7, 9, 12\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L2/golden/3",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 3,
+    "level": 2,
+    "levels": 5,
+    "format": "choice",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.choice.1",
+      "params": {
+        "op": "A − B"
+      }
+    },
+    "math": "U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12\\},\\quad A = \\{1, 3, 12\\},\\quad B = \\{1, 2, 3, 5, 9, 11\\}",
+    "params": {
+      "kind": "difference",
+      "op": "A − B",
+      "sets": {
+        "U": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "A": [
+          1,
+          3,
+          12
+        ],
+        "B": [
+          1,
+          2,
+          3,
+          5,
+          9,
+          11
+        ]
+      }
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{12}",
+      "display": "{12}",
+      "math": "\\{12\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{1, 3}",
+        "math": "\\{1, 3\\}",
+        "errorType": "set-difference-common"
+      },
+      {
+        "display": "{2, 5, 9, 11}",
+        "math": "\\{2, 5, 9, 11\\}",
+        "errorType": "set-difference-reversed"
+      },
+      {
+        "display": "{4, 12}",
+        "math": "\\{4, 12\\}",
+        "errorType": "set-extra-element"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-difference-common": {
+        "key": "hint.set-difference-common"
+      },
+      "set-difference-reversed": {
+        "key": "hint.set-difference-reversed"
+      },
+      "set-extra-element": {
+        "key": "hint.set-extra-element"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.difference"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "A - B = \\{12\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L3/golden/1",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.choice.1",
+      "params": {
+        "op": "C ∩ (A ∪ B)"
+      }
+    },
+    "math": "A = \\{6, 8, 10, 12, 18\\},\\quad B = \\{3, 5, 8, 16, 20\\},\\quad C = \\{2, 5, 7, 8, 9, 15, 18\\}",
+    "params": {
+      "kind": "two-operations",
+      "op": "C ∩ (A ∪ B)",
+      "sets": {
+        "A": [
+          6,
+          8,
+          10,
+          12,
+          18
+        ],
+        "B": [
+          3,
+          5,
+          8,
+          16,
+          20
+        ],
+        "C": [
+          2,
+          5,
+          7,
+          8,
+          9,
+          15,
+          18
+        ]
+      }
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{5, 8, 18}",
+      "display": "{5, 8, 18}",
+      "math": "\\{5, 8, 18\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{8}",
+        "math": "\\{8\\}",
+        "errorType": "set-union-intersection"
+      },
+      {
+        "display": "{3, 5, 8, 16, 18, 20}",
+        "math": "\\{3, 5, 8, 16, 18, 20\\}",
+        "errorType": "set-grouping"
+      },
+      {
+        "display": "{5, 18}",
+        "math": "\\{5, 18\\}",
+        "errorType": "set-union-dropped-common"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-union-intersection": {
+        "key": "hint.set-union-intersection"
+      },
+      "set-grouping": {
+        "key": "hint.set-grouping"
+      },
+      "set-union-dropped-common": {
+        "key": "hint.set-union-dropped-common"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.two-operations"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "C \\cap \\left(A \\cup B\\right) = \\{5, 8, 18\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L3/golden/2",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 2,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.choice.1",
+      "params": {
+        "op": "A − (B ∪ C)"
+      }
+    },
+    "math": "A = \\{4, 6, 7, 13, 17, 20\\},\\quad B = \\{3, 4, 13, 18, 20\\},\\quad C = \\{5, 12, 13, 16, 19\\}",
+    "params": {
+      "kind": "two-operations",
+      "op": "A − (B ∪ C)",
+      "sets": {
+        "A": [
+          4,
+          6,
+          7,
+          13,
+          17,
+          20
+        ],
+        "B": [
+          3,
+          4,
+          13,
+          18,
+          20
+        ],
+        "C": [
+          5,
+          12,
+          13,
+          16,
+          19
+        ]
+      }
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{6, 7, 17}",
+      "display": "{6, 7, 17}",
+      "math": "\\{6, 7, 17\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{4, 6, 7, 17, 20}",
+        "math": "\\{4, 6, 7, 17, 20\\}",
+        "errorType": "set-union-intersection"
+      },
+      {
+        "display": "{6, 7, 13, 17}",
+        "math": "\\{6, 7, 13, 17\\}",
+        "errorType": "set-union-dropped-common"
+      },
+      {
+        "display": "{3, 5, 12, 16, 18, 19}",
+        "math": "\\{3, 5, 12, 16, 18, 19\\}",
+        "errorType": "set-difference-reversed"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-union-intersection": {
+        "key": "hint.set-union-intersection"
+      },
+      "set-union-dropped-common": {
+        "key": "hint.set-union-dropped-common"
+      },
+      "set-difference-reversed": {
+        "key": "hint.set-difference-reversed"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.two-operations"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "A - \\left(B \\cup C\\right) = \\{6, 7, 17\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L3/golden/3",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 3,
+    "level": 3,
+    "levels": 5,
+    "format": "choice",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.choice.3",
+      "params": {
+        "op": "B ∪ (A ∩ C)"
+      }
+    },
+    "math": "A = \\{4, 10, 17, 20\\},\\quad B = \\{2, 5, 15, 17\\},\\quad C = \\{1, 6, 8, 15, 17, 18, 20\\}",
+    "params": {
+      "kind": "two-operations",
+      "op": "B ∪ (A ∩ C)",
+      "sets": {
+        "A": [
+          4,
+          10,
+          17,
+          20
+        ],
+        "B": [
+          2,
+          5,
+          15,
+          17
+        ],
+        "C": [
+          1,
+          6,
+          8,
+          15,
+          17,
+          18,
+          20
+        ]
+      }
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{2, 5, 15, 17, 20}",
+      "display": "{2, 5, 15, 17, 20}",
+      "math": "\\{2, 5, 15, 17, 20\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{1, 2, 4, 5, 6, 8, 10, 15, 17, 18, 20}",
+        "math": "\\{1, 2, 4, 5, 6, 8, 10, 15, 17, 18, 20\\}",
+        "errorType": "set-union-intersection"
+      },
+      {
+        "display": "{15, 17, 20}",
+        "math": "\\{15, 17, 20\\}",
+        "errorType": "set-grouping"
+      },
+      {
+        "display": "{2, 5, 15, 20}",
+        "math": "\\{2, 5, 15, 20\\}",
+        "errorType": "set-union-dropped-common"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-union-intersection": {
+        "key": "hint.set-union-intersection"
+      },
+      "set-grouping": {
+        "key": "hint.set-grouping"
+      },
+      "set-union-dropped-common": {
+        "key": "hint.set-union-dropped-common"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.two-operations"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "B \\cup \\left(A \\cap C\\right) = \\{2, 5, 15, 17, 20\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L4/golden/1",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.choice.1",
+      "params": {
+        "op": "(A ∩ B)′"
+      }
+    },
+    "math": "U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15\\},\\quad A = \\{8, 9, 10, 11, 12, 13, 14\\},\\quad B = \\{2, 8, 9, 10, 14\\}",
+    "params": {
+      "kind": "complement-of-operation",
+      "op": "(A ∩ B)′",
+      "sets": {
+        "U": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "A": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "B": [
+          2,
+          8,
+          9,
+          10,
+          14
+        ]
+      }
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{1, 2, 3, 4, 5, 6, 7, 11, 12, 13, 15}",
+      "display": "{1, 2, 3, 4, 5, 6, 7, 11, 12, 13, 15}",
+      "math": "\\{1, 2, 3, 4, 5, 6, 7, 11, 12, 13, 15\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{1, 3, 4, 5, 6, 7, 15}",
+        "math": "\\{1, 3, 4, 5, 6, 7, 15\\}",
+        "errorType": "set-complement-distributed"
+      },
+      {
+        "display": "{8, 9, 10, 14}",
+        "math": "\\{8, 9, 10, 14\\}",
+        "errorType": "set-complement-forgot"
+      },
+      {
+        "display": "{1, 3, 4, 5, 6, 7, 11, 12, 13, 15}",
+        "math": "\\{1, 3, 4, 5, 6, 7, 11, 12, 13, 15\\}",
+        "errorType": "set-missing-element"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-complement-distributed": {
+        "key": "hint.set-complement-distributed"
+      },
+      "set-complement-forgot": {
+        "key": "hint.set-complement-forgot"
+      },
+      "set-missing-element": {
+        "key": "hint.set-missing-element"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.complement-of-operation"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "(A \\cap B)' = \\{1, 2, 3, 4, 5, 6, 7, 11, 12, 13, 15\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L4/golden/2",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 2,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.choice.3",
+      "params": {
+        "op": "(A ∪ B)′"
+      }
+    },
+    "math": "U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15\\},\\quad A = \\{2, 4, 7, 10, 12, 13\\},\\quad B = \\{6, 7, 9, 12\\}",
+    "params": {
+      "kind": "complement-of-operation",
+      "op": "(A ∪ B)′",
+      "sets": {
+        "U": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "A": [
+          2,
+          4,
+          7,
+          10,
+          12,
+          13
+        ],
+        "B": [
+          6,
+          7,
+          9,
+          12
+        ]
+      }
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{1, 3, 5, 8, 11, 14, 15}",
+      "display": "{1, 3, 5, 8, 11, 14, 15}",
+      "math": "\\{1, 3, 5, 8, 11, 14, 15\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{2, 4, 6, 7, 9, 10, 12, 13}",
+        "math": "\\{2, 4, 6, 7, 9, 10, 12, 13\\}",
+        "errorType": "set-complement-forgot"
+      },
+      {
+        "display": "{1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15}",
+        "math": "\\{1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15\\}",
+        "errorType": "set-complement-distributed"
+      },
+      {
+        "display": "{1, 3, 5, 11, 14, 15}",
+        "math": "\\{1, 3, 5, 11, 14, 15\\}",
+        "errorType": "set-missing-element"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-complement-forgot": {
+        "key": "hint.set-complement-forgot"
+      },
+      "set-complement-distributed": {
+        "key": "hint.set-complement-distributed"
+      },
+      "set-missing-element": {
+        "key": "hint.set-missing-element"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.complement-of-operation"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "(A \\cup B)' = \\{1, 3, 5, 8, 11, 14, 15\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L4/golden/3",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 3,
+    "level": 4,
+    "levels": 5,
+    "format": "choice",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.choice.3",
+      "params": {
+        "op": "(A ∩ B)′"
+      }
+    },
+    "math": "U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15\\},\\quad A = \\{1, 4, 6, 7, 8, 9, 14\\},\\quad B = \\{1, 6, 11, 14, 15\\}",
+    "params": {
+      "kind": "complement-of-operation",
+      "op": "(A ∩ B)′",
+      "sets": {
+        "U": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "A": [
+          1,
+          4,
+          6,
+          7,
+          8,
+          9,
+          14
+        ],
+        "B": [
+          1,
+          6,
+          11,
+          14,
+          15
+        ]
+      }
+    },
+    "answer": {
+      "kind": "expression",
+      "canonical": "{2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 15}",
+      "display": "{2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 15}",
+      "math": "\\{2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 15\\}",
+      "equivalence": "normalized-string"
+    },
+    "distractors": [
+      {
+        "display": "{1, 6, 14}",
+        "math": "\\{1, 6, 14\\}",
+        "errorType": "set-complement-forgot"
+      },
+      {
+        "display": "{2, 3, 5, 10, 12, 13}",
+        "math": "\\{2, 3, 5, 10, 12, 13\\}",
+        "errorType": "set-complement-distributed"
+      },
+      {
+        "display": "{2, 4, 5, 7, 8, 9, 10, 11, 12, 13, 15}",
+        "math": "\\{2, 4, 5, 7, 8, 9, 10, 11, 12, 13, 15\\}",
+        "errorType": "set-missing-element"
+      }
+    ],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-complement-forgot": {
+        "key": "hint.set-complement-forgot"
+      },
+      "set-complement-distributed": {
+        "key": "hint.set-complement-distributed"
+      },
+      "set-missing-element": {
+        "key": "hint.set-missing-element"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.complement-of-operation"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "(A \\cap B)' = \\{2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 15\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L0/golden/1/multi-select",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 1,
+    "level": 0,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.select.1",
+      "params": {
+        "op": "A ∪ B"
+      }
+    },
+    "math": "A = \\{5, 6, 9, 11\\},\\quad B = \\{8, 11, 12\\}",
+    "params": {
+      "kind": "union",
+      "op": "A ∪ B",
+      "sets": {
+        "A": [
+          5,
+          6,
+          9,
+          11
+        ],
+        "B": [
+          8,
+          11,
+          12
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "4",
+          "correct": false,
+          "errorType": "set-extra-element"
+        },
+        {
+          "display": "5",
+          "correct": true
+        },
+        {
+          "display": "6",
+          "correct": true
+        },
+        {
+          "display": "7",
+          "correct": false,
+          "errorType": "set-extra-element"
+        },
+        {
+          "display": "10",
+          "correct": false,
+          "errorType": "set-extra-element"
+        },
+        {
+          "display": "13",
+          "correct": false,
+          "errorType": "set-extra-element"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-extra-element": {
+        "key": "hint.set-extra-element"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.union"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "A \\cup B = \\{5, 6, 8, 9, 11, 12\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L1/golden/1/multi-select",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 1,
+    "level": 1,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.select.3",
+      "params": {
+        "op": "A − B"
+      }
+    },
+    "math": "A = \\{2, 5, 7, 12, 16, 19, 20\\},\\quad B = \\{4, 6, 13, 14, 16\\}",
+    "params": {
+      "kind": "difference",
+      "op": "A − B",
+      "sets": {
+        "A": [
+          2,
+          5,
+          7,
+          12,
+          16,
+          19,
+          20
+        ],
+        "B": [
+          4,
+          6,
+          13,
+          14,
+          16
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "2",
+          "correct": true
+        },
+        {
+          "display": "6",
+          "correct": false,
+          "errorType": "set-difference-reversed"
+        },
+        {
+          "display": "12",
+          "correct": true
+        },
+        {
+          "display": "14",
+          "correct": false,
+          "errorType": "set-difference-reversed"
+        },
+        {
+          "display": "19",
+          "correct": true
+        },
+        {
+          "display": "20",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-difference-reversed": {
+        "key": "hint.set-difference-reversed"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.difference"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "A - B = \\{2, 5, 7, 12, 19, 20\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L2/golden/1/multi-select",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 1,
+    "level": 2,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.select.2",
+      "params": {
+        "op": "B − A"
+      }
+    },
+    "math": "U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12\\},\\quad A = \\{2, 3, 5, 7, 10, 11\\},\\quad B = \\{4, 8, 10, 11\\}",
+    "params": {
+      "kind": "difference",
+      "op": "B − A",
+      "sets": {
+        "U": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "A": [
+          2,
+          3,
+          5,
+          7,
+          10,
+          11
+        ],
+        "B": [
+          4,
+          8,
+          10,
+          11
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "4",
+          "correct": true
+        },
+        {
+          "display": "5",
+          "correct": false,
+          "errorType": "set-difference-reversed"
+        },
+        {
+          "display": "7",
+          "correct": false,
+          "errorType": "set-difference-reversed"
+        },
+        {
+          "display": "8",
+          "correct": true
+        },
+        {
+          "display": "11",
+          "correct": false,
+          "errorType": "set-difference-common"
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-difference-reversed": {
+        "key": "hint.set-difference-reversed"
+      },
+      "set-difference-common": {
+        "key": "hint.set-difference-common"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.difference"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "B - A = \\{4, 8\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L3/golden/1/multi-select",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 1,
+    "level": 3,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.select.3",
+      "params": {
+        "op": "C ∩ (A ∪ B)"
+      }
+    },
+    "math": "A = \\{6, 8, 10, 12, 18\\},\\quad B = \\{3, 5, 8, 16, 20\\},\\quad C = \\{2, 5, 7, 8, 9, 15, 18\\}",
+    "params": {
+      "kind": "two-operations",
+      "op": "C ∩ (A ∪ B)",
+      "sets": {
+        "A": [
+          6,
+          8,
+          10,
+          12,
+          18
+        ],
+        "B": [
+          3,
+          5,
+          8,
+          16,
+          20
+        ],
+        "C": [
+          2,
+          5,
+          7,
+          8,
+          9,
+          15,
+          18
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "5",
+          "correct": true
+        },
+        {
+          "display": "7",
+          "correct": false,
+          "errorType": "set-union-intersection"
+        },
+        {
+          "display": "8",
+          "correct": true
+        },
+        {
+          "display": "12",
+          "correct": false,
+          "errorType": "set-union-intersection"
+        },
+        {
+          "display": "16",
+          "correct": false,
+          "errorType": "set-grouping"
+        },
+        {
+          "display": "18",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-union-intersection": {
+        "key": "hint.set-union-intersection"
+      },
+      "set-grouping": {
+        "key": "hint.set-grouping"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.two-operations"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "C \\cap \\left(A \\cup B\\right) = \\{5, 8, 18\\}"
+      }
+    ]
+  },
+  {
+    "schemaVersion": 2,
+    "id": "sets.operations/L4/golden/1/multi-select",
+    "generator": "sets.operations",
+    "seed": "golden",
+    "index": 1,
+    "level": 4,
+    "levels": 5,
+    "format": "multi-select",
+    "topic": "sets.operations",
+    "tags": [
+      "sets",
+      "union",
+      "intersection",
+      "difference",
+      "complement"
+    ],
+    "curriculum": [
+      "CO.MEN.6.PNS"
+    ],
+    "prompt": {
+      "key": "set.op.select.2",
+      "params": {
+        "op": "(A ∩ B)′"
+      }
+    },
+    "math": "U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15\\},\\quad A = \\{8, 9, 10, 11, 12, 13, 14\\},\\quad B = \\{2, 8, 9, 10, 14\\}",
+    "params": {
+      "kind": "complement-of-operation",
+      "op": "(A ∩ B)′",
+      "sets": {
+        "U": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "A": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "B": [
+          2,
+          8,
+          9,
+          10,
+          14
+        ]
+      }
+    },
+    "answer": {
+      "kind": "select",
+      "options": [
+        {
+          "display": "4",
+          "correct": true
+        },
+        {
+          "display": "8",
+          "correct": false,
+          "errorType": "set-complement-forgot"
+        },
+        {
+          "display": "9",
+          "correct": false,
+          "errorType": "set-complement-forgot"
+        },
+        {
+          "display": "10",
+          "correct": false,
+          "errorType": "set-complement-forgot"
+        },
+        {
+          "display": "12",
+          "correct": true
+        },
+        {
+          "display": "13",
+          "correct": true
+        },
+        {
+          "display": "14",
+          "correct": false,
+          "errorType": "set-complement-forgot"
+        },
+        {
+          "display": "15",
+          "correct": true
+        }
+      ]
+    },
+    "distractors": [],
+    "hints": {
+      "general": {
+        "key": "hint.set.op"
+      },
+      "set-complement-forgot": {
+        "key": "hint.set-complement-forgot"
+      }
+    },
+    "solution": [
+      {
+        "message": {
+          "key": "set.op.step.complement-of-operation"
+        }
+      },
+      {
+        "message": {
+          "key": "set.op.step.result"
+        },
+        "math": "(A \\cap B)' = \\{1, 2, 3, 4, 5, 6, 7, 11, 12, 13, 15\\}"
+      }
+    ]
+  }
+]
