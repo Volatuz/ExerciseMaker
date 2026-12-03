@@ -21315,6 +21315,816 @@
       "steps": 11
     },
     {
+      "id": "geometry.angle-pairs",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "What is the measure of the angle marked x? Give it in degrees.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "What is the measure of the angle marked x? Give it in degrees.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "What is the complement of the supplement of 173.5°? Give it in degrees.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuánto mide el ángulo marcado x? Dalo en grados.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuánto mide el ángulo marcado x? Dalo en grados.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Cuál es el complemento del suplemento de 173,5°? Dalo en grados.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "What is the measure of the angle marked x? Give it in degrees.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "What is the measure of the angle marked x? Give it in degrees.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "What is the complement of the supplement of 173.5°? Give it in degrees.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuánto mide el ángulo marcado x? Dalo en grados.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuánto mide el ángulo marcado x? Dalo en grados.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Cuál es el complemento del suplemento de 173,5°? Dalo en grados.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "What is the measure of the angle marked x? Give it in degrees.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "What is the measure of the angle marked x? Give it in degrees.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "What is the complement of the supplement of 173.5°? Give it in degrees.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuánto mide el ángulo marcado x? Dalo en grados.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuánto mide el ángulo marcado x? Dalo en grados.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Cuál es el complemento del suplemento de 173,5°? Dalo en grados.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.angle-pairs",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Lines r and s are parallel, and the figure is drawn to scale. Find the measure of angle x, in degrees.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The lines r and s are parallel. Use the angles marked to find x, in degrees.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "r ∥ s. What is the measure of the angle marked x, in degrees?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "r ∥ s. What is the measure of the angle marked x, in degrees?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "r ∥ s. What is the measure of the angle marked x, in degrees?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Las rectas r y s son paralelas y la figura está a escala. Halla la medida del ángulo x, en grados.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Las rectas r y s son paralelas. Usa los ángulos marcados para hallar x, en grados.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "r ∥ s. ¿Cuánto mide el ángulo marcado x, en grados?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "r ∥ s. ¿Cuánto mide el ángulo marcado x, en grados?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "r ∥ s. ¿Cuánto mide el ángulo marcado x, en grados?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Lines r and s are parallel, and the figure is drawn to scale. Find the measure of angle x, in degrees.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The lines r and s are parallel. Use the angles marked to find x, in degrees.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "r ∥ s. What is the measure of the angle marked x, in degrees?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "r ∥ s. What is the measure of the angle marked x, in degrees?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "r ∥ s. What is the measure of the angle marked x, in degrees?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Las rectas r y s son paralelas y la figura está a escala. Halla la medida del ángulo x, en grados.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Las rectas r y s son paralelas. Usa los ángulos marcados para hallar x, en grados.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "r ∥ s. ¿Cuánto mide el ángulo marcado x, en grados?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "r ∥ s. ¿Cuánto mide el ángulo marcado x, en grados?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "r ∥ s. ¿Cuánto mide el ángulo marcado x, en grados?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Lines r and s are parallel, and the figure is drawn to scale. Find the measure of angle x, in degrees.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The lines r and s are parallel. Use the angles marked to find x, in degrees.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "r ∥ s. What is the measure of the angle marked x, in degrees?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "r ∥ s. What is the measure of the angle marked x, in degrees?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "r ∥ s. What is the measure of the angle marked x, in degrees?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Las rectas r y s son paralelas y la figura está a escala. Halla la medida del ángulo x, en grados.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Las rectas r y s son paralelas. Usa los ángulos marcados para hallar x, en grados.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "r ∥ s. ¿Cuánto mide el ángulo marcado x, en grados?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "r ∥ s. ¿Cuánto mide el ángulo marcado x, en grados?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.parallel-transversal",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "r ∥ s. ¿Cuánto mide el ángulo marcado x, en grados?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "What is the measure of one interior angle of a regular 30-sided polygon, in degrees?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Cuánto mide un ángulo interior de un polígono regular de 30 lados, en grados?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "What is the measure of one interior angle of a regular 30-sided polygon, in degrees?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Cuánto mide un ángulo interior de un polígono regular de 30 lados, en grados?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Use the angles marked in the figure to find x, in degrees.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "What is the measure of one interior angle of a regular 30-sided polygon, in degrees?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Usa los ángulos marcados en la figura para hallar x, en grados.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.interior-angles",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "¿Cuánto mide un ángulo interior de un polígono regular de 30 lados, en grados?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
       "id": "geometry.polygon-identify",
       "format": "choice",
       "locale": "en",
@@ -21855,6 +22665,96 @@
       "steps": 2
     },
     {
+      "id": "geometry.triangle-classify",
+      "format": "multi-select",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Select all the scalene triangles. The lengths of the sides are in cm.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "geometry.triangle-classify",
+      "format": "multi-select",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Which of these triangles are obtuse? Each one is given by its three angles.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "geometry.triangle-classify",
+      "format": "multi-select",
+      "locale": "en",
+      "level": "2",
+      "prompt": "Select all the isosceles triangles. For each one you know two of its angles.",
+      "tries": 2,
+      "steps": 4
+    },
+    {
+      "id": "geometry.triangle-classify",
+      "format": "multi-select",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Which of these sets of three lengths (in cm) can be the sides of a triangle? Tick all of them.",
+      "tries": 2,
+      "steps": 4
+    },
+    {
+      "id": "geometry.triangle-classify",
+      "format": "multi-select",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Two angles of each triangle are given. Which triangles are obtuse and isosceles?",
+      "tries": 2,
+      "steps": 6
+    },
+    {
+      "id": "geometry.triangle-classify",
+      "format": "multi-select",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Selecciona todos los triángulos escalenos. Los lados están en cm.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "geometry.triangle-classify",
+      "format": "multi-select",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Cuáles de estos triángulos son obtusángulos? Cada uno está dado por sus tres ángulos.",
+      "tries": 2,
+      "steps": 3
+    },
+    {
+      "id": "geometry.triangle-classify",
+      "format": "multi-select",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Selecciona todos los triángulos isósceles. De cada uno conoces dos de sus ángulos.",
+      "tries": 2,
+      "steps": 4
+    },
+    {
+      "id": "geometry.triangle-classify",
+      "format": "multi-select",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Cuáles de estos grupos de tres medidas (en cm) pueden ser los lados de un triángulo? Márcalos todos.",
+      "tries": 2,
+      "steps": 4
+    },
+    {
+      "id": "geometry.triangle-classify",
+      "format": "multi-select",
+      "locale": "es",
+      "level": "4",
+      "prompt": "De cada triángulo se dan dos ángulos. ¿Cuáles triángulos son obtusángulos y isósceles?",
+      "tries": 2,
+      "steps": 6
+    },
+    {
       "id": "geometry.reflection",
       "format": "open",
       "locale": "en",
@@ -22665,6 +23565,546 @@
       "steps": 4
     },
     {
+      "id": "geometry.symmetry-axes",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "How many axes of symmetry does this figure have?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "How many different lines can you fold this figure along so that the two halves match exactly?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "How many axes of symmetry does the whole figure have, counting the marks (dots or shading)?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "How many different lines can you fold this figure along so that the two halves match exactly?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Count the lines of symmetry of the figure, marks included: the reflection must also match the marks. How many are there?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuántos ejes de simetría tiene esta figura?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Por cuántas rectas distintas se puede doblar esta figura de modo que las dos mitades coincidan exactamente?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuántos ejes de simetría tiene la figura completa, contando las marcas (puntos o sombreado)?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Por cuántas rectas distintas se puede doblar esta figura de modo que las dos mitades coincidan exactamente?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Cuenta los ejes de simetría de la figura con sus marcas: la reflexión también debe hacer coincidir las marcas. ¿Cuántos hay?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "How many axes of symmetry does this figure have?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "How many different lines can you fold this figure along so that the two halves match exactly?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "How many axes of symmetry does the whole figure have, counting the marks (dots or shading)?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "How many different lines can you fold this figure along so that the two halves match exactly?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Count the lines of symmetry of the figure, marks included: the reflection must also match the marks. How many are there?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuántos ejes de simetría tiene esta figura?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Por cuántas rectas distintas se puede doblar esta figura de modo que las dos mitades coincidan exactamente?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuántos ejes de simetría tiene la figura completa, contando las marcas (puntos o sombreado)?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Por cuántas rectas distintas se puede doblar esta figura de modo que las dos mitades coincidan exactamente?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Cuenta los ejes de simetría de la figura con sus marcas: la reflexión también debe hacer coincidir las marcas. ¿Cuántos hay?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "How many axes of symmetry does this figure have?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "How many different lines can you fold this figure along so that the two halves match exactly?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "How many axes of symmetry does the whole figure have, counting the marks (dots or shading)?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "How many different lines can you fold this figure along so that the two halves match exactly?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Count the lines of symmetry of the figure, marks included: the reflection must also match the marks. How many are there?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuántos ejes de simetría tiene esta figura?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "¿Por cuántas rectas distintas se puede doblar esta figura de modo que las dos mitades coincidan exactamente?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuántos ejes de simetría tiene la figura completa, contando las marcas (puntos o sombreado)?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "¿Por cuántas rectas distintas se puede doblar esta figura de modo que las dos mitades coincidan exactamente?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.symmetry-axes",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Cuenta los ejes de simetría de la figura con sus marcas: la reflexión también debe hacer coincidir las marcas. ¿Cuántos hay?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "The two figures have the same shape: the right one is a scaled copy of the left one. How long is x, in cm?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The two figures have the same shape: the right one is a scaled copy of the left one. How long is x, in m?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A figure was scaled with factor 2.5, and the copy has a perimeter of 200 cm. What was the perimeter of the original, in cm?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "A figure was scaled with factor 4, and the copy has an area of 160 m². What was the area of the original, in m²?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Two figures have the same shape; their areas are 84 cm² (the original) and 525 cm² (the copy). Find the scale factor.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Las dos figuras tienen la misma forma: la de la derecha es una copia a escala de la de la izquierda. ¿Cuánto mide x, en cm?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Las dos figuras tienen la misma forma: la de la derecha es una copia a escala de la de la izquierda. ¿Cuánto mide x, en m?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Una figura se escaló con factor 2,5 y la copia tiene un perímetro de 200 cm. ¿Cuál era el perímetro de la original, en cm?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Una figura se escaló con factor 4 y la copia tiene un área de 160 m². ¿Cuál era el área de la original, en m²?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Dos figuras tienen la misma forma; sus áreas son 84 cm² (la original) y 525 cm² (la copia). Halla el factor de escala.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "The two figures have the same shape: the right one is a scaled copy of the left one. How long is x, in cm?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The two figures have the same shape: the right one is a scaled copy of the left one. How long is x, in m?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A figure was scaled with factor 2.5, and the copy has a perimeter of 200 cm. What was the perimeter of the original, in cm?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "A figure was scaled with factor 4, and the copy has an area of 160 m². What was the area of the original, in m²?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Two figures have the same shape; their areas are 84 cm² (the original) and 525 cm² (the copy). Find the scale factor.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Las dos figuras tienen la misma forma: la de la derecha es una copia a escala de la de la izquierda. ¿Cuánto mide x, en cm?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Las dos figuras tienen la misma forma: la de la derecha es una copia a escala de la de la izquierda. ¿Cuánto mide x, en m?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Una figura se escaló con factor 2,5 y la copia tiene un perímetro de 200 cm. ¿Cuál era el perímetro de la original, en cm?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Una figura se escaló con factor 4 y la copia tiene un área de 160 m². ¿Cuál era el área de la original, en m²?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Dos figuras tienen la misma forma; sus áreas son 84 cm² (la original) y 525 cm² (la copia). Halla el factor de escala.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "The two figures have the same shape: the right one is a scaled copy of the left one. How long is x, in cm?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The two figures have the same shape: the right one is a scaled copy of the left one. How long is x, in m?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A figure was scaled with factor 2.5, and the copy has a perimeter of 200 cm. What was the perimeter of the original, in cm?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "A figure was scaled with factor 4, and the copy has an area of 160 m². What was the area of the original, in m²?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "Two figures have the same shape; their areas are 84 cm² (the original) and 525 cm² (the copy). Find the scale factor.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Las dos figuras tienen la misma forma: la de la derecha es una copia a escala de la de la izquierda. ¿Cuánto mide x, en cm?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Las dos figuras tienen la misma forma: la de la derecha es una copia a escala de la de la izquierda. ¿Cuánto mide x, en m?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Una figura se escaló con factor 2,5 y la copia tiene un perímetro de 200 cm. ¿Cuál era el perímetro de la original, en cm?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Una figura se escaló con factor 4 y la copia tiene un área de 160 m². ¿Cuál era el área de la original, en m²?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.scale-factor",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Dos figuras tienen la misma forma; sus áreas son 84 cm² (la original) y 525 cm² (la copia). Halla el factor de escala.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
       "id": "geometry.pythagorean",
       "format": "open",
       "locale": "en",
@@ -24553,6 +25993,276 @@
       "prompt": "Un prisma de 11 m de largo tiene como bases triángulos rectángulos de lados 15 m, 20 m y 25 m. ¿Cuál es su área total, en m²?",
       "tries": 1,
       "steps": 3
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "How many vertices does this pentagonal pyramid have? Count the hidden ones (dashed) too.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the number of faces of a pentagonal prism.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A polyhedron has 14 faces and 9 vertices. How many edges does it have?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "The base of a prism is a regular polygon, and the prism has 27 edges in all. How many sides does its base have?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "The faces of a polyhedron are one hendecagon and 11 triangles. Find its number of edges.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuántos vértices tiene la pirámide pentagonal de la figura? Cuenta también los elementos ocultos (punteados).",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Halla el número de caras de un prisma pentagonal.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Un poliedro tiene 14 caras y 9 vértices. ¿Cuántas aristas tiene?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "La base de un prisma es un polígono regular, y en total tiene 27 aristas. ¿Cuántos lados tiene su base?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Las caras de un poliedro son un endecágono y 11 triángulos. Halla su número de aristas.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "How many vertices does this pentagonal pyramid have? Count the hidden ones (dashed) too.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the number of faces of a pentagonal prism.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A polyhedron has 14 faces and 9 vertices. How many edges does it have?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "The base of a prism is a regular polygon, and the prism has 27 edges in all. How many sides does its base have?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "The faces of a polyhedron are one hendecagon and 11 triangles. Find its number of edges.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuántos vértices tiene la pirámide pentagonal de la figura? Cuenta también los elementos ocultos (punteados).",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Halla el número de caras de un prisma pentagonal.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Un poliedro tiene 14 caras y 9 vértices. ¿Cuántas aristas tiene?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "La base de un prisma es un polígono regular, y en total tiene 27 aristas. ¿Cuántos lados tiene su base?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Las caras de un poliedro son un endecágono y 11 triángulos. Halla su número de aristas.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "How many vertices does this pentagonal pyramid have? Count the hidden ones (dashed) too.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Find the number of faces of a pentagonal prism.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A polyhedron has 14 faces and 9 vertices. How many edges does it have?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "The base of a prism is a regular polygon, and the prism has 27 edges in all. How many sides does its base have?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "The faces of a polyhedron are one hendecagon and 11 triangles. Find its number of edges.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "¿Cuántos vértices tiene la pirámide pentagonal de la figura? Cuenta también los elementos ocultos (punteados).",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Halla el número de caras de un prisma pentagonal.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Un poliedro tiene 14 caras y 9 vértices. ¿Cuántas aristas tiene?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "La base de un prisma es un polígono regular, y en total tiene 27 aristas. ¿Cuántos lados tiene su base?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "geometry.solids-euler",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Las caras de un poliedro son un endecágono y 11 triángulos. Halla su número de aristas.",
+      "tries": 2,
+      "steps": 2
     },
     {
       "id": "geometry.circle-area",
@@ -25653,6 +27363,96 @@
       "steps": 7
     },
     {
+      "id": "statistics.frequency-mean",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "The frequency table gives the goals a team scored in each match of a season. Calculate the mean, the median and the mode of the data.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "statistics.frequency-mean",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The table gives the number of books each student read during the holidays. Find the three measures of central tendency: mean, median and mode.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "statistics.frequency-mean",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "The frequency table gives the number of pets in each family of a street. Calculate the mean, the median and the mode of the data.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "statistics.frequency-mean",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "The frequency table gives the shoe sizes sold in a shop in one day. Calculate the mean, the median and the mode of the data.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "statistics.frequency-mean",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "The ages of the people at a party are grouped in classes. Estimate the mean with the class marks, and give the mark of the modal class.",
+      "tries": 2,
+      "steps": 5
+    },
+    {
+      "id": "statistics.frequency-mean",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "La tabla de frecuencias da los goles que marcó un equipo en cada partido de una temporada. Calcula la media, la mediana y la moda de los datos.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "statistics.frequency-mean",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "La tabla recoge el número de libros que leyó cada estudiante en vacaciones. Halla las tres medidas de tendencia central: media, mediana y moda.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "statistics.frequency-mean",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "La tabla de frecuencias da el número de mascotas de cada familia de una calle. Calcula la media, la mediana y la moda de los datos.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "statistics.frequency-mean",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "La tabla de frecuencias da las tallas de zapato vendidas en una tienda en un día. Calcula la media, la mediana y la moda de los datos.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "statistics.frequency-mean",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Las edades de las personas de una fiesta están agrupadas en clases. Estima la media con las marcas de clase y da la marca de la clase modal.",
+      "tries": 2,
+      "steps": 5
+    },
+    {
       "id": "statistics.geometric-mean",
       "format": "open",
       "locale": "en",
@@ -26623,6 +28423,60 @@
       "prompt": "Un conjunto de datos contiene 67, 79, 87, 54, 46, 57 y un valor más que es mayor que todos ellos. Si el rango del conjunto completo es 80, ¿cuál es ese valor?",
       "tries": 2,
       "steps": 1
+    },
+    {
+      "id": "statistics.population-sample",
+      "format": "match",
+      "locale": "en",
+      "level": "0",
+      "prompt": "A company with 740 workers wants to know how they get to work. It asks 44 workers chosen at random. Match each phrase with what it is in this study.",
+      "tries": 2,
+      "steps": 5
+    },
+    {
+      "id": "statistics.population-sample",
+      "format": "match",
+      "locale": "en",
+      "level": "1",
+      "prompt": "A park has 320 trees. To study their height, the gardeners measure 52 of them. Match each phrase with what it is in this study.",
+      "tries": 2,
+      "steps": 6
+    },
+    {
+      "id": "statistics.population-sample",
+      "format": "match",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A school has 860 students. To know how many hours they sleep, the counsellor asks 60 of them. Match each phrase with what it is in this study.",
+      "tries": 2,
+      "steps": 7
+    },
+    {
+      "id": "statistics.population-sample",
+      "format": "match",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Una empresa con 740 trabajadores quiere saber cómo llegan al trabajo. Pregunta a 44 trabajadores elegidos al azar. Une cada frase con lo que es en este estudio.",
+      "tries": 2,
+      "steps": 5
+    },
+    {
+      "id": "statistics.population-sample",
+      "format": "match",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Un parque tiene 320 árboles. Para estudiar su altura, los jardineros miden 52 de ellos. Une cada frase con lo que es en este estudio.",
+      "tries": 2,
+      "steps": 6
+    },
+    {
+      "id": "statistics.population-sample",
+      "format": "match",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Un colegio tiene 860 estudiantes. Para saber cuántas horas duermen, la orientadora pregunta a 60 de ellos. Une cada frase con lo que es en este estudio.",
+      "tries": 2,
+      "steps": 7
     },
     {
       "id": "statistics.variable-types",
@@ -27003,6 +28857,276 @@
       "steps": 3
     },
     {
+      "id": "statistics.frequency-table",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "These are the shoe sizes of the players on a team: 36, 38, 38, 37, 34, 36, 35, 34, 34, 36, 37, 35, 35, 37. What is the absolute frequency of the value 34?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "From the table of scores (out of 20) of a class in a quiz, find the cumulative frequency up to 13.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "The data are the shoe sizes of the players on a team: 38, 39, 38, 38, 36, 38, 36, 39, 38, 37, 36, 39, 36, 37, 37, 36, 39, 36, 36, 37. What fraction of the data is equal to 37? Give it as a decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "These are the heights (in cm) of a group of children: 155, 165, 165, 150, 155, 165, 160, 155, 150, 165, 160, 155, 165, 150, 155, 150. What percentage of the data is equal to 155?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "The table shows the relative frequencies of the heights (in cm) of a group of children, out of 20 data in all. What is the absolute frequency of 160?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Estas son las tallas de zapato de los jugadores de un equipo: 36, 38, 38, 37, 34, 36, 35, 34, 34, 36, 37, 35, 35, 37. ¿Cuál es la frecuencia absoluta del valor 34?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "A partir de la tabla de notas (sobre 20) de un curso en una prueba, halla la frecuencia acumulada hasta 13.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Los datos son las tallas de zapato de los jugadores de un equipo: 38, 39, 38, 38, 36, 38, 36, 39, 38, 37, 36, 39, 36, 37, 37, 36, 39, 36, 36, 37. ¿Qué fracción de los datos es igual a 37? Dala como decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Estas son las estaturas (en cm) de un grupo de niños: 155, 165, 165, 150, 155, 165, 160, 155, 150, 165, 160, 155, 165, 150, 155, 150. ¿Qué porcentaje de los datos es igual a 155?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "La tabla muestra las frecuencias relativas de las estaturas (en cm) de un grupo de niños, de un total de 20 datos. ¿Cuál es la frecuencia absoluta de 160?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "These are the shoe sizes of the players on a team: 36, 38, 38, 37, 34, 36, 35, 34, 34, 36, 37, 35, 35, 37. What is the absolute frequency of the value 34?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "From the table of scores (out of 20) of a class in a quiz, find the cumulative frequency up to 13.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "The data are the shoe sizes of the players on a team: 38, 39, 38, 38, 36, 38, 36, 39, 38, 37, 36, 39, 36, 37, 37, 36, 39, 36, 36, 37. What fraction of the data is equal to 37? Give it as a decimal.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "These are the heights (in cm) of a group of children: 155, 165, 165, 150, 155, 165, 160, 155, 150, 165, 160, 155, 165, 150, 155, 150. What percentage of the data is equal to 155?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "The table shows the relative frequencies of the heights (in cm) of a group of children, out of 20 data in all. What is the absolute frequency of 160?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Estas son las tallas de zapato de los jugadores de un equipo: 36, 38, 38, 37, 34, 36, 35, 34, 34, 36, 37, 35, 35, 37. ¿Cuál es la frecuencia absoluta del valor 34?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "A partir de la tabla de notas (sobre 20) de un curso en una prueba, halla la frecuencia acumulada hasta 13.",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Los datos son las tallas de zapato de los jugadores de un equipo: 38, 39, 38, 38, 36, 38, 36, 39, 38, 37, 36, 39, 36, 37, 37, 36, 39, 36, 36, 37. ¿Qué fracción de los datos es igual a 37? Dala como decimal.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Estas son las estaturas (en cm) de un grupo de niños: 155, 165, 165, 150, 155, 165, 160, 155, 150, 165, 160, 155, 165, 150, 155, 150. ¿Qué porcentaje de los datos es igual a 155?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "La tabla muestra las frecuencias relativas de las estaturas (en cm) de un grupo de niños, de un total de 20 datos. ¿Cuál es la frecuencia absoluta de 160?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "These are the shoe sizes of the players on a team: 36, 38, 38, 37, 34, 36, 35, 34, 34, 36, 37, 35, 35, 37. What is the absolute frequency of the value 34?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "From the table of scores (out of 20) of a class in a quiz, find the cumulative frequency up to 13.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "The data are the shoe sizes of the players on a team: 38, 39, 38, 38, 36, 38, 36, 39, 38, 37, 36, 39, 36, 37, 37, 36, 39, 36, 36, 37. What fraction of the data is equal to 37? Give it as a decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "These are the heights (in cm) of a group of children: 155, 165, 165, 150, 155, 165, 160, 155, 150, 165, 160, 155, 165, 150, 155, 150. What percentage of the data is equal to 155?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "The table shows the relative frequencies of the heights (in cm) of a group of children, out of 20 data in all. What is the absolute frequency of 160?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Estas son las tallas de zapato de los jugadores de un equipo: 36, 38, 38, 37, 34, 36, 35, 34, 34, 36, 37, 35, 35, 37. ¿Cuál es la frecuencia absoluta del valor 34?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "A partir de la tabla de notas (sobre 20) de un curso en una prueba, halla la frecuencia acumulada hasta 13.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Los datos son las tallas de zapato de los jugadores de un equipo: 38, 39, 38, 38, 36, 38, 36, 39, 38, 37, 36, 39, 36, 37, 37, 36, 39, 36, 36, 37. ¿Qué fracción de los datos es igual a 37? Dala como decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Estas son las estaturas (en cm) de un grupo de niños: 155, 165, 165, 150, 155, 165, 160, 155, 150, 165, 160, 155, 165, 150, 155, 150. ¿Qué porcentaje de los datos es igual a 155?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "statistics.frequency-table",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "La tabla muestra las frecuencias relativas de las estaturas (en cm) de un grupo de niños, de un total de 20 datos. ¿Cuál es la frecuencia absoluta de 160?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
       "id": "statistics.bar-chart",
       "format": "open",
       "locale": "en",
@@ -28188,6 +30312,546 @@
       "level": "2",
       "prompt": "Una bolsa contiene 8 canicas rojas, 8 azules y 4 verdes. Se saca una canica al azar. ¿Cuál es la probabilidad de que no sea verde?",
       "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Using the results of 25 rolls of a die (table), estimate the probability of rolling a 4. Give a decimal.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "probability.experimental",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The table gives the results of 50 rolls of a die. Find the relative frequency of the event \"getting a multiple of 3\", as a decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A die was rolled 200 times (table). What is the experimental probability of getting a multiple of 3? Write it as a decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Using the table of 40 rolls, estimate the probability of rolling a number greater than 4. Give a decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "From a bag of 120 marbles, 20 draws with replacement gave 7 red marbles. About how many red marbles does the bag hold?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Con los resultados de 25 lanzamientos de un dado (tabla), estima la probabilidad de sacar un 4. Da un decimal.",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "probability.experimental",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "La tabla da los resultados de 50 lanzamientos de un dado. Halla la frecuencia relativa del evento «sacar un múltiplo de 3», como decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Se lanzó un dado 200 veces (tabla). ¿Cuál es la probabilidad experimental de sacar un múltiplo de 3? Escríbela como decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Con la tabla de 40 lanzamientos, estima la probabilidad de sacar un número mayor que 4. Da un decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "De una bolsa de 120 canicas, 20 extracciones con reposición dieron 7 canicas rojas. ¿Cuántas canicas rojas tiene la bolsa, aproximadamente?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Using the results of 25 rolls of a die (table), estimate the probability of rolling a 4. Give a decimal.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "probability.experimental",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The table gives the results of 50 rolls of a die. Find the relative frequency of the event \"getting a multiple of 3\", as a decimal.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A die was rolled 200 times (table). What is the experimental probability of getting a multiple of 3? Write it as a decimal.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Using the table of 40 rolls, estimate the probability of rolling a number greater than 4. Give a decimal.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "From a bag of 120 marbles, 20 draws with replacement gave 7 red marbles. About how many red marbles does the bag hold?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Con los resultados de 25 lanzamientos de un dado (tabla), estima la probabilidad de sacar un 4. Da un decimal.",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "probability.experimental",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "La tabla da los resultados de 50 lanzamientos de un dado. Halla la frecuencia relativa del evento «sacar un múltiplo de 3», como decimal.",
+      "tries": 3,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Se lanzó un dado 200 veces (tabla). ¿Cuál es la probabilidad experimental de sacar un múltiplo de 3? Escríbela como decimal.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Con la tabla de 40 lanzamientos, estima la probabilidad de sacar un número mayor que 4. Da un decimal.",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "De una bolsa de 120 canicas, 20 extracciones con reposición dieron 7 canicas rojas. ¿Cuántas canicas rojas tiene la bolsa, aproximadamente?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Using the results of 25 rolls of a die (table), estimate the probability of rolling a 4. Give a decimal.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "probability.experimental",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "The table gives the results of 50 rolls of a die. Find the relative frequency of the event \"getting a multiple of 3\", as a decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "A die was rolled 200 times (table). What is the experimental probability of getting a multiple of 3? Write it as a decimal.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "Using the table of 40 rolls, estimate the probability of rolling a number greater than 4. Give a decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "From a bag of 120 marbles, 20 draws with replacement gave 7 red marbles. About how many red marbles does the bag hold?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Con los resultados de 25 lanzamientos de un dado (tabla), estima la probabilidad de sacar un 4. Da un decimal.",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "probability.experimental",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "La tabla da los resultados de 50 lanzamientos de un dado. Halla la frecuencia relativa del evento «sacar un múltiplo de 3», como decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "Se lanzó un dado 200 veces (tabla). ¿Cuál es la probabilidad experimental de sacar un múltiplo de 3? Escríbela como decimal.",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Con la tabla de 40 lanzamientos, estima la probabilidad de sacar un número mayor que 4. Da un decimal.",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "probability.experimental",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "De una bolsa de 120 canicas, 20 extracciones con reposición dieron 7 canicas rojas. ¿Cuántas canicas rojas tiene la bolsa, aproximadamente?",
+      "tries": 1,
+      "steps": 2
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "open",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Laura has 3 T-shirts and 2 trousers. How many different outfits of one T-shirt and one pair of trousers can she wear?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "open",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Tom has 5 T-shirts, 2 trousers and 3 pairs of shoes. How many different outfits can he wear?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "open",
+      "locale": "en",
+      "level": "2",
+      "prompt": "How many sequences of numbers can you get by spinning 2 times a spinner with 6 parts (numbered 1 to 6)?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "open",
+      "locale": "en",
+      "level": "3",
+      "prompt": "A code has 2 different digits, chosen from the digits 1 to 9. How many codes are there?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "open",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A prize is one book (from 3 novels or 5 comics) and one of 2 pens. How many different prizes are there?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "open",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Laura tiene 3 camisetas y 2 pantalones. ¿Cuántos atuendos distintos de una camiseta y un pantalón puede ponerse?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "open",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Tomás tiene 5 camisetas, 2 pantalones y 3 pares de zapatos. ¿Cuántos atuendos distintos puede ponerse?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "open",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuántas secuencias de números se pueden obtener al girar 2 veces una ruleta de 6 partes (numeradas del 1 al 6)?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "open",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Un código tiene 2 dígitos distintos, elegidos entre los dígitos del 1 al 9. ¿Cuántos códigos hay?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "open",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Un premio es un libro (entre 3 novelas o 5 cómics) y uno de 2 bolígrafos. ¿Cuántos premios distintos hay?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "choice",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Laura has 3 T-shirts and 2 trousers. How many different outfits of one T-shirt and one pair of trousers can she wear?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "choice",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Tom has 5 T-shirts, 2 trousers and 3 pairs of shoes. How many different outfits can he wear?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "choice",
+      "locale": "en",
+      "level": "2",
+      "prompt": "How many sequences of numbers can you get by spinning 2 times a spinner with 6 parts (numbered 1 to 6)?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "choice",
+      "locale": "en",
+      "level": "3",
+      "prompt": "A code has 2 different digits, chosen from the digits 1 to 9. How many codes are there?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "choice",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A prize is one book (from 3 novels or 5 comics) and one of 2 pens. How many different prizes are there?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "choice",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Laura tiene 3 camisetas y 2 pantalones. ¿Cuántos atuendos distintos de una camiseta y un pantalón puede ponerse?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "choice",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Tomás tiene 5 camisetas, 2 pantalones y 3 pares de zapatos. ¿Cuántos atuendos distintos puede ponerse?",
+      "tries": 3,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "choice",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuántas secuencias de números se pueden obtener al girar 2 veces una ruleta de 6 partes (numeradas del 1 al 6)?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "choice",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Un código tiene 2 dígitos distintos, elegidos entre los dígitos del 1 al 9. ¿Cuántos códigos hay?",
+      "tries": 4,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "choice",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Un premio es un libro (entre 3 novelas o 5 cómics) y uno de 2 bolígrafos. ¿Cuántos premios distintos hay?",
+      "tries": 4,
+      "steps": 2
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "true-false",
+      "locale": "en",
+      "level": "0",
+      "prompt": "Laura has 3 T-shirts and 2 trousers. How many different outfits of one T-shirt and one pair of trousers can she wear?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "true-false",
+      "locale": "en",
+      "level": "1",
+      "prompt": "Tom has 5 T-shirts, 2 trousers and 3 pairs of shoes. How many different outfits can he wear?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "true-false",
+      "locale": "en",
+      "level": "2",
+      "prompt": "How many sequences of numbers can you get by spinning 2 times a spinner with 6 parts (numbered 1 to 6)?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "true-false",
+      "locale": "en",
+      "level": "3",
+      "prompt": "A code has 2 different digits, chosen from the digits 1 to 9. How many codes are there?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "true-false",
+      "locale": "en",
+      "level": "4",
+      "prompt": "A prize is one book (from 3 novels or 5 comics) and one of 2 pens. How many different prizes are there?",
+      "tries": 2,
+      "steps": 2
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "true-false",
+      "locale": "es",
+      "level": "0",
+      "prompt": "Laura tiene 3 camisetas y 2 pantalones. ¿Cuántos atuendos distintos de una camiseta y un pantalón puede ponerse?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "true-false",
+      "locale": "es",
+      "level": "1",
+      "prompt": "Tomás tiene 5 camisetas, 2 pantalones y 3 pares de zapatos. ¿Cuántos atuendos distintos puede ponerse?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "true-false",
+      "locale": "es",
+      "level": "2",
+      "prompt": "¿Cuántas secuencias de números se pueden obtener al girar 2 veces una ruleta de 6 partes (numeradas del 1 al 6)?",
+      "tries": 2,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "true-false",
+      "locale": "es",
+      "level": "3",
+      "prompt": "Un código tiene 2 dígitos distintos, elegidos entre los dígitos del 1 al 9. ¿Cuántos códigos hay?",
+      "tries": 1,
+      "steps": 1
+    },
+    {
+      "id": "combinatorics.multiplication-principle",
+      "format": "true-false",
+      "locale": "es",
+      "level": "4",
+      "prompt": "Un premio es un libro (entre 3 novelas o 5 cómics) y uno de 2 bolígrafos. ¿Cuántos premios distintos hay?",
+      "tries": 2,
       "steps": 2
     },
     {
@@ -28517,12 +31181,13 @@
   ],
   "scope": {
     "all": true,
-    "reason": "shared code changed since 3482c4d: packages/i18n/src/index.ts",
-    "base": "3482c4df1fe701350e5e6668d1dae83352779cae",
+    "reason": "shared code changed since 01ca19a: .github/workflows/web.yml, package.json, packages/core/src/match.ts, pnpm-lock.yaml, scripts/changed-generators.mjs",
+    "base": "01ca19a2d2fda26d1599048c2ed3b9f1d521dff4",
     "check": [
       "algebra.linear-equations",
       "algebra.one-step-equations",
       "combinatorics.combinations",
+      "combinatorics.multiplication-principle",
       "combinatorics.permutations",
       "decimals.add-subtract",
       "decimals.compare",
@@ -28556,12 +31221,15 @@
       "fractions.word-problems",
       "geometry.angle-classify",
       "geometry.angle-measure",
+      "geometry.angle-pairs",
       "geometry.circle-area",
       "geometry.circumference",
       "geometry.composite-area",
       "geometry.convex-concave",
       "geometry.coordinates",
       "geometry.distance-two-points",
+      "geometry.interior-angles",
+      "geometry.parallel-transversal",
       "geometry.polygon-identify",
       "geometry.polygon-perimeter",
       "geometry.prism-surface",
@@ -28571,9 +31239,13 @@
       "geometry.reflection",
       "geometry.regular-polygon-area",
       "geometry.rotation",
+      "geometry.scale-factor",
       "geometry.slope-two-points",
+      "geometry.solids-euler",
+      "geometry.symmetry-axes",
       "geometry.translation",
       "geometry.triangle-area",
+      "geometry.triangle-classify",
       "integers.absolute-value",
       "integers.add-subtract",
       "integers.compare",
@@ -28607,6 +31279,7 @@
       "numeration.decimal-to-binary",
       "numeration.roman-to-arabic",
       "patterns.sequences",
+      "probability.experimental",
       "probability.simple-events",
       "proportionality.compound",
       "proportionality.direct",
@@ -28630,12 +31303,15 @@
       "sets.venn-problems",
       "statistics.bar-chart",
       "statistics.central-tendency",
+      "statistics.frequency-mean",
+      "statistics.frequency-table",
       "statistics.geometric-mean",
       "statistics.harmonic-mean",
       "statistics.histogram",
       "statistics.line-chart",
       "statistics.mean-median-mode",
       "statistics.pie-chart",
+      "statistics.population-sample",
       "statistics.quadratic-mean",
       "statistics.range",
       "statistics.summation",
