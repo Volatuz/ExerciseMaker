@@ -31181,8 +31181,8 @@
   ],
   "scope": {
     "all": true,
-    "reason": "shared code changed since 01ca19a: .github/workflows/web.yml, package.json, packages/core/src/match.ts, pnpm-lock.yaml, scripts/changed-generators.mjs",
-    "base": "01ca19a2d2fda26d1599048c2ed3b9f1d521dff4",
+    "reason": "shared code changed since c3aa084: package.json",
+    "base": "c3aa084840216f121895a5f562c0559f8d9ffcf4",
     "check": [
       "algebra.linear-equations",
       "algebra.one-step-equations",
