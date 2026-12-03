@@ -87,16 +87,18 @@ and from strict TypeScript. The web workflow then serves the same `dist/` files 
 
 ### Publishing the npm package
 
-Not done yet; it needs an npm account that owns the name `exammaker` (free at the time of writing). To release:
+`exammaker` 1.0.0 was published on 2026-12-03 from the npm account `volatuz`, which needs two-factor
+authentication to publish. To release a new version:
 
 1. Set the new version in `packages/api/package.json` and `VERSION` in `packages/api/src/index.ts` (the build
    refuses a mismatch). Patch for fixes, minor for new generators, levels, formats, fields or languages, major for
    anything that breaks callers (and then a new `/api/vN/`).
 2. `pnpm install && pnpm test && pnpm api:build && pnpm api:check --pack`.
-3. `cd packages/api && pnpm publish --access public` (after `npm login`). Use pnpm rather than npm so that the
+3. `cd packages/api && pnpm publish --access public --no-git-checks` (after `npm login --auth-type=web`; npm then
+   opens a browser page to confirm the publish with the second factor, and that link expires within minutes). Use pnpm rather than npm so that the
    `workspace:` versions of its development dependencies are rewritten; `prepack` rebuilds `dist/` first.
 4. Tag the commit `api-v<version>` and note in the release what changed, in particular any level whose exercises
    changed for the same seed.
 
-After publishing, CDNs that mirror npm also serve pinned versions, e.g.
+CDNs that mirror npm also serve pinned versions, e.g.
 `https://cdn.jsdelivr.net/npm/exammaker@1.0.0/dist/exammaker.js`.

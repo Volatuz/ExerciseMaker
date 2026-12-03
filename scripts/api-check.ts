@@ -8,8 +8,8 @@
 //                                                     and a dynamic import, offline (other hosts fail the check)
 //
 // Exit code 1 on any difference or error.
-import { execFileSync } from "node:child_process";
-import { createReadStream, existsSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
+import { type ExecFileSyncOptions, execFileSync } from "node:child_process";
+import { createReadStream, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { createServer } from "node:http";
 import type { AddressInfo } from "node:net";
 import { tmpdir } from "node:os";
@@ -26,6 +26,17 @@ const bundlePath = join(pkgDir, "dist", "exammaker.js");
 const args = process.argv.slice(2);
 const browserDir = args.includes("--browser") ? args[args.indexOf("--browser") + 1] : undefined;
 let failures = 0;
+
+/**
+ * Run a tool from PATH. On Windows pnpm and npm are .cmd scripts, which only start through a shell. When this script
+ * runs as a pnpm script, pnpm itself is started through node from npm_execpath, which works everywhere.
+ */
+const win = process.platform === "win32";
+function tool(name: "pnpm" | "npm" | "tar", args: string[], opts: ExecFileSyncOptions = {}): string {
+  const execPath = process.env.npm_execpath;
+  if (name === "pnpm" && execPath && /pnpm\.c?js$/.test(execPath)) return String(execFileSync(process.execPath, [execPath, ...args], { encoding: "utf8", ...opts }));
+  return String(execFileSync(name, args, { encoding: "utf8", shell: win && name !== "tar", ...opts }));
+}
 
 function check(ok: boolean, what: string) {
   if (ok) return;
@@ -74,20 +85,20 @@ if (!failures) console.log(`bundle: ${Object.keys(expected).length} calls identi
 if (args.includes("--pack")) {
   const work = mkdtempSync(join(tmpdir(), "exammaker-pack-"));
   try {
-    execFileSync("pnpm", ["pack", "--pack-destination", work], { cwd: pkgDir, stdio: "pipe" });
+    tool("pnpm", ["pack", "--pack-destination", work], { cwd: pkgDir, stdio: "pipe" });
     const tarball = join(work, `exammaker-${source.VERSION}.tgz`);
     check(existsSync(tarball), `pnpm pack wrote exammaker-${source.VERSION}.tgz`);
-    const listed = execFileSync("tar", ["-tzf", tarball], { encoding: "utf8" }).trim().split("\n").map((f) => f.replace(/^package\//, "")).sort();
+    const listed = tool("tar", ["-tzf", tarball]).trim().split(/\r?\n/).map((f) => f.replace(/^package\//, "")).sort();
     const want = ["LICENSE", "LICENSE-CONTENT.md", "README.md", "dist/exammaker.d.ts", "dist/exammaker.js", "dist/exammaker.js.map", "package.json"];
     check(isDeepStrictEqual(listed, want), `the tarball holds exactly ${want.join(", ")} (got ${listed.join(", ")})`);
-    const manifest = JSON.parse(execFileSync("tar", ["-xzOf", tarball, "package/package.json"], { encoding: "utf8" })) as Record<string, unknown>;
+    const manifest = JSON.parse(tool("tar", ["-xzOf", tarball, "package/package.json"])) as Record<string, unknown>;
     check(manifest.dependencies === undefined, "the published package has no runtime dependencies");
     check(!JSON.stringify(manifest).includes("workspace:"), "the published package.json has no workspace: versions");
 
     const app = join(work, "app");
-    execFileSync("mkdir", ["-p", app]);
+    mkdirSync(app, { recursive: true });
     writeFileSync(join(app, "package.json"), JSON.stringify({ name: "app", private: true, type: "module" }));
-    execFileSync("npm", ["install", "--no-audit", "--no-fund", "--offline", tarball], { cwd: app, stdio: "pipe" });
+    tool("npm", ["install", "--no-audit", "--no-fund", "--offline", tarball], { cwd: app, stdio: "pipe" });
     writeFileSync(
       join(app, "use.mjs"),
       `import { list, generate, exam, VERSION } from "exammaker";
@@ -96,7 +107,7 @@ const x = exam({ items: [{ generator: "integers.compare", count: 2 }], seed: 1 }
 console.log(JSON.stringify({ VERSION, n: list().length, e, key: x.key }));
 `,
     );
-    const used = JSON.parse(execFileSync("node", ["use.mjs"], { cwd: app, encoding: "utf8" }));
+    const used = JSON.parse(execFileSync(process.execPath, ["use.mjs"], { cwd: app, encoding: "utf8" }));
     check(used.VERSION === source.VERSION && used.n === source.list().length, "the installed package loads in Node");
     check(isDeepStrictEqual(used.e, JSON.parse(JSON.stringify(source.generate({ generator: "fractions.add-subtract", level: 2, locale: "es", seed: 7 })[0]))), "the installed package generates what the source does");
     writeFileSync(
@@ -114,7 +125,7 @@ console.log(html.length);
     );
     writeFileSync(join(app, "tsconfig.json"), JSON.stringify({ compilerOptions: { strict: true, noEmit: true, module: "nodenext", moduleResolution: "nodenext", target: "es2022", noUncheckedIndexedAccess: true, types: [] }, files: ["use.ts"] }));
     try {
-      execFileSync(join(root, "node_modules", ".bin", "tsc"), ["-p", "tsconfig.json"], { cwd: app, encoding: "utf8", stdio: "pipe" });
+      execFileSync(process.execPath, [join(root, "node_modules", "typescript", "bin", "tsc"), "-p", "tsconfig.json"], { cwd: app, encoding: "utf8", stdio: "pipe" });
     } catch (e) {
       check(false, `TypeScript accepts the published types:\n${(e as { stdout?: string }).stdout ?? e}`);
     }
