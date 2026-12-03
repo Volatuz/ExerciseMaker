@@ -82,7 +82,7 @@ function fillLevels(keepFormat = true) {
   const format = $("format").value;
   $("level").innerHTML = g.levelNames.map((n, i) => opt(i, `${i} · ${n}`)).join("");
   $("format").innerHTML = g.formats.map((f, i) => opt(f, g.formatNames[i])).join("");
-  if (Number(level) < g.levels) $("level").value = level;
+  if (level !== "" && Number(level) < g.levels) $("level").value = level;
   if (keepFormat && g.formats.includes(format)) $("format").value = format;
 }
 

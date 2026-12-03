@@ -4,33 +4,44 @@ Goal: an open, verifiable, localisable exercise and exam generator with a large 
 
 ## Decisions
 
-- TypeScript core; English first, Spanish as the first community locale.
-- v1 ships as a static web app plus a CLI; no hosted API.
+- TypeScript core; English first, Spanish as the first community locale. Only English must be complete; other
+  languages may be partial and fall back to English per text, with a short note in the web app.
+- Ships as a static web app (GitHub Pages), a JavaScript library (npm package `exammaker`, also served as an ES
+  module under `/api/v1/` on the website) and a CLI. No hosted server API: everything runs on the user's device.
+- Generation is local and deterministic. Nothing calls an AI service or any remote API.
 - Code: MIT. Exercise content (catalogs, templates): CC BY-SA 4.0.
-- Exercises are data (`ExerciseInstance` JSON), generators are pure functions of `(seed, level, format)`.
+- Exercises are data (`ExerciseInstance` JSON, schema v2), generators are pure functions of
+  `(seed, level, format)`.
 - Nothing ships without an independent answer check.
+- Difficulty follows what Colombian básica secundaria (grades 6 to 9) covers at its hardest level. New levels are
+  added on top; existing levels keep producing the same exercises.
 
 ## Milestones
 
 | | Scope | Status |
 | --- | --- | --- |
 | M0 | pnpm monorepo, `core`, `i18n`, `figures`, `verify`, CLI, 3 generators (combinations, linear equations, slope with figure), CI, docs | done |
-| M1 | Grow the library to ~25 generators across algebra, geometry and statistics. `render-web` static app: pick topics, generate, answer, get hints and feedback. KaTeX bundled instead of CDN. Symbolic answer equivalence for expressions. Pack discovery instead of static imports. | next |
-| M2 | Exam builder in the web app (choose exercises and how many, print / Save as PDF with answer key, standalone HTML, plan in the URL; CLI `exam --items`): done. Still to do: `render-pdf` (real PDF file, shuffled versions A/B). `export`: GIFT/Moodle XML, QTI, JSONL. More figure kinds (geometry shapes, bar/histogram, number line). | |
+| M1 | Library of generators across arithmetic, algebra, geometry and statistics (132 today, covering the grade 6 and 7 syllabus). `render-web` static app: pick topics in an Area › Topic › Exercise tree, generate, answer, hints and worked solutions. KaTeX bundled instead of CDN. Six answer types and 1 to 5 levels per exercise. Published on GitHub Pages with browser checks and PR previews. | done |
+| M1.5 | Public API: `exammaker` package (`list`, `generate`, `exam`, every text rendered in the requested language), one bundled ES module with types, the same file under `/api/v1/` on the website, checked in Node, in Chromium and from a packed install. | done; npm publication pending |
+| M2 | Exam builder in the web app (rows of exercise, level, answer type and count; print / Save as PDF with answer key; standalone HTML; plan in the URL; CLI `exam --items`; API `exam`): done. Still to do: `render-pdf` (real PDF file, shuffled versions A/B). `export`: GIFT/Moodle XML, QTI, JSONL. | in progress |
 | M3 | `template-dsl`: restricted YAML tier for no-code authors, compiled to the same definitions and run through the same verify harness. Contribution site / template validator in the browser. | |
-| M4 | Curriculum mapping (CCSS, others) and filters; adaptive practice mode; more locales; ~100 generators. | |
+| M4 | Curriculum mapping and filters (codes such as `CO.MEN.6...` and `US.CCSS...` are already on most generators, but not browsable); adaptive practice mode; more locales; grades 8 and 9 (Algebra I is next); pack discovery instead of static imports; symbolic answer equivalence for expressions (today expressions compare as normalised text). | next: Algebra I |
 
 ## Quality bar for every generator
 
 1. Seeded and deterministic (golden tests).
 2. Answer recomputed by an independent oracle on thousands of seeds per level.
 3. Distractors model real mistakes, are unique and never equal the answer; each error type has a hint.
-4. No degenerate draws (trivial values, zero, equal points, etc.).
+4. No degenerate draws (trivial values, zero, equal points, etc.); a case table can pin how demanding each level is
+   (`rigor`: decimal places reached, share of trivial answers).
 5. Prompts are message keys with at least several phrasings; English has every key; other locales may be partial and fall back to English per key.
 6. A worked solution is included.
+7. Every exercise is opened and answered in a real browser, at every level and answer type, in every language,
+   whenever its output changes.
 
 ## Open questions
 
-- Fluent vs ICU MessageFormat: M0 uses ICU via `intl-messageformat`. Revisit if translators prefer Fluent.
-- Figure spec scope: M0 has a Cartesian plane with lines, segments and points only.
-- How to version `ExerciseInstance` once third parties store instances (currently `schemaVersion: 1`).
+- Fluent vs ICU MessageFormat: ICU via `intl-messageformat` so far. Revisit if translators prefer Fluent.
+- How to version `ExerciseInstance` once third parties store instances (currently `schemaVersion: 2`; the API
+  version is separate and follows semver).
+- When to publish `exammaker` on npm, and under which account.

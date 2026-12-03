@@ -1,7 +1,8 @@
-# ExerciseInstance schema (v2) — reference stub
+# ExerciseInstance schema (v2): reference
 
 Authoritative types: [`packages/core/src/types.ts`](../packages/core/src/types.ts). All fields are plain JSON.
-This page is a stub; a generated JSON Schema is planned for M1.
+This page is a summary; a generated JSON Schema is planned. The API (`exammaker` package) returns these instances
+under `instance`, next to the rendered texts.
 
 | Field | Type | Notes |
 | --- | --- | --- |
@@ -45,7 +46,7 @@ while they stay on that exercise. The other formats have answers of their own:
 type ValueAnswer =
   | { kind: "rational"; value: {num, den}; display; math?; equivalence: "value" | "reduced" | "decimal"; tolerance?; form? }
   | { kind: "keyword";  accepted: string[]; display; displayMessage? }
-  | { kind: "expression"; canonical; display; math?; equivalence: "normalized-string" | "symbolic" }  // symbolic: M1
+  | { kind: "expression"; canonical; display; math?; equivalence: "normalized-string" | "symbolic" }  // symbolic: planned, compared as text today
 type Item = { display; math?; displayMessage? }
 type Answer =
   | ValueAnswer
@@ -68,11 +69,28 @@ without a `displayMessage`. Numbers, fractions and single-letter variables (`x =
 
 ## FigureSpec
 
-`{ kind: "cartesian", viewport, gridStep, alt: MessageRef, elements }` where an element is a `line` (through two
-points, extended to the viewport), a `segment`, or a labelled `point`. `roles` select colours. Rendering is
-`renderSvg(spec, { title })` in `@exammaker/figures`.
+`{ kind: "cartesian" | "plain", viewport, gridStep, alt: MessageRef, elements }`. A `cartesian` figure has a grid,
+axes and tick labels; a `plain` one only its elements, at the same scale on both axes. An element is one of:
+
+| Element | Fields |
+| --- | --- |
+| `line` | `through: [Point, Point]`, extended to the viewport; `dashed?` |
+| `segment` | `from`, `to`; `dashed?` |
+| `point` | `at`, `label?` |
+| `polygon` | `points`, lightly filled (`fill?` opacity); `dashed?` |
+| `arrow` | `from`, `to` (a translation vector) |
+| `arc` | angle mark: `center`, `radius`, `from`, `to` in degrees (a 90° mark is a small square) |
+| `protractor` | `center`, `radius`: a half circle with a degree scale both ways |
+| `text` | `at`, `text` (language-neutral fallback), `message?` (translated label), `size?`, `anchor?`, `bold?` |
+
+Every element takes an optional `role`, which selects its colour. Labels are language-neutral (point names,
+numbers); anything worded goes in `message`, the alt text or the prompt. Rendering is
+`renderSvg(spec, { title, id, t })` in `@exammaker/figures`, where `t` translates messages.
 
 ## Message catalogs
 
-`packs/<pack>/locales/<locale>.json` maps keys to ICU MessageFormat strings. Parameters are passed as strings or
-numbers by the generator and formatted without locale-specific grouping.
+`packs/<pack>/locales/<locale>.json`, plus one file per group of generators in `locales/parts/<part>.<locale>.json`,
+map keys to ICU MessageFormat strings; a key lives in exactly one file per language. Parameters are passed as
+strings or numbers by the generator. Decimals are written with a point and shown with the reader's separator
+(`3,5` in Spanish); lists that may hold decimals are separated by `"; "`. English must have every key; another
+language may lack some, which then show in English.

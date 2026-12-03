@@ -157,6 +157,7 @@ if (browserDir) {
     await page.goto(`${origin}${base}`);
     await page.waitForFunction(() => document.querySelector("#out b") !== null, undefined, { timeout: 30_000 });
     check((await page.textContent("#version"))?.includes(source.VERSION) ?? false, "the example page shows the version");
+    for (const id of ["#generator", "#level", "#format", "#locale"]) check((await page.inputValue(id)) !== "", `the example page has a value selected in ${id}`);
     await page.selectOption("#locale", "es");
     await page.waitForFunction(() => document.querySelector("#generator option")?.textContent !== null && document.querySelector("#json")?.textContent?.includes('"locale": "es"'), undefined, { timeout: 30_000 });
     // The module, imported by URL, gives what Node gives.

@@ -5,9 +5,10 @@ options give the same exercise on any machine), **verified** (each generator's a
 independent checker over thousands of seeds before release) and **localised** (English and Spanish today). It runs
 offline in Node and in the browser: no server, no network calls, no dependencies.
 
-132 exercise generators: integers, fractions, decimals, rationals, percent and proportion, measurement, geometry
-(with figures), statistics, probability, combinatorics, sets and numeration. Each has 1 to 5 difficulty levels and
-up to six answer types: multiple choice, typed answer, true or false, multi-select, ordering and matching.
+132 exercise generators in 14 areas: numeral systems, sets, integers, rational numbers, fractions, decimals,
+sequences, algebra, proportionality, measurement, geometry (with figures), statistics, probability and
+combinatorics. Each has 1 to 5 difficulty levels and up to six answer types: multiple choice, typed answer, true or
+false, multi-select, ordering and matching.
 
 ```sh
 npm install exammaker
@@ -36,7 +37,7 @@ const x = exam({
   locale: "es",
   title: "Parcial 1",
 });
-x.key;   // ["29/24", "5/4", ..., "b", "d"]
+x.key;   // ["−18/35", "1/30", "21/20", "7/24", "16/55", "b", "c"]
 x.html;  // standalone page: print it or save it as PDF from a browser
 ```
 

@@ -73,7 +73,7 @@ export function checkAnswer(answer: ValueAnswer | Extract<Answer, { kind: "multi
     case "keyword":
       return { correct: answer.accepted.some((k) => normText(k) === normText(response)) };
     case "expression":
-      // M0: normalised string comparison only. Symbolic equivalence is planned for M1.
+      // Normalised string comparison only; symbolic equivalence is planned (docs/plan.md, M4).
       return { correct: normText(answer.canonical) === normText(response) };
     case "multi": {
       const lines = response.split(/[;\n]/).map((s) => s.trim());

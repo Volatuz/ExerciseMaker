@@ -1,18 +1,23 @@
 # Web app: hosting, previews and browser checks
 
 The web app (`packages/render-web`) is a static site: HTML, JS, CSS and the bundled KaTeX fonts. It runs entirely
-in the browser, so it needs no server and makes no network calls (no CDN, no API). GitHub Pages hosts it.
+in the browser, so it needs no server and makes no network calls (no CDN, no remote API). GitHub Pages hosts it,
+together with the API module (`packages/api`, see the README) under `api/v1/`.
 
 | What | Where |
 | --- | --- |
 | Public site (latest `main`) | `https://<owner>.github.io/<repo>/` |
 | Preview of a pull request | `https://<owner>.github.io/<repo>/pr-preview/pr-<N>/` |
 | Browser-check report with screenshots | `checks/` under either of the above |
+| API module, its types and a live example | `api/v1/` under either of the above (`exammaker.js`, `exammaker.d.ts`, `index.html`) |
 
 The workflow is `.github/workflows/web.yml`:
 
-1. **build**: `pnpm web:build`, then `pnpm e2e` (below) on the exercises that changed since the base commit. If any check fails nothing is published; the report is still
-   attached to the run as the `browser-checks` artifact and summarised on the run page.
+1. **build**: `pnpm web:build`, then `pnpm e2e` (below) on the exercises that changed since the base commit; then
+   `pnpm api:build` and `pnpm api:site api-site`, and `pnpm api:check --browser api-site`, which loads the example
+   page and imports the module in Chromium, offline, and compares its results with Node's. If any check fails
+   nothing is published; the report is still attached to the run as the `browser-checks` artifact and summarised
+   on the run page.
 2. **deploy** (push to `main`): publishes the site to the root of the `gh-pages` branch, keeping `pr-preview/`.
 3. **preview** (pull request from this repository): publishes it to `pr-preview/pr-<N>/` and keeps one comment on
    the PR with both links up to date. Closing the PR removes the preview. PRs from forks get the checks but no
@@ -56,8 +61,8 @@ it again. `scripts/changed-generators.mjs --base <ref>` decides, and `pnpm e2e -
 - Exercises whose fingerprint differs from the base, or that are new, are checked. The rest are listed in the
   report as not re-checked.
 - **Everything** is checked when the base is unknown (first push, manual run), when code every exercise runs
-  through changed (`packages/` except the CLI, `packages/verify` and tests; `scripts/`; package and lock files;
-  this workflow), or when the pickers' tree or labels changed. Adding or renaming an exercise's name in
+  through changed (`packages/` except the CLI, the API package, `packages/verify` and tests; `scripts/` except the
+  API check; package and lock files; this workflow), or when the pickers' tree or labels changed. Adding or renaming an exercise's name in
   `packages/render-web/locales` only checks that exercise.
 
 Pull requests compare with their base commit, pushes to `main` with the previous tip of `main`, and a manual
@@ -67,3 +72,31 @@ run (Actions > Web app > Run workflow) checks every exercise. Locally, for examp
 node scripts/changed-generators.mjs --base origin/main --out e2e-scope.json
 corepack pnpm e2e --scope e2e-scope.json
 ```
+
+## The API package (`exammaker`)
+
+`packages/api` builds the public library: `pnpm api:build` writes `packages/api/dist/` (`exammaker.js`, one
+minified ES module with every generator, catalog and renderer inlined; its source map; `exammaker.d.ts`, the types
+with the workspace packages' types inlined). The CI workflow (`ci.yml`) runs `pnpm api:check --pack` on Node 20 and
+22: the bundle must answer a sample of calls (every generator, both languages, an exam) exactly as the source does,
+and the packed tarball must hold only the expected files, install into an empty folder, and work from JavaScript
+and from strict TypeScript. The web workflow then serves the same `dist/` files under `api/v1/` (above).
+
+`/api/v1/` follows `main`: it always holds the newest 1.x build. A future 2.x would be served under `/api/v2/`, and
+`/api/v1/` frozen at the last 1.x, so pages that import v1 keep working.
+
+### Publishing the npm package
+
+Not done yet; it needs an npm account that owns the name `exammaker` (free at the time of writing). To release:
+
+1. Set the new version in `packages/api/package.json` and `VERSION` in `packages/api/src/index.ts` (the build
+   refuses a mismatch). Patch for fixes, minor for new generators, levels, formats, fields or languages, major for
+   anything that breaks callers (and then a new `/api/vN/`).
+2. `pnpm install && pnpm test && pnpm api:build && pnpm api:check --pack`.
+3. `cd packages/api && pnpm publish --access public` (after `npm login`). Use pnpm rather than npm so that the
+   `workspace:` versions of its development dependencies are rewritten; `prepack` rebuilds `dist/` first.
+4. Tag the commit `api-v<version>` and note in the release what changed, in particular any level whose exercises
+   changed for the same seed.
+
+After publishing, CDNs that mirror npm also serve pinned versions, e.g.
+`https://cdn.jsdelivr.net/npm/exammaker@1.0.0/dist/exammaker.js`.
