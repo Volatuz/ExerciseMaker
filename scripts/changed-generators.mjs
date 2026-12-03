@@ -5,7 +5,7 @@
 // Every exercise is checked when:
 //   - there is no usable base commit (first push, manual run, shallow clone);
 //   - code the browser runs for every exercise changed: the app and the packages it uses (packages/, except
-//     the CLI, the test tooling and test folders), scripts/, the workspace and lock files, or the web workflow
+//     the CLI, the API package, the test tooling and test folders), scripts/ (except the API check), the workspace and lock files, or the web workflow
 //     (a change to the app's texts that only adds or renames exercise names checks just those exercises);
 //   - the picker tree or its labels changed, except when it only gained exercises: new ones added at the end of a
 //     subtopic, or new subtopics or areas, with every existing entry keeping its place and its labels. Then only
@@ -41,8 +41,9 @@ const tryGit = (...args) => {
 /** Files the browser runs for every exercise, so a change to one of them re-checks everything. */
 export function isShared(file) {
   if (/(^|\/)test\//.test(file)) return false;
-  if (file.startsWith("packages/")) return !/^packages\/(cli|verify)\//.test(file);
-  if (file.startsWith("scripts/")) return true;
+  // The CLI, the API package and the test tooling are not part of the web app.
+  if (file.startsWith("packages/")) return !/^packages\/(cli|verify|api)\//.test(file);
+  if (file.startsWith("scripts/")) return file !== "scripts/api-check.ts";
   if (/^packs\/[^/]+\/package\.json$/.test(file)) return true;
   return ["package.json", "pnpm-lock.yaml", "pnpm-workspace.yaml", "tsconfig.json", ".github/workflows/web.yml"].includes(file);
 }

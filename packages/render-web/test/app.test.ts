@@ -175,7 +175,7 @@ describe("localised option text", () => {
 });
 
 describe("decimal comma", () => {
-  // A stand-in generator with decimal answers (none of the M0 generators produce decimals).
+  // A stand-in generator with decimal answers, independent of the pack.
   const decimals = defineExercise({
     id: "test.decimals",
     topic: "test",

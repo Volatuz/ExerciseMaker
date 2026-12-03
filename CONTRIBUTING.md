@@ -83,12 +83,26 @@ be partial: any key a language lacks is shown in English, and the web app shows 
 To start a language, create `<locale>.json` next to each `en.json` (and `<part>.<locale>.json` next to each
 `<part>.en.json` in `packs/math-basics/locales/parts/`) in `packs/<pack>/locales/`, `packages/render-web/locales/`
 and `packages/cli/locales/`. Translate as many values as you like (keep `{placeholders}` exactly), and register
-the files (the pack's `src/locales.ts`, `packages/render-web/src/locales.ts`, `packages/cli/src/text.ts`). Add its name as `ui.locale.<locale>` in the web `en.json`. Use natural phrasing, not
-word-for-word.
+the files (the pack's `src/locales.ts`, `packages/render-web/src/locales.ts`, `packages/cli/src/text.ts`). Add its
+name as `ui.locale.<locale>` in the web `en.json`. The API (`packages/api`) offers every language those files
+register, with no change of its own. Use natural phrasing, not word-for-word.
 
 - `pnpm test` checks what you translated: only English keys, the same `{placeholders}`, valid ICU syntax.
 - `pnpm i18n:coverage` shows each language's progress; `pnpm i18n:coverage --missing <locale>` lists what is
   left. CI adds the same table to each run's summary.
+
+## Change the API
+
+`packages/api` is the public `exammaker` package (see the README). Its functions and fields are a promise to
+other people's code: within a major version, add options and fields but do not rename or remove them, and keep
+existing levels producing the same exercises. A new generator, level, answer type or language needs no API change;
+it appears in `list()` by itself.
+
+- `pnpm test` runs `packages/api/test`: every generator in every answer type and language goes through the API.
+- `pnpm api:build && pnpm api:check --pack` builds the bundle, checks it gives exactly what the source gives, packs
+  it and uses it from a clean install. CI also checks the website copy in a browser.
+- A release changes `version` in `packages/api/package.json` and `VERSION` in `packages/api/src/index.ts` together
+  (the build fails if they differ); see [docs/deploy.md](docs/deploy.md#publishing-the-npm-package).
 
 ## Licensing and conduct
 

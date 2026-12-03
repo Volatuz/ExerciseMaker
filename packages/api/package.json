@@ -1,0 +1,45 @@
+{
+  "name": "exammaker",
+  "version": "1.0.0",
+  "description": "Seeded, verified, localisable math exercises and exams (grades 6 to 9, English and Spanish). Runs offline in Node and the browser.",
+  "type": "module",
+  "license": "MIT AND CC-BY-SA-4.0",
+  "homepage": "https://volatuz.github.io/ExerciseMaker/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Volatuz/ExerciseMaker.git",
+    "directory": "packages/api"
+  },
+  "bugs": "https://github.com/Volatuz/ExerciseMaker/issues",
+  "keywords": ["math", "exercises", "exam", "worksheet", "generator", "education", "quiz", "i18n"],
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/exammaker.d.ts",
+      "import": "./dist/exammaker.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "module": "./dist/exammaker.js",
+  "types": "./dist/exammaker.d.ts",
+  "files": ["dist", "LICENSE", "LICENSE-CONTENT.md"],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "node scripts/build.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@exammaker/core": "workspace:*",
+    "@exammaker/figures": "workspace:*",
+    "@exammaker/i18n": "workspace:*",
+    "@exammaker/pack-math-basics": "workspace:*",
+    "@exammaker/render-web": "workspace:*",
+    "esbuild": "0.21.5",
+    "dts-bundle-generator": "9.5.1"
+  }
+}

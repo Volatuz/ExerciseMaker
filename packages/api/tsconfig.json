@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "types": [],
+    "paths": {
+      "@exammaker/core": ["../core/src/index.ts"],
+      "@exammaker/figures": ["../figures/src/index.ts"],
+      "@exammaker/i18n": ["../i18n/src/index.ts"],
+      "@exammaker/render-web": ["../render-web/src/index.ts"],
+      "@exammaker/pack-math-basics": ["../../packs/math-basics/src/index.ts"]
+    }
+  },
+  "include": ["src"]
+}
