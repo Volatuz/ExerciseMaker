@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ExamMaker API v1</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1a1a1a;--muted:#5b5b5b;--line:#d9d9d9;--code:#f4f4f4;--accent:#1f5fbf}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--fg:#ececec;--muted:#a8a8a8;--line:#3a3a3a;--code:#1f1f1f;--accent:#7fb0ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:52rem;margin:0 auto;padding:1.5rem 16px 3rem}
+h1{font-size:1.6rem;margin:0 0 .25rem}h2{font-size:1.15rem;margin:2rem 0 .5rem}
+p{margin:.5rem 0}a{color:var(--accent)}
+.muted{color:var(--muted)}
+pre,code{font:13px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--code);border-radius:6px}
+code{padding:.1em .3em}pre{padding:.75rem;overflow-x:auto;margin:.5rem 0}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.5rem;align-items:end}
+label{display:flex;flex-direction:column;font-size:.85rem;color:var(--muted);gap:.2rem;min-width:0}
+label.wide{grid-column:1/-1}
+select,input,button{font:inherit;padding:.4rem .5rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);min-width:0;width:100%}
+button{background:var(--accent);color:var(--bg);border-color:var(--accent);cursor:pointer;font-weight:600}
+#out{border:1px solid var(--line);border-radius:8px;padding:1rem;margin-top:1rem}
+#out .figure svg{max-width:16rem;height:auto}
+#out ol{padding-left:1.5rem}
+.error{color:#c62828}
+</style>
+</head>
+<body>
+<main>
+<h1>ExamMaker API v1</h1>
+<p class="muted">Math exercises and exams generated in your own code: seeded, verified and in English or Spanish. This page is a live example; it runs entirely in your browser.</p>
+
+<h2>Use it from a web page</h2>
+<pre><code>&lt;script type="module"&gt;
+  import { list, generate, exam } from "https://volatuz.github.io/ExerciseMaker/api/v1/exammaker.js";
+  const [exercise] = generate({ generator: "fractions.add-subtract", level: 2, locale: "es", seed: 7 });
+  console.log(exercise.prompt, exercise.math, exercise.answer.text);
+&lt;/script&gt;</code></pre>
+<p>Types: <a href="exammaker.d.ts">exammaker.d.ts</a>. In Node or a bundler, install the <code>exammaker</code> package from npm instead. Documentation: <a href="https://github.com/Volatuz/ExerciseMaker#use-it-from-code-the-api">README</a>.</p>
+
+<h2>Try it</h2>
+<form id="form">
+  <label class="wide">Exercise <select id="generator"></select></label>
+  <label>Level <select id="level"></select></label>
+  <label>Answer type <select id="format"></select></label>
+  <label>Language <select id="locale"></select></label>
+  <label>Seed <input id="seed" value="1" maxlength="64"></label>
+  <label>How many <input id="count" type="number" min="1" max="50" value="1"></label>
+  <button type="submit">Generate</button>
+</form>
+<div id="out" aria-live="polite"><p class="muted">Loading…</p></div>
+<pre id="call"></pre>
+<details><summary>JSON returned</summary><pre id="json"></pre></details>
+<p class="muted" id="version"></p>
+</main>
+<script type="module">
+import { VERSION, generate, list, locales } from "./exammaker.js";
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const opt = (value, text) => `<option value="${esc(value)}">${esc(text)}</option>`;
+
+$("version").textContent = `exammaker ${VERSION}`;
+$("locale").innerHTML = locales().map((l) => opt(l, l)).join("");
+
+let infos = [];
+function fillGenerators() {
+  const keep = $("generator").value;
+  infos = list({ locale: $("locale").value });
+  const areas = [...new Set(infos.map((g) => g.area.name))];
+  $("generator").innerHTML = areas
+    .map((a) => `<optgroup label="${esc(a)}">${infos.filter((g) => g.area.name === a).map((g) => opt(g.id, `${g.subtopic.name} · ${g.name}`)).join("")}</optgroup>`)
+    .join("");
+  if (keep && infos.some((g) => g.id === keep)) $("generator").value = keep;
+  fillLevels();
+}
+function fillLevels(keepFormat = true) {
+  const g = infos.find((x) => x.id === $("generator").value);
+  if (!g) return;
+  const level = $("level").value;
+  const format = $("format").value;
+  $("level").innerHTML = g.levelNames.map((n, i) => opt(i, `${i} · ${n}`)).join("");
+  $("format").innerHTML = g.formats.map((f, i) => opt(f, g.formatNames[i])).join("");
+  if (Number(level) < g.levels) $("level").value = level;
+  if (keepFormat && g.formats.includes(format)) $("format").value = format;
+}
+
+function show(e) {
+  const item = (x) => esc(x.text) + (x.math ? ` <code>${esc(x.math)}</code>` : "");
+  const parts = [`<p><b>${esc(e.prompt)}</b></p>`];
+  if (e.math) parts.push(`<p><code>${esc(e.math)}</code></p>`);
+  if (e.figure) parts.push(`<div class="figure">${e.figure.svg}</div>`);
+  parts.push(`<p class="muted">${esc(e.directive)}</p>`);
+  if (e.options) parts.push(`<ol type="a">${e.options.map((o) => `<li>${item(o)}</li>`).join("")}</ol>`);
+  if (e.claim) parts.push(`<p>${item(e.claim)}</p>`);
+  if (e.items) parts.push(`<ol type="a">${e.items.map((o) => `<li>${item(o)}</li>`).join("")}</ol>`);
+  if (e.left) parts.push(`<p>${e.left.map((o, i) => `${i + 1}. ${item(o)}`).join(" · ")}</p><p>${e.right.map((o, i) => `${String.fromCharCode(97 + i)}) ${item(o)}`).join(" · ")}</p>`);
+  parts.push(`<p><b>✓</b> ${esc(e.answer.text)} <span class="muted">(${esc(e.answer.key)})</span></p>`);
+  parts.push(`<ol>${e.steps.map((s) => `<li>${item(s)}</li>`).join("")}</ol>`);
+  return parts.join("");
+}
+
+function run(ev) {
+  ev?.preventDefault();
+  const options = { generator: $("generator").value, level: Number($("level").value), format: $("format").value, locale: $("locale").value, seed: $("seed").value, count: Number($("count").value) };
+  $("call").textContent = `generate(${JSON.stringify(options, null, 1).replace(/\n\s*/g, " ")})`;
+  try {
+    const result = generate(options);
+    $("out").innerHTML = result.map(show).join("<hr>");
+    $("json").textContent = JSON.stringify(result, (k, v) => (k === "svg" ? `${v.slice(0, 60)}…` : v), 2);
+  } catch (err) {
+    $("out").innerHTML = `<p class="error">${esc(err.message)}</p>`;
+    $("json").textContent = "";
+  }
+}
+
+$("locale").addEventListener("change", () => { fillGenerators(); run(); });
+$("generator").addEventListener("change", () => { fillLevels(false); run(); });
+$("form").addEventListener("submit", run);
+fillGenerators();
+run();
+</script>
+</body>
+</html>

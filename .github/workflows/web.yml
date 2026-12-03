@@ -3,7 +3,8 @@ name: Web app
 # Builds the static web app, checks it in a real browser, and publishes it on GitHub Pages:
 #   - push to main  -> https://<owner>.github.io/<repo>/          (the public site)
 #   - pull request  -> https://<owner>.github.io/<repo>/pr-preview/pr-<N>/   (removed when the PR closes)
-# Each published copy has a browser-check report with screenshots under checks/.
+# Each published copy has a browser-check report with screenshots under checks/, and the API module (the npm
+# package's exammaker.js, its types and an example page) under api/v1/.
 # Pages must serve the gh-pages branch (Settings > Pages > Deploy from a branch > gh-pages, / (root)).
 # See docs/deploy.md.
 
@@ -43,6 +44,12 @@ jobs:
         run: node scripts/changed-generators.mjs ${BASE:+--base "$BASE"} --out e2e-scope.json
       - name: Browser checks and screenshots
         run: pnpm e2e --scope e2e-scope.json
+      - name: Build the API module (served under api/v1/)
+        run: |
+          pnpm api:build
+          pnpm api:site api-site
+      - name: Check the API module and its example page in the browser
+        run: pnpm api:check --browser api-site
       - name: Job summary
         if: always()
         run: cat e2e-results/summary.md >> "$GITHUB_STEP_SUMMARY" || echo "No browser-check summary (the build failed first)." >> "$GITHUB_STEP_SUMMARY"
@@ -57,6 +64,8 @@ jobs:
           mkdir site
           cp -r packages/render-web/dist/. site/
           cp -r e2e-results site/checks
+          mkdir -p site/api
+          cp -r api-site site/api/v1
           # Serve files as they are (no Jekyll processing on GitHub Pages).
           touch site/.nojekyll
       - uses: actions/upload-artifact@v4
@@ -94,6 +103,7 @@ jobs:
             echo "### Published"
             echo "- App: $url"
             echo "- Browser checks: ${url}checks/"
+            echo "- API module and example: ${url}api/v1/"
             echo "GitHub Pages usually takes about a minute to show a new version."
           } >> "$GITHUB_STEP_SUMMARY"
 
@@ -137,6 +147,7 @@ jobs:
             **Web preview** for ${{ github.event.pull_request.head.sha }}
             - App: ${{ steps.links.outputs.url }}
             - Browser checks and screenshots: ${{ steps.links.outputs.url }}checks/
+            - API module and example: ${{ steps.links.outputs.url }}api/v1/
 
             Updated on every push; removed when this PR closes. GitHub Pages can take about a minute to catch up.
 
