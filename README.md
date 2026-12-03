@@ -42,8 +42,7 @@ get it; both are the same file and behave identically (CI checks it).
 npm install exammaker
 ```
 
-> The package is ready but **not published on npm yet**. Until it is, use option 2, or build it from this
-> repository (`pnpm install && pnpm api:build`) and install the folder: `npm install <path-to-repo>/packages/api`.
+On npm: <https://www.npmjs.com/package/exammaker>.
 
 ```js
 import { list, generate, exam } from "exammaker";

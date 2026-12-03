@@ -22,7 +22,7 @@ Goal: an open, verifiable, localisable exercise and exam generator with a large 
 | --- | --- | --- |
 | M0 | pnpm monorepo, `core`, `i18n`, `figures`, `verify`, CLI, 3 generators (combinations, linear equations, slope with figure), CI, docs | done |
 | M1 | Library of generators across arithmetic, algebra, geometry and statistics (132 today, covering the grade 6 and 7 syllabus). `render-web` static app: pick topics in an Area › Topic › Exercise tree, generate, answer, hints and worked solutions. KaTeX bundled instead of CDN. Six answer types and 1 to 5 levels per exercise. Published on GitHub Pages with browser checks and PR previews. | done |
-| M1.5 | Public API: `exammaker` package (`list`, `generate`, `exam`, every text rendered in the requested language), one bundled ES module with types, the same file under `/api/v1/` on the website, checked in Node, in Chromium and from a packed install. | done; npm publication pending |
+| M1.5 | Public API: `exammaker` package (`list`, `generate`, `exam`, every text rendered in the requested language), one bundled ES module with types, the same file under `/api/v1/` on the website, checked in Node, in Chromium and from a packed install. | done (npm 1.0.0, 2026-12-03) |
 | M2 | Exam builder in the web app (rows of exercise, level, answer type and count; print / Save as PDF with answer key; standalone HTML; plan in the URL; CLI `exam --items`; API `exam`): done. Still to do: `render-pdf` (real PDF file, shuffled versions A/B). `export`: GIFT/Moodle XML, QTI, JSONL. | in progress |
 | M3 | `template-dsl`: restricted YAML tier for no-code authors, compiled to the same definitions and run through the same verify harness. Contribution site / template validator in the browser. | |
 | M4 | Curriculum mapping and filters (codes such as `CO.MEN.6...` and `US.CCSS...` are already on most generators, but not browsable); adaptive practice mode; more locales; grades 8 and 9 (Algebra I is next); pack discovery instead of static imports; symbolic answer equivalence for expressions (today expressions compare as normalised text). | next: Algebra I |
@@ -44,4 +44,3 @@ Goal: an open, verifiable, localisable exercise and exam generator with a large 
 - Fluent vs ICU MessageFormat: ICU via `intl-messageformat` so far. Revisit if translators prefer Fluent.
 - How to version `ExerciseInstance` once third parties store instances (currently `schemaVersion: 2`; the API
   version is separate and follows semver).
-- When to publish `exammaker` on npm, and under which account.
