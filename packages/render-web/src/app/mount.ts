@@ -1,4 +1,5 @@
-import { generate, levelsOf, localizeLatexDecimals, messageRefs } from "@exammaker/core";
+import { generate, levelsOf, localizeLatexDecimals, messageRefs, stageOf } from "@exammaker/core";
+import { frameworkLabelKey, gradeLabelKey, stageLabelKey } from "@exammaker/curriculum";
 import type { ExerciseDefinition, ExerciseInstance, Item, MessageRef, TaxonomyArea } from "@exammaker/core";
 import { renderSvg } from "@exammaker/figures";
 import type { Catalog } from "@exammaker/i18n";
@@ -24,6 +25,7 @@ import { areaLabelKey, browseTree, firstGenerator, locate, subtopicLabelKey } fr
 import { downloadFile, el } from "./dom.js";
 import { DEFAULT_PICK_COUNT, examView, type ExamPick } from "./exam-view.js";
 import { emptyPlan, type ExamPlan } from "../exam-plan.js";
+import { changeFilter, filterIds, firstLevelAt, gradeOptions, gradeValue, isFiltering, NO_FILTER, parseGradeValue, stageOptions, type ExerciseFilter } from "../filters.js";
 
 export type View = "practice" | "exam";
 
@@ -87,6 +89,14 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, 
     return catalog.has(key, state.locale) || catalog.has(key) ? t(key) : def.description;
   };
   const tree = browseTree(deps.taxonomy ?? [], deps.generators.map((g) => g.id));
+  // Stage and grade filters narrow what the pickers browse (pickTree); they are not part of the link.
+  let filter: ExerciseFilter = NO_FILTER;
+  let pickTree = tree;
+  const stagesOffered = stageOptions(deps.generators);
+  const gradesOffered = gradeOptions(deps.generators);
+  const applyFilter = () => {
+    pickTree = isFiltering(filter) ? browseTree(deps.taxonomy ?? [], filterIds(deps.generators, filter)) : tree;
+  };
   const label = (key: string, fallback: string) => (catalog.has(key, state.locale) || catalog.has(key) ? t(key) : fallback);
   const mathOrText = (text: string, latex?: string): Node => {
     if (latex === undefined) return document.createTextNode(text);
@@ -124,14 +134,20 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, 
   function render() {
     document.documentElement.lang = state.locale;
     root.dataset.view = view;
+    // An exercise opened from a link may be one the filters hide: show everything again rather than hide it.
+    if (view === "practice" && isFiltering(filter) && !locate(pickTree, state.generator)) {
+      filter = NO_FILTER;
+      applyFilter();
+    }
     if (view === "practice") {
       document.title = t("ui.title");
-      root.replaceChildren(header(), viewSwitch(), controls(), exercise());
+      root.replaceChildren(header(), viewSwitch(), filters(), controls(), exercise());
       return;
     }
     const exam = examView({
       generators: deps.generators,
       tree,
+      pickTree,
       catalog,
       locale: state.locale,
       renderMath: deps.renderMath,
@@ -153,7 +169,69 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, 
       },
       label,
     });
-    root.replaceChildren(header(), viewSwitch(), ...exam);
+    root.replaceChildren(header(), viewSwitch(), filters(), ...exam);
+  }
+
+  /**
+   * Stage and curriculum-grade filters, above the pickers of both views. A change moves the pickers to the first
+   * exercise left (practice: at its first level of the chosen stage) when the current one is filtered out.
+   */
+  function filters(): HTMLElement {
+    const stageSel = el(
+      "select",
+      { id: "stage-filter", name: "stage" },
+      el("option", { value: "" }, t("ui.filter.stage.all")),
+      ...stagesOffered.map((s) => el("option", { value: s }, label(stageLabelKey(s), s))),
+    );
+    stageSel.value = filter.stage ?? "";
+    const gradeSel = el(
+      "select",
+      { id: "grade-filter", name: "grade" },
+      el("option", { value: "" }, t("ui.filter.grade.all")),
+      // Each option names its framework too, so the closed select is unambiguous ("Colombia (...) · Grade 6").
+      ...gradesOffered.map((f) => {
+        const fw = label(frameworkLabelKey(f.framework), f.framework);
+        return el("optgroup", { label: fw }, ...f.grades.map((g) => el("option", { value: gradeValue({ framework: f.framework, grade: g }) }, `${fw} · ${label(gradeLabelKey(f.framework, g), g)}`)));
+      }),
+    );
+    gradeSel.value = filter.grade ? gradeValue(filter.grade) : "";
+    /** The first exercise the filters leave, at its first level of the chosen stage. */
+    const firstLeft = (): { generator: string; level: number } | null => {
+      const id = firstGenerator(pickTree, pickTree[0]?.id ?? "");
+      const def = id ? defOf(id) : undefined;
+      return def ? { generator: def.id, level: (filter.stage ? firstLevelAt(def, filter.stage) : null) ?? 0 } : null;
+    };
+    const change = (part: Partial<ExerciseFilter>) => {
+      filter = changeFilter(deps.generators, filter, part);
+      applyFilter();
+      if (view === "practice") {
+        const def = defOf(state.generator);
+        if (!locate(pickTree, state.generator)) {
+          const first = firstLeft();
+          const next = first ? defOf(first.generator) : undefined;
+          if (first && next) return setState({ ...state, generator: next.id, ...fitToGenerator(next, first.level, null), seed: typedSeed() });
+        } else if (def && filter.stage && stageOf(def, state.level) !== filter.stage) {
+          // The same exercise, moved to its first level at the chosen stage.
+          return setState({ ...state, level: firstLevelAt(def, filter.stage) ?? state.level, seed: typedSeed() });
+        }
+      } else if (!locate(pickTree, pick.generator)) {
+        const first = firstLeft();
+        const def = first ? defOf(first.generator) : undefined;
+        if (first && def) Object.assign(pick, { generator: def.id, ...fitToGenerator(def, first.level, null) });
+      }
+      rerender();
+    };
+    // rerender() gives focus back to the select that changed (it has an id).
+    stageSel.addEventListener("change", () => change({ stage: (stageSel.value || null) as ExerciseFilter["stage"] }));
+    gradeSel.addEventListener("change", () => change({ grade: parseGradeValue(gradeSel.value) }));
+    const box = el(
+      "div",
+      { class: "filters", role: "group", "aria-label": t("ui.filters") },
+      el("div", { class: "field" }, el("label", { for: "stage-filter" }, t("ui.filter.stage")), stageSel),
+      el("div", { class: "field" }, el("label", { for: "grade-filter" }, t("ui.filter.grade")), gradeSel),
+    );
+    if (isFiltering(filter)) box.append(el("p", { class: "filter-count", role: "status" }, t("ui.filter.count", { n: filterIds(deps.generators, filter).length })));
+    return box;
   }
 
   function viewSwitch(): HTMLElement {
@@ -199,10 +277,10 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, 
 
   function controls(): HTMLElement {
     // Cascading pickers derived from the current generator: Area > Subtopic > Exercise.
-    const here = locate(tree, state.generator) ?? { area: tree[0]?.id ?? "", subtopic: tree[0]?.subtopics[0]?.id ?? "" };
-    const area = tree.find((a) => a.id === here.area);
+    const here = locate(pickTree, state.generator) ?? { area: pickTree[0]?.id ?? "", subtopic: pickTree[0]?.subtopics[0]?.id ?? "" };
+    const area = pickTree.find((a) => a.id === here.area);
     const sub = area?.subtopics.find((s) => s.id === here.subtopic);
-    const areaSel = el("select", { id: "area", name: "area" }, ...tree.map((a) => el("option", { value: a.id }, label(areaLabelKey(a.id), a.id))));
+    const areaSel = el("select", { id: "area", name: "area" }, ...pickTree.map((a) => el("option", { value: a.id }, label(areaLabelKey(a.id), a.id))));
     areaSel.value = here.area;
     const subSel = el("select", { id: "subtopic", name: "subtopic" }, ...(area?.subtopics ?? []).map((s) => el("option", { value: s.id }, label(subtopicLabelKey(here.area, s.id), s.id))));
     subSel.value = here.subtopic;
@@ -272,8 +350,8 @@ export function mount(root: HTMLElement, deps: AppDeps, initial: PracticeState, 
     const jump = (id: string | null) => {
       if (id !== null) setState(fitted(id, typedSeed()));
     };
-    areaSel.addEventListener("change", () => jump(firstGenerator(tree, areaSel.value)));
-    subSel.addEventListener("change", () => jump(firstGenerator(tree, areaSel.value, subSel.value)));
+    areaSel.addEventListener("change", () => jump(firstGenerator(pickTree, areaSel.value)));
+    subSel.addEventListener("change", () => jump(firstGenerator(pickTree, areaSel.value, subSel.value)));
     form.querySelector("button.next")!.addEventListener("click", () => {
       const s = read();
       if (!s) return;

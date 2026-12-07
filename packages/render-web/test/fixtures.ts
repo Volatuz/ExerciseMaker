@@ -12,4 +12,4 @@ export const TWO_LEVEL_ID = "statistics.mean-median-mode";
 
 const CUT: Record<string, LevelCount> = { [SINGLE_LEVEL_ID]: 1, [TWO_LEVEL_ID]: 2 };
 
-export const generators: ExerciseDefinition[] = packGenerators.map((g) => (CUT[g.id] ? { ...g, levels: CUT[g.id]! } : g));
+export const generators: ExerciseDefinition[] = packGenerators.map((g) => (CUT[g.id] ? { ...g, levels: CUT[g.id]!, levelInfo: g.levelInfo?.slice(0, CUT[g.id]) } : g));

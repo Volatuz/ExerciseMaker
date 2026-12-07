@@ -34,7 +34,14 @@ Work in a pack, for example `packs/math-basics`. Read `packs/math-basics/src/slo
    Keep numbers language-neutral: write decimals with a point (`3.5`); renderers show `3,5` in Spanish. Separate
    lists that can contain decimals with `"; "`, not `", "`. An answer or option that is a word (for example
    "undefined") needs a `displayMessage` key; the test suite rejects untranslatable words.
-4. **Register** the generator in the pack's `src/index.ts` and place it in `src/taxonomy.ts`.
+4. **Register** the generator in the pack's `src/index.ts`, place it in `src/taxonomy.ts`, and add a line to
+   `src/classification.ts`: the skills it practises (ids from `packages/curriculum/skills/math.json`, main skill
+   first; add a skill there, with its name in `packages/curriculum/locales/*.json`, if none fits) and the stage of
+   each level (P primary, L lower secondary, U upper secondary: where that level's content is typically taught).
+   If a curriculum framework lists the topic, add the generator under that grade and code in
+   `packages/curriculum/frameworks/`, and give a new generator the same codes in `curriculum`. (To map an existing
+   generator to another country, change only the framework file: `curriculum` is copied into every instance, so
+   changing it changes published exercises.)
 5. **Write an independent oracle** in `packs/<pack>/test/oracles/`: code that recomputes the answer from
    `instance.params` with a *different method* (brute force, a parser, substitution, exact rationals in
    `oracles/exact.ts`). The generator must never vouch for itself.
@@ -64,8 +71,9 @@ already checked and did not change are not checked again.
 - Same seed gives the same exercise.
 - Every prompt, hint and solution step is a message key present in `en`.
 - The first level is approachable and each level is a real step up. Say how in `description`.
-- The hardest level matches what grades 6 to 9 actually work with: decimals reach ten-thousandths and millionths,
-  not just thousandths. With five levels the app calls them Very easy, Easy, Medium, Hard and Very hard.
+- Each level matches the stage it declares in `src/classification.ts`. In `math-basics` the hardest level matches
+  what grades 6 to 9 actually work with: decimals reach ten-thousandths and millionths, not just thousandths. With
+  five levels the app calls them Very easy, Easy, Medium, Hard and Very hard.
 
 ## Coming later: no-code YAML tier
 
@@ -81,9 +89,10 @@ English (`en.json`) is the source text and must always be complete. Every other 
 be partial: any key a language lacks is shown in English, and the web app shows a short note on that exercise.
 
 To start a language, create `<locale>.json` next to each `en.json` (and `<part>.<locale>.json` next to each
-`<part>.en.json` in `packs/math-basics/locales/parts/`) in `packs/<pack>/locales/`, `packages/render-web/locales/`
-and `packages/cli/locales/`. Translate as many values as you like (keep `{placeholders}` exactly), and register
-the files (the pack's `src/locales.ts`, `packages/render-web/src/locales.ts`, `packages/cli/src/text.ts`). Add its
+`<part>.en.json` in `packs/math-basics/locales/parts/`) in `packs/<pack>/locales/`, `packages/render-web/locales/`,
+`packages/curriculum/locales/` and `packages/cli/locales/`. Translate as many values as you like (keep
+`{placeholders}` exactly), and register the files (the pack's `src/locales.ts`, `packages/render-web/src/locales.ts`, `packages/curriculum/src/index.ts`,
+`packages/cli/src/text.ts`). Add its
 name as `ui.locale.<locale>` in the web `en.json`. The API (`packages/api`) offers every language those files
 register, with no change of its own. Use natural phrasing, not word-for-word.
 

@@ -1,4 +1,5 @@
 import type { ExerciseDefinition } from "@exammaker/core";
+import { locales as curriculumLocales } from "@exammaker/curriculum";
 import { Catalog } from "@exammaker/i18n";
 import { pack } from "@exammaker/pack-math-basics";
 import { webLocales } from "../locales.js";
@@ -20,6 +21,8 @@ export function buildCatalog(): Catalog {
   const catalog = new Catalog("en");
   for (const [l, m] of Object.entries(pack.locales)) catalog.register(l, m);
   for (const [l, m] of Object.entries(uiLocales)) catalog.register(l, m);
+  // Names of stages, skills, curriculum frameworks and grades (the filters).
+  for (const [l, m] of Object.entries(curriculumLocales)) catalog.register(l, m);
   return catalog;
 }
 

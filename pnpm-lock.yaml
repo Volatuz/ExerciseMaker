@@ -111,6 +111,9 @@ importers:
       '@exammaker/core':
         specifier: workspace:*
         version: link:../core
+      '@exammaker/curriculum':
+        specifier: workspace:*
+        version: link:../curriculum
       '@exammaker/figures':
         specifier: workspace:*
         version: link:../figures
