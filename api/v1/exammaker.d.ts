@@ -218,7 +218,110 @@ export interface ExerciseInstance {
 	hints: Record<string, MessageRef>;
 	solution: SolutionStep[];
 }
+interface TaxonomyArea {
+	id: string;
+	subtopics: {
+		id: string;
+		generators: string[];
+	}[];
+}
+type InstanceBody = Pick<ExerciseInstance, "prompt" | "math" | "figure" | "params" | "answer" | "distractors" | "hints" | "solution">;
+declare class Rng {
+	private readonly nextFloat;
+	constructor(seed: string);
+	/** Float in [0, 1). */
+	next(): number;
+	/** Integer in [min, max], both inclusive. */
+	int(min: number, max: number): number;
+	/** +1 or -1. */
+	sign(): 1 | -1;
+	/** True with probability p. */
+	chance(p: number): boolean;
+	pick<T>(items: readonly T[]): T;
+	/** Returns a shuffled copy (Fisher-Yates). */
+	shuffle<T>(items: readonly T[]): T[];
+}
 export type Stage = "early-childhood" | "primary" | "lower-secondary" | "upper-secondary" | "university-intro" | "university-advanced";
+interface LevelInfo {
+	/** Where the content of this level is typically taught. */
+	stage: Stage;
+}
+interface GeneratorContext {
+	rng: Rng;
+	level: Level;
+	/**
+	 * The requested response format, one of the definition's `formats`. Generators that only use the standard
+	 * formats (choice, open, true-false) can ignore it: those formats share one body, so the same seed asks the same
+	 * question in each of them.
+	 */
+	format: ResponseFormat;
+}
+export interface ExerciseDefinition {
+	/** Stable dotted id, e.g. "combinatorics.combinations". Never rename once published. */
+	id: string;
+	/** Topic path, e.g. "statistics.combinatorics". */
+	topic: string;
+	tags: string[];
+	/** Free-form curriculum codes, e.g. "US.CCSS.HSS-CP.B.9". */
+	curriculum: string[];
+	/** English summary, for `exammaker list` and docs. */
+	description: string;
+	/** How many difficulty levels the generator has, 1 to 5. Levels are numbered from 0 (easiest). */
+	levels: LevelCount;
+	/**
+	 * Response formats the generator supports, the default first. Use STANDARD_FORMATS (choice, open, true-false)
+	 * for an answer with three distractors; multi-select, order and match need the generator to build that answer
+	 * when `ctx.format` asks for it.
+	 */
+	formats: readonly ResponseFormat[];
+	/**
+	 * What the exercise practises: ids in the skill graph (`@exammaker/curriculum`), the main skill first, e.g.
+	 * "math.number.fractions.operations". Optional for third-party definitions; every pack in this repository
+	 * declares it (a test checks that each id exists).
+	 */
+	skills?: readonly string[];
+	/**
+	 * One entry per level, easiest first: the stage where that level's content is typically taught (see
+	 * `stages.ts`). Optional for third-party definitions; every pack in this repository declares it.
+	 */
+	levelInfo?: readonly LevelInfo[];
+	/** Return null to reject the draw; the framework redraws from the same stream (still deterministic). */
+	generate(ctx: GeneratorContext): InstanceBody | null;
+}
+type Catalogs = Readonly<Record<string, Readonly<Record<string, string>>>>;
+interface Library {
+	readonly id: string;
+	readonly locales: Catalogs;
+}
+/** What a pack is about: read by the registry and by the repository tooling (`pack.json` in the pack folder). */
+export interface PackManifest {
+	/** Unique id, also the folder name under packs/ ("math-basics", "math-early"). */
+	readonly id: string;
+	/** Root of the skill graph its generators belong to ("math"). Every skill of its generators starts with it. */
+	readonly subject: string;
+	/** Stages its levels cover, from the youngest. Every classified level must sit in this band. */
+	readonly stages: readonly Stage[];
+	/**
+	 * Start of every message key the pack defines, such as "early." and "hint.early-" (besides the labels of its own
+	 * areas and subtopics, `taxonomy.area.<area>` and `taxonomy.subtopic.<area>.<subtopic>`). No key of another pack
+	 * or library may start with one of them, so a pack owns its prefixes. Prompt keys are stored in every published
+	 * instance, so they can never be renamed later: a new pack picks its prefixes once, here.
+	 *
+	 * `null` only for math-basics, which predates the rule: its keys stay as they are, and other packs may not
+	 * define any of them (the registry checks exact keys for every pack).
+	 */
+	readonly keyPrefixes: readonly string[] | null;
+}
+export interface Pack {
+	readonly manifest: PackManifest;
+	readonly generators: readonly ExerciseDefinition[];
+	/** The pack's own messages. Library messages stay in the library. */
+	readonly locales: Catalogs;
+	/** Where its generators sit when browsing. Areas with the same id in two packs are merged. */
+	readonly taxonomy: readonly TaxonomyArea[];
+	/** Libraries whose messages its generators use. */
+	readonly libraries?: readonly Library[];
+}
 /** Version of this package. The major version is the API version (`/api/v1/` on the website serves 1.x). */
 export declare const VERSION = "1.1.0";
 /** Every response format, for reference: choice, open, true-false, multi-select, order and match. */
@@ -443,6 +546,25 @@ export interface Exam {
 	/** A standalone HTML page: questions, then (with answerKey) the key and worked solutions. Print it or save it. */
 	html: string;
 }
+/** A pack in use, as `packs` describes it. Since 1.1. */
+export interface PackInfo {
+	id: string;
+	/** Root of the skill graph its generators belong to ("math"). */
+	subject: string;
+	/** Stages its levels cover, youngest first. */
+	stages: Stage[];
+	/** How many generators it adds. */
+	generators: number;
+}
+/** The packs in use: the ones this build ships, then any added with `use`. Since 1.1. */
+export declare function packs(): PackInfo[];
+/**
+ * Add a pack of generators (for example one you wrote, or one published apart from this package). From then on
+ * `list`, `generate` and `exam` include its generators and render its texts. Using the same pack object again does
+ * nothing. Throws, changing nothing, when the pack clashes with those in use: a generator id or a message key that
+ * another pack already has, or a key under another pack's key prefix. Since 1.1.
+ */
+export declare function use(pack: Pack): void;
 /** Languages this build can write exercises in. English is always complete; the others may fall back to it per text. */
 export declare function locales(): string[];
 export interface ListOptions {

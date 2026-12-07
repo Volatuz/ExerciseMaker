@@ -31181,8 +31181,8 @@
   ],
   "scope": {
     "all": true,
-    "reason": "shared code changed since 34007fe: scripts/test-scope.mjs",
-    "base": "34007fe51cded72973538a750346360ef29067c8",
+    "reason": "shared code changed since 1ff5d09: packages/core/src/index.ts, packages/core/src/pack.ts, packages/kit-math/locales/en.json, packages/kit-math/locales/es.json, packages/kit-math/package.json, …",
+    "base": "1ff5d097db5ad38cc38a7a28388dfb6ce8bba020",
     "check": [
       "algebra.linear-equations",
       "algebra.one-step-equations",
