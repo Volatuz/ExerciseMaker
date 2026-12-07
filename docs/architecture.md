@@ -30,7 +30,14 @@
   render each instance with the same helpers as the web app (`render-web`'s choices, key entries and exam page) into
   plain JSON with every text in the requested language. Built with esbuild into one ES module with every dependency
   inlined (`dist/exammaker.js`) plus bundled types; npm ships it and GitHub Pages serves it under `/api/v1/`.
-- **packs/math-basics**: 132 generators, a taxonomy (Area › Subtopic › generator) for browsing, catalogs
+- **curriculum**: classification shared by every pack, as plain data. The skill graph (`skills/math.json`: ids
+  such as `math.number.fractions.operations`, whose parent is the id without its last segment, plus prerequisite
+  links), one file per curriculum framework (`frameworks/co-men.json`, `frameworks/us-ccss.json`: grade › code ›
+  generator ids), and the names of skills, stages, frameworks and grades. Definitions point at it with `skills`;
+  the stage of each level is `levelInfo` on the definition (core `Stage`, six ISCED-based stages). None of this is
+  part of an `ExerciseInstance`, so it can grow without changing any exercise.
+- **packs/math-basics**: 132 generators, a taxonomy (Area › Subtopic › generator) for browsing, the skills and stage
+  of each level of every generator (`src/classification.ts`), catalogs
   (`locales/<lang>.json` plus one file per group of generators in `locales/parts/`), tests, independent oracles,
   golden files and the fingerprints CI uses to re-check only changed exercises.
 

@@ -3,11 +3,25 @@
  * language you ask for. Runs the same in Node and in the browser, offline: no server, no network calls.
  *
  * Three functions do the work: `list`, `generate` and `exam`. `locales` and `VERSION` describe what this build
- * offers. Everything returned is plain JSON (strings, numbers, arrays), except that the raw language-neutral
+ * offers; `stages`, `skills` and `curricula` describe the classification `list` can filter by. Everything returned is plain JSON (strings, numbers, arrays), except that the raw language-neutral
  * `ExerciseInstance` is kept under `instance` for programs that want it.
  */
-import { assembleExam, levelRange, localizeLatexDecimals, MAX_ITEM_COUNT, RESPONSE_FORMATS } from "@exammaker/core";
-import type { Answer, ExamItem, ExerciseDefinition, ExerciseInstance, Level, MessageRef, ResponseFormat } from "@exammaker/core";
+import { assembleExam, isStage, levelRange, localizeLatexDecimals, MAX_ITEM_COUNT, RESPONSE_FORMATS, STAGES, stagesOf } from "@exammaker/core";
+import type { Answer, ExamItem, ExerciseDefinition, ExerciseInstance, Level, MessageRef, ResponseFormat, Stage } from "@exammaker/core";
+import {
+  frameworkById,
+  frameworkLabelKey,
+  frameworks,
+  generatorsForGrade,
+  gradeLabelKey,
+  gradesOf,
+  isSkill,
+  isUnder,
+  locales as curriculumLocales,
+  skillLabelKey,
+  skills as skillNodes,
+  stageLabelKey,
+} from "@exammaker/curriculum";
 import { renderSvg } from "@exammaker/figures";
 import { Catalog } from "@exammaker/i18n";
 import { pack } from "@exammaker/pack-math-basics";
@@ -34,10 +48,10 @@ import {
   type Choice,
 } from "@exammaker/render-web";
 
-export type { Answer, ExerciseInstance, Level, ResponseFormat } from "@exammaker/core";
+export type { Answer, ExerciseInstance, Level, ResponseFormat, Stage } from "@exammaker/core";
 
 /** Version of this package. The major version is the API version (`/api/v1/` on the website serves 1.x). */
-export const VERSION = "1.0.0";
+export const VERSION = "1.1.0";
 
 /** Every response format, for reference: choice, open, true-false, multi-select, order and match. */
 export const FORMATS: readonly ResponseFormat[] = RESPONSE_FORMATS;
@@ -80,6 +94,19 @@ export interface GeneratorInfo {
   topic: string;
   tags: string[];
   curriculum: string[];
+  /**
+   * What it practises: skills from `skills()`, the main one first. Empty for a generator that declares none.
+   * Since 1.1.
+   */
+  skills: Named[];
+  /**
+   * The stage of each level, easiest first (one entry per level): where that level's content is typically taught,
+   * on a scale from early childhood to university that does not depend on any country. Empty for a generator that
+   * declares none. Since 1.1.
+   */
+  stages: Named[];
+  /** Every grade of a curriculum framework that lists it (`curricula()`), e.g. Colombia, grade 6. Since 1.1. */
+  grades: { framework: Named; grade: Named }[];
   /** How many difficulty levels it has (1 to 5). Levels are numbered from 0, the easiest. */
   levels: number;
   /** The name of each level in the requested language, easiest first ("Very easy" ... "Very hard" with 5). */
@@ -246,7 +273,7 @@ const byId = new Map(generators.map((g) => [g.id, g]));
 const tree = browseTree(pack.taxonomy, generators.map((g) => g.id));
 
 const catalog = new Catalog("en");
-for (const source of [pack.locales, webLocales]) for (const [l, m] of Object.entries(source)) catalog.register(l, m);
+for (const source of [pack.locales, webLocales, curriculumLocales]) for (const [l, m] of Object.entries(source)) catalog.register(l, m);
 const available = catalog.localesAvailable();
 
 /** Languages this build can write exercises in. English is always complete; the others may fall back to it per text. */
@@ -309,14 +336,74 @@ function seedOf(value: unknown): string {
 /** A label from the catalog, or `fallback` when no language has it. */
 const label = (key: string, locale: string, fallback: string) => (catalog.has(key, locale) || catalog.has(key) ? catalog.t({ key }, locale) : fallback);
 
+export interface ListOptions {
+  /** Default "en". */
+  locale?: string;
+  /**
+   * Keep generators whose id, topic, area, subtopic or tags match: equal to it or starting with it followed by a
+   * dot (e.g. "fractions", "geometry.angles", "statistics").
+   */
+  topic?: string;
+  /** Keep generators that practise this skill or one below it in `skills()` (e.g. "math.number.fractions"). Since 1.1. */
+  skill?: string;
+  /** Keep generators with at least one level at this stage (see `stages()`). Since 1.1. */
+  stage?: Stage;
+  /**
+   * Keep generators listed by this curriculum framework or code: a framework id from `curricula()` ("CO.MEN") or the
+   * start of a code ("CO.MEN.6", "US.CCSS.7.RP"). Since 1.1.
+   */
+  curriculum?: string;
+  /** With `curriculum` set to a framework id: keep the generators that framework lists for this grade ("6"). Since 1.1. */
+  grade?: string;
+}
+
+/** A curriculum framework, as `curricula` describes it. Since 1.1. */
+export interface CurriculumInfo {
+  /** Also the start of its codes, e.g. "CO.MEN". */
+  id: string;
+  name: string;
+  /** Its grades that list at least one generator, in order. */
+  grades: Named[];
+}
+
+/** A skill, as `skills` describes it. Since 1.1. */
+export interface SkillInfo {
+  /** Dotted path from the subject: "math.number.fractions.operations". */
+  id: string;
+  name: string;
+  /** The skill above it (its id without the last segment), or null for a subject. */
+  parent: string | null;
+  /** Skills worth mastering first. */
+  prereqs: string[];
+}
+
+/** Whether a curriculum filter keeps a generator: one of its own codes, or a framework code listing it, matches. */
+function curriculumMatches(def: ExerciseDefinition, curriculum: string): boolean {
+  const hit = (code: string) => code === curriculum || code.startsWith(`${curriculum}.`);
+  if (def.curriculum.some(hit)) return true;
+  return frameworks.some((f) => f.grades.some((g) => g.mappings.some((m) => hit(m.code) && m.generators.includes(def.id))));
+}
+
 /**
- * Every generator, in the web app's browsing order (Area > Subtopic > exercise), with names in `locale`.
- * `topic` keeps only generators whose id, topic, area, subtopic or tags match it: equal to it or starting with it
- * followed by a dot (e.g. "fractions", "geometry.angles", "statistics").
+ * Every generator, in the web app's browsing order (Area > Subtopic > exercise), with names in `locale`. The
+ * filters (`topic`, `skill`, `stage`, `curriculum`, `grade`) combine: a generator must match each one given.
  */
-export function list(options: { locale?: string; topic?: string } = {}): GeneratorInfo[] {
+export function list(options: ListOptions = {}): GeneratorInfo[] {
   const locale = localeOf(options.locale);
   const topic = options.topic?.trim();
+  const skill = options.skill?.trim();
+  if (skill && !isSkill(skill)) fail(`unknown skill "${skill}" (see skills())`);
+  const stage = options.stage;
+  if (stage !== undefined && !isStage(stage)) fail(`unknown stage ${JSON.stringify(stage)} (one of ${STAGES.join(", ")})`);
+  const curriculum = options.curriculum?.trim();
+  const grade = options.grade?.trim();
+  let inGrade: Set<string> | null = null;
+  if (grade) {
+    const framework = curriculum ? frameworkById(curriculum) : undefined;
+    if (!framework) fail(`grade needs curriculum set to a framework id (one of ${frameworks.map((f) => f.id).join(", ")})`);
+    if (!framework.grades.some((g) => g.id === grade)) fail(`${framework.id} lists no generators for grade "${grade}" (grades: ${framework.grades.map((g) => g.id).join(", ")})`);
+    inGrade = new Set(generatorsForGrade(framework.id, grade));
+  }
   const out: GeneratorInfo[] = [];
   for (const area of tree) {
     for (const sub of area.subtopics) {
@@ -326,6 +413,9 @@ export function list(options: { locale?: string; topic?: string } = {}): Generat
           const keys = [def.id, def.topic, area.id, `${area.id}.${sub.id}`, ...def.tags];
           if (!keys.some((k) => k === topic || k.startsWith(`${topic}.`))) continue;
         }
+        if (skill && !(def.skills ?? []).some((s) => isUnder(s, skill))) continue;
+        if (stage && !(stagesOf(def) ?? []).includes(stage)) continue;
+        if (inGrade ? !inGrade.has(def.id) : curriculum && !curriculumMatches(def, curriculum)) continue;
         out.push({
           id,
           name: label(`ui.generatorName.${id}`, locale, def.description),
@@ -335,6 +425,12 @@ export function list(options: { locale?: string; topic?: string } = {}): Generat
           topic: def.topic,
           tags: [...def.tags],
           curriculum: [...def.curriculum],
+          skills: (def.skills ?? []).map((s) => ({ id: s, name: label(skillLabelKey(s), locale, s) })),
+          stages: (stagesOf(def) ?? []).map((s) => ({ id: s, name: label(stageLabelKey(s), locale, s) })),
+          grades: gradesOf(def.id).map(({ framework, grade }) => ({
+            framework: { id: framework, name: label(frameworkLabelKey(framework), locale, framework) },
+            grade: { id: grade, name: label(gradeLabelKey(framework, grade), locale, grade) },
+          })),
           levels: def.levels,
           levelNames: levelRange(def.levels).map((l) => catalog.t({ key: levelLabelKey(def.levels, l) }, locale)),
           formats: [...def.formats],
@@ -345,6 +441,28 @@ export function list(options: { locale?: string; topic?: string } = {}): Generat
     }
   }
   return out;
+}
+
+/** The stages, from early childhood to advanced university courses, with names in `locale`. Since 1.1. */
+export function stages(options: { locale?: string } = {}): Named[] {
+  const locale = localeOf(options.locale);
+  return STAGES.map((s) => ({ id: s, name: label(stageLabelKey(s), locale, s) }));
+}
+
+/** Every skill of the skill graph, parents before their children, with names in `locale`. Since 1.1. */
+export function skills(options: { locale?: string } = {}): SkillInfo[] {
+  const locale = localeOf(options.locale);
+  return skillNodes.map((s) => ({ id: s.id, name: label(skillLabelKey(s.id), locale, s.id), parent: s.parent, prereqs: [...s.prereqs] }));
+}
+
+/** The curriculum frameworks (Colombia's MEN standards, the US Common Core...) and their grades. Since 1.1. */
+export function curricula(options: { locale?: string } = {}): CurriculumInfo[] {
+  const locale = localeOf(options.locale);
+  return frameworks.map((f) => ({
+    id: f.id,
+    name: label(frameworkLabelKey(f.id), locale, f.id),
+    grades: f.grades.map((g) => ({ id: g.id, name: label(gradeLabelKey(f.id, g.id), locale, g.id) })),
+  }));
 }
 
 // ---------------------------------------------------------------------------------------------------------------

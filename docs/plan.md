@@ -16,8 +16,16 @@ Goal: an open, verifiable, localisable exercise and exam generator with a large 
 - CI checks only what a change can affect: a pull request runs the unit tests of the shared packages and of the packs
   it changes, and opens in the browser only the exercises whose output changed. Pushes to `main` and a nightly run
   test everything.
-- Difficulty follows what Colombian básica secundaria (grades 6 to 9) covers at its hardest level. New levels are
-  added on top; existing levels keep producing the same exercises.
+- Each level of each generator declares its **stage**, on one curriculum-neutral scale based on UNESCO's ISCED
+  levels: early childhood, primary, lower secondary, upper secondary, university (first years), university
+  (advanced). A level's content matches the stage it declares. Grades are not stages: they live in curriculum
+  framework files (`packages/curriculum/frameworks/`), because each country teaches a skill in its own grade.
+  `math-basics` follows Colombian básica secundaria (grades 6 to 9) at its hardest levels. New levels are added on
+  top; existing levels keep producing the same exercises.
+- What an exercise practises is a list of **skills** from one skill graph shared by every pack (any depth, the
+  subject at the root, with prerequisites). The Area › Topic tree of each pack stays as the browsing view.
+- Content is split into packs by subject and stage band, not by grade (for example `math-early`, `math-primary`,
+  `math-basics` for grades 6 and 7, `math-secondary`, `math-calculus`).
 
 ## Milestones
 
@@ -28,7 +36,7 @@ Goal: an open, verifiable, localisable exercise and exam generator with a large 
 | M1.5 | Public API: `exammaker` package (`list`, `generate`, `exam`, every text rendered in the requested language), one bundled ES module with types, the same file under `/api/v1/` on the website, checked in Node, in Chromium and from a packed install. | done (npm 1.0.0, 2026-12-03) |
 | M2 | Exam builder in the web app (rows of exercise, level, answer type and count; print / Save as PDF with answer key; standalone HTML; plan in the URL; CLI `exam --items`; API `exam`): done. Still to do: `render-pdf` (real PDF file, shuffled versions A/B). `export`: GIFT/Moodle XML, QTI, JSONL. | in progress |
 | M3 | `template-dsl`: restricted YAML tier for no-code authors, compiled to the same definitions and run through the same verify harness. Contribution site / template validator in the browser. | |
-| M4 | Curriculum mapping and filters (codes such as `CO.MEN.6...` and `US.CCSS...` are already on most generators, but not browsable); adaptive practice mode; more locales; grades 8 and 9 (Algebra I is next); pack discovery instead of static imports; symbolic answer equivalence for expressions (today expressions compare as normalised text). | next: Algebra I |
+| M4 | Curriculum mapping and filters: stages per level, the skill graph, CO.MEN and US.CCSS framework files, stage and grade filters in the web app and the API (1.1): done. Still to do: adaptive practice mode; more locales and curriculum files; grades 8 and 9 (Algebra I is next); pack discovery instead of static imports; symbolic answer equivalence for expressions (today expressions compare as normalised text). | in progress |
 
 ## Quality bar for every generator
 

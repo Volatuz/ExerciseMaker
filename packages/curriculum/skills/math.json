@@ -1,0 +1,338 @@
+{
+  "subject": "math",
+  "skills": [
+    {
+      "id": "math"
+    },
+    {
+      "id": "math.number"
+    },
+    {
+      "id": "math.number.numeration"
+    },
+    {
+      "id": "math.number.numeration.roman"
+    },
+    {
+      "id": "math.number.numeration.positional"
+    },
+    {
+      "id": "math.number.whole"
+    },
+    {
+      "id": "math.number.whole.operations"
+    },
+    {
+      "id": "math.number.whole.divisibility",
+      "prereqs": [
+        "math.number.whole.operations"
+      ]
+    },
+    {
+      "id": "math.number.whole.primes",
+      "prereqs": [
+        "math.number.whole.divisibility"
+      ]
+    },
+    {
+      "id": "math.number.whole.gcd-lcm",
+      "prereqs": [
+        "math.number.whole.primes"
+      ]
+    },
+    {
+      "id": "math.number.integers"
+    },
+    {
+      "id": "math.number.integers.order"
+    },
+    {
+      "id": "math.number.integers.operations",
+      "prereqs": [
+        "math.number.integers.order",
+        "math.number.whole.operations"
+      ]
+    },
+    {
+      "id": "math.number.integers.problems",
+      "prereqs": [
+        "math.number.integers.operations"
+      ]
+    },
+    {
+      "id": "math.number.powers-roots"
+    },
+    {
+      "id": "math.number.powers-roots.powers",
+      "prereqs": [
+        "math.number.whole.operations"
+      ]
+    },
+    {
+      "id": "math.number.powers-roots.roots",
+      "prereqs": [
+        "math.number.powers-roots.powers"
+      ]
+    },
+    {
+      "id": "math.number.powers-roots.logarithms",
+      "prereqs": [
+        "math.number.powers-roots.powers"
+      ]
+    },
+    {
+      "id": "math.number.fractions"
+    },
+    {
+      "id": "math.number.fractions.concepts"
+    },
+    {
+      "id": "math.number.fractions.operations",
+      "prereqs": [
+        "math.number.fractions.concepts",
+        "math.number.whole.gcd-lcm"
+      ]
+    },
+    {
+      "id": "math.number.fractions.problems",
+      "prereqs": [
+        "math.number.fractions.operations"
+      ]
+    },
+    {
+      "id": "math.number.decimals"
+    },
+    {
+      "id": "math.number.decimals.concepts"
+    },
+    {
+      "id": "math.number.decimals.conversions",
+      "prereqs": [
+        "math.number.decimals.concepts",
+        "math.number.fractions.concepts"
+      ]
+    },
+    {
+      "id": "math.number.decimals.operations",
+      "prereqs": [
+        "math.number.decimals.concepts"
+      ]
+    },
+    {
+      "id": "math.number.decimals.estimation",
+      "prereqs": [
+        "math.number.decimals.concepts"
+      ]
+    },
+    {
+      "id": "math.number.decimals.scientific-notation",
+      "prereqs": [
+        "math.number.decimals.operations",
+        "math.number.powers-roots.powers"
+      ]
+    },
+    {
+      "id": "math.number.decimals.problems",
+      "prereqs": [
+        "math.number.decimals.operations"
+      ]
+    },
+    {
+      "id": "math.number.rationals"
+    },
+    {
+      "id": "math.number.rationals.order",
+      "prereqs": [
+        "math.number.fractions.concepts",
+        "math.number.decimals.concepts",
+        "math.number.integers.order"
+      ]
+    },
+    {
+      "id": "math.sets"
+    },
+    {
+      "id": "math.sets.notation"
+    },
+    {
+      "id": "math.sets.relations",
+      "prereqs": [
+        "math.sets.notation"
+      ]
+    },
+    {
+      "id": "math.sets.operations",
+      "prereqs": [
+        "math.sets.relations"
+      ]
+    },
+    {
+      "id": "math.algebra"
+    },
+    {
+      "id": "math.algebra.patterns"
+    },
+    {
+      "id": "math.algebra.summation",
+      "prereqs": [
+        "math.number.whole.operations"
+      ]
+    },
+    {
+      "id": "math.algebra.equations"
+    },
+    {
+      "id": "math.algebra.equations.linear",
+      "prereqs": [
+        "math.number.integers.operations"
+      ]
+    },
+    {
+      "id": "math.algebra.linear-functions",
+      "prereqs": [
+        "math.geometry.coordinates"
+      ]
+    },
+    {
+      "id": "math.ratio"
+    },
+    {
+      "id": "math.ratio.ratios",
+      "prereqs": [
+        "math.number.fractions.concepts"
+      ]
+    },
+    {
+      "id": "math.ratio.proportion",
+      "prereqs": [
+        "math.ratio.ratios"
+      ]
+    },
+    {
+      "id": "math.ratio.scale",
+      "prereqs": [
+        "math.ratio.ratios"
+      ]
+    },
+    {
+      "id": "math.ratio.percent",
+      "prereqs": [
+        "math.ratio.ratios"
+      ]
+    },
+    {
+      "id": "math.ratio.interest",
+      "prereqs": [
+        "math.ratio.percent"
+      ]
+    },
+    {
+      "id": "math.measurement"
+    },
+    {
+      "id": "math.measurement.length"
+    },
+    {
+      "id": "math.measurement.prefixes",
+      "prereqs": [
+        "math.measurement.length"
+      ]
+    },
+    {
+      "id": "math.measurement.area-volume",
+      "prereqs": [
+        "math.measurement.length"
+      ]
+    },
+    {
+      "id": "math.measurement.mass"
+    },
+    {
+      "id": "math.measurement.time"
+    },
+    {
+      "id": "math.geometry"
+    },
+    {
+      "id": "math.geometry.angles"
+    },
+    {
+      "id": "math.geometry.polygons"
+    },
+    {
+      "id": "math.geometry.perimeter-area",
+      "prereqs": [
+        "math.geometry.polygons"
+      ]
+    },
+    {
+      "id": "math.geometry.circles"
+    },
+    {
+      "id": "math.geometry.solids",
+      "prereqs": [
+        "math.geometry.polygons"
+      ]
+    },
+    {
+      "id": "math.geometry.transformations",
+      "prereqs": [
+        "math.geometry.coordinates"
+      ]
+    },
+    {
+      "id": "math.geometry.coordinates",
+      "prereqs": [
+        "math.number.integers.order"
+      ]
+    },
+    {
+      "id": "math.geometry.right-triangles",
+      "prereqs": [
+        "math.number.powers-roots.roots"
+      ]
+    },
+    {
+      "id": "math.statistics"
+    },
+    {
+      "id": "math.statistics.data"
+    },
+    {
+      "id": "math.statistics.frequency",
+      "prereqs": [
+        "math.statistics.data"
+      ]
+    },
+    {
+      "id": "math.statistics.graphs",
+      "prereqs": [
+        "math.statistics.frequency"
+      ]
+    },
+    {
+      "id": "math.statistics.center",
+      "prereqs": [
+        "math.statistics.frequency"
+      ]
+    },
+    {
+      "id": "math.statistics.spread",
+      "prereqs": [
+        "math.statistics.center"
+      ]
+    },
+    {
+      "id": "math.probability"
+    },
+    {
+      "id": "math.probability.counting"
+    },
+    {
+      "id": "math.probability.events",
+      "prereqs": [
+        "math.number.fractions.concepts"
+      ]
+    }
+  ]
+}

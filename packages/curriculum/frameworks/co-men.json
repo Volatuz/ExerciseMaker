@@ -1,0 +1,173 @@
+{
+  "id": "CO.MEN",
+  "grades": [
+    {
+      "id": "6",
+      "mappings": [
+        {
+          "code": "CO.MEN.6.PAD",
+          "generators": [
+            "statistics.bar-chart",
+            "statistics.frequency-table",
+            "statistics.line-chart",
+            "statistics.pie-chart",
+            "statistics.population-sample",
+            "statistics.summation",
+            "statistics.variable-types"
+          ]
+        },
+        {
+          "code": "CO.MEN.6.PEM",
+          "generators": [
+            "geometry.composite-area",
+            "geometry.polygon-perimeter",
+            "geometry.prism-volume",
+            "measurement.area-units",
+            "measurement.castilla-length",
+            "measurement.mass",
+            "measurement.time-sexagesimal",
+            "measurement.volume-capacity"
+          ]
+        },
+        {
+          "code": "CO.MEN.6.PEV",
+          "generators": [
+            "geometry.angle-classify",
+            "geometry.angle-measure",
+            "geometry.convex-concave",
+            "geometry.coordinates",
+            "geometry.polygon-identify",
+            "geometry.reflection",
+            "geometry.solids-euler",
+            "geometry.symmetry-axes",
+            "geometry.translation",
+            "geometry.triangle-classify"
+          ]
+        },
+        {
+          "code": "CO.MEN.6.PNS",
+          "generators": [
+            "decimals.estimation",
+            "decimals.from-grid",
+            "decimals.number-line",
+            "fractions.from-picture",
+            "fractions.like-unlike",
+            "fractions.proper-improper",
+            "integers.divisors",
+            "integers.gcd",
+            "integers.lcm",
+            "integers.long-multiplication",
+            "integers.multiples",
+            "integers.parentheses",
+            "integers.prime-factorization",
+            "integers.primes",
+            "numeration.arabic-to-roman",
+            "numeration.base-to-decimal",
+            "numeration.binary-to-decimal",
+            "numeration.decimal-to-binary",
+            "numeration.roman-to-arabic",
+            "proportionality.fraction-percent",
+            "proportionality.percent-problems",
+            "proportionality.ratios",
+            "rationals.number-line",
+            "sets.cardinality",
+            "sets.comprehension-to-extension",
+            "sets.extension-to-comprehension",
+            "sets.inclusion",
+            "sets.membership",
+            "sets.operations",
+            "sets.venn-problems"
+          ]
+        },
+        {
+          "code": "CO.MEN.6.PVA",
+          "generators": [
+            "patterns.sequences"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "mappings": [
+        {
+          "code": "CO.MEN.7.PAD",
+          "generators": [
+            "combinatorics.multiplication-principle",
+            "probability.experimental",
+            "statistics.bar-chart",
+            "statistics.frequency-mean",
+            "statistics.frequency-table",
+            "statistics.histogram",
+            "statistics.line-chart",
+            "statistics.pie-chart",
+            "statistics.population-sample"
+          ]
+        },
+        {
+          "code": "CO.MEN.7.PEM",
+          "generators": [
+            "geometry.composite-area",
+            "geometry.prism-surface",
+            "geometry.prism-volume",
+            "geometry.regular-polygon-area",
+            "geometry.scale-factor",
+            "measurement.area-units",
+            "measurement.time-sexagesimal",
+            "measurement.volume-capacity"
+          ]
+        },
+        {
+          "code": "CO.MEN.7.PEV",
+          "generators": [
+            "geometry.angle-pairs",
+            "geometry.coordinates",
+            "geometry.interior-angles",
+            "geometry.parallel-transversal",
+            "geometry.reflection",
+            "geometry.rotation",
+            "geometry.solids-euler",
+            "geometry.symmetry-axes",
+            "geometry.translation",
+            "geometry.triangle-classify"
+          ]
+        },
+        {
+          "code": "CO.MEN.7.PGE",
+          "generators": [
+            "proportionality.scale"
+          ]
+        },
+        {
+          "code": "CO.MEN.7.PNS",
+          "generators": [
+            "decimals.estimation",
+            "decimals.number-line",
+            "decimals.repeating",
+            "decimals.scientific-notation",
+            "decimals.word-problems",
+            "decimals.words-to-number",
+            "integers.word-problems",
+            "proportionality.fraction-percent",
+            "proportionality.percent-change",
+            "proportionality.percent-problems",
+            "proportionality.scale",
+            "proportionality.sharing",
+            "proportionality.simple-interest",
+            "rationals.number-line",
+            "rationals.order"
+          ]
+        },
+        {
+          "code": "CO.MEN.7.PVA",
+          "generators": [
+            "patterns.sequences",
+            "proportionality.ratios",
+            "proportionality.sharing",
+            "proportionality.variation-type"
+          ]
+        }
+      ]
+    }
+  ]
+}

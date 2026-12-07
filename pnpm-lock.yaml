@@ -32,6 +32,9 @@ importers:
       '@exammaker/core':
         specifier: workspace:*
         version: link:../core
+      '@exammaker/curriculum':
+        specifier: workspace:*
+        version: link:../curriculum
       '@exammaker/figures':
         specifier: workspace:*
         version: link:../figures
@@ -75,6 +78,19 @@ importers:
 
   packages/core: {}
 
+  packages/curriculum:
+    dependencies:
+      '@exammaker/core':
+        specifier: workspace:*
+        version: link:../core
+    devDependencies:
+      '@exammaker/i18n':
+        specifier: workspace:*
+        version: link:../i18n
+      '@exammaker/pack-math-basics':
+        specifier: workspace:*
+        version: link:../../packs/math-basics
+
   packages/figures:
     dependencies:
       '@exammaker/core':
@@ -95,6 +111,9 @@ importers:
       '@exammaker/core':
         specifier: workspace:*
         version: link:../core
+      '@exammaker/curriculum':
+        specifier: workspace:*
+        version: link:../curriculum
       '@exammaker/figures':
         specifier: workspace:*
         version: link:../figures
@@ -136,6 +155,9 @@ importers:
         specifier: workspace:*
         version: link:../../packages/figures
     devDependencies:
+      '@exammaker/curriculum':
+        specifier: workspace:*
+        version: link:../../packages/curriculum
       '@exammaker/i18n':
         specifier: workspace:*
         version: link:../../packages/i18n
