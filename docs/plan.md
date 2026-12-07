@@ -13,6 +13,9 @@ Goal: an open, verifiable, localisable exercise and exam generator with a large 
 - Exercises are data (`ExerciseInstance` JSON, schema v2), generators are pure functions of
   `(seed, level, format)`.
 - Nothing ships without an independent answer check.
+- CI checks only what a change can affect: a pull request runs the unit tests of the shared packages and of the packs
+  it changes, and opens in the browser only the exercises whose output changed. Pushes to `main` and a nightly run
+  test everything.
 - Difficulty follows what Colombian básica secundaria (grades 6 to 9) covers at its hardest level. New levels are
   added on top; existing levels keep producing the same exercises.
 
