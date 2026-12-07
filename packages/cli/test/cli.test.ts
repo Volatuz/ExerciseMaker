@@ -1,15 +1,15 @@
 import { describe, expect, it } from "vitest";
 import { generate, levelsOf } from "@exammaker/core";
 import { translationProblems } from "@exammaker/i18n";
-import { pack } from "@exammaker/pack-math-basics";
+import { registry } from "@exammaker/registry";
 import { renderExamHtml, webLocales } from "@exammaker/render-web";
 import { untranslatedDisplays } from "@exammaker/verify";
 import { buildCatalog, cliLocales, formatText } from "../src/text.js";
 
 const catalog = buildCatalog();
-const sources = { pack: pack.locales, web: webLocales, cli: cliLocales };
+const sources = { packs: registry.locales, web: webLocales, cli: cliLocales };
 const all = () =>
-  pack.generators.flatMap((def) => def.formats.flatMap((format) => levelsOf(def).flatMap((level) => Array.from({ length: 60 }, (_, i) => generate(def, { seed: `i18n-${i}`, level, format })))));
+  registry.generators.flatMap((def) => def.formats.flatMap((format) => levelsOf(def).flatMap((level) => Array.from({ length: 60 }, (_, i) => generate(def, { seed: `i18n-${i}`, level, format })))));
 
 describe("catalog parity", () => {
   for (const [name, locales] of Object.entries(sources)) {
@@ -66,7 +66,7 @@ describe("no untranslated literal text in es", () => {
 
 describe("decimal comma in es", () => {
   // No generator on this branch emits decimals yet, so build one instance by hand on top of a real one.
-  const base = generate(pack.generators[0]!, { seed: "dec", level: 0, format: "choice" });
+  const base = generate(registry.generators[0]!, { seed: "dec", level: 0, format: "choice" });
   const inst = {
     ...base,
     math: "\bar{x}=\frac{7}{2}=3.5",

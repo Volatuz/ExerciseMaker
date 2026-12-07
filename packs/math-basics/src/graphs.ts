@@ -7,8 +7,8 @@
  */
 import { defineExercise, OPEN_FIRST } from "@exammaker/core";
 import type { FigureElement, FigureSpec, MessageRef, Rational, Rng, SolutionStep } from "@exammaker/core";
-import { type Cand, R, cand, decLatex, decText, finish, gcd } from "./kit.js";
-import { barWhole, chartFigure, circleWhole, gridWhole, numberLineFigure, pieFigure } from "./charts.js";
+import { type Cand, R, cand, decLatex, decText, finish, gcd } from "@exammaker/kit-math/kit";
+import { barWhole, chartFigure, circleWhole, gridWhole, numberLineFigure, pieFigure } from "@exammaker/kit-math/charts";
 
 const plain = (xMin: number, xMax: number, yMin: number, yMax: number, alt: MessageRef, elements: FigureElement[]): FigureSpec => ({ kind: "plain", viewport: { xMin, xMax, yMin, yMax }, gridStep: 1, alt, elements });
 

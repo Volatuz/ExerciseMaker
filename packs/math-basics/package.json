@@ -8,7 +8,8 @@
   "types": "src/index.ts",
   "dependencies": {
     "@exammaker/core": "workspace:*",
-    "@exammaker/figures": "workspace:*"
+    "@exammaker/figures": "workspace:*",
+    "@exammaker/kit-math": "workspace:*"
   },
   "devDependencies": {
     "@exammaker/verify": "workspace:*",

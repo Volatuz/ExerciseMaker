@@ -1,6 +1,6 @@
 import { defineExercise, OPEN_FIRST, pickRationalDistractors, rat } from "@exammaker/core";
 import type { InstanceBody, Rational, RationalCandidate, Rng, SolutionStep } from "@exammaker/core";
-import { type Cand, R, atLevel, cand as kcand, decLatex, decText, finish, keepPlaces } from "./kit.js";
+import { type Cand, R, atLevel, cand as kcand, decLatex, decText, finish, keepPlaces } from "@exammaker/kit-math/kit";
 
 type Kind = "mean" | "median" | "mode" | "missing";
 

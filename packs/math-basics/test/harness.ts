@@ -14,7 +14,7 @@
 import { beforeAll, describe, expect, it } from "vitest";
 import { Catalog } from "@exammaker/i18n";
 import { checkDeterminism, fuzz, rigor as rigorReport, variety } from "@exammaker/verify";
-import { generate, levelsOf } from "@exammaker/core";
+import { generate, levelsOf, packLocales } from "@exammaker/core";
 import type { ExerciseDefinition, ExerciseInstance, Level, ResponseFormat } from "@exammaker/core";
 import type { FuzzReport, Oracle } from "@exammaker/verify";
 import { pack } from "../src/index.js";
@@ -53,7 +53,7 @@ export interface RigorSpec {
 }
 
 export const catalog = new Catalog("en");
-for (const [loc, msgs] of Object.entries(pack.locales)) catalog.register(loc, msgs);
+for (const [loc, msgs] of Object.entries(packLocales(pack))) catalog.register(loc, msgs);
 
 export const SEEDS = Number(process.env.FUZZ_SEEDS ?? 2000);
 

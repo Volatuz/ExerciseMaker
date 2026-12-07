@@ -5,7 +5,7 @@
  */
 import { defineExercise, OPEN_FIRST } from "@exammaker/core";
 import type { FigureElement, FigureSpec, MessageRef, Rational, Rng, SolutionStep } from "@exammaker/core";
-import { type Cand, R, cand, decLatex, decText, finish, variant } from "./kit.js";
+import { type Cand, R, cand, decLatex, decText, finish, variant } from "@exammaker/kit-math/kit";
 
 type XY = [number, number];
 const r2 = (v: number) => Math.round(v * 100) / 100;

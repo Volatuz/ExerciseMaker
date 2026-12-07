@@ -44,7 +44,7 @@ const [types] = generateDtsBundle(
   [
     {
       filePath: join(pkgDir, "src", "index.ts"),
-      libraries: { inlinedLibraries: ["@exammaker/core", "@exammaker/curriculum", "@exammaker/figures", "@exammaker/i18n", "@exammaker/pack-math-basics", "@exammaker/render-web"] },
+      libraries: { inlinedLibraries: ["@exammaker/core", "@exammaker/curriculum", "@exammaker/figures", "@exammaker/i18n", "@exammaker/kit-math", "@exammaker/pack-math-basics", "@exammaker/registry", "@exammaker/render-web"] },
       output: { noBanner: true, exportReferencedTypes: false },
       noCheck: true,
     },

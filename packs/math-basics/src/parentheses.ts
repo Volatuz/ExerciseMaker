@@ -8,7 +8,7 @@
  */
 import { defineExercise } from "@exammaker/core";
 import type { Distractor, InstanceBody, Rng, SolutionStep } from "@exammaker/core";
-import { cand, finish, R, variant } from "./kit.js";
+import { cand, finish, R, variant } from "@exammaker/kit-math/kit";
 
 export type Op = "+" | "-" | "*" | "/";
 /** A group spans the numbers i..j (inclusive). Groups are nested or disjoint. */

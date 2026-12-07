@@ -6,8 +6,8 @@
  * offers; `stages`, `skills` and `curricula` describe the classification `list` can filter by. Everything returned is plain JSON (strings, numbers, arrays), except that the raw language-neutral
  * `ExerciseInstance` is kept under `instance` for programs that want it.
  */
-import { assembleExam, isStage, levelRange, localizeLatexDecimals, MAX_ITEM_COUNT, RESPONSE_FORMATS, STAGES, stagesOf } from "@exammaker/core";
-import type { Answer, ExamItem, ExerciseDefinition, ExerciseInstance, Level, MessageRef, ResponseFormat, Stage } from "@exammaker/core";
+import { assembleExam, createRegistry, isStage, levelRange, localizeLatexDecimals, MAX_ITEM_COUNT, RESPONSE_FORMATS, STAGES, stagesOf } from "@exammaker/core";
+import type { Answer, ExamItem, ExerciseDefinition, ExerciseInstance, Level, MessageRef, Pack, Registry, ResponseFormat, Stage } from "@exammaker/core";
 import {
   frameworkById,
   frameworkLabelKey,
@@ -24,7 +24,7 @@ import {
 } from "@exammaker/curriculum";
 import { renderSvg } from "@exammaker/figures";
 import { Catalog } from "@exammaker/i18n";
-import { pack } from "@exammaker/pack-math-basics";
+import { registry as bundledRegistry } from "@exammaker/registry";
 import {
   answerText,
   areaLabelKey,
@@ -48,7 +48,7 @@ import {
   type Choice,
 } from "@exammaker/render-web";
 
-export type { Answer, ExerciseInstance, Level, ResponseFormat, Stage } from "@exammaker/core";
+export type { Answer, ExerciseDefinition, ExerciseInstance, Level, Pack, PackManifest, ResponseFormat, Stage } from "@exammaker/core";
 
 /** Version of this package. The major version is the API version (`/api/v1/` on the website serves 1.x). */
 export const VERSION = "1.1.0";
@@ -268,13 +268,58 @@ export interface Exam {
 // ---------------------------------------------------------------------------------------------------------------
 // Catalog and lookups
 
-const generators: readonly ExerciseDefinition[] = pack.generators;
-const byId = new Map(generators.map((g) => [g.id, g]));
-const tree = browseTree(pack.taxonomy, generators.map((g) => g.id));
+// Everything below reads the packs in use through these, which `use` rebuilds.
+let registry: Registry;
+let generators: readonly ExerciseDefinition[];
+let byId: Map<string, ExerciseDefinition>;
+let tree: ReturnType<typeof browseTree>;
+let catalog: Catalog;
+let available: string[];
 
-const catalog = new Catalog("en");
-for (const source of [pack.locales, webLocales, curriculumLocales]) for (const [l, m] of Object.entries(source)) catalog.register(l, m);
-const available = catalog.localesAvailable();
+function load(next: Registry): void {
+  registry = next;
+  generators = next.generators;
+  byId = new Map(generators.map((g) => [g.id, g]));
+  tree = browseTree(next.taxonomy, generators.map((g) => g.id));
+  catalog = new Catalog("en");
+  for (const source of [next.locales, webLocales, curriculumLocales]) for (const [l, m] of Object.entries(source)) catalog.register(l, m);
+  available = catalog.localesAvailable();
+}
+
+load(bundledRegistry);
+
+/** A pack in use, as `packs` describes it. Since 1.1. */
+export interface PackInfo {
+  id: string;
+  /** Root of the skill graph its generators belong to ("math"). */
+  subject: string;
+  /** Stages its levels cover, youngest first. */
+  stages: Stage[];
+  /** How many generators it adds. */
+  generators: number;
+}
+
+/** The packs in use: the ones this build ships, then any added with `use`. Since 1.1. */
+export function packs(): PackInfo[] {
+  return registry.packs.map((p) => ({ id: p.manifest.id, subject: p.manifest.subject, stages: [...p.manifest.stages], generators: p.generators.length }));
+}
+
+/**
+ * Add a pack of generators (for example one you wrote, or one published apart from this package). From then on
+ * `list`, `generate` and `exam` include its generators and render its texts. Using the same pack object again does
+ * nothing. Throws, changing nothing, when the pack clashes with those in use: a generator id or a message key that
+ * another pack already has, or a key under another pack's key prefix. Since 1.1.
+ */
+export function use(pack: Pack): void {
+  if (registry.packs.includes(pack)) return;
+  let next: Registry;
+  try {
+    next = createRegistry([...registry.packs, pack]);
+  } catch (e) {
+    fail((e as Error).message.replace(/^exammaker: /, ""));
+  }
+  load(next);
+}
 
 /** Languages this build can write exercises in. English is always complete; the others may fall back to it per text. */
 export function locales(): string[] {

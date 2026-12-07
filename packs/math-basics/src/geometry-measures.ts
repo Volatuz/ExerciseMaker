@@ -4,7 +4,7 @@
  */
 import { defineExercise, OPEN_FIRST, rational } from "@exammaker/core";
 import type { FigureSpec, Rational, Rng, SolutionStep } from "@exammaker/core";
-import { type Cand, type DecimalRange, R, atLevel, cand, decLatex, decText, decimalIn, finish, int, keepPlaces, placesOf, showLatex, variant } from "./kit.js";
+import { type Cand, type DecimalRange, R, atLevel, cand, decLatex, decText, decimalIn, finish, int, keepPlaces, placesOf, showLatex, variant } from "@exammaker/kit-math/kit";
 
 const { add, sub, mul, div } = rational;
 

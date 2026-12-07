@@ -22,7 +22,9 @@ Goal: an open, verifiable, localisable exercise and exam generator with a large 
 - What an exercise practises is a list of **skills** from one skill graph shared by every pack (any depth, the
   subject at the root, with prerequisites). The Area › Topic tree of each pack stays as the browsing view.
 - Content is split into packs by subject and stage band, not by grade (for example `math-early`, `math-primary`,
-  `math-basics` for grades 6 and 7, `math-secondary`, `math-calculus`).
+  `math-basics` for grades 6 and 7, `math-secondary`, `math-calculus`). Each pack has a manifest (`pack.json`:
+  subject, stage band, message-key prefixes); the apps read every pack through `@exammaker/registry`, which refuses
+  packs that clash; helpers shared by math packs live in `packages/kit-math` (decided 2026-12-07).
 
 ## Milestones
 
@@ -33,7 +35,7 @@ Goal: an open, verifiable, localisable exercise and exam generator with a large 
 | M1.5 | Public API: `exammaker` package (`list`, `generate`, `exam`, every text rendered in the requested language), one bundled ES module with types, the same file under `/api/v1/` on the website, checked in Node, in Chromium and from a packed install. | done (npm 1.0.0, 2026-12-03) |
 | M2 | Exam builder in the web app (rows of exercise, level, answer type and count; print / Save as PDF with answer key; standalone HTML; plan in the URL; CLI `exam --items`; API `exam`): done. Still to do: `render-pdf` (real PDF file, shuffled versions A/B). `export`: GIFT/Moodle XML, QTI, JSONL. | in progress |
 | M3 | `template-dsl`: restricted YAML tier for no-code authors, compiled to the same definitions and run through the same verify harness. Contribution site / template validator in the browser. | |
-| M4 | Curriculum mapping and filters: stages per level, the skill graph, CO.MEN and US.CCSS framework files, stage and grade filters in the web app and the API (1.1): done. Still to do: adaptive practice mode; more locales and curriculum files; grades 8 and 9 (Algebra I is next); pack discovery instead of static imports; symbolic answer equivalence for expressions (today expressions compare as normalised text). | in progress |
+| M4 | Curriculum mapping and filters: stages per level, the skill graph, CO.MEN and US.CCSS framework files, stage and grade filters in the web app and the API (1.1): done. Still to do: adaptive practice mode; more locales and curriculum files; grades 8 and 9 (Algebra I is next); loading packs on demand (the registry and `use(pack)` exist; packs are still imported statically); symbolic answer equivalence for expressions (today expressions compare as normalised text). | in progress |
 
 ## Quality bar for every generator
 

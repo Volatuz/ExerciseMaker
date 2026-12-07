@@ -4,8 +4,8 @@
  */
 import { defineExercise, OPEN_FIRST, rat, rational, ratLatex, STANDARD_FORMATS } from "@exammaker/core";
 import type { InstanceBody, Rational, Rng, SolutionStep } from "@exammaker/core";
-import { type Cand, R, atLevel, cand, decAscii, decLatex, decTex, decText, decimal, decimalIn, draw, finish, gcd, keepPlaces, orderBody, orderSteps, placesOf, show, variant } from "./kit.js";
-import type { DecimalRange, Span } from "./kit.js";
+import { type Cand, R, atLevel, cand, decAscii, decLatex, decTex, decText, decimal, decimalIn, draw, finish, gcd, keepPlaces, orderBody, orderSteps, placesOf, show, variant } from "@exammaker/kit-math/kit";
+import type { DecimalRange, Span } from "@exammaker/kit-math/kit";
 
 const { add, sub, mul, div, eq, neg } = rational;
 

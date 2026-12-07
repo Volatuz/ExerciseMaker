@@ -1,5 +1,4 @@
 {
-  "fig.num": "{x}",
   "fig.pct": "{p}%",
   "chart.cat": "{ctx, select, fruit {{i, select, 0 {Apple} 1 {Banana} 2 {Mango} 3 {Orange} 4 {Grape} other {}}} sport {{i, select, 0 {Soccer} 1 {Basketball} 2 {Volleyball} 3 {Swimming} 4 {Cycling} other {}}} pet {{i, select, 0 {Dog} 1 {Cat} 2 {Fish} 3 {Bird} 4 {Rabbit} other {}}} transport {{i, select, 0 {Bus} 1 {Bike} 2 {Car} 3 {Walking} 4 {Metro} other {}}} other {}}",
   "chart.day": "{i, select, 0 {Mon} 1 {Tue} 2 {Wed} 3 {Thu} 4 {Fri} 5 {Sat} other {}}",

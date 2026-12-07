@@ -23,8 +23,8 @@ Work in a pack, for example `packs/math-basics`. Read `packs/math-basics/src/slo
    `params` (the raw numbers you drew, as plain JSON), `answer`, exactly three `distractors` (for a single-value
    answer; `multi`, `select`, `order` and `match` answers have none), `hints`
    for each distractor's `errorType`, and `solution` steps. Distractors should model real student mistakes
-   (sign slip, inverted ratio, forgot to divide). Use `pickRationalDistractors` (or, in math-basics, `finish`
-   and `pickDistractors` from `src/kit.ts`) to guarantee they are distinct and never equal the answer.
+   (sign slip, inverted ratio, forgot to divide). Use `pickRationalDistractors` (or, in a math pack, `finish`
+   and `pickDistractors` from `@exammaker/kit-math/kit`) to guarantee they are distinct and never equal the answer.
 3. **Add messages** to `packs/<pack>/locales/en.json`, or to a topic file such as
    `packs/math-basics/locales/parts/<topic>.en.json` registered in `src/locales.ts` (several phrasings per prompt
    keep exams varied). A key may be defined in only one file per language. Only English is required: a new
@@ -74,6 +74,26 @@ already checked and did not change are not checked again.
 - Each level matches the stage it declares in `src/classification.ts`. In `math-basics` the hardest level matches
   what grades 6 to 9 actually work with: decimals reach ten-thousandths and millionths, not just thousandths. With
   five levels the app calls them Very easy, Easy, Medium, Hard and Very hard.
+
+## Start a new pack
+
+A new subject, or a band of stages `math-basics` does not cover (early childhood, university), goes in a pack of
+its own, for example `packs/math-early`:
+
+1. **`pack.json`**: `{ "id": "math-early", "subject": "math", "stages": ["early-childhood", "primary"],
+   "keyPrefixes": ["early.", "hint.early-"] }`. Pick the prefixes once: every message key of the pack must start
+   with one of them (the labels of its own areas and subtopics, `taxonomy.area.*` and `taxonomy.subtopic.*`, are
+   the only exception), no other pack may use keys under them, and keys can never be renamed once published. So
+   name error types `early-...`, which makes their hint keys `hint.early-...`.
+2. **`package.json`** named `@exammaker/pack-<id>`, depending on `@exammaker/core` (and `@exammaker/kit-math` for
+   the math helpers), and **`src/index.ts`** exporting `pack: Pack` with `manifest`, `generators`, `locales`,
+   `taxonomy` and, if it uses the kit, `libraries: [kitMath]`.
+3. **Ship it**: add it to `bundledPacks` in `packages/registry/src/index.ts` (and the dependency to that
+   package.json). The registry refuses the pack if anything clashes, and `packages/registry/test` checks that every
+   folder under `packs/` is shipped with a matching `pack.json`.
+4. **Tests** as for any exercise, plus `packProblems(pack)` returning `[]` and a fingerprint test writing
+   `test/fingerprints.json` (copy `packs/math-basics/test/pack.test.ts`). Pull requests that only change your pack
+   run only its tests and the shared packages' (see `docs/deploy.md`).
 
 ## Coming later: no-code YAML tier
 

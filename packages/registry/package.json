@@ -1,0 +1,17 @@
+{
+  "name": "@exammaker/registry",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "The packs the apps ship, combined into one registry.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "dependencies": {
+    "@exammaker/core": "workspace:*",
+    "@exammaker/pack-math-basics": "workspace:*"
+  },
+  "devDependencies": {
+    "@exammaker/curriculum": "workspace:*"
+  }
+}

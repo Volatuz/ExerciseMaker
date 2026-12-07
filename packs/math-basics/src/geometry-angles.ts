@@ -6,7 +6,7 @@
  */
 import { defineExercise, OPEN_FIRST, rational } from "@exammaker/core";
 import type { FigureElement, FigureSpec, InstanceBody, Point, Rational, Rng, SelectOption, SolutionStep } from "@exammaker/core";
-import { type Cand, R, cand, decAscii, decLatex, decText, finish, placesOf, variant } from "./kit.js";
+import { type Cand, R, cand, decAscii, decLatex, decText, finish, placesOf, variant } from "@exammaker/kit-math/kit";
 import { fit, letter, nearScale, pt } from "./geometry-extra.js";
 
 const { add, sub, mul, div, eq } = rational;

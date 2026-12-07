@@ -3,7 +3,7 @@
  */
 import { defineExercise, OPEN_FIRST, rational, STANDARD_FORMATS } from "@exammaker/core";
 import type { InstanceBody, Rational, Rng, SolutionStep } from "@exammaker/core";
-import { type Cand, type Fmt, R, atLevel, cand, decAscii, decLatex, decText, decimalIn, draw, finish, fracAscii, keepPlaces, nearby, placesOf, show, showLatex, variant } from "./kit.js";
+import { type Cand, type Fmt, R, atLevel, cand, decAscii, decLatex, decText, decimalIn, draw, finish, fracAscii, keepPlaces, nearby, placesOf, show, showLatex, variant } from "@exammaker/kit-math/kit";
 
 const { add, sub, mul, div, neg } = rational;
 

@@ -3,7 +3,7 @@
  * fingerprints that let the browser checks skip exercises whose output did not change.
  */
 import { describe, expect, it } from "vitest";
-import { generate } from "@exammaker/core";
+import { generate, packLocales, packProblems } from "@exammaker/core";
 import { translationProblems } from "@exammaker/i18n";
 import { packFingerprints } from "@exammaker/verify";
 import { frameworks, isSkill } from "@exammaker/curriculum";
@@ -54,6 +54,17 @@ describe("taxonomy", () => {
       expect(en[`taxonomy.area.${a.id}`], `area ${a.id}`).toBeTruthy();
       for (const s of a.subtopics) expect(en[`taxonomy.subtopic.${a.id}.${s.id}`], `${a.id}.${s.id}`).toBeTruthy();
     }
+  });
+});
+
+describe("manifest", () => {
+  it("matches the pack: subject, stage band, taxonomy (packProblems)", () => {
+    expect(packProblems(pack)).toEqual([]);
+  });
+
+  it("keeps its message keys apart from those of its libraries", () => {
+    const own = new Set(Object.keys(pack.locales.en!));
+    for (const lib of pack.libraries ?? []) for (const k of Object.keys(lib.locales.en ?? {})) expect(own.has(k), `${k} is in ${lib.id} too`).toBe(false);
   });
 });
 
@@ -111,7 +122,7 @@ describe("fingerprints", () => {
   // Committed so that CI can tell which exercises changed since the base commit and run the browser checks only
   // for those (scripts/changed-generators.mjs). Refresh with `pnpm test -u` after changing a generator or its texts.
   it("match test/fingerprints.json", async () => {
-    const fp = packFingerprints(pack, catalog, Object.keys(pack.locales));
+    const fp = packFingerprints(pack, catalog, Object.keys(packLocales(pack)));
     await expect(`${JSON.stringify(fp, null, 2)}\n`).toMatchFileSnapshot("./fingerprints.json");
   });
 });

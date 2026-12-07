@@ -4,8 +4,8 @@
  */
 import { defineExercise, OPEN_FIRST, STANDARD_FORMATS, rat, ratLatex, ratText, rational } from "@exammaker/core";
 import type { Distractor, InstanceBody, MessageRef, Rational, Rng, SolutionStep, ValueAnswer } from "@exammaker/core";
-import { numberLineFigure } from "./charts.js";
-import { type Cand, R, atLevel, cand, compareRat, decAscii, decLatex, decText, decimal, finish, gcd, int, intTex, isExact, nearby, placesOf, show, showLatex, variant } from "./kit.js";
+import { numberLineFigure } from "@exammaker/kit-math/charts";
+import { type Cand, R, atLevel, cand, compareRat, decAscii, decLatex, decText, decimal, finish, gcd, int, intTex, isExact, nearby, placesOf, show, showLatex, variant } from "@exammaker/kit-math/kit";
 
 const { add, sub, mul, div, eq, neg } = rational;
 

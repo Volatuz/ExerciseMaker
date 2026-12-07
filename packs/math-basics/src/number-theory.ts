@@ -4,7 +4,7 @@
  */
 import { defineExercise, OPEN_FIRST, rat } from "@exammaker/core";
 import type { Distractor, InstanceBody, Item, MessageRef, Rng, SelectOption, SolutionStep, ValueAnswer } from "@exammaker/core";
-import { type Cand, atLevel, cand, finish, gcd, lcm, variant } from "./kit.js";
+import { type Cand, atLevel, cand, finish, gcd, lcm, variant } from "@exammaker/kit-math/kit";
 
 const hintsFor = (general: string, errorTypes: (string | undefined)[]): InstanceBody["hints"] => {
   const hints: InstanceBody["hints"] = { general: { key: general } };

@@ -1,15 +1,16 @@
 import type { ExerciseDefinition } from "@exammaker/core";
 import { locales as curriculumLocales } from "@exammaker/curriculum";
 import { Catalog } from "@exammaker/i18n";
-import { pack } from "@exammaker/pack-math-basics";
+import { registry } from "@exammaker/registry";
 import { webLocales } from "../locales.js";
 import type { PracticeState } from "../practice.js";
 
 export const uiLocales = webLocales;
 
-export const generators: readonly ExerciseDefinition[] = pack.generators;
+/** Every generator of the packs the app ships (@exammaker/registry). */
+export const generators: readonly ExerciseDefinition[] = registry.generators;
 
-export const taxonomy = pack.taxonomy;
+export const taxonomy = registry.taxonomy;
 
 /**
  * Locales offered in the language picker: every locale with a UI catalog, English first. Exercise text a locale
@@ -19,7 +20,8 @@ export const locales: readonly string[] = ["en", ...Object.keys(uiLocales).filte
 
 export function buildCatalog(): Catalog {
   const catalog = new Catalog("en");
-  for (const [l, m] of Object.entries(pack.locales)) catalog.register(l, m);
+  // Exercise texts of every pack and of the libraries they use.
+  for (const [l, m] of Object.entries(registry.locales)) catalog.register(l, m);
   for (const [l, m] of Object.entries(uiLocales)) catalog.register(l, m);
   // Names of stages, skills, curriculum frameworks and grades (the filters).
   for (const [l, m] of Object.entries(curriculumLocales)) catalog.register(l, m);

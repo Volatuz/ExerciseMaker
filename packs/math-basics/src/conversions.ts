@@ -5,7 +5,7 @@
  */
 import { defineExercise, OPEN_FIRST, rat, ratLatex, ratText, rational } from "@exammaker/core";
 import type { Distractor, InstanceBody, Rational, Rng, SolutionStep } from "@exammaker/core";
-import { type Cand, R, atLevel, cand, decLatex, decText, finish, gcd, variant } from "./kit.js";
+import { type Cand, R, atLevel, cand, decLatex, decText, finish, gcd, variant } from "@exammaker/kit-math/kit";
 
 const { eq } = rational;
 

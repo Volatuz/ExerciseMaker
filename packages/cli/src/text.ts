@@ -1,17 +1,17 @@
 import { localizeLatexDecimals, MAX_ITEM_COUNT } from "@exammaker/core";
 import type { ExamItem, ExerciseDefinition, ExerciseInstance, Level, ResponseFormat } from "@exammaker/core";
 import { Catalog } from "@exammaker/i18n";
-import { pack } from "@exammaker/pack-math-basics";
+import { registry } from "@exammaker/registry";
 import { answerText, choiceText, keyEntry, trueFalseClaim, webLocales } from "@exammaker/render-web";
 import cliEn from "../locales/en.json";
 import cliEs from "../locales/es.json";
 
 export const cliLocales: Record<string, Record<string, string>> = { en: cliEn, es: cliEs };
 
-/** Every catalog the CLI renders from: pack content, web/exam labels and CLI labels. */
+/** Every catalog the CLI renders from: exercise texts of every pack, web/exam labels and CLI labels. */
 export function buildCatalog(): Catalog {
   const catalog = new Catalog("en");
-  for (const source of [pack.locales, webLocales, cliLocales]) for (const [l, m] of Object.entries(source)) catalog.register(l, m);
+  for (const source of [registry.locales, webLocales, cliLocales]) for (const [l, m] of Object.entries(source)) catalog.register(l, m);
   return catalog;
 }
 
