@@ -73,6 +73,25 @@ node scripts/changed-generators.mjs --base origin/main --out e2e-scope.json
 corepack pnpm e2e --scope e2e-scope.json
 ```
 
+## Unit tests in CI: only the packs that changed
+
+The CI workflow (`ci.yml`) runs the unit tests with the same idea. A pull request runs the tests of the shared
+packages (`packages/*/test`, which are fast and go through every pack) and the tests of each pack it changes;
+`scripts/test-scope.mjs --base <ref>` decides:
+
+- **Everything** runs when anything outside `packs/` changed (the shared packages, scripts, package, lock and
+  config files, the CI workflow), or when the base is unknown.
+- A pack with no changed file is skipped: it gives the same results as at the base, where its tests passed.
+- Documentation alone (`docs/`, Markdown files, licences, the web workflow) runs only the shared packages' tests.
+
+Pushes to `main`, a nightly run (07:17 UTC, 02:17 in Bogotá) and a manual run (Actions > CI > Run workflow) run
+every test, so anything a scoped pull request could miss shows up within a day. Locally:
+
+```sh
+node scripts/test-scope.mjs --base origin/main                                        # what would run, as JSON
+corepack pnpm exec vitest run --passWithNoTests $(node scripts/test-scope.mjs --base origin/main --print-args)
+```
+
 ## The API package (`exammaker`)
 
 `packages/api` builds the public library: `pnpm api:build` writes `packages/api/dist/` (`exammaker.js`, one
