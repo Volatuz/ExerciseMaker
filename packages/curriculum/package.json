@@ -1,0 +1,16 @@
+{
+  "name": "@exammaker/curriculum",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT AND CC-BY-SA-4.0",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "dependencies": {
+    "@exammaker/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@exammaker/i18n": "workspace:*",
+    "@exammaker/pack-math-basics": "workspace:*"
+  }
+}

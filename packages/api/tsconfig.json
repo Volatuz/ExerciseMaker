@@ -4,6 +4,7 @@
     "types": [],
     "paths": {
       "@exammaker/core": ["../core/src/index.ts"],
+      "@exammaker/curriculum": ["../curriculum/src/index.ts"],
       "@exammaker/figures": ["../figures/src/index.ts"],
       "@exammaker/i18n": ["../i18n/src/index.ts"],
       "@exammaker/render-web": ["../render-web/src/index.ts"],

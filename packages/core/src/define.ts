@@ -1,4 +1,5 @@
 import { Rng } from "./rng.js";
+import { isStage, stageRank, type LevelInfo } from "./stages.js";
 import { FORMAT_ANSWER_KINDS, levelRange, MAX_LEVELS, RESPONSE_FORMATS } from "./types.js";
 import type { ExerciseInstance, InstanceBody, Level, LevelCount, ResponseFormat } from "./types.js";
 
@@ -31,11 +32,24 @@ export interface ExerciseDefinition {
    * when `ctx.format` asks for it.
    */
   formats: readonly ResponseFormat[];
+  /**
+   * What the exercise practises: ids in the skill graph (`@exammaker/curriculum`), the main skill first, e.g.
+   * "math.number.fractions.operations". Optional for third-party definitions; every pack in this repository
+   * declares it (a test checks that each id exists).
+   */
+  skills?: readonly string[];
+  /**
+   * One entry per level, easiest first: the stage where that level's content is typically taught (see
+   * `stages.ts`). Optional for third-party definitions; every pack in this repository declares it.
+   */
+  levelInfo?: readonly LevelInfo[];
   /** Return null to reject the draw; the framework redraws from the same stream (still deterministic). */
   generate(ctx: GeneratorContext): InstanceBody | null;
 }
 
 const ID_RE = /^[a-z][a-z0-9]*(\.[a-z][a-z0-9-]*)+$/;
+/** A skill id: one or more dotted lowercase segments, the subject first ("math", "math.algebra.linear-equations"). */
+export const SKILL_ID_RE = /^[a-z][a-z0-9-]*(\.[a-z][a-z0-9-]*)*$/;
 const MAX_ATTEMPTS = 500;
 
 export function defineExercise(def: ExerciseDefinition): Readonly<ExerciseDefinition> {
@@ -44,7 +58,23 @@ export function defineExercise(def: ExerciseDefinition): Readonly<ExerciseDefini
   if (def.formats.length === 0) throw new Error(`${def.id}: declare at least one response format`);
   for (const f of def.formats) if (!RESPONSE_FORMATS.includes(f)) throw new Error(`${def.id}: unknown response format "${f}"`);
   if (new Set(def.formats).size !== def.formats.length) throw new Error(`${def.id}: a response format is listed twice`);
-  return Object.freeze({ ...def, formats: Object.freeze([...def.formats]) });
+  const extra: Pick<ExerciseDefinition, "skills" | "levelInfo"> = {};
+  if (def.skills !== undefined) {
+    if (def.skills.length === 0) throw new Error(`${def.id}: skills, when given, must list at least one skill`);
+    for (const s of def.skills) if (!SKILL_ID_RE.test(s)) throw new Error(`${def.id}: invalid skill id "${s}"`);
+    if (new Set(def.skills).size !== def.skills.length) throw new Error(`${def.id}: a skill is listed twice`);
+    extra.skills = Object.freeze([...def.skills]);
+  }
+  if (def.levelInfo !== undefined) {
+    if (def.levelInfo.length !== def.levels) throw new Error(`${def.id}: levelInfo has ${def.levelInfo.length} entries for ${def.levels} level(s)`);
+    for (const [i, info] of def.levelInfo.entries()) {
+      if (!isStage(info?.stage)) throw new Error(`${def.id}: level ${i} has an unknown stage "${String(info?.stage)}"`);
+      // Levels only get harder, so a later level never sits at an earlier stage.
+      if (i > 0 && stageRank(info.stage) < stageRank(def.levelInfo[i - 1]!.stage)) throw new Error(`${def.id}: level ${i} (${info.stage}) is at an earlier stage than level ${i - 1}`);
+    }
+    extra.levelInfo = Object.freeze(def.levelInfo.map((info) => Object.freeze({ stage: info.stage })));
+  }
+  return Object.freeze({ ...def, formats: Object.freeze([...def.formats]), ...extra });
 }
 
 /** The levels of a generator, easiest first. */
