@@ -39,10 +39,12 @@ import { statsExtra } from "./stats-extra.js";
 import { parentheses } from "./parentheses.js";
 import { fractionPercent, repeatingDecimals } from "./conversions.js";
 import { polygonPerimeter } from "./perimeter.js";
+import { classify } from "./classification.js";
 
 export const pack = {
   id: "math-basics",
-  generators: [combinations, linearEquations, slopeTwoPoints, geometricMean, harmonicMean, quadraticMean, centralTendency, meanMedianMode, range, probability, permutations, ...integers, ...divisibility, ...fractions, ...decimals, ...proportionMeasure, metricPrefixes, ...geometryMeasures, ...numeration, ...numberTheory, ...fractionTypes, ...sets, ...measuresStats, ...percent, ...decimalContext, ...geometryFigures, ...transformations, ...graphs, parentheses, repeatingDecimals, fractionPercent, polygonPerimeter, ...numbersExtra, ...ratiosPack, ...measuresExtra, ...geometryExtra, ...geometryAngles, ...geometryShapes, ...statsExtra] as ExerciseDefinition[],
+  // Every generator with its skills and the stage of each level (src/classification.ts).
+  generators: classify([combinations, linearEquations, slopeTwoPoints, geometricMean, harmonicMean, quadraticMean, centralTendency, meanMedianMode, range, probability, permutations, ...integers, ...divisibility, ...fractions, ...decimals, ...proportionMeasure, metricPrefixes, ...geometryMeasures, ...numeration, ...numberTheory, ...fractionTypes, ...sets, ...measuresStats, ...percent, ...decimalContext, ...geometryFigures, ...transformations, ...graphs, parentheses, repeatingDecimals, fractionPercent, polygonPerimeter, ...numbersExtra, ...ratiosPack, ...measuresExtra, ...geometryExtra, ...geometryAngles, ...geometryShapes, ...statsExtra] as ExerciseDefinition[]),
   locales,
   taxonomy,
 };
@@ -75,3 +77,4 @@ export * from "./geometry-angles.js";
 export * from "./geometry-shapes.js";
 export * from "./stats-extra.js";
 export { localeParts } from "./locales.js";
+export { classification } from "./classification.js";

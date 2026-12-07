@@ -1,6 +1,6 @@
 {
   "name": "exammaker",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Seeded, verified, localisable math exercises and exams (grades 6 to 9, English and Spanish). Runs offline in Node and the browser.",
   "type": "module",
   "license": "MIT AND CC-BY-SA-4.0",
@@ -35,6 +35,7 @@
   },
   "devDependencies": {
     "@exammaker/core": "workspace:*",
+    "@exammaker/curriculum": "workspace:*",
     "@exammaker/figures": "workspace:*",
     "@exammaker/i18n": "workspace:*",
     "@exammaker/pack-math-basics": "workspace:*",

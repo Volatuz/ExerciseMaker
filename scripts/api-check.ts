@@ -50,6 +50,10 @@ function sampleCalls(api: Api) {
   for (const locale of api.locales()) {
     const gens = api.list({ locale });
     out[`list.${locale}`] = gens;
+    out[`stages.${locale}`] = api.stages({ locale });
+    out[`skills.${locale}`] = api.skills({ locale });
+    out[`curricula.${locale}`] = api.curricula({ locale });
+    out[`list.filtered.${locale}`] = api.list({ locale, curriculum: "CO.MEN", grade: "6", stage: "primary", skill: "math.number" });
     for (const g of gens) {
       for (const level of new Set([0, g.levels - 1])) out[`${g.id}.${level}.${locale}`] = api.generate({ generator: g.id, level, seed: "bundle", count: 2, locale });
     }
@@ -78,7 +82,7 @@ check(Object.keys(fromBundle).length === Object.keys(expected).length, "bundle a
 check(String(expected.error).startsWith("RangeError: exammaker: unknown generator"), `errors are RangeErrors that name the problem (got ${expected.error})`);
 const types = readFileSync(join(pkgDir, "dist", "exammaker.d.ts"), "utf8");
 check(!/from\s+["']@exammaker\//.test(types), "exammaker.d.ts still imports a workspace package");
-for (const name of ["list", "generate", "exam", "locales"]) check(types.includes(`export declare function ${name}(`), `exammaker.d.ts declares ${name}()`);
+for (const name of ["list", "generate", "exam", "locales", "stages", "skills", "curricula"]) check(types.includes(`export declare function ${name}(`), `exammaker.d.ts declares ${name}()`);
 if (!failures) console.log(`bundle: ${Object.keys(expected).length} calls identical to the source in Node`);
 
 // 2. The npm tarball, installed and used as a user would.

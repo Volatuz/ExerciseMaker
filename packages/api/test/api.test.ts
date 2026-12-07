@@ -3,7 +3,7 @@ import { assembleExam, generate as coreGenerate } from "@exammaker/core";
 import type { ExerciseDefinition, Level } from "@exammaker/core";
 import { pack } from "@exammaker/pack-math-basics";
 import { describe, expect, it } from "vitest";
-import { exam, type Exercise, FORMATS, generate, LIMITS, list, locales, VERSION } from "../src/index.js";
+import { curricula, exam, type Exercise, FORMATS, generate, LIMITS, list, locales, skills, stages, VERSION } from "../src/index.js";
 
 const defs = pack.generators as ExerciseDefinition[];
 const pkg = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8")) as { version: string; name: string };
@@ -102,8 +102,82 @@ describe("list", () => {
     expect(list({ topic: "no-such-topic" })).toEqual([]);
   });
 
+  it("gives the skills, the stage of each level and the curriculum grades of each generator", () => {
+    const all = list({ locale: "es" });
+    for (const g of all) {
+      expect(g.skills.length, g.id).toBeGreaterThan(0);
+      expect(g.stages, g.id).toHaveLength(g.levels);
+      for (const n of [...g.skills, ...g.stages]) expect(n.name.length, g.id).toBeGreaterThan(0);
+    }
+    const fa = all.find((g) => g.id === "fractions.add-subtract")!;
+    expect(fa.skills[0]).toEqual({ id: "math.number.fractions.operations", name: "Operaciones con fracciones" });
+    expect(fa.stages.map((s) => s.id)).toEqual(["primary", "primary", "lower-secondary", "lower-secondary", "lower-secondary"]);
+    expect(fa.stages[0]!.name).toBe("Primaria");
+    expect(fa.grades).toEqual([{ framework: { id: "US.CCSS", name: "Estados Unidos (Common Core)" }, grade: { id: "5", name: "Grado 5" } }]);
+  });
+
+  it("filters by skill, stage, curriculum and grade, and combines filters", () => {
+    const fractions = list({ skill: "math.number.fractions" });
+    expect(fractions.length).toBeGreaterThan(10);
+    expect(fractions.every((g) => g.skills.some((s) => s.id.startsWith("math.number.fractions")))).toBe(true);
+    expect(list({ skill: "math" })).toHaveLength(defs.length);
+    const upper = list({ stage: "upper-secondary" }).map((g) => g.id);
+    expect(upper).toContain("combinatorics.combinations");
+    expect(upper).not.toContain("fractions.add-subtract");
+    expect(list({ stage: "university-advanced" })).toEqual([]);
+    const grade6 = list({ curriculum: "CO.MEN", grade: "6" }).map((g) => g.id);
+    expect(grade6).toContain("numeration.roman-to-arabic");
+    expect(grade6).not.toContain("statistics.histogram");
+    expect(list({ curriculum: "CO.MEN.6" }).map((g) => g.id)).toEqual(grade6);
+    expect(list({ curriculum: "US.CCSS.HSS-CP" }).map((g) => g.id).sort()).toEqual(["combinatorics.combinations", "combinatorics.permutations"]);
+    expect(list({ curriculum: "XX" })).toEqual([]);
+    const both = list({ curriculum: "CO.MEN", grade: "6", skill: "math.statistics" });
+    expect(both.length).toBeGreaterThan(0);
+    expect(both.every((g) => grade6.includes(g.id) && g.skills.some((s) => s.id.startsWith("math.statistics")))).toBe(true);
+  });
+
+  it("rejects unknown skills, stages and grades, and a grade without a framework", () => {
+    expect(() => list({ skill: "math.fractionz" })).toThrow(/unknown skill "math.fractionz"/);
+    expect(() => list({ stage: "grade-6" as "primary" })).toThrow(/unknown stage "grade-6"/);
+    expect(() => list({ grade: "6" })).toThrow(/grade needs curriculum set to a framework id/);
+    expect(() => list({ curriculum: "CO.MEN.6", grade: "6" })).toThrow(/grade needs curriculum/);
+    expect(() => list({ curriculum: "CO.MEN", grade: "11" })).toThrow(/CO.MEN lists no generators for grade "11"/);
+  });
+
   it("rejects an unknown locale", () => {
     expect(() => list({ locale: "fr" })).toThrow(/unknown locale "fr" \(available: en, es/);
+  });
+});
+
+describe("stages, skills and curricula", () => {
+  it("lists the six stages in order, named in each language", () => {
+    expect(stages().map((s) => s.id)).toEqual(["early-childhood", "primary", "lower-secondary", "upper-secondary", "university-intro", "university-advanced"]);
+    expect(stages({ locale: "es" })[1]).toEqual({ id: "primary", name: "Primaria" });
+  });
+
+  it("lists the skill graph with parents before children, and every skill a generator uses", () => {
+    const all = skills({ locale: "es" });
+    const seen = new Set<string>();
+    for (const s of all) {
+      if (s.parent !== null) expect(seen.has(s.parent), s.id).toBe(true);
+      seen.add(s.id);
+      for (const p of s.prereqs) expect(all.some((x) => x.id === p)).toBe(true);
+    }
+    for (const d of defs) for (const s of d.skills ?? []) expect(seen.has(s), `${d.id}: ${s}`).toBe(true);
+    expect(all[0]).toEqual({ id: "math", name: "Matemáticas", parent: null, prereqs: [] });
+  });
+
+  it("lists the frameworks with their grades", () => {
+    const fws = curricula({ locale: "es" });
+    expect(fws.map((f) => f.id)).toEqual(["CO.MEN", "US.CCSS"]);
+    expect(fws[0]!.grades).toEqual([{ id: "6", name: "Grado 6" }, { id: "7", name: "Grado 7" }]);
+    for (const f of fws) for (const g of f.grades) expect(list({ curriculum: f.id, grade: g.id }).length, `${f.id} ${g.id}`).toBeGreaterThan(0);
+  });
+
+  it("rejects an unknown locale", () => {
+    expect(() => stages({ locale: "xx" })).toThrow(/unknown locale/);
+    expect(() => skills({ locale: "xx" })).toThrow(/unknown locale/);
+    expect(() => curricula({ locale: "xx" })).toThrow(/unknown locale/);
   });
 });
 

@@ -17,7 +17,10 @@ export interface ExamPick {
 
 export interface ExamViewContext {
   generators: readonly ExerciseDefinition[];
+  /** Every exercise, to show where each row of the plan sits. */
   tree: readonly TaxonomyArea[];
+  /** What the "add exercises" picker browses: the tree narrowed by the stage and grade filters. Default: `tree`. */
+  pickTree?: readonly TaxonomyArea[];
   catalog: Catalog;
   locale: string;
   renderMath: (latex: string) => string;
@@ -74,14 +77,15 @@ export function examView(ctx: ExamViewContext): HTMLElement[] {
   const addStatus = el("p", { id: "x-add-status", class: "status", role: "status" });
 
   function buildAddPanel() {
-    if (!defs.has(pick.generator)) pick.generator = firstGenerator(ctx.tree, ctx.tree[0]?.id ?? "") ?? ctx.generators[0]?.id ?? "";
+    const tree = ctx.pickTree ?? ctx.tree;
+    if (!defs.has(pick.generator) || !locate(tree, pick.generator)) pick.generator = firstGenerator(tree, tree[0]?.id ?? "") ?? ctx.generators[0]?.id ?? "";
     // Keep the picked level where this exercise has it, and an answer type it supports (levels and formats differ per exercise).
     const def = defs.get(pick.generator);
     if (def) Object.assign(pick, fitToGenerator(def, pick.level, pick.format));
-    const here = locate(ctx.tree, pick.generator) ?? { area: ctx.tree[0]?.id ?? "", subtopic: ctx.tree[0]?.subtopics[0]?.id ?? "" };
-    const area = ctx.tree.find((a) => a.id === here.area);
+    const here = locate(tree, pick.generator) ?? { area: tree[0]?.id ?? "", subtopic: tree[0]?.subtopics[0]?.id ?? "" };
+    const area = tree.find((a) => a.id === here.area);
     const sub = area?.subtopics.find((s) => s.id === here.subtopic);
-    const areaSel = el("select", { id: "x-area", name: "area" }, ...ctx.tree.map((a) => el("option", { value: a.id }, ctx.label(areaLabelKey(a.id), a.id))));
+    const areaSel = el("select", { id: "x-area", name: "area" }, ...tree.map((a) => el("option", { value: a.id }, ctx.label(areaLabelKey(a.id), a.id))));
     areaSel.value = here.area;
     const subSel = el("select", { id: "x-subtopic", name: "subtopic" }, ...(area?.subtopics ?? []).map((s) => el("option", { value: s.id }, ctx.label(subtopicLabelKey(here.area, s.id), s.id))));
     subSel.value = here.subtopic;
@@ -124,11 +128,11 @@ export function examView(ctx: ExamViewContext): HTMLElement[] {
       pick.generator = generator;
     };
     areaSel.addEventListener("change", () => {
-      choose(firstGenerator(ctx.tree, areaSel.value) ?? pick.generator);
+      choose(firstGenerator(tree, areaSel.value) ?? pick.generator);
       rebuild("x-area");
     });
     subSel.addEventListener("change", () => {
-      choose(firstGenerator(ctx.tree, areaSel.value, subSel.value) ?? pick.generator);
+      choose(firstGenerator(tree, areaSel.value, subSel.value) ?? pick.generator);
       rebuild("x-subtopic");
     });
     genSel.addEventListener("change", () => {

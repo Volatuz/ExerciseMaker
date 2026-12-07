@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { Rng, checkAnswer, checkMatch, checkOrder, checkParts, checkSelection, decimalSeparator, defineExercise, generate, levelsOf, localizeDecimals, localizeLatexDecimals, parseRational, rat, STANDARD_FORMATS } from "../src/index.js";
+import { Rng, checkAnswer, checkMatch, checkOrder, checkParts, checkSelection, decimalSeparator, defineExercise, generate, levelsOf, localizeDecimals, localizeLatexDecimals, parseRational, rat, STANDARD_FORMATS, STAGES, isStage, stageOf, stagesOf } from "../src/index.js";
 import type { Answer, ExerciseDefinition, ValueAnswer } from "../src/index.js";
 
 type Kind<K extends Answer["kind"]> = Extract<Answer, { kind: K }>;
@@ -170,6 +170,27 @@ describe("levels and formats", () => {
     expect(() => def({ formats: [] })).toThrow(/at least one/);
     expect(() => def({ formats: ["choice", "choice"] })).toThrow(/twice/);
     expect(() => def({ formats: ["essay" as "open"] })).toThrow(/unknown response format/);
+  });
+
+  it("validates skills and the stage of each level", () => {
+    const P = { stage: "primary" } as const, L = { stage: "lower-secondary" } as const;
+    const d = def({ skills: ["math.number.fractions"], levelInfo: [P, P, L, L] });
+    expect(d.skills).toEqual(["math.number.fractions"]);
+    expect(stagesOf(d)).toEqual(["primary", "primary", "lower-secondary", "lower-secondary"]);
+    expect(stageOf(d, 2)).toBe("lower-secondary");
+    expect(Object.isFrozen(d.skills)).toBe(true);
+    expect(Object.isFrozen(d.levelInfo)).toBe(true);
+    // Optional: a definition without them still works, and says nothing about stages.
+    expect(stagesOf(def())).toBeNull();
+    expect(stageOf(def(), 0)).toBeNull();
+    expect(() => def({ skills: [] })).toThrow(/at least one skill/);
+    expect(() => def({ skills: ["Math.Fractions"] })).toThrow(/invalid skill id/);
+    expect(() => def({ skills: ["math.a", "math.a"] })).toThrow(/listed twice/);
+    expect(() => def({ levelInfo: [P, P, L] })).toThrow(/3 entries for 4 level/);
+    expect(() => def({ levelInfo: [P, P, L, { stage: "grade-7" as "primary" }] })).toThrow(/unknown stage/);
+    expect(() => def({ levelInfo: [P, L, P, L] })).toThrow(/earlier stage than level 1/);
+    expect(STAGES.map(isStage)).toEqual(STAGES.map(() => true));
+    expect(isStage("grade-6")).toBe(false);
   });
 
   it("generates only the levels and formats a generator declares", () => {

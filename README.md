@@ -15,6 +15,10 @@ as drop-in locale packs).
 
 **<https://volatuz.github.io/ExerciseMaker/>**: nothing to install, works offline once loaded.
 
+- **Filters** (both views): narrow the pickers to a **stage** (primary, lower secondary, upper secondary...: where
+  a level's content is typically taught, on one scale for every country) and to a **curriculum grade** (Colombia's
+  MEN standards, grades 6 and 7; the US Common Core, grades 3 to 8 and high school). A stage also moves the exercise
+  to its first level at that stage.
 - **Practice**: choose Area › Topic › Exercise, a level and an answer type; answer, get a hint for the mistake you
   made, and see the worked solution. The state lives in the URL
   (`#g=<generator>&l=<level>&f=<format>&s=<seed>&lang=<locale>`), so a link reproduces the same exercise.
@@ -76,12 +80,30 @@ list({ locale: "es", topic: "fractions" });
 //    levels: 5, levelNames: ["Muy fácil", "Fácil", "Medio", "Difícil", "Muy difícil"],
 //    formats: ["open", "choice", "true-false"], formatNames: ["Respuesta abierta", "Opción múltiple", "Verdadero o falso"],
 //    defaultFormat: "open", description: "Add and subtract fractions. Level 0: same denominator; ...",
-//    topic: "arithmetic.fractions", tags: [...], curriculum: [...] }, ...]
+//    topic: "arithmetic.fractions", tags: [...], curriculum: [...],
+//    skills: [{ id: "math.number.fractions.operations", name: "Operaciones con fracciones" }],
+//    stages: [{ id: "primary", name: "Primaria" }, { id: "primary", ... }, { id: "lower-secondary", ... }, ...],
+//    grades: [{ framework: { id: "US.CCSS", name: "Estados Unidos (Common Core)" }, grade: { id: "5", name: "Grado 5" } }] }, ...]
+
+list({ curriculum: "CO.MEN", grade: "6", stage: "primary", skill: "math.number" });
 ```
 
-Every generator in the web app's order (Area › Subtopic › exercise). `topic` keeps those whose id, area,
-area.subtopic, topic path or tags equal it or start with it plus a dot (`"geometry"`, `"integers.number-theory"`,
-`"statistics"`). `description` is the author's English summary of what each level asks.
+Every generator in the web app's order (Area › Subtopic › exercise). `description` is the author's English summary
+of what each level asks. Filters combine; each one given must match:
+
+| Option | Keeps generators… |
+| --- | --- |
+| `topic` | whose id, area, area.subtopic, topic path or tags equal it or start with it plus a dot (`"geometry"`, `"integers.number-theory"`, `"statistics"`) |
+| `skill` | that practise this skill or one below it (`"math.number.fractions"`; see `skills()`) |
+| `stage` | with at least one level at this stage (see `stages()`) |
+| `curriculum` | listed by this framework or code: `"CO.MEN"`, `"CO.MEN.6"`, `"US.CCSS.7.RP"` (see `curricula()`) |
+| `grade` | with `curriculum` set to a framework id: listed for this grade (`"6"`, `"HS"`) |
+
+`skills`, `stages` and `grades` describe each generator: what it practises (the main skill first), the stage of
+each level (one per level, easiest first), and every curriculum grade that lists it. Three functions describe the
+values: `stages({ locale })` the six stages from early childhood to advanced university courses, `skills({ locale })`
+the skill graph (each skill with its `parent` and `prereqs`), `curricula({ locale })` the frameworks and their grades.
+These arrived in 1.1.
 
 ### `generate(options)`: exercises
 
@@ -166,8 +188,8 @@ copies. The result also has `title`, `seed`, `locale` and `rows` (with the defau
 
 ### Errors, determinism and versions
 
-- A bad option (unknown generator, a level or format the generator lacks, count out of range, unknown locale)
-  throws a `RangeError` whose message names the problem and the allowed values.
+- A bad option (unknown generator, a level or format the generator lacks, count out of range, unknown locale,
+  skill, stage or grade) throws a `RangeError` whose message names the problem and the allowed values.
 - Results depend only on the options: the same options give the same exercises in Node, in any browser and in the
   web app. `VERSION` says which version you have, `locales()` which languages, `LIMITS` the limits above.
 - Within 1.x the functions and fields above stay; new versions add generators, levels, answer types, fields and
@@ -246,6 +268,7 @@ See [docs/schema.md](docs/schema.md) and [docs/architecture.md](docs/architectur
 | `packages/core` | Schema types, `defineExercise`, seeded RNG, rational arithmetic, answer matching |
 | `packages/i18n` | ICU MessageFormat catalog, pluggable locales |
 | `packages/figures` | Declarative figure spec to SVG |
+| `packages/curriculum` | The skill graph, curriculum framework files (grades and codes) and the names of skills, stages and grades |
 | `packages/verify` | Test harness: invariants, independent-oracle fuzzing, variety, determinism |
 | `packages/render-web` | Web app (practice and exam builder) and the printable exam sheet / standalone HTML renderer |
 | `packages/cli` | The `exammaker` command |

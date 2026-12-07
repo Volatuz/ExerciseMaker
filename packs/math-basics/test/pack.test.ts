@@ -6,6 +6,7 @@ import { describe, expect, it } from "vitest";
 import { generate } from "@exammaker/core";
 import { translationProblems } from "@exammaker/i18n";
 import { packFingerprints } from "@exammaker/verify";
+import { frameworks, isSkill } from "@exammaker/curriculum";
 import { combinations, localeParts, pack } from "../src/index.js";
 import { coreCases } from "./cases/core.js";
 import { decimalCases } from "./cases/decimals.js";
@@ -53,6 +54,22 @@ describe("taxonomy", () => {
       expect(en[`taxonomy.area.${a.id}`], `area ${a.id}`).toBeTruthy();
       for (const s of a.subtopics) expect(en[`taxonomy.subtopic.${a.id}.${s.id}`], `${a.id}.${s.id}`).toBeTruthy();
     }
+  });
+});
+
+describe("classification", () => {
+  it("gives every generator skills from the skill graph and a stage for each level", () => {
+    for (const def of pack.generators) {
+      expect(def.skills?.length, def.id).toBeGreaterThan(0);
+      for (const s of def.skills ?? []) expect(isSkill(s), `${def.id}: unknown skill ${s}`).toBe(true);
+      expect(def.levelInfo?.length, def.id).toBe(def.levels);
+    }
+  });
+
+  it("finds every curriculum code of a generator in its framework file, listing that generator", () => {
+    const mapped = new Map<string, Set<string>>();
+    for (const f of frameworks) for (const g of f.grades) for (const m of g.mappings) mapped.set(m.code, new Set(m.generators));
+    for (const def of pack.generators) for (const code of def.curriculum) expect(mapped.get(code)?.has(def.id), `${def.id}: ${code}`).toBe(true);
   });
 });
 

@@ -94,3 +94,12 @@ map keys to ICU MessageFormat strings; a key lives in exactly one file per langu
 strings or numbers by the generator. Decimals are written with a point and shown with the reader's separator
 (`3,5` in Spanish); lists that may hold decimals are separated by `"; "`. English must have every key; another
 language may lack some, which then show in English.
+
+## Classification of a generator (not in instances)
+
+A definition may also declare `skills` (ids in the skill graph of `packages/curriculum`, the main one first) and
+`levelInfo` (one `{ stage }` per level, easiest first). Neither is copied into instances, so adding or correcting
+them never changes an exercise. Stages, from the earliest: `early-childhood`, `primary`, `lower-secondary`,
+`upper-secondary`, `university-intro`, `university-advanced` (based on UNESCO's ISCED levels). A later level never
+sits at an earlier stage. The API returns both in `list()` (`skills`, `stages`), together with the curriculum
+grades that list the generator (`grades`).

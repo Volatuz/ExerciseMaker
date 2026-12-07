@@ -1,0 +1,630 @@
+{
+  "id": "US.CCSS",
+  "grades": [
+    {
+      "id": "3",
+      "mappings": [
+        {
+          "code": "US.CCSS.3.G.A.1",
+          "generators": [
+            "geometry.polygon-identify"
+          ]
+        },
+        {
+          "code": "US.CCSS.3.MD.B.3",
+          "generators": [
+            "statistics.bar-chart"
+          ]
+        },
+        {
+          "code": "US.CCSS.3.MD.D.8",
+          "generators": [
+            "geometry.polygon-perimeter"
+          ]
+        },
+        {
+          "code": "US.CCSS.3.NF.A.1",
+          "generators": [
+            "fractions.from-picture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "mappings": [
+        {
+          "code": "US.CCSS.4.G.A.1",
+          "generators": [
+            "geometry.angle-classify"
+          ]
+        },
+        {
+          "code": "US.CCSS.4.G.A.3",
+          "generators": [
+            "geometry.symmetry-axes"
+          ]
+        },
+        {
+          "code": "US.CCSS.4.MD.A.2",
+          "generators": [
+            "measurement.time-sexagesimal"
+          ]
+        },
+        {
+          "code": "US.CCSS.4.MD.C.6",
+          "generators": [
+            "geometry.angle-measure"
+          ]
+        },
+        {
+          "code": "US.CCSS.4.NBT.B.6",
+          "generators": [
+            "integers.division-remainder"
+          ]
+        },
+        {
+          "code": "US.CCSS.4.NF.A.1",
+          "generators": [
+            "fractions.equivalent",
+            "fractions.simplify"
+          ]
+        },
+        {
+          "code": "US.CCSS.4.NF.A.2",
+          "generators": [
+            "fractions.compare"
+          ]
+        },
+        {
+          "code": "US.CCSS.4.NF.B.3",
+          "generators": [
+            "fractions.mixed-numbers"
+          ]
+        },
+        {
+          "code": "US.CCSS.4.NF.C.6",
+          "generators": [
+            "decimals.decimal-to-fraction",
+            "decimals.fraction-to-decimal",
+            "decimals.from-grid"
+          ]
+        },
+        {
+          "code": "US.CCSS.4.OA.A.3",
+          "generators": [
+            "decimals.estimation"
+          ]
+        },
+        {
+          "code": "US.CCSS.4.OA.B.4",
+          "generators": [
+            "integers.divisibility",
+            "integers.divisors",
+            "integers.multiples",
+            "integers.primes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "mappings": [
+        {
+          "code": "US.CCSS.5.MD.A.1",
+          "generators": [
+            "measurement.area-units",
+            "measurement.imperial-length",
+            "measurement.mass",
+            "measurement.metric-length",
+            "measurement.metric-prefixes"
+          ]
+        },
+        {
+          "code": "US.CCSS.5.MD.C.3",
+          "generators": [
+            "measurement.volume-capacity"
+          ]
+        },
+        {
+          "code": "US.CCSS.5.NBT.A.1",
+          "generators": [
+            "decimals.place-value"
+          ]
+        },
+        {
+          "code": "US.CCSS.5.NBT.A.2",
+          "generators": [
+            "decimals.powers-of-ten"
+          ]
+        },
+        {
+          "code": "US.CCSS.5.NBT.A.3",
+          "generators": [
+            "decimals.compare",
+            "decimals.place-value"
+          ]
+        },
+        {
+          "code": "US.CCSS.5.NBT.A.3.A",
+          "generators": [
+            "decimals.words-to-number"
+          ]
+        },
+        {
+          "code": "US.CCSS.5.NBT.A.4",
+          "generators": [
+            "decimals.rounding"
+          ]
+        },
+        {
+          "code": "US.CCSS.5.NBT.B.5",
+          "generators": [
+            "integers.long-multiplication"
+          ]
+        },
+        {
+          "code": "US.CCSS.5.NBT.B.7",
+          "generators": [
+            "decimals.multiply"
+          ]
+        },
+        {
+          "code": "US.CCSS.5.NF.A.1",
+          "generators": [
+            "fractions.add-subtract"
+          ]
+        },
+        {
+          "code": "US.CCSS.5.NF.B.4",
+          "generators": [
+            "fractions.multiply"
+          ]
+        },
+        {
+          "code": "US.CCSS.5.NF.B.6",
+          "generators": [
+            "fractions.word-problems"
+          ]
+        },
+        {
+          "code": "US.CCSS.5.OA.A.1",
+          "generators": [
+            "integers.parentheses"
+          ]
+        },
+        {
+          "code": "US.CCSS.5.OA.B.3",
+          "generators": [
+            "patterns.sequences"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "mappings": [
+        {
+          "code": "US.CCSS.6.EE.A.1",
+          "generators": [
+            "fractions.order-of-operations",
+            "fractions.powers-roots",
+            "integers.order-of-operations",
+            "integers.powers"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.EE.A.2.C",
+          "generators": [
+            "integers.parentheses"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.EE.B.7",
+          "generators": [
+            "algebra.one-step-equations"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.G.A.1",
+          "generators": [
+            "geometry.composite-area",
+            "geometry.polygon-perimeter",
+            "geometry.quadrilateral-area",
+            "geometry.triangle-area"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.G.A.2",
+          "generators": [
+            "geometry.prism-volume"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.G.A.4",
+          "generators": [
+            "geometry.prism-surface",
+            "geometry.solids-euler"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.NS.A.1",
+          "generators": [
+            "fractions.divide",
+            "fractions.word-problems"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.NS.B.2",
+          "generators": [
+            "integers.division-remainder"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.NS.B.3",
+          "generators": [
+            "decimals.add-subtract",
+            "decimals.divide",
+            "decimals.multiply",
+            "decimals.word-problems"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.NS.B.4",
+          "generators": [
+            "integers.divisibility",
+            "integers.divisors",
+            "integers.gcd",
+            "integers.lcm",
+            "integers.multiples",
+            "integers.prime-factorization"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.NS.C.6",
+          "generators": [
+            "decimals.number-line"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.NS.C.6.B",
+          "generators": [
+            "geometry.reflection"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.NS.C.6.C",
+          "generators": [
+            "geometry.coordinates",
+            "rationals.number-line"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.NS.C.7",
+          "generators": [
+            "integers.absolute-value",
+            "integers.compare",
+            "rationals.order"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.NS.C.8",
+          "generators": [
+            "geometry.coordinates"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.RP.A.1",
+          "generators": [
+            "proportionality.ratios"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.RP.A.2",
+          "generators": [
+            "decimals.unit-price"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.RP.A.3",
+          "generators": [
+            "proportionality.direct",
+            "proportionality.ratios",
+            "proportionality.sharing"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.RP.A.3.B",
+          "generators": [
+            "decimals.unit-price"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.RP.A.3.C",
+          "generators": [
+            "proportionality.fraction-percent",
+            "proportionality.percent-problems",
+            "statistics.pie-chart"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.SP.A.3",
+          "generators": [
+            "statistics.central-tendency"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.SP.B.4",
+          "generators": [
+            "statistics.frequency-table",
+            "statistics.histogram"
+          ]
+        },
+        {
+          "code": "US.CCSS.6.SP.B.5",
+          "generators": [
+            "statistics.central-tendency",
+            "statistics.frequency-mean",
+            "statistics.mean-median-mode",
+            "statistics.range"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "mappings": [
+        {
+          "code": "US.CCSS.7.EE.B.3",
+          "generators": [
+            "decimals.estimation",
+            "decimals.word-problems"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.G.A.1",
+          "generators": [
+            "geometry.scale-factor",
+            "proportionality.scale"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.G.A.2",
+          "generators": [
+            "geometry.triangle-classify"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.G.B.4",
+          "generators": [
+            "geometry.circle-area",
+            "geometry.circumference"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.G.B.5",
+          "generators": [
+            "geometry.angle-pairs"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.G.B.6",
+          "generators": [
+            "geometry.composite-area",
+            "geometry.prism-surface",
+            "geometry.prism-volume",
+            "geometry.regular-polygon-area"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.NS.A.1",
+          "generators": [
+            "integers.add-subtract",
+            "rationals.number-line"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.NS.A.2",
+          "generators": [
+            "integers.multiply-divide"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.NS.A.2.D",
+          "generators": [
+            "decimals.fraction-to-decimal",
+            "decimals.repeating",
+            "rationals.order"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.NS.A.3",
+          "generators": [
+            "integers.order-of-operations",
+            "integers.word-problems"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.RP.A.2",
+          "generators": [
+            "proportionality.compound",
+            "proportionality.direct"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.RP.A.2.A",
+          "generators": [
+            "proportionality.variation-type"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.RP.A.2.B",
+          "generators": [
+            "proportionality.variation-type"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.RP.A.3",
+          "generators": [
+            "proportionality.percent-change",
+            "proportionality.percent-problems",
+            "proportionality.simple-interest"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.SP.A.1",
+          "generators": [
+            "statistics.population-sample"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.SP.C.5",
+          "generators": [
+            "probability.simple-events"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.SP.C.6",
+          "generators": [
+            "probability.experimental"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.SP.C.7",
+          "generators": [
+            "probability.experimental"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.SP.C.7a",
+          "generators": [
+            "probability.simple-events"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.SP.C.8",
+          "generators": [
+            "combinatorics.multiplication-principle"
+          ]
+        },
+        {
+          "code": "US.CCSS.7.SP.C.8b",
+          "generators": [
+            "probability.simple-events"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "mappings": [
+        {
+          "code": "US.CCSS.8.EE.A.1",
+          "generators": [
+            "integers.powers"
+          ]
+        },
+        {
+          "code": "US.CCSS.8.EE.A.2",
+          "generators": [
+            "fractions.powers-roots",
+            "integers.roots"
+          ]
+        },
+        {
+          "code": "US.CCSS.8.EE.A.3",
+          "generators": [
+            "decimals.scientific-notation"
+          ]
+        },
+        {
+          "code": "US.CCSS.8.EE.A.4",
+          "generators": [
+            "decimals.scientific-notation"
+          ]
+        },
+        {
+          "code": "US.CCSS.8.EE.B.5",
+          "generators": [
+            "geometry.slope-two-points"
+          ]
+        },
+        {
+          "code": "US.CCSS.8.EE.C.7",
+          "generators": [
+            "algebra.linear-equations"
+          ]
+        },
+        {
+          "code": "US.CCSS.8.G.A.3",
+          "generators": [
+            "geometry.reflection",
+            "geometry.rotation",
+            "geometry.translation"
+          ]
+        },
+        {
+          "code": "US.CCSS.8.G.A.5",
+          "generators": [
+            "geometry.interior-angles",
+            "geometry.parallel-transversal"
+          ]
+        },
+        {
+          "code": "US.CCSS.8.G.B.7",
+          "generators": [
+            "geometry.pythagorean"
+          ]
+        },
+        {
+          "code": "US.CCSS.8.G.B.8",
+          "generators": [
+            "geometry.distance-two-points"
+          ]
+        },
+        {
+          "code": "US.CCSS.8.NS.A.1",
+          "generators": [
+            "decimals.repeating"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "HS",
+      "mappings": [
+        {
+          "code": "US.CCSS.HSA-CED.A.2",
+          "generators": [
+            "proportionality.inverse"
+          ]
+        },
+        {
+          "code": "US.CCSS.HSA-REI.B.3",
+          "generators": [
+            "algebra.linear-equations"
+          ]
+        },
+        {
+          "code": "US.CCSS.HSF-BF.B.5",
+          "generators": [
+            "integers.logarithms"
+          ]
+        },
+        {
+          "code": "US.CCSS.HSG-GPE.B.5",
+          "generators": [
+            "geometry.slope-two-points"
+          ]
+        },
+        {
+          "code": "US.CCSS.HSS-CP.B.9",
+          "generators": [
+            "combinatorics.combinations",
+            "combinatorics.permutations"
+          ]
+        }
+      ]
+    }
+  ]
+}
