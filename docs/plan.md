@@ -13,6 +13,9 @@ Goal: an open, verifiable, localisable exercise and exam generator with a large 
 - Exercises are data (`ExerciseInstance` JSON, schema v2), generators are pure functions of
   `(seed, level, format)`.
 - Nothing ships without an independent answer check.
+- CI checks only what a change can affect: a pull request runs the unit tests of the shared packages and of the packs
+  it changes, and opens in the browser only the exercises whose output changed. Pushes to `main` and a nightly run
+  test everything.
 - Each level of each generator declares its **stage**, on one curriculum-neutral scale based on UNESCO's ISCED
   levels: early childhood, primary, lower secondary, upper secondary, university (first years), university
   (advanced). A level's content matches the stage it declares. Grades are not stages: they live in curriculum
