@@ -20,7 +20,8 @@
 - **i18n**: `Catalog` over `intl-messageformat`. A key a language lacks falls back to English (the web app and
   the API say so); a key missing from English throws. Decimals in parameters follow the language (`3,5` in es).
 - **figures**: `renderSvg(FigureSpec)`: Cartesian or plain figures with lines, segments, labelled points, polygons,
-  arrows, angle arcs, a protractor and translatable text labels. Pure and deterministic.
+  arrows, angle arcs, a protractor, translatable text labels, and (schema v3) circles and broken lines. Pure and
+  deterministic.
 - **verify**: `fuzz`, `checkInvariants`, `variety`, `checkDeterminism`, and `packFingerprints` (which exercises changed, so CI re-checks only those in the browser). Used by every pack's tests.
 - **render-web**: the web app (practice mode and exam builder) and the printable exam sheet with inline SVG and
   answer key. The app prints the sheet with KaTeX bundled; the standalone HTML loads KaTeX CSS (and, from the CLI,

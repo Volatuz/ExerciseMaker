@@ -13,15 +13,18 @@ const demo: Pack = {
       topic: "demo.counting",
       tags: [],
       curriculum: [],
-      description: "Count the stars.",
+      description: "Count the circles.",
       levels: 1,
       formats: ["open"],
       skills: ["math.number"],
       levelInfo: [{ stage: "early-childhood" }],
       generate: ({ rng }) => {
         const n = rng.int(2, 9);
+        // Circles are a schema v3 figure element, so these instances say schemaVersion 3.
+        const elements = Array.from({ length: n }, (_, i) => ({ type: "circle" as const, center: { x: 1 + 2 * i, y: 1 }, radius: 0.8, fill: 0.3 }));
         return {
           prompt: { key: "demo.count.prompt", params: { n } },
+          figure: { kind: "plain", viewport: { xMin: 0, xMax: 2 * n, yMin: 0, yMax: 2 }, gridStep: 1, alt: { key: "demo.count.alt", params: { n } }, elements },
           params: { n },
           answer: { kind: "rational", value: rat(n), display: String(n), equivalence: "value" },
           distractors: [],
@@ -32,8 +35,8 @@ const demo: Pack = {
     }),
   ],
   locales: {
-    en: { "demo.count.prompt": "How many stars are in a row of {n} stars?", "taxonomy.area.demo": "Demo", "taxonomy.subtopic.demo.counting": "Counting" },
-    es: { "demo.count.prompt": "¿Cuántas estrellas hay en una fila de {n} estrellas?", "taxonomy.area.demo": "Demo", "taxonomy.subtopic.demo.counting": "Contar" },
+    en: { "demo.count.prompt": "How many circles are there?", "demo.count.alt": "{n} circles in a row", "taxonomy.area.demo": "Demo", "taxonomy.subtopic.demo.counting": "Counting" },
+    es: { "demo.count.prompt": "¿Cuántos círculos hay?", "demo.count.alt": "{n} círculos en fila", "taxonomy.area.demo": "Demo", "taxonomy.subtopic.demo.counting": "Contar" },
   },
   taxonomy: [{ id: "demo", subtopics: [{ id: "counting", generators: ["demo.count"] }] }],
 };
@@ -63,8 +66,13 @@ describe("packs and use", () => {
     expect(list({ stage: "early-childhood" }).map((g) => g.id)).toEqual(["demo.count"]);
     const [e] = generate({ generator: "demo.count", seed: 5, locale: "es" });
     const n = e!.instance.params.n as number;
-    expect(e!.prompt).toBe(`¿Cuántas estrellas hay en una fila de ${n} estrellas?`);
+    expect(e!.prompt).toBe("¿Cuántos círculos hay?");
     expect(e!.answer.text).toBe(String(n));
+    expect(e!.instance.schemaVersion).toBe(3);
+    expect(e!.figure!.alt).toBe(`${n} círculos en fila`);
+    expect(e!.figure!.svg.match(/<circle [^>]*fill-opacity="0.3"/g)?.length).toBe(n);
+    // Bundled exercises stay v2.
+    expect(generate({ generator: "integers.add-subtract" })[0]!.instance.schemaVersion).toBe(2);
     const x = exam({ items: [{ generator: "demo.count", count: 2 }, { generator: "integers.add-subtract" }], seed: "s" });
     expect(x.exercises.map((q) => q.generator)).toEqual(["demo.count", "demo.count", "integers.add-subtract"]);
   });

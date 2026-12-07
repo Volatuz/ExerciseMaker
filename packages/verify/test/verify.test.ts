@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { defineExercise, rat } from "@exammaker/core";
-import { checkDeterminism, fuzz } from "../src/index.js";
+import { defineExercise, generate, rat } from "@exammaker/core";
+import { checkDeterminism, checkInvariants, fuzz } from "../src/index.js";
 import type { ExerciseDefinition } from "@exammaker/core";
 
 /** Meta-tests: the harness must catch broken generators, otherwise a green run means nothing. */
@@ -56,6 +56,18 @@ describe("verify harness", () => {
     const good = defineExercise({ ...base({}), generate: words(true) });
     expect(fuzz(good, { seeds: 3, oracle, levels: [0] }).failures).toEqual([]);
   });
+  it("expects schema v3 exactly when an instance uses a v3 feature", () => {
+    const circle = { kind: "plain", viewport: { xMin: 0, xMax: 4, yMin: 0, yMax: 4 }, gridStep: 1, alt: { key: "a" }, elements: [{ type: "circle", center: { x: 2, y: 2 }, radius: 1 }] };
+    const v3 = defineExercise({ ...base({}), generate: (c) => ({ ...base({}).generate(c)!, figure: circle }) as never });
+    expect(fuzz(v3, { seeds: 3, oracle }).failures).toEqual([]);
+    // A version that does not match what the instance uses is flagged both ways.
+    const inst = generate(v3, { seed: 1, level: 0 });
+    expect(inst.schemaVersion).toBe(3);
+    expect(checkInvariants({ ...inst, schemaVersion: 2 })).toContain("schemaVersion must be 3 (it uses figure element circle)");
+    const plain = generate(base({}), { seed: 1, level: 0 });
+    expect(checkInvariants({ ...plain, schemaVersion: 3 })).toContain("schemaVersion must be 2 (it uses no v3 feature)");
+  });
+
   it("checks every level and format the generator declares", () => {
     const def = defineExercise({ ...base({}), levels: 5 });
     const r = fuzz(def, { seeds: 4, oracle });

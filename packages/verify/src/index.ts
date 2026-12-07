@@ -1,4 +1,4 @@
-import { answerItems, checkAnswer, checkOrder, FORMAT_ANSWER_KINDS, generate, levelsOf, MAX_LEVELS, messageRefs } from "@exammaker/core";
+import { answerItems, checkAnswer, checkOrder, FORMAT_ANSWER_KINDS, generate, levelsOf, MAX_LEVELS, messageRefs, schemaVersionOf, v3Features } from "@exammaker/core";
 
 export { messageRefs };
 import type { Answer, Distractor, ExerciseDefinition, ExerciseInstance, Item, Level, ResponseFormat, ValueAnswer } from "@exammaker/core";
@@ -123,7 +123,9 @@ export function checkInvariants(inst: ExerciseInstance, catalog?: Catalog): stri
   const problems: string[] = [];
   const bad = (m: string) => problems.push(m);
 
-  if (inst.schemaVersion !== 2) bad("schemaVersion must be 2");
+  // v3 only for instances that use a v3 feature; every other instance stays v2.
+  const version = schemaVersionOf(inst);
+  if (inst.schemaVersion !== version) bad(`schemaVersion must be ${version}${version === 3 ? ` (it uses ${v3Features(inst).join(", ")})` : " (it uses no v3 feature)"}`);
   if (!Number.isInteger(inst.levels) || inst.levels < 1 || inst.levels > MAX_LEVELS) bad(`levels must be 1 to ${MAX_LEVELS}`);
   if (!Number.isInteger(inst.level) || inst.level < 0 || inst.level >= inst.levels) bad("level out of range");
   if (JSON.stringify(JSON.parse(JSON.stringify(inst))) !== JSON.stringify(inst)) bad("instance is not plain JSON (undefined/NaN/Infinity?)");

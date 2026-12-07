@@ -1,7 +1,13 @@
 /**
- * ExerciseInstance schema, version 2. See docs/schema.md.
+ * ExerciseInstance schema, versions 2 and 3. See docs/schema.md.
  * Everything here is plain JSON: no functions, no class instances.
+ *
+ * Version 3 only adds: an instance is v3 when it uses something v2 readers do not know (see schema.ts), and v2
+ * otherwise. So every instance a v2 reader could read before still says 2 and is unchanged.
  */
+
+/** 2, or 3 for an instance that uses a v3 feature (`schemaVersionOf`). */
+export type SchemaVersion = 2 | 3;
 
 /** Difficulty level, 0 = easiest. A generator has from 1 to 5 levels (`ExerciseDefinition.levels`). */
 export type Level = 0 | 1 | 2 | 3 | 4;
@@ -155,7 +161,11 @@ export type FigureElement =
    * fallback; with `message` the renderer shows that message in the reader's language instead (axis labels,
    * category names, numbers with a decimal comma). Default: 14px bold, centered.
    */
-  | { type: "text"; at: Point; text: string; message?: MessageRef; role?: string; size?: number; anchor?: "start" | "middle" | "end"; bold?: boolean };
+  | { type: "text"; at: Point; text: string; message?: MessageRef; role?: string; size?: number; anchor?: "start" | "middle" | "end"; bold?: boolean }
+  /** Schema v3. A circle of radius `radius` (figure units) around `center`; `fill` is the fill opacity (default 0, empty). */
+  | { type: "circle"; center: Point; radius: number; role?: string; dashed?: boolean; fill?: number }
+  /** Schema v3. An open broken line through `points`, in order: a function graph, a path, a broken line. */
+  | { type: "polyline"; points: Point[]; role?: string; dashed?: boolean };
 
 export interface FigureSpec {
   /** cartesian: grid, axes and tick labels. plain: only the elements, at the same scale on both axes. */
@@ -169,7 +179,8 @@ export interface FigureSpec {
 }
 
 export interface ExerciseInstance {
-  schemaVersion: 2;
+  /** 2, or 3 when the instance uses a v3 feature (docs/schema.md). */
+  schemaVersion: SchemaVersion;
   /** Deterministic: `${generator}/L${level}/${seed}/${index}`, plus `/${format}` when the format is not "choice". */
   id: string;
   generator: string;
