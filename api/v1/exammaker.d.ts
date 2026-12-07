@@ -1,8 +1,5 @@
 /*! exammaker 1.1.0 | code: MIT, exercise content: CC BY-SA 4.0 | https://github.com/Volatuz/ExerciseMaker */
-/**
- * ExerciseInstance schema, version 2. See docs/schema.md.
- * Everything here is plain JSON: no functions, no class instances.
- */
+type SchemaVersion = 2 | 3;
 /** Difficulty level, 0 = easiest. A generator has from 1 to 5 levels (`ExerciseDefinition.levels`). */
 export type Level = 0 | 1 | 2 | 3 | 4;
 type LevelCount = 1 | 2 | 3 | 4 | 5;
@@ -173,6 +170,22 @@ type FigureElement = {
 	size?: number;
 	anchor?: "start" | "middle" | "end";
 	bold?: boolean;
+}
+/** Schema v3. A circle of radius `radius` (figure units) around `center`; `fill` is the fill opacity (default 0, empty). */
+ | {
+	type: "circle";
+	center: Point;
+	radius: number;
+	role?: string;
+	dashed?: boolean;
+	fill?: number;
+}
+/** Schema v3. An open broken line through `points`, in order: a function graph, a path, a broken line. */
+ | {
+	type: "polyline";
+	points: Point[];
+	role?: string;
+	dashed?: boolean;
 };
 interface FigureSpec {
 	/** cartesian: grid, axes and tick labels. plain: only the elements, at the same scale on both axes. */
@@ -190,7 +203,8 @@ interface FigureSpec {
 	elements: FigureElement[];
 }
 export interface ExerciseInstance {
-	schemaVersion: 2;
+	/** 2, or 3 when the instance uses a v3 feature (docs/schema.md). */
+	schemaVersion: SchemaVersion;
 	/** Deterministic: `${generator}/L${level}/${seed}/${index}`, plus `/${format}` when the format is not "choice". */
 	id: string;
 	generator: string;
