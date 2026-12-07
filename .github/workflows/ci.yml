@@ -1,9 +1,15 @@
 name: CI
 
+# Pull requests run the unit tests of the shared packages and of the packs they change (scripts/test-scope.mjs);
+# pushes to main, the nightly run and manual runs run every test.
 on:
   push:
     branches: [main]
   pull_request:
+  schedule:
+    # Every night at 07:17 UTC (02:17 in Bogotá).
+    - cron: "17 7 * * *"
+  workflow_dispatch:
 
 jobs:
   test:
@@ -13,6 +19,9 @@ jobs:
         node: [20, 22]
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Full history, so a pull request can be compared with its base commit.
+          fetch-depth: 0
       # pnpm version comes from "packageManager" in package.json.
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
@@ -23,7 +32,15 @@ jobs:
       - run: pnpm typecheck
       - run: pnpm lint
       # CI mode: missing or changed golden files fail instead of being rewritten.
-      - run: pnpm test
+      - name: Unit tests (a pull request runs the shared packages and the packs it changes)
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          ARGS=$(node scripts/test-scope.mjs ${BASE:+--base "$BASE"} --print-args 2> "$RUNNER_TEMP/test-scope.txt")
+          cat "$RUNNER_TEMP/test-scope.txt"
+          if [ "${{ matrix.node }}" = "22" ]; then cat "$RUNNER_TEMP/test-scope.txt" >> "$GITHUB_STEP_SUMMARY"; fi
+          # $ARGS is a list of path filters (empty: every test), split on purpose.
+          pnpm exec vitest run --passWithNoTests $ARGS
       - run: pnpm web:build
       # The npm package: build it, compare it with the source, pack it and use it from a clean install.
       - run: pnpm api:build
