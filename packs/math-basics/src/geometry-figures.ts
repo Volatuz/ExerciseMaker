@@ -7,8 +7,8 @@
  */
 import { defineExercise, OPEN_FIRST } from "@exammaker/core";
 import type { Distractor, FigureElement, FigureSpec, Item, MessageRef, Point, Rng, SelectOption, SolutionStep } from "@exammaker/core";
-import { type Cand, cand, finish } from "./kit.js";
-import { type Wrong, type XY, P, hintsFor, plane, pointBody, ptTex, ptText } from "./plane.js";
+import { type Cand, cand, finish } from "@exammaker/kit-math/kit";
+import { type Wrong, type XY, P, hintsFor, plane, pointBody, ptTex, ptText } from "@exammaker/kit-math/plane";
 
 const U = (rng: Rng, a: number, b: number) => a + ((b - a) * rng.int(0, 1000)) / 1000;
 const round2 = (v: number) => Math.round(v * 100) / 100;

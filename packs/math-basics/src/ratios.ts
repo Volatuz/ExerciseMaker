@@ -4,8 +4,8 @@
  */
 import { defineExercise, OPEN_FIRST, STANDARD_FORMATS, ratLatex, ratText, rational } from "@exammaker/core";
 import type { Distractor, FigureElement, InstanceBody, MessageRef, Rational, SolutionStep, ValueAnswer } from "@exammaker/core";
-import { type Cand, R, atLevel, cand, compareRat, decAscii, decLatex, decText, decimal, finish, gcd, placesOf, variant } from "./kit.js";
-import { plane } from "./plane.js";
+import { type Cand, R, atLevel, cand, compareRat, decAscii, decLatex, decText, decimal, finish, gcd, placesOf, variant } from "@exammaker/kit-math/kit";
+import { plane } from "@exammaker/kit-math/plane";
 
 const { add, sub, mul, div, eq } = rational;
 const isWhole = (r: Rational) => r.den === 1;

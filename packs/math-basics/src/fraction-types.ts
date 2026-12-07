@@ -4,7 +4,7 @@
  */
 import { defineExercise } from "@exammaker/core";
 import type { Distractor, InstanceBody, Rng, SelectOption } from "@exammaker/core";
-import { atLevel, gcd, variant } from "./kit.js";
+import { atLevel, gcd, variant } from "@exammaker/kit-math/kit";
 
 type F = [number, number];
 const ftex = (f: F) => `\\frac{${f[0]}}{${f[1]}}`;

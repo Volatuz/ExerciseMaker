@@ -55,8 +55,10 @@ An exercise that shows exactly what it showed at the base commit was already che
 it again. `scripts/changed-generators.mjs --base <ref>` decides, and `pnpm e2e --scope <file>` follows it:
 
 - Each exercise has a **fingerprint**: a hash of the instances the browser opens (and a few more seeds), as JSON
-  and as rendered text in every language (`packages/verify/src/fingerprint.ts`). The pack commits them in
-  `packs/math-basics/test/fingerprints.json`; `pnpm test` fails when that file is stale (`pnpm test -u` refreshes
+  and as rendered text in every language (`packages/verify/src/fingerprint.ts`). Each pack commits its own
+  in `packs/<pack>/test/fingerprints.json` (`scripts/print-fingerprints.ts packs/<pack>` prints the current
+  values), and each pack is compared on its own; a pack new since the base has all its exercises checked.
+  `pnpm test` fails when that file is stale (`pnpm test -u` refreshes
   it), so a review also shows which exercises a change touched.
 - Exercises whose fingerprint differs from the base, or that are new, are checked. The rest are listed in the
   report as not re-checked.

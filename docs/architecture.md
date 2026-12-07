@@ -36,12 +36,48 @@
   generator ids), and the names of skills, stages, frameworks and grades. Definitions point at it with `skills`;
   the stage of each level is `levelInfo` on the definition (core `Stage`, six ISCED-based stages). None of this is
   part of an `ExerciseInstance`, so it can grow without changing any exercise.
-- **packs/math-basics**: 132 generators, a taxonomy (Area › Subtopic › generator) for browsing, the skills and stage
-  of each level of every generator (`src/classification.ts`), catalogs
+- **kit-math**: helpers shared by the math packs, one entry point each: `kit` (numbers and their notation,
+  distractors, per-level settings tables, ordering answers), `plane` (coordinate-plane questions), `charts` (bar,
+  circle, grid and pie figures, number lines) and `expr` (linear expressions). The few messages the helpers write
+  into instances (`cmp.step.reverse`, `fig.num`) live in its own catalog, exported as the library `kitMath`.
+- **registry**: the packs the apps ship (`bundledPacks`) combined by core's `createRegistry` into one `registry`:
+  every generator, the merged browsing tree, and the messages of every pack and library. The web app, the CLI and
+  the API read only from it, so shipping a pack is one line there. See "Packs" below.
+- **packs/math-basics**: 132 generators, a manifest (`pack.json`), a taxonomy (Area › Subtopic › generator) for
+  browsing, the skills and stage of each level of every generator (`src/classification.ts`), catalogs
   (`locales/<lang>.json` plus one file per group of generators in `locales/parts/`), tests, independent oracles,
   golden files and the fingerprints CI uses to re-check only changed exercises.
 
 Planned: `render-pdf`, `export` (GIFT/Moodle, QTI, JSONL), `template-dsl` (YAML tier).
+
+## Packs
+
+Content is split into packs by subject and band of stages (`math-basics` today; `math-early`, `math-calculus` and
+others later). A pack (core `Pack`) is its manifest, generators, own catalogs, browsing tree and the libraries
+whose messages it uses. The manifest (`packs/<pack>/pack.json`, core `PackManifest`) gives:
+
+- `id`, the folder name;
+- `subject`, the root of the skill graph its generators belong to (`math`);
+- `stages`, the band its levels cover, youngest first;
+- `keyPrefixes`, the start of every message key it defines (for example `["early.", "hint.early-"]`), besides the
+  labels of its own areas and subtopics. `math-basics` predates the rule and has `null`: its keys stay as they are.
+
+`createRegistry(packs)` combines packs, and refuses (listing every problem) when:
+
+- a pack is listed twice, or two packs have a generator with the same id;
+- two packs or libraries define the same message key (one would silently hide the other);
+- a pack or library defines a key under another pack's prefix, or two packs' prefixes nest;
+- a pack breaks its own manifest (`packProblems`): a key outside its prefixes, a skill outside its subject, a level
+  outside its stages, a taxonomy entry for a generator it lacks.
+
+Prompt and hint keys are stored in every published instance, so they can never be renamed to fit a namespace
+later; that is why each new pack picks its prefixes once, in its manifest. The registry merges browsing trees in
+pack order: an area two packs share keeps its subtopics and gains the new ones after them. Each library's
+messages are registered once, however many packs use it.
+
+The API can also take a pack at run time: `use(pack)` builds a new registry with it (or throws, changing nothing).
+All packs are still imported statically; loading a pack only when it is first needed is possible on top of the
+registry once there are enough packs for the bundle size to matter.
 
 ## Determinism
 

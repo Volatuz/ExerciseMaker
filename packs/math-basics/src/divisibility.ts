@@ -4,7 +4,7 @@
  */
 import { defineExercise, rat } from "@exammaker/core";
 import type { Distractor, InstanceBody, Rng, SelectOption, SolutionStep, ValueAnswer } from "@exammaker/core";
-import { variant } from "./kit.js";
+import { variant } from "@exammaker/kit-math/kit";
 
 // ---------------------------------------------------------------------------------------------
 // integers.divisibility

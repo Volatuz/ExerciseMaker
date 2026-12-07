@@ -1,4 +1,6 @@
-import type { ExerciseDefinition } from "@exammaker/core";
+import type { ExerciseDefinition, Pack, PackManifest } from "@exammaker/core";
+import { kitMath } from "@exammaker/kit-math";
+import manifest from "../pack.json";
 import { centralTendency } from "./central-tendency.js";
 import { combinations } from "./combinations.js";
 import { geometricMean } from "./geometric-mean.js";
@@ -41,12 +43,17 @@ import { fractionPercent, repeatingDecimals } from "./conversions.js";
 import { polygonPerimeter } from "./perimeter.js";
 import { classify } from "./classification.js";
 
-export const pack = {
-  id: "math-basics",
+/**
+ * The math pack for primary to upper secondary (built around Colombian grades 6 and 7). Its manifest is pack.json;
+ * it predates key prefixes, so its message keys are not namespaced (`keyPrefixes: null`) and must never be renamed.
+ */
+export const pack: Pack = {
+  manifest: manifest as PackManifest,
   // Every generator with its skills and the stage of each level (src/classification.ts).
   generators: classify([combinations, linearEquations, slopeTwoPoints, geometricMean, harmonicMean, quadraticMean, centralTendency, meanMedianMode, range, probability, permutations, ...integers, ...divisibility, ...fractions, ...decimals, ...proportionMeasure, metricPrefixes, ...geometryMeasures, ...numeration, ...numberTheory, ...fractionTypes, ...sets, ...measuresStats, ...percent, ...decimalContext, ...geometryFigures, ...transformations, ...graphs, parentheses, repeatingDecimals, fractionPercent, polygonPerimeter, ...numbersExtra, ...ratiosPack, ...measuresExtra, ...geometryExtra, ...geometryAngles, ...geometryShapes, ...statsExtra] as ExerciseDefinition[]),
   locales,
   taxonomy,
+  libraries: [kitMath],
 };
 
 export { centralTendency, combinations, meanMedianMode, metricPrefixes, geometricMean, harmonicMean, linearEquations, permutations, probability, quadraticMean, range, slopeTwoPoints };

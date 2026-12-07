@@ -4,7 +4,7 @@
  */
 import { defineExercise, OPEN_FIRST, rational } from "@exammaker/core";
 import type { Rational } from "@exammaker/core";
-import { type Cand, R, cand, finish, variant } from "./kit.js";
+import { type Cand, R, cand, finish, variant } from "@exammaker/kit-math/kit";
 
 const { mul, div, sub, add } = rational;
 const pct = (p: number) => R(p, 100);

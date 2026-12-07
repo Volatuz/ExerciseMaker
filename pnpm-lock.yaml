@@ -41,9 +41,15 @@ importers:
       '@exammaker/i18n':
         specifier: workspace:*
         version: link:../i18n
+      '@exammaker/kit-math':
+        specifier: workspace:*
+        version: link:../kit-math
       '@exammaker/pack-math-basics':
         specifier: workspace:*
         version: link:../../packs/math-basics
+      '@exammaker/registry':
+        specifier: workspace:*
+        version: link:../registry
       '@exammaker/render-web':
         specifier: workspace:*
         version: link:../render-web
@@ -65,9 +71,9 @@ importers:
       '@exammaker/i18n':
         specifier: workspace:*
         version: link:../i18n
-      '@exammaker/pack-math-basics':
+      '@exammaker/registry':
         specifier: workspace:*
-        version: link:../../packs/math-basics
+        version: link:../registry
       '@exammaker/render-web':
         specifier: workspace:*
         version: link:../render-web
@@ -106,6 +112,25 @@ importers:
         specifier: ^10.7.0
         version: 10.7.18
 
+  packages/kit-math:
+    dependencies:
+      '@exammaker/core':
+        specifier: workspace:*
+        version: link:../core
+
+  packages/registry:
+    dependencies:
+      '@exammaker/core':
+        specifier: workspace:*
+        version: link:../core
+      '@exammaker/pack-math-basics':
+        specifier: workspace:*
+        version: link:../../packs/math-basics
+    devDependencies:
+      '@exammaker/curriculum':
+        specifier: workspace:*
+        version: link:../curriculum
+
   packages/render-web:
     dependencies:
       '@exammaker/core':
@@ -120,9 +145,9 @@ importers:
       '@exammaker/i18n':
         specifier: workspace:*
         version: link:../i18n
-      '@exammaker/pack-math-basics':
+      '@exammaker/registry':
         specifier: workspace:*
-        version: link:../../packs/math-basics
+        version: link:../registry
       katex:
         specifier: 0.16.11
         version: 0.16.11
@@ -154,6 +179,9 @@ importers:
       '@exammaker/figures':
         specifier: workspace:*
         version: link:../../packages/figures
+      '@exammaker/kit-math':
+        specifier: workspace:*
+        version: link:../../packages/kit-math
     devDependencies:
       '@exammaker/curriculum':
         specifier: workspace:*

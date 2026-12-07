@@ -3,7 +3,7 @@
  */
 import { defineExercise, rat, rational } from "@exammaker/core";
 import type { InstanceBody, Rational, Rng } from "@exammaker/core";
-import { type Cand, atLevel, decAscii, decLatex, decText, finish, variant } from "./kit.js";
+import { type Cand, atLevel, decAscii, decLatex, decText, finish, variant } from "@exammaker/kit-math/kit";
 
 const { mul, eq } = rational;
 

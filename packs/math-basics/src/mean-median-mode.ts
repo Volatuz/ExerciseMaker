@@ -3,7 +3,7 @@
  */
 import { defineExercise, rat } from "@exammaker/core";
 import type { Rational, Rng, SolutionStep, ValueAnswer } from "@exammaker/core";
-import { atLevel, decLatex, decText, variant } from "./kit.js";
+import { atLevel, decLatex, decText, variant } from "@exammaker/kit-math/kit";
 
 /**
  * Data size and value range per level, in whole units of 1/unit. Level 0: odd sizes and an integer mean; level 1:

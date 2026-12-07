@@ -5,7 +5,7 @@
  */
 import { defineExercise, OPEN_FIRST, rat } from "@exammaker/core";
 import type { Distractor, InstanceBody, Rng, SolutionStep } from "@exammaker/core";
-import { type Cand, atLevel, cand, finish, variant } from "./kit.js";
+import { type Cand, atLevel, cand, finish, variant } from "@exammaker/kit-math/kit";
 
 // ---------------------------------------------------------------------------------------------
 // Roman numerals

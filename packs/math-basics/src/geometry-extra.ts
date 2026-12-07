@@ -5,7 +5,7 @@
  */
 import { defineExercise, OPEN_FIRST, rational } from "@exammaker/core";
 import type { FigureElement, FigureSpec, Point, Rational, SolutionStep } from "@exammaker/core";
-import { type Cand, R, cand, decAscii, decLatex, decText, decimal, finish, placesOf, variant } from "./kit.js";
+import { type Cand, R, cand, decAscii, decLatex, decText, decimal, finish, placesOf, variant } from "@exammaker/kit-math/kit";
 
 const { add, sub, mul, div, eq } = rational;
 const dl = (r: Rational) => decLatex(r) as string;

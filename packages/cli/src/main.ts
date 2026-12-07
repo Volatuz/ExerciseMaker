@@ -5,7 +5,7 @@ import { parseArgs } from "node:util";
 import { assembleExam, generate, MAX_LEVELS, RESPONSE_FORMATS } from "@exammaker/core";
 import type { ExerciseDefinition, ExerciseInstance, Level, ResponseFormat } from "@exammaker/core";
 import { renderSvg } from "@exammaker/figures";
-import { pack } from "@exammaker/pack-math-basics";
+import { registry } from "@exammaker/registry";
 import { fitToGenerator, renderExamHtml } from "@exammaker/render-web";
 import { buildCatalog, formatText, parseItems } from "./text.js";
 
@@ -38,8 +38,8 @@ Options (generate, exam)
 const catalog = buildCatalog();
 
 function select(topic: string): ExerciseDefinition[] {
-  if (topic === "all") return pack.generators;
-  const hits = pack.generators.filter((g) => [g.id, g.topic, ...g.tags].some((k) => k === topic || k.startsWith(`${topic}.`)) || g.id.split(".").includes(topic) || g.id.includes(topic));
+  if (topic === "all") return [...registry.generators];
+  const hits = registry.generators.filter((g) => [g.id, g.topic, ...g.tags].some((k) => k === topic || k.startsWith(`${topic}.`)) || g.id.split(".").includes(topic) || g.id.includes(topic));
   if (!hits.length) throw new Error(`No generator matches "${topic}". Run "exammaker list".`);
   return hits;
 }
@@ -69,7 +69,7 @@ function main(argv: string[]): number {
   });
 
   if (command === "list") {
-    for (const g of pack.generators) console.log(`${g.id.padEnd(32)} ${g.topic.padEnd(36)} ${`${g.levels} level${g.levels === 1 ? "" : "s"}`.padEnd(9)} ${g.formats.join(",").padEnd(36)} ${g.description}`);
+    for (const g of registry.generators) console.log(`${g.id.padEnd(32)} ${g.topic.padEnd(36)} ${`${g.levels} level${g.levels === 1 ? "" : "s"}`.padEnd(9)} ${g.formats.join(",").padEnd(36)} ${g.description}`);
     return 0;
   }
 
@@ -90,7 +90,7 @@ function main(argv: string[]): number {
   };
   const items: ExerciseInstance[] =
     values.items !== undefined
-      ? assembleExam(pack.generators, parseItems(values.items, pack.generators), values.seed as string)
+      ? assembleExam(registry.generators, parseItems(values.items, registry.generators), values.seed as string)
       : chosen().flatMap((def) => {
           const fit = fitToGenerator(def, level, format ?? null);
           return Array.from({ length: n }, (_, i) => generate(def, { seed: values.seed as string, level: fit.level as Level, format: fit.format, index: i }));

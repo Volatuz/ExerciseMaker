@@ -5,7 +5,7 @@
  */
 import { defineExercise, OPEN_FIRST } from "@exammaker/core";
 import type { FigureElement, SolutionStep } from "@exammaker/core";
-import { type Wrong, type XY, P, VERTICES, add, labelledShape, lineText, plane, pointBody, ptTex, sub, triangle } from "./plane.js";
+import { type Wrong, type XY, P, VERTICES, add, labelledShape, lineText, plane, pointBody, ptTex, sub, triangle } from "@exammaker/kit-math/plane";
 
 const prime = (name: string) => `${name}′`;
 

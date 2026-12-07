@@ -12,19 +12,22 @@
 //     the new exercises (and any whose fingerprint changed) are checked.
 // Otherwise only the exercises whose fingerprint (packages/verify/src/fingerprint.ts) differs from the one
 // committed at the base, or that are new, are checked. The others show exactly what they showed at the base,
-// where they were already checked, so they are listed as skipped.
+// where they were already checked, so they are listed as skipped. Each pack's fingerprints
+// (packs/<pack>/test/fingerprints.json) are compared on their own; a pack added since the base has every one of its
+// exercises checked.
 //
 // Writes { all, reason, base, check: [ids], skipped: [ids] } as JSON to --out (default: stdout).
 
 import { execFileSync } from "node:child_process";
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 
 const arg = (name) => {
   const i = process.argv.indexOf(`--${name}`);
   return i > 0 ? process.argv[i + 1] : undefined;
 };
-const FINGERPRINTS = "packs/math-basics/test/fingerprints.json";
+/** Packs with committed fingerprints (packs/<pack>/test/fingerprints.json); each is compared on its own. */
+const PACKS = readdirSync("packs").map((p) => `packs/${p}`).filter((d) => existsSync(`${d}/test/fingerprints.json`)).sort();
 const LAYOUT_KEY = "(pickers)";
 const TREE_KEY = "(pickers-tree)";
 const NAME_PREFIX = "ui.generatorName.";
@@ -44,12 +47,13 @@ export function isShared(file) {
   // The CLI, the API package and the test tooling are not part of the web app.
   if (file.startsWith("packages/")) return !/^packages\/(cli|verify|api)\//.test(file);
   if (file.startsWith("scripts/")) return file !== "scripts/api-check.ts";
-  if (/^packs\/[^/]+\/package\.json$/.test(file)) return true;
+  if (/^packs\/[^/]+\/(package|pack)\.json$/.test(file)) return true;
   return ["package.json", "pnpm-lock.yaml", "pnpm-workspace.yaml", "tsconfig.json", ".github/workflows/web.yml"].includes(file);
 }
 
-const current = JSON.parse(execFileSync(resolve("node_modules/.bin/tsx"), ["packs/math-basics/test/print-fingerprints.ts"], { encoding: "utf8" }));
-const ids = Object.keys(current).filter((k) => !k.startsWith("("));
+const printed = Object.fromEntries(PACKS.map((d) => [d, JSON.parse(execFileSync(resolve("node_modules/.bin/tsx"), ["scripts/print-fingerprints.ts", d], { encoding: "utf8" }))]));
+const idsOf = (fp) => Object.keys(fp).filter((k) => !k.startsWith("("));
+const ids = PACKS.flatMap((d) => idsOf(printed[d]));
 
 /** `xs` with only the items also in `ys`, in their order. */
 const within = (xs, ys) => xs.filter((x) => ys.includes(x));
@@ -97,15 +101,27 @@ function decide() {
   };
   const shared = files.filter((f) => isShared(f) && !textOnlyNames(f));
   if (shared.length) return all(`shared code changed since ${short}: ${shared.slice(0, 5).join(", ")}${shared.length > 5 ? ", …" : ""}`, mb);
-  const before = tryGit("show", `${mb}:${FINGERPRINTS}`);
-  if (before === null) return all(`${short} has no ${FINGERPRINTS}`, mb);
-  const old = JSON.parse(before);
-  if (old[LAYOUT_KEY] !== current[LAYOUT_KEY]) {
-    if (!old[TREE_KEY]) return all(`the exercise pickers changed since ${short}`, mb);
-    const why = onlyAdditions(JSON.parse(old[TREE_KEY]), JSON.parse(current[TREE_KEY]));
-    if (why) return all(`the exercise pickers changed since ${short}: ${why}`, mb);
+  const check = [];
+  for (const dir of PACKS) {
+    const current = printed[dir];
+    const file = `${dir}/test/fingerprints.json`;
+    const before = tryGit("show", `${mb}:${file}`);
+    if (before === null) {
+      // A pack added since the base only adds exercises (and areas after the existing ones): check all of them.
+      if (tryGit("cat-file", "-e", `${mb}:${dir}`) === null) {
+        check.push(...idsOf(current));
+        continue;
+      }
+      return all(`${short} has no ${file}`, mb);
+    }
+    const old = JSON.parse(before);
+    if (old[LAYOUT_KEY] !== current[LAYOUT_KEY]) {
+      if (!old[TREE_KEY]) return all(`the exercise pickers of ${dir} changed since ${short}`, mb);
+      const why = onlyAdditions(JSON.parse(old[TREE_KEY]), JSON.parse(current[TREE_KEY]));
+      if (why) return all(`the exercise pickers of ${dir} changed since ${short}: ${why}`, mb);
+    }
+    check.push(...idsOf(current).filter((id) => old[id] !== current[id] || renamed.has(id)));
   }
-  const check = ids.filter((id) => old[id] !== current[id] || renamed.has(id));
   return { all: false, reason: `${check.length} exercise(s) changed or new since ${short}`, base: mb, check, skipped: ids.filter((id) => !check.includes(id)) };
 }
 

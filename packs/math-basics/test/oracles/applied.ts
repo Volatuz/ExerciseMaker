@@ -3,6 +3,7 @@
  * Independent of the generators: their own tables of factors and variable kinds, the sum re-read from its LaTeX,
  * and the decimal reading rendered in English and Spanish and parsed back from the words.
  */
+import { packLocales } from "@exammaker/core";
 import { Catalog } from "@exammaker/i18n";
 import type { Oracle } from "@exammaker/verify";
 import { pack } from "../../src/index.js";
@@ -154,7 +155,7 @@ export const percentOracle: Oracle = (inst) => {
 // ---- Decimals in words: render the prompt, find the reading between quotes, parse it
 
 const catalog = new Catalog("en");
-for (const [l, msgs] of Object.entries(pack.locales)) catalog.register(l, msgs);
+for (const [l, msgs] of Object.entries(packLocales(pack))) catalog.register(l, msgs);
 
 const EN_NUM: Record<string, number> = {
   one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14,

@@ -8,7 +8,10 @@
       "@exammaker/figures": ["../figures/src/index.ts"],
       "@exammaker/i18n": ["../i18n/src/index.ts"],
       "@exammaker/render-web": ["../render-web/src/index.ts"],
-      "@exammaker/pack-math-basics": ["../../packs/math-basics/src/index.ts"]
+      "@exammaker/kit-math": ["../kit-math/src/index.ts"],
+      "@exammaker/kit-math/*": ["../kit-math/src/*.ts"],
+      "@exammaker/pack-math-basics": ["../../packs/math-basics/src/index.ts"],
+      "@exammaker/registry": ["../registry/src/index.ts"]
     }
   },
   "include": ["src"]

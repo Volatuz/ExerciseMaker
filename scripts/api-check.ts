@@ -46,7 +46,7 @@ function check(ok: boolean, what: string) {
 
 /** The calls every copy of the API must answer identically: every generator at its easiest and hardest level. */
 function sampleCalls(api: Api) {
-  const out: Record<string, unknown> = { version: api.VERSION, locales: api.locales(), limits: api.LIMITS };
+  const out: Record<string, unknown> = { version: api.VERSION, locales: api.locales(), limits: api.LIMITS, packs: api.packs() };
   for (const locale of api.locales()) {
     const gens = api.list({ locale });
     out[`list.${locale}`] = gens;
@@ -82,7 +82,7 @@ check(Object.keys(fromBundle).length === Object.keys(expected).length, "bundle a
 check(String(expected.error).startsWith("RangeError: exammaker: unknown generator"), `errors are RangeErrors that name the problem (got ${expected.error})`);
 const types = readFileSync(join(pkgDir, "dist", "exammaker.d.ts"), "utf8");
 check(!/from\s+["']@exammaker\//.test(types), "exammaker.d.ts still imports a workspace package");
-for (const name of ["list", "generate", "exam", "locales", "stages", "skills", "curricula"]) check(types.includes(`export declare function ${name}(`), `exammaker.d.ts declares ${name}()`);
+for (const name of ["list", "generate", "exam", "locales", "stages", "skills", "curricula", "packs", "use"]) check(types.includes(`export declare function ${name}(`), `exammaker.d.ts declares ${name}()`);
 if (!failures) console.log(`bundle: ${Object.keys(expected).length} calls identical to the source in Node`);
 
 // 2. The npm tarball, installed and used as a user would.

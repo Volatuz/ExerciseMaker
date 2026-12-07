@@ -105,6 +105,14 @@ values: `stages({ locale })` the six stages from early childhood to advanced uni
 the skill graph (each skill with its `parent` and `prereqs`), `curricula({ locale })` the frameworks and their grades.
 These arrived in 1.1.
 
+### Packs
+
+Generators come in packs (one subject and band of stages each). `packs()` lists the packs in use, with their
+`subject`, `stages` and number of generators. `use(pack)` adds a pack you built against the repository's packages
+(`Pack` from `packages/core`); from then on `list`, `generate` and `exam` include it. It throws a `RangeError`,
+changing nothing, when the pack clashes with those in use (same generator id or message key, or a key under another
+pack's prefix). Both arrived in 1.1.
+
 ### `generate(options)`: exercises
 
 | Option | Default | |
@@ -269,11 +277,13 @@ See [docs/schema.md](docs/schema.md) and [docs/architecture.md](docs/architectur
 | `packages/i18n` | ICU MessageFormat catalog, pluggable locales |
 | `packages/figures` | Declarative figure spec to SVG |
 | `packages/curriculum` | The skill graph, curriculum framework files (grades and codes) and the names of skills, stages and grades |
+| `packages/kit-math` | Helpers shared by the math packs (numbers, distractors, ordering, coordinate plane, charts, expressions) |
+| `packages/registry` | The packs the apps ship, combined into one registry (generators, browsing tree, catalogs) |
 | `packages/verify` | Test harness: invariants, independent-oracle fuzzing, variety, determinism |
 | `packages/render-web` | Web app (practice and exam builder) and the printable exam sheet / standalone HTML renderer |
 | `packages/cli` | The `exammaker` command |
 | `packages/api` | The `exammaker` npm package and the `/api/v1/` module: `list`, `generate`, `exam` |
-| `packs/math-basics` | The generator pack (132 generators), its `en`/`es` catalogs, oracles, golden files |
+| `packs/math-basics` | The math pack for primary to upper secondary (132 generators): manifest, `en`/`es` catalogs, oracles, golden files |
 | `scripts/` | Browser checks of the web app (`e2e.mjs`), the API check, translation coverage |
 | `docs/` | [Plan](docs/plan.md), [architecture](docs/architecture.md), [schema](docs/schema.md), [hosting and checks](docs/deploy.md) |
 

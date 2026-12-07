@@ -1,6 +1,6 @@
 import { defineExercise, OPEN_FIRST, pickRationalDistractors, rat, ratLatex, ratText } from "@exammaker/core";
 import type { GeneratorContext, InstanceBody, RationalCandidate, Rational, Rng } from "@exammaker/core";
-import { type Expr, add, div, linear, mul, num, sub, term, toAscii, toLatex, variable } from "./expr.js";
+import { type Expr, add, div, linear, mul, num, sub, term, toAscii, toLatex, variable } from "@exammaker/kit-math/expr";
 
 const VARIABLES = ["x", "y", "z", "m", "n"];
 const PROMPT_VARIANTS = 6;
