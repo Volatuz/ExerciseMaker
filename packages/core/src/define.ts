@@ -1,5 +1,6 @@
 import { Rng } from "./rng.js";
 import { isStage, stageRank, type LevelInfo } from "./stages.js";
+import { schemaVersionOf } from "./schema.js";
 import { FORMAT_ANSWER_KINDS, levelRange, MAX_LEVELS, RESPONSE_FORMATS } from "./types.js";
 import type { ExerciseInstance, InstanceBody, Level, LevelCount, ResponseFormat } from "./types.js";
 
@@ -110,7 +111,8 @@ export function generate(def: ExerciseDefinition, opts: GenerateOptions): Exerci
       throw new Error(`${def.id} returned a "${body.answer.kind}" answer for the "${format}" format (expected ${FORMAT_ANSWER_KINDS[format].join(" or ")})`);
     }
     return {
-      schemaVersion: 2,
+      // 2 unless the body uses something only v3 has (schema.ts), so existing exercises never change version.
+      schemaVersion: schemaVersionOf(body),
       id,
       generator: def.id,
       seed,

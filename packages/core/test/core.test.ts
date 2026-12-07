@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { Rng, checkAnswer, checkMatch, checkOrder, checkParts, checkSelection, decimalSeparator, defineExercise, generate, levelsOf, localizeDecimals, localizeLatexDecimals, parseRational, rat, STANDARD_FORMATS, STAGES, isStage, stageOf, stagesOf } from "../src/index.js";
+import { Rng, checkAnswer, checkMatch, checkOrder, checkParts, checkSelection, decimalSeparator, defineExercise, generate, levelsOf, localizeDecimals, localizeLatexDecimals, parseRational, rat, schemaVersionOf, STANDARD_FORMATS, V3_FIGURE_ELEMENTS, v3Features, STAGES, isStage, stageOf, stagesOf } from "../src/index.js";
 import type { Answer, ExerciseDefinition, ValueAnswer } from "../src/index.js";
 
 type Kind<K extends Answer["kind"]> = Extract<Answer, { kind: K }>;
@@ -191,6 +191,23 @@ describe("levels and formats", () => {
     expect(() => def({ levelInfo: [P, L, P, L] })).toThrow(/earlier stage than level 1/);
     expect(STAGES.map(isStage)).toEqual(STAGES.map(() => true));
     expect(isStage("grade-6")).toBe(false);
+  });
+
+  it("writes schema v2 unless the instance uses a v3 feature", () => {
+    expect(generate(def(), { seed: 1, level: 0 }).schemaVersion).toBe(2);
+    expect(generate(def(), { seed: 1, level: 0, format: "order" }).schemaVersion).toBe(2);
+    const fig = (types: string[]) => ({ kind: "plain", viewport: { xMin: 0, xMax: 4, yMin: 0, yMax: 4 }, gridStep: 1, alt: { key: "a" }, elements: types.map((type) => (type === "circle" ? { type, center: { x: 1, y: 1 }, radius: 1 } : type === "polyline" ? { type, points: [{ x: 0, y: 0 }, { x: 1, y: 2 }] } : { type: "point", at: { x: 1, y: 1 } })) }) as never;
+    const withFigure = (types: string[]) => def({ generate: (c) => ({ ...def().generate(c)!, figure: fig(types) }) });
+    expect(generate(withFigure(["point"]), { seed: 1, level: 0 }).schemaVersion).toBe(2);
+    const v3 = generate(withFigure(["point", "circle", "polyline", "circle"]), { seed: 1, level: 0 });
+    expect(v3.schemaVersion).toBe(3);
+    expect(v3Features(v3)).toEqual(["figure element circle", "figure element polyline"]);
+    expect(V3_FIGURE_ELEMENTS).toEqual(["circle", "polyline"]);
+    // The same generator and seed give the same exercise; only the version differs from a v2 twin.
+    const { schemaVersion: _, figure: __, ...rest } = v3;
+    const { schemaVersion: _2, figure: __2, ...twin } = generate(withFigure(["point"]), { seed: 1, level: 0 });
+    expect(rest).toEqual(twin);
+    expect(schemaVersionOf({ answer: { kind: "multi", parts: [] } })).toBe(2);
   });
 
   it("generates only the levels and formats a generator declares", () => {

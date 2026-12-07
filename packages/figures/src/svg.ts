@@ -98,7 +98,7 @@ export function renderSvg(spec: FigureSpec, opts: RenderOptions = {}): string {
   out.push(`<defs><clipPath id="${clipId}"><rect x="${f(X(v.xMin))}" y="${f(Y(v.yMax))}" width="${f(X(v.xMax) - X(v.xMin))}" height="${f(Y(v.yMin) - Y(v.yMax))}"/></clipPath></defs>`);
 
   if (!plain) drawPlane(spec, out, X, Y);
-  drawElements(spec, out, { X, Y, scale: sx, size: W, clipId, color, t: opts.t });
+  drawElements(spec, out, { X, Y, scale: sx, scaleY: sy, size: W, clipId, color, t: opts.t });
   out.push("</svg>");
   return `${out.join("\n")}\n`;
 }
@@ -143,6 +143,8 @@ interface Ctx {
   Y: Px;
   /** Pixels per figure unit (the same on both axes for plain figures). */
   scale: number;
+  /** Pixels per figure unit on the y axis (a cartesian viewport that is not square stretches one axis). */
+  scaleY: number;
   size: number;
   clipId: string;
   color: (role?: string) => string;
@@ -150,7 +152,7 @@ interface Ctx {
 }
 
 /** Paint order: protractor, filled shapes, lines, marks, then points and texts on top. */
-const LAYER: Record<FigureElement["type"], number> = { protractor: 0, polygon: 1, line: 2, segment: 2, arrow: 2, arc: 3, point: 4, text: 5 };
+const LAYER: Record<FigureElement["type"], number> = { protractor: 0, polygon: 1, circle: 1, line: 2, segment: 2, polyline: 2, arrow: 2, arc: 3, point: 4, text: 5 };
 /** Chart gridlines go under the bars, like the grid of a coordinate plane. */
 const layerOf = (el: FigureElement) => ("role" in el && el.role === "grid" ? 0.5 : LAYER[el.type]);
 
@@ -173,6 +175,15 @@ function drawElements(spec: FigureSpec, out: string[], c: Ctx) {
       const pts = el.points.map((p) => `${f(X(p.x))},${f(Y(p.y))}`).join(" ");
       const col = color(el.role ?? "shape");
       out.push(`<polygon points="${pts}" fill="${col}" fill-opacity="${el.fill ?? 0.12}" stroke="${col}" stroke-width="2" stroke-linejoin="round"${el.dashed ? ' stroke-dasharray="6 4"' : ""}/>`);
+    } else if (el.type === "circle") {
+      const col = color(el.role ?? "shape");
+      const paint = `fill="${el.fill ? col : "none"}"${el.fill ? ` fill-opacity="${el.fill}"` : ""} stroke="${col}" stroke-width="2"${el.dashed ? ' stroke-dasharray="6 4"' : ""}`;
+      const cx = f(X(el.center.x)), cy = f(Y(el.center.y)), rx = f(el.radius * c.scale), ry = f(el.radius * c.scaleY);
+      // A circle in figure units: an ellipse on screen when the axes have different scales.
+      out.push(rx === ry ? `<circle cx="${cx}" cy="${cy}" r="${rx}" ${paint}/>` : `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" ${paint}/>`);
+    } else if (el.type === "polyline") {
+      const pts = el.points.map((p) => `${f(X(p.x))},${f(Y(p.y))}`).join(" ");
+      out.push(`<polyline clip-path="url(#${clipId})" points="${pts}" fill="none" stroke="${color(el.role ?? "line")}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"${el.dashed ? ' stroke-dasharray="7 5"' : ""}/>`);
     } else if (el.type === "arrow") {
       out.push(arrow(X(el.from.x), Y(el.from.y), X(el.to.x), Y(el.to.y), color(el.role ?? "vector")));
     } else if (el.type === "arc") {

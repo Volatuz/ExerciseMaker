@@ -31,7 +31,31 @@ const plain: FigureSpec = {
   ],
 };
 
+/** Elements new in schema v3. */
+const v3: FigureSpec = {
+  kind: "cartesian",
+  viewport: { xMin: -4, xMax: 4, yMin: -2, yMax: 6 },
+  gridStep: 1,
+  alt: { key: "x" },
+  elements: [
+    { type: "circle", center: { x: 0, y: 2 }, radius: 2, role: "shape" },
+    { type: "circle", center: { x: 2, y: 4 }, radius: 0.5, role: "c2", fill: 0.4, dashed: true },
+    { type: "polyline", points: [-4, -3, -2, -1, 0, 1, 2, 3, 4].map((x) => ({ x, y: (x * x) / 2 - 1 })), role: "line" },
+  ],
+};
+
 describe("renderSvg", () => {
+  it("draws circles and broken lines (schema v3), clipping the line to the plane", async () => {
+    const svg = renderSvg(v3, { title: "Parabola and circles" });
+    expect(svg).toContain('<circle cx="170" cy="170" r="72" fill="none"');
+    expect(svg).toContain('fill="#e08a1e" fill-opacity="0.4"');
+    expect(svg).toMatch(/<polyline clip-path="url\(#plot\)" points="[^"]+" fill="none"/);
+    await expect(svg).toMatchFileSnapshot("./golden/v3-elements.svg");
+    // On a plane whose axes have different scales, a circle in figure units is drawn as an ellipse.
+    const wide = renderSvg({ ...v3, viewport: { xMin: -8, xMax: 8, yMin: -2, yMax: 6 } });
+    expect(wide).toContain('<ellipse cx="170" cy="170" rx="36" ry="72"');
+  });
+
   it("draws plain figures at the viewport's shape, with the new elements, deterministically", async () => {
     const svg = renderSvg(plain, { title: "Protractor" });
     expect(svg).toContain('viewBox="0 0 340 230"');

@@ -52,5 +52,6 @@ Goal: an open, verifiable, localisable exercise and exam generator with a large 
 ## Open questions
 
 - Fluent vs ICU MessageFormat: ICU via `intl-messageformat` so far. Revisit if translators prefer Fluent.
-- How to version `ExerciseInstance` once third parties store instances (currently `schemaVersion: 2`; the API
-  version is separate and follows semver).
+- How to version `ExerciseInstance` once third parties store instances. Decided 2026-12-07: additions such as
+  new figure elements and answer kinds make an instance v3 only when it uses them; every other instance stays v2
+  (docs/schema.md, "Versions"). A breaking change would be v4. The API version is separate and follows semver.

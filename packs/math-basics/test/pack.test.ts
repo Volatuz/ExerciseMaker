@@ -68,6 +68,15 @@ describe("manifest", () => {
   });
 });
 
+describe("schema version", () => {
+  // Schema v3 is only for instances using v3 features (core schema.ts); this pack must keep writing v2.
+  it("writes v2 for every generator, level and format", () => {
+    for (const def of pack.generators)
+      for (const format of def.formats)
+        for (let level = 0; level < def.levels; level++) expect(generate(def, { seed: "v2", level: level as 0, format }).schemaVersion, `${def.id} L${level} ${format}`).toBe(2);
+  });
+});
+
 describe("classification", () => {
   it("gives every generator skills from the skill graph and a stage for each level", () => {
     for (const def of pack.generators) {

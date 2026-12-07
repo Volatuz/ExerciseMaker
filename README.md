@@ -139,7 +139,8 @@ const [e] = generate({ generator: "fractions.add-subtract", level: 2, locale: "e
 //   steps: [{ text: "Escribe todas las fracciones con el mínimo común denominador, 56.",
 //             math: "\\frac{28}{56}+\\frac{35}{56}+\\frac{40}{56}" }, ...],
 //   hints: { general: "Busca primero un denominador común...", "frac-wrong-op": "Revisa cada signo..." },
-//   instance: { schemaVersion: 2, ... }   // the raw, language-neutral exercise (docs/schema.md)
+//   instance: { schemaVersion: 2, ... }   // the raw, language-neutral exercise (docs/schema.md); 3 only when it
+//                                          // uses something new in v3, such as a circle in its figure
 // }
 ```
 
