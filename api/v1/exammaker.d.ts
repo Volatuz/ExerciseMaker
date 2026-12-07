@@ -1,4 +1,4 @@
-/*! exammaker 1.0.0 | code: MIT, exercise content: CC BY-SA 4.0 | https://github.com/Volatuz/ExerciseMaker */
+/*! exammaker 1.1.0 | code: MIT, exercise content: CC BY-SA 4.0 | https://github.com/Volatuz/ExerciseMaker */
 /**
  * ExerciseInstance schema, version 2. See docs/schema.md.
  * Everything here is plain JSON: no functions, no class instances.
@@ -218,8 +218,9 @@ export interface ExerciseInstance {
 	hints: Record<string, MessageRef>;
 	solution: SolutionStep[];
 }
+export type Stage = "early-childhood" | "primary" | "lower-secondary" | "upper-secondary" | "university-intro" | "university-advanced";
 /** Version of this package. The major version is the API version (`/api/v1/` on the website serves 1.x). */
-export declare const VERSION = "1.0.0";
+export declare const VERSION = "1.1.0";
 /** Every response format, for reference: choice, open, true-false, multi-select, order and match. */
 export declare const FORMATS: readonly ResponseFormat[];
 /** Limits shared with the web exam builder. */
@@ -255,6 +256,22 @@ export interface GeneratorInfo {
 	topic: string;
 	tags: string[];
 	curriculum: string[];
+	/**
+	 * What it practises: skills from `skills()`, the main one first. Empty for a generator that declares none.
+	 * Since 1.1.
+	 */
+	skills: Named[];
+	/**
+	 * The stage of each level, easiest first (one entry per level): where that level's content is typically taught,
+	 * on a scale from early childhood to university that does not depend on any country. Empty for a generator that
+	 * declares none. Since 1.1.
+	 */
+	stages: Named[];
+	/** Every grade of a curriculum framework that lists it (`curricula()`), e.g. Colombia, grade 6. Since 1.1. */
+	grades: {
+		framework: Named;
+		grade: Named;
+	}[];
 	/** How many difficulty levels it has (1 to 5). Levels are numbered from 0, the easiest. */
 	levels: number;
 	/** The name of each level in the requested language, easiest first ("Very easy" ... "Very hard" with 5). */
@@ -428,15 +445,61 @@ export interface Exam {
 }
 /** Languages this build can write exercises in. English is always complete; the others may fall back to it per text. */
 export declare function locales(): string[];
-/**
- * Every generator, in the web app's browsing order (Area > Subtopic > exercise), with names in `locale`.
- * `topic` keeps only generators whose id, topic, area, subtopic or tags match it: equal to it or starting with it
- * followed by a dot (e.g. "fractions", "geometry.angles", "statistics").
- */
-export declare function list(options?: {
+export interface ListOptions {
+	/** Default "en". */
 	locale?: string;
+	/**
+	 * Keep generators whose id, topic, area, subtopic or tags match: equal to it or starting with it followed by a
+	 * dot (e.g. "fractions", "geometry.angles", "statistics").
+	 */
 	topic?: string;
-}): GeneratorInfo[];
+	/** Keep generators that practise this skill or one below it in `skills()` (e.g. "math.number.fractions"). Since 1.1. */
+	skill?: string;
+	/** Keep generators with at least one level at this stage (see `stages()`). Since 1.1. */
+	stage?: Stage;
+	/**
+	 * Keep generators listed by this curriculum framework or code: a framework id from `curricula()` ("CO.MEN") or the
+	 * start of a code ("CO.MEN.6", "US.CCSS.7.RP"). Since 1.1.
+	 */
+	curriculum?: string;
+	/** With `curriculum` set to a framework id: keep the generators that framework lists for this grade ("6"). Since 1.1. */
+	grade?: string;
+}
+/** A curriculum framework, as `curricula` describes it. Since 1.1. */
+export interface CurriculumInfo {
+	/** Also the start of its codes, e.g. "CO.MEN". */
+	id: string;
+	name: string;
+	/** Its grades that list at least one generator, in order. */
+	grades: Named[];
+}
+/** A skill, as `skills` describes it. Since 1.1. */
+export interface SkillInfo {
+	/** Dotted path from the subject: "math.number.fractions.operations". */
+	id: string;
+	name: string;
+	/** The skill above it (its id without the last segment), or null for a subject. */
+	parent: string | null;
+	/** Skills worth mastering first. */
+	prereqs: string[];
+}
+/**
+ * Every generator, in the web app's browsing order (Area > Subtopic > exercise), with names in `locale`. The
+ * filters (`topic`, `skill`, `stage`, `curriculum`, `grade`) combine: a generator must match each one given.
+ */
+export declare function list(options?: ListOptions): GeneratorInfo[];
+/** The stages, from early childhood to advanced university courses, with names in `locale`. Since 1.1. */
+export declare function stages(options?: {
+	locale?: string;
+}): Named[];
+/** Every skill of the skill graph, parents before their children, with names in `locale`. Since 1.1. */
+export declare function skills(options?: {
+	locale?: string;
+}): SkillInfo[];
+/** The curriculum frameworks (Colombia's MEN standards, the US Common Core...) and their grades. Since 1.1. */
+export declare function curricula(options?: {
+	locale?: string;
+}): CurriculumInfo[];
 /**
  * Exercises of one generator, level and format, with every text in `locale`. Deterministic: the same options
  * always give the same exercises, in Node and in the browser. With count > 1 the exercises are all different
